@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-21 11:28 UTC · 1946 municipalities · sections map v0.1
+Updated 2026-12-21 14:27 UTC · 1949 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -1286,6 +1286,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Vicalvi | **2027** P7M+PDF | **2025** P7M+PDF | **2026-Q2** | **2027*** | **2024** | **2025** | **2025*** | (no period) | **2026** | ∅ | **current** P7M+PDF | **2026** |
 | Villa Santa Lucia | **2026** 2025 | ≠ | **2026*** | **2025*** | **2026** 2026 | **2025** | **2025*** | **2025** | **2026** 114+2025 | **current** 2021+PDF | **current** 2026 | **2026** 2026 |
 | Camigliano | **2025** PDF | **2024** PDF | **2021*** XLS | (no period) | (no period) | ∅ | ∅ | ∅ | – | **current** | ∅ | – |
+| Grazzanise | **2027** P7M+PDF+XLS | **2024** P7M+PDF+ZIP | ∅ | **2024*** PDF | **2024** | **2026** P7M+PDF | **2026*** PDF | **2027** P7M | **2027** P7M+PDF | **current** PDF | **current** DOCX+PDF | **2026** P7M+PDF |
 | San Cipriano D' Aversa | **2026** P7M+PDF | **2024** P7M+PDF | ∅ | **2026-Q3** PDF | ∅ | **2026** P7M+PDF | **2026*** PDF | (no period) | **2024** PDF | **current** P7M+PDF | ∅ | **2026** P7M+PDF |
 | Sant'Arpino | **2026** DOCX+P7M+PDF+XLS | **2025** DOC+DOCX+JPG+P7M+PDF+XLS | **2026*** P7M+PDF | **2026-Q2** XLS | **2024** | **2026** DOCX+P7M+PDF+XLS+XLSX | **2026-Q2** PDF | **2026** P7M+PDF | **2026** P7M+PDF | **current** P7M+PDF+ZIP | **current** PDF | **2026** DOCX+P7M+PDF+XLS+XLSX |
 | Trentola Ducenta | – | – | ∅ | **2026*** PDF | ∅ | **2020** PDF | ∅ | (no period) | ∅ | **current** PDF+ZIP | **current** | **2024** PDF |
@@ -1605,6 +1606,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Scilla | **2025** PDF | **2024** PDF | **2023*** PDF | **2026-Q2** XLSX | **2024** | **2026** P7M | **2025*** PDF | **2023** PDF | **2026** P7M+PDF | ∅ | **current** P7M+PDF | **2025** PDF |
 | Seminara | **2026** | **2025** | **2026*** | **2026*** | ∅ | **2025** | **2025-Q3** | ∅ | **2026** | **current** DOCX+PDF | **current** | **2026** 2026 |
 | Siderno | **2027** P7M+PDF | ≠ | ∅ | **2026-Q2** PDF | ∅ | **2026** P7M+PDF | ∅ | **2026** P7M+PDF | **2027** P7M+PDF | **current** P7M+PDF+TIF | **current** PDF | **2026** P7M+PDF |
+| Stignano | ≠ | **2025** | ∅ | ∅ | **2025** | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ |
 | Taurianova | **2026** P7M+PDF+XLS+XLSX | **2025** DOCX+P7M+PDF+XLS+ZIP | **2026-Q3** PDF | **2025-Q2** XLSX | **2024** | **2025** P7M+PDF | **2026-Q3** XLSX | **2026** P7M+PDF | **2026** P7M+PDF | **current** PDF | **current** P7M+PDF | **2026** P7M+PDF+XLSX+ZIP |
 | Terranova Sappo Minulio | **2024** PDF | **2023** PDF | **2021*** PDF | **2021-Q4** PDF | (no period) | **2024** PDF | ∅ | (no period) | – | **current** PDF | ∅ | **2023** PDF |
 | San Ferdinando | **2022** PDF | **2025** PDF | ∅ | **2021*** PDF | **2018** | **2022** PDF | **2017-Q1** PDF | **2011** XLSX | – | ∅ | **current** PDF | – |
@@ -1857,6 +1859,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Omegna | ? | ? | **2026-Q3** PDF | **2026-Q3** P7M | **2026** CSV+HTML | **2026** PDF | **2026-Q3** PDF | **2025** PDF | **2027** PDF | ∅ | **current** PDF | **2026** PDF |
 | Pallanzeno | **2025** PDF | **2025** PDF | ∅ | **2026-Q3** PDF | **2026** CSV+HTML | **2026** PDF+XLS+XLSX | **2025*** PDF | (no period) | **2023** PDF | ∅ | ∅ | **2026** PDF+XLS+XLSX |
 | Piedimulera | transparency root: HTTP 403 | | | | | | | | | | | |
+| Pieve Vergonte | – | – | ∅ | **2025*** ODT+PDF | **2026** CSV+HTML | ∅ | ∅ | ∅ | **2022** PDF | ∅ | ∅ | ≠ |
 | Premosello Chiovenda | – | – | **2023*** CSV | **2026*** PDF | ? | **2026** PDF | **2024*** PDF | (no period) | **2022** PDF | **current** PDF | ∅ | **2026** PDF |
 | Quarna Sopra | ? | ? | **2023*** CSV | **2026*** PDF | ∅ | ∅ | ∅ | ∅ | **2019** PDF | **current** PDF | ∅ | ≠ |
 | Quarna Sotto | ? | ? | **2023*** CSV | **2025*** PDF | ∅ | ∅ | ∅ | ∅ | **2023** PDF | **current** PDF | ∅ | ≠ |
@@ -1957,7 +1960,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Giba | ∅ | ∅ | **2026-Q1** XLS | **2025-Q3** PDF | **2026** | **2024** PDF | **2026-Q3** PDF | ∅ | **2027** P7M+PDF | **current** PDF | ∅ | **2026** DOCX+PDF+XLSX |
 | Santadi | **2026** | **2025** | **2025*** | **2025*** | (no period) | **2026** 2028 | **2026-Q1** | (no period) | **2025** PDF | **current** | **current** | **2025** |
 
-Found: **15340** of 19860 dataset searches.
+Found: **15356** of 19896 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -44539,6 +44542,52 @@ Platform `asmenet-av2` · [Amministrazione trasparente](http://trasparenzacamigl
 - **A10** Pianificazione e governo del territorio ([section](http://trasparenzacamigliano.asmenet.it/index.php?action=index&p=295))
   - current: PUC Piano urbanistico comunale https://www.comune.camigliano.ce.it/p-u-c-piano-urbanistico-comunale/ — 0 files
 
+### Grazzanise (061042)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7549&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7550))
+  - 2027: APPROVAZIONE DELLO SCHEMA DI BILANCIO DI PREVISIONE FINANZIARIO 2027-2029 (ART. 11 D.LGS. N. 118/2011) · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2027/2029 (ART. 170, COMMA 1, D.LGS. N. 267/2000). PRESENTAZIONE (PER COMUNI SUP. 5.000 ABITANTI). — 12 files (P7M, PDF, XLS)
+  - 2025: BILANCIO DI PREVISIONE 2025/2027 — 0 files
+  - 2024: APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2024-2026 (ART. 151, D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011) — 7 files (P7M, PDF)
+  - note: first page of 4 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7549&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7550))
+  - 2024: APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L’ESERCIZIO 2024 AI SENSI DELL’ART. 227, D.LGS. N. 267/2000. — 19 files (P7M, PDF, ZIP)
+  - note: first page of 4 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7561&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7562))
+  - 2024 (whole year): INDICATORE TEMPESTIVITÀ DEI PAGAMENTI 2024 — 1 files (PDF)
+  - 2023 (whole year): ATTESTAZIONE DEI TEMPI DI PAGAMENTO ANNO 2023 (ART. 41, COMMA 1, DEL D.L. N. 66/2014, CONVERTITO IN LEGGE N. 89/2014) — 5 files (PDF)
+  - 2021 (whole year): INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI ANNO 2021 — 1 files (XLS)
+  - without a period in the title: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI · INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI · INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI …
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7546&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7548))
+  - 2024: 1 publications (titles withheld: they name people)
+  - 2023: 5 publications (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7513&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7517))
+  - 2026: PIAO 2026_2028 — 2 files (P7M, PDF)
+  - 2025: PIAO 2025_2027 — 2 files (P7M, PDF)
+  - 2024: COSTO PERSONALE TEMPO INDETERMINATO ANNO 2024 · CONTO ANNUALE DEL PERSONALE ANNO 2024 · PIAO 2024_2026 — 7 files (PDF, P7M)
+  - without a period in the title: BANDO DI INTERPELLO “ELENCO IDONEI” PER ENTI SOTTOSCRITTORI ACCORDO AGGREGATO EX ART.3-BIS DL N.80/2021 COMUNE DI GRAZZANISE (CE) FUNZIONARIO TECNICO (AREA DEI FUNZIONARI E DELL’ELEVATA QUALIFICAZIONE) EX PROFILO DI ISTRUTTORE DIRETTIVO TECNICO CAT.D1 · TRASFORMAZIONE FULL-TIME (36 ORE SETTIMANALI) DEL RAPPORTO DI LAVORO DELL’ AGENTE DI POLIZIA: MARGIORE ITALIA, CATEG. C, POSIZIONE ECONOMICA C1, ASSUNTI CON CONTRATTO DI LAVORO A TEMPO INDETERMINATO, PART-TIME PER 18 ORE SETTIMANALI A FAR DATA DAL 01/01/2024; · MODIFICA DEL RAPPORTO DI LAVORO DEL DIPENDENTE SIG. MARTUCCI LUCA CAT. C – APPROVAZIONE SCHEMA DI CONTRATTO E ASSUNZIONE …
+- **A07** Tassi di assenza del personale ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7513&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7519))
+  - 2026 (whole year): TASSO ASSENZA/PRESENZA III° TRIMERSTRE 2026 · TASSO ASSENZA/PRESENZA II° TRIMERSTRE 2026 · TASSO ASSENZA/PRESENZA I° TRIMERSTRE 2026 — 3 files (PDF)
+  - 2025 (whole year): TASSO ASSENZA/PRESENZA II° SEMESTRE 2025 · TASSO ASSENZA/PRESENZA I° SEMESTRE 2025 — 2 files (PDF)
+  - 2024 (whole year): TASSO ASSENZA/PRESENZA II° SEMESTRE 2024 · TASSO ASSENZA/PRESENZA I° SEMESTRE 2024 — 2 files (PDF)
+  - without a period in the title: TASSI DI ASSENZA/PRESENZA DEL PERSONALE DIPENDENTE DAL 01/01/2021 AL 31/12/2021
+- **A08** Beni immobili e gestione del patrimonio ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7552&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7553))
+  - 2027: VERIFICA DELLA QUALITÀ E QUANTITÀ DI AREE E FABBRICATI DA DESTINARE ALLA RESIDENZA, ALLE ATTIVITÀ PRODUTTIVE E TERZIARIE DA POTER CEDERE IN PROPRIETÀ O IN DIRITTO DI SUPERFICIE, AI SENSI DELLE LEGGI N.167/62, N.865/71 E N.457/78 - PREVISIONE ANNO 2027 · ART. 58 DELLA LEGGE N. 133, VALORIZZAZIONE ED ALIENAZIONE DEI BENI PATRIMONIALI - DETERMINAZIONI PER L’ANNO 2027 — 8 files (P7M)
+  - without a period in the title: BENI CONFISCATI - COMUNE DI GRAZZANISE · BENI CONFISCATI - COMUNE DI GRAZZANISE
+- **A09** Opere pubbliche (programma triennale) ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7564&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7588))
+  - 2027: ADOZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2027/2029 E DELL’ELENCO ANNUALE DEI LAVORI PER L’ANNO 2027 E DEL PROGRAMMA TRIENNALE DI BENI E SERVIZI 2027/2029 (ART. 37, COMMI 1, 2, 3 DEL D.LGS. N. 36/2023 E S.M.I.). — 6 files (P7M, PDF)
+  - 2026: APPROVAZIONE VARIAZIONE AL PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2026/2028 APPROVATO CON DELIBERA DI CONSIGLIO COMUNALE N. 37 DEL 15/12/2025, MODIFICATO CON DELIBERA DI GIUNTA COMUNALE N. 103 DEL 23/09/2026, (ART. 37, COMMI 1, 2, 3 DEL D.LGS. N. 36/2023 E S.M.I.). — 4 files (P7M)
+  - without a period in the title: AVVISO PUBBLICO "LAVORI DI MESSA IN SICUREZZA DELLA RETE STRADALE PER RIDURRE FENOMENI DI INCIDENTALITÀ E DI POTENZIAMENTO DEI PUNTI DI ACCESSO ALLE RETI VIARIE PRINCIPALI". CUP C47H24000590006.
+- **A10** Pianificazione e governo del territorio ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7565))
+  - current: PIANO URBANISTICO COMUNALE · PIANO STRALCIO DIFESA ALLUVIONE DEL VOLTURNO · PIANO DI RECUPERO — 11 files (PDF)
+- **A11** Informazioni ambientali ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7566))
+  - current: RELAZIONE SULLO STATO DELL'AMBIENTE DEL MINISTERO DELL'AMBIENTE · MISURE A PROTEZIONE DELL'AMBIENTE E RELATIVE ANALISI DI IMPATTO · MISURE INCIDENTI SULL'AMBIENTE E RELATIVE ANALISI DI IMPATTO — 3 files (DOCX, PDF); files of 1 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7502&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7503))
+  - 2026: PIAO 2026_2028 — 2 files (P7M, PDF)
+  - 2025: PIAO 2025_2027 — 2 files (P7M, PDF)
+  - 2024: PIAO 2024_2026 — 3 files (PDF)
+
 ### San Cipriano D' Aversa (061074)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanciprianodaversa.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -55300,6 +55349,15 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://siderno.tr
   - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025/2027 – SEZIONE III “ORGANIZZAZIONE E CAPITALE UMANO” – SOTTOSEZIONE 3.3 “PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE” – ULTERIORE MODIFICA E INTEGRAZIONE. · PIANO INTEGRATO ATTIVITA' ED ORGANIZZAZIONE (PIAO) 2025/2027 - SEZIONE III "ORGANIZZAZIONE E CAPITALE UMANO" - SOTTOSEZIONE 3.3 "PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE" - MODIFICA ED INTEGRAZIONE. · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO)ART. 6, D.L. 80/2021 - 2025/2027 — 14 files (PDF, P7M)
   - 2024: PIANO INTEGRATO ATTIVITÀ ED ORGANIZZAZIONE (PIAO) 2024-2026 - APPROVAZIONE MODIFICA SEZIONE II: VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE – SOTTOSEZIONE 2.2 “PERFORMANCE” E SEZIONE III: ORGANIZZAZIONE E CAPITALE UMANO SOTTO-SEZIONE 3.3.2 “PROGRAMMAZIONE STRATEGICA DELLE RISORSE UMANE” E SOTTO-SEZIONE 3.3.4 “STRATEGIA DI COPERTURA DEL FABBISOGNO”, - APPROVATO CON DELIBERA G.C. N. 164 DEL 27.06.2024 — 3 files (PDF)
 
+### Stignano (080091)
+
+Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativa.aspx)
+
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110))
+  - 2025: QUADRO RIASSUNTIVO VERIFICA EQUILIBRI · Fascicolo documentale · RENDICONTO DI BILANCIO ANNO 2025 · DELIBERA DI C.C. N. 08 DEL 17/06/2026 · Fascicolo documentale · RENDICONTO DI BILANCIO ANNO 2025 — 3 files (?)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=107))
+  - 2025: 1 publications (titles withheld: they name people)
+
 ### Taurianova (080093)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://taurianova.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -63167,6 +63225,21 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.pallanzeno
   - 2025: Delibera_GC_n_20_del_25032025_009 · Piano integrato di attività e organizzazione 2025-2026-2027 · PALLANZENO PIAO 2025-2026-2027_004 · Piano integrato di attività e organizzazione 2025-2026-2027 · PALLANZENO PIAO 2025-2026-2027_003 · Piano integrato di attività e organizzazione 2025-2026-2027 — 4 files (PDF)
   - 2024: Delibera_GC_n_37_del_18092024_004 · Piano integrato di attivita' e organizzazione 2024 - 2025 - 2026 · PIAO 2024 - 2025 -2026_005 · Piano integrato di attivita' e organizzazione 2024 - 2025 - 2026 · Delibera_GC_n_37_del_18092024_003 · Piano integrato di attivita' e organizzazione 2024 - 2025 - 2026 — 4 files (PDF)
   - note: only the 12 most recent of 17 subsections read; only the 12 most recent of 22 subsections read
+
+### Pieve Vergonte (103054)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.pievevergonte.vb.it/Menu?IDVoceMenu=363265)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363379))
+  - 2025 (whole year): ITP 2025 · STOCK DEL DEBITO 2025 · ITP 2025 · INDICE TEMPESTIVITA' PAGAMENTI — 3 files (ODT, PDF)
+  - 2024 (whole year): ITP 2024 · INDICE TEMPESTIVITA' PAGAMENTI — 1 files (PDF)
+  - 2023 (whole year): ITP 2023 · INDICE TEMPESTIVITA' PAGAMENTI — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363370))
+  - 2026: 1 publications (titles withheld: they name people)
+  - 2025: 4 publications (titles withheld: they name people)
+  - formats: CSV, HTML
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363409))
+  - 2022: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2022/2024 DELL'AMMINISTRAZIONE COMUNE DI PIEVE VERGONTE — 1 files (PDF)
 
 ### Premosello Chiovenda (103057)
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T12:53:46+00:00",
+  "updated_at": "2026-12-21T14:31:54+00:00",
   "urls": {
     "http://roccagloriosa.openacta.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=564\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=676": {
       "url": "http://roccagloriosa.openacta.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=564\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=676",
@@ -11829,6 +11829,48 @@
       "bytes": 62079,
       "sha256": "4b9004b1378e4068142340532040b50073d76bb4b418838d42b67a6e098387d3",
       "last_changed_at": "2026-12-21T04:00:55+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11316880\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11316880\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "detected_format": "DOCX",
+      "bytes": 13679,
+      "sha256": "6b2aeb310c965d951a75dc8a7fe02ad355beb3a32b98c41502e0d41baf1327cc",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=2880025\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=2880025\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 4183937,
+      "sha256": "fd5b96a182e9fc029d28fd062adc05d85d7c640eb41577dd300857fbb88dd176",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9193019\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9193019\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 122098,
+      "sha256": "d00de5562439ee17d469f4f2d3dee0a93b17bc485cdc5590710035e16710353d",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -30819,6 +30861,35 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/getfile.aspx?ref=340": {
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/getfile.aspx?ref=340",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/unknown",
+      "detected_format": "PDF-IMAGE",
+      "bytes": 73805,
+      "sha256": "73f4c17f3c870ee8590ea546ec1296cb29dc857acbde25af570eb3ba120ce9fb",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=107": {
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=107",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "final_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?R=1\u0026CP=107",
+      "content_type": "text/html",
+      "detected_format": "HTML",
+      "bytes": 77882,
+      "sha256": "ec66513f45b9b7a3ba80e3f051d9ddc124d9c5676584c257f01b726d1c05a118",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://servizionline.hspromilaprod.hypersicapp.net/cmssuardi/portale/trasparenza/getfile.aspx?ref=11": {
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssuardi/portale/trasparenza/getfile.aspx?ref=11",
       "first_seen_at": "2026-12-20T09:00:27+00:00",
@@ -38311,13 +38382,13 @@
     "https://www.comune.brondello.cn.it/Menu?IDDettaglio=319236": {
       "url": "https://www.comune.brondello.cn.it/Menu?IDDettaglio=319236",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.brovellocarpugnino.vb.it/portals/1902/SiscomArchivio/8/PIAO%20DGC%2018-2024_004.PDF": {
@@ -38623,13 +38694,13 @@
     "https://www.comune.campigliacervo.bi.it/Menu?IDDettaglio=310634": {
       "url": "https://www.comune.campigliacervo.bi.it/Menu?IDDettaglio=310634",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.camporotondodifiastrone.mc.it/wp-content/blogs.dir/26/files/03_Conto_del_bilancio_spese_2024.pdf": {
@@ -39464,13 +39535,13 @@
     "https://www.comune.castellinaldo.cn.it/Menu?IDDettaglio=206049": {
       "url": "https://www.comune.castellinaldo.cn.it/Menu?IDDettaglio=206049",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.castellinaldo.cn.it/portals/1751/SiscomArchivio/8/Pagamenti2016-CastellinaldodAlba.CSV": {
@@ -44242,13 +44313,13 @@
     "https://www.comune.padernofranciacorta.bs.it/Menu?IDDettaglio=334666": {
       "url": "https://www.comune.padernofranciacorta.bs.it/Menu?IDDettaglio=334666",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.padernofranciacorta.bs.it/portals/2270/SiscomArchivio/8/2025_2_report_assenteismo.pdf": {
@@ -44510,13 +44581,13 @@
     "https://www.comune.pezzana.vc.it/Menu?IDDettaglio=269412": {
       "url": "https://www.comune.pezzana.vc.it/Menu?IDDettaglio=269412",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.pezzana.vc.it/portals/2082/SiscomArchivio/8/Pagamenti2017-ComunediPezzana.CSV": {

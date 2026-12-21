@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T12:53:46+00:00",
+  "updated_at": "2026-12-21T14:31:54+00:00",
   "urls": {
     "http://roccagloriosa.openacta.it/index.php?action=index\u0026p=296\u0026event=vediallegato\u0026id=911\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=633": {
       "url": "http://roccagloriosa.openacta.it/index.php?action=index\u0026p=296\u0026event=vediallegato\u0026id=911\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=633",
@@ -11944,6 +11944,20 @@
       "bytes": 32768,
       "sha256": "f6bffc3aa6907d84c6f46d62047ac1c4307b727f51cd0d60e6ac052aa2379dfe",
       "last_changed_at": "2026-12-21T04:00:55+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11326487\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11326487\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 3405,
+      "sha256": "d040919ea2e354986770e2aff8f13902fe99847c06bf657d5802a2dbbb7727a4",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -44021,13 +44035,13 @@
     "https://www.comune.sanpaolosolbrito.at.it/Menu?IDDettaglio=244870": {
       "url": "https://www.comune.sanpaolosolbrito.at.it/Menu?IDDettaglio=244870",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.sanpaolosolbrito.at.it/portals/1786/SiscomArchivio/8/AllegatoalDUPSANPAOLOPianoRazionalizzazione.pdf": {
@@ -45197,13 +45211,13 @@
     "https://www.comune.trebisacce.cs.it/Menu?IDDettaglio=287284": {
       "url": "https://www.comune.trebisacce.cs.it/Menu?IDDettaglio=287284",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.trebisacce.cs.it/portals/2156/SiscomArchivio/8/QUALITAARIA.pdf": {

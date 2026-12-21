@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T12:53:46+00:00",
+  "updated_at": "2026-12-21T14:31:54+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=372\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=372\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
@@ -9034,13 +9034,13 @@
     "https://comune.mottafollone.cs.it/Menu?IDDettaglio=286986": {
       "url": "https://comune.mottafollone.cs.it/Menu?IDDettaglio=286986",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://comune.mottafollone.cs.it/portals/2157/SiscomArchivio/8/DELIBERACONSIGLIODUP2024-2026.pdf": {
@@ -36340,13 +36340,13 @@
     "https://www.comune.assolo.or.it/Menu?IDDettaglio=219703": {
       "url": "https://www.comune.assolo.or.it/Menu?IDDettaglio=219703",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.assolo.or.it/portals/1823/SiscomArchivio/8/31%20Struttura_Organizzativa_PIAO_2025_sotto_50_DEF.pdf": {
@@ -37006,13 +37006,13 @@
     "https://www.comune.borgosesia.vc.it/Menu?IDDettaglio=285238": {
       "url": "https://www.comune.borgosesia.vc.it/Menu?IDDettaglio=285238",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.borgosesia.vc.it/portals/2164/SiscomArchivio/8/FS002104300212026001_Triennale%20Acquisti%20beni%20e%20servizi.pdf": {
@@ -43203,13 +43203,13 @@
     "https://www.comune.pertengo.vc.it/Menu?IDDettaglio=360821": {
       "url": "https://www.comune.pertengo.vc.it/Menu?IDDettaglio=360821",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.pertengo.vc.it/portals/2316/SiscomArchivio/8/BilanciodiPrevisione2010.pdf": {
@@ -43483,6 +43483,22 @@
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/doc1.odt": {
+      "url": "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/doc1.odt",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/vnd.oasis.opendocument.text",
+      "detected_format": "ODT",
+      "bytes": 41068,
+      "e_tag": "\u002248716ed31e7bdd1:0\u0022",
+      "last_modified": "2026-11-23T07:47:01+00:00",
+      "sha256": "70cf74beaedf99e2ea3a80018eeae4a377d7841c7e2cd41abdd8a38733007aa0",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
     },
     "https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/2022.pdf": {
       "url": "https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/2022.pdf",
@@ -44901,13 +44917,13 @@
     "https://www.comune.roletto.to.it/Menu?IDDettaglio=261357": {
       "url": "https://www.comune.roletto.to.it/Menu?IDDettaglio=261357",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.roletto.to.it/portals/2037/SiscomArchivio/8/Roletto_PIAO2023-2025_002.pdf": {
@@ -46089,13 +46105,13 @@
     "https://www.comune.serravallesesia.vc.it/Menu?IDDettaglio=96022": {
       "url": "https://www.comune.serravallesesia.vc.it/Menu?IDDettaglio=96022",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.serravallesesia.vc.it/portals/1239/SiscomArchivio/8/BILANCIO2012.zip": {
@@ -46495,13 +46511,13 @@
     "https://www.comune.tagliolomonferrato.al.it/Menu?IDDettaglio=230090": {
       "url": "https://www.comune.tagliolomonferrato.al.it/Menu?IDDettaglio=230090",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.tagliolomonferrato.al.it/portals/1883/SiscomArchivio/8/BILANCIO2023_2025.zip": {
@@ -47711,13 +47727,13 @@
     "https://www.comune.villardora.to.it/Menu?IDDettaglio=237822": {
       "url": "https://www.comune.villardora.to.it/Menu?IDDettaglio=237822",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.villardora.to.it/portals/1924/SiscomArchivio/8/CC-2026-00010.PDF.P7M": {

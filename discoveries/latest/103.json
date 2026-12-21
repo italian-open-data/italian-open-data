@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-21T14:27:26+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -13191,6 +13191,272 @@
       "failures": 2,
       "reader_version": 1,
       "datasets": []
+    },
+    {
+      "istat_code": "103054",
+      "name": "Pieve Vergonte",
+      "platform": "siscom",
+      "transparency_url": "https://www.comune.pievevergonte.vb.it/Menu?IDVoceMenu=363265",
+      "discovered_at": "2026-12-21T14:27:36+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 3,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363400"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363379"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 2025",
+                  "published_on": "2026-05-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/doc1.odt",
+                      "name": "ITP 2025",
+                      "format": "ODT"
+                    }
+                  ]
+                },
+                {
+                  "title": "STOCK DEL DEBITO 2025",
+                  "published_on": "2026-05-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/doc4.odt",
+                      "name": "STOCK DEL DEBITO 2025",
+                      "format": "ODT"
+                    }
+                  ]
+                },
+                {
+                  "title": "ITP 2025 \u00B7 INDICE TEMPESTIVITA\u0027 PAGAMENTI",
+                  "published_on": "2026-01-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/ITP2025_001.pdf",
+                      "name": "ITP 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 2024 \u00B7 INDICE TEMPESTIVITA\u0027 PAGAMENTI",
+                  "published_on": "2026-01-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/ITP2024_003.pdf",
+                      "name": "ITP 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 2023 \u00B7 INDICE TEMPESTIVITA\u0027 PAGAMENTI",
+                  "published_on": "2026-01-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/ITP2023_001.pdf",
+                      "name": "ITP 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363370"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363347"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363341"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363373"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363409"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2022/2024 DELL\u0027AMMINISTRAZIONE COMUNE DI PIEVE VERGONTE",
+                  "published_on": "2022-03-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/Programmatriennalelavoripubblici2022-2024.pdf",
+                      "name": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2022/2024 DELL\u0027AMMINISTRAZIONE COMUNE DI PIEVE VERGONTE",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363300"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363301"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363327",
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363382",
+            "https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363351"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "103057",

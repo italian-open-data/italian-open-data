@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T12:53:46+00:00",
+  "updated_at": "2026-12-21T14:31:54+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=314\u0026event=vediallegato\u0026id=349\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=590": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=314\u0026event=vediallegato\u0026id=349\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=590",
@@ -11895,6 +11895,48 @@
       "bytes": 168970,
       "sha256": "f7327ff26859cd58a9fa31ddd80385dffeb589bb91a3cd1f4c2c76adb5077b78",
       "last_changed_at": "2026-12-21T04:00:55+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11326489\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11326489\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 3130,
+      "sha256": "f1b8df93e88a8b302510d5fbd07f7f1b3d95d72f497f0d1449c918adc83ea421",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8284899\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8284899\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 256376,
+      "sha256": "714f6242548f31eb17467605145757119f60f889e7c80d3969359e824beadfcb",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8900963\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8900963\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 617322,
+      "sha256": "082d5cebebf415c031e1606b8715ea3d9bad5437d641d7fe638df5bda1a6a87f",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -42526,13 +42568,13 @@
     "https://www.comune.ortasangiulio.no.it/Menu?IDDettaglio=273062": {
       "url": "https://www.comune.ortasangiulio.no.it/Menu?IDDettaglio=273062",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.ortasangiulio.no.it/portals/2101/SiscomArchivio/8/BilanciodiPrevisioneesercizio2021-2023.pdf": {
@@ -43062,6 +43104,22 @@
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/ITP2024_003.pdf": {
+      "url": "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/ITP2024_003.pdf",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-IMAGE",
+      "bytes": 5760,
+      "e_tag": "\u00229257e3cf1e7bdd1:0\u0022",
+      "last_modified": "2026-11-23T07:46:55+00:00",
+      "sha256": "ca5cd98c7a7f9e2aab5918d286b4d0cc48b413079bf0dfe08913245e84ef90d8",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
     },
     "https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/contoannualePigna21.pdf": {
       "url": "https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/contoannualePigna21.pdf",
@@ -44070,13 +44128,13 @@
     "https://www.comune.roasio.vc.it/Menu?IDDettaglio=240982": {
       "url": "https://www.comune.roasio.vc.it/Menu?IDDettaglio=240982",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.roasio.vc.it/portals/1950/SiscomArchivio/8/Pagamenti%20al%20III%20Trimestre%202026_art.4-bis-20210101-20260930.xlsx": {
@@ -44092,13 +44150,13 @@
     "https://www.comune.roatto.at.it/Menu?IDDettaglio=244723": {
       "url": "https://www.comune.roatto.at.it/Menu?IDDettaglio=244723",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.roatto.at.it/portals/1839/SiscomArchivio/8/NUOVESCHEDEPIANOTRIENNALEROATTO2019-2021.pdf": {
@@ -45469,13 +45527,13 @@
     "https://www.comune.serralungadalba.cn.it/Menu?IDDettaglio=304051": {
       "url": "https://www.comune.serralungadalba.cn.it/Menu?IDDettaglio=304051",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.serralungadalba.cn.it/portals/2206/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Serralunga%20dAlba-dal%201.7.2026%20al%2030.09.2026.CSV": {

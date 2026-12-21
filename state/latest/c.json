@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T12:53:46+00:00",
+  "updated_at": "2026-12-21T14:31:54+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=345\u0026event=vediallegato\u0026id=338\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=629": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=345\u0026event=vediallegato\u0026id=338\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=629",
@@ -2764,13 +2764,13 @@
     "https://amministrazionetrasparente.comune.pecetto.to.it/Menu?IDDettaglio=320826": {
       "url": "https://amministrazionetrasparente.comune.pecetto.to.it/Menu?IDDettaglio=320826",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://amministrazionetrasparente.comune.pecetto.to.it/portals/20015/SiscomArchivio/8/PianoIntegraoattiviteorganizzazione2024-2026_002.pdf": {
@@ -12377,6 +12377,20 @@
       "bytes": 90574,
       "sha256": "14068e7bc8cab9eba945fdf441bec1928fd440d514339a9907fbcd7387f33199",
       "last_changed_at": "2026-12-20T04:48:53+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8285409\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8285409\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 1289278,
+      "sha256": "3c2c4d99b481861935653a74af0839151ece2d8e55d74e635508dee8e50e7ca1",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -30399,6 +30413,20 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/getfile.aspx?ref=342": {
+      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/getfile.aspx?ref=342",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/unknown",
+      "detected_format": "PDF-TEXT",
+      "bytes": 796198,
+      "sha256": "ffff1285082660d9a6c56e28ed8cddf4be3fe0aa2ce7de71aa10472d9ed07baa",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://servizionline.hspromilaprod.hypersicapp.net/cmstavenna/portale/trasparenza/getfile.aspx?ref=1967": {
       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstavenna/portale/trasparenza/getfile.aspx?ref=1967",
       "first_seen_at": "2026-12-18T10:56:40+00:00",
@@ -36848,13 +36876,13 @@
     "https://www.comune.bastiamondovi.cn.it/Menu?IDDettaglio=257033": {
       "url": "https://www.comune.bastiamondovi.cn.it/Menu?IDDettaglio=257033",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.bastiamondovi.cn.it/portals/2021/SiscomArchivio/8/PIAO2024-2026PERAMMINISTRAZIONETRASPARENTE_002.pdf": {
@@ -37540,13 +37568,13 @@
     "https://www.comune.buscate.mi.it/Menu?IDDettaglio=269283": {
       "url": "https://www.comune.buscate.mi.it/Menu?IDDettaglio=269283",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/indicatoretempestivitpagamenti2020.pdf": {
@@ -37853,13 +37881,13 @@
     "https://www.comune.cantarana.at.it/Menu?IDDettaglio=242337": {
       "url": "https://www.comune.cantarana.at.it/Menu?IDDettaglio=242337",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.caprauna.cn.it/portals/2191/SiscomArchivio/8/CC-2022-00025-A1.pdf": {
@@ -39178,13 +39206,13 @@
     "https://www.comune.coggiola.bi.it/Menu?IDDettaglio=207441": {
       "url": "https://www.comune.coggiola.bi.it/Menu?IDDettaglio=207441",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.coggiola.bi.it/portals/1759/SiscomArchivio/8/PIAO%202026_2028_001.zip": {
@@ -44428,13 +44456,13 @@
     "https://www.comune.rivalba.to.it/Menu?IDDettaglio=214745": {
       "url": "https://www.comune.rivalba.to.it/Menu?IDDettaglio=214745",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.rivalba.to.it/portals/1790/SiscomArchivio/8/ALL%20PIAO%202025.pdf": {
@@ -45649,14 +45677,14 @@
     "https://www.comune.santambrogioditorino.to.it/Menu.aspx?IDDettaglio=151072": {
       "url": "https://www.comune.santambrogioditorino.to.it/Menu.aspx?IDDettaglio=151072",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "final_url": "https://www.comune.santambrogioditorino.to.it/Menu?IDDettaglio=151072",
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.santambrogioditorino.to.it/portals/1499/SiscomArchivio/8/Elenco_Mappali_Beni21-09-2026_175029_21092026170929.xlsx": {
@@ -46367,13 +46395,13 @@
     "https://www.comune.ternengo.bi.it/Menu?IDDettaglio=333470": {
       "url": "https://www.comune.ternengo.bi.it/Menu?IDDettaglio=333470",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.ternengo.bi.it/portals/2267/SiscomArchivio/8/INFORMAZIONIAMBIENTALITernengo.pdf": {

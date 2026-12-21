@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T13:50:13+00:00",
+  "updated_at": "2026-12-21T14:31:54+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=367\u0026event=vediallegato\u0026id=98\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=696": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=367\u0026event=vediallegato\u0026id=98\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=696",
@@ -12218,6 +12218,20 @@
       "bytes": 40423,
       "sha256": "55bbe8c5612bce4493271fe407a9f58ccb5744d2019733a70d15e112a739747f",
       "last_changed_at": "2026-12-21T04:00:55+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11590542\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11590542\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 105778,
+      "sha256": "802df11741d316c6f0f6b36d97a4fd1c8396f21d26a0855fe8d126a1f85358c0",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -35731,13 +35745,13 @@
     "https://www.comune.arborio.vc.it/Menu?IDDettaglio=248898": {
       "url": "https://www.comune.arborio.vc.it/Menu?IDDettaglio=248898",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.arborio.vc.it/portals/1983/SiscomArchivio/8/PIAO%20ARBORIO%20DEFINITIVO%20%202025-2027_001.pdf": {
@@ -38838,13 +38852,13 @@
     "https://www.comune.costanzana.vc.it/Menu?IDDettaglio=269893": {
       "url": "https://www.comune.costanzana.vc.it/Menu?IDDettaglio=269893",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.costanzana.vc.it/portals/2084/SiscomArchivio/8/Presenze_Assenze%20-%203%20trimestre%202026.pdf": {
@@ -40300,13 +40314,13 @@
     "https://www.comune.macra.cn.it/Menu?IDDettaglio=256912": {
       "url": "https://www.comune.macra.cn.it/Menu?IDDettaglio=256912",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.macra.cn.it/portals/2020/SiscomArchivio/8/Parere%20del%20revisore_001.pdf": {
@@ -42128,13 +42142,13 @@
     "https://www.comune.omegna.vb.it/Menu?IDDettaglio=327534": {
       "url": "https://www.comune.omegna.vb.it/Menu?IDDettaglio=327534",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.omegna.vb.it/portals/2253/SiscomArchivio/8/.Tempestivita3trimestre2026.p7m": {
@@ -44442,13 +44456,13 @@
     "https://www.comune.salasco.vc.it/Menu?IDDettaglio=236272": {
       "url": "https://www.comune.salasco.vc.it/Menu?IDDettaglio=236272",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.salasco.vc.it/portals/1922/SiscomArchivio/8/Piano%20del%20Colore.pdf": {
@@ -44474,13 +44488,13 @@
     "https://www.comune.saledellelanghe.cn.it/Menu?IDDettaglio=312975": {
       "url": "https://www.comune.saledellelanghe.cn.it/Menu?IDDettaglio=312975",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.saledellelanghe.cn.it/portals/2229/SiscomArchivio/8/AllegatoGC_9-2024_approvazionePIAO2024-2026_SaleLanghe.pdf": {

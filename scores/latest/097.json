@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T13:50:01+00:00",
+  "generated_at": "2026-12-21T14:31:43+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T13:50:13+00:00",
+  "links_checked_at": "2026-12-21T14:31:54+00:00",
   "municipalities": [
     {
       "istat_code": "097001",
@@ -25924,7 +25924,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T07:54:49+00:00"
+        "surveyed_at": "2026-12-21T14:19:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34030,7 +34030,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T07:55:10+00:00"
+        "surveyed_at": "2026-12-21T14:19:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -40137,8 +40137,8 @@
       "access": {
         "scope": "website",
         "reason": "unreachable",
-        "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T07:55:31+00:00"
+        "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+        "surveyed_at": "2026-12-21T14:19:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,

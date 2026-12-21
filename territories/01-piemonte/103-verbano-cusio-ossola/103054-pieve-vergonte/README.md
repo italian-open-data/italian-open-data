@@ -6,9 +6,9 @@ ISTAT 103054 · Province of Verbano-Cusio-Ossola · Piemonte · small municipali
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 70 % | 0 / 0 |
+| 10 | 22.2 % | 30 % | 6 / 7 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 13:50 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,95 +16,75 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 13:50 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
 **A03 · Payments data** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Publish "Payments data" as CSV.
 
 **A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
-**A09 · Public works programme** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B01 · Urban public transport timetables and stops** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B03 · Waste collection calendar and zones** — score 0, high priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**A04 · Payment timeliness indicator** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A09 · Public works programme** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A06 · Staff headcount and cost** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Publish "Staff headcount and cost" as CSV.
 
 **A08 · Real estate and asset management** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Publish "Real estate and asset management" as CSV or GEOJSON.
 
 **A10 · Town planning** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Publish "Town planning" as SHP or GEOJSON.
 
 **A11 · Environmental information** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Publish "Environmental information" as CSV.
 
-**B02 · Urban public transport real-time positions** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B04 · Municipal facilities (offices, sports facilities, libraries)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B05 · Parking, limited traffic zones and disabled parking spaces** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B06 · Public defibrillators (AED)** — score 0, medium priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+**A04 · Payment timeliness indicator** — score 40, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A07 · Staff absence rates** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+- Publish "Staff absence rates" as CSV.
 
-**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
 
-**B07 · Events and culture** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+## Links that do not work
 
-**B08 · Public Wi-Fi hotspots** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
-
-**B09 · Markets and fairs** — score 0, low priority
-- Make the site reachable by automated clients: the server refuses or drops their connections.
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A05 | <https://www.comune.pievevergonte.vb.it/Menu?IDDettaglio=363370> | broken_link | 2026-12-21 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | unreadable | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | unreadable | – | 2026-Q3 | – | – | 0 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | unreadable | – | 2025 | – | – | 0 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | unreadable | – | 2026 | – | – | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | unreadable | – | – | – | – | 0 |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | unreadable | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | unreadable | – | 2026 | – | – | 0 |
-| B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | unreadable | – | – | – | – | 0 |
-| B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | unreadable | – | – | – | – | 0 |
-| B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | unreadable | – | 2026 | – | – | 0 |
-| B04 | [Municipal facilities (offices, sports facilities, libraries)](datasets/B04-municipal-facilities-offices-sports-faci.yaml) | unreadable | – | – | – | – | 0 |
-| B05 | [Parking, limited traffic zones and disabled parking spaces](datasets/B05-parking-limited-traffic-zones-and-disabl.yaml) | unreadable | – | – | – | – | 0 |
-| B06 | [Public defibrillators (AED)](datasets/B06-public-defibrillators-aed.yaml) | unreadable | – | – | – | – | 0 |
-| B07 | [Events and culture](datasets/B07-events-and-culture.yaml) | unreadable | – | – | – | – | 0 |
-| B08 | [Public Wi-Fi hotspots](datasets/B08-public-wi-fi-hotspots.yaml) | unreadable | – | – | – | – | 0 |
-| B09 | [Markets and fairs](datasets/B09-markets-and-fairs.yaml) | unreadable | – | – | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2025-Q4 | 2026-Q3 | ODT | 5 / 5 | 40 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | missing | – | 2025 | – | – | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2022 | 2026 | PDF-TEXT | 1 / 1 | 40 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
+| B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
+| B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
+| B04 | [Municipal facilities (offices, sports facilities, libraries)](datasets/B04-municipal-facilities-offices-sports-faci.yaml) | to verify | – | – | – | – | – |
+| B05 | [Parking, limited traffic zones and disabled parking spaces](datasets/B05-parking-limited-traffic-zones-and-disabl.yaml) | to verify | – | – | – | – | – |
+| B06 | [Public defibrillators (AED)](datasets/B06-public-defibrillators-aed.yaml) | to verify | – | – | – | – | – |
+| B07 | [Events and culture](datasets/B07-events-and-culture.yaml) | to verify | – | – | – | – | – |
+| B08 | [Public Wi-Fi hotspots](datasets/B08-public-wi-fi-hotspots.yaml) | to verify | – | – | – | – | – |
+| B09 | [Markets and fairs](datasets/B09-markets-and-fairs.yaml) | to verify | – | – | – | – | – |
 | C01 | [Resident population](datasets/C01-resident-population.yaml) | to verify | – | 2025 | – | – | – |
 | C02 | [Harmonised budgets](datasets/C02-harmonised-budgets.yaml) | to verify | – | 2025 | – | – | – |
 | C03 | [Receipts and payments (SIOPE)](datasets/C03-receipts-and-payments-siope.yaml) | to verify | – | 2026-09 | – | – | – |
@@ -117,5 +97,5 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 13:50 UTC �
 
 ## Not researched yet
 
-9 datasets still have to be researched: C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+21 datasets still have to be researched: A01, A02, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

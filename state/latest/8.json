@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T12:53:46+00:00",
+  "updated_at": "2026-12-21T14:31:54+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=296\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=619": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=296\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=619",
@@ -12661,6 +12661,20 @@
       "bytes": 113532,
       "sha256": "0f9c2d464a9ebd37f89c749b80739110fb06169d0d138a011990f62237ec8bfc",
       "last_changed_at": "2026-12-21T04:00:55+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7546\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7548": {
+      "url": "https://grazzanise.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=7546\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=7548",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "text/html",
+      "detected_format": "HTML",
+      "bytes": 223873,
+      "sha256": "23026680ff143c7308ce78ceabf41b0004b0464d28d31082daba2c411a0832f2",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -37647,13 +37661,13 @@
     "https://www.comune.buronzo.vc.it/Menu?IDDettaglio=257821": {
       "url": "https://www.comune.buronzo.vc.it/Menu?IDDettaglio=257821",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/PIAO%202025_2027.pdf": {
@@ -39159,13 +39173,13 @@
     "https://www.comune.cipressa.im.it/Menu?IDDettaglio=274671": {
       "url": "https://www.comune.cipressa.im.it/Menu?IDDettaglio=274671",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.cipressa.im.it/portals/2126/SiscomArchivio/8/2022-000445-3PEF2022-2025.PDF": {
@@ -43684,6 +43698,22 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/Programmatriennalelavoripubblici2022-2024.pdf": {
+      "url": "https://www.comune.pievevergonte.vb.it/portals/2324/SiscomArchivio/8/Programmatriennalelavoripubblici2022-2024.pdf",
+      "first_seen_at": "2026-12-21T14:31:54+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 36624,
+      "e_tag": "\u00227a8a84cc1e7bdd1:0\u0022",
+      "last_modified": "2026-11-23T07:46:50+00:00",
+      "sha256": "f41c40674319cd20c98a659f34d9e1a83b9a82b710b123e5a7fa0e443ba75004",
+      "last_changed_at": "2026-12-21T14:31:54+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/EQUILIBRIPERLESERCIZIO2022-24.pdf": {
       "url": "https://www.comune.pigna.im.it/portals/2207/SiscomArchivio/8/EQUILIBRIPERLESERCIZIO2022-24.pdf",
       "first_seen_at": "2026-12-20T01:14:09+00:00",
@@ -45596,13 +45626,13 @@
     "https://www.comune.sanpietrovallemina.to.it/Menu?IDDettaglio=248160": {
       "url": "https://www.comune.sanpietrovallemina.to.it/Menu?IDDettaglio=248160",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.sanpietrovallemina.to.it/portals/1976/SiscomArchivio/8/2023-0006545-A02.PDF": {
@@ -47190,13 +47220,13 @@
     "https://www.comune.valganna.va.it/Menu?IDDettaglio=316958": {
       "url": "https://www.comune.valganna.va.it/Menu?IDDettaglio=316958",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.valganna.va.it/portals/2241/SiscomArchivio/8/GC-2020-00071.pdf": {
@@ -47986,13 +48016,13 @@
     "https://www.comune.viu.to.it/Menu?IDDettaglio=212351": {
       "url": "https://www.comune.viu.to.it/Menu?IDDettaglio=212351",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.viu.to.it/portals/1775/SiscomArchivio/8/dups%202025-2027.pdf": {
@@ -48536,13 +48566,13 @@
     "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=236057\u0026Portale=10226": {
       "url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=236057\u0026Portale=10226",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T12:53:46+00:00",
+      "last_checked_at": "2026-12-21T14:31:54+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=45638\u0026Portale=10079": {

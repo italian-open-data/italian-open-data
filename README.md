@@ -27,11 +27,11 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **7893** |
-| Datasets researched | **75416** of 236790 (31.8 %) |
-| Published · Missing · Not applicable · Closed to robots | 14343 · 2987 · 2 · 58084 |
-| Links checked | 60324, working **68.2 %** |
+| Datasets researched | **75166** of 236790 (31.7 %) |
+| Published · Missing · Not applicable · Closed to robots | 14359 · 3003 · 2 · 57802 |
+| Links checked | 60382, working **68.3 %** |
 | Machine-readable files | **1.9 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **3263** of 7893: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Closed to robots | **3253** of 7893: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
 | Municipality | Publication index | Coverage index | Census |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ and file fingerprints.
 | Acquafondata 🔒 | 0 | 0 | 40 % |
 | Acquaformosa | 0 | 0 | 40 % |
 | Acquafredda | – | – | 0 % |
-| Acqualagna 🔒 | 0 | 0 | 70 % |
+| Acqualagna 🔒 | 0 | 0 | 40 % |
 | Acquanegra Cremonese | 46.7 | 75 | 26.7 % |
 | Acquanegra sul Chiese | – | – | 0 % |
 | Acquapendente | 66.7 | 100 | 40 % |
@@ -303,7 +303,7 @@ and file fingerprints.
 | Anzola D'Ossola | – | – | 0 % |
 | Anzola dell'Emilia | – | – | 0 % |
 | Aosta 🔒 | 0 | 0 | 40 % |
-| Apecchio 🔒 | 0 | 0 | 70 % |
+| Apecchio 🔒 | 0 | 0 | 40 % |
 | Apice 🔒 | 0 | 0 | 70 % |
 | Apiro | – | – | 0 % |
 | Apollosa 🔒 | 0 | 0 | 40 % |
@@ -647,7 +647,7 @@ and file fingerprints.
 | Bellusco | 57.6 | 83.3 | 40 % |
 | Belmonte Calabro 🔒 | 0 | 0 | 70 % |
 | Belmonte Castello 🔒 | 0 | 0 | 70 % |
-| Belmonte Mezzagno 🔒 | 0 | 0 | 40 % |
+| Belmonte Mezzagno 🔒 | 0 | 0 | 70 % |
 | Belmonte Piceno 🔒 | 0 | 0 | 70 % |
 | Belmonte del Sannio 🔒 | 0 | 0 | 70 % |
 | Belmonte in Sabina 🔒 | 0 | 0 | 70 % |
@@ -1066,7 +1066,7 @@ and file fingerprints.
 | Caerano di San Marco 🔒 | 0 | 0 | 40 % |
 | Cafasse | – | – | 0 % |
 | Caggiano | – | – | 0 % |
-| Cagli 🔒 | 0 | 0 | 70 % |
+| Cagli 🔒 | 0 | 0 | 40 % |
 | Cagliari | – | – | 0 % |
 | Caglio | – | – | 0 % |
 | Cagnano Amiterno 🔒 | 0 | 0 | 40 % |
@@ -1285,7 +1285,7 @@ and file fingerprints.
 | Cantarana | 0 | 0 | 33.3 % |
 | Cantello | – | – | 0 % |
 | Canterano 🔒 | 0 | 0 | 70 % |
-| Cantiano 🔒 | 0 | 0 | 70 % |
+| Cantiano 🔒 | 0 | 0 | 40 % |
 | Cantoira | – | – | 0 % |
 | Cantu' 🔒 | 0 | 0 | 70 % |
 | Canzano | – | – | 0 % |
@@ -2222,7 +2222,7 @@ and file fingerprints.
 | Colle Sannita | – | – | 0 % |
 | Colle Santa Lucia | – | – | 0 % |
 | Colle Umberto 🔒 | 0 | 0 | 70 % |
-| Colle d'Anchise 🔒 | 0 | 0 | 70 % |
+| Colle d'Anchise | – | – | 0 % |
 | Colle di Tora | 56.3 | 80 | 33.3 % |
 | Colle di Val d'Elsa | – | – | 0 % |
 | Collebeato | – | – | 0 % |
@@ -2931,7 +2931,7 @@ and file fingerprints.
 | Frisanco 🔒 | 0 | 0 | 70 % |
 | Front Canavese | – | – | 0 % |
 | Frontino 🔒 | 0 | 0 | 40 % |
-| Frontone 🔒 | 0 | 0 | 70 % |
+| Frontone 🔒 | 0 | 0 | 40 % |
 | Frosinone 🔒 | 0 | 0 | 40 % |
 | Frosolone 🔒 | 0 | 0 | 40 % |
 | Frossasco | – | – | 0 % |
@@ -3209,7 +3209,7 @@ and file fingerprints.
 | Gravere | – | – | 0 % |
 | Gravina In Puglia | 68.4 | 100 | 33.3 % |
 | Gravina di Catania | – | – | 0 % |
-| Grazzanise 🔒 | 0 | 0 | 70 % |
+| Grazzanise | 51.9 | 91.7 | 40 % |
 | Grazzano Badoglio | 8 | 8.3 | 40 % |
 | Greccio 🔒 | 0 | 0 | 40 % |
 | Greci | – | – | 0 % |
@@ -3401,7 +3401,7 @@ and file fingerprints.
 | Lacedonia 🔒 | 0 | 0 | 70 % |
 | Laces | – | – | 0 % |
 | Laconi | 4.4 | 8.3 | 40 % |
-| Ladispoli 🔒 | 0 | 0 | 70 % |
+| Ladispoli | – | – | 0 % |
 | Laerru 🔒 | 0 | 0 | 40 % |
 | Laganadi 🔒 | 0 | 0 | 70 % |
 | Laghi 🔒 | 0 | 0 | 70 % |
@@ -3517,7 +3517,7 @@ and file fingerprints.
 | Lesina 🔒 | 0 | 0 | 40 % |
 | Lesmo 🔒 | 0 | 0 | 70 % |
 | Lessolo | – | – | 0 % |
-| Lessona 🔒 | 0 | 0 | 70 % |
+| Lessona | – | – | 0 % |
 | Lestizza 🔒 | 0 | 0 | 70 % |
 | Letino 🔒 | 0 | 0 | 70 % |
 | Letojanni | – | – | 0 % |
@@ -3752,7 +3752,7 @@ and file fingerprints.
 | Malnate | – | – | 0 % |
 | Malo | – | – | 0 % |
 | Malonno | – | – | 0 % |
-| Maltignano 🔒 | 0 | 0 | 70 % |
+| Maltignano 🔒 | 0 | 0 | 40 % |
 | Malvagna | 30.6 | 72.7 | 36.7 % |
 | Malvicino | 5.2 | 9.1 | 36.7 % |
 | Malvito | 42.6 | 66.7 | 40 % |
@@ -4288,7 +4288,7 @@ and file fingerprints.
 | Montegiordano | – | – | 0 % |
 | Montegiorgio | – | – | 0 % |
 | Montegranaro | – | – | 0 % |
-| Montegridolfo 🔒 | 0 | 0 | 70 % |
+| Montegridolfo 🔒 | 0 | 0 | 40 % |
 | Montegrino Valtravaglia | – | – | 0 % |
 | Montegrosso Pian Latte 🔒 | 0 | 0 | 40 % |
 | Montegrosso d'Asti | 0 | 0 | 26.7 % |
@@ -4400,7 +4400,7 @@ and file fingerprints.
 | Montorio Romano 🔒 | 0 | 0 | 70 % |
 | Montoro | – | – | 0 % |
 | Montorso Vicentino 🔒 | 0 | 0 | 70 % |
-| Montottone 🔒 | 0 | 0 | 70 % |
+| Montottone | – | – | 0 % |
 | Montresta 🔒 | 0 | 0 | 40 % |
 | Montu' Beccaria 🔒 | 0 | 0 | 70 % |
 | Monvalle 🔒 | 0 | 0 | 70 % |
@@ -4443,7 +4443,7 @@ and file fingerprints.
 | Morra De Sanctis | – | – | 0 % |
 | Morro D'Alba | 56.5 | 83.3 | 40 % |
 | Morro D'Oro 🔒 | 0 | 0 | 40 % |
-| Morrone del Sannio 🔒 | 0 | 0 | 70 % |
+| Morrone del Sannio 🔒 | 0 | 0 | 40 % |
 | Morrovalle | 9.4 | 10 | 33.3 % |
 | Morsano al Tagliamento 🔒 | 0 | 0 | 70 % |
 | Morsasco | 0 | 0 | 36.7 % |
@@ -4491,7 +4491,7 @@ and file fingerprints.
 | Murisengo | 8.3 | 9.1 | 36.7 % |
 | Murlo 🔒 | 0 | 0 | 40 % |
 | Muro Leccese 🔒 | 0 | 0 | 70 % |
-| Muro Lucano 🔒 | 0 | 0 | 70 % |
+| Muro Lucano | – | – | 0 % |
 | Muros 🔒 | 0 | 0 | 40 % |
 | Muscoline 🔒 | 0 | 0 | 40 % |
 | Musei 🔒 | 0 | 0 | 70 % |
@@ -4823,7 +4823,7 @@ and file fingerprints.
 | Paesana | – | – | 0 % |
 | Paese | – | – | 0 % |
 | Pagani | 70.9 | 100 | 33.3 % |
-| Paganico Sabino 🔒 | 0 | 0 | 70 % |
+| Paganico Sabino | – | – | 0 % |
 | Pagazzano | – | – | 0 % |
 | Pagliara | – | – | 0 % |
 | Paglieta | – | – | 0 % |
@@ -4989,7 +4989,7 @@ and file fingerprints.
 | Pereto 🔒 | 0 | 0 | 40 % |
 | Perfugas 🔒 | 0 | 0 | 40 % |
 | Pergine Valsugana | – | – | 0 % |
-| Pergola 🔒 | 0 | 0 | 70 % |
+| Pergola 🔒 | 0 | 0 | 40 % |
 | Perinaldo | 0 | 0 | 30 % |
 | Perito 🔒 | 0 | 0 | 70 % |
 | Perledo 🔒 | 0 | 0 | 40 % |
@@ -5142,7 +5142,7 @@ and file fingerprints.
 | Pieve Santo Stefano | – | – | 0 % |
 | Pieve Tesino | – | – | 0 % |
 | Pieve Torina | 0 | 0 | 26.7 % |
-| Pieve Vergonte 🔒 | 0 | 0 | 70 % |
+| Pieve Vergonte | 10 | 22.2 | 30 % |
 | Pieve a Nievole 🔒 | 0 | 0 | 40 % |
 | Pieve del Cairo | – | – | 0 % |
 | Pieve del Grappa 🔒 | 0 | 0 | 70 % |
@@ -6412,7 +6412,7 @@ and file fingerprints.
 | Sant'Eusanio del Sangro 🔒 | 0 | 0 | 70 % |
 | Sant'Ilario D'Enza | – | – | 0 % |
 | Sant'Ilario dello Ionio | 55.3 | 91.7 | 40 % |
-| Sant'Ippolito 🔒 | 0 | 0 | 70 % |
+| Sant'Ippolito 🔒 | 0 | 0 | 40 % |
 | Sant'Olcese 🔒 | 0 | 0 | 40 % |
 | Sant'Omero | – | – | 0 % |
 | Sant'Omobono Terme 🔒 | 0 | 0 | 70 % |
@@ -6439,7 +6439,7 @@ and file fingerprints.
 | Santa Domenica di Talao | – | – | 0 % |
 | Santa Elisabetta 🔒 | 0 | 0 | 70 % |
 | Santa Fiora 🔒 | 0 | 0 | 40 % |
-| Santa Flavia 🔒 | 0 | 0 | 40 % |
+| Santa Flavia | – | – | 0 % |
 | Santa Giuletta | – | – | 0 % |
 | Santa Giusta | 0 | 0 | 33.3 % |
 | Santa Giustina 🔒 | 0 | 0 | 70 % |
@@ -6942,7 +6942,7 @@ and file fingerprints.
 | Stezzano | – | – | 0 % |
 | Stienta 🔒 | 0 | 0 | 70 % |
 | Stigliano 🔒 | 0 | 0 | 40 % |
-| Stignano 🔒 | 0 | 0 | 70 % |
+| Stignano | 17.1 | 18.2 | 36.7 % |
 | Stilo 🔒 | 0 | 0 | 40 % |
 | Stimigliano | – | – | 0 % |
 | Stintino 🔒 | 0 | 0 | 40 % |
@@ -7933,7 +7933,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (7893 municipalities): platform recognised for 4790, robots.txt forbids automated access for 1365, website unreachable from the cloud for 1088 → [details](survey/README.md)
+**Platform survey** (7893 municipalities): platform recognised for 4804, robots.txt forbids automated access for 1367, website unreachable from the cloud for 1068 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

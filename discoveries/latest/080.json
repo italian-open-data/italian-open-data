@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T14:27:26+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -23027,6 +23027,194 @@
               ]
             }
           ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "080091",
+      "name": "Stignano",
+      "platform": "apkappa-hypersic",
+      "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativa.aspx",
+      "discovered_at": "2026-12-21T14:27:36+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 1,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=110"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "QUADRO RIASSUNTIVO VERIFICA EQUILIBRI \u00B7 Fascicolo documentale \u00B7 RENDICONTO DI BILANCIO ANNO 2025",
+                  "published_on": "2026-06-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/getfile.aspx?ref=340",
+                      "name": "QUADRO RIASSUNTIVO"
+                    },
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/getfile.aspx?ref=341",
+                      "name": "VERIFICA EQUILIBRI"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA DI C.C. N. 08 DEL 17/06/2026 \u00B7 Fascicolo documentale \u00B7 RENDICONTO DI BILANCIO ANNO 2025",
+                  "published_on": "2026-06-22",
+                  "documents": [
+                    {
+                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/getfile.aspx?ref=342",
+                      "name": "DELIBERA DI C.C."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=127"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=130"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=107"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=39"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=44"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=113"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=136"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=138"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2",
+            "https://servizionline.hspromilaprod.hypersicapp.net/cmsstignano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=54"
+          ],
+          "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []

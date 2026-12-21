@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T13:50:01+00:00",
+  "generated_at": "2026-12-21T14:31:43+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T13:50:13+00:00",
+  "links_checked_at": "2026-12-21T14:31:54+00:00",
   "municipalities": [
     {
       "istat_code": "015002",
@@ -83466,7 +83466,7 @@
       "to_verify": 18,
       "unreadable": 0,
       "links_total": 61,
-      "links_working": 60,
+      "links_working": 61,
       "datasets": [
         {
           "id": "A01",
@@ -83553,16 +83553,10 @@
           "best_format": "CSV",
           "format_class": "machine_readable",
           "links_total": 9,
-          "links_working": 8,
+          "links_working": 9,
           "available_anywhere": true,
           "record_file": "territories/03-lombardia/015-milano/015244-vizzolo-predabissi/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [
-            {
-              "url": "https://vizzolopredabissi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=21143573\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-              "outcome": "timeout",
-              "failing_since": "2026-12-21T12:53:46+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T13:50:01+00:00",
+  "generated_at": "2026-12-21T14:31:43+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T13:50:13+00:00",
+  "links_checked_at": "2026-12-21T14:31:54+00:00",
   "municipalities": [
     {
       "istat_code": "064001",
@@ -23888,7 +23888,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T01:47:24+00:00"
+        "surveyed_at": "2026-12-21T14:12:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24496,9 +24496,9 @@
       "unreadable": 21,
       "access": {
         "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: HTTP 302",
-        "surveyed_at": "2026-12-21T01:47:27+00:00"
+        "reason": "robots_txt",
+        "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+        "surveyed_at": "2026-12-21T14:12:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24522,7 +24522,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24544,7 +24544,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24566,7 +24566,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24588,7 +24588,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24610,7 +24610,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24632,7 +24632,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24654,7 +24654,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24676,7 +24676,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24698,7 +24698,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24718,7 +24718,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24738,7 +24738,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24760,7 +24760,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24780,7 +24780,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24800,7 +24800,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24822,7 +24822,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24842,7 +24842,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24862,7 +24862,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24882,7 +24882,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24902,7 +24902,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24922,7 +24922,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -24942,7 +24942,7 @@
           "record_file": "territories/15-campania/064-avellino/064039-grottolella/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -25135,7 +25135,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T01:47:28+00:00"
+        "surveyed_at": "2026-12-21T14:12:20+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -42218,7 +42218,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Received an unexpected EOF or 0 bytes from the transport stream.)",
-        "surveyed_at": "2026-12-21T01:47:28+00:00"
+        "surveyed_at": "2026-12-21T14:12:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -48914,7 +48914,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-21T01:47:28+00:00"
+        "surveyed_at": "2026-12-21T14:12:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
