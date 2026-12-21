@@ -10,7 +10,8 @@ namespace ItalianOpenData.Discovery.Adapters;
 /// Maggioli JCityGov ("Trasparenza, valutazione e merito", Liferay), hosted by the vendor on
 /// <c>&lt;comune&gt;.trasparenza-valutazione-merito.it</c>.
 /// <list type="bullet">
-/// <item>The index, <c>/web/trasparenza/trasparenza</c>, links every section with its Allegato 1 name:
+/// <item>The index, <c>/web/trasparenza/trasparenza</c>, links every section with its Allegato 1 name (newer versions
+/// put "#" in the links and the grid's address in <c>data-mainurl</c>, which is then the section's address):
 /// <c>dettaglio-trasparenza?…current-page=&lt;menu item&gt;</c>. That page fills its content with JavaScript, but its
 /// menu links carry each item's <c>data-mainurl</c> (newer versions also as script data): the publication grid,
 /// <c>/web/trasparenza/papca-g/-/papca/igrid/&lt;id&gt;</c> (other kinds: <c>pab</c> for grants, <c>pas</c>…).</item>
@@ -26,6 +27,9 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
 {
     public string PlatformId => "maggioli-jcitygov";
 
+    /// <summary>2: newer menus that link the grids only through data-mainurl.</summary>
+    public int ReaderVersion => 2;
+
     /// <summary>The survey may have found any page of the portal (even the albo pretorio): start from the index.</summary>
     public Uri Root(Uri transparencyUrl) => new($"https://{transparencyUrl.Authority}/web/trasparenza/trasparenza");
 
@@ -35,6 +39,12 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
         if (grid is null)
         {
             return new SectionListing { Url = sectionUrl, Recognised = false };
+        }
+
+        // Newer menus link the grid itself: the page in hand is the grid.
+        if (grid.AbsoluteUri == sectionUrl.AbsoluteUri)
+        {
+            return await _grids.GetOrAdd(grid.AbsoluteUri, _ => Task.FromResult(ReadGrid(grid, html)));
         }
 
         // Portals link the same section under more than one address: each grid is read once per run.
@@ -52,6 +62,11 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
     /// <summary>The publication grid of the section a <c>dettaglio-trasparenza</c> page stands for; null for any other page, and for the albo pretorio.</summary>
     internal static Uri? GridUrl(Uri sectionUrl, string html)
     {
+        if (GridPathRegex().IsMatch(sectionUrl.AbsolutePath))
+        {
+            return sectionUrl.AbsolutePath.Contains("/papca-ap/", StringComparison.Ordinal) ? null : sectionUrl;
+        }
+
         var current = CurrentPageRegex().Match(sectionUrl.Query);
         if (!current.Success)
         {

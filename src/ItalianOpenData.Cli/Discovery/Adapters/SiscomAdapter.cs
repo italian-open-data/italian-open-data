@@ -24,8 +24,11 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
 {
     public string PlatformId => "siscom";
 
-    /// <summary>2: the portal Siscom hosts on servizipubblicaamministrazione.it. 3: SaturnWeb, for grants (A05).</summary>
-    public int ReaderVersion => 3;
+    /// <summary>
+    /// 2: the portal Siscom hosts on servizipubblicaamministrazione.it. 3: SaturnWeb, for grants (A05). 4: subsections
+    /// linked as "Menu.aspx?" or in the section's text.
+    /// </summary>
+    public int ReaderVersion => 4;
 
     /// <summary>Subsections read at most per section.</summary>
     public const int MaxSubsections = 12;
@@ -47,7 +50,13 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
         }
 
         // Municipalities list subsections oldest first as often as newest first: read the most recent ones.
-        var subsections = Subsections(html, sectionUrl).OrderByDescending(s => LatestYear(s.Name)).ToList();
+        var listed = Subsections(html, sectionUrl).ToList();
+        if (listed.Count == 0 && listing.Items.Count == 0)
+        {
+            listed = LinkedSubsections(html, sectionUrl).ToList();
+        }
+
+        var subsections = listed.OrderByDescending(s => LatestYear(s.Name)).ToList();
         foreach (var (url, name) in subsections.Take(MaxSubsections))
         {
             var page = await web.GetAsync(url, cancellationToken);
@@ -166,20 +175,50 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
         var start = html.IndexOf("SiscomVociMenu1_pnlVoci3", StringComparison.Ordinal);
         if (start < 0)
         {
-            yield break;
+            return [];
         }
 
         var end = html.IndexOf("SiscomVociMenu1_pnlFinale", start, StringComparison.Ordinal);
-        var seen = new HashSet<string>(StringComparer.Ordinal);
-        foreach (Match a in SubsectionRegex().Matches(end < 0 ? html[start..] : html[start..end]))
+        return SubsectionLinks(end < 0 ? html[start..] : html[start..end], sectionUrl);
+    }
+
+    /// <summary>
+    /// Subsections a section links in its own text ("Menu.aspx?IDDettaglio=…"), for a section with no files and no list
+    /// of subsections. Only the ones named like the section: its text may also link other sections (a "PIAO" under
+    /// "Pianificazione e governo del territorio"), whose files are not this dataset.
+    /// </summary>
+    internal static IEnumerable<(Uri Url, string Name)> LinkedSubsections(string html, Uri sectionUrl)
+    {
+        var content = Content(html);
+        var title = SectionTitleRegex().Match(html) is { Success: true } t ? Text(t.Groups[1].Value) : null;
+        if (content is null || title is null)
         {
-            var url = new Uri(sectionUrl, WebUtility.HtmlDecode(a.Groups[1].Value));
-            if (seen.Add(url.AbsoluteUri) && url.AbsoluteUri != sectionUrl.AbsoluteUri)
+            return [];
+        }
+
+        var words = Words(title);
+        return SubsectionLinks(content, sectionUrl).Where(s => Words(s.Name).Overlaps(words));
+    }
+
+    private static IEnumerable<(Uri Url, string Name)> SubsectionLinks(string html, Uri sectionUrl)
+    {
+        var seen = new HashSet<string>(StringComparer.Ordinal) { sectionUrl.AbsoluteUri };
+        foreach (Match a in SubsectionRegex().Matches(html))
+        {
+            if (Uri.TryCreate(sectionUrl, WebUtility.HtmlDecode(a.Groups[1].Value), out var url)
+                && string.Equals(url.Host, sectionUrl.Host, StringComparison.OrdinalIgnoreCase)
+                && seen.Add(url.AbsoluteUri))
             {
                 yield return (url, Text(a.Groups[2].Value));
             }
         }
     }
+
+    /// <summary>The words of a name that say what it is about: five letters or more, without the usual joining words.</summary>
+    private static HashSet<string> Words(string name) =>
+        WordRegex().Matches(name.ToLowerInvariant()).Select(m => m.Value)
+            .Where(w => w.Length >= 5 && w is not ("della" or "delle" or "dello" or "degli" or "sulla" or "sulle" or "sezione" or "relativa"))
+            .ToHashSet(StringComparer.Ordinal);
 
     /// <summary>The content of a section page, between its own panel and the "page updated" footer; null if absent.</summary>
     private static string? Content(string html)
@@ -205,8 +244,16 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
     [GeneratedRegex(@"^(.*)\(\s*[\d.,]+\s*[KMG]?B\s*-\s*Pubblicato il (\d{2}/\d{2}/\d{4})\s*\)\s*$", RegexOptions.IgnoreCase)]
     private static partial Regex LabelRegex();
 
-    [GeneratedRegex(@"<a\b[^>]*href=""(Menu\?IDDettaglio=\d+)""[^>]*>(.*?)</a>", RegexOptions.Singleline)]
+    // Relative or absolute, on the site ("Menu?", "Menu.aspx?") or on the hosted portal ("Default.aspx?…&IDDettaglio=");
+    // not "IDDettaglioPagina", and not share links, where the address is encoded.
+    [GeneratedRegex(@"<a\b[^>]*href=""([^""]*?\b(?:Menu|Menu\.aspx|Default\.aspx)\?(?:[^""]*?&(?:amp;)?)?IDDettaglio=\d+[^""]*)""[^>]*>(.*?)</a>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
     private static partial Regex SubsectionRegex();
+
+    [GeneratedRegex(@"TitoloVociMenu[^>]*>(.*?)</span>", RegexOptions.Singleline)]
+    private static partial Regex SectionTitleRegex();
+
+    [GeneratedRegex(@"\p{L}+")]
+    private static partial Regex WordRegex();
 
     [GeneratedRegex(@"<img\b[^>]*?src=""([^""]*SiscomImmaginiMenu/[^""]*)""[^>]*?(?:alt=""([^""]*)"")?[^>]*>", RegexOptions.IgnoreCase)]
     private static partial Regex PictureRegex();

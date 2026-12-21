@@ -111,4 +111,44 @@ public class SiscomAdapterTests
     [InlineData("Atti generali", 0)]
     public void Subsections_are_ranked_by_the_latest_year_they_name(string name, int year) =>
         Assert.Equal(year, SiscomAdapter.LatestYear(name));
+
+    [Fact]
+    public void A_section_without_files_leads_to_the_subsections_named_like_it_in_its_text()
+    {
+        // Castelletto Merli (December 2026): "Pianificazione e governo del territorio" links its own subsection, and PIAO.
+        const string page = """
+            <a href="Menu.aspx?IDDettaglio=180246">Amministrazione trasparente</a>
+            <span id="ctl00_ContentPlaceHolder1_ctl00_SiscomVociMenu1_LabelTitolo3" class="TitoloVociMenu ">Pianificazione e governo del territorio</span>
+            <div id="ctl00_ContentPlaceHolder1_ctl00_SiscomVociMenu1_Panel3" class="Table3">
+            <a href="Menu.aspx?IDDettaglio=180327">Pianificazione e governo del territorio</a>
+            <a href="Menu.aspx?IDDettaglio=236190">PIAO</a>
+            <a href="Menu.aspx?IDDettaglioPagina=180333">Pagina</a>
+            <a href="https://twitter.com/intent/tweet?source=https%3a%2f%2fwww.comune.esempio.al.it%2fMenu%3fIDDettaglio%3d180264">Twitter</a>
+            </div>
+            <div id="ctl00_ContentPlaceHolder1_ctl00_SiscomVociMenu1_pnlFinale"></div>
+            """;
+        var section = new Uri("https://www.comune.esempio.al.it/Menu.aspx?IDDettaglio=180264");
+
+        Assert.Empty(SiscomAdapter.Subsections(page, section)); // no list of subsections
+        var linked = Assert.Single(SiscomAdapter.LinkedSubsections(page, section));
+        Assert.Equal("https://www.comune.esempio.al.it/Menu.aspx?IDDettaglio=180327", linked.Url.AbsoluteUri);
+    }
+
+    [Fact]
+    public void The_hosted_portal_links_subsections_with_its_own_addresses()
+    {
+        const string page = """
+            <span id="dnn_ctr43281_SiscomVociMenu_LabelTitolo3" class="TitoloVociMenu ">DOTAZIONE ORGANICA - CONTO ANNUALE</span>
+            <div id="dnn_ctr43281_SiscomVociMenu_Panel3" class="Table3">
+            <a href="https://www.servizipubblicaamministrazione.it:443/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=237346&amp;Portale=10192">CONTO ANNUALE 2025</a>
+            <a href="https://www.siscom.sm/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222607&amp;Portale=10192">Condividi</a>
+            </div>
+            <div id="dnn_ctr43281_SiscomVociMenu_PanelCondivisione"></div>
+            """;
+        var section = new Uri("https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222607&Portale=10192");
+
+        var linked = Assert.Single(SiscomAdapter.LinkedSubsections(page, section));
+        Assert.Equal("https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=237346&Portale=10192", linked.Url.AbsoluteUri);
+        Assert.Equal("CONTO ANNUALE 2025", linked.Name);
+    }
 }

@@ -203,4 +203,12 @@ public class JCityGovDiscoveryTests
         Assert.Equal(1, server.Requested.Count(u => u == Grid));
         Assert.DoesNotContain(server.Requested, u => u.Contains("albo", StringComparison.Ordinal));
     }
+
+    [Fact]
+    public void A_grid_linked_by_newer_menus_is_its_own_section()
+    {
+        var grid = new Uri($"{Host}/web/trasparenza/papca-g/-/papca/igrid/1224563");
+        Assert.Equal(grid, JCityGovAdapter.GridUrl(grid, "<html></html>"));
+        Assert.Null(JCityGovAdapter.GridUrl(new Uri($"{Host}/web/trasparenza/papca-ap/-/papca/igrid/1"), "<html></html>")); // albo pretorio
+    }
 }

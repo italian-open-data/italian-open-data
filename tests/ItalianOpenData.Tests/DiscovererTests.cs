@@ -136,7 +136,7 @@ public class DiscovererTests
     {
         using var client = new HttpClient(new FakePortal(Portal()));
         var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
-        var discoverer = new Discoverer(web, [new HypersicAdapter(), new WordPressPagesAdapter()], Sections(), Fixtures.Catalog(), new DiscoveryOptions(),
+        var discoverer = new Discoverer(web, [new HypersicAdapter(), new WordPressPagesAdapter(), new JCityGovAdapter()], Sections(), Fixtures.Catalog(), new DiscoveryOptions(),
             () => new DateTimeOffset(2026, 12, 16, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
         MunicipalityDiscovery Previous(string platform, string outcome, int version) => new()
         {
@@ -151,5 +151,10 @@ public class DiscovererTests
         Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "section_unreadable", 2))); // already read by this version
         Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "found", 1)));              // nothing to gain: its turn as usual
         Assert.False(discoverer.ReaderImproved(Previous("apkappa-hypersic", "section_unreadable", 1))); // that adapter did not change
+
+        var noneRecognised = Previous("maggioli-jcitygov", "section_not_found", 1);
+        noneRecognised.Problem = "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later";
+        Assert.True(discoverer.ReaderImproved(noneRecognised)); // a whole portal not recognised, and the adapter changed since
+
     }
 }

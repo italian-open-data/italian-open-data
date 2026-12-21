@@ -60,11 +60,17 @@ public sealed partial class Discoverer
 
     public bool HasAdapter(string? platform) => platform is not null && _adapters.ContainsKey(platform);
 
-    /// <summary>True when a discovery left sections unreadable and the platform's adapter has learnt to read more since.</summary>
+    /// <summary>
+    /// True when a discovery left sections unreadable, or recognised none of them, and the platform's adapter has learnt
+    /// to read more since.
+    /// </summary>
     public bool ReaderImproved(MunicipalityDiscovery previous) =>
         _adapters.TryGetValue(previous.Platform, out var adapter)
         && previous.ReaderVersion < adapter.ReaderVersion
-        && previous.Datasets.Any(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable));
+        && (previous.Datasets.Any(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable))
+            || previous.Problem?.Contains(NoneRecognised, StringComparison.Ordinal) == true);
+
+    private const string NoneRecognised = "none of the sections was recognised";
 
     /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
     public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null)
@@ -167,7 +173,7 @@ public sealed partial class Discoverer
         // keeps `iod apply` from turning a bad night into a dozen "missing" records.
         if (result.Datasets.Count > 0 && result.Datasets.All(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionNotFound)))
         {
-            result.Problem = "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later";
+            result.Problem = $"transparency root: {NoneRecognised} on the page (it may have been served incomplete); try again later";
         }
 
         return result;

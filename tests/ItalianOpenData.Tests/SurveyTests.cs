@@ -267,6 +267,23 @@ public class HtmlLinksTests
         Assert.True(HtmlLinks.IsBotChallenge("<html><title>Bot Verification</title><script>grecaptcha</script></html>"));
         Assert.False(HtmlLinks.IsBotChallenge("<title>Comune di Cagnano Varano</title>"));
     }
+
+    [Fact]
+    public void A_menu_link_opened_by_javascript_gives_its_data_mainurl()
+    {
+        // Maggioli JCityGov, newer menu (Arcore, December 2026).
+        const string html = """
+            <a style="display: none;" href="">Pagamenti dell'amministrazione</a>
+            <a id="menu-item-header-59332" class="menu-item-header foglia" data-resource="Pagamenti dell'amministrazione - Dati sui pagamenti"
+               data-mainurl="/web/trasparenza/papca-g/-/papca/igrid/1224563" data-idmenuitem="59332" onclick="return false;" href="#"><span>Dati sui pagamenti</span></a>
+            <a href="#top">Torna su</a>
+            """;
+
+        var link = Assert.Single(HtmlLinks.Anchors(html, new Uri("https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza")));
+
+        Assert.Equal("Dati sui pagamenti", link.Text);
+        Assert.Equal("https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224563", link.Url.AbsoluteUri);
+    }
 }
 
 public class IndicePaTests
@@ -332,4 +349,5 @@ public class DnsAnswerTests
         using var json = JsonDocument.Parse("""{"Status": 3}""");
         Assert.Empty(Surveyor.ParseDnsAnswer(json));
     }
+
 }

@@ -11,6 +11,9 @@ public static partial class HtmlLinks
     [GeneratedRegex(@"<a\b([^>]*)>(.*?)</a\s*>", RegexOptions.IgnoreCase | RegexOptions.Singleline | RegexOptions.CultureInvariant)]
     private static partial Regex AnchorRegex();
 
+    [GeneratedRegex(@"\sdata-mainurl=""([^""]*)""", RegexOptions.IgnoreCase)]
+    private static partial Regex MainUrlRegex();
+
     [GeneratedRegex(@"<iframe\b[^>]*\bsrc\s*=\s*[""']([^""']+)[""']", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex IframeRegex();
 
@@ -53,6 +56,13 @@ public static partial class HtmlLinks
             }
 
             var raw = WebUtility.HtmlDecode(href.Groups[1].Success ? href.Groups[1].Value : href.Groups[2].Success ? href.Groups[2].Value : href.Groups[3].Value).Trim();
+
+            // Menus opened by JavaScript (Maggioli JCityGov, newer versions) keep the address in data-mainurl and "#" in href.
+            if ((raw.Length == 0 || raw == "#") && MainUrlRegex().Match(attributes) is { Success: true } main && main.Groups[1].Value.Length > 0)
+            {
+                raw = WebUtility.HtmlDecode(main.Groups[1].Value).Trim();
+            }
+
             if (raw.Length == 0 || raw.StartsWith('#') || raw.StartsWith("javascript:", StringComparison.OrdinalIgnoreCase)
                 || raw.StartsWith("mailto:", StringComparison.OrdinalIgnoreCase) || raw.StartsWith("tel:", StringComparison.OrdinalIgnoreCase))
             {
