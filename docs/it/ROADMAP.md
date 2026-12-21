@@ -35,7 +35,7 @@ Come tenere le raccolte perché sia facile prenderle ed esplorarle.
 
 - **Oggi:** schede YAML (1,1 GB, 236.790 file) e JSON divisi per provincia (punteggi 188 MB, scoperte
   159 MB, stato dei link 58 MB). La storia git occupa 182 MB compressa e cresce a ogni aggiornamento.
-- **Proposta:** i file di testo (YAML/JSON) restano la fonte, perché git mostra ogni modifica, tiene la storia
+- **Opzione da valutare quando lo costruiremo** (non decisa): i file di testo (YAML/JSON) restano la fonte, perché git mostra ogni modifica, tiene la storia
   e permette a chiunque di correggere una scheda con una pull request. Un **database SQLite** (e forse Parquet)
   viene *costruito* da quei file a ogni aggiornamento e pubblicato da scaricare (release GitHub o Pages), mai
   salvato nel repository: un file binario rifatto ogni 2 ore riempirebbe la storia git.

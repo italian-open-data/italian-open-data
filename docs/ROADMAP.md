@@ -34,7 +34,7 @@ How to keep the collections so they are easy to get and explore.
 
 - **Today:** YAML records (1.1 GB, 236,790 files) and JSON split by province (scores 188 MB, discoveries 159 MB,
   link state 58 MB). The git history is 182 MB packed and grows with every update.
-- **Proposal:** text files (YAML/JSON) stay the source, because git shows every change, keeps the history and
+- **Option to weigh when we build it** (not decided): text files (YAML/JSON) stay the source, because git shows every change, keeps the history and
   lets anyone correct a record with a pull request. An **SQLite database** (and maybe Parquet) is *built* from
   them at each update and published as a download (GitHub release or Pages), never committed: a binary rebuilt
   every 2 hours would fill the git history.
