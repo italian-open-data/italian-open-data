@@ -1,7 +1,7 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T06:51:44+00:00",
+  "generated_at": "2026-12-21T07:45:31+00:00",
   "reference_date": "2026-12-21",
   "links_checked_at": "2026-12-21T06:51:57+00:00",
   "municipalities": [
@@ -8125,7 +8125,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T02:27:03+00:00"
+        "surveyed_at": "2026-12-21T07:27:40+00:00"
       },
       "links_total": 0,
       "links_working": 0,

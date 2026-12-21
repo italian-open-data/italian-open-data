@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T07:43:20+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -13246,10 +13246,10 @@
       "name": "Castelverde",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://www.comune.castelverde.cr.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:24:48+00:00",
+      "discovered_at": "2026-12-21T07:44:04+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -13257,10 +13257,10 @@
       "name": "Corte de\u0027 Cortesi con Cignone",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://cortedecortesiconcignone.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:24:50+00:00",
-      "problem": "transparency root: HTTP 404",
-      "reason": "not_found",
-      "failures": 1,
+      "discovered_at": "2026-12-21T07:44:04+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 2,
       "datasets": []
     },
     {
@@ -17495,10 +17495,10 @@
       "name": "Martignana di Po",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://martignanadipo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:27:26+00:00",
-      "problem": "transparency root: HTTP 404",
-      "reason": "not_found",
-      "failures": 1,
+      "discovered_at": "2026-12-21T07:44:05+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 2,
       "datasets": []
     },
     {
@@ -20441,10 +20441,10 @@
       "name": "Pandino",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://comune.pandino.cr.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:33:20+00:00",
+      "discovered_at": "2026-12-21T07:44:28+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
+      "failures": 2,
       "datasets": []
     },
     {
@@ -25618,10 +25618,10 @@
       "name": "Romanengo",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://romanengo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:35:13+00:00",
-      "problem": "transparency root: HTTP 404",
-      "reason": "not_found",
-      "failures": 1,
+      "discovered_at": "2026-12-21T07:44:30+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 2,
       "datasets": []
     },
     {
@@ -30511,10 +30511,10 @@
       "name": "Spinadesco",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://spinadesco.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T07:37:14+00:00",
-      "problem": "transparency root: HTTP 404",
-      "reason": "not_found",
-      "failures": 1,
+      "discovered_at": "2026-12-21T07:44:34+00:00",
+      "problem": "transparency root: no answer within 25 s",
+      "reason": "unreachable",
+      "failures": 2,
       "datasets": []
     },
     {

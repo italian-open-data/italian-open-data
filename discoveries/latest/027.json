@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:39+00:00",
+  "updated_at": "2026-12-21T07:43:20+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -4810,6 +4810,161 @@
           "without_period_withheld": 0,
           "withheld_formats": [],
           "note": "first page of 2 read (newest publications)"
+        }
+      ]
+    },
+    {
+      "istat_code": "027019",
+      "name": "Jesolo",
+      "platform": "wordpress-agid",
+      "transparency_url": "https://www.comune.jesolo.ve.it/amministrazione-trasparente/",
+      "discovered_at": "2026-12-21T07:43:27+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/dati-sui-pagamenti/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/atti-di-concessione/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/dotazione-organica/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/tassi-di-assenza/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/patrimonio-immobiliare/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/amministrazione-trasparente/informazioni-ambientali/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.jesolo.ve.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
+            "https://www.comune.jesolo.ve.it/trasparenza/prevenzione-della-corruzione/",
+            "https://www.comune.jesolo.ve.it/trasparenza/piano-della-performance/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
         }
       ]
     },

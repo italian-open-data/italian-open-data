@@ -1,7 +1,7 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T06:51:44+00:00",
+  "generated_at": "2026-12-21T07:45:31+00:00",
   "reference_date": "2026-12-21",
   "links_checked_at": "2026-12-21T06:51:57+00:00",
   "municipalities": [
@@ -930,7 +930,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-20T18:22:53+00:00"
+        "surveyed_at": "2026-12-21T07:40:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4227,7 +4227,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T18:22:58+00:00"
+        "surveyed_at": "2026-12-21T07:40:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4837,7 +4837,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T18:22:59+00:00"
+        "surveyed_at": "2026-12-21T07:40:26+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7826,7 +7826,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
-        "surveyed_at": "2026-12-20T18:23:10+00:00"
+        "surveyed_at": "2026-12-21T07:40:29+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8436,7 +8436,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-20T18:23:11+00:00"
+        "surveyed_at": "2026-12-21T07:40:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10815,7 +10815,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-20T18:23:20+00:00"
+        "surveyed_at": "2026-12-21T07:40:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12708,11 +12708,11 @@
       "region": "Toscana",
       "size_class": "small",
       "directory": "territories/09-toscana/053-grosseto/053021-roccastrada",
-      "publication_index": 54.3,
-      "coverage_index": 75,
-      "census_progress": 40,
+      "publication_index": 63.8,
+      "coverage_index": 90,
+      "census_progress": 33.3,
       "categories": {
-        "A": 54.3,
+        "A": 63.8,
         "B": null,
         "C": null
       },
@@ -12720,14 +12720,8 @@
       "published": 9,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 2,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T18:23:25+00:00"
-      },
+      "to_verify": 20,
+      "unreadable": 0,
       "links_total": 38,
       "links_working": 38,
       "datasets": [
@@ -13049,9 +13043,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -13059,9 +13052,7 @@
           "available_anywhere": false,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -13157,17 +13148,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/09-toscana/053-grosseto/053021-roccastrada/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -13561,7 +13549,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-20T18:23:25+00:00"
+        "surveyed_at": "2026-12-21T07:40:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -4058,7 +4058,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Ancona](11-marche/042-ancona/042002-ancona/) | Ancona | large | – | – | 0 % | 0 / 0 |
 | [Arcevia](11-marche/042-ancona/042003-arcevia/) | Ancona | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Barbara](11-marche/042-ancona/042004-barbara/) | Ancona | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Belvedere Ostrense](11-marche/042-ancona/042005-belvedere-ostrense/) | Ancona | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Belvedere Ostrense](11-marche/042-ancona/042005-belvedere-ostrense/) | Ancona | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Camerano](11-marche/042-ancona/042006-camerano/) | Ancona | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Camerata Picena](11-marche/042-ancona/042007-camerata-picena/) | Ancona | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Castelbellino](11-marche/042-ancona/042008-castelbellino/) | Ancona | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -4117,7 +4117,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Folignano](11-marche/044-ascoli-piceno/044020-folignano/) | Ascoli Piceno | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Force](11-marche/044-ascoli-piceno/044021-force/) | Ascoli Piceno | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Grottammare](11-marche/044-ascoli-piceno/044023-grottammare/) | Ascoli Piceno | medium | 0 | 0 % | 40 % | 0 / 0 |
-| [Maltignano](11-marche/044-ascoli-piceno/044027-maltignano/) | Ascoli Piceno | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Maltignano](11-marche/044-ascoli-piceno/044027-maltignano/) | Ascoli Piceno | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Massignano](11-marche/044-ascoli-piceno/044029-massignano/) | Ascoli Piceno | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Monsampolo del Tronto](11-marche/044-ascoli-piceno/044031-monsampolo-del-tronto/) | Ascoli Piceno | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Montalto delle Marche](11-marche/044-ascoli-piceno/044032-montalto-delle-marche/) | Ascoli Piceno | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -4179,7 +4179,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Belforte del Chienti](11-marche/043-macerata/043004-belforte-del-chienti/) | Macerata | small | – | – | 0 % | 0 / 0 |
 | [Bolognola](11-marche/043-macerata/043005-bolognola/) | Macerata | small | – | – | 0 % | 0 / 0 |
 | [Caldarola](11-marche/043-macerata/043006-caldarola/) | Macerata | small | – | – | 0 % | 0 / 0 |
-| [Camerino](11-marche/043-macerata/043007-camerino/) | Macerata | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Camerino](11-marche/043-macerata/043007-camerino/) | Macerata | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Camporotondo di Fiastrone](11-marche/043-macerata/043008-camporotondo-di-fiastrone/) | Macerata | small | – | – | 0 % | 0 / 0 |
 | [Castelraimondo](11-marche/043-macerata/043009-castelraimondo/) | Macerata | small | – | – | 0 % | 0 / 0 |
 | [Castelsantangelo Sul Nera](11-marche/043-macerata/043010-castelsantangelo-sul-nera/) | Macerata | small | – | – | 0 % | 0 / 0 |
@@ -4229,12 +4229,12 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Ussita](11-marche/043-macerata/043056-ussita/) | Macerata | small | – | – | 0 % | 0 / 0 |
 | [Valfornace](11-marche/043-macerata/043058-valfornace/) | Macerata | small | – | – | 0 % | 0 / 0 |
 | [Visso](11-marche/043-macerata/043057-visso/) | Macerata | small | – | – | 0 % | 0 / 0 |
-| [Acqualagna](11-marche/041-pesaro-e-urbino/041001-acqualagna/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Apecchio](11-marche/041-pesaro-e-urbino/041002-apecchio/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Acqualagna](11-marche/041-pesaro-e-urbino/041001-acqualagna/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Apecchio](11-marche/041-pesaro-e-urbino/041002-apecchio/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Belforte all'Isauro](11-marche/041-pesaro-e-urbino/041005-belforte-all-isauro/) | Pesaro e Urbino | small | – | – | 0 % | 0 / 0 |
 | [Borgo Pace](11-marche/041-pesaro-e-urbino/041006-borgo-pace/) | Pesaro e Urbino | small | – | – | 0 % | 0 / 0 |
-| [Cagli](11-marche/041-pesaro-e-urbino/041007-cagli/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Cantiano](11-marche/041-pesaro-e-urbino/041008-cantiano/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Cagli](11-marche/041-pesaro-e-urbino/041007-cagli/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cantiano](11-marche/041-pesaro-e-urbino/041008-cantiano/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Carpegna](11-marche/041-pesaro-e-urbino/041009-carpegna/) | Pesaro e Urbino | small | – | – | 0 % | 0 / 0 |
 | [Cartoceto](11-marche/041-pesaro-e-urbino/041010-cartoceto/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Colli al Metauro](11-marche/041-pesaro-e-urbino/041069-colli-al-metauro/) | Pesaro e Urbino | medium | 0 | 0 % | 70 % | 0 / 0 |
@@ -4243,7 +4243,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Fossombrone](11-marche/041-pesaro-e-urbino/041015-fossombrone/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Fratte Rosa](11-marche/041-pesaro-e-urbino/041016-fratte-rosa/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Frontino](11-marche/041-pesaro-e-urbino/041017-frontino/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Frontone](11-marche/041-pesaro-e-urbino/041018-frontone/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Frontone](11-marche/041-pesaro-e-urbino/041018-frontone/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Gabicce Mare](11-marche/041-pesaro-e-urbino/041019-gabicce-mare/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Gradara](11-marche/041-pesaro-e-urbino/041020-gradara/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Isola del Piano](11-marche/041-pesaro-e-urbino/041021-isola-del-piano/) | Pesaro e Urbino | small | – | – | 0 % | 0 / 0 |
@@ -4261,7 +4261,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Montefelcino](11-marche/041-pesaro-e-urbino/041034-montefelcino/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Montelabbate](11-marche/041-pesaro-e-urbino/041036-montelabbate/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Peglio](11-marche/041-pesaro-e-urbino/041041-peglio/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Pergola](11-marche/041-pesaro-e-urbino/041043-pergola/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pergola](11-marche/041-pesaro-e-urbino/041043-pergola/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Pesaro](11-marche/041-pesaro-e-urbino/041044-pesaro/) | Pesaro e Urbino | medium | – | – | 0 % | 0 / 0 |
 | [Petriano](11-marche/041-pesaro-e-urbino/041045-petriano/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Piandimeleto](11-marche/041-pesaro-e-urbino/041047-piandimeleto/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
@@ -4270,7 +4270,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [San Costanzo](11-marche/041-pesaro-e-urbino/041051-san-costanzo/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
 | [San Lorenzo in Campo](11-marche/041-pesaro-e-urbino/041054-san-lorenzo-in-campo/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Sant'Angelo in Vado](11-marche/041-pesaro-e-urbino/041057-sant-angelo-in-vado/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Sant'Ippolito](11-marche/041-pesaro-e-urbino/041058-sant-ippolito/) | Pesaro e Urbino | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Sant'Ippolito](11-marche/041-pesaro-e-urbino/041058-sant-ippolito/) | Pesaro e Urbino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Sassocorvaro Auditore](11-marche/041-pesaro-e-urbino/041071-sassocorvaro-auditore/) | Pesaro e Urbino | small | – | – | 0 % | 0 / 0 |
 | [Serra Sant'Abbondio](11-marche/041-pesaro-e-urbino/041061-serra-sant-abbondio/) | Pesaro e Urbino | small | – | – | 0 % | 0 / 0 |
 | [Tavoleto](11-marche/041-pesaro-e-urbino/041064-tavoleto/) | Pesaro e Urbino | small | – | – | 0 % | 0 / 0 |
@@ -6718,7 +6718,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Orbetello](09-toscana/053-grosseto/053018-orbetello/) | Grosseto | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Pitigliano](09-toscana/053-grosseto/053019-pitigliano/) | Grosseto | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Roccalbegna](09-toscana/053-grosseto/053020-roccalbegna/) | Grosseto | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Roccastrada](09-toscana/053-grosseto/053021-roccastrada/) | Grosseto | small | 54.3 | 75 % | 40 % | 38 / 38 |
+| [Roccastrada](09-toscana/053-grosseto/053021-roccastrada/) | Grosseto | small | 63.8 | 90 % | 33.3 % | 38 / 38 |
 | [Santa Fiora](09-toscana/053-grosseto/053022-santa-fiora/) | Grosseto | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Scansano](09-toscana/053-grosseto/053023-scansano/) | Grosseto | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Scarlino](09-toscana/053-grosseto/053024-scarlino/) | Grosseto | small | 0 | 0 % | 40 % | 0 / 0 |
@@ -6847,7 +6847,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Pistoia](09-toscana/047-pistoia/047014-pistoia/) | Pistoia | medium | – | – | 0 % | 0 / 0 |
 | [Ponte Buggianese](09-toscana/047-pistoia/047016-ponte-buggianese/) | Pistoia | small | – | – | 0 % | 0 / 0 |
 | [Quarrata](09-toscana/047-pistoia/047017-quarrata/) | Pistoia | medium | 0 | 0 % | 40 % | 0 / 0 |
-| [Sambuca Pistoiese](09-toscana/047-pistoia/047018-sambuca-pistoiese/) | Pistoia | small | 7.7 | 16.7 % | 40 % | 6 / 6 |
+| [Sambuca Pistoiese](09-toscana/047-pistoia/047018-sambuca-pistoiese/) | Pistoia | small | 11.6 | 22.2 % | 30 % | 6 / 6 |
 | [San Marcello Piteglio](09-toscana/047-pistoia/047024-san-marcello-piteglio/) | Pistoia | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Serravalle Pistoiese](09-toscana/047-pistoia/047020-serravalle-pistoiese/) | Pistoia | medium | 64.9 | 100 % | 36.7 % | 56 / 56 |
 | [Uzzano](09-toscana/047-pistoia/047021-uzzano/) | Pistoia | small | 25.5 | 40 % | 33.3 % | 17 / 17 |
@@ -7198,7 +7198,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Gualdo Cattaneo](10-umbria/054-perugia/054022-gualdo-cattaneo/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Gualdo Tadino](10-umbria/054-perugia/054023-gualdo-tadino/) | Perugia | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Gubbio](10-umbria/054-perugia/054024-gubbio/) | Perugia | medium | 56 | 91.7 % | 40 % | 50 / 50 |
-| [Lisciano Niccone](10-umbria/054-perugia/054025-lisciano-niccone/) | Perugia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Lisciano Niccone](10-umbria/054-perugia/054025-lisciano-niccone/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Magione](10-umbria/054-perugia/054026-magione/) | Perugia | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Marsciano](10-umbria/054-perugia/054027-marsciano/) | Perugia | medium | 61.5 | 100 % | 36.7 % | 49 / 49 |
 | [Massa Martana](10-umbria/054-perugia/054028-massa-martana/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -7214,7 +7214,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Passignano sul Trasimeno](10-umbria/054-perugia/054038-passignano-sul-trasimeno/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Perugia](10-umbria/054-perugia/054039-perugia/) | Perugia | large | – | – | 0 % | 0 / 0 |
 | [Piegaro](10-umbria/054-perugia/054040-piegaro/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Pietralunga](10-umbria/054-perugia/054041-pietralunga/) | Perugia | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Pietralunga](10-umbria/054-perugia/054041-pietralunga/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Poggiodomo](10-umbria/054-perugia/054042-poggiodomo/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Preci](10-umbria/054-perugia/054043-preci/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [San Giustino](10-umbria/054-perugia/054044-san-giustino/) | Perugia | medium | 0 | 0 % | 70 % | 0 / 0 |
@@ -7460,7 +7460,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Padova](05-veneto/028-padova/028060-padova/) | Padova | large | – | – | 0 % | 0 / 0 |
 | [Pernumia](05-veneto/028-padova/028061-pernumia/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Piacenza D'Adige](05-veneto/028-padova/028062-piacenza-d-adige/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Piazzola Sul Brenta](05-veneto/028-padova/028063-piazzola-sul-brenta/) | Padova | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Piazzola Sul Brenta](05-veneto/028-padova/028063-piazzola-sul-brenta/) | Padova | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Piombino Dese](05-veneto/028-padova/028064-piombino-dese/) | Padova | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Piove di Sacco](05-veneto/028-padova/028065-piove-di-sacco/) | Padova | medium | 74.8 | 100 % | 36.7 % | 54 / 54 |
 | [Polverara](05-veneto/028-padova/028066-polverara/) | Padova | small | – | – | 0 % | 0 / 0 |
@@ -7473,7 +7473,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [SANTA CATERINA D'ESTE](05-veneto/028-padova/028108-santa-caterina-d-este/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Saccolongo](05-veneto/028-padova/028073-saccolongo/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
 | [San Giorgio In Bosco](05-veneto/028-padova/028076-san-giorgio-in-bosco/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
-| [San Giorgio delle Pertiche](05-veneto/028-padova/028075-san-giorgio-delle-pertiche/) | Padova | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [San Giorgio delle Pertiche](05-veneto/028-padova/028075-san-giorgio-delle-pertiche/) | Padova | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [San Martino di Lupari](05-veneto/028-padova/028077-san-martino-di-lupari/) | Padova | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [San Pietro In Gu](05-veneto/028-padova/028078-san-pietro-in-gu/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
 | [San Pietro Viminario](05-veneto/028-padova/028079-san-pietro-viminario/) | Padova | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -7664,7 +7664,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Fossalta di Portogruaro](05-veneto/027-venezia/027016-fossalta-di-portogruaro/) | Venezia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Fosso'](05-veneto/027-venezia/027017-fosso/) | Venezia | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Gruaro](05-veneto/027-venezia/027018-gruaro/) | Venezia | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Jesolo](05-veneto/027-venezia/027019-jesolo/) | Venezia | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Jesolo](05-veneto/027-venezia/027019-jesolo/) | Venezia | medium | 0 | 0 % | 6.7 % | 0 / 0 |
 | [Marcon](05-veneto/027-venezia/027020-marcon/) | Venezia | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Martellago](05-veneto/027-venezia/027021-martellago/) | Venezia | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Meolo](05-veneto/027-venezia/027022-meolo/) | Venezia | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -7817,7 +7817,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 06:51 UTC �
 | [Chiampo](05-veneto/024-vicenza/024029-chiampo/) | Vicenza | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Chiuppano](05-veneto/024-vicenza/024030-chiuppano/) | Vicenza | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Cogollo del Cengio](05-veneto/024-vicenza/024032-cogollo-del-cengio/) | Vicenza | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Colceresa](05-veneto/024-vicenza/024126-colceresa/) | Vicenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Colceresa](05-veneto/024-vicenza/024126-colceresa/) | Vicenza | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Cornedo Vicentino](05-veneto/024-vicenza/024034-cornedo-vicentino/) | Vicenza | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Costabissara](05-veneto/024-vicenza/024035-costabissara/) | Vicenza | small | – | – | 0 % | 0 / 0 |
 | [Creazzo](05-veneto/024-vicenza/024036-creazzo/) | Vicenza | medium | 0 | 0 % | 70 % | 0 / 0 |

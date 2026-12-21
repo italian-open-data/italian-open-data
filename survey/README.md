@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-21 05:50 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-21 06:57 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,27 +10,27 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 3615 | 46 % |
-| Unknown platform: to study | 1522 | 19 % |
+| Known transparency platform | 3602 | 46 % |
+| Unknown platform: to study | 1521 | 19 % |
 | No 'Amministrazione trasparente' link found | 324 | 4 % |
 | robots.txt forbids automated access | 1364 | 17 % |
-| Website unreachable | 1068 | 14 % |
+| Website unreachable | 1082 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3072 | – |
-| Halley Informatica (`halley`) | 2131 | planned |
+| *not recognised* | 3085 | – |
+| Halley Informatica (`halley`) | 2118 | planned |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 704 | available |
 | Siscom (`siscom`) | 672 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 341 | available |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 211 | none |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 210 | none |
 | ComuneWeb (comuneweb.it) (`comuneweb`) | 152 | none |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 101 | available |
 | DG eGov PA (`dg-egov`) | 68 | none |
 | Gazzetta Amministrativa (`gazzetta-amministrativa`) | 68 | none |
-| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 63 | available |
+| WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 64 | available |
 | Tinn Vision TraspAmm (`tinnvision-traspamm`) | 62 | none |
 | eTrasparenza (`etrasparenza`) | 55 | none |
 | Parsec 3.26 (`parsec326`) | 42 | available |
@@ -50,15 +50,15 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3995 | – |
+| *not recognised* | 4008 | – |
 | Halley Informatica (hosted website) (`halley`) | 1074 | planned |
 | Municipium (Maggioli) (`municipium`) | 1016 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 761 | planned |
-| WordPress (other theme) (`wordpress`) | 403 | none |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 750 | planned |
+| WordPress (other theme) (`wordpress`) | 402 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 360 | none |
 | Drupal (`drupal`) | 150 | none |
 | Siscom (`siscom`) | 83 | planned |
-| Joomla (`joomla`) | 48 | none |
+| Joomla (`joomla`) | 47 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 
 ## To study (unknown platform or problems)
@@ -1815,7 +1815,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 024122 | Zugliano | website unreachable | – | – | website: no answer within 25 s |
 | 024123 | Val Liona | website unreachable | – | – | website: no answer within 25 s |
 | 024125 | Valbrenta | website unreachable | – | – | website: no answer within 25 s |
-| 024126 | Colceresa | unknown platform | [colceresa-documentale.palgpi.it](https://colceresa-documentale.palgpi.it/traspa/trasparenzaonline/avviotrasparenza.jsf) | colceresa-documentale.palgpi.it | transparency page: HTTP 403 |
+| 024126 | Colceresa | website unreachable | – | – | website: no answer within 25 s |
 | 024127 | Lusiana Conco | website unreachable | – | – | website: no answer within 25 s |
 | 024128 | SOVIZZO | website unreachable | – | – | website: no answer within 25 s |
 | 024129 | Castegnero Nanto | no transparency link | – | – | the home page is built by JavaScript: it has no link a program can follow |
@@ -1922,7 +1922,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 027015 | Fossalta di Piave | website unreachable | – | – | website: no answer within 25 s |
 | 027016 | Fossalta di Portogruaro | website unreachable | – | – | website: no answer within 25 s |
 | 027018 | Gruaro | website unreachable | – | – | website: no answer within 25 s |
-| 027019 | Jesolo | website unreachable | – | server: CloudFront | website: HTTP 403 |
 | 027020 | Marcon | website unreachable | – | – | website: no answer within 25 s |
 | 027022 | Meolo | website unreachable | – | – | website: no answer within 25 s |
 | 027025 | Musile di Piave | website unreachable | – | – | website: no answer within 25 s |
@@ -1982,11 +1981,13 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 028060 | Padova | no transparency link | – | server: cloudflare | the home page is built by JavaScript: it has no link a program can follow |
 | 028061 | Pernumia | website unreachable | – | – | website: no answer within 25 s |
 | 028062 | Piacenza D'Adige | website unreachable | – | – | website: no answer within 25 s |
+| 028063 | Piazzola Sul Brenta | website unreachable | – | – | website: no answer within 25 s |
 | 028066 | Polverara | no transparency link | – | – | the home page is built by JavaScript: it has no link a program can follow |
 | 028067 | Ponso | website unreachable | – | – | website: no answer within 25 s |
 | 028069 | Ponte San Nicolo' | website unreachable | – | – | website: no answer within 25 s |
 | 028071 | Rovolon | website unreachable | – | – | website: no answer within 25 s |
 | 028073 | Saccolongo | website unreachable | – | – | website: no answer within 25 s |
+| 028075 | San Giorgio delle Pertiche | website unreachable | – | – | website: no answer within 25 s |
 | 028076 | San Giorgio In Bosco | website unreachable | – | – | website: no answer within 25 s |
 | 028077 | San Martino di Lupari | website unreachable | – | – | website: no answer within 25 s |
 | 028078 | San Pietro In Gu | website unreachable | – | – | website: no answer within 25 s |
@@ -2323,7 +2324,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 036044 | Soliera | unknown platform | [amministrazionetrasparente.comune.soliera.mo.it](https://amministrazionetrasparente.comune.soliera.mo.it/) | amministrazionetrasparente.comune.soliera.mo.it | transparency page: no answer within 25 s |
 | 036045 | Spilamberto | no transparency link | – | server: nginx/1.18.0 | the home page is built by JavaScript: it has no link a program can follow |
 | 036046 | Vignola | no transparency link | – | server: nginx/1.18.0 | the home page is built by JavaScript: it has no link a program can follow |
-| 036047 | Zocca | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 036047 | Zocca | website unreachable | – | – | website: no answer within 25 s |
 | 037001 | Anzola dell'Emilia | no transparency link | – | server: nginx/1.18.0 | the home page is built by JavaScript: it has no link a program can follow |
 | 037002 | Argelato | unknown platform | [www.comune.argelato.bo.it](https://www.comune.argelato.bo.it/amministrazione-trasparente) | www.comune.argelato.bo.it | – |
 | 037005 | Bentivoglio | unknown platform | [www.comune.bentivoglio.bo.it](https://www.comune.bentivoglio.bo.it/amministrazione-trasparente) | www.comune.bentivoglio.bo.it | – |
@@ -2418,8 +2419,13 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 040046 | Sogliano al Rubicone | robots blocked | [sogliano.e-pal.it](https://sogliano.e-pal.it/L190/) | sogliano.e-pal.it | transparency page: robots.txt forbids automated access |
 | 040049 | Tredozio | no transparency link | – | server: nginx/1.18.0 | the home page is built by JavaScript: it has no link a program can follow |
 | 040050 | Verghereto | website unreachable | – | server: CloudFront | website: HTTP 403 |
+| 041001 | Acqualagna | website unreachable | – | – | website: no answer within 25 s |
+| 041002 | Apecchio | website unreachable | – | – | website: no answer within 25 s |
+| 041007 | Cagli | website unreachable | – | – | website: no answer within 25 s |
+| 041008 | Cantiano | website unreachable | – | – | website: no answer within 25 s |
 | 041010 | Cartoceto | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 041013 | Fano | unknown platform | [www.comune.fano.pu.it](https://www.comune.fano.pu.it/Amministrazione-Trasparente) | www.comune.fano.pu.it | – |
+| 041018 | Frontone | website unreachable | – | – | website: no answer within 25 s |
 | 041019 | Gabicce Mare | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 041020 | Gradara | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 041023 | Macerata Feltria | robots blocked | [dgegovpa.it](https://dgegovpa.it/Macerata/AmministrazioneTrasparente/AmministrazioneTrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
@@ -2427,8 +2433,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 041034 | Montefelcino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 041035 | Monte Grimano Terme | robots blocked | [montegrimanoterme.halleyegov.it](https://montegrimanoterme.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 041041 | Peglio | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 041043 | Pergola | website unreachable | – | – | website: no answer within 25 s |
 | 041047 | Piandimeleto | robots blocked | [piandimeleto.halleyegov.it](https://piandimeleto.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 041057 | Sant'Angelo in Vado | robots blocked | [santangeloinvadoegov.halleyas.com](https://santangeloinvadoegov.halleyas.com/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 041058 | Sant'Ippolito | website unreachable | – | – | website: no answer within 25 s |
 | 041061 | Serra Sant'Abbondio | no transparency link | – | server: ESF | no link to 'Amministrazione trasparente' on the home page |
 | 041065 | Tavullia | robots blocked | [tavullia.halleyegov.it](https://tavullia.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 041067 | Urbino | robots blocked | [urbino.halleyegov.it](https://urbino.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
@@ -2436,6 +2444,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 041070 | Terre Roveresche | no transparency link | – | server: nginx | no link to 'Amministrazione trasparente' on the home page |
 | 042003 | Arcevia | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 042004 | Barbara | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 042005 | Belvedere Ostrense | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
 | 042007 | Camerata Picena | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 042008 | Castelbellino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 042011 | Castelleone di Suasa | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
@@ -2457,6 +2466,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 042046 | Serra De' Conti | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 042049 | Staffolo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 042050 | Trecastelli | robots blocked | [servizi.comune.trecastelli.an.it](https://servizi.comune.trecastelli.an.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
+| 043007 | Camerino | website unreachable | – | server: nginx | website: anti-bot challenge page instead of content (retry later) |
 | 043016 | Esanatoglia | robots blocked | [esanatoglia.halleyegov.it](https://esanatoglia.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 043024 | Matelica | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 044001 | Acquasanta Terme | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -2464,6 +2474,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 044015 | Comunanza | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 044016 | Cossignano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 044023 | Grottammare | robots blocked | [servizionline.comune.grottammare.ap.it](https://servizionline.comune.grottammare.ap.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200286) | servizionline.comune.grottammare.ap.it | transparency page: robots.txt forbids automated access |
+| 044027 | Maltignano | website unreachable | – | – | website: no answer within 25 s |
 | 044032 | Montalto delle Marche | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 044038 | Montegallo | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 044044 | Montemonaco | website unreachable | – | – | no usable website address in IndicePA |
@@ -2543,7 +2554,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 051017 | Cortona | unknown platform | [www.comunedicortona.com](https://www.comunedicortona.com/trasparenza/) | concrete5 - 8.5.4 | – |
 | 051018 | Foiano della Chiana | unknown platform | [www.comune.foiano.ar.it](https://www.comune.foiano.ar.it/amministrazione-trasparente) | www.comune.foiano.ar.it | – |
 | 051020 | Loro Ciuffenna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 051023 | Montemignaio | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) |
+| 051023 | Montemignaio | website unreachable | – | – | website: no answer within 25 s |
 | 051027 | Ortignano Raggiolo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 051030 | Pieve Santo Stefano | unknown platform | [comune.pievesantostefano.ar.it](https://comune.pievesantostefano.ar.it/amministrazione-trasparente) | comune.pievesantostefano.ar.it | – |
 | 051035 | Sestino | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
@@ -2580,11 +2591,12 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 054010 | Cerreto di Spoleto | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054011 | Citerna | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 054012 | Citta' della Pieve | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
-| 054016 | Costacciaro | website unreachable | – | – | website: no answer within 25 s |
+| 054016 | Costacciaro | website unreachable | – | – | website: connection refused or reset (No route to host) |
 | 054018 | Foligno | unknown platform | [comune.foligno.pg.it](https://comune.foligno.pg.it/amministrazione-trasparente/) | All in One SEO (AIOSEO) 5.0.7 | – |
 | 054020 | Fratta Todina | website unreachable | – | – | website: no answer within 25 s |
 | 054021 | Giano dell'Umbria | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054022 | Gualdo Cattaneo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 054025 | Lisciano Niccone | website unreachable | – | server: nginx | website: anti-bot challenge page instead of content (retry later) |
 | 054026 | Magione | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054028 | Massa Martana | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054029 | Monte Castello di Vibio | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=e054029&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
@@ -2596,6 +2608,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 054038 | Passignano sul Trasimeno | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054039 | Perugia | unknown platform | [www.comune.perugia.it](https://www.comune.perugia.it/amministrazione/amministrazione-trasparente/) | www.comune.perugia.it | transparency page: HTTP 302 |
 | 054040 | Piegaro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
+| 054041 | Pietralunga | website unreachable | – | server: nginx/1.31.9 | website: anti-bot challenge page instead of content (retry later) |
 | 054042 | Poggiodomo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054043 | Preci | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054044 | San Giustino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -7477,7 +7490,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 024123 | Val Liona | [www.comune.valliona.vi.it](https://www.comune.valliona.vi.it/) | – | – | – |
 | 024124 | Barbarano Mossano | [www.comune.barbaranomossano.vi.it](https://www.comune.barbaranomossano.vi.it/) | – | comuneweb | none |
 | 024125 | Valbrenta | [www.comune.valbrenta.vi.it](https://www.comune.valbrenta.vi.it/) | – | – | – |
-| 024126 | Colceresa | [www.comune.colceresa.vi.it](https://www.comune.colceresa.vi.it/) | wordpress-agid | – | – |
+| 024126 | Colceresa | [www.comune.colceresa.vi.it](https://www.comune.colceresa.vi.it/) | – | – | – |
 | 024127 | Lusiana Conco | [www.comune.lusianaconco.vi.it](https://www.comune.lusianaconco.vi.it/) | – | – | – |
 | 024128 | SOVIZZO | [www.comune.sovizzo.vi.it](https://www.comune.sovizzo.vi.it/) | – | – | – |
 | 024129 | Castegnero Nanto | [www.comune.castegneronanto.vi.it](https://www.comune.castegneronanto.vi.it/home) | – | – | – |
@@ -7653,7 +7666,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 027016 | Fossalta di Portogruaro | [www.comune.fossaltadiportogruaro.ve.it](https://www.comune.fossaltadiportogruaro.ve.it/) | – | – | – |
 | 027017 | Fosso' | [www.comune.fosso.ve.it](https://www.comune.fosso.ve.it/) | – | comuneweb | none |
 | 027018 | Gruaro | [www.comune.gruaro.ve.it](https://www.comune.gruaro.ve.it/) | – | – | – |
-| 027019 | Jesolo | [www.comune.jesolo.ve.it](https://www.comune.jesolo.ve.it/) | – | – | – |
+| 027019 | Jesolo | [www.comune.jesolo.ve.it](https://www.comune.jesolo.ve.it/) | wordpress-agid | wordpress-agid | available |
 | 027020 | Marcon | [www.comune.marcon.ve.it](https://www.comune.marcon.ve.it/) | – | – | – |
 | 027021 | Martellago | [www.comune.martellago.ve.it](https://www.comune.martellago.ve.it/) | – | comuneweb | none |
 | 027022 | Meolo | [www.comune.meolo.ve.it](https://www.comune.meolo.ve.it/) | – | – | – |
@@ -7737,7 +7750,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 028060 | Padova | [www.comune.padova.it](https://www.comune.padova.it/) | – | – | – |
 | 028061 | Pernumia | [www.comune.pernumia.pd.it](https://www.comune.pernumia.pd.it/) | – | – | – |
 | 028062 | Piacenza D'Adige | [www.comune.piacenza-d-adige.pd.it](https://www.comune.piacenza-d-adige.pd.it/) | – | – | – |
-| 028063 | Piazzola Sul Brenta | [www.comune.piazzolasulbrenta.pd.it](https://www.comune.piazzolasulbrenta.pd.it/) | wordpress-agid | soluzionipa-openweb | none |
+| 028063 | Piazzola Sul Brenta | [www.comune.piazzolasulbrenta.pd.it](https://www.comune.piazzolasulbrenta.pd.it/) | – | – | – |
 | 028064 | Piombino Dese | [www.comune.piombinodese.pd.it](https://www.comune.piombinodese.pd.it/) | – | comuneweb | none |
 | 028065 | Piove di Sacco | [www.comune.piovedisacco.pd.it](https://www.comune.piovedisacco.pd.it/it) | municipium | maggioli-jcitygov | available |
 | 028066 | Polverara | [www.comune.polverara.pd.it](https://www.comune.polverara.pd.it/home) | – | – | – |
@@ -7748,7 +7761,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 028071 | Rovolon | [www.comune.rovolon.pd.it](https://www.comune.rovolon.pd.it/) | – | – | – |
 | 028072 | Rubano | [www.comune.rubano.pd.it](https://www.comune.rubano.pd.it/it) | municipium | maggioli-jcitygov | available |
 | 028073 | Saccolongo | [www.comune.saccolongo.pd.it](https://www.comune.saccolongo.pd.it/) | – | – | – |
-| 028075 | San Giorgio delle Pertiche | [www.comune.sangiorgiodellepertiche.pd.it](https://www.comune.sangiorgiodellepertiche.pd.it/) | wordpress-agid | halley | planned |
+| 028075 | San Giorgio delle Pertiche | [www.comune.sangiorgiodellepertiche.pd.it](https://www.comune.sangiorgiodellepertiche.pd.it/) | – | – | – |
 | 028076 | San Giorgio In Bosco | [www.comune.sangiorgioinbosco.pd.it](https://www.comune.sangiorgioinbosco.pd.it/) | – | – | – |
 | 028077 | San Martino di Lupari | [www.comune.sanmartinodilupari.pd.it](https://www.comune.sanmartinodilupari.pd.it/) | – | – | – |
 | 028078 | San Pietro In Gu | [www.comune.sanpietroingu.pd.it](https://www.comune.sanpietroingu.pd.it/) | – | – | – |
@@ -8298,12 +8311,12 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 040046 | Sogliano al Rubicone | [www.comune.sogliano.fc.it](https://www.comune.sogliano.fc.it/it) | municipium | – | – |
 | 040049 | Tredozio | [www.comune.tredozio.fc.it](https://www.comune.tredozio.fc.it/) | – | – | – |
 | 040050 | Verghereto | [www.comune.verghereto.fc.it](https://www.comune.verghereto.fc.it/) | – | – | – |
-| 041001 | Acqualagna | [comune.acqualagna.ps.it](https://comune.acqualagna.ps.it/) | wordpress-agid | halley | planned |
-| 041002 | Apecchio | [comune.apecchio.ps.it](https://comune.apecchio.ps.it/) | wordpress-agid | halley | planned |
+| 041001 | Acqualagna | [www.comune.acqualagna.ps.it](https://www.comune.acqualagna.ps.it/) | – | – | – |
+| 041002 | Apecchio | [www.comune.apecchio.ps.it](https://www.comune.apecchio.ps.it/) | – | – | – |
 | 041005 | Belforte all'Isauro | [comune.belforte.pu.it](https://comune.belforte.pu.it/) | – | halley | planned |
 | 041006 | Borgo Pace | [comune.borgo-pace.pu.it](https://comune.borgo-pace.pu.it/) | – | halley | planned |
-| 041007 | Cagli | [comune.cagli.ps.it](https://comune.cagli.ps.it/) | wordpress-agid | halley | planned |
-| 041008 | Cantiano | [comune.cantiano.pu.it](https://comune.cantiano.pu.it/) | wordpress-agid | halley | planned |
+| 041007 | Cagli | [www.comune.cagli.ps.it](https://www.comune.cagli.ps.it/) | – | – | – |
+| 041008 | Cantiano | [www.comune.cantiano.pu.it](https://www.comune.cantiano.pu.it/) | – | – | – |
 | 041009 | Carpegna | [www.comune.carpegna.pu.it](https://www.comune.carpegna.pu.it/) | – | dg-egov | none |
 | 041010 | Cartoceto | [www.comune.cartoceto.pu.it](https://www.comune.cartoceto.pu.it/) | halley | halley | planned |
 | 041013 | Fano | [www.comune.fano.pu.it](https://www.comune.fano.pu.it/) | opencity | – | – |
@@ -8311,7 +8324,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 041015 | Fossombrone | [www.comune.fossombrone.ps.it](https://www.comune.fossombrone.ps.it/) | – | halley | planned |
 | 041016 | Fratte Rosa | [comune.fratte-rosa.pu.it](https://comune.fratte-rosa.pu.it/) | – | halley | planned |
 | 041017 | Frontino | [comune.frontino.pu.it](https://comune.frontino.pu.it/) | – | halley | planned |
-| 041018 | Frontone | [comune.frontone.pu.it](https://comune.frontone.pu.it/) | wordpress-agid | halley | planned |
+| 041018 | Frontone | [www.comune.frontone.pu.it](https://www.comune.frontone.pu.it/) | – | – | – |
 | 041019 | Gabicce Mare | [www.comune.gabicce-mare.pu.it](https://www.comune.gabicce-mare.pu.it/) | halley | halley | planned |
 | 041020 | Gradara | [www.comune.gradara.pu.it](https://www.comune.gradara.pu.it/) | halley | halley | planned |
 | 041021 | Isola del Piano | [comune.isola-del-piano.ps.it](https://comune.isola-del-piano.ps.it/) | – | halley | planned |
@@ -8329,7 +8342,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 041036 | Montelabbate | [comune.montelabbate.pu.it](https://comune.montelabbate.pu.it/) | – | soluzionipa-openweb | none |
 | 041038 | Monte Porzio | [comune.monte-porzio.pu.it](https://comune.monte-porzio.pu.it/) | – | halley | planned |
 | 041041 | Peglio | [www.comune.peglio.pu.it](https://www.comune.peglio.pu.it/) | – | – | – |
-| 041043 | Pergola | [www.comune.pergola.pu.it](https://www.comune.pergola.pu.it/) | wordpress-agid | halley | planned |
+| 041043 | Pergola | [www.comune.pergola.pu.it](https://www.comune.pergola.pu.it/) | – | – | – |
 | 041044 | Pesaro | [www.comune.pesaro.pu.it](https://www.comune.pesaro.pu.it/) | – | maggioli-jcitygov | available |
 | 041045 | Petriano | [comune.petriano.pu.it](https://comune.petriano.pu.it/) | – | halley | planned |
 | 041047 | Piandimeleto | [comune.piandimeleto.pu.it](https://comune.piandimeleto.pu.it/) | – | halley | planned |
@@ -8338,7 +8351,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 041051 | San Costanzo | [www.comune.san-costanzo.pu.it](https://www.comune.san-costanzo.pu.it/) | – | halley | planned |
 | 041054 | San Lorenzo in Campo | [comune.sanlorenzoincampo.pu.it](https://comune.sanlorenzoincampo.pu.it/) | – | halley | planned |
 | 041057 | Sant'Angelo in Vado | [comune.santangeloinvado.pu.it](https://comune.santangeloinvado.pu.it/) | – | halley | planned |
-| 041058 | Sant'Ippolito | [comune.santippolito.pu.it](https://comune.santippolito.pu.it/) | wordpress-agid | halley | planned |
+| 041058 | Sant'Ippolito | [www.comune.santippolito.pu.it](https://www.comune.santippolito.pu.it/) | – | – | – |
 | 041061 | Serra Sant'Abbondio | [accounts.google.com](https://accounts.google.com/v3/signin/rejected?continue=https://mail.google.com/mail/u/0/&dsh=S1008789303:1797790027699649&emr=1&flowEntry=ServiceLogin&flowName=WebLiteSignIn&followup=https://mail.google.com/mail/u/0/&osid=1&rhlk=js&rrk=47&service=mail) | – | – | – |
 | 041064 | Tavoleto | [comune.tavoleto.pu.it](https://comune.tavoleto.pu.it/) | – | halley | planned |
 | 041065 | Tavullia | [comune.tavullia.pu.it](https://comune.tavullia.pu.it/) | – | halley | planned |
@@ -8352,7 +8365,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 042002 | Ancona | [www.comune.ancona.it](https://www.comune.ancona.it/it) | municipium | maggioli-jcitygov | available |
 | 042003 | Arcevia | [www.comune.arcevia.an.it](https://www.comune.arcevia.an.it/) | halley | halley | planned |
 | 042004 | Barbara | [www.comune.barbara.an.it](https://www.comune.barbara.an.it/) | halley | halley | planned |
-| 042005 | Belvedere Ostrense | [www.comune.belvedere.an.it](https://www.comune.belvedere.an.it/) | wordpress | halley | planned |
+| 042005 | Belvedere Ostrense | [www.comune.belvedere.an.it](https://www.comune.belvedere.an.it/) | – | – | – |
 | 042006 | Camerano | [comune.camerano.an.it](https://comune.camerano.an.it/) | wordpress-agid | halley | planned |
 | 042007 | Camerata Picena | [www.comune.cameratapicena.an.it](https://www.comune.cameratapicena.an.it/) | halley | halley | planned |
 | 042008 | Castelbellino | [www.comune.castelbellino.an.it](https://www.comune.castelbellino.an.it/) | halley | halley | planned |
@@ -8400,7 +8413,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 043004 | Belforte del Chienti | [www.comune.belfortedelchienti.mc.it](https://www.comune.belfortedelchienti.mc.it/) | wordpress-agid | halley | planned |
 | 043005 | Bolognola | [www.comune.bolognola.mc.it](https://www.comune.bolognola.mc.it/) | wordpress-agid | wordpress-agid | available |
 | 043006 | Caldarola | [www.comune.caldarola.mc.it](https://www.comune.caldarola.mc.it/) | wordpress-agid | halley | planned |
-| 043007 | Camerino | [www.comune.camerino.mc.it](https://www.comune.camerino.mc.it/) | wordpress-agid | halley | planned |
+| 043007 | Camerino | [www.comune.camerino.mc.it](https://www.comune.camerino.mc.it/) | – | – | – |
 | 043008 | Camporotondo di Fiastrone | [www.comune.camporotondodifiastrone.mc.it](https://www.comune.camporotondodifiastrone.mc.it/) | wordpress-agid | wordpress-agid | available |
 | 043009 | Castelraimondo | [www.comune.castelraimondo.mc.it](https://www.comune.castelraimondo.mc.it/) | wordpress-agid | wordpress-agid | available |
 | 043010 | Castelsantangelo Sul Nera | [www.comune.castelsantangelosulnera.mc.it](https://www.comune.castelsantangelosulnera.mc.it/) | wordpress-agid | wordpress-agid | available |
@@ -8466,7 +8479,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 044020 | Folignano | [www.comune.folignano.ap.it](https://www.comune.folignano.ap.it/) | wordpress | halley | planned |
 | 044021 | Force | [www.comune.force.ap.it](https://www.comune.force.ap.it/it) | municipium | halley | planned |
 | 044023 | Grottammare | [www.comune.grottammare.ap.it](https://www.comune.grottammare.ap.it/) | wordpress-agid | – | – |
-| 044027 | Maltignano | [comune.maltignano.ap.it](https://comune.maltignano.ap.it/) | wordpress-agid | halley | planned |
+| 044027 | Maltignano | [www.comune.maltignano.ap.it](https://www.comune.maltignano.ap.it/) | – | – | – |
 | 044029 | Massignano | [comune.massignano.ap.it](https://comune.massignano.ap.it/) | – | halley | planned |
 | 044031 | Monsampolo del Tronto | [www.comune.monsampolodeltronto.ap.it](https://www.comune.monsampolodeltronto.ap.it/it) | municipium | etrasparenza | none |
 | 044032 | Montalto delle Marche | [www.comune.montaltodellemarche.ap.it](https://www.comune.montaltodellemarche.ap.it/) | halley | halley | planned |
@@ -8773,7 +8786,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 054022 | Gualdo Cattaneo | [www.comune.gualdocattaneo.pg.it](https://www.comune.gualdocattaneo.pg.it/) | halley | halley | planned |
 | 054023 | Gualdo Tadino | [comune.gualdo-tadino.pg.it](https://comune.gualdo-tadino.pg.it/) | – | halley | planned |
 | 054024 | Gubbio | [www.comune.gubbio.pg.it](https://www.comune.gubbio.pg.it/it) | municipium | maggioli-jcitygov | available |
-| 054025 | Lisciano Niccone | [comune.liscianoniccone.pg.it](https://comune.liscianoniccone.pg.it/) | – | halley | planned |
+| 054025 | Lisciano Niccone | [www.lisciano.org](https://www.lisciano.org/) | – | – | – |
 | 054026 | Magione | [www.comune.magione.pg.it](https://www.comune.magione.pg.it/) | halley | halley | planned |
 | 054027 | Marsciano | [www.comune.marsciano.pg.it](https://www.comune.marsciano.pg.it/it) | municipium | maggioli-jcitygov | available |
 | 054028 | Massa Martana | [www.comune.massamartana.pg.it](https://www.comune.massamartana.pg.it/) | halley | halley | planned |
@@ -8789,7 +8802,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 054038 | Passignano sul Trasimeno | [www.comune.passignano-sul-trasimeno.pg.it](https://www.comune.passignano-sul-trasimeno.pg.it/) | halley | halley | planned |
 | 054039 | Perugia | [www.comune.perugia.it](https://www.comune.perugia.it/) | wordpress-agid | – | – |
 | 054040 | Piegaro | [www.comune.piegaro.pg.it](https://www.comune.piegaro.pg.it/) | halley | halley | planned |
-| 054041 | Pietralunga | [www.pietralunga.it](https://www.pietralunga.it/) | joomla | halley | planned |
+| 054041 | Pietralunga | [www.pietralunga.it](https://www.pietralunga.it/) | – | – | – |
 | 054042 | Poggiodomo | [www.comune.poggiodomo.pg.it](https://www.comune.poggiodomo.pg.it/) | halley | halley | planned |
 | 054043 | Preci | [www.comune.preci.pg.it](https://www.comune.preci.pg.it/) | halley | halley | planned |
 | 054044 | San Giustino | [www.comune.sangiustino.pg.it](https://www.comune.sangiustino.pg.it/) | halley | halley | planned |

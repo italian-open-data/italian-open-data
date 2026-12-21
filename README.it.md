@@ -27,11 +27,11 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **7893** |
-| Dataset censiti | **74994** su 236790 (31,7 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 13609 · 2718 · 2 · 58665 |
+| Dataset censiti | **75105** su 236790 (31,7 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 13609 · 2720 · 2 · 58774 |
 | Link controllati | 57652, funzionanti **70,8 %** |
 | File leggibili da una macchina | **1,9 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
-| Chiusi ai robot | **3329** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
+| Chiusi ai robot | **3326** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
 
 | Comune | Indice di pubblicazione | Indice di copertura | Censimento |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Acquafondata 🔒 | 0 | 0 | 40 % |
 | Acquaformosa | 0 | 0 | 36,7 % |
 | Acquafredda | – | – | 0 % |
-| Acqualagna 🔒 | 0 | 0 | 40 % |
+| Acqualagna 🔒 | 0 | 0 | 70 % |
 | Acquanegra Cremonese | 46,7 | 75 | 26,7 % |
 | Acquanegra sul Chiese | – | – | 0 % |
 | Acquapendente | 66,7 | 100 | 40 % |
@@ -303,7 +303,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Anzola D'Ossola | – | – | 0 % |
 | Anzola dell'Emilia | – | – | 0 % |
 | Aosta 🔒 | 0 | 0 | 40 % |
-| Apecchio 🔒 | 0 | 0 | 40 % |
+| Apecchio 🔒 | 0 | 0 | 70 % |
 | Apice 🔒 | 0 | 0 | 70 % |
 | Apiro | – | – | 0 % |
 | Apollosa 🔒 | 0 | 0 | 40 % |
@@ -655,7 +655,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Belsito 🔒 | 0 | 0 | 70 % |
 | Belvedere Langhe | 0 | 0 | 26,7 % |
 | Belvedere Marittimo | 50,7 | 90 | 33,3 % |
-| Belvedere Ostrense 🔒 | 0 | 0 | 40 % |
+| Belvedere Ostrense 🔒 | 0 | 0 | 70 % |
 | Belvedere di Spinello | 26,9 | 50 | 26,7 % |
 | Belveglio | – | – | 0 % |
 | Belvi' | – | – | 0 % |
@@ -1066,7 +1066,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Caerano di San Marco 🔒 | 0 | 0 | 40 % |
 | Cafasse | – | – | 0 % |
 | Caggiano | – | – | 0 % |
-| Cagli 🔒 | 0 | 0 | 40 % |
+| Cagli 🔒 | 0 | 0 | 70 % |
 | Cagliari | – | – | 0 % |
 | Caglio | – | – | 0 % |
 | Cagnano Amiterno 🔒 | 0 | 0 | 40 % |
@@ -1160,7 +1160,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Camerata Nuova 🔒 | 0 | 0 | 70 % |
 | Camerata Picena 🔒 | 0 | 0 | 70 % |
 | Cameri | – | – | 0 % |
-| Camerino 🔒 | 0 | 0 | 40 % |
+| Camerino 🔒 | 0 | 0 | 70 % |
 | Camerota | – | – | 0 % |
 | Camigliano | 30,1 | 42,9 | 23,3 % |
 | Camini 🔒 | 0 | 0 | 70 % |
@@ -1285,7 +1285,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cantarana | 0 | 0 | 30 % |
 | Cantello | – | – | 0 % |
 | Canterano 🔒 | 0 | 0 | 70 % |
-| Cantiano 🔒 | 0 | 0 | 40 % |
+| Cantiano 🔒 | 0 | 0 | 70 % |
 | Cantoira | – | – | 0 % |
 | Cantu' 🔒 | 0 | 0 | 70 % |
 | Canzano | – | – | 0 % |
@@ -2209,7 +2209,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Cogollo del Cengio 🔒 | 0 | 0 | 70 % |
 | Cogorno 🔒 | 0 | 0 | 70 % |
 | Colazza | – | – | 0 % |
-| Colceresa 🔒 | 0 | 0 | 40 % |
+| Colceresa 🔒 | 0 | 0 | 70 % |
 | Colere 🔒 | 0 | 0 | 70 % |
 | Colfelice | – | – | 0 % |
 | Coli 🔒 | 0 | 0 | 70 % |
@@ -2931,7 +2931,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Frisanco 🔒 | 0 | 0 | 70 % |
 | Front Canavese | – | – | 0 % |
 | Frontino 🔒 | 0 | 0 | 40 % |
-| Frontone 🔒 | 0 | 0 | 40 % |
+| Frontone 🔒 | 0 | 0 | 70 % |
 | Frosinone 🔒 | 0 | 0 | 40 % |
 | Frosolone 🔒 | 0 | 0 | 40 % |
 | Frossasco | – | – | 0 % |
@@ -3376,7 +3376,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Jerago con Orago | 57 | 100 | 36,7 % |
 | Jerzu 🔒 | 0 | 0 | 40 % |
 | Jesi | – | – | 0 % |
-| Jesolo 🔒 | 0 | 0 | 70 % |
+| Jesolo | 0 | 0 | 6,7 % |
 | Jolanda di Savoia 🔒 | 0 | 0 | 70 % |
 | Jonadi 🔒 | 0 | 0 | 70 % |
 | Joppolo | 30 | 50 | 6,7 % |
@@ -3558,7 +3558,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Lipomo 🔒 | 0 | 0 | 70 % |
 | Liscate | – | – | 0 % |
 | Liscia 🔒 | 0 | 0 | 70 % |
-| Lisciano Niccone 🔒 | 0 | 0 | 40 % |
+| Lisciano Niccone 🔒 | 0 | 0 | 70 % |
 | Lisio | – | – | 0 % |
 | Lissone 🔒 | 0 | 0 | 70 % |
 | Liveri | – | – | 0 % |
@@ -3752,7 +3752,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Malnate | – | – | 0 % |
 | Malo | – | – | 0 % |
 | Malonno | – | – | 0 % |
-| Maltignano 🔒 | 0 | 0 | 40 % |
+| Maltignano 🔒 | 0 | 0 | 70 % |
 | Malvagna | 30,6 | 72,7 | 36,7 % |
 | Malvicino | 5,2 | 9,1 | 36,7 % |
 | Malvito | 42,6 | 66,7 | 40 % |
@@ -4989,7 +4989,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pereto 🔒 | 0 | 0 | 40 % |
 | Perfugas 🔒 | 0 | 0 | 40 % |
 | Pergine Valsugana | – | – | 0 % |
-| Pergola 🔒 | 0 | 0 | 40 % |
+| Pergola 🔒 | 0 | 0 | 70 % |
 | Perinaldo | 0 | 0 | 30 % |
 | Perito 🔒 | 0 | 0 | 70 % |
 | Perledo 🔒 | 0 | 0 | 40 % |
@@ -5090,7 +5090,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Piazza Brembana | – | – | 0 % |
 | Piazza al Serchio | – | – | 0 % |
 | Piazzatorre | – | – | 0 % |
-| Piazzola Sul Brenta 🔒 | 0 | 0 | 40 % |
+| Piazzola Sul Brenta 🔒 | 0 | 0 | 70 % |
 | Piazzolo | – | – | 0 % |
 | Picciano 🔒 | 0 | 0 | 70 % |
 | Picerno 🔒 | 0 | 0 | 70 % |
@@ -5117,7 +5117,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Pietraferrazzana 🔒 | 0 | 0 | 40 % |
 | Pietrafitta | – | – | 0 % |
 | Pietragalla | 0 | 0 | 36,7 % |
-| Pietralunga 🔒 | 0 | 0 | 40 % |
+| Pietralunga 🔒 | 0 | 0 | 70 % |
 | Pietramelara 🔒 | 0 | 0 | 40 % |
 | Pietramontecorvino | 47,3 | 75 | 40 % |
 | Pietranico 🔒 | 0 | 0 | 70 % |
@@ -5758,7 +5758,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Roccasicura | – | – | 0 % |
 | Roccasparvera | 7,2 | 8,3 | 40 % |
 | Roccaspinalveti 🔒 | 0 | 0 | 70 % |
-| Roccastrada 🔒 | 54,3 | 75 | 40 % |
+| Roccastrada | 63,8 | 90 | 33,3 % |
 | Roccavaldina 🔒 | 0 | 0 | 40 % |
 | Roccaverano | 8 | 8,3 | 40 % |
 | Roccavignale | 0 | 0 | 30 % |
@@ -5979,7 +5979,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Samarate 🔒 | 0 | 0 | 40 % |
 | Samassi 🔒 | 0 | 0 | 70 % |
 | Samatzai 🔒 | 0 | 0 | 70 % |
-| Sambuca Pistoiese 🔒 | 7,7 | 16,7 | 40 % |
+| Sambuca Pistoiese | 11,6 | 22,2 | 30 % |
 | Sambuca di Sicilia | 18,3 | 28,6 | 23,3 % |
 | Sambuci | – | – | 0 % |
 | Sambuco | – | – | 0 % |
@@ -6103,7 +6103,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | San Giorgio a Liri 🔒 | 0 | 0 | 40 % |
 | San Giorgio del Sannio 🔒 | 0 | 0 | 70 % |
 | San Giorgio della Richinvelda | – | – | 0 % |
-| San Giorgio delle Pertiche 🔒 | 0 | 0 | 40 % |
+| San Giorgio delle Pertiche 🔒 | 0 | 0 | 70 % |
 | San Giorgio di Lomellina | 58 | 88,9 | 30 % |
 | San Giorgio di Nogaro | – | – | 0 % |
 | San Giorgio di Piano | – | – | 0 % |
@@ -6412,7 +6412,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Sant'Eusanio del Sangro 🔒 | 0 | 0 | 70 % |
 | Sant'Ilario D'Enza | – | – | 0 % |
 | Sant'Ilario dello Ionio | 55,3 | 91,7 | 40 % |
-| Sant'Ippolito 🔒 | 0 | 0 | 40 % |
+| Sant'Ippolito 🔒 | 0 | 0 | 70 % |
 | Sant'Olcese 🔒 | 0 | 0 | 40 % |
 | Sant'Omero | – | – | 0 % |
 | Sant'Omobono Terme 🔒 | 0 | 0 | 70 % |
@@ -7933,7 +7933,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
-**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 4821, il robots.txt vieta l'accesso automatico per 1364, sito irraggiungibile dal cloud per 1068 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 4808, il robots.txt vieta l'accesso automatico per 1364, sito irraggiungibile dal cloud per 1082 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->

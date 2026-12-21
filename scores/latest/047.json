@@ -1,7 +1,7 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T06:51:44+00:00",
+  "generated_at": "2026-12-21T07:45:31+00:00",
   "reference_date": "2026-12-21",
   "links_checked_at": "2026-12-21T06:51:57+00:00",
   "municipalities": [
@@ -5444,7 +5444,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T18:15:21+00:00"
+        "surveyed_at": "2026-12-21T07:36:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7572,7 +7572,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T18:15:24+00:00"
+        "surveyed_at": "2026-12-21T07:37:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9906,11 +9906,11 @@
       "region": "Toscana",
       "size_class": "small",
       "directory": "territories/09-toscana/047-pistoia/047018-sambuca-pistoiese",
-      "publication_index": 7.7,
-      "coverage_index": 16.7,
-      "census_progress": 40,
+      "publication_index": 11.6,
+      "coverage_index": 22.2,
+      "census_progress": 30,
       "categories": {
-        "A": 7.7,
+        "A": 11.6,
         "B": null,
         "C": null
       },
@@ -9918,14 +9918,8 @@
       "published": 2,
       "missing": 7,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 3,
-      "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T18:15:34+00:00"
-      },
+      "to_verify": 21,
+      "unreadable": 0,
       "links_total": 6,
       "links_working": 6,
       "datasets": [
@@ -9937,9 +9931,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -9947,9 +9940,7 @@
           "available_anywhere": false,
           "record_file": "territories/09-toscana/047-pistoia/047018-sambuca-pistoiese/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -9959,9 +9950,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -9969,9 +9959,7 @@
           "available_anywhere": false,
           "record_file": "territories/09-toscana/047-pistoia/047018-sambuca-pistoiese/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -9981,9 +9969,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -9991,9 +9978,7 @@
           "available_anywhere": false,
           "record_file": "territories/09-toscana/047-pistoia/047018-sambuca-pistoiese/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -12155,7 +12140,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-20T18:15:43+00:00"
+        "surveyed_at": "2026-12-21T07:37:13+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12765,7 +12750,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
-        "surveyed_at": "2026-12-20T18:15:53+00:00"
+        "surveyed_at": "2026-12-21T07:37:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,

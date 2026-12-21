@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T02:27:00+00:00",
+  "updated_at": "2026-12-21T07:43:20+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -26255,10 +26255,10 @@
       "name": "Uras",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizi.comune.uras.or.it/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700",
-      "discovered_at": "2026-12-21T02:53:38+00:00",
+      "discovered_at": "2026-12-21T07:44:00+00:00",
       "problem": "transparency root: The response ended prematurely. (ResponseEnded)",
       "reason": "unreachable",
-      "failures": 3,
+      "failures": 4,
       "datasets": []
     },
     {

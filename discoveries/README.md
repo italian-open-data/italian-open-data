@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-21 06:35 UTC · 1939 municipalities · sections map v0.1
+Updated 2026-12-21 07:43 UTC · 1940 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -840,13 +840,13 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Casalmorano | **2027** PDF | **2025** PDF | **2026*** PDF | **2026-Q3** PDF | **2025** | **2026** PDF | **2026*** PDF | **2024** PDF | **2027** PDF | **current** P7M+PDF | **current** PDF | **2026** PDF |
 | Casteldidone | **2027** | **2025** | **2025*** PDF | **2026*** PDF | **2024** | **2024** PDF | (no period) | **2021** CSV | **2023** PDF | **current** P7M+PDF | **current** PDF | **2025** P7M+PDF |
 | Castelverde | transparency root: HTTP 404 | | | | | | | | | | | |
-| Corte de' Cortesi con Cignone | transparency root: HTTP 404 | | | | | | | | | | | |
+| Corte de' Cortesi con Cignone | transparency root: no answer within 25 s | | | | | | | | | | | |
 | Crema | **2026** P7M+PDF+XLSX | **2025** P7M+PDF | **2026-Q3** XLSX | **2026-Q3** PDF | **2026** | **2024** PDF | **2026*** PDF | **2022** PDF | **2027** P7M+PDF | ∅ | – | **2026** P7M+PDF |
 | Formigara | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
 | Gabbioneta Binanuova | **2026** | **2025** | **2026*** | **2026*** | **2025** 2023+2024+2025 | **2023** | **2025*** | **2023** | **2023** | **current** PDF | **current** 2023 | ≠ |
 | Gerre de' Caprioli | ≠ | ≠ | **2026*** | **2026*** | **2026** | **2026** | **2026*** | **2022** | **2027** | **current** | **current** | **2025** |
 | Malagnino | **2027** | **2025** | **2026*** | **2026*** | (no period) | **2015** | **2017*** | (no period) | **2021** | **current** 2024+2026+4 | **current** PDF | ≠ |
-| Martignana di Po | transparency root: HTTP 404 | | | | | | | | | | | |
+| Martignana di Po | transparency root: no answer within 25 s | | | | | | | | | | | |
 | Offanengo | **2026** P7M+PDF+XLS | **2025** XLS+ZIP | **2026-Q2** CSV | **2026-Q2** PDF+PNG | **2026** | **2026** P7M+PDF | **2026-Q3** PDF | ∅ | **2026** P7M+PDF | **current** P7M+PDF | **current** ODT | **2026** P7M+PDF |
 | Paderno Ponchielli | **2025** PDF | **2023** PDF | **2024*** XLSX | **2026-Q3** PDF | **2026** | **2025** PDF | **2026-Q1** XLSX | **2025** PDF | **2025** PDF | **current** PDF | ∅ | **2025** PDF |
 | Pandino | transparency root: HTTP 404 | | | | | | | | | | | |
@@ -854,12 +854,12 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Pizzighettone | **2026** CSV+PDF | **2025** CSV+PDF | **2026-Q3** XLS | **2026-Q3** PDF | **2024** | **2026** PDF+XLS+XLSX | **2026-Q3** PDF | **2013** PDF | **2023** PDF | **current** P7M+PDF+XLSX | **current** PDF | **2026** PDF+XLS+XLSX |
 | Rivarolo del Re Ed Uniti | **2026** P7M+PDF | **2025** | **2025*** PDF | **2026*** PDF | **2025** | **2024** PDF | (no period) | **2022** CSV | **2026** PDF | **current** PDF | **current** PDF | **2023** PDF |
 | Rivolta D'Adda | **2026** | **2025** | **2026*** | **2026*** | (no period) | **2026** | **2025*** | (no period) | **2027** | **current** 2016+2017+2019+2020 | **current** | ≠ |
-| Romanengo | transparency root: HTTP 404 | | | | | | | | | | | |
+| Romanengo | transparency root: no answer within 25 s | | | | | | | | | | | |
 | San Daniele Po | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
 | Solarolo Rainerio | **2026** PDF | **2025** PDF | ∅ | **2026-Q2** PDF | ∅ | ∅ | **2026-Q2** PDF | **2024** PDF | **2025** PDF | **current** P7M+PDF+XLSX+ZIP | **current** PDF | **2026** PDF |
 | Soncino | **2027** PDF | **2024** PDF | **2025*** | **2026-Q3** PDF | **2027** | **2024** PDF | **2026-Q3** PDF | **2026** P7M+PDF | ∅ | **current** P7M+PDF | ∅ | **2025** P7M+PDF |
 | Soresina | **2027** P7M+PDF | **2025** XLS+ZIP | (no period) | **2026-Q3** PDF | **2027** | **2026** P7M | **2026-Q3** | **2024** P7M+PDF | **2024** P7M+PDF | **current** PDF | **current** P7M+PDF+ZIP | **2026** P7M+PDF+ZIP |
-| Spinadesco | transparency root: HTTP 404 | | | | | | | | | | | |
+| Spinadesco | transparency root: no answer within 25 s | | | | | | | | | | | |
 | Spineda | **2027** | **2025** | **2025*** PDF | **2026*** PDF | **2025** | **2024** PDF | (no period) | **2026** | **2026** PDF | **current** PDF | **current** PDF | **2023** PDF |
 | Vaiano Cremasco | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
 | Vailate | **2027** | **2025** | **2026-Q3** | **2026-Q3** | ∅ | **2027** | **2026*** | **2026** | ∅ | **current** | **current** | **2026** |
@@ -965,6 +965,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Cona | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
 | Eraclea | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
 | Fiesso d'Artico | **2026** P7M+PDF | **2025** CSV+P7M+PDF | **2025*** XLSX | **2026*** PDF | **2026** | **2026** P7M+PDF | **2026-Q3** PDF | **2023** P7M+PDF | **2023** P7M | **current** P7M+PDF | **current** P7M+PDF | **2026** P7M+PDF |
+| Jesolo | ? | ? | ? | ? | ? | ? | ? | ? | ? | ∅ | ∅ | ? |
 | Mirano | transparency root: HTTP 404 | | | | | | | | | | | |
 | Noventa di Piave | **2026** P7M+PDF | **2025** P7M+PDF | **2026-Q3** PDF | **2026-Q3** PDF | **2026** | **2024** PDF | **2024-Q4** PDF | **2023** PDF | **2027** P7M+PDF | **current** P7M+PDF | ∅ | **2026** DOCX+P7M+PDF |
 | Portogruaro | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
@@ -1238,7 +1239,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Allumiere | **2023** PDF | **2024** 2025 | **2025*** | **2024*** | **2025** PDF | **2025** | **2026*** | **2023** PDF | (no period) | **current** PDF | **current** | **2025** |
 | Ariccia | **2026** PDF | **2025** PDF | **2026*** CSV | **2026*** PDF | **2026** | **2025** P7M+PDF | **2026-Q1** PDF | **2025** P7M | **2025** PDF | **current** P7M+PDF | **current** PDF | **2026** PDF |
 | Carpineto Romano | **2026** DOCX+PDF+XLS | **2024** DOC+PDF | ∅ | **2021*** PDF | **2023** | **2026** DOC+PDF | **2026*** PDF | ∅ | **2023** XLS | **current** PDF | **current** PDF | **2026** DOC+PDF |
-| Castel Gandolfo | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Castel Gandolfo | transparency root: no answer within 25 s | | | | | | | | | | | |
 | Colonna | **2026** XLS+ZIP | **2025** XLS+ZIP | **2026-Q1** XLS | **2026-Q1** JPG | **2026** | **2025** PDF | **2026*** PDF | (no period) | ∅ | ∅ | **current** PDF | **2026** PDF+XLSX |
 | Formello | ≠ | ≠ | (no period) | **2025*** | (no period) | **2024** 2024 | **2025*** | **2023** ZIP | **2026** | **current** P7M+PDF+WAV | **current** | **2026** |
 | Genzano di Roma | ≠ | ≠ | **2026-Q3** PDF | **2026-Q3** PDF | **2026** | **2024** PDF | **2026*** PDF | **2026** P7M+PDF | **2025** P7M+PDF | **current** P7M+PDF+ZIP | **current** PDF | **2026** PDF |
@@ -1275,7 +1276,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | San Vittore del Lazio | ≠ | **2025** | **2023*** | **2025*** | **2026** | **2023** | **2022*** | **2024** | **2026** | ∅ | **current** | ≠ |
 | Settefrati | **2027** P7M+PDF | **2025** | **2026-Q2** | **2021*** | **2022** | **2025** | **2026*** | ∅ | **2021** | **current** | **current** P7M+PDF | ≠ |
 | Sora | **2026** P7M | **2025** P7M | **2026*** | **2026*** | **2026** | **2025** P7M | **2026-Q2** | **2026** | **2026** | **current** P7M+PDF | **current** | **2026** 2026+2028 |
-| Strangolagalli | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Strangolagalli | transparency root: no answer within 25 s | | | | | | | | | | | |
 | Trivigliano | – | – | **2025-Q3** | **2026-Q3** | – | **2026** 2028 | **2009*** | ∅ | ∅ | ∅ | ∅ | **2026** 2028 |
 | Vicalvi | **2027** P7M+PDF | **2025** P7M+PDF | **2026-Q2** | **2027*** | **2024** | **2025** | **2025*** | (no period) | **2026** | ∅ | **current** P7M+PDF | **2026** |
 | Villa Santa Lucia | **2026** 2025 | ≠ | **2026*** | **2025*** | **2026** 2026 | **2025** | **2025*** | **2025** | **2026** 114+2025 | **current** 2021+PDF | **current** 2026 | **2026** 2026 |
@@ -1358,7 +1359,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Silvi | **2027** PDF | ≠ | **2025*** PDF | **2026-Q1** PDF | **2027** | **2026** PDF | **2026-Q3** | **2023** CSV | **2027** PDF | **current** PDF | **current** PDF | **2026** PDF |
 | Collecorvino | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Moscufo | **2026** | **2025** | **2026*** | **2026*** | ∅ | **2024** | **2026*** | **2024** | **2023** | **current** PDF | **current** PDF | ≠ |
-| Pescara | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Pescara | transparency root: no answer within 25 s | | | | | | | | | | | |
 | Carpineto Sinello | ≠ | ≠ | **2023*** | **2025*** | **2026** 2025+2026 | **2026** 3 | **2025*** | **2025** | **2025** | **current** | **current** | **2026** 3 |
 | Casalbordino | ≠ | ≠ | **2024*** | **2024*** | **2026** | **2025** | **2026-Q1** | **2026** | **2027** | **current** 1+P7M+PDF | **current** PDF | **2026** |
 | Celenza sul Trigno | **2024** | **2023** PDF | **2025*** | **2025*** PDF | **2026** 2025 | **2026** | **2025*** | (no period) | (no period) | **current** | **current** 2024 | **2025** |
@@ -1950,7 +1951,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Giba | ∅ | ∅ | **2026-Q1** XLS | **2025-Q3** PDF | **2026** | **2024** PDF | **2026-Q3** PDF | ∅ | **2027** P7M+PDF | **current** PDF | ∅ | **2026** DOCX+PDF+XLSX |
 | Santadi | **2026** | **2025** | **2025*** | **2025*** | (no period) | **2026** 2028 | **2026-Q1** | (no period) | **2025** PDF | **current** | **current** | **2025** |
 
-Found: **14524** of 20208 dataset searches.
+Found: **14524** of 20220 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -31734,6 +31735,11 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://fiessodart
   - 2024: CONFERMA DELLA SOTTOSEZIONE 2.3 "RISCHI CORRUTTIVI E TRASPARENZA" DEL PIANO INTEGRATO DI AZIONE E ORGANIZZAZIONE (P.I.A.O.) 2024-2026 E APPROVAZIONE PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE (P.I.A.O.) 2025- 2027 · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE (P.I.A.O.) 2024- 2026 — 36 files (P7M, PDF)
   - 2023: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) TRIENNIO 2023-2025 — 18 files (P7M, PDF, ODS)
   - note: first page of 2 read (newest publications)
+
+### Jesolo (027019)
+
+Platform `wordpress-agid` · [Amministrazione trasparente](https://www.comune.jesolo.ve.it/amministrazione-trasparente/)
+
 
 ### Noventa di Piave (027027)
 
