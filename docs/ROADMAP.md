@@ -62,6 +62,8 @@ for buses, in real time.
   per municipality is enough for the game, and SQLite in the browser (sql.js, DuckDB-Wasm) for queries across
   municipalities.
 - Real time (GTFS-RT) cannot come from GitHub Actions (every 2 hours at best): it needs a server (see below).
+- **Extra, to weigh last:** the weather, shown in the same game style (rain, sun, snow over the city). It would come
+  from an open weather source, still to choose, read live by the game and not stored in the index.
 
 ## 5. The portal
 

@@ -63,6 +63,9 @@ periodicamente e, per gli autobus, in tempo reale.
   basta al gioco, e SQLite nel browser (sql.js, DuckDB-Wasm) per le ricerche tra più comuni.
 - Il tempo reale (GTFS-RT) non può venire dalle GitHub Actions (al massimo ogni 2 ore): serve un server (vedi
   sotto).
+- **Extra, da valutare per ultimo:** il meteo, mostrato nello stesso stile di gioco (pioggia, sole, neve sulla
+  città). Verrebbe da una fonte meteo aperta, ancora da scegliere, letta dal gioco in diretta e non salvata
+  nell'indice.
 
 ## 5. Il portale
 
