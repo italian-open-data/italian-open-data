@@ -45,6 +45,9 @@ public sealed class Platform
     /// </summary>
     public IReadOnlyList<string> MatchLink { get; init; } = [];
 
+    /// <summary>The vendor's own site, linked as a credit at the foot of its portals: never a municipality's section.</summary>
+    public IReadOnlyList<Regex> VendorHost { get; init; } = [];
+
     public bool Matches(Uri? uri, string? html, string? server = null) =>
         (uri is not null && (MatchesHost(uri) || MatchesLink(uri)))
         || (html is not null && MatchHtml.Concat(MatchLink).Any(m => html.Contains(m, StringComparison.OrdinalIgnoreCase)))
@@ -73,6 +76,9 @@ public sealed class PlatformCatalog
     public const string FileName = "catalog/platforms.yaml";
 
     public required string Version { get; init; }
+
+    /// <summary>Whether an address is on the site of a vendor, not of a municipality.</summary>
+    public bool IsVendorSite(Uri uri) => Platforms.Any(p => p.VendorHost.Any(r => r.IsMatch(uri.Host)));
 
     public required IReadOnlyList<Platform> Platforms { get; init; }
 
@@ -115,6 +121,7 @@ public sealed class PlatformCatalog
             var robots = item.StringList("match_robots");
             var dns = Patterns(item, "match_dns");
             var link = item.StringList("match_link");
+            var vendor = Patterns(item, "vendor_host");
             item.String("seen_in");
             item.ReportUnknownKeys();
 
@@ -146,6 +153,7 @@ public sealed class PlatformCatalog
                 MatchRobots = robots,
                 MatchDns = dns,
                 MatchLink = link,
+                VendorHost = vendor,
             });
         }
 

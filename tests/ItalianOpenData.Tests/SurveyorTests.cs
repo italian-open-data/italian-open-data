@@ -38,6 +38,12 @@ public class SurveyorTests
                 kind: transparency
                 adapter: available
                 match_html: ['/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo']
+              - id: isweb
+                name: ISWEB
+                kind: transparency
+                adapter: available
+                match_html: ['IsWeb, il cms', '/page/130/bilancio-preventivo-e-consuntivo']
+                vendor_host: ['^(www\.)?isweb\.it$']
             """), PlatformCatalog.FileName, new Diagnostics());
         return PlatformCatalog.Parse(map!)!;
     }
@@ -86,6 +92,24 @@ public class SurveyorTests
         }, known: "https://esempio.traspare.com/announcements");
 
         Assert.Equal((platform, url), (entry.TransparencyPlatform ?? "?", entry.TransparencyUrl));
+    }
+
+    [Theory]
+    [InlineData("https://trasparenza.comune.esempio.bt.it/")]
+    [InlineData(null)]
+    public async Task The_vendors_site_is_never_the_section(string? portal)
+    {
+        const string Vendor = "https://www.isweb.it/pagina83_amministrazione-trasparente-a-riuso.html";
+        var pages = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = $"""<html><body>{(portal is null ? "" : $"<a href='{portal}'>Amministrazione trasparente</a>")}<a href="{Vendor}">Amministrazione trasparente a riuso</a></body></html>""",
+            [Vendor] = "<html>IsWeb, il cms per siti accessibili</html>",
+            ["https://trasparenza.comune.esempio.bt.it/"] = """<html><body><a href="/page/130/bilancio-preventivo-e-consuntivo.html">Bilancio</a></body></html>""",
+        };
+
+        var entry = await Survey(pages, known: Vendor);
+
+        Assert.Equal((portal, portal is null ? null : "isweb"), (entry.TransparencyUrl, entry.TransparencyPlatform));
     }
 
     [Fact]

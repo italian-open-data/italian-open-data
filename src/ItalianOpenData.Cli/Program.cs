@@ -327,7 +327,12 @@ async Task<int> RunSurvey()
     var candidates = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
     var previousSurvey = SurveyWriter.Load(root).Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
     var selected = MaxAge() is { } maxAge && istat is null
-        ? Rotation.Select(candidates, m => previousSurvey.GetValueOrDefault(m.IstatCode)?.Attempt(platforms.Version), m => m.IstatCode, maxAge, now)
+        ? Rotation.Select(
+            candidates,
+            m => previousSurvey.GetValueOrDefault(m.IstatCode) is { } previous && !OnVendorSite(previous) ? previous.Attempt(platforms.Version) : null,
+            m => m.IstatCode,
+            maxAge,
+            now)
         : candidates;
     Console.WriteLine($"survey: {selected.Count} municipalities selected out of {all.Count} in IndicePA{Rotated(selected.Count, candidates.Count)}");
     if (selected.Count == 0)
@@ -340,6 +345,9 @@ async Task<int> RunSurvey()
 
         return 2;
     }
+
+    // Taken for a municipality's section before the catalogue knew the vendor's site: to be done again at once.
+    bool OnVendorSite(SurveyEntry entry) => Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) && platforms.IsVendorSite(url);
 
     var surveyOptions = new SurveyOptions
     {
@@ -432,7 +440,7 @@ async Task<int> RunDiscover()
     });
     var discoverer = new Discoverer(
         web,
-        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new AsmenetAdapter(), new OpenCityAdapter(), new ComWebAdapter(), new HalleyAdapter(), new OpenWebAdapter()],
+        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new AsmenetAdapter(), new OpenCityAdapter(), new ComWebAdapter(), new HalleyAdapter(), new OpenWebAdapter(), new IswebAdapter()],
         sections,
         repository.Catalog,
         new DiscoveryOptions(),

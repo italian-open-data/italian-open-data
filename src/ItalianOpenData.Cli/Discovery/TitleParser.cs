@@ -163,9 +163,9 @@ public static partial class TitleParser
 
     /// <summary>
     /// Numbers of laws and acts, whose year is not the period: "d.lgs. 33/2013", "art. 16 del d.lgs. n. 33/2013",
-    /// "delibera n. 9/2022", "l. 190/2012".
+    /// "delibera n. 9/2022", "l. 190/2012", "C.C. 12/2026".
     /// </summary>
-    [GeneratedRegex(@"\b(?:d\.?\s*lgs|d\.?\s*p\.?\s*r|legge|l|n|nr|num)\.?\s*(?:n\.?\s*)?\d{1,4}\s*/\s*(?:19|20)\d{2}(?!\d)|(?<!\d)33\s*/\s*2013(?!\d)")]
+    [GeneratedRegex(@"\b(?:d\.?\s*lgs|d\.?\s*p\.?\s*r|legge|[cg]\.?\s*c|l|n|nr|num)\.?\s*(?:n\.?\s*)?\d{1,4}\s*/\s*(?:19|20)\d{2}(?!\d)|(?<!\d)33\s*/\s*2013(?!\d)")]
     private static partial Regex ActNumberRegex();
 
     /// <summary>

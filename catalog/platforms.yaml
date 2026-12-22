@@ -14,11 +14,13 @@
 #   match_link:  case-insensitive text in the address of the platform's index, on whatever host it is served:
 #                a page that links such an address leads to the platform, and the survey takes the link as the
 #                transparency section (a municipality's "Amministrazione trasparente" page that only points there)
+#   vendor_host: regular expressions on the host name of the vendor's own site, which its portals link at the foot:
+#                never a municipality's section
 # A platform matches when any of its markers matches. match_server and match_robots also work on sites
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
 # Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
-version: "0.6"
+version: "0.7"
 platforms:
   # --- Amministrazione Trasparente ---
   - id: comweb
@@ -213,10 +215,12 @@ platforms:
     name: ISWEB (PAT, Portale Amministrazione Trasparente)
     kind: transparency
     # <comune>.portaleamministrazionetrasparente.it and <comune>.patisweb.it; robots.txt allows the section and
-    # document addresses (?id_sezione=, ?id_doc=).
-    adapter: none
+    # document addresses (?id_sezione=, ?id_doc=). Many portals are on the municipality's own host (trasparenza.comune.*.it):
+    # the second marker is the address of one section, the same in every copy of the newer version.
+    adapter: available
     match_host: ['(^|\.)portaleamministrazionetrasparente\.it$', '(^|\.)patisweb\.it$']
-    match_html: ['IsWeb, il cms per siti accessibili']
+    match_html: ['IsWeb, il cms per siti accessibili', '/page/130/bilancio-preventivo-e-consuntivo']
+    vendor_host: ['^(www\.)?isweb\.it$']
     seen_in: Fragagnano, Ostuni, Palmariggi, Botrugno
 
   - id: onlinepa

@@ -23,7 +23,7 @@ che è cambiato. Vanno bene dati con errori e mancanze, purché ogni mancanza di
 
 - **Fatto:** tutta Italia (7.893 comuni), workflow ogni 2 ore che si rilancia da solo, un motivo per ogni dato
   non aggiornato, file divisi sotto i limiti di GitHub.
-- **Resta:** adattatori per le piattaforme non ancora lette (Soluzioni PA OpenWeb, ComuneWeb,
+- **Resta:** adattatori per le piattaforme non ancora lette (ComuneWeb,
   Municipium, Gazzetta Amministrativa…) e i punti di qualità in PUNTI-APERTI.md (sezioni vuote).
 - **Fatto quando:** il workflow gira un mese senza fallimenti e ogni comune ha una lettura, o un motivo per
   cui non ce l'ha.

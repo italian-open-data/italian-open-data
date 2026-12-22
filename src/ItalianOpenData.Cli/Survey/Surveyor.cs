@@ -184,9 +184,14 @@ public sealed class Surveyor
         entry.WebsiteGenerator = HtmlLinks.Generator(home.Html!);
 
         // 2. The link to "Amministrazione trasparente"; failing that, any link to a known vendor's portal.
-        var links = HtmlLinks.Anchors(home.Html!, home.FinalUrl!);
+        var links = PortalAnchors(home.Html!, home.FinalUrl!);
         var fromHome = HtmlLinks.FindTransparencyLink(links, home.FinalUrl!) ?? KnownPortalLinks(links).FirstOrDefault().Url;
         var known = _options.KnownTransparency.GetValueOrDefault(municipality.IstatCode);
+        if (known is not null && _platforms.IsVendorSite(known))
+        {
+            known = null;
+        }
+
         var transparency = known ?? fromHome;
         if (known is not null && fromHome is not null && fromHome.Host == home.FinalUrl!.Host && known.Host != fromHome.Host)
         {
@@ -310,6 +315,10 @@ public sealed class Surveyor
         entry.Adapter = platform is null ? null : EnumText.ToSnake(platform.Adapter);
     }
 
+    /// <summary>The links of a page, without those to the vendors' own sites ("Amministrazione trasparente a riuso", at the foot).</summary>
+    private List<HtmlLink> PortalAnchors(string html, Uri url) =>
+        HtmlLinks.Anchors(html, url).Where(l => !_platforms.IsVendorSite(l.Url)).ToList();
+
     /// <summary>Links that point to the host of a known transparency platform, those that mention it first.</summary>
     private IEnumerable<(Uri Url, Platform Platform)> KnownPortalLinks(IEnumerable<HtmlLink> links) =>
         links
@@ -321,7 +330,7 @@ public sealed class Surveyor
 
     private async Task<(Platform? Platform, Uri? Url)> LookDeeperAsync(Uri pageUrl, string html, CancellationToken cancellationToken)
     {
-        var anchors = HtmlLinks.Anchors(html, pageUrl);
+        var anchors = PortalAnchors(html, pageUrl);
 
         // A link to a known vendor's portal settles it without another request.
         foreach (var (url, platform) in KnownPortalLinks(anchors))

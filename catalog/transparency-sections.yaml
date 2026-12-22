@@ -25,7 +25,7 @@ datasets:
   - dataset: A02
     sections: ["Bilanci > Bilancio preventivo e consuntivo"]
     include: 'rendicont|consuntiv|conto del bilancio|conto economico|stato patrimoniale'
-    exclude: 'previsio|preventiv|riaccertament|^(?!.*(?:rendicont|conto del bilancio)).*consolidat'
+    exclude: 'previsio|preventiv|riaccertament|^(?!.*(?:rendicont|conto del bilancio)).*(?:consolidat|salvaguardia|piano esecutivo)'
 
   - dataset: A03
     sections: ["Pagamenti dell'amministrazione > Dati sui pagamenti"]

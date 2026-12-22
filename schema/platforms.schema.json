@@ -32,6 +32,7 @@
           "match_robots": { "$ref": "#/$defs/list", "description": "Case-insensitive text found only in this platform's robots.txt." },
           "match_dns": { "$ref": "#/$defs/list", "description": "Regular expressions on the DNS answer (CNAME targets, IP addresses)." },
           "match_link": { "$ref": "#/$defs/list", "description": "Case-insensitive text in the address of the platform's index, on any host: a page linking such an address leads to the platform." },
+          "vendor_host": { "$ref": "#/$defs/list", "description": "Regular expressions on the host name of the vendor's own site, which is never a municipality's section." },
           "seen_in": { "type": "string", "description": "Municipalities where it was first seen (free text)." }
         }
       }
