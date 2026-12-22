@@ -333,6 +333,7 @@ public static partial class DiscoveryApplier
             status = "to_verify";
             notes.Add(outcome switch
             {
+                "found" when found.Editions.Count > 0 => $"Publications found (latest: {found.Editions[0].Period}), but no file or page of theirs has an address a program can read.",
                 "found" => found.WithoutPeriod.Count > 0
                     ? $"Publications found, but their titles give no period (e.g. '{found.WithoutPeriod[0]}'): set the periods by hand."
                     : "Publications found, but their titles give no period: set the periods by hand.",

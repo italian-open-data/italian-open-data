@@ -18,15 +18,18 @@ namespace ItalianOpenData.Discovery.Adapters;
 /// (<c>&lt;link rel="https://api.w.org/"&gt;</c>), open to anyone, and robots.txt is checked for it like for any page.</item>
 /// <item>The pages at the bottom of the tree are the publications ("Bilancio preventivo – Anni 2025-2027"), with their
 /// WordPress dates; files attached to a page further up are a publication of that page.</item>
+/// <item>Sections that are categories of a plugin or theme the API does not publish (WPGov's "Amministrazione
+/// Trasparente") are read from their page: the posts it lists under a heading, and the files in its text.</item>
 /// <item>A page with no attached files may link its files in its text: those links are read instead.</item>
 /// </list>
 /// </summary>
-public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
+public sealed partial class WordPressPagesAdapter(string platformId = "wordpress-agid") : ITransparencyAdapter
 {
-    public string PlatformId => "wordpress-agid";
+    public string PlatformId => platformId;
 
-    /// <summary>2: sections that are categories of posts, and lists of cards. 3: lists loaded with JavaScript (admin-ajax).</summary>
-    public int ReaderVersion => 3;
+    /// <summary>2: sections that are categories of posts, and lists of cards. 3: lists loaded with JavaScript (admin-ajax).
+    /// 4: categories that the API does not publish, from the page.</summary>
+    public int ReaderVersion => 4;
 
     /// <summary>Levels of pages read below a section (section → year → part).</summary>
     public const int MaxDepth = 3;
@@ -48,7 +51,8 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
         {
             if (TermOf(sectionUrl, html) is { } term)
             {
-                return await ReadTermAsync(web, sectionUrl, html, term, cancellationToken);
+                var byApi = await ReadTermAsync(web, sectionUrl, html, term, cancellationToken);
+                return byApi.Recognised ? byApi : await ReadPostsAsync(web, sectionUrl, html, cancellationToken) ?? byApi;
             }
 
             if (IsCardArchive(html))
@@ -498,6 +502,124 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
 
     private const string CardKey = "card|";
 
+    /// <summary>
+    /// A category read from its own page: null when the page lists neither posts nor files, so the reason why the API
+    /// could not be used is kept.
+    /// </summary>
+    private async Task<SectionListing?> ReadPostsAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)
+    {
+        var items = Posts(sectionUrl, html);
+        foreach (var url in CardPages(sectionUrl, html).Take(MaxCardPages - 1))
+        {
+            if (await web.GetAsync(url, cancellationToken) is not { Ok: true } page)
+            {
+                break;
+            }
+
+            items.AddRange(Posts(url, page.Html!));
+        }
+
+        // A post named like its section ("…/trasparenza/bilanci/" → "…/amm_trasp/bilanci/") is the index of its publications.
+        var name = sectionUrl.Segments[^1].Trim('/');
+        var indexes = items.Where(i => i.DocumentsKey is { } key && new Uri(key[CardKey.Length..]).Segments[^1].Trim('/') == name).ToList();
+        foreach (var index in indexes)
+        {
+            var below = await ReadTreeAsync(web, new Uri(index.DocumentsKey![CardKey.Length..]), cancellationToken);
+            if (below.Count > 0)
+            {
+                items.Remove(index);
+                items.AddRange(below);
+            }
+        }
+
+        return items.Count == 0
+            ? null
+            : new SectionListing { Url = sectionUrl, Recognised = true, Items = items.DistinctBy(i => i.DocumentsKey ?? i.Documents[0].Url).ToList() };
+    }
+
+    /// <summary>Pages opened at most below a post that is an index.</summary>
+    public const int MaxTreePages = 10;
+
+    /// <summary>
+    /// The publications below a post that is an index: its files, and the posts of the same kind it links. A post named
+    /// only by its year ("Anno 2026") is an index too, and lends its year to what it holds; the latest are opened first.
+    /// </summary>
+    private static async Task<List<Publication>> ReadTreeAsync(PoliteFetcher web, Uri index, CancellationToken cancellationToken)
+    {
+        var items = new List<Publication>();
+        var seen = new HashSet<string>(StringComparer.Ordinal) { index.AbsoluteUri };
+        var queue = new Queue<(Uri Url, string? Year)>([(index, null)]);
+        for (var read = 0; read < MaxTreePages && queue.TryDequeue(out var next); read++)
+        {
+            if (await web.GetAsync(next.Url, cancellationToken) is not { Ok: true } page)
+            {
+                continue;
+            }
+
+            string Dated(string title) => next.Year is null || Markup.Year(title) > 0 ? title : $"{title} · {next.Year}";
+            var main = Markup.Clean(MainOf(page.Html!));
+            foreach (var file in FileLinks(main, next.Url))
+            {
+                var item = new Publication { Title = Dated(file.Name) };
+                item.Documents.Add(file);
+                items.Add(item);
+            }
+
+            foreach (var link in Markup.LatestFirst(Markup.Links(main, next.Url).Where(l => l.Url.Host == index.Host && l.Text.Length > 0
+                && l.Url.Segments.Length > 2 && l.Url.Segments[1] == index.Segments[1] && TitleParser.Format(l.Url.AbsolutePath) is null)))
+            {
+                if (!seen.Add(link.Url.AbsoluteUri))
+                {
+                    continue;
+                }
+
+                if (OnlyYearRegex().IsMatch(link.Text))
+                {
+                    queue.Enqueue((link.Url, link.Text));
+                }
+                else
+                {
+                    items.Add(new Publication { Title = Dated(link.Text), DocumentsKey = CardKey + link.Url.AbsoluteUri });
+                }
+            }
+        }
+
+        return items;
+    }
+
+    /// <summary>
+    /// The posts a category's page lists (a link in a heading, a heading in a link, an item of the theme's list) and the files its text links.
+    /// Links to the other categories, which live in the same folder as this one, are not posts.
+    /// </summary>
+    internal static List<Publication> Posts(Uri pageUrl, string html)
+    {
+        var main = Markup.Between(Markup.Clean(MainOf(html)), "</header>", "<footer") is { Length: > 0 } body ? body : MainOf(html);
+        var folder = PageNumberRegex().Replace(pageUrl.AbsolutePath, "/").TrimEnd('/');
+        folder = folder[..(folder.LastIndexOf('/') + 1)];
+        var items = new List<Publication>();
+        foreach (Match m in HeadingLinkRegex().Matches(main))
+        {
+            var title = Text(m.Groups["title"].Value);
+            if (title.Length > 0 && !title.StartsWith("Riferimenti (", StringComparison.Ordinal) // the laws a section comes from
+                && Uri.TryCreate(pageUrl, WebUtility.HtmlDecode(m.Groups["href"].Value), out var url) && url.Host == pageUrl.Host
+                && url.AbsolutePath.Length > 1 && !url.AbsolutePath.StartsWith(folder, StringComparison.Ordinal) && !IsUpload(url))
+            {
+                items.Add(new Publication { Title = title, DocumentsKey = CardKey + url.AbsoluteUri });
+            }
+        }
+
+        foreach (var file in FileLinks(main, pageUrl))
+        {
+            var item = new Publication { Title = file.Name };
+            item.Documents.Add(file);
+            items.Add(item);
+        }
+
+        return items;
+    }
+
+    private static bool IsUpload(Uri url) => url.AbsolutePath.Contains("/wp-content/uploads/", StringComparison.Ordinal);
+
     private static bool IsCardArchive(string html) =>
         BodyClassRegex().Match(html) is { Success: true } body && body.Groups[1].Value.Contains("archive", StringComparison.Ordinal)
         && html.Contains("card-title", StringComparison.Ordinal);
@@ -911,6 +1033,12 @@ public sealed partial class WordPressPagesAdapter : ITransparencyAdapter
 
     [GeneratedRegex(@"<a\b(?=[^>]*\bclass=""[^""]*\bdci-at-subcategory\b)[^>]*href=""([^""]+)""[^>]*>(.*?)</a>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
     private static partial Regex SubcategoryRegex();
+
+    [GeneratedRegex(@"<h[2-6]\b[^>]*>(?:(?!</h[2-6]>).)*?<a\b[^>]*href=""(?<href>[^""#]+)""[^>]*>(?<title>.*?)</a>|<a\b[^>]*href=""(?<href>[^""#]+)""[^>]*>\s*<h[2-6]\b[^>]*>(?<title>.*?)</h[2-6]>|<a\b[^>]*href=[""']?(?<href>[^""'#\s>]+)[""']?[^>]*class=""list-item[^>]*>(?:(?!</a>).)*?<span class=""text"">(?<title>.*?)</span>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
+    private static partial Regex HeadingLinkRegex();
+
+    [GeneratedRegex(@"^(?:(?:anno|esercizio|annualit\S+)\s+)?20\d{2}(?:\s*[-/–]\s*(?:20)?\d{2})?$", RegexOptions.IgnoreCase)]
+    private static partial Regex OnlyYearRegex();
 
     [GeneratedRegex(@"/page/(\d+)/")]
     private static partial Regex PageNumberRegex();

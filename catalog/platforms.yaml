@@ -20,7 +20,7 @@
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
 # Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
-version: "0.7"
+version: "0.8"
 platforms:
   # --- Amministrazione Trasparente ---
   - id: comweb
@@ -55,8 +55,9 @@ platforms:
   - id: maggioli-sipal
     name: Maggioli (Sipal, older portal)
     kind: transparency
-    adapter: planned
-    match_host: ['\.maggiolicloud\.it$']
+    # <comune>.maggiolicloud.it/atti/ or <comune>.sipalinformatica.it/atti/: the index is a list inside Menu.aspx.
+    adapter: available
+    match_host: ['\.maggiolicloud\.it$', '\.sipalinformatica\.it$']
     match_html: ['Sipal/css/Sipal.css']
     seen_in: Stornara (until 26/11/2026)
 
@@ -155,16 +156,19 @@ platforms:
   - id: dg-egov
     name: DG eGov PA
     kind: transparency
-    adapter: none
+    # dgegovpa.it/<comune>/AmministrazioneTrasparente/: robots.txt forbids the site and allows the transparency pages of
+    # the members, one by one.
+    adapter: available
     match_host: ['(^|\.)dgegovpa\.it$']
     seen_in: Torremaggiore
 
   - id: gazzetta-amministrativa
     name: Gazzetta Amministrativa
     kind: transparency
+    # The portal many municipalities used until about 2020. Their pages still link it as the old archive, so a link to it
+    # says nothing about the platform in use now: only its own host is recognised.
     adapter: none
     match_host: ['(^|\.)gazzettaamministrativa\.it$']
-    match_html: ['gazzettaamministrativa.it/']
 
   - id: asmenet-av2
     name: Asmenet (ASMEL consortium), AV2 Framework
@@ -199,15 +203,16 @@ platforms:
   - id: contrasparenza
     name: ConTrasparenza
     kind: transparency
-    adapter: none
+    adapter: available
     match_host: ['(^|\.)contrasparenza\.it$']
     seen_in: Colosimi, Curinga, Olivadi
 
   - id: pa33
     name: PA33 / Enti33
     kind: transparency
-    # www.pa33.it/<COMUNE> and www.enti33.it/<COMUNE>, one ASP.NET portal for every member; robots.txt allows all.
-    adapter: none
+    # www.pa33.it/<COMUNE> and www.enti33.it/<COMUNE>, one portal for every member; robots.txt allows all. The files
+    # open only with a button in a browser: titles and dates are read, the data count as closed.
+    adapter: available
     match_host: ['^(www\.)?(pa33|enti33)\.it$']
     seen_in: Paola, Feroleto Antico, Pianopoli, Montegiordano, Aragona
 
@@ -226,7 +231,7 @@ platforms:
   - id: onlinepa
     name: OnlinePA
     kind: transparency
-    adapter: none
+    adapter: available
     match_host: ['^(www\.)?onlinepa\.info$']
     seen_in: Petralia Sottana, Capizzi, Villafranca Tirrena
 
@@ -257,13 +262,15 @@ platforms:
     # page below it, with its files attached. The adapter walks the tree through WordPress's public REST API
     # (/wp-json/wp/v2/pages and /media). Matched after Parsec, which builds some of these sites too.
     adapter: available
-    match_html: ['page-template-amministrazione-trasparente', 'page-template-amministrazione_trasparente']
+    # Sites with the same theme (Design Comuni Italia) but other sections, categories of posts, have no such <body>: the
+    # name WordPress gives the theme there tells them.
+    match_html: ['page-template-amministrazione-trasparente', 'page-template-amministrazione_trasparente', 'wp-theme-design-comuni']
     seen_in: Turi, Cellamare
 
   - id: wordpress-wpgov-trasparenza
     name: WordPress with the "Amministrazione Trasparente" plugin (WPGov)
     kind: transparency
-    adapter: none
+    adapter: available
     match_html: ['wp-content/plugins/amministrazione-trasparente']
 
   # --- Institutional websites ---
