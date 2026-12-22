@@ -678,7 +678,7 @@ int RunDatabase()
     }
 
     var size = (new FileInfo(path).Length / 1e6).ToString("0.0", CultureInfo.InvariantCulture);
-    Console.WriteLine($"database: written {path} ({size} MB), checked");
+    Console.WriteLine($"database: written {path} ({size} MB), checked and equal to the files");
     if (previous is null)
     {
         return 0;

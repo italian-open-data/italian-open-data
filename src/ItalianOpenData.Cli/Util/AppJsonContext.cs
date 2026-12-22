@@ -3,6 +3,7 @@ using ItalianOpenData.Checks;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Site;
 using ItalianOpenData.Discovery;
+using ItalianOpenData.Model;
 using ItalianOpenData.Survey;
 
 namespace ItalianOpenData.Util;
@@ -18,4 +19,6 @@ namespace ItalianOpenData.Util;
 [JsonSerializable(typeof(Aggregates))]
 [JsonSerializable(typeof(SurveyFile))]
 [JsonSerializable(typeof(DiscoveryFile))]
+[JsonSerializable(typeof(Municipality))]
+[JsonSerializable(typeof(DatasetRecord))]
 internal sealed partial class AppJsonContext : JsonSerializerContext;

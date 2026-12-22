@@ -27,11 +27,13 @@ public sealed class DatabaseTests : IDisposable
         var noted = Record("B01", DatasetStatus.ToVerify, new Curation("@someone", new DateOnly(2026, 12, 16), "the page does not open"));
         var program = Record("A01", DatasetStatus.Published, new Curation(DiscoveryApplier.MachineCurator, new DateOnly(2026, 12, 20), null));
 
-        var result = Build(Sources([template, noted, program]));
+        var unsigned = Record("A02", DatasetStatus.Missing, new Curation(null, null, null));
 
-        Assert.Equal(2, result.Rows["record"]);
+        var result = Build(Sources([template, noted, program, unsigned]));
+
+        Assert.Equal(3, result.Rows["record"]);
         Assert.Equal(
-            ["A01|program|published|", "B01|person|to_verify|@someone"],
+            ["A01|program|published|", "A02|person|missing|", "B01|person|to_verify|@someone"],
             Query("SELECT dataset_id, origin, status, verified_by FROM record ORDER BY dataset_id"));
     }
 
@@ -138,6 +140,38 @@ public sealed class DatabaseTests : IDisposable
 
         Assert.Equal([DatabaseBuilder.SchemaVersion.ToString(System.Globalization.CultureInfo.InvariantCulture)], Query("PRAGMA user_version"));
         Assert.Equal(["2026-12-22T18:00:00Z", "abc123"], Query("SELECT value FROM meta WHERE key IN ('built_at', 'source_commit') ORDER BY key"));
+    }
+
+    [Theory]
+    [InlineData("UPDATE document SET name = 'altro'", "discovery 071020: datasets[0].editions[0].items[0].documents[0].name is \"Bilancio 2026\" in the files, \"altro\" in the database")]
+    [InlineData("DELETE FROM document", "discovery 071020: datasets[0].editions[0].items[0].documents is 1 items in the files, 0 items in the database")]
+    [InlineData("UPDATE edition SET position = 1 - position", "discovery 071020: datasets[0].editions[0].period is \"2026\" in the files, \"2025\" in the database")]
+    [InlineData("UPDATE municipality SET name = 'Altro'", "municipality 071020: name is \"Cerignola\" in the files, \"Altro\" in the database")]
+    [InlineData("UPDATE municipality_score SET links_total = 9", "municipality score 071020: links_total is 1 in the files, 9 in the database")]
+    [InlineData("UPDATE score SET status = 'missing' WHERE dataset_id = 'A01'", "score 071020 A01: status is \"published\" in the files, \"missing\" in the database")]
+    [InlineData("UPDATE survey SET website_dns = NULL", "survey 071020: website_dns is [] in the files, absent in the database")]
+    [InlineData("UPDATE record_file SET status = 'missing'", "score computed from the database, 071020: ")]
+    [InlineData("DELETE FROM score_history", "score history 071020 2026-12-20: coverage_index is 10 in the files, absent in the database")]
+    [InlineData("DELETE FROM record", "record 071020 A01: only in the files")]
+    [InlineData("UPDATE meta SET value = '2020-01-01T00:00:00Z' WHERE key = 'discoveries_updated_at'", "discoveries: updated_at is ")]
+    public void What_the_database_does_not_hold_as_the_files_is_found(string change, string expected)
+    {
+        var discovery = Discovery(Item("Bilancio 2026", Budget));
+        discovery.Datasets[0].Editions.Add(new DiscoveredEdition { Period = "2025", ItemCount = 1, Items = [Item("Bilancio 2025", "https://example.it/2025.pdf")] });
+        var history = Write("2026.csv", "date,istat_code,method_version,metric,value\n2026-12-20,071020,0.2,coverage_index,10\n");
+        var sources = Sources([Fixtures.Published("A01", null, false, ("2026", Budget, "PDF"))], discoveries: [discovery], history: [history]);
+        sources.Survey.Municipalities[0].WebsiteDns = [];
+        sources.Scores.Municipalities.AddRange(Scorer.Score(sources.Repository, sources.Links, sources.Scores.ReferenceDate, Now).Municipalities);
+        Build(sources);
+        Assert.Empty(DatabaseVerifier.Differences(DatabasePath, sources));
+
+        using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
+        using (var command = new SqliteCommand(change, connection))
+        {
+            command.ExecuteNonQuery();
+        }
+
+        Assert.Contains(DatabaseVerifier.Differences(DatabasePath, sources), d => d.StartsWith(expected, StringComparison.Ordinal));
     }
 
     [Fact]

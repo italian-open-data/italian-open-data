@@ -4,7 +4,8 @@
 PRAGMA user_version = 1;
 
 -- What this version is: schema_version, method_version, catalog_version, platforms_version, sections_version,
--- built_at, source_commit, reference_date.
+-- built_at, source_commit, reference_date, and when each part was last read: survey_updated_at,
+-- discoveries_updated_at, links_updated_at.
 CREATE TABLE meta (
   key   TEXT PRIMARY KEY,
   value TEXT NOT NULL
@@ -66,6 +67,7 @@ CREATE TABLE dataset (
 -- The last survey of each municipality: its platform, and whether a program may read it.
 CREATE TABLE survey (
   istat_code               TEXT PRIMARY KEY REFERENCES municipality,
+  listed_name              TEXT,                -- the name in IndicePA, when it is not the municipality's
   surveyed_at              TEXT NOT NULL,
   result                   TEXT NOT NULL,
   reason                   TEXT,
@@ -90,6 +92,7 @@ CREATE TABLE survey (
 -- The last discovery of each municipality.
 CREATE TABLE discovery (
   istat_code       TEXT PRIMARY KEY REFERENCES municipality,
+  listed_name      TEXT,                        -- as in survey
   discovered_at    TEXT NOT NULL,
   platform         TEXT NOT NULL,
   transparency_url TEXT,
@@ -115,6 +118,7 @@ CREATE TABLE edition (
   istat_code       TEXT NOT NULL,
   dataset_id       TEXT NOT NULL,
   period           TEXT NOT NULL,               -- 2026, 2026-Q1, current
+  position         INTEGER NOT NULL,            -- 0 is the latest
   whole_year       INTEGER NOT NULL DEFAULT 0,
   withheld         INTEGER NOT NULL DEFAULT 0,
   item_count       INTEGER NOT NULL,
@@ -166,7 +170,7 @@ CREATE TABLE record (
   landing_page TEXT,
   license      TEXT,
   documented   INTEGER NOT NULL DEFAULT 0,
-  verified_by  TEXT,                            -- a GitHub handle, null for the program
+  verified_by  TEXT,                            -- a GitHub handle; null for the program, or if not signed
   verified_on  TEXT,
   notes        TEXT,
   PRIMARY KEY (istat_code, dataset_id)

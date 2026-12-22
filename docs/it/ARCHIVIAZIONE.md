@@ -56,6 +56,8 @@ che si ferma perde solo il passo in cui era.
 Se uno fallisce, la pubblicazione si ferma, la versione precedente resta l'ultima e si apre una segnalazione:
 
 - `PRAGMA integrity_check` e `PRAGMA foreign_key_check` non trovano niente;
+- fino al passaggio (passo 4), il database riletto è uguale ai file, campo per campo: comuni, schede, ricognizione,
+  ricerche, link, punteggi e il loro storico. Anche i punteggi ricalcolati dal database sono gli stessi;
 - non manca nessun comune, e la versione dello schema è la stessa;
 - schede, documenti e link non sono calati di più del 5% rispetto alla versione precedente. Una persona può permettere
   un calo maggiore, per un giro avviato a mano (*Actions → Update → Run workflow*, "allow_drops").
@@ -192,7 +194,7 @@ I siti GitHub Pages arrivano a 1 GB, e il 21 dicembre il sito era di 279 MB: i J
 |---|---|---|---|
 | 1 | Questo documento | È unito a `main` | fatto, 2026-12-22 |
 | 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | in corso dal 2026-12-22 |
-| 3 | Confrontare il database con i file, a ogni aggiornamento | Una settimana senza differenze in conteggi, schede, link e punteggi | da fare |
+| 3 | Confrontare il database con i file, a ogni aggiornamento | Una settimana senza differenze in conteggi, schede, link e punteggi | in corso dal 2026-12-22 |
 | 4 | Il passaggio: l'aggiornamento scrive nel database; sito e punteggi lo leggono; le correzioni si leggono da `corrections/` | Il sito è uguale prima e dopo | da fare |
 | 5 | Pulizia: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` e `survey/latest.json` escono da git | L'aggiornamento non salva più dati in git | da fare |
 
