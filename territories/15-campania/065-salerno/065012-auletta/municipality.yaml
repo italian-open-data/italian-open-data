@@ -12,7 +12,7 @@ region:
 size_class: small
 population: { value: 2106, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
 website: https://comune.auletta.sa.it/
-transparency_section: https://servizionline.asmecal.it/
+transparency_section: https://servizionline.asmecal.it/auletta/
 open_data_portal: null
 federated_catalogs: []
 services:

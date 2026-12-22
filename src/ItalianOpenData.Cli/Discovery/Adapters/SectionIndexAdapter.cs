@@ -300,7 +300,7 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
     [GeneratedRegex(@"\.(?:pdf|p7m|xlsx?|xlsm|xml|csv|ods|odt|docx?|rtf|zip|rar|7z|json)(?:$|[?#&/])", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex ExtensionRegex();
 
-    [GeneratedRegex(@"task=document\.download|/download(?:[/?.]|$)|download_?file|/media/\d+/?$|visualizzadocumento|get_?file|serveblob[^?]*/blob|[?&]mode=download|serveattachment|@@download|scaricafile", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    [GeneratedRegex(@"task=document\.download|/download(?:[/?.]|$)|download_?file|/media/\d+/?$|visualizzadocumento|get_?file|serveblob[^?]*/blob|[?&]mode=download|serveattachment|@@download|scaricafile|[?&]event=vediallegato&", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex DownloadRegex();
 
     /// <summary>"III Trimestre 2026 [.pdf 54,57 Kb]": the text of a link to a file says how big it is.</summary>

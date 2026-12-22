@@ -58,5 +58,10 @@ public class UnknownPlatformRotationTests
 
         var known = new Survey.SurveyEntry { IstatCode = "078013", Name = "X", Result = "known_platform", SurveyedAt = at, Reason = "no_adapter" };
         Assert.NotNull(Survey.SurveyReasons.Attempt(known, "0.4"));
+
+        // Its adapter recognised nothing there: with a newer catalog it may be another platform, once.
+        Assert.Null(Survey.SurveyReasons.Attempt(known, "0.4", misread: true));
+        known.PlatformsVersion = "0.4";
+        Assert.NotNull(Survey.SurveyReasons.Attempt(known, "0.4", misread: true));
     }
 }

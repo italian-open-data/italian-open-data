@@ -220,6 +220,15 @@ public class SectionIndexTests
     }
 
     [Fact]
+    public async Task Attachments_and_addresses_of_the_second_asmenet_portal_are_read()
+    {
+        var (listing, asked) = await Read("<a href=\"&sol;x&sol;&quest;voceamt&equals;9\">Anno 2026</a><a href=\"/x/?event=vediAllegato&id=Jv\">Tabella_2024.pdf</a>");
+
+        Assert.Contains("/x/?voceamt=9", asked);
+        Assert.Equal([("Tabella_2024.pdf", "/x/?event=vediAllegato&id=Jv", "PDF")], Flat(listing));
+    }
+
+    [Fact]
     public async Task Tools_of_the_site_people_and_pages_of_the_list_are_not_opened()
     {
         var (_, asked) = await Read("""

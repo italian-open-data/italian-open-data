@@ -12,7 +12,7 @@ region:
 size_class: small
 population: { value: 1757, year: 2026, source: "ISTAT (estimate, via Cruscotto Italia)" }
 website: https://comune.quindici.av.it/
-transparency_section: https://servizionline.asmecal.it/
+transparency_section: https://servizionline.asmecal.it/quindici/
 open_data_portal: null
 federated_catalogs: []
 services:

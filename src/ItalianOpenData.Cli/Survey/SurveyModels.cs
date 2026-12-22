@@ -141,7 +141,10 @@ public static class SurveyReasons
     /// <summary>The entry as the last attempt of the rotation.</summary>
     public static Util.Attempt Attempt(this SurveyEntry entry) => new(entry.SurveyedAt, entry.ReasonOf(), entry.Failures);
 
-    /// <summary>The last attempt as the rotation sees it: none (due at once) for an unknown platform the catalog has changed since.</summary>
-    public static Util.Attempt? Attempt(this SurveyEntry entry, string platformsVersion) =>
-        entry.ReasonOf() == Util.Reason.UnknownPlatform && entry.PlatformsVersion != platformsVersion ? null : entry.Attempt();
+    /// <summary>
+    /// The last attempt as the rotation sees it: none (due at once) when the catalog has changed since, for an unknown platform
+    /// and for one whose adapter then recognised nothing on the site (<paramref name="misread"/>): it may be another one.
+    /// </summary>
+    public static Util.Attempt? Attempt(this SurveyEntry entry, string platformsVersion, bool misread = false) =>
+        (misread || entry.ReasonOf() == Util.Reason.UnknownPlatform) && entry.PlatformsVersion != platformsVersion ? null : entry.Attempt();
 }

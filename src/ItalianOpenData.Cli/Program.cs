@@ -326,10 +326,13 @@ async Task<int> RunSurvey()
     var all = await IndicePa.FetchMunicipalitiesAsync(client, CancellationToken.None);
     var candidates = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
     var previousSurvey = SurveyWriter.Load(root).Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
+    var discovered = DiscoveryWriter.Load(root).Municipalities;
+    var misread = discovered.Where(m => m.NothingRecognised).Select(m => (m.IstatCode, m.Platform)).ToHashSet();
+    var ownIndex = discovered.Where(m => m.Platform == SectionIndexAdapter.Platform ? m.Datasets.Any(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found)) : m.NothingRecognised).Select(m => m.IstatCode).ToHashSet(StringComparer.Ordinal);
     var selected = MaxAge() is { } maxAge && istat is null
         ? Rotation.Select(
             candidates,
-            m => previousSurvey.GetValueOrDefault(m.IstatCode) is { } previous && !OnVendorSite(previous) ? previous.Attempt(platforms.Version) : null,
+            m => previousSurvey.GetValueOrDefault(m.IstatCode) is { } previous && !OnVendorSite(previous) ? previous.Attempt(platforms.Version, misread.Contains((m.IstatCode, previous.TransparencyPlatform ?? string.Empty))) : null,
             m => m.IstatCode,
             maxAge,
             now)
@@ -355,6 +358,7 @@ async Task<int> RunSurvey()
         Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
         UserAgent = userAgent,
         KnownTransparency = KnownTransparency(),
+        OwnIndex = ownIndex,
     };
     var surveyor = new Surveyor(client, platforms, surveyOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out);
     var entries = await surveyor.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
@@ -373,7 +377,8 @@ async Task<int> RunSurvey()
     return 0;
 }
 
-// The transparency addresses written in the municipalities' records.
+// The transparency addresses written in the municipalities' records. The home page of a portal written for several of them
+// ("https://servizionline.asmecal.it/") is none's own: their pages are below it, and the survey looks for them again.
 Dictionary<string, Uri> KnownTransparency()
 {
     var known = new Dictionary<string, Uri>(StringComparer.Ordinal);
@@ -383,6 +388,11 @@ Dictionary<string, Uri> KnownTransparency()
         {
             known[m.Info.IstatCode] = url;
         }
+    }
+
+    foreach (var shared in known.Where(k => k.Value.PathAndQuery == "/").GroupBy(k => k.Value).Where(g => g.Count() > 1).SelectMany(g => g).ToList())
+    {
+        known.Remove(shared.Key);
     }
 
     return known;
@@ -458,7 +468,7 @@ async Task<int> RunDiscover()
     var selected = MaxAge() is { } maxAge && istat is null
         ? Rotation.Select(
             candidates,
-            e => previousDiscoveries.GetValueOrDefault(e.IstatCode) is { } previous && !discoverer.ReaderImproved(previous) ? previous.Attempt() : null,
+            e => previousDiscoveries.GetValueOrDefault(e.IstatCode) is { } previous && previous.Platform == e.TransparencyPlatform && !discoverer.ReaderImproved(previous) ? previous.Attempt() : null,
             e => e.IstatCode,
             maxAge,
             now)

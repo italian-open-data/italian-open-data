@@ -19,11 +19,13 @@ version: "0.1"
 datasets:
   - dataset: A01
     sections: ["Bilanci > Bilancio preventivo e consuntivo"]
+    aliases: ["Bilancio preventivo"]
     include: 'previsio|preventiv|\bdup\b|documento unico di programmazione'
     exclude: 'rendicont|consuntiv|conto del bilancio|variazion|assestament|salvaguardia|riaccertament|prelevament|fondo di riserva'
 
   - dataset: A02
     sections: ["Bilanci > Bilancio preventivo e consuntivo"]
+    aliases: ["Bilancio consuntivo"]
     include: 'rendicont|consuntiv|conto del bilancio|conto economico|stato patrimoniale'
     exclude: 'previsio|preventiv|riaccertament|^(?!.*(?:rendicont|conto del bilancio)).*(?:consolidat|salvaguardia|piano esecutivo)'
 
@@ -33,7 +35,7 @@ datasets:
 
   - dataset: A04
     sections: ["Pagamenti dell'amministrazione > Indicatore di tempestività dei pagamenti"]
-    aliases: ["Indicatori di tempestività dei pagamenti", "Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti"]
+    aliases: ["Indicatori di tempestività dei pagamenti", "Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti", "Indicatore annuale di tempestività dei pagamenti", "Indicatore trimestrale di tempestività dei pagamenti"]
     exclude: 'debiti commerciali|ammontare complessivo'
 
   - dataset: A05

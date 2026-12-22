@@ -18,6 +18,12 @@ public sealed class SurveyOptions
     public required string UserAgent { get; init; }
 
     /// <summary>
+    /// Municipalities (ISTAT codes) where the vendor named by a marker in the page was tried and its adapter recognised nothing,
+    /// or whose own index of the sections is already read: there an index of the sections wins over the marker.
+    /// </summary>
+    public IReadOnlySet<string> OwnIndex { get; init; } = new HashSet<string>();
+
+    /// <summary>
     /// Transparency addresses already written in the municipalities' records (ISTAT code → address). They win over
     /// the link on the home page, which can lag behind a change of portal; if one no longer answers, the home page
     /// link is used.
@@ -243,7 +249,11 @@ public sealed partial class Surveyor
         {
             entry.TransparencyUrl = page.FinalUrl!.AbsoluteUri;
             entry.TransparencyGenerator = HtmlLinks.Generator(page.Html!);
-            platform ??= _platforms.Detect(PlatformKind.Transparency, page.FinalUrl, page.Html, page.Server);
+            if (platform is null && !(_options.OwnIndex.Contains(municipality.IstatCode) && IsLawIndex(page.Html!, page.FinalUrl!)))
+            {
+                platform = _platforms.Detect(PlatformKind.Transparency, page.FinalUrl, page.Html, page.Server);
+            }
+
             if (platform is not null && platform.MatchLink.Count > 0 && !platform.MatchesLink(page.FinalUrl!) && !platform.MatchesHost(page.FinalUrl!))
             {
                 // The municipality's own page points to the portal ("Trasparenza dal 01-02.2026"): the portal is the section.

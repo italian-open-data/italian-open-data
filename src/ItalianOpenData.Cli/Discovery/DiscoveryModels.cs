@@ -137,6 +137,11 @@ public sealed class MunicipalityDiscovery
         _ => Util.Reasons.OfRequest(null, problem),
     };
 
+    /// <summary>The site answered, and the adapter found or could read none of its sections: the platform may be another one.</summary>
+    [System.Text.Json.Serialization.JsonIgnore]
+    public bool NothingRecognised =>
+        Datasets.Count > 0 && Datasets.All(d => d.Outcome == Yaml.EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable) || d.Outcome == Yaml.EnumText.ToSnake(DiscoveryOutcome.SectionNotFound));
+
     /// <summary>The discovery as the last attempt of the rotation.</summary>
     public Util.Attempt Attempt() => new(DiscoveredAt, Reason is null ? ReasonOf(Problem) : Util.Reasons.Parse(Reason), Failures);
 }

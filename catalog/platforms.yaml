@@ -178,7 +178,8 @@ platforms:
     # pages (index.php?action=index&p=N) whose leaves list rows with dates, a description and attached files
     # (event=vediallegato). robots.txt forbids only /cache/. Some members run a copy on their own domain.
     adapter: available
-    match_host: ['(^|\.)asmenet\.it$', '(^|\.)asmecal\.it$']
+    # servizionline.asmecal.it/<name>/ (Auletta, Rose) is another program, a WordPress one: section-index reads it.
+    match_host: ['(^|\.)asmenet\.it$', '^(?!servizionline\.)(.+\.)?asmecal\.it$']
     match_html: ['AV2 Framework']
     seen_in: Aprigliano, Bonifati, Calopezzati, Campana, Sant'Andrea Apostolo
 

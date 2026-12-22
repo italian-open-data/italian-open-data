@@ -33,7 +33,7 @@ internal static partial class Markup
         var links = new List<Link>();
         foreach (Match a in LinkRegex().Matches(html))
         {
-            var href = WebUtility.HtmlDecode(a.Groups["href"].Value).Trim();
+            var href = Punctuation(WebUtility.HtmlDecode(a.Groups["href"].Value)).Trim();
             if (href.Length > 0 && !href.StartsWith('#') && Uri.TryCreate(baseUrl, href, out var url) && url.Scheme is "http" or "https")
             {
                 links.Add(new Link(Text(a.Groups["text"].Value), url, a.Groups["tag"].Value, a.Index));
@@ -74,6 +74,11 @@ internal static partial class Markup
     /// <summary>The first date of a text, as 08/07/2026 or 8/7/2026.</summary>
     public static DateOnly? Date(string text) =>
         DateRegex().Match(text) is { Success: true } m && DateOnly.TryParseExact(m.Value, "d/M/yyyy", CultureInfo.InvariantCulture, DateTimeStyles.None, out var date) ? date : null;
+
+    /// <summary>HTML 5 names for the punctuation of an address, which .NET does not decode ("&amp;sol;auletta&amp;sol;&amp;quest;voceamt&amp;equals;321").</summary>
+    private static string Punctuation(string address) => !address.Contains("&sol;", StringComparison.Ordinal) ? address
+        : address.Replace("&sol;", "/", StringComparison.Ordinal).Replace("&quest;", "?", StringComparison.Ordinal).Replace("&equals;", "=", StringComparison.Ordinal)
+            .Replace("&colon;", ":", StringComparison.Ordinal).Replace("&period;", ".", StringComparison.Ordinal);
 
     /// <summary>The year a name carries, 0 without one: subpages are read latest first.</summary>
     public static int Year(string text) =>
