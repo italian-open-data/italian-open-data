@@ -188,6 +188,19 @@ public sealed class Surveyor
         var fromHome = HtmlLinks.FindTransparencyLink(links, home.FinalUrl!) ?? KnownPortalLinks(links).FirstOrDefault().Url;
         var known = _options.KnownTransparency.GetValueOrDefault(municipality.IstatCode);
         var transparency = known ?? fromHome;
+        if (known is not null && fromHome is not null && fromHome.Host == home.FinalUrl!.Host && known.Host != fromHome.Host)
+        {
+            // The address in the record is another site's, perhaps one application the municipality's page links (the
+            // tenders): when that page is itself the index of the sections, and an adapter reads it, it is the section.
+            var own = await _web.GetBestAsync(fromHome, tryRoot: false, cancellationToken);
+            if (own.Ok && IsSectionIndex(own.Html!, own.FinalUrl!)
+                && _platforms.Detect(PlatformKind.Transparency, own.FinalUrl, own.Html, own.Server) is { Adapter: AdapterStatus.Available } platformOfPage
+                && !platformOfPage.MatchesHost(known))
+            {
+                transparency = own.FinalUrl!;
+            }
+        }
+
         if (transparency is null)
         {
             entry.Result = EnumText.ToSnake(SurveyClass.NoTransparencyLink);
@@ -276,6 +289,20 @@ public sealed class Surveyor
 
         return entry;
     }
+
+    /// <summary>Whether a page links, on its own site, the sections every "Amministrazione trasparente" has.</summary>
+    internal static bool IsSectionIndex(string html, Uri url) =>
+        HtmlLinks.Anchors(html, url)
+            .Where(l => l.Url.Host == url.Host)
+            .Select(l => Discovery.SectionNames.Normalize(l.Text))
+            .Where(SectionsOfEveryIndex.Contains)
+            .Distinct(StringComparer.Ordinal)
+            .Count() >= 3;
+
+    private static readonly HashSet<string> SectionsOfEveryIndex = new(StringComparer.Ordinal)
+    {
+        "bilancio preventivo e consuntivo", "tassi di assenza", "dotazione organica", "dati sui pagamenti", "patrimonio immobiliare",
+    };
 
     private static void SetTransparencyPlatform(SurveyEntry entry, Platform? platform)
     {

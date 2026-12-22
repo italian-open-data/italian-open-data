@@ -102,7 +102,7 @@ public static partial class TitleParser
         return extension;
     }
 
-    private static readonly HashSet<string> WebPageExtensions = new(StringComparer.Ordinal) { "ASPX", "ASP", "PHP", "JSP", "DO", "HTM", "HTML", "CFM" };
+    private static readonly HashSet<string> WebPageExtensions = new(StringComparer.Ordinal) { "ASPX", "ASP", "PHP", "JSP", "DO", "HTM", "HTML", "SHTML", "CFM" };
 
     private static readonly string[] Months =
         ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"];

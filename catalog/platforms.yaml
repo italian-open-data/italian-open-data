@@ -18,9 +18,22 @@
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
 # Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
-version: "0.5"
+version: "0.6"
 platforms:
   # --- Amministrazione Trasparente ---
+  - id: comweb
+    name: ComWeb (epublic.it, Siscom)
+    kind: transparency
+    # The municipality's own site, /it-it/amministrazione-trasparente (or /it-it/amministrazione/…), mostly in Piedmont
+    # and Lombardy; robots.txt forbids only /ajax/ to unnamed bots. First in the list: its pages may also link one
+    # application of another vendor (the grants on soluzionipa.it, the tenders on Traspare), which is not the section.
+    # The marker is the link to one of its sections, so a page that only points to another portal does not match.
+    adapter: available
+    match_html:
+      - '/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo'
+      - '/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo'
+    seen_in: Lessolo, Campertogno, Nibbiola, Rocchetta Ligure, Ceretto Lomellina
+
   - id: halley
     name: Halley Informatica
     kind: transparency
@@ -106,8 +119,9 @@ platforms:
   - id: soluzionipa-openweb
     name: Soluzioni PA (OpenWeb)
     kind: transparency
-    # servizi.comune.<nome>.ba.it/openweb/trasparenza/ or <comune>.soluzionipa.it, behind a firewall that answers 403
-    # ("The request is blocked") to automated clients, robots.txt included: closed, no adapter.
+    # servizi.comune.<nome>.ba.it/openweb/trasparenza/ or <comune>.soluzionipa.it. Most are behind a firewall that answers
+    # 403 ("The request is blocked") to automated clients, robots.txt included: closed. 38 of 211 answered GitHub's servers
+    # in December 2026 (see docs/OPEN-POINTS.md): no adapter yet.
     adapter: none
     match_host: ['(^|\.)soluzionipa\.it$']
     match_link: ['/openweb/trasparenza']

@@ -103,6 +103,7 @@ public class SectionNamesTests
     [InlineData("Indicatore di tempestività dei pagamenti", "indicatore di tempestivita dei pagamenti")]
     [InlineData("Dati sui pagamenti (Del. ANAC 495/2024)", "dati sui pagamenti")]
     [InlineData("ATTIVITA' E PROCEDIMENTI", "attivita e procedimenti")]
+    [InlineData("Atti di concessione  (Apre il link in una nuova scheda)", "atti di concessione")]
     public void Normalizes_names(string text, string expected)
     {
         Assert.Equal(expected, SectionNames.Normalize(text));

@@ -63,6 +63,12 @@ public interface ITransparencyAdapter
     /// </summary>
     bool ReadsMoreOf(DatasetDiscovery previous) => false;
 
+    /// <summary>
+    /// Whether the adapter reads a page of another site, when a section's link leads straight there (an application of the
+    /// same vendor). Other links out of the site are not sections.
+    /// </summary>
+    bool ReadsOffSite(Uri url) => false;
+
     /// <summary>The page to start from, given the transparency address found by the survey.</summary>
     Uri Root(Uri transparencyUrl);
 

@@ -33,14 +33,19 @@ public class SurveyorTests
                 adapter: available
                 match_html: ['/portale/trasparenza/trasparenzaamministrativa']
                 match_link: ['/portale/trasparenza/trasparenzaamministrativa.aspx']
+              - id: comweb
+                name: ComWeb
+                kind: transparency
+                adapter: available
+                match_html: ['/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo']
             """), PlatformCatalog.FileName, new Diagnostics());
         return PlatformCatalog.Parse(map!)!;
     }
 
-    private static async Task<SurveyEntry> Survey(Dictionary<string, string> pages)
+    private static async Task<SurveyEntry> Survey(Dictionary<string, string> pages, string? known = null)
     {
         using var client = new HttpClient(new FakeWeb(pages));
-        var surveyor = new Surveyor(client, Catalog(), new SurveyOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero, DnsOverHttps = null },
+        var surveyor = new Surveyor(client, Catalog(), new SurveyOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero, DnsOverHttps = null, KnownTransparency = known is null ? [] : new Dictionary<string, Uri> { ["110099"] = new(known) } },
             () => new DateTimeOffset(2026, 12, 17, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
         return Assert.Single(await surveyor.RunAsync([new IpaMunicipality("110099", "Esempio", "c_x", Site)], CancellationToken.None));
     }
@@ -61,6 +66,26 @@ public class SurveyorTests
 
         Assert.Equal("apkappa-hypersic", entry.TransparencyPlatform);
         Assert.Equal("https://retecivica.comune.esempio.bt.it/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700", entry.TransparencyUrl);
+    }
+
+    [Theory]
+    [InlineData("Tassi di assenza", "comweb", Site + "it-it/amministrazione-trasparente")] // its own index: the section
+    [InlineData("Vai al portale", "?", "https://esempio.traspare.com/announcements")] // no index: the address in the record stays
+    public async Task The_sites_own_index_wins_over_an_application_in_the_record(string third, string platform, string url)
+    {
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = """<html><body><a href="/it-it/amministrazione-trasparente">Amministrazione trasparente</a></body></html>""",
+            [Site + "it-it/amministrazione-trasparente"] = $"""
+                <html><body><a href="https://esempio.traspare.com/announcements">Gare</a>
+                <a href="/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo">Bilancio preventivo e consuntivo</a>
+                <a href="/it-it/amministrazione-trasparente/personale/dotazione-organica">Dotazione organica</a>
+                <a href="/it-it/amministrazione-trasparente/personale/x">{third}</a></body></html>
+                """,
+            ["https://esempio.traspare.com/announcements"] = "<html><body>Gare</body></html>",
+        }, known: "https://esempio.traspare.com/announcements");
+
+        Assert.Equal((platform, url), (entry.TransparencyPlatform ?? "?", entry.TransparencyUrl));
     }
 
     [Fact]

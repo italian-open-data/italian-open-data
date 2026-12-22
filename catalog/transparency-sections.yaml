@@ -54,7 +54,7 @@ datasets:
   - dataset: A09
     sections: ["Opere pubbliche > Atti di programmazione delle opere pubbliche"]
     aliases: ["Programma triennale dei lavori pubblici", "Atti relativi alla programmazione di lavori, opere, servizi e forniture"]
-    exclude: 'servizi e forniture(?!.*lavori)|^(?!.*(?:lavori|opere)).*acquist\w* (?:di |dei )?beni e (?:di )?servizi'
+    exclude: 'servizi e forniture(?!.*lavori)|^(?!.*(?:lavori|opere)).*acquist\w* (?:di |dei )?beni e (?:di )?servizi|^(?!.*(?:lavori|opere)).*biennale.*acquist|^(?!.*(?:programm|triennal)).*(?:aggiudicazion|affidament|post-informazion|\besit[oi]\b|determina a contrarre|bandi? di gara|abilitazione al cloud)|\bpiao\b'
 
   - dataset: A10
     sections: ["Pianificazione e governo del territorio"]

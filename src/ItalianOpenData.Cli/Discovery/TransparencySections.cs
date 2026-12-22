@@ -130,12 +130,13 @@ public sealed class TransparencySections
 public static partial class SectionNames
 {
     /// <summary>
-    /// Lowercase, no accents, no punctuation, no "(Del. ANAC 495/2024)" suffix, single spaces:
+    /// Lowercase, no accents, no punctuation, no "(Del. ANAC 495/2024)" suffix, no "(Apre il link in una nuova scheda)"
+    /// for screen readers, single spaces:
     /// "PAGAMENTI DELL'AMMINISTRAZIONE" and "Pagamenti dell’amministrazione" both become "pagamenti dell amministrazione".
     /// </summary>
     public static string Normalize(string text)
     {
-        var withoutNote = AnacSuffixRegex().Replace(text, " ");
+        var withoutNote = NewTabNoteRegex().Replace(AnacSuffixRegex().Replace(text, " "), " ");
         var sb = new StringBuilder(withoutNote.Length);
         foreach (var c in withoutNote)
         {
@@ -165,6 +166,9 @@ public static partial class SectionNames
     /// </summary>
     public static bool Matches(string normalizedLinkText, string normalizedName) =>
         normalizedName.Length > 0 && normalizedLinkText == normalizedName;
+
+    [GeneratedRegex(@"\(\s*(?:si\s+)?apr[ei]\b[^)]*\b(?:scheda|finestra)[^)]*\)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex NewTabNoteRegex();
 
     [GeneratedRegex(@"\((?:del\.?|delibera)\s*anac[^)]*\)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex AnacSuffixRegex();

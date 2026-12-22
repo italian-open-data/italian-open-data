@@ -251,10 +251,15 @@ public sealed partial class Discoverer
             list.Add((listing, item));
         }
 
+        // The same file is often in two sections of a dataset (the PIAO under corruption prevention and under performance):
+        // it counts once. Within a section repeated addresses stay: many grants may share the page that lists them.
+        var elsewhere = new HashSet<string>(StringComparer.Ordinal);
         var unperiodised = new List<(SectionListing Listing, Publication Item)>();
         foreach (var listing in listings)
         {
-            foreach (var item in listing.Items.Where(i => target.Accepts(i.Text)))
+            var accepted = listing.Items.Where(i => target.Accepts(i.Text) && (i.Documents.Count == 0 || !i.Documents.All(d => elsewhere.Contains(d.Url)))).ToList();
+            elsewhere.UnionWith(accepted.SelectMany(i => i.Documents).Select(d => d.Url));
+            foreach (var item in accepted)
             {
                 var period = TitleParser.Period(item.Text, kind, out var coarser);
                 if (period is null)
@@ -435,9 +440,9 @@ public sealed partial class Discoverer
             return found.DistinctBy(u => u.AbsoluteUri).Where(u => u.AbsoluteUri != rootUrl).Take(4).ToList();
         }
 
-        private static List<(string Text, Uri Url)> Links(WebPage page) =>
+        private List<(string Text, Uri Url)> Links(WebPage page) =>
             HtmlLinks.Anchors(page.Html!, page.FinalUrl!)
-                .Where(l => string.Equals(l.Url.Host, page.FinalUrl!.Host, StringComparison.OrdinalIgnoreCase))
+                .Where(l => string.Equals(l.Url.Host, page.FinalUrl!.Host, StringComparison.OrdinalIgnoreCase) || adapter.ReadsOffSite(l.Url))
                 .Select(l => (SectionNames.Normalize(l.Text), Clean(l.Url)))
                 .ToList();
 

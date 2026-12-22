@@ -54,24 +54,25 @@ public class DiscovererTests
             """,
     };
 
-    private static TransparencySections Sections()
+    private static TransparencySections Sections(string sections = "\"Personale > Tassi di assenza\"")
     {
         var diagnostics = new Diagnostics();
-        var map = YamlMap.Parse(new StringReader("""
+        var map = YamlMap.Parse(new StringReader($"""
             version: "1"
             datasets:
               - dataset: A07
-                sections: ["Personale > Tassi di assenza"]
+                sections: [{sections}]
             """), TransparencySections.FileName, diagnostics);
         return TransparencySections.Parse(map!, Fixtures.Catalog())!;
     }
 
-    private static async Task<(MunicipalityDiscovery Result, FakePortal Server)> Discover(DiscoveryOptions? options = null, Dictionary<string, string>? pages = null)
+    private static async Task<(MunicipalityDiscovery Result, FakePortal Server)> Discover(
+        DiscoveryOptions? options = null, Dictionary<string, string>? pages = null, ITransparencyAdapter? adapter = null, string? sections = null)
     {
         var server = new FakePortal(pages ?? Portal());
         using var client = new HttpClient(server);
         var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
-        var discoverer = new Discoverer(web, [new HypersicAdapter()], Sections(), Fixtures.Catalog(), options ?? new DiscoveryOptions(),
+        var discoverer = new Discoverer(web, [adapter ?? new HypersicAdapter()], sections is null ? Sections() : Sections(sections), Fixtures.Catalog(), options ?? new DiscoveryOptions(),
             () => new DateTimeOffset(2026, 12, 16, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
         var entry = new SurveyEntry
         {
@@ -94,6 +95,60 @@ public class DiscovererTests
         Assert.Equal(["2026-Q2", "2026-Q1"], a07.Editions.Select(e => e.Period));
         Assert.Equal(Base + "getfile.aspx?ref=2", Assert.Single(a07.Editions[0].Items.SelectMany(i => i.Documents)).Url);
         Assert.Empty(a07.WithoutPeriod);
+    }
+
+    /// <summary>Every section lists one file of its own and one all sections share, twice.</summary>
+    private sealed class SharedFileAdapter : ITransparencyAdapter
+    {
+        public string PlatformId => "apkappa-hypersic";
+
+        public Uri Root(Uri transparencyUrl) => transparencyUrl;
+
+        public bool ReadsOffSite(Uri url) => url.Host == "app.example.org";
+
+        public Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)
+        {
+            static Publication Item(string url)
+            {
+                var item = new Publication { Title = "Tassi di assenza I trimestre 2026" };
+                item.Documents.Add(new DiscoveredDocument(url, "file", "PDF"));
+                return item;
+            }
+
+            return Task.FromResult(new SectionListing { Url = sectionUrl, Recognised = true, Items = [Item(sectionUrl.AbsoluteUri + "&own"), Item(Base + "shared.pdf"), Item(Base + "shared.pdf")] });
+        }
+
+        public Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken) => Task.CompletedTask;
+    }
+
+    [Fact]
+    public async Task A_file_in_two_sections_of_a_dataset_counts_in_the_first_only()
+    {
+        var pages = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Base + "trasparenzaamministrativa.aspx"] = """<html><body><ul><li><a href="s.aspx?CP=45">Tassi di assenza</a></li><li><a href="s.aspx?CP=46">Dotazione organica</a></li></ul></body></html>""",
+            [Base + "s.aspx?CP=45"] = "<html></html>",
+            [Base + "s.aspx?CP=46"] = "<html></html>",
+        };
+
+        var (result, _) = await Discover(pages: pages, adapter: new SharedFileAdapter(), sections: "\"Personale > Tassi di assenza\", \"Personale > Dotazione organica\"");
+
+        var edition = Assert.Single(Assert.Single(result.Datasets).Editions);
+        Assert.Equal(4, edition.ItemCount); // own and shared twice, then only the other section's own
+    }
+
+    [Fact]
+    public async Task A_section_on_another_site_counts_only_if_the_adapter_reads_it()
+    {
+        var pages = new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Base + "trasparenzaamministrativa.aspx"] = """<html><body><a href="https://elsewhere.example.org/">Tassi di assenza</a><a href="https://app.example.org/">Tassi di assenza</a></body></html>""",
+            ["https://app.example.org/"] = "<html></html>",
+        };
+
+        var (result, _) = await Discover(pages: pages, adapter: new SharedFileAdapter());
+
+        Assert.Equal(["https://app.example.org/"], Assert.Single(result.Datasets).SectionUrls);
     }
 
     [Fact]
