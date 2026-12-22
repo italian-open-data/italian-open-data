@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T01:21:28+00:00",
+  "updated_at": "2026-12-22T02:23:18+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=296\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=619": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=337\u0026event=vediallegato\u0026id=296\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=619",
@@ -41438,13 +41438,13 @@
     "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153367": {
       "url": "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153367",
       "first_seen_at": "2026-12-22T01:21:28+00:00",
-      "last_checked_at": "2026-12-22T01:21:28+00:00",
+      "last_checked_at": "2026-12-22T02:23:18+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-22T01:21:28+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.alessandriadelcarretto.cs.it/portals/2192/SiscomArchivio/8/ProspettoAssenzeGennaio2016Segretario.pdf": {

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T01:21:21+00:00",
+  "generated_at": "2026-12-22T02:23:11+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T01:21:28+00:00",
+  "links_checked_at": "2026-12-22T02:23:18+00:00",
   "municipalities": [
     {
       "istat_code": "042001",
@@ -30,7 +30,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:58:56+00:00"
+        "surveyed_at": "2026-12-22T02:08:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -3117,7 +3117,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:01+00:00"
+        "surveyed_at": "2026-12-22T02:08:37+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -5001,7 +5001,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:03+00:00"
+        "surveyed_at": "2026-12-22T02:08:40+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -5611,7 +5611,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T13:59:08+00:00"
+        "surveyed_at": "2026-12-22T02:08:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -6246,9 +6246,9 @@
       "unreadable": 21,
       "access": {
         "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-21T13:59:13+00:00"
+        "reason": "robots_txt",
+        "problem": "website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header)",
+        "surveyed_at": "2026-12-22T02:08:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -6272,7 +6272,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6294,7 +6294,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6316,7 +6316,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6338,7 +6338,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6360,7 +6360,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6382,7 +6382,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6404,7 +6404,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6426,7 +6426,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6448,7 +6448,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6468,7 +6468,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6488,7 +6488,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6510,7 +6510,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6530,7 +6530,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6550,7 +6550,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6572,7 +6572,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6592,7 +6592,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6612,7 +6612,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6632,7 +6632,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6652,7 +6652,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6672,7 +6672,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6692,7 +6692,7 @@
           "record_file": "territories/11-marche/042-ancona/042012-castelplanio/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -6885,7 +6885,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:14+00:00"
+        "surveyed_at": "2026-12-22T02:08:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8892,7 +8892,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:16+00:00"
+        "surveyed_at": "2026-12-22T02:08:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9502,7 +9502,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:18+00:00"
+        "surveyed_at": "2026-12-22T02:08:54+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11550,7 +11550,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T13:59:21+00:00"
+        "surveyed_at": "2026-12-22T02:08:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13693,7 +13693,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T13:59:25+00:00"
+        "surveyed_at": "2026-12-22T02:08:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -14967,7 +14967,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:31+00:00"
+        "surveyed_at": "2026-12-22T02:09:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19101,7 +19101,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:35+00:00"
+        "surveyed_at": "2026-12-22T02:09:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20348,7 +20348,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:36+00:00"
+        "surveyed_at": "2026-12-22T02:09:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20958,7 +20958,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:38+00:00"
+        "surveyed_at": "2026-12-22T02:09:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21568,7 +21568,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:39+00:00"
+        "surveyed_at": "2026-12-22T02:09:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -22815,7 +22815,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:45+00:00"
+        "surveyed_at": "2026-12-22T02:09:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -23425,7 +23425,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:51+00:00"
+        "surveyed_at": "2026-12-22T02:09:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24672,7 +24672,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T13:59:51+00:00"
+        "surveyed_at": "2026-12-22T02:09:27+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27759,7 +27759,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:59:54+00:00"
+        "surveyed_at": "2026-12-22T02:09:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T01:21:21+00:00",
+  "generated_at": "2026-12-22T02:23:11+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T01:21:28+00:00",
+  "links_checked_at": "2026-12-22T02:23:18+00:00",
   "municipalities": [
     {
       "istat_code": "050001",
@@ -30,7 +30,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T14:03:18+00:00"
+        "surveyed_at": "2026-12-22T02:12:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13138,7 +13138,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T14:03:21+00:00"
+        "surveyed_at": "2026-12-22T02:12:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16908,7 +16908,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T14:03:21+00:00"
+        "surveyed_at": "2026-12-22T02:12:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19799,7 +19799,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-21T14:03:23+00:00"
+        "surveyed_at": "2026-12-22T02:13:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -23909,7 +23909,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T14:03:25+00:00"
+        "surveyed_at": "2026-12-22T02:13:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,

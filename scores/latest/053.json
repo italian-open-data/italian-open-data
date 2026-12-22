@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T01:21:21+00:00",
+  "generated_at": "2026-12-22T02:23:11+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T01:21:28+00:00",
+  "links_checked_at": "2026-12-22T02:23:18+00:00",
   "municipalities": [
     {
       "istat_code": "053001",
@@ -930,7 +930,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T14:05:49+00:00"
+        "surveyed_at": "2026-12-22T02:15:26+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4227,7 +4227,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T14:05:53+00:00"
+        "surveyed_at": "2026-12-22T02:15:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4837,7 +4837,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T14:06:00+00:00"
+        "surveyed_at": "2026-12-22T02:15:38+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7826,7 +7826,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T14:06:01+00:00"
+        "surveyed_at": "2026-12-22T02:15:39+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8436,7 +8436,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T14:06:10+00:00"
+        "surveyed_at": "2026-12-22T02:15:45+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10815,7 +10815,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T14:06:11+00:00"
+        "surveyed_at": "2026-12-22T02:15:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13549,7 +13549,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T14:06:19+00:00"
+        "surveyed_at": "2026-12-22T02:15:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,

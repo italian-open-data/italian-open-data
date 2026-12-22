@@ -27,8 +27,8 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **7893** |
-| Dataset censiti | **76687** su 236790 (32,4 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 15657 · 3371 · 2 · 57657 |
+| Dataset censiti | **76696** su 236790 (32,4 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 15657 · 3371 · 2 · 57666 |
 | Link controllati | 66309, funzionanti **70,5 %** |
 | File leggibili da una macchina | **2,1 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
 | Chiusi ai robot | **3244** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
@@ -5303,7 +5303,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | Ponte Nossa | – | – | 0 % |
 | Ponte San Nicolo' 🔒 | 0 | 0 | 70 % |
 | Ponte San Pietro | – | – | 0 % |
-| Ponte dell'Olio 🔒 | 0 | 0 | 40 % |
+| Ponte dell'Olio 🔒 | 0 | 0 | 70 % |
 | Ponte di Legno | – | – | 0 % |
 | Ponte di Piave | – | – | 0 % |
 | Ponte nelle Alpi 🔒 | 0 | 0 | 70 % |
@@ -7933,7 +7933,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa, non sono confrontabili. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
 
-**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 4809, il robots.txt vieta l'accesso automatico per 1370, sito irraggiungibile dal cloud per 1061 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 4809, il robots.txt vieta l'accesso automatico per 1371, sito irraggiungibile dal cloud per 1061 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 <!-- iod:stats:end -->

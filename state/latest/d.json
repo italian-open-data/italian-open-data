@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T01:21:28+00:00",
+  "updated_at": "2026-12-22T02:23:18+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=395\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=395\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
@@ -47626,13 +47626,13 @@
     "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95571": {
       "url": "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95571",
       "first_seen_at": "2026-12-22T01:21:28+00:00",
-      "last_checked_at": "2026-12-22T01:21:28+00:00",
+      "last_checked_at": "2026-12-22T02:23:18+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-22T01:21:28+00:00",
       "reason": "unreachable",
-      "failures": 1,
+      "failures": 2,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/anno2021annualeCertificazioneTempiPagamentoDcpm22-9-14.xls": {

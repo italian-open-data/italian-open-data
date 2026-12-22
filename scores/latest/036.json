@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T01:21:21+00:00",
+  "generated_at": "2026-12-22T02:23:11+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T01:21:28+00:00",
+  "links_checked_at": "2026-12-22T02:23:18+00:00",
   "municipalities": [
     {
       "istat_code": "036001",
@@ -1162,7 +1162,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:48:16+00:00"
+        "surveyed_at": "2026-12-22T02:03:41+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2338,7 +2338,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:48:19+00:00"
+        "surveyed_at": "2026-12-22T02:03:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -5778,7 +5778,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:48:21+00:00"
+        "surveyed_at": "2026-12-22T02:03:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7520,7 +7520,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:54:47+00:00"
+        "surveyed_at": "2026-12-22T02:04:26+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12658,7 +12658,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:54:47+00:00"
+        "surveyed_at": "2026-12-22T02:04:27+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13295,7 +13295,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T13:54:47+00:00"
+        "surveyed_at": "2026-12-22T02:04:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -15603,7 +15603,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:54:47+00:00"
+        "surveyed_at": "2026-12-22T02:04:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -17345,7 +17345,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T13:55:17+00:00"
+        "surveyed_at": "2026-12-22T02:04:57+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20062,7 +20062,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T13:55:18+00:00"
+        "surveyed_at": "2026-12-22T02:04:57+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25315,7 +25315,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:55:19+00:00"
+        "surveyed_at": "2026-12-22T02:04:57+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27057,7 +27057,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T13:55:21+00:00"
+        "surveyed_at": "2026-12-22T02:04:59+00:00"
       },
       "links_total": 0,
       "links_working": 0,

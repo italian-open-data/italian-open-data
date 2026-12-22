@@ -13293,8 +13293,9 @@ date,istat_code,method_version,metric,value
 2026-12-22,033035,0.2,category_A,68.1
 2026-12-22,033036,0.2,publication_index,0.0
 2026-12-22,033036,0.2,coverage_index,0.0
-2026-12-22,033036,0.2,census_progress,40.0
+2026-12-22,033036,0.2,census_progress,70.0
 2026-12-22,033036,0.2,category_A,0.0
+2026-12-22,033036,0.2,category_B,0.0
 2026-12-22,033037,0.2,census_progress,0.0
 2026-12-22,033038,0.2,publication_index,0.0
 2026-12-22,033038,0.2,coverage_index,0.0

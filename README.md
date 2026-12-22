@@ -27,8 +27,8 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **7893** |
-| Datasets researched | **76687** of 236790 (32.4 %) |
-| Published · Missing · Not applicable · Closed to robots | 15657 · 3371 · 2 · 57657 |
+| Datasets researched | **76696** of 236790 (32.4 %) |
+| Published · Missing · Not applicable · Closed to robots | 15657 · 3371 · 2 · 57666 |
 | Links checked | 66309, working **70.5 %** |
 | Machine-readable files | **2.1 %** of working links (CSV, JSON, XML, GTFS…) |
 | Closed to robots | **3244** of 7893: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
@@ -5303,7 +5303,7 @@ and file fingerprints.
 | Ponte Nossa | – | – | 0 % |
 | Ponte San Nicolo' 🔒 | 0 | 0 | 70 % |
 | Ponte San Pietro | – | – | 0 % |
-| Ponte dell'Olio 🔒 | 0 | 0 | 40 % |
+| Ponte dell'Olio 🔒 | 0 | 0 | 70 % |
 | Ponte di Legno | – | – | 0 % |
 | Ponte di Piave | – | – | 0 % |
 | Ponte nelle Alpi 🔒 | 0 | 0 | 70 % |
@@ -7933,7 +7933,7 @@ and file fingerprints.
 
 In alphabetical order: municipalities of different size, and with different shares researched, are not comparable. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
 
-**Platform survey** (7893 municipalities): platform recognised for 4809, robots.txt forbids automated access for 1370, website unreachable from the cloud for 1061 → [details](survey/README.md)
+**Platform survey** (7893 municipalities): platform recognised for 4809, robots.txt forbids automated access for 1371, website unreachable from the cloud for 1061 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 <!-- iod:stats:end -->

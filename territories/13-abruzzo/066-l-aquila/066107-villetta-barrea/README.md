@@ -8,7 +8,7 @@ ISTAT 066107 · Province of L'Aquila · Abruzzo · small municipality
 |---|---|---|---|
 | 44.7 | 66.7 % | 30 % | 18 / 18 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 01:21 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 02:23 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.

@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-22 00:01 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-22 01:37 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,10 +10,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 3615 | 46 % |
+| Known transparency platform | 3614 | 46 % |
 | Unknown platform: to study | 1519 | 19 % |
 | No 'Amministrazione trasparente' link found | 328 | 4 % |
-| robots.txt forbids automated access | 1370 | 17 % |
+| robots.txt forbids automated access | 1371 | 17 % |
 | Website unreachable | 1061 | 13 % |
 
 ## Amministrazione trasparente: platforms
@@ -50,8 +50,8 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 4022 | – |
-| Halley Informatica (hosted website) (`halley`) | 1062 | planned |
+| *not recognised* | 4021 | – |
+| Halley Informatica (hosted website) (`halley`) | 1063 | planned |
 | Municipium (Maggioli) (`municipium`) | 1018 | planned |
 | WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 748 | planned |
 | WordPress (other theme) (`wordpress`) | 398 | none |
@@ -2218,6 +2218,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 033030 | Ottone | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 033032 | Piacenza | robots blocked | [cloud.urbi.it](https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n201957&w3cbt=S) | cloud.urbi.it | transparency page: robots.txt forbids automated access |
 | 033033 | Pianello Val Tidone | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 033036 | Ponte dell'Olio | website unreachable | – | server: Apache/2.4.37 (rocky) mod_jk/1.2.48 | website: no answer within 25 s |
 | 033037 | Pontenure | unknown platform | [www.comune.pontenure.pc.it](https://www.comune.pontenure.pc.it/amministrazione-trasparente/) | www.comune.pontenure.pc.it | – |
 | 033041 | San Pietro In Cerro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 033043 | Travo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -2429,7 +2430,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 042007 | Camerata Picena | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 042008 | Castelbellino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 042011 | Castelleone di Suasa | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
-| 042012 | Castelplanio | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) |
+| 042012 | Castelplanio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 042015 | Corinaldo | unknown platform | [www.corinaldo.it](https://www.corinaldo.it/servizi/Menu/menu_redirect.aspx?url=http%3a%2f%2fwww.halleyweb.com%2fc042015%2findex.php%3fservizio%3d312&ID=18006&idCat=18006&TipoElemento=categoria) | www.corinaldo.it | transparency page: HTTP 302 |
 | 042020 | Genga | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
 | 042023 | Maiolati Spontini | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
@@ -2597,8 +2598,8 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 054042 | Poggiodomo | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054043 | Preci | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054044 | San Giustino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 054045 | Sant'Anatolia di Narco | website unreachable | – | platform: halley | website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors) (platform recognised from DNS) |
-| 054047 | Scheggino | website unreachable | – | – | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) |
+| 054045 | Sant'Anatolia di Narco | website unreachable | – | platform: halley | website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS) |
+| 054047 | Scheggino | website unreachable | – | – | website: connection refused or reset (Connection refused) |
 | 054048 | Sellano | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 054053 | Torgiano | robots blocked | [dgegovpa.it](https://dgegovpa.it/Torgiano/amministrazionetrasparente/amministrazionetrasparente) | platform: dg-egov | transparency page: robots.txt forbids automated access |
 | 054054 | Trevi | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -8027,7 +8028,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 033033 | Pianello Val Tidone | [www.comunepianellovaltidone.it](https://www.comunepianellovaltidone.it/) | halley | halley | planned |
 | 033034 | Piozzano | [www.comune.piozzano.pc.it](https://www.comune.piozzano.pc.it/it) | municipium | halley | planned |
 | 033035 | Podenzano | [www.comune.podenzano.pc.it](https://www.comune.podenzano.pc.it/) | – | maggioli-jcitygov | available |
-| 033036 | Ponte dell'Olio | [www.comune.pontedellolio.pc.it](https://www.comune.pontedellolio.pc.it/) | – | halley | planned |
+| 033036 | Ponte dell'Olio | [www.comune.pontedellolio.pc.it](https://www.comune.pontedellolio.pc.it/) | – | – | – |
 | 033037 | Pontenure | [www.comune.pontenure.pc.it](https://www.comune.pontenure.pc.it/) | wordpress | – | – |
 | 033038 | Rivergaro | [www.comune.rivergaro.pc.it](https://www.comune.rivergaro.pc.it/it) | municipium | halley | planned |
 | 033039 | Rottofreno | [www.comune.rottofreno.pc.it](https://www.comune.rottofreno.pc.it/it) | municipium | maggioli-jcitygov | available |
@@ -8358,7 +8359,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 042008 | Castelbellino | [www.comune.castelbellino.an.it](https://www.comune.castelbellino.an.it/) | halley | halley | planned |
 | 042010 | Castelfidardo | [www.comune.castelfidardo.an.it](https://www.comune.castelfidardo.an.it/it) | municipium | italsoft-nuvolapa | none |
 | 042011 | Castelleone di Suasa | [www.castelleone.disuasa.it](https://www.castelleone.disuasa.it/) | halley | halley | planned |
-| 042012 | Castelplanio | [www.comune.castelplanio.an.it](https://www.comune.castelplanio.an.it/) | – | – | – |
+| 042012 | Castelplanio | [www.comune.castelplanio.an.it](https://www.comune.castelplanio.an.it/) | halley | halley | planned |
 | 042013 | Cerreto D'Esi | [www.comune.cerretodesi.an.it](https://www.comune.cerretodesi.an.it/it) | municipium | halley | planned |
 | 042014 | Chiaravalle | [www.comune.chiaravalle.an.it](https://www.comune.chiaravalle.an.it/it) | municipium | apkappa-hypersic | available |
 | 042015 | Corinaldo | [www.corinaldo.it](https://www.corinaldo.it/servizi/notizie/notizie_homepage.aspx) | wordpress | – | – |

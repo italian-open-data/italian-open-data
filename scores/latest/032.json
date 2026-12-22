@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T01:21:21+00:00",
+  "generated_at": "2026-12-22T02:23:11+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T01:21:28+00:00",
+  "links_checked_at": "2026-12-22T02:23:18+00:00",
   "municipalities": [
     {
       "istat_code": "032001",
@@ -30,7 +30,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:46:00+00:00"
+        "surveyed_at": "2026-12-22T02:01:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -667,7 +667,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:46:03+00:00"
+        "surveyed_at": "2026-12-22T02:01:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1304,7 +1304,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:46:14+00:00"
+        "surveyed_at": "2026-12-22T02:01:41+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1941,7 +1941,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:46:18+00:00"
+        "surveyed_at": "2026-12-22T02:01:41+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2578,7 +2578,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:46:30+00:00"
+        "surveyed_at": "2026-12-22T02:01:45+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -3215,7 +3215,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T13:46:33+00:00"
+        "surveyed_at": "2026-12-22T02:01:46+00:00"
       },
       "links_total": 0,
       "links_working": 0,

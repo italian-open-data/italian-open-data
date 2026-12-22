@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 01:21 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 02:23 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -1626,7 +1626,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 01:21 UTC �
 | [Pianello Val Tidone](08-emilia-romagna/033-piacenza/033033-pianello-val-tidone/) | Piacenza | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Piozzano](08-emilia-romagna/033-piacenza/033034-piozzano/) | Piacenza | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Podenzano](08-emilia-romagna/033-piacenza/033035-podenzano/) | Piacenza | small | 68.1 | 100 % | 36.7 % | 59 / 59 |
-| [Ponte dell'Olio](08-emilia-romagna/033-piacenza/033036-ponte-dell-olio/) | Piacenza | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Ponte dell'Olio](08-emilia-romagna/033-piacenza/033036-ponte-dell-olio/) | Piacenza | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Pontenure](08-emilia-romagna/033-piacenza/033037-pontenure/) | Piacenza | small | – | – | 0 % | 0 / 0 |
 | [Rivergaro](08-emilia-romagna/033-piacenza/033038-rivergaro/) | Piacenza | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Rottofreno](08-emilia-romagna/033-piacenza/033039-rottofreno/) | Piacenza | medium | 68.8 | 100 % | 40 % | 53 / 53 |
