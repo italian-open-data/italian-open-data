@@ -10,7 +10,7 @@ index stays independent* in [VISION.md](VISION.md)).
 | # | Milestone | Status |
 |---|---|---|
 | 1 | Collect the data, always | almost done |
-| 2 | Store the data so it is easy to get and explore | to decide |
+| 2 | Store the data so it is easy to get and explore | decided, to build |
 | 3 | The GitHub page: every piece of data readable at once, after every update | partly done |
 | 4 | The game: the municipality as a city to run | idea |
 | 5 | The portal: the data shown the ordinary way | idea |
@@ -33,14 +33,14 @@ commits what changed. Data with errors and gaps is fine, as long as every gap sa
 
 How to keep the collections so they are easy to get and explore.
 
-- **Today:** YAML records (1.1 GB, 236,790 files) and JSON split by province (scores 188 MB, discoveries 159 MB,
-  link state 58 MB). The git history is 182 MB packed and grows with every update.
-- **Option to weigh when we build it** (not decided): text files (YAML/JSON) stay the source, because git shows every change, keeps the history and
-  lets anyone correct a record with a pull request. An **SQLite database** (and maybe Parquet) is *built* from
-  them at each update and published as a download (GitHub release or Pages), never committed: a binary rebuilt
-  every 2 hours would fill the git history.
-- **To decide:** whether the 236,790 YAML records should become one file per municipality; how much history to
-  keep in git; a versioned schema (the public contract the other layers read).
+- **Today:** YAML records (236,790 files, about 200 MB of content that take 1.1 GB on disk) and JSON split by province.
+  The git history grows with every update.
+- **Decided on 2026-12-22:** one **SQLite database** is the source of the collected data. The update writes it and
+  publishes it on GitHub Releases, never in git. Code, catalog and people's corrections stay in git as text. The site,
+  the CSV files and one JSON per municipality are built from the database. The design, the schema and the steps are in
+  [STORAGE.md](STORAGE.md).
+- **Left:** build the database next to today's files, compare the two, switch, clean up.
+- **Done when:** the update commits no data, and the site, scores and downloads come from the database.
 
 ## 3. The GitHub page
 

@@ -10,7 +10,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 | # | Traguardo | Stato |
 |---|---|---|
 | 1 | Raccogliere i dati, sempre | quasi fatto |
-| 2 | Salvare i dati in modo che sia facile prenderli ed esplorarli | da decidere |
+| 2 | Salvare i dati in modo che sia facile prenderli ed esplorarli | deciso, da costruire |
 | 3 | La pagina GitHub: ogni dato leggibile subito, a ogni aggiornamento | in parte fatto |
 | 4 | Il gioco: il comune come una città da gestire | idea |
 | 5 | Il portale: i dati mostrati nel modo consueto | idea |
@@ -33,14 +33,14 @@ che è cambiato. Vanno bene dati con errori e mancanze, purché ogni mancanza di
 
 Come tenere le raccolte perché sia facile prenderle ed esplorarle.
 
-- **Oggi:** schede YAML (1,1 GB, 236.790 file) e JSON divisi per provincia (punteggi 188 MB, scoperte
-  159 MB, stato dei link 58 MB). La storia git occupa 182 MB compressa e cresce a ogni aggiornamento.
-- **Opzione da valutare quando lo costruiremo** (non decisa): i file di testo (YAML/JSON) restano la fonte, perché git mostra ogni modifica, tiene la storia
-  e permette a chiunque di correggere una scheda con una pull request. Un **database SQLite** (e forse Parquet)
-  viene *costruito* da quei file a ogni aggiornamento e pubblicato da scaricare (release GitHub o Pages), mai
-  salvato nel repository: un file binario rifatto ogni 2 ore riempirebbe la storia git.
-- **Da decidere:** se le 236.790 schede YAML debbano diventare un file per comune; quanta storia tenere in git;
-  uno schema con versione (il contratto pubblico che leggono gli altri livelli).
+- **Oggi:** schede YAML (236.790 file, circa 200 MB di contenuto che occupano 1,1 GB su disco) e JSON divisi per
+  provincia. La storia git cresce a ogni aggiornamento.
+- **Deciso il 2026-12-22:** un solo **database SQLite** è la fonte dei dati raccolti. L'aggiornamento lo scrive e lo
+  pubblica su GitHub Releases, mai in git. Codice, catalogo e correzioni delle persone restano in git come testo. Il
+  sito, i CSV e un JSON per comune si costruiscono dal database. Il disegno, lo schema e i passi sono in
+  [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md).
+- **Resta:** costruire il database accanto ai file di oggi, confrontare i due, passare al database, fare pulizia.
+- **Fatto quando:** l'aggiornamento non salva più dati in git, e sito, punteggi e download vengono dal database.
 
 ## 3. La pagina GitHub
 

@@ -341,8 +341,9 @@ del comune**, e il giocatore la esplora, la capisce e spinge perché cresca.
 - **Come le applicazioni ricevono i dati** (da decidere in ciascuna):
   - leggono i file pubblicati a ogni aggiornamento, con un loro giro su GitHub Actions;
   - oppure l'indice le avvisa a ogni aggiornamento (un evento `repository_dispatch`).
-- **Il loro database**: file SQLite o DuckDB costruiti dai file dell'indice, che restano statici e senza
-  server; un database su server solo se un'applicazione ne avrà davvero bisogno.
+- **Il loro database**: il file SQLite che l'indice pubblicherà ([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md), deciso il
+  2026-12-22), o uno costruito da quello, senza bisogno di un server; un database su server solo se
+  un'applicazione ne avrà davvero bisogno.
 - **La licenza** (CC BY 4.0) segue i dati: le applicazioni citano l'indice e le fonti originali.
 
 Conseguenza per l'elenco: l'idea 1 (API e file completi) è il contratto tra l'indice e tutto il resto, per
