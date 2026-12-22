@@ -17,7 +17,13 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
     public const string Platform = "section-index";
 
     /// <summary>Pages read at most for one section, below its own.</summary>
-    public const int MaxPages = 10;
+    public const int MaxPages = 20;
+
+    /// <summary>Of these, at most so many linked by the section page itself.</summary>
+    public const int MaxFirstPages = 10;
+
+    /// <summary>Folders of a tree of documents: a few hundred bytes each, one per year and one per kind of document (Asti).</summary>
+    private const int MaxFolders = 30;
 
     /// <summary>How many levels below the section are read: a subsection, a publication of it.</summary>
     public const int MaxDepth = 2;
@@ -34,17 +40,19 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
         ReadAsync(web, [], sectionUrl, html, cancellationToken);
 
     public Task<SectionListing> ReadSectionAsync(PoliteFetcher web, WebPage index, Uri sectionUrl, string html, CancellationToken cancellationToken) =>
-        ReadAsync(web, Markup.Links(Markup.Clean(index.Html!), index.FinalUrl!).Select(l => l.Url), sectionUrl, html, cancellationToken);
+        ReadAsync(web, Markup.Links(Markup.Clean(index.Html!), index.FinalUrl!), sectionUrl, html, cancellationToken);
 
     /// <summary>The files come with the listing.</summary>
     public Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken) => Task.CompletedTask;
 
-    private static async Task<SectionListing> ReadAsync(PoliteFetcher web, IEnumerable<Uri> menu, Uri sectionUrl, string html, CancellationToken cancellationToken)
+    private static async Task<SectionListing> ReadAsync(PoliteFetcher web, IReadOnlyList<Markup.Link> menu, Uri sectionUrl, string html, CancellationToken cancellationToken)
     {
-        var seen = menu.Select(Key).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var seen = menu.Select(l => Key(l.Url)).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var entries = menu.Select(Entry).ToHashSet();
         seen.Add(Key(sectionUrl));
         var items = new List<Publication>();
         var left = MaxPages;
+        var foldersLeft = MaxFolders;
         var skipped = 0;
         string? failure = null;
         string? unread = null;
@@ -59,20 +67,22 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
                 var (folder, folderProblem) = await FolderAsync(web, url, pageHtml, cancellationToken);
                 failure ??= folderProblem ?? (pageHtml.Contains("data-big-pipe-placeholder-id", StringComparison.Ordinal) ? "it came in pieces, to be completed by JavaScript" : null);
                 var content = NavigationRegex().Replace(Markup.Clean(pageHtml), " ") + folder;
-                var fresh = Markup.Links(content, url).GroupBy(l => Key(l.Url), StringComparer.OrdinalIgnoreCase).Where(g => seen.Add(g.Key))
+                var fresh = Markup.Links(content, url).GroupBy(l => Key(l.Url), StringComparer.OrdinalIgnoreCase).Where(g => seen.Add(g.Key) && !g.Any(l => entries.Contains(Entry(l))))
                     .Select(g => g.MaxBy(l => l.Text.Length)! with { Index = g.Min(l => l.Index) }).ToList();
                 var files = fresh.Where(l => IsFile(l, url)).ToList();
+                var headings = YearHeadings(content);
+                string? HeadingOf(Markup.Link link) => headings.LastOrDefault(h => h.Index < link.Index).Text;
                 for (var i = 0; i < files.Count; i++)
                 {
                     // What is written before the next file is about this one: its date, its format.
                     var end = i + 1 < files.Count ? files[i + 1].Index : content.Length;
                     var after = Markup.Text(content[files[i].Index..Math.Min(end, files[i].Index + 1500)]);
-                    items.Add(File(files[i], part, Markup.Date(after), TitleParser.Format(FileName(files[i].Url)) ?? FormatIn(after)));
+                    items.Add(File(files[i], part, HeadingOf(files[i]), Markup.Date(after), TitleParser.Format(FileName(files[i].Url)) ?? FormatIn(after)));
                 }
 
                 var pages = fresh.Where(l => !IsFile(l, url) && IsPage(l, url) && !IsAnotherSection(l, sectionUrl, own)).ToList();
                 unread ??= fresh.FirstOrDefault(l => LeadsElsewhere(l, url))?.Url.Host;
-                below.AddRange(Markup.LatestFirst(pages).Select((l, rank) => (rank, l with { Text = Named(l.Text, part) })));
+                below.AddRange(Markup.LatestFirst(pages).Select((l, rank) => (rank, l with { Text = Named(l.Text, part, HeadingOf(l)) })));
 
                 // Figures written in the page itself: the page is the publication.
                 if (files.Count == 0 && pages.Count == 0 && Markup.Tables(content).Any(t => Markup.Table(t).Rows.Count > 1))
@@ -82,6 +92,8 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
                 }
             }
 
+            // The first level (often one page a year) leaves some pages for what is below it.
+            var reserved = depth == 0 ? MaxPages - MaxFirstPages : 0;
             level = [];
             foreach (var (_, link) in below.OrderBy(b => b.Rank))
             {
@@ -92,13 +104,14 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
                     continue;
                 }
 
-                if (depth >= MaxDepth || left <= 0)
+                var isFolder = link.Url.AbsolutePath.StartsWith(FolderPath, StringComparison.Ordinal);
+                if (depth >= MaxDepth || (isFolder ? foldersLeft : left - reserved) <= 0)
                 {
                     skipped++;
                     continue;
                 }
 
-                left--;
+                _ = isFolder ? foldersLeft-- : left--;
                 var page = await web.GetAsync(link.Url, cancellationToken);
                 if (!page.Ok)
                 {
@@ -197,11 +210,11 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
     private static string? Value(JsonElement entry, string name) =>
         entry.ValueKind == JsonValueKind.Object && entry.TryGetProperty(name, out var value) ? value.ValueKind == JsonValueKind.String ? value.GetString() : value.GetRawText() : null;
 
-    private static Publication File(Markup.Link link, string part, DateOnly? date, string? format)
+    private static Publication File(Markup.Link link, string part, string? heading, DateOnly? date, string? format)
     {
         var name = Uri.UnescapeDataString(FileName(link.Url));
         var text = GenericRegex().IsMatch(link.Text) ? (TitleParser.Format(name) is null ? string.Empty : name) : link.Text;
-        var title = Named(text, part);
+        var title = Named(text, part, heading);
         return Single(title.Length > 0 ? title : name, date, new DiscoveredDocument(link.Url.AbsoluteUri, text.Length > 0 ? text : name, format));
     }
 
@@ -212,7 +225,19 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
         return item;
     }
 
+    /// <summary>
+    /// The titles inside a page, null for one that does not say the year of its files: "Bilancio di previsione 2026-2028" above
+    /// "Allegato A" says what the file is; "Documenti" does not, and ends what the title before it said.
+    /// </summary>
+    private static List<(int Index, string? Text)> YearHeadings(string content) =>
+        SubheadingRegex().Matches(content).Select(m => (m.Index, Text: Markup.Text(m.Groups[2].Value)))
+            .Select(h => (h.Index, h.Text.Length <= 160 && Markup.Year(h.Text) > 0 && !OtherYearRegex().IsMatch(h.Text) ? h.Text : null)).ToList();
+
     /// <summary>"Rendiconto · Anno 2025": the page a file is on completes a title that does not say its year.</summary>
+    private static string Named(string title, string part, string? heading) =>
+        heading is not null && !title.Contains(heading, StringComparison.OrdinalIgnoreCase) && Markup.Year(title) is var year && (year == 0 || year == Markup.Year(heading))
+            ? (GenericRegex().IsMatch(title) ? heading : $"{title} · {heading}") : Named(title, part);
+
     private static string Named(string title, string part) =>
         title.Length == 0 || GenericRegex().IsMatch(title) ? part
         : part.Length == 0 || title.Contains(part, StringComparison.OrdinalIgnoreCase) || (Markup.Year(title) > 0 && Markup.Year(part) > 0) ? title : $"{title} · {part}";
@@ -226,6 +251,12 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
     private static bool IsPage(Markup.Link link, Uri page) =>
         HtmlLinks.SameSite(link.Url.Host, page.Host) && link.Text.Any(char.IsLetterOrDigit) && !IsElsewhere(link) && !link.Text.StartsWith("http", StringComparison.OrdinalIgnoreCase) && !link.Text.StartsWith("www.", StringComparison.OrdinalIgnoreCase)
         && !ToolRegex().IsMatch(link.Url.PathAndQuery) && !ToolTextRegex().IsMatch(link.Text) && !PersonalPapers.Is(link.Text);
+
+    /// <summary>
+    /// An entry of the menu by its text and the end of its address: Firenze writes its own at times below another folder
+    /// ("/riscossioneonline/pagina/…").
+    /// </summary>
+    private static (string Text, string End) Entry(Markup.Link link) => (SectionNames.Normalize(link.Text), link.Url.PathAndQuery.TrimEnd('/').Split('/')[^1]);
 
     /// <summary>
     /// A link named like a section of the law is the menu, which some portals show whole only inside the sections: unless its
@@ -255,6 +286,13 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
 
     [GeneratedRegex(@"<(nav|footer)\b.*?</\1\s*>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
     private static partial Regex NavigationRegex();
+
+    [GeneratedRegex(@"<(h[2-6])\b[^>]*>(.*?)</\1>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
+    private static partial Regex SubheadingRegex();
+
+    /// <summary>The year of a law, or of the page: not of the files.</summary>
+    [GeneratedRegex(@"\b(?:decreto|d\.? ?lgs|legge|l\.|art\.|artt\.|articol[oi]|dpcm|dpr|aggiornat[oa]|aggiornamento|pubblicat[oa])", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex OtherYearRegex();
 
     [GeneratedRegex(@"<h1\b[^>]*>(.*?)</h1>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
     private static partial Regex HeadingRegex();

@@ -179,6 +179,47 @@ public class SectionIndexTests
     }
 
     [Fact]
+    public async Task A_title_with_a_year_above_the_files_says_what_they_are()
+    {
+        var (listing, _) = await Read("""
+            <h2>Bilancio di previsione 2026-2028</h2><a href="/a.pdf">Allegato A) bilancio 2026-2028</a><a href="/b.pdf">Nota integrativa</a><a href="/c.pdf">Delibera n. 50/2025</a>
+            <h2>Rendiconto 2025</h2><a href="/atti/12">Relazione</a><h2>Documenti</h2><a href="/d.pdf">Regolamento</a><h3>Obblighi del decreto legislativo 33/2013</h3><a href="/e.pdf">Elenco</a>
+            """, new() { ["/atti/12"] = Page("<a href=\"/f.pdf\">Scarica</a>") });
+
+        Assert.Equal(["Allegato A) bilancio 2026-2028 · Bilancio di previsione 2026-2028", "Nota integrativa · Bilancio di previsione 2026-2028", "Delibera n. 50/2025", "Regolamento", "Elenco", "f.pdf · Relazione · Rendiconto 2025"], Flat(listing).Select(f => f.Title));
+    }
+
+    [Fact]
+    public async Task Small_folders_do_not_use_up_the_pages_of_a_section()
+    {
+        var others = new Dictionary<string, string> { ["/folder-content/1"] = Tree(string.Join(',', Enumerable.Range(10, 4).Select(i => Folder(i, $"Anno {2010 + i}")))) };
+        for (var year = 10; year < 14; year++)
+        {
+            others[$"/folder-content/{year}"] = Tree(string.Join(',', Enumerable.Range(0, 4).Select(k => Folder((year * 10) + k, $"Documento {k}"))));
+            for (var k = 0; k < 4; k++)
+            {
+                others[$"/folder-content/{(year * 10) + k}"] = Tree(string.Empty, Folder((year * 100) + k, "Atto"));
+            }
+        }
+
+        var (listing, _) = await Read("<div class=\"document-browser-root-1\"></div>", others);
+
+        Assert.Equal(16, listing.Items.Count);
+
+        static string Folder(int id, string name) => $"{{\"id\":\"{id}\",\"nome\":\"{name}\"}}";
+        static string Tree(string folders, string files = "") => $"{{\"subfolders\":[{folders}],\"files\":[{files}]}}";
+    }
+
+    [Fact]
+    public async Task The_menu_under_another_folder_is_still_the_menu()
+    {
+        var (listing, asked) = await Read("<a href=\"/altrove/trasparenza/dati-pagamenti\">Dati sui pagamenti</a><a href=\"/altrove/media/guida.pdf\">Guida ai servizi</a><a href=\"/a.pdf\">Tassi 2026</a>");
+
+        Assert.Equal(["Tassi 2026"], Flat(listing).Select(f => f.Title));
+        Assert.Empty(asked);
+    }
+
+    [Fact]
     public async Task Tools_of_the_site_people_and_pages_of_the_list_are_not_opened()
     {
         var (_, asked) = await Read("""
@@ -222,7 +263,7 @@ public class SectionIndexTests
         var (listing, asked) = await Read(string.Concat(years.Select(y => $"<a href=\"/anni/{y}\">Anno {y}</a>")),
             years.ToDictionary(y => $"/anni/{y}", y => Page($"<a href=\"/f/{y}.pdf\">Tassi</a>")));
 
-        Assert.Equal(SectionIndexAdapter.MaxPages, asked.Count(a => a.StartsWith("/anni/", StringComparison.Ordinal)));
+        Assert.Equal(SectionIndexAdapter.MaxFirstPages, asked.Count(a => a.StartsWith("/anni/", StringComparison.Ordinal)));
         Assert.Contains("/anni/2026", asked);
         Assert.DoesNotContain("/anni/2010", asked);
         Assert.Equal("7 older or minor subsections not read", listing.Note);
