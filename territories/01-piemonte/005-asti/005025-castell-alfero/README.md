@@ -6,9 +6,9 @@ ISTAT 005025 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 4.4 | 8.3 % | 40 % | 1 / 22 |
+| 4.4 | 8.3 % | 40 % | 1 / 34 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -17,10 +17,10 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 ## What is missing and how to fix it
 
 **A01 · Budget forecast** — score 0, high priority
-- Publish "Budget forecast" as CSV or XLSX.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A02 · Annual financial statement** — score 0, high priority
-- Publish "Annual financial statement" as CSV or XLSX.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -60,6 +60,18 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/ENTRATA2021-2023.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/SPESA2021-2023.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/QUADROGENERALERIASSUNTIVO.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/ENTRATA.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/QUADROGENERALERIASSUNTIVO_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/SPESA.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/01-ENTRATA.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/2023-000056-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/02-SPESA.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/Rendiconto2020.zip> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/2021-000223-2.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/2022-000171-2.PDF> | blocked_by_robots | 2026-12-22 |
 | A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/Pagamenti2026-ComunediCastellAlferoItrim2026.CSV> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/Pagamenti2026-ComunediCastellAlfero.CSV> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/Pagamenti2026-ComunediCastellAlfero1.CSV> | blocked_by_robots | 2026-12-21 |
@@ -87,8 +99,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2020 | 2025 | HTML | 1 / 1 | 40 |

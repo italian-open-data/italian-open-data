@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T03:05:20+00:00",
+  "generated_at": "2026-12-22T10:47:02+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T03:05:28+00:00",
+  "links_checked_at": "2026-12-22T10:47:09+00:00",
   "municipalities": [
     {
       "istat_code": "008001",
@@ -1078,7 +1078,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-21T20:08:27+00:00"
+        "surveyed_at": "2026-12-22T08:16:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -3595,7 +3595,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T20:08:27+00:00"
+        "surveyed_at": "2026-12-22T08:16:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7559,7 +7559,7 @@
         "scope": "transparency",
         "reason": "server_error",
         "problem": "transparency page: HTTP 500",
-        "surveyed_at": "2026-12-21T20:08:29+00:00"
+        "surveyed_at": "2026-12-22T08:16:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12307,7 +12307,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:08:33+00:00"
+        "surveyed_at": "2026-12-22T08:16:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18878,7 +18878,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T20:08:35+00:00"
+        "surveyed_at": "2026-12-22T08:16:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20691,7 +20691,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T20:08:38+00:00"
+        "surveyed_at": "2026-12-22T08:16:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -22528,7 +22528,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T20:08:38+00:00"
+        "surveyed_at": "2026-12-22T08:16:53+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25269,7 +25269,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:08:39+00:00"
+        "surveyed_at": "2026-12-22T08:16:53+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28318,7 +28318,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T20:08:41+00:00"
+        "surveyed_at": "2026-12-22T08:16:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30559,7 +30559,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T20:08:41+00:00"
+        "surveyed_at": "2026-12-22T08:16:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34939,7 +34939,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T20:08:43+00:00"
+        "surveyed_at": "2026-12-22T08:16:57+00:00"
       },
       "links_total": 0,
       "links_working": 0,

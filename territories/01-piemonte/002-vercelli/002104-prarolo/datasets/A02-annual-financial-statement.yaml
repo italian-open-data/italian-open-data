@@ -9,16 +9,28 @@ landing_page: https://www.comune.prarolo.vc.it/Menu?IDDettaglio=231289
 license: null
 documented: false
 editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Prarolo/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Prarolo/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Prarolo/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Prarolo/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Prarolo/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Prarolo/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
   - period: "2015"
     distributions:
       - url: https://www.comune.prarolo.vc.it/portals/1888/SiscomArchivio/8/Consuntivo2015.pdf
         declared_format: PDF
-  - period: "2014"
-    distributions:
-      - url: https://www.comune.prarolo.vc.it/portals/1888/SiscomArchivio/8/Consuntivo2014.pdf
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -9,22 +9,30 @@ landing_page: https://www.comune.moncucco.asti.it/Menu?IDDettaglio=258121
 license: null
 documented: false
 editions:
-  - period: "2024"
+  - period: "2027"
     distributions:
-      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/conto%20annuale%202024_dati%202023.pdf
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_Moncucco.pdf
         declared_format: PDF
-  - period: "2023"
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_Moncucco.docx
+        declared_format: DOCX
+  - period: "2026"
     distributions:
-      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Fabbisognotriennalepersonale2023_2025.pdf
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_MoncuccoTorinese.docx
+        declared_format: DOCX
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_MoncuccoTorinese.pdf
         declared_format: PDF
-  - period: "2014"
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/DGC-2026-00009_PIAO%202026-2028.PDF
+        declared_format: PDF
+  - period: "2025"
     distributions:
-      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/WEB-0-MONCUCCO_TORINESE-DELIBEREGIUNTA-ALBOPRETORIO-635417920412411933--1535097492.DOC
-        declared_format: DOC
-      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/WEB-1-MONCUCCO_TORINESE-DELIBEREGIUNTA-ALBOPRETORIO-635417921635691901--1770121530.DOC
-        declared_format: DOC
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Moncucco.docx
+        declared_format: DOCX
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Moncucco.pdf
+        declared_format: PDF
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/1_%20PIAO%202025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'DGC n. 58/2016: MODIFICHE AL REGOLAMENTO DI ORGANIZZAZIONE DEI SERVIZI COMUNALI_Doc'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'DGC n. 58/2016: MODIFICHE AL REGOLAMENTO DI ORGANIZZAZIONE DEI SERVIZI COMUNALI_Doc'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

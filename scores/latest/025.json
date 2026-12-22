@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T03:05:20+00:00",
+  "generated_at": "2026-12-22T10:47:02+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T03:05:28+00:00",
+  "links_checked_at": "2026-12-22T10:47:09+00:00",
   "municipalities": [
     {
       "istat_code": "025001",
@@ -1449,7 +1449,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:31:06+00:00"
+        "surveyed_at": "2026-12-22T08:39:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4103,7 +4103,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:31:08+00:00"
+        "surveyed_at": "2026-12-22T08:39:13+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9576,11 +9576,9 @@
       "region": "Veneto",
       "size_class": "small",
       "directory": "territories/05-veneto/025-belluno/025017-danta-di-cadore",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 0,
       "categories": {
-        "A": 0,
+        "A": null,
         "B": null,
         "C": null
       },
@@ -9588,14 +9586,8 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
-      "access": {
-        "scope": "transparency",
-        "reason": "server_error",
-        "problem": "transparency page: HTTP 502",
-        "surveyed_at": "2026-12-21T20:31:11+00:00"
-      },
+      "to_verify": 30,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -9607,9 +9599,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -9617,9 +9608,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -9629,9 +9618,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -9639,9 +9627,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -9651,9 +9637,8 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -9661,9 +9646,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A04",
@@ -9673,9 +9656,8 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -9683,9 +9665,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A05",
@@ -9695,9 +9675,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -9705,9 +9684,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A06",
@@ -9717,9 +9694,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -9727,9 +9703,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A07",
@@ -9739,9 +9713,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -9749,9 +9722,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -9761,9 +9732,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -9771,9 +9741,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -9783,9 +9751,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -9793,9 +9760,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -9805,17 +9770,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A11",
@@ -9825,17 +9787,14 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "A12",
@@ -9845,9 +9804,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -9855,9 +9813,7 @@
           "available_anywhere": false,
           "record_file": "territories/05-veneto/025-belluno/025017-danta-di-cadore/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -12460,7 +12416,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:31:11+00:00"
+        "surveyed_at": "2026-12-22T08:39:18+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -14229,7 +14185,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:31:18+00:00"
+        "surveyed_at": "2026-12-22T08:39:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -14866,7 +14822,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:31:30+00:00"
+        "surveyed_at": "2026-12-22T08:39:34+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18936,7 +18892,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:31:36+00:00"
+        "surveyed_at": "2026-12-22T08:39:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21535,7 +21491,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:31:43+00:00"
+        "surveyed_at": "2026-12-22T08:39:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24231,7 +24187,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T20:31:48+00:00"
+        "surveyed_at": "2026-12-22T08:39:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36307,7 +36263,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T20:31:48+00:00"
+        "surveyed_at": "2026-12-22T08:39:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -38918,7 +38874,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:31:48+00:00"
+        "surveyed_at": "2026-12-22T08:39:53+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -39555,7 +39511,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:32:00+00:00"
+        "surveyed_at": "2026-12-22T08:40:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -9,18 +9,26 @@ landing_page: https://www.comune.monterossograna.cn.it/Menu?IDDettaglio=256707
 license: null
 documented: false
 editions:
-  - period: "2022"
+  - period: "2026"
     distributions:
-      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/2022-000433-2.PDF
+      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_MonterossoGrana.pdf
         declared_format: PDF
-      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/2022-000433-1.PDF
-        declared_format: PDF
-  - period: "2019"
+      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_MonterossoGrana.docx
+        declared_format: DOCX
+  - period: "2025"
     distributions:
-      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/2022-000212-1.PDF
+      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx
+        declared_format: DOCX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/GC-2024-00026.pdf
+        declared_format: PDF
+      - url: https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/PRGC-2024-00006-A1.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

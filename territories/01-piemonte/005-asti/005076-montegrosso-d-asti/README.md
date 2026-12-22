@@ -6,9 +6,9 @@ ISTAT 005076 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 26.7 % | 0 / 17 |
+| 10.8 | 12.5 % | 26.7 % | 1 / 20 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -22,11 +22,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Publish "Grants, subsidies and economic benefits" as CSV.
-
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A06 · Staff headcount and cost** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -52,6 +54,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A06 | <https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/CONTO%20ANNUALE_2023_C_4568_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/2023-000440-1.PDF> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/CONTO%20ANNUALE_2024_C_4568_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202024-2026.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202024-2026.pdf> | blocked_by_robots | 2026-12-22 |
 | A06 | <https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/CONTO%20ANNUALE_2025_C_4568_1_RALN_2CERT_08092026.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/DICEMBRE_2023.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/NOVEMBRE_2023.pdf> | blocked_by_robots | 2026-12-20 |
@@ -72,8 +76,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 1 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 5 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 2 | 0 |

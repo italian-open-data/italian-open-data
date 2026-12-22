@@ -8,7 +8,7 @@ ISTAT 103045 · Province of Verbano-Cusio-Ossola · Piemonte · small municipali
 |---|---|---|---|
 | 0 | 0 % | 33.3 % | 0 / 11 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.

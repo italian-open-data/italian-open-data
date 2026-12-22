@@ -9,6 +9,14 @@ landing_page: https://www.comune.villarsancostanzo.cn.it/Menu?IDDettaglio=251604
 license: null
 documented: false
 editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Villar%20San%20Costanzo/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Villar%20San%20Costanzo/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Villar%20San%20Costanzo/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
   - period: "2024"
     distributions:
       - url: https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/RENDICONTO%20DELLA%20GESTIONE%202024_001.zip
@@ -20,5 +28,5 @@ editions:
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'STATO PATRIMONIALE SEMPLIFICATO'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'STATO PATRIMONIALE SEMPLIFICATO'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

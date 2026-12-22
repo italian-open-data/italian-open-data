@@ -9,20 +9,12 @@ landing_page: https://www.comunecavallerleone.it/Menu?IDDettaglio=355772
 license: null
 documented: false
 editions:
-  - period: "2014"
+  - period: "2026"
     distributions:
-      - url: https://www.comunecavallerleone.it/portals/2304/SiscomArchivio/8/contoannuale2014.pdf
-        declared_format: PDF
-      - url: https://www.comunecavallerleone.it/portals/2304/SiscomArchivio/8/Relazione2014.pdf
-        declared_format: PDF
-  - period: "2013"
-    distributions:
-      - url: https://www.comunecavallerleone.it/portals/2304/SiscomArchivio/8/Relazione2013.pdf
-        declared_format: PDF
-      - url: https://www.comunecavallerleone.it/portals/2304/SiscomArchivio/8/conto2013.pdf
+      - url: https://www.comunecavallerleone.it/portals/2304/SiscomArchivio/8/GC-2026-00022%20approvazione%20piao.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'PIANTA ORGANICA'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'PIAO 26-28'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

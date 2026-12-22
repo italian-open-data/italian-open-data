@@ -6,9 +6,9 @@ ISTAT 004108 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 26.7 % | 0 / 18 |
+| 17.6 | 18.2 % | 36.7 % | 15 / 45 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -25,6 +25,16 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
+**A02 · Annual financial statement** — score 71.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
@@ -40,6 +50,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 **A07 · Staff absence rates** — score 0, low priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
 
 ## Links that do not work
 
@@ -48,9 +61,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A04 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/III%20trimestre.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/IV%20trimestre%20003.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/I%20trimestre_003.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/Anno2023.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/Anno2024.pdf> | blocked_by_robots | 2026-12-19 |
 | A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/Anno2025.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/PIAO2025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/allegato%201%20PIANO%20PERFORMANCE%20E%20OBIETTIVI%202025.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/gc-2026-00017.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/GC-2026-00017-A4.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/GC-2026-00017-A6.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_Lesegno.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_Lesegno.docx> | blocked_by_robots | 2026-12-22 |
 | A07 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/Assenza2024.pdf> | blocked_by_robots | 2026-12-19 |
 | A07 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/Copia%20di%20TASSI%20ASSENZE_.xlsx> | blocked_by_robots | 2026-12-19 |
 | A07 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/Assenze%202025.pdf> | blocked_by_robots | 2026-12-19 |
@@ -63,24 +81,31 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A11 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/cc-2024-00004.pdf> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/PRCC-2024-00029-A1.pdf> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/_2026-000187-1.PDF> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/PIAO%202024-2026%20Lesegno.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/PIAO2025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/allegato%201%20PIANO%20PERFORMANCE%20E%20OBIETTIVI%202025.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/Allegato%202%20-%20Piano%20formazione%20personale%202025-2027_.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/gc-2026-00017.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/GC-2026-00017-A4.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lesegno.cn.it/portals/2105/SiscomArchivio/8/GC-2026-00017-A6.pdf> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 6 | 71.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -102,5 +127,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## Not researched yet
 
-22 datasets still have to be researched: A01, A02, A08, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

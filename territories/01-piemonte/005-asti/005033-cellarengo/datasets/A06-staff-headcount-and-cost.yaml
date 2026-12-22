@@ -9,24 +9,32 @@ landing_page: https://www.comune.cellarengo.at.it/Menu?IDDettaglio=257389
 license: null
 documented: false
 editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-5.pdf
+        declared_format: PDF
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Analisi%20dei%20rischi.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/PIAO%202025%20-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_GC-2025-00015.PDF
+        declared_format: PDF
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf
+        declared_format: PDF
   - period: "2024"
     distributions:
       - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Conto%20annuale%202024.pdf
         declared_format: PDF
       - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Conto%20annuale%202024%20-%20Relazione.pdf
         declared_format: PDF
-  - period: "2023"
-    distributions:
-      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/modello_2023_C_2136_1_RALN.pdf
-        declared_format: PDF
-  - period: "2022"
-    distributions:
-      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_GC-2022-00008.PDF
-        declared_format: PDF
-      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/modello_2022_C_2136_1_RALN.pdf
+      - url: https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/ALLEGATO%20GC005%20PIAO%202024.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'ORGANIGRAMMA AGGIORNATO AL 01/03/2021'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'ORGANIGRAMMA AGGIORNATO AL 01/03/2021'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

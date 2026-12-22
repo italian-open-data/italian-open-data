@@ -15,14 +15,26 @@ editions:
         declared_format: PDF
       - url: https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/DL118_NOTA_INTEGRATIVA_2026-2028.pdf
         declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Mombercelli/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
   - period: "2025"
     distributions:
       - url: https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/DUP_2025_2027_001.pdf
         declared_format: PDF
       - url: https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/DL118_NOTA_INTEGRATIVA.pdf
         declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Mombercelli/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Mombercelli/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Mombercelli/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Mombercelli/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

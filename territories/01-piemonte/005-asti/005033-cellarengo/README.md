@@ -6,9 +6,9 @@ ISTAT 005033 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 33.3 % | 0 / 16 |
+| 8.5 | 9.1 % | 36.7 % | 1 / 28 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -22,11 +22,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Publish "Grants, subsidies and economic benefits" as CSV.
-
 **A09 · Public works programme** — score 0, high priority
 - Publish "Public works programme" as CSV.
+
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Publish "Payment timeliness indicator" as CSV.
@@ -46,6 +48,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 **A07 · Staff absence rates** — score 0, low priority
 - Publish "Staff absence rates" as CSV.
 
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
 
 ## Links that do not work
 
@@ -58,15 +63,26 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A03 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Pagamenti2023-Comune%20di%20Cellarengo.CSV> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Cellarengo.CSV> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Cellarengo.CSV> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_GC-2022-00008.PDF> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/modello_2022_C_2136_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/modello_2023_C_2136_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Conto%20annuale%202024.pdf> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Conto%20annuale%202024%20-%20Relazione.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/ALLEGATO%20GC005%20PIAO%202024.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/PIAO%202025%20-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_GC-2025-00015.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-5.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Analisi%20dei%20rischi.pdf> | blocked_by_robots | 2026-12-22 |
 | A08 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/DUP_2021_2023AGGIORNATO_002.pdf> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Norme%20Tecniche%20di%20Attuazione%20con%20Piani%20di%20Recupero_001.pdf> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Tavola%206P%20-%20Territorio%20-%20Sud%20Scala%201_5000.pdf> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Tavola%207P%20-%20Territorio%20Nord%20-%20Scala%201_5000.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/ALLEGATO%20GC005%20PIAO%202024.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/GC-2024-00005.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/PIAO%202025%20-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_GC-2025-00015.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-5.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Analisi%20dei%20rischi.pdf> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
@@ -77,14 +93,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | missing | – | 2026-Q3 | – | – | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -106,5 +122,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## Not researched yet
 
-20 datasets still have to be researched: A02, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A02, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

@@ -9,20 +9,28 @@ landing_page: https://www.comune.torresina.cn.it/Menu?IDDettaglio=269773
 license: null
 documented: false
 editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torresina/2022/BILANCIO%20PREVENTIVO/BilancioPreventivo-2022-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torresina/2022/BILANCIO%20PREVENTIVO/BilancioPreventivo-2022-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torresina/2022/BILANCIO%20PREVENTIVO/BilancioPreventivo-2022-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202022.PDF
+        declared_format: PDF
   - period: "2021"
     distributions:
       - url: https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/DUP2021-2023.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torresina/2021/BILANCIO%20PREVENTIVO/BilancioPreventivo-2021-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torresina/2021/BILANCIO%20PREVENTIVO/BilancioPreventivo-2021-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
         declared_format: PDF
   - period: "2020"
     distributions:
       - url: https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/DUP2020-2022.pdf
         declared_format: PDF
-  - period: "2019"
-    distributions:
-      - url: https://www.comune.torresina.cn.it/portals/2079/SiscomArchivio/8/DUP_2019_2021.pdf
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T03:05:20+00:00",
+  "generated_at": "2026-12-22T10:47:02+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T03:05:28+00:00",
+  "links_checked_at": "2026-12-22T10:47:09+00:00",
   "municipalities": [
     {
       "istat_code": "016001",
@@ -25363,7 +25363,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T20:10:44+00:00"
+        "surveyed_at": "2026-12-22T08:18:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -38144,7 +38144,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T20:10:49+00:00"
+        "surveyed_at": "2026-12-22T08:18:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -40523,7 +40523,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T20:10:54+00:00"
+        "surveyed_at": "2026-12-22T08:18:59+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -99062,7 +99062,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:10:57+00:00"
+        "surveyed_at": "2026-12-22T08:19:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -154478,7 +154478,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T20:11:04+00:00"
+        "surveyed_at": "2026-12-22T08:19:09+00:00"
       },
       "links_total": 0,
       "links_working": 0,

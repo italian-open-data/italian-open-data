@@ -9,6 +9,22 @@ landing_page: https://www.comune.inversopinasca.to.it/Menu?IDDettaglio=315954
 license: null
 documented: false
 editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Inverso%20Pinasca/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Inverso%20Pinasca/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Inverso%20Pinasca/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Inverso%20Pinasca/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Inverso%20Pinasca/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Inverso%20Pinasca/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
   - period: "2022"
     distributions:
       - url: https://www.comune.inversopinasca.to.it/portals/2237/SiscomArchivio/8/CONSUNTIVO%202022%201.pdf
@@ -17,16 +33,8 @@ editions:
         declared_format: PDF
       - url: https://www.comune.inversopinasca.to.it/portals/2237/SiscomArchivio/8/RELAZIONE%20AL%20CONTO%20ANNO%202022.pdf
         declared_format: PDF
-  - period: "2021"
-    distributions:
-      - url: https://www.comune.inversopinasca.to.it/portals/2237/SiscomArchivio/8/CONSUNTIVO%202021.pdf
-        declared_format: PDF
-  - period: "2020"
-    distributions:
-      - url: https://www.comune.inversopinasca.to.it/portals/2237/SiscomArchivio/8/CONSUNTIVO%202020.pdf
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

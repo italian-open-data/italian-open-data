@@ -9,6 +9,10 @@ landing_page: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home
 license: null
 documented: false
 editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/_2026-001052-7.pdf
+        declared_format: PDF
   - period: "2026"
     distributions:
       - url: https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/_2026-000835-7.pdf
@@ -17,12 +21,8 @@ editions:
     distributions:
       - url: https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/oopp2025.pdf
         declared_format: PDF
-  - period: "2023"
-    distributions:
-      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/2023-000127-2.PDF
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

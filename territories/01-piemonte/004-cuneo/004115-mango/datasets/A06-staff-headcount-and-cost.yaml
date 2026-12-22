@@ -9,9 +9,21 @@ landing_page: https://www.comune.mango.cn.it/Menu?IDDettaglio=252202
 license: null
 documented: false
 editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/GC-2026-00025-A1.pdf
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/CATALOGO%20RISCHI%20E%20MISURE%202026-2028.PDF
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/Piano%20degli%20obiettivi%20per%20lattuazione%20dei%20programmi%20stabiliti%20nel%20documento%20unico%20di%20programmazione%20DUP%202026-2028%20-%20Piano%20della%20pe.pdf
+        declared_format: PDF
   - period: "2025"
     distributions:
       - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/Mango_Conto%20Annuale%20certificato%20ann%20rif%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/_2025-000378-2.PDF
+        declared_format: PDF
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/_2025-000089-6.PDF
         declared_format: PDF
   - period: "2024"
     distributions:
@@ -19,16 +31,10 @@ editions:
         declared_format: PDF
       - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/_2024-000320-1.PDF
         declared_format: PDF
-  - period: "2023"
-    distributions:
-      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/D1-2023-00015.DOC
-        declared_format: DOC
-      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/GC-2023-00021-A1.pdf
-        declared_format: PDF
-      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/GC-2023-00021-A2.pdf
+      - url: https://www.comune.mango.cn.it/portals/1998/SiscomArchivio/8/2024-000122-1.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 13 more publications whose title gives no period, e.g. 'PIAO 24/26'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

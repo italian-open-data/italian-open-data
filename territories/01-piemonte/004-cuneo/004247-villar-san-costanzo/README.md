@@ -6,9 +6,9 @@ ISTAT 004247 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 36.7 % | 0 / 30 |
+| 16 | 18.2 % | 36.7 % | 4 / 39 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -19,17 +19,22 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 **A01 · Budget forecast** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**A02 · Annual financial statement** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
-
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Publish "Grants, subsidies and economic benefits" as CSV.
-
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 65, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 68.3, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -77,6 +82,11 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A07 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Delibera%20CC%2045-2024_001.PDF> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/_PRCC-2024-00046-A1_001.PDF> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Testo%20Delibera.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Allegato%201%20-%20DUP%202026-2028.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Testo%20Delibera_001.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Testo%20Delibera_002.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/Allegato%201%20-%20LP800041100472027001.pdf> | blocked_by_robots | 2026-12-22 |
 | A12 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/PRGC-2024-00028-A1_001.pdf> | blocked_by_robots | 2026-12-21 |
 | A12 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/PRGC-2024-00028-A2.PDF> | blocked_by_robots | 2026-12-21 |
 | A12 | <https://www.comune.villarsancostanzo.cn.it/portals/1993/SiscomArchivio/8/PRGC-2024-00028-A3.PDF> | blocked_by_robots | 2026-12-21 |
@@ -91,14 +101,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
 | A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 2 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 3 / 5 | 68.3 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 65 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 1 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 7 | 0 |

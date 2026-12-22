@@ -9,22 +9,32 @@ landing_page: https://comune.borgodale.vc.it/Menu?IDDettaglio=210656
 license: null
 documented: false
 editions:
-  - period: "2022"
+  - period: "2026"
     distributions:
-      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/GC-2022-00110-A1%20NOTA%20DI%20AGG%20DUP%202023-2025.PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borgo%20d'Ale/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
         declared_format: PDF
-  - period: "2020"
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borgo%20d'Ale/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borgo%20d'Ale/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2025"
     distributions:
-      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/ALL%201%20DUP%202020%20%202022.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borgo%20d'Ale/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
         declared_format: PDF
-      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/PARERE%20DUP%202020-2022.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borgo%20d'Ale/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
         declared_format: PDF
-  - period: "2017"
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borgo%20d'Ale/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2024"
     distributions:
-      - url: https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/DUP%202017-2019%20allegato%20alla%20CC%2037-2015.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borgo%20d'Ale/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borgo%20d'Ale/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borgo%20d'Ale/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

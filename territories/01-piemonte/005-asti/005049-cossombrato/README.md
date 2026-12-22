@@ -6,9 +6,9 @@ ISTAT 005049 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 26.7 % | 0 / 15 |
+| 0 | 0 % | 30 % | 0 / 30 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -40,6 +40,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 **A07 · Staff absence rates** — score 0, low priority
 - Publish "Staff absence rates" as CSV.
 
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
 
 ## Links that do not work
 
@@ -52,7 +55,15 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A04 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/2%20TIMESTRE%20TEMPESTIVITA%20PAGAMENTI%202025.pdf> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/1%20TIMESTRE%20TEMPESTIVITA%20PAGAMENTI%202025.pdf> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/3%20TIMESTRE%20TEMPESTIVITA%20PAGAMENTI%202025.pdf> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/gc-2022-00048.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/gc-2024-00015.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/GC-2024-00015-A1.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202024-2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/DELIBERA_GC-2025.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2026-2028_Cossombrato_signed.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Cossombrato.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/_2026-000039-1.PDF> | blocked_by_robots | 2026-12-22 |
 | A09 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/triennale2021.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/triennale2022.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/triennale2023.pdf> | blocked_by_robots | 2026-12-20 |
@@ -60,6 +71,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A11 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/_2025-000009-1.PDF> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/cc-2022-00016.pdf> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/CC-2022-00016-A1.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/gc-2024-00015.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/GC-2024-00015-A1.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/DELIBERA_GC-2025.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/PIAO%202025.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/_2026-000039-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/_2026-000039-2.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/_2026-000039-5.PDF> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
@@ -71,13 +89,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 1 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -99,5 +117,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## Not researched yet
 
-22 datasets still have to be researched: A01, A02, A03, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+21 datasets still have to be researched: A01, A02, A03, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

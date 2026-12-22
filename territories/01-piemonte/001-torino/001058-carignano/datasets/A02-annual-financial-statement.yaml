@@ -11,19 +11,19 @@ documented: false
 editions:
   - period: "2025"
     distributions:
-      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Deliberazione%20CC%20n%2018%20del%2030-04-2026%20-%20Approvazione%20rendiconto%20anno%202025.PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Carignano/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
         declared_format: PDF
-      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Spese%20di%20rappresentanza%20anno%202025.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Carignano/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
         declared_format: PDF
-      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%2012%20-%20Relazione%20al%20rendiconto%202025.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Carignano/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
         declared_format: PDF
   - period: "2024"
     distributions:
-      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Deliberazione%20CC%20n%205%20del%2010-04-2025%20-%20Approvazione%20rendiconto%20anno%202024.PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Carignano/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
         declared_format: PDF
-      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Prospetto%20rendicontazione%20spese%20di%20rappresentanza%20-%20Anno%202024_001.pdf.p7m
-        declared_format: null
-      - url: https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%208%20-%20Relazione%20al%20rendiconto%202024.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Carignano/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Carignano/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
         declared_format: PDF
   - period: "2023"
     distributions:
@@ -36,5 +36,5 @@ editions:
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 9 more publications whose title gives no period, e.g. 'delibera CC N 06 del 18-03-2019 · Bilancio consuntivo'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 9 more publications whose title gives no period, e.g. 'delibera CC N 06 del 18-03-2019 · Bilancio consuntivo'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

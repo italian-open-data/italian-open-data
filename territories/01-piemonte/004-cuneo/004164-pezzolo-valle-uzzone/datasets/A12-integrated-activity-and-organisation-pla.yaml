@@ -9,6 +9,14 @@ landing_page: https://www.comune.pezzolovalleuzzone.cn.it/Menu?IDDettaglio=24524
 license: null
 documented: false
 editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/delibera%20gc%2012.pdf
+        declared_format: PDF
+      - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/PEZZOLO%20PIAO%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/allegato%20A%20Piano_performance_PEZZOLO2026.pdf
+        declared_format: PDF
   - period: "2025"
     distributions:
       - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/PIAO%202025-2027.PDF
@@ -21,12 +29,10 @@ editions:
     distributions:
       - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202024-2026%201.docx
         declared_format: DOCX
-  - period: "2023"
-    distributions:
-      - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/PIAO%202023-2025.pdf
+      - url: https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Pezzolo%20piao%20delibera%20002.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

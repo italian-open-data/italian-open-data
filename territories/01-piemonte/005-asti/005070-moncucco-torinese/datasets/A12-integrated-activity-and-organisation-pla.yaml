@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Moncucco Torinese"
 landing_page: https://www.comune.moncucco.asti.it/Menu?IDDettaglio=258107
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/DGC-2026-00009_PIAO%202026-2028.PDF
+        declared_format: PDF
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/PIAO%20schema_2026-2028_Moncucco.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/1_%20PIAO%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/PIAO%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/GC-2025-00003.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/GC-2024-00022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section lists publications, but none looks like this dataset: check by hand. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -6,9 +6,9 @@ ISTAT 004071 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 58.9 | 100 % | 30 % | 35 / 35 |
+| 62.3 | 100 % | 33.3 % | 43 / 43 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -42,12 +42,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A06 · Staff headcount and cost** — score 58.7, medium priority
-- Also publish it in a machine-readable format (CSV).
-- Publish the 2025 edition (due since 2026-07).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
 **A08 · Real estate and asset management** — score 58.7, medium priority
 - Also publish it in a machine-readable format (CSV or GEOJSON).
 - Publish the 2025 edition (due since 2026-03).
@@ -59,9 +53,18 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
+**A06 · Staff headcount and cost** — score 81.7, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
 **A07 · Staff absence rates** — score 40, low priority
 - Also publish it in a machine-readable format (CSV).
 - Publish the 2026-Q3 edition (due since 2026-12).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 85, low priority
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -75,13 +78,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2025-Q4 | 2026-Q3 | CSV | 3 / 3 | 57 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2026-Q1 | 2026-Q3 | PDF-IMAGE | 3 / 3 | 37.3 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 68.3 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2024 | 2025 | PDF-TEXT | 6 / 6 | 58.7 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | XLS | 7 / 7 | 81.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2023-Q4 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2024 | 2025 | PDF-TEXT | 8 / 8 | 58.7 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2026 | 2026 | PDF-TEXT | 5 / 5 | 75 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-IMAGE | 3 / 3 | 52.3 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2026 | 2026 | XLS | 7 / 7 | 85 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -103,5 +106,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## Not researched yet
 
-21 datasets still have to be researched: A01, A02, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A01, A02, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

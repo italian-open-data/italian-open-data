@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T03:05:20+00:00",
+  "generated_at": "2026-12-22T10:47:02+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T03:05:28+00:00",
+  "links_checked_at": "2026-12-22T10:47:09+00:00",
   "municipalities": [
     {
       "istat_code": "003001",
@@ -5106,22 +5106,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003022-bolzano-novarese",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 24.8,
+      "coverage_index": 30,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 24.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 2,
+      "published": 9,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 19,
-      "links_working": 0,
+      "links_total": 30,
+      "links_working": 13,
       "datasets": [
         {
           "id": "A01",
@@ -5133,49 +5133,42 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2018",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 2,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003022-bolzano-novarese/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.bolzanonovarese.no.it/portals/2135/SiscomArchivio/8/dup%202018-2020%20sezione%20strategica.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.bolzanonovarese.no.it/portals/2135/SiscomArchivio/8/2018-2020%20DUP%20SEZIONE%20OPERATIVA.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -5186,16 +5179,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 55.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003022-bolzano-novarese/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -5325,18 +5348,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003022-bolzano-novarese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -7099,7 +7148,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T19:50:40+00:00"
+        "surveyed_at": "2026-12-22T07:58:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7718,22 +7767,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003026-briga-novarese",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
       "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 11,
-      "missing": 1,
+      "published": 12,
+      "missing": 0,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 53,
-      "links_working": 0,
+      "links_total": 54,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -7983,18 +8032,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003026-briga-novarese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -17385,22 +17460,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003052-comignago",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 20.2,
+      "coverage_index": 30,
       "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 20.2,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
-      "missing": 2,
+      "published": 9,
+      "missing": 1,
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 33,
-      "links_working": 0,
+      "links_total": 37,
+      "links_working": 10,
       "datasets": [
         {
           "id": "A01",
@@ -17412,13 +17487,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 43.3,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
@@ -17426,20 +17501,22 @@
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 3.3,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2017",
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003052-comignago/datasets/A01-budget-forecast.yaml",
           "link_problems": [
             {
@@ -17449,7 +17526,11 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -17462,13 +17543,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 43.3,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
@@ -17476,52 +17557,24 @@
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 3.3,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2015",
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "format_class": "none",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
           "links_total": 9,
-          "links_working": 0,
-          "available_anywhere": false,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003052-comignago/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/CONSUNTIVO2013ENTRATE.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/CONTOCONSUNTIVO2013SPESE.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/DEL04-APPROVAZIONECONTOCONSUNTIVO2013.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/CONSUNTIVOENTRATA2014.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/CONSUNTIVOSPESA2014.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/DEL05-APPROV_RENDICONTO2014.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
             {
               "url": "https://www.comune.comignago.no.it/portals/2029/SiscomArchivio/8/ALL_TODGM10CONTOCONSUNTIVOENTRATE2015.pdf",
               "outcome": "blocked_by_robots",
@@ -17539,7 +17592,11 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -17670,18 +17727,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003052-comignago/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -19456,22 +19539,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003060-divignano",
-      "publication_index": 7.1,
-      "coverage_index": 12.5,
-      "census_progress": 26.7,
+      "publication_index": 24.4,
+      "coverage_index": 30,
+      "census_progress": 33.3,
       "categories": {
-        "A": 7.1,
+        "A": 24.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 9,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 30,
-      "links_working": 1,
+      "links_total": 45,
+      "links_working": 16,
       "datasets": [
         {
           "id": "A01",
@@ -19481,16 +19564,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003060-divignano/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -19500,16 +19612,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003060-divignano/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -24521,22 +24662,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003076-gozzano",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
       "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 11,
-      "missing": 1,
+      "published": 12,
+      "missing": 0,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 48,
-      "links_working": 0,
+      "links_total": 49,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -24821,18 +24962,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003076-gozzano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -32340,22 +32507,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003098-miasino",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 23.5,
+      "coverage_index": 25,
       "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 23.5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 5,
+      "published": 10,
+      "missing": 2,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 34,
-      "links_working": 0,
+      "links_total": 47,
+      "links_working": 13,
       "datasets": [
         {
           "id": "A01",
@@ -32365,18 +32532,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003098-miasino/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -32387,18 +32580,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003098-miasino/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -32549,18 +32768,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003098-miasino/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -36753,22 +36998,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003109-oleggio-castello",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 24.8,
+      "coverage_index": 27.3,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 24.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
-      "missing": 2,
+      "published": 10,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 35,
-      "links_working": 0,
+      "links_total": 50,
+      "links_working": 16,
       "datasets": [
         {
           "id": "A01",
@@ -36780,44 +37025,42 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2022",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003109-oleggio-castello/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.oleggiocastello.no.it/portals/2108/SiscomArchivio/8/CC-2022-00004-BilancioPrevisioneAllegati2022_2023_2024.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -36828,16 +37071,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003109-oleggio-castello/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -36977,18 +37249,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003109-oleggio-castello/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -39771,22 +40069,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003115-pella",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
       "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
-      "missing": 3,
+      "published": 10,
+      "missing": 2,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 33,
-      "links_working": 0,
+      "links_total": 34,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -40071,18 +40369,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003115-pella/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -41305,22 +41629,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003119-pisano",
-      "publication_index": 10.8,
-      "coverage_index": 11.1,
-      "census_progress": 30,
+      "publication_index": 25.8,
+      "coverage_index": 27.3,
+      "census_progress": 36.7,
       "categories": {
-        "A": 10.8,
+        "A": 25.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 9,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 26,
-      "links_working": 1,
+      "links_total": 41,
+      "links_working": 16,
       "datasets": [
         {
           "id": "A01",
@@ -41330,16 +41654,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003119-pisano/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -41349,16 +41702,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003119-pisano/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -42747,22 +43129,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003121-pombia",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 21.7,
+      "coverage_index": 25,
       "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 21.7,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
-      "missing": 4,
+      "published": 11,
+      "missing": 1,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 32,
-      "links_working": 0,
+      "links_total": 45,
+      "links_working": 13,
       "datasets": [
         {
           "id": "A01",
@@ -42772,18 +43154,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003121-pombia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -42794,18 +43202,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 55.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003121-pombia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -42936,18 +43371,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/003-novara/003121-pombia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T03:05:20+00:00",
+  "generated_at": "2026-12-22T10:47:02+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T03:05:28+00:00",
+  "links_checked_at": "2026-12-22T10:47:09+00:00",
   "municipalities": [
     {
       "istat_code": "012001",
@@ -2512,7 +2512,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:09:34+00:00"
+        "surveyed_at": "2026-12-22T08:17:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -23519,7 +23519,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:09:39+00:00"
+        "surveyed_at": "2026-12-22T08:17:56+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34454,7 +34454,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T20:09:45+00:00"
+        "surveyed_at": "2026-12-22T08:18:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -63616,7 +63616,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T20:09:47+00:00"
+        "surveyed_at": "2026-12-22T08:18:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -91142,7 +91142,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-21T20:09:47+00:00"
+        "surveyed_at": "2026-12-22T08:18:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -91779,7 +91779,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-21T20:09:47+00:00"
+        "surveyed_at": "2026-12-22T08:18:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T03:05:20+00:00",
+  "generated_at": "2026-12-22T10:47:02+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T03:05:28+00:00",
+  "links_checked_at": "2026-12-22T10:47:09+00:00",
   "municipalities": [
     {
       "istat_code": "002002",
@@ -1144,22 +1144,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002004-alice-castello",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 23.9,
+      "coverage_index": 25,
       "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 23.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
-      "missing": 2,
+      "published": 11,
+      "missing": 1,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 43,
-      "links_working": 0,
+      "links_total": 53,
+      "links_working": 16,
       "datasets": [
         {
           "id": "A01",
@@ -1171,59 +1171,42 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2016",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 4,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002004-alice-castello/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.alicecastello.vc.it/portals/1800/SiscomArchivio/8/CC-2014-00036-A1.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.alicecastello.vc.it/portals/1800/SiscomArchivio/8/CC-2015-00024-A1.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.alicecastello.vc.it/portals/1800/SiscomArchivio/8/CC-2016-00011-A3.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.alicecastello.vc.it/portals/1800/SiscomArchivio/8/CC-2016-00011-A1.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -1236,46 +1219,38 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 6.7,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2015",
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "format_class": "none",
-          "links_total": 3,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002004-alice-castello/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.alicecastello.vc.it/portals/1800/SiscomArchivio/8/CONTOCONSUNTIVO2013.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.alicecastello.vc.it/portals/1800/SiscomArchivio/8/ContodelBilancio2014E-S.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
             {
               "url": "https://www.comune.alicecastello.vc.it/portals/1800/SiscomArchivio/8/Bilancioconsuntivo-2015.pdf",
               "outcome": "blocked_by_robots",
@@ -1283,7 +1258,10 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -1414,18 +1392,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002004-alice-castello/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -2185,22 +2189,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002006-arborio",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 17.6,
+      "coverage_index": 18.2,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 17.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
+      "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 31,
-      "links_working": 0,
+      "links_total": 45,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -2212,21 +2216,21 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
@@ -2234,22 +2238,20 @@
             "max": 10
           },
           "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002006-arborio/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.arborio.vc.it/portals/1983/SiscomArchivio/8/DUP%20SEMPLIFICATO%202026-2028.PDF",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -2260,16 +2262,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002006-arborio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -7027,22 +7058,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002015-borgo-d-ale",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 18.3,
+      "coverage_index": 18.2,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 18.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 44,
-      "links_working": 0,
+      "links_total": 55,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -7054,59 +7085,42 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2022",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 4,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002015-borgo-d-ale/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/DUP%202017-2019%20allegato%20alla%20CC%2037-2015.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/ALL%201%20DUP%202020%20%202022.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/PARERE%20DUP%202020-2022.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://comune.borgodale.vc.it/portals/1770/SiscomArchivio/8/GC-2022-00110-A1%20NOTA%20DI%20AGG%20DUP%202023-2025.PDF",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -7117,16 +7131,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002015-borgo-d-ale/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -8914,7 +8957,7 @@
       "not_applicable": 0,
       "to_verify": 21,
       "unreadable": 0,
-      "links_total": 24,
+      "links_total": 22,
       "links_working": 0,
       "datasets": [
         {
@@ -9172,30 +9215,15 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2025",
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "format_class": "none",
-          "links_total": 9,
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002017-borgo-vercelli/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/alienazioni%202023.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/Immobili_CF-80003710029_Anno-2023.csv",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/BeniImmobili-Terreni_CF-80003710029_Anno-2023.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
             {
               "url": "https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/alienazioni%202024.pdf",
               "outcome": "blocked_by_robots",
@@ -9225,6 +9253,11 @@
               "url": "https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/alienazioni%202025.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-19T10:42:39+00:00"
+            },
+            {
+              "url": "https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/_2026-000555-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -12744,22 +12777,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002031-caresanablot",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 9.8,
+      "coverage_index": 10,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 9.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 2,
+      "published": 9,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 24,
-      "links_working": 0,
+      "links_total": 38,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -12927,18 +12960,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002031-caresanablot/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12972,39 +13031,59 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2025",
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 5,
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002031-caresanablot/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC-30_2023.pdf",
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC%2051_2024%20-%20Approvazione%20PIAO%202024_2026.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC-30_2023---Allegato-A.pdf",
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC%2051_2024%20-%20Approvazione%20PIAO%202024_2026%20-%20PIAO.PDF",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC-30_2023---Allegato-B.pdf",
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC%2051_2024%20-%20Approvazione%20PIAO%202024_2026%20-%20Allegato%201.PDF",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/GC_N_%2070_del_28-06-2024.zip",
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/_2025-000169-1.PDF",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/GC_N_%2041_del_28-05-2025.zip",
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/_2025-000169-7.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/_2025-000169-8.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2026-2028_Caresanablot.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2026-2028_Caresanablot_1.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/GC%20N%2020%20del%2027-03-2026%20-%20APPROVAZIONE%20PIANO%20INTEGRATO%20DI%20ATTIVITA%20E%20ORGANIZZAZIONE%202026-2028.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -13266,16 +13345,87 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002031-caresanablot/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC%2051_2024%20-%20Approvazione%20PIAO%202024_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC%2051_2024%20-%20Approvazione%20PIAO%202024_2026%20-%20PIAO.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/DGC%2051_2024%20-%20Approvazione%20PIAO%202024_2026%20-%20Allegato%201.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/_2025-000169-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/_2025-000169-7.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/_2025-000169-8.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/GC%20N%2020%20del%2027-03-2026%20-%20APPROVAZIONE%20PIANO%20INTEGRATO%20DI%20ATTIVITA%20E%20ORGANIZZAZIONE%202026-2028.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/PIAO%202026%202028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.caresanablot.vc.it/portals/2148/SiscomArchivio/8/MAPPATURA%20DEI%20PROCESSI%20CARESANABLOT.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -14170,22 +14320,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002033-casanova-elvo",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 16.3,
+      "coverage_index": 16.7,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 16.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 16,
-      "links_working": 0,
+      "links_total": 31,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -14195,16 +14345,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002033-casanova-elvo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -14214,16 +14393,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002033-casanova-elvo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -15559,11 +15767,11 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002041-cervatto",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 10,
+      "coverage_index": 18.2,
       "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 10,
         "B": null,
         "C": null
       },
@@ -15573,8 +15781,8 @@
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 7,
-      "links_working": 0,
+      "links_total": 21,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -15586,13 +15794,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 43.3,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
@@ -15600,30 +15808,29 @@
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 3.3,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2015",
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002041-cervatto/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.cervatto.vc.it/portals/2042/SiscomArchivio/8/Bilanciodiprevisione2015-Cervatto.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -15636,13 +15843,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 43.3,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
@@ -15650,20 +15857,22 @@
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 3.3,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2014",
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002041-cervatto/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [
             {
@@ -15673,7 +15882,11 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -18028,22 +18241,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002047-costanzana",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 17.6,
+      "coverage_index": 18.2,
       "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 17.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
-      "missing": 2,
+      "published": 11,
+      "missing": 0,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 23,
-      "links_working": 0,
+      "links_total": 41,
+      "links_working": 18,
       "datasets": [
         {
           "id": "A01",
@@ -18053,18 +18266,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002047-costanzana/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -18075,18 +18314,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002047-costanzana/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -20817,22 +21082,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002052-crova",
-      "publication_index": 4.8,
-      "coverage_index": 9.1,
+      "publication_index": 22.4,
+      "coverage_index": 27.3,
       "census_progress": 36.7,
       "categories": {
-        "A": 4.8,
+        "A": 22.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 4,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 23,
-      "links_working": 1,
+      "links_total": 38,
+      "links_working": 16,
       "datasets": [
         {
           "id": "A01",
@@ -20842,18 +21107,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002052-crova/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -20864,18 +21155,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002052-crova/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -22251,11 +22568,11 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002057-fobello",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 10,
+      "coverage_index": 18.2,
       "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 10,
         "B": null,
         "C": null
       },
@@ -22265,8 +22582,8 @@
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 10,
-      "links_working": 0,
+      "links_total": 24,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -22278,13 +22595,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 43.3,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
@@ -22292,30 +22609,29 @@
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 3.3,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2015",
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002057-fobello/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.fobello.vc.it/portals/2041/SiscomArchivio/8/Bilanciodiprevisione2015-Fobello.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -22328,13 +22644,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 43.3,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
@@ -22342,20 +22658,22 @@
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 3.3,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2014",
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002057-fobello/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [
             {
@@ -22365,7 +22683,11 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -27904,22 +28226,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002068-lenta",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 9.6,
+      "coverage_index": 18.2,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 9.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 4,
+      "published": 5,
       "missing": 6,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 10,
-      "links_working": 0,
+      "links_total": 24,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -27931,13 +28253,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 40,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
@@ -27953,22 +28275,21 @@
             "max": 10
           },
           "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002068-lenta/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.lenta.vc.it/portals/1991/SiscomArchivio/8/Nota%20di%20aggiornamento%20DUP%202023-2025.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -27979,16 +28300,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
+          "latest_available_period": "2022",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002068-lenta/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -30675,22 +31026,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002078-mollia",
-      "publication_index": 7.2,
-      "coverage_index": 8.3,
+      "publication_index": 23.5,
+      "coverage_index": 25,
       "census_progress": 40,
       "categories": {
-        "A": 7.2,
+        "A": 23.5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 5,
+      "published": 9,
+      "missing": 3,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 25,
-      "links_working": 1,
+      "links_total": 40,
+      "links_working": 16,
       "datasets": [
         {
           "id": "A01",
@@ -30700,18 +31051,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002078-mollia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -30722,18 +31099,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002078-mollia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -32839,22 +33242,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002088-olcenengo",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 26.7,
+      "publication_index": 18.3,
+      "coverage_index": 20,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 18.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 8,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 17,
-      "links_working": 0,
+      "links_total": 32,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -32864,16 +33267,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002088-olcenengo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -32883,16 +33315,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002088-olcenengo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -38706,22 +39167,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002104-prarolo",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 16.3,
+      "coverage_index": 16.7,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 16.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 30,
-      "links_working": 0,
+      "links_total": 44,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -38731,16 +39192,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002104-prarolo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -38752,41 +39242,38 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 6.7,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2015",
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "format_class": "none",
-          "links_total": 2,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002104-prarolo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.prarolo.vc.it/portals/1888/SiscomArchivio/8/Consuntivo2014.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
             {
               "url": "https://www.comune.prarolo.vc.it/portals/1888/SiscomArchivio/8/Consuntivo2015.pdf",
               "outcome": "blocked_by_robots",
@@ -38794,7 +39281,10 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -45725,22 +46215,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002122-rovasenda",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 18.3,
+      "coverage_index": 18.2,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 18.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 8,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 22,
-      "links_working": 0,
+      "links_total": 36,
+      "links_working": 14,
       "datasets": [
         {
           "id": "A01",
@@ -45750,16 +46240,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002122-rovasenda/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -45769,16 +46288,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002122-rovasenda/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -46560,22 +47108,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002126-salasco",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 16.8,
+      "coverage_index": 18.2,
       "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 16.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 4,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 19,
-      "links_working": 0,
+      "links_total": 31,
+      "links_working": 12,
       "datasets": [
         {
           "id": "A01",
@@ -46585,18 +47133,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002126-salasco/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -46607,18 +47181,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002126-salasco/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -49440,22 +50040,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002133-santhia",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
       "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 11,
-      "missing": 1,
+      "published": 12,
+      "missing": 0,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 49,
-      "links_working": 0,
+      "links_total": 50,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -49745,18 +50345,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002133-santhia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -50526,22 +51152,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002134-scopa",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 8.2,
+      "coverage_index": 9.1,
       "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 8.2,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
-      "missing": 5,
+      "published": 7,
+      "missing": 4,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 36,
-      "links_working": 0,
+      "links_total": 37,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -50813,18 +51439,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002134-scopa/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -51437,22 +52089,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002135-scopello",
-      "publication_index": 5.7,
-      "coverage_index": 10,
-      "census_progress": 33.3,
+      "publication_index": 20.7,
+      "coverage_index": 25,
+      "census_progress": 40,
       "categories": {
-        "A": 5.7,
+        "A": 20.7,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 26,
-      "links_working": 1,
+      "links_total": 41,
+      "links_working": 16,
       "datasets": [
         {
           "id": "A01",
@@ -51462,16 +52114,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002135-scopello/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -51481,16 +52162,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002135-scopello/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -55947,21 +56657,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002150-tronzano-vercellese",
-      "publication_index": 10.8,
-      "coverage_index": 11.1,
-      "census_progress": 30,
+      "publication_index": 10.2,
+      "coverage_index": 10,
+      "census_progress": 33.3,
       "categories": {
-        "A": 10.8,
+        "A": 10.2,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 32,
+      "links_total": 39,
       "links_working": 1,
       "datasets": [
         {
@@ -56163,25 +56873,15 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2025",
+          "latest_listed_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 5,
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002150-tronzano-vercellese/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/modello_2023_C_7669_1_RALN%201.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/modello_2024_C_7669_1_RALN.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
             {
               "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/modello_2025_C_7669_1_RALN.pdf",
               "outcome": "blocked_by_robots",
@@ -56196,6 +56896,31 @@
               "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/_2025-000093-2.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-19T10:42:39+00:00"
+            },
+            {
+              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/_2026-000222-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/_2026-000222-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/rpct_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_Tronzano.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_Tronzano.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -56530,16 +57255,62 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002150-tronzano-vercellese/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/PIAO%202024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/PIAO%202025-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/_2026-000222-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.tronzanovercellese.vc.it/portals/1433/SiscomArchivio/8/_2026-000222-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -60168,22 +60939,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002164-villata",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 23.5,
+      "coverage_index": 25,
       "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 23.5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 11,
-      "missing": 1,
+      "published": 12,
+      "missing": 0,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 39,
-      "links_working": 0,
+      "links_total": 51,
+      "links_working": 14,
       "datasets": [
         {
           "id": "A01",
@@ -60195,21 +60966,21 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
@@ -60217,24 +60988,16 @@
             "max": 10
           },
           "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 4,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 7,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002164-villata/datasets/A01-budget-forecast.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Stampebilancio.zip",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Stampe%20bilancio.zip",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
             {
               "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/DUP%202026_2028.PDF",
               "outcome": "blocked_by_robots",
@@ -60247,7 +61010,10 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -60260,46 +61026,38 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 6.7,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2023",
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "format_class": "none",
-          "links_total": 3,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002164-villata/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/rendiconto2021.rar",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
-            {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Stamperendiconto2022.zip",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
-            },
             {
               "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/CC-2024-00007-A1.zip",
               "outcome": "blocked_by_robots",
@@ -60307,7 +61065,10 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -60443,18 +61204,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002164-villata/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -60488,44 +61275,49 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2023",
+          "latest_listed_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 6,
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002164-villata/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/gc-2020-00074.pdf",
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/modello_2021_C_8117_1_RALN%201.pdf",
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/gc-2022-00016.pdf",
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/PIAO%20Villata%20%20DEFINITIVO%20%202025-2027agg.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/modello_2022_C_8117_1_RALN.pdf",
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/doc00346520260119110718.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/_GC-2023-00008.PDF",
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028.docx",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/modello_2023_C_8117_1_RALN%207.pdf",
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/doc00231020261126161338.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -60853,24 +61645,29 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2022",
+          "latest_listed_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "format_class": "none",
-          "links_total": 2,
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002164-villata/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/GC-2022-00056_002.pdf",
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/PIAO%20Villata%20%20DEFINITIVO%20%202025-2027agg.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/PIAOpianoVillatadocx_002.pdf",
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028.docx",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-19T10:42:39+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -61204,22 +62001,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002166-vocca",
-      "publication_index": 8.7,
-      "coverage_index": 11.1,
-      "census_progress": 30,
+      "publication_index": 23.4,
+      "coverage_index": 27.3,
+      "census_progress": 36.7,
       "categories": {
-        "A": 8.7,
+        "A": 23.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 10,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 32,
-      "links_working": 1,
+      "links_total": 44,
+      "links_working": 13,
       "datasets": [
         {
           "id": "A01",
@@ -61229,16 +62026,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002166-vocca/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -61248,16 +62074,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002166-vocca/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -62692,22 +63547,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002171-cellioconbreia",
-      "publication_index": 10.2,
-      "coverage_index": 10,
-      "census_progress": 33.3,
+      "publication_index": 24.3,
+      "coverage_index": 25,
+      "census_progress": 40,
       "categories": {
-        "A": 10.2,
+        "A": 24.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 32,
-      "links_working": 1,
+      "links_total": 45,
+      "links_working": 14,
       "datasets": [
         {
           "id": "A01",
@@ -62717,16 +63572,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 7,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002171-cellioconbreia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -62736,16 +63620,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002171-cellioconbreia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",

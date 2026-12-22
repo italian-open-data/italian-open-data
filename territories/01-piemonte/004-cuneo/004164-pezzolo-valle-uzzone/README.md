@@ -6,9 +6,9 @@ ISTAT 004164 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 5.7 | 10 % | 33.3 % | 1 / 27 |
+| 5.7 | 10 % | 33.3 % | 1 / 35 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -60,9 +60,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A04 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Indicatoretrimestraleditempestivitdeipagamenti-FileWord_001.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/SKM_C250i23030718460.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/ProspettoPagamentiDopoScadenza.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/modello_2023_C_5384_1_RALN_4.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/modello_2024_C_5384_1_RALN_1.pdf> | blocked_by_robots | 2026-12-19 |
 | A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/modello_2025_C_5384_1_RALN.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2026-2028_PezzoloValleUzzone.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2026-2028_PezzoloValleUzzone.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/delibera%20gc%2012.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_PezzoloValleUzzone.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_PezzoloValleUzzone_001.docx> | blocked_by_robots | 2026-12-22 |
 | A08 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/alienazioni2024.pdf> | blocked_by_robots | 2026-12-19 |
 | A08 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/alienazioni2025.pdf> | blocked_by_robots | 2026-12-19 |
 | A08 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/alienazioni2026.pdf> | blocked_by_robots | 2026-12-19 |
@@ -75,11 +80,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A11 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/AVVISOMAXPERICOLOSITAINCENDI.pdf> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/dichiarazionemaxpericolositincendiprovincia.pdf> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/CHIUSURAPERICOLOINCENDIO.pdf> | blocked_by_robots | 2026-12-19 |
-| A12 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/PIAO%202023-2025.pdf> | blocked_by_robots | 2026-12-19 |
 | A12 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202024-2026%201.docx> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/Pezzolo%20piao%20delibera%20002.pdf> | blocked_by_robots | 2026-12-22 |
 | A12 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/PIAO%202025-2027.PDF> | blocked_by_robots | 2026-12-19 |
 | A12 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/ALLEGATO%20A.PDF> | blocked_by_robots | 2026-12-19 |
 | A12 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/ALLEGATO%20B_001.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/delibera%20gc%2012.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/PEZZOLO%20PIAO%202026-2028.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.pezzolovalleuzzone.cn.it/portals/1971/SiscomArchivio/8/allegato%20A%20Piano_performance_PEZZOLO2026.pdf> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
@@ -91,13 +99,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2022 | 2025 | HTML | 1 / 1 | 40 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

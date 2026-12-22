@@ -6,9 +6,9 @@ ISTAT 004196 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 36.7 % | 0 / 6 |
+| 17.1 | 27.3 % | 36.7 % | 16 / 27 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,20 +16,28 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Publish "Budget forecast" as CSV or XLSX.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Publish "Annual financial statement" as CSV or XLSX.
-
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Publish "Grants, subsidies and economic benefits" as CSV.
-
 **A09 · Public works programme** — score 0, high priority
-- Publish "Public works programme" as CSV.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A01 · Budget forecast** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-06).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -60,21 +68,26 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A04 | <https://www.comune.rodello.cn.it/portals/1574/SiscomArchivio/8/Prospetto_tempestivit_pagamenti_NI2022_001.pdf> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.rodello.cn.it/portals/1574/SiscomArchivio/8/Prospetto_tempestivit_pagamenti_NI2022.pdf> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://www.comune.rodello.cn.it/portals/1574/SiscomArchivio/8/Rodello-contoannuale2017.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://www.comune.rodello.cn.it/portals/1574/SiscomArchivio/8/ELENCOANNUALE2021EPROGRAMMAZIONETRIENNALE2021-2022-2023DELLEOPEREPUBBLICHEDGC44-2020.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.rodello.cn.it/portals/1574/SiscomArchivio/8/PROGRAMMATRIENNALEDEILAVORIPUBBLICI2022-2024-APPROVAZIONEPROVVEDIMENTIDCC39-2021.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.rodello.cn.it/portals/1574/SiscomArchivio/8/SCHEMAPROGRAMMATRIENNALELAVORIPUBBLICI2023-2024-2025-ELENCODGC47-2022.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.rodello.cn.it/portals/1574/SiscomArchivio/8/ELENCOANNUALE2023EPROGRAMMATRIENNALEDELLEOPEREPUBBLICHE2023-2025-VARIAZIONEDGC19-2023.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.rodello.cn.it/portals/1574/SiscomArchivio/8/PROGRAMMATRIENNALE2023-2024-2025EDELENCOANNUALE2023OPEREPUBBLICHE-DCC21-2023.pdf> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2023 | 2026 | PDF-TEXT | 9 / 9 | 40 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2022 | 2025 | PDF-TEXT | 6 / 6 | 40 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |

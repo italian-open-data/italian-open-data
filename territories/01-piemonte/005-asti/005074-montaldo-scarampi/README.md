@@ -6,9 +6,9 @@ ISTAT 005074 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 30 % | 0 / 15 |
+| 0 | 0 % | 36.7 % | 0 / 33 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -31,6 +31,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
 **A08 · Real estate and asset management** — score 0, medium priority
 - Publish "Real estate and asset management" as CSV or GEOJSON.
 
@@ -41,6 +44,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 
@@ -55,6 +61,15 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A03 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/DatisuipagamentiIIsemestre2023.zip> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/indicatoritempestivitdeipagamenti2021.pdf> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/indicatoritempestivitdeipagamenti2022.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2024-2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/Moduloproposteeosservazioni-PIAO2024-2026.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/Moduloproposteeosservazioni-PIAO2025-2027.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-4.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-7.PDF> | blocked_by_robots | 2026-12-22 |
 | A07 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/TrasparenzaPresenzeAssenzefebbario2021.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/DOC160120.pdf> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/PR-003359-1.PDF> | blocked_by_robots | 2026-12-20 |
@@ -63,6 +78,15 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A11 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/PR-003579-1.PDF> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000204-1.PDF> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/massimapericolositgennaio2022.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-2.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-3.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-4.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-5.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-4.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-7.PDF> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
@@ -74,13 +98,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 1 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -102,5 +126,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## Not researched yet
 
-21 datasets still have to be researched: A01, A06, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A01, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

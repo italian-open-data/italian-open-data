@@ -6,9 +6,9 @@ ISTAT 001058 · Province of Torino · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 36.7 % | 0 / 45 |
+| 24.8 | 27.3 % | 36.7 % | 16 / 46 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,20 +16,27 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
-
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Publish "Grants, subsidies and economic benefits" as CSV.
-
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 71.7, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -54,24 +61,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/022320231266_CITTA_DI_CARIGNANO.zip> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/DUP%202023-2025-%20PARERE%20REVISORE%20DEI%20CONTI.pdf> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/DUP%202023-2025%20PROGRAMMA%20BIENNALE%20DEGLI%20ACQUISTI.pdf> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Bilancio%20triennale%202025-2027.zip> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%2039%20-%20BILANCIO%20DI%20PREVISIONE%202025-2027.pdf> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Delibera%20CC%20n%2045%20-%20Approvazione%20del%20documento%20unico%20di%20programmazione%202025-2027.PDF> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/TestiBilancio%201.zip> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%2039%20-%20Bilancio%202026-2028.pdf> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Sezione%20operativa%202026-2028_001.pdf> | blocked_by_robots | 2026-12-19 |
 | A02 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Delibera%20CC%20n%2013%20del%2026-%2004-%202023%20Approvazione%20conto%20consuntivo%20anno%202022.pdf> | blocked_by_robots | 2026-12-19 |
 | A02 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Deliberazione%20CC%20N%2013%20del%2024-04-2024%20-%20Approvazione%20Consuntivo%20Anno%202023.pdf> | blocked_by_robots | 2026-12-19 |
 | A02 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Spese%20di%20Rappresentanza%20-%20Anno%202023.pdf> | blocked_by_robots | 2026-12-19 |
-| A02 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Deliberazione%20CC%20n%205%20del%2010-04-2025%20-%20Approvazione%20rendiconto%20anno%202024.PDF> | blocked_by_robots | 2026-12-19 |
-| A02 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Prospetto%20rendicontazione%20spese%20di%20rappresentanza%20-%20Anno%202024_001.pdf.p7m> | blocked_by_robots | 2026-12-19 |
-| A02 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%208%20-%20Relazione%20al%20rendiconto%202024.pdf> | blocked_by_robots | 2026-12-19 |
-| A02 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Deliberazione%20CC%20n%2018%20del%2030-04-2026%20-%20Approvazione%20rendiconto%20anno%202025.PDF> | blocked_by_robots | 2026-12-19 |
-| A02 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Spese%20di%20rappresentanza%20anno%202025.pdf> | blocked_by_robots | 2026-12-19 |
-| A02 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Verbale%20n%2012%20-%20Relazione%20al%20rendiconto%202025.pdf> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Anno%202023%20-%20Art%209%20del%20DPCM%20del%2022-%2009-%202014%20-%20art%204%20bis%20comma%202%20D%20Lgs%2033%20-%202013.pdf> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Carignano.CSV> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.carignano.to.it/portals/1994/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Carignano.CSV> | blocked_by_robots | 2026-12-19 |
@@ -105,11 +97,11 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 9 | 71.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |

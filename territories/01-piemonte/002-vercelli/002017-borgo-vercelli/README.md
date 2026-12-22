@@ -6,9 +6,9 @@ ISTAT 002017 · Province of Vercelli · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 30 % | 0 / 24 |
+| 0 | 0 % | 30 % | 0 / 22 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -54,15 +54,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A07 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/2024.pdf> | blocked_by_robots | 2026-12-19 |
 | A07 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/2025.pdf> | blocked_by_robots | 2026-12-19 |
 | A07 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf> | blocked_by_robots | 2026-12-19 |
-| A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/alienazioni%202023.pdf> | blocked_by_robots | 2026-12-19 |
-| A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/Immobili_CF-80003710029_Anno-2023.csv> | blocked_by_robots | 2026-12-19 |
-| A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/BeniImmobili-Terreni_CF-80003710029_Anno-2023.pdf> | blocked_by_robots | 2026-12-19 |
 | A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/alienazioni%202024.pdf> | blocked_by_robots | 2026-12-19 |
 | A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/Immobili_CF-80003710029_Anno-2024.csv> | blocked_by_robots | 2026-12-19 |
 | A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/BeniImmobili-Terreni_CF-80003710029_Anno-2024.pdf> | blocked_by_robots | 2026-12-19 |
 | A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/PRCC-2025-00033-A1.pdf> | blocked_by_robots | 2026-12-19 |
 | A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/cc-2025-00033.pdf> | blocked_by_robots | 2026-12-19 |
 | A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/alienazioni%202025.pdf> | blocked_by_robots | 2026-12-19 |
+| A08 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/_2026-000555-1.PDF> | blocked_by_robots | 2026-12-22 |
 | A09 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/oopp2024.pdf> | blocked_by_robots | 2026-12-19 |
 | A09 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/oopp2025.pdf> | blocked_by_robots | 2026-12-19 |
 | A09 | <https://www.comune.borgovercelli.vc.it/portals/2235/SiscomArchivio/8/oopp2026.pdf> | blocked_by_robots | 2026-12-19 |
@@ -85,7 +83,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | missing | – | 2025 | – | – | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |

@@ -13,12 +13,8 @@ editions:
     distributions:
       - url: https://www.comune.cumiana.to.it/Menu?IDDettaglio=263083
         declared_format: HTML
-  - period: "2025"
-    distributions:
-      - url: https://www.comune.cumiana.to.it/Menu?IDDettaglio=263083
-        declared_format: HTML
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. These publications name the people who received the money: only the section page is linked here, never the files. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. These publications name the people who received the money: only the section page is linked here, never the files. Adapter note: the search for 2025 did not answer: no answer within 25 s. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

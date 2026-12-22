@@ -19,22 +19,22 @@ editions:
         declared_format: null
   - period: "2023"
     distributions:
-      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/DUP2023-2025%20aggiornato.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Angrogna/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
         declared_format: PDF
-      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/DUP2023-2025%20aggiornato.pdf.p7m
-        declared_format: null
-      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/Elenco%20Biennale%20Servizi%20e%20Forniture%202023-2024%20aggiornato.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Angrogna/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202023.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Angrogna/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202024.PDF
         declared_format: PDF
   - period: "2022"
     distributions:
-      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/DUP2022-2024.PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Angrogna/2022/BILANCIO%20PREVENTIVO/BilancioPreventivo-2022-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
         declared_format: PDF
-      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/DUP2022-2024.PDF.p7m
-        declared_format: null
-      - url: https://www.comune.angrogna.to.it/portals/2109/SiscomArchivio/8/Nota%20Integrativa%20al%20Bilancio%20di%20Previsione%202022-2024.PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Angrogna/2022/BILANCIO%20PREVENTIVO/BilancioPreventivo-2022-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202022.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Angrogna/2022/BILANCIO%20PREVENTIVO/BilancioPreventivo-2022-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202023.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 13 subsections read. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 13 subsections read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

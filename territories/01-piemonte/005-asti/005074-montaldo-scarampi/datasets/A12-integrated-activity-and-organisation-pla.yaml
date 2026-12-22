@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Montaldo Scarampi"
 landing_page: https://www.comune.montaldoscarampi.at.it/Menu?IDDettaglio=314250
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-4.PDF
+        declared_format: PDF
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-7.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-4.PDF
+        declared_format: PDF
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-5.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-2.PDF
+        declared_format: PDF
+      - url: https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-3.PDF
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section lists publications, but none looks like this dataset: check by hand. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

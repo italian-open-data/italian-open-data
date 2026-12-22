@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Castino"
 landing_page: https://www.comune.castino.cn.it/Menu?IDDettaglio=350158
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.castino.cn.it/portals/2297/SiscomArchivio/8/PIAO_2026_2028_001.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castino.cn.it/portals/2297/SiscomArchivio/8/PIAO2025_2027definitivo.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castino.cn.it/portals/2297/SiscomArchivio/8/gc-2024-00005.pdf
+        declared_format: PDF
+      - url: https://www.comune.castino.cn.it/portals/2297/SiscomArchivio/8/gc-2024-00013.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section lists publications, but none looks like this dataset: check by hand. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -9,20 +9,28 @@ landing_page: https://www.comune.bernezzo.cn.it/Menu?IDDettaglio=106862
 license: null
 documented: false
 editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/Avviso%20consultazione%20pubblica.pdf
+        declared_format: PDF
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Bernezzo.docx
+        declared_format: DOCX
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/PIAO%202026-2028_Bernezzo_001.pdf
+        declared_format: PDF
   - period: "2025"
     distributions:
       - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/modello_2025_C_867_1_RALN.pdf
+        declared_format: PDF
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/PIAO%202025_2027.pdf
         declared_format: PDF
   - period: "2024"
     distributions:
       - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/Conto%20annuale%20del%20personale%202024.pdf
         declared_format: PDF
-  - period: "2023"
-    distributions:
-      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/modello_2023_C_867_1_RALN.pdf
+      - url: https://www.comune.bernezzo.cn.it/portals/1258/SiscomArchivio/8/PIAO%2024-26_Bernezzo.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -6,9 +6,9 @@ ISTAT 004042 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 9.8 | 10 % | 33.3 % | 1 / 35 |
+| 24.6 | 25 % | 40 % | 16 / 55 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,14 +16,21 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
-
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 71.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A05 · Grants, subsidies and economic benefits** — score 75, high priority
 - Also publish it in a machine-readable format (CSV).
@@ -48,24 +55,27 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 **A07 · Staff absence rates** — score 0, low priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
 
 ## Links that do not work
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/CC-2021-00009_approvazione_Bilancio_Previsione_2021_2023_001.pdf> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PRCC-2021-00026-A2.pdf> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PRCC-2021-00026-A3.pdf> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/Pagamenti2023-ComunediCarde.CSV> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Carde.CSV> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Carde.CSV> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/tempestivit%20pagamenti%201%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/tempestivit%20pagamenti%202%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/tempestivit%20pagamenti%203%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/modello_2020_C_1596_1_RALN1.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/relazioneallegata2020.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/modello_2021_C_1596_1_RALN2.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/relazione_Allegata2021.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/DELIBERA_gc14_PIAO_2025_2027_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PIAO2025_27_Carde_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/0_PIAO_Avviso%20stakeholder%20Carde_signed.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/deliberaGC15_pprovazione_PIAO_%202026_28.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PIAO2026_28.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_Card.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_Card.docx> | blocked_by_robots | 2026-12-22 |
 | A07 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf> | blocked_by_robots | 2026-12-19 |
 | A07 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf> | blocked_by_robots | 2026-12-19 |
 | A07 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf> | blocked_by_robots | 2026-12-19 |
@@ -87,24 +97,29 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A11 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/Link%20utili%20per%20cittadini%20e%20pubbliche%20amministrazioni.pdf> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/_2026-000240-1.PDF> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/_2026-000379-1.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/GC-2024-00014_delibera%20PIAO_ALLEGATI.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/DELIBERA_gc14_PIAO_2025_2027_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/deliberaGC15_pprovazione_PIAO_%202026_28.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/PIAO2026_28.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.carde.cn.it/portals/2045/SiscomArchivio/8/2026-000137-3.xlsx> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 6 | 71.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 75 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -126,5 +141,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## Not researched yet
 
-20 datasets still have to be researched: A02, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

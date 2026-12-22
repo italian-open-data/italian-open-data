@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T03:05:20+00:00",
+  "generated_at": "2026-12-22T10:47:02+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T03:05:28+00:00",
+  "links_checked_at": "2026-12-22T10:47:09+00:00",
   "municipalities": [
     {
       "istat_code": "005001",
@@ -5454,22 +5454,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005009-berzano-di-san-pietro",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 16.3,
+      "coverage_index": 16.7,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 16.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 32,
-      "links_working": 0,
+      "links_total": 50,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -5481,69 +5481,42 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2023",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 6,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005009-berzano-di-san-pietro/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/BILANCIO_ENTRATA.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
-            },
-            {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/BILANCIO_SPESA.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
-            },
-            {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/QUADROGENERALERIASSUNTIVO_001.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
-            },
-            {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/bilanciodiprevisione2022_2024.zip",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
-            },
-            {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/Bilanciodiprevisione20232025.zip",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
-            },
-            {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/2023-000053-1.PDF",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -5556,51 +5529,38 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 6.7,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2021",
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "format_class": "none",
-          "links_total": 6,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005009-berzano-di-san-pietro/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/00_Quadrogeneraleriassuntivo.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
-            },
-            {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/01_ENTRATE.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
-            },
-            {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/02_ENTRATERiepilogo.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
-            },
             {
               "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/01_GESTIONEDELLEENTRATE.pdf",
               "outcome": "blocked_by_robots",
@@ -5618,7 +5578,10 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -5756,34 +5719,54 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2024",
+          "latest_listed_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 4,
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005009-berzano-di-san-pietro/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/2022-000046-1.PDF",
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2025-000111-1.PDF",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/2022-000047-1.PDF",
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2025-000111-3.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/CONTO%20ANNUALE%202024%20per%202023_modello_2023_C_873_1_RALN.pdf",
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2025-000110-1.PDF",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/CONTO%20ANNUALE%202025%20per%202024_modello_2024_C_873_1_RALN%201.pdf",
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_BerzanoSanPietro.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T04:00:55+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_BerzanoSanPietro.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2026-000087-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_bozza_BerzanoSanPietro.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_bozza_BerzanoSanPietro.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -6030,16 +6013,82 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005009-berzano-di-san-pietro/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2024-000360-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2024-000360-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2025-000111-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2025-000111-3.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2025-000110-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2026-000087-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2026-000087-3.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.berzanosanpietro.at.it/portals/1928/SiscomArchivio/8/_2026-000088-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -7016,7 +7065,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T19:50:42+00:00"
+        "surveyed_at": "2026-12-22T07:59:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11934,19 +11983,19 @@
       "region": "Piemonte",
       "size_class": "medium",
       "directory": "territories/01-piemonte/005-asti/005017-canelli",
-      "publication_index": 9.3,
-      "coverage_index": 10,
-      "census_progress": 33.3,
+      "publication_index": 9.8,
+      "coverage_index": 11.1,
+      "census_progress": 30,
       "categories": {
-        "A": 9.3,
+        "A": 9.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 5,
-      "missing": 5,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 21,
       "unreadable": 0,
       "links_total": 12,
       "links_working": 1,
@@ -12364,9 +12413,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -12374,9 +12422,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005017-canelli/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Publish \u0022Integrated activity and organisation plan (PIAO)\u0022 as PDF."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -12705,22 +12751,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005018-cantarana",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 18.3,
+      "coverage_index": 20,
       "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 18.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
-      "missing": 5,
+      "published": 7,
+      "missing": 3,
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 18,
-      "links_working": 0,
+      "links_total": 33,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -12730,18 +12776,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005018-cantarana/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12752,18 +12824,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005018-cantarana/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -15513,7 +15611,7 @@
         "scope": "website",
         "reason": "server_error",
         "problem": "website: HTTP 500",
-        "surveyed_at": "2026-12-21T19:50:42+00:00"
+        "surveyed_at": "2026-12-22T07:59:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -17815,22 +17913,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005024-castel-boglione",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 8.1,
+      "coverage_index": 10,
       "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 8.1,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 3,
+      "published": 8,
+      "missing": 2,
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 16,
-      "links_working": 0,
+      "links_total": 17,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -18075,18 +18173,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005024-castel-boglione/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -18647,12 +18771,12 @@
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
-      "missing": 6,
+      "published": 8,
+      "missing": 4,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 22,
+      "links_total": 34,
       "links_working": 1,
       "datasets": [
         {
@@ -18663,18 +18787,86 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005025-castell-alfero/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/ENTRATA2021-2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/SPESA2021-2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/QUADROGENERALERIASSUNTIVO.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/ENTRATA.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/QUADROGENERALERIASSUNTIVO_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/SPESA.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/01-ENTRATA.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/2023-000056-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/02-SPESA.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -18685,18 +18877,56 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005025-castell-alfero/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/Rendiconto2020.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/2021-000223-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10120/SiscomArchivio/8/2022-000171-2.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -19489,22 +19719,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005026-castellero",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 16.9,
+      "coverage_index": 18.2,
       "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 16.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
-      "missing": 3,
+      "published": 10,
+      "missing": 1,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 30,
-      "links_working": 0,
+      "links_total": 45,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -19514,18 +19744,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005026-castellero/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -19536,18 +19792,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005026-castellero/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -22512,22 +22794,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005030-castelnuovo-calcea",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 7.9,
+      "coverage_index": 9.1,
       "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 7.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
-      "missing": 6,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 16,
-      "links_working": 0,
+      "links_total": 23,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -22537,18 +22819,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005030-castelnuovo-calcea/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10011/SiscomArchivio/8/Previsionale2021.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -22559,18 +22869,51 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005030-castelnuovo-calcea/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10011/SiscomArchivio/8/Rendiconto2020.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10011/SiscomArchivio/8/2022-000107-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -22706,18 +23049,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005030-castelnuovo-calcea/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -22930,16 +23299,46 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
-          "links_total": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005030-castelnuovo-calcea/datasets/A10-town-planning.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10011/SiscomArchivio/8/NTAintegratecastelnuovo.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10011/SiscomArchivio/8/PRG_CASTELNUOVO.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10011/SiscomArchivio/8/RECastelnuovoCalcea.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -23308,21 +23707,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005031-castelnuovo-don-bosco",
-      "publication_index": 8,
-      "coverage_index": 8.3,
-      "census_progress": 40,
+      "publication_index": 8.3,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": 8,
+        "A": 8.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
-      "missing": 6,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 18,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 18,
+      "links_total": 27,
       "links_working": 1,
       "datasets": [
         {
@@ -23333,18 +23732,56 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005031-castelnuovo-don-bosco/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/Previsionale2023-2025.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/Previsionale2024-2026.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/Previsionale2025-2027.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -23355,18 +23792,56 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005031-castelnuovo-don-bosco/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/Rendiconto2022.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/Rendiconto2023.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/Rendiconto2024.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -23720,7 +24195,7 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2026",
+          "latest_listed_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "format_class": "none",
@@ -23730,11 +24205,6 @@
           "record_file": "territories/01-piemonte/005-asti/005031-castelnuovo-don-bosco/datasets/A09-public-works-programme.yaml",
           "link_problems": [
             {
-              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/2023-000127-2.PDF",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T10:36:28+00:00"
-            },
-            {
               "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/oopp2025.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-21T10:36:28+00:00"
@@ -23743,6 +24213,11 @@
               "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/_2026-000835-7.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-21T10:36:28+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/_2026-001052-7.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -23757,16 +24232,46 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
-          "links_total": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005031-castelnuovo-don-bosco/datasets/A10-town-planning.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/DS-NOMINACOMMISSIONEEDILIZIA2019-00255.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/CRITERIRILASCIOAUTORIZZAZIONICOMMERCIOTAVOLA1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/CRITERIRILASCIOAUTORIZZAZIONICOMMERCIO_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -23797,9 +24302,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -23807,9 +24311,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005031-castelnuovo-don-bosco/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Publish \u0022Integrated activity and organisation plan (PIAO)\u0022 as PDF."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -24138,22 +24640,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005032-castel-rocchero",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 10,
+      "coverage_index": 18.2,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 10,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 4,
+      "published": 6,
       "missing": 5,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 9,
-      "links_working": 0,
+      "links_total": 24,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -24163,16 +24665,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005032-castel-rocchero/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -24182,16 +24714,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005032-castel-rocchero/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -24862,22 +25424,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005033-cellarengo",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 8.5,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 8.5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
-      "missing": 5,
+      "published": 7,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 16,
-      "links_working": 0,
+      "links_total": 28,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -25053,18 +25615,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005033-cellarengo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -25098,30 +25686,15 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2024",
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 5,
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005033-cellarengo/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_GC-2022-00008.PDF",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/modello_2022_C_2136_1_RALN.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/modello_2023_C_2136_1_RALN.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
             {
               "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Conto%20annuale%202024.pdf",
               "outcome": "blocked_by_robots",
@@ -25131,6 +25704,41 @@
               "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Conto%20annuale%202024%20-%20Relazione.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-20T01:14:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/ALLEGATO%20GC005%20PIAO%202024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/PIAO%202025%20-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_GC-2025-00015.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-5.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Analisi%20dei%20rischi.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -25309,16 +25917,77 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005033-cellarengo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/ALLEGATO%20GC005%20PIAO%202024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/GC-2024-00005.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/PIAO%202025%20-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_GC-2025-00015.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/_2026-000096-5.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cellarengo.at.it/portals/1805/SiscomArchivio/8/Analisi%20dei%20rischi.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -26642,19 +27311,19 @@
       "directory": "territories/01-piemonte/005-asti/005035-cerreto-d-asti",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 25,
+      "links_total": 37,
       "links_working": 0,
       "datasets": [
         {
@@ -26907,34 +27576,54 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2024",
+          "latest_listed_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 4,
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005035-cerreto-d-asti/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/2022-000030-1.pdf",
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/modello_2022_C_2209_1_RALN.pdf",
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/modello_2023_C_2209_1_RALN.pdf",
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2025-000029-1.PDF",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/modello_2024_C_2209_1_RALN.pdf",
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_CerretoAsti.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_CerretoAsti.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2026-000042-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_CerretoAsti.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_CerretoAsti.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -27196,16 +27885,82 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005035-cerreto-d-asti/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2024-000048-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2024-000048-2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2025-000029-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2025-000029-11.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2025-000029-5.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2026-000042-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2026-000042-5.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cerreto.asti.it/portals/1931/SiscomArchivio/8/_2026-000042-6.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -27543,12 +28298,12 @@
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
-      "missing": 6,
+      "published": 8,
+      "missing": 3,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 13,
+      "links_total": 28,
       "links_working": 1,
       "datasets": [
         {
@@ -27559,18 +28314,66 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005036-cerro-tanaro/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/CC-2023-00033.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/entratabil20242026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/spesabilancio20242026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/Bilanciodiprevisione2025-2027.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/TestiBilancio.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -27581,18 +28384,76 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005036-cerro-tanaro/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/o_relazionegiuntaconsuntivo2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/Allegato10_RisultatoAmministrazione.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/o_relazionegiuntaconsuntivo2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/allegati.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/18_all_relazionegiuntaconsuntivo2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/Allegato10_RisultatoAmministrazione_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/Allegato10_StatoPatrimoniale_Semplificato.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -27935,16 +28796,46 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
-          "links_total": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005036-cerro-tanaro/datasets/A10-town-planning.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/cc-2018-00016.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/Verificadicompatibilit%C3%A0idraulicaeidrogeologica.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10083/SiscomArchivio/8/PRGVariante.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -30352,22 +31243,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005039-cinaglio",
-      "publication_index": 4.4,
-      "coverage_index": 8.3,
+      "publication_index": 20,
+      "coverage_index": 25,
       "census_progress": 40,
       "categories": {
-        "A": 4.4,
+        "A": 20,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
-      "missing": 4,
+      "published": 10,
+      "missing": 2,
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 17,
-      "links_working": 1,
+      "links_total": 29,
+      "links_working": 13,
       "datasets": [
         {
           "id": "A01",
@@ -30377,18 +31268,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005039-cinaglio/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -30399,18 +31316,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005039-cinaglio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -31216,22 +32159,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005040-cisterna-d-asti",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 13.5,
+      "coverage_index": 18.2,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 13.5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 8,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 27,
-      "links_working": 0,
+      "links_total": 42,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -31241,16 +32184,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005040-cisterna-d-asti/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -31260,16 +32233,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005040-cisterna-d-asti/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -33774,22 +34777,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005045-cortandone",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 30,
+      "publication_index": 18.3,
+      "coverage_index": 20,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 18.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 8,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 22,
-      "links_working": 0,
+      "links_total": 36,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -33801,44 +34804,42 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2019",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005045-cortandone/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.cortandone.at.it/portals/1782/SiscomArchivio/8/Nota%20aggiornamento%20DUP%202019-2021.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -33849,16 +34850,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005045-cortandone/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -37111,19 +38141,19 @@
       "directory": "territories/01-piemonte/005-asti/005049-cossombrato",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 26.7,
+      "census_progress": 30,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
+      "published": 6,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 15,
+      "links_total": 30,
       "links_working": 0,
       "datasets": [
         {
@@ -37316,19 +38346,59 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2022",
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 1,
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005049-cossombrato/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/gc-2022-00048.pdf",
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/gc-2024-00015.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/GC-2024-00015-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/DELIBERA_GC-2025.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2026-2028_Cossombrato_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Cossombrato.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/_2026-000039-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -37537,16 +38607,77 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005049-cossombrato/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/gc-2024-00015.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/GC-2024-00015-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/DELIBERA_GC-2025.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/PIAO%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/_2026-000039-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/_2026-000039-2.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.cossombrato.at.it/portals/1752/SiscomArchivio/8/_2026-000039-5.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -38992,22 +40123,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005051-cunico",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 15.6,
+      "coverage_index": 16.7,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 15.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 21,
-      "links_working": 0,
+      "links_total": 33,
+      "links_working": 12,
       "datasets": [
         {
           "id": "A01",
@@ -39017,16 +40148,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005051-cunico/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -39036,16 +40196,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005051-cunico/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -40414,22 +41603,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005053-ferrere",
-      "publication_index": 10.2,
-      "coverage_index": 10,
-      "census_progress": 33.3,
+      "publication_index": 24.3,
+      "coverage_index": 25,
+      "census_progress": 40,
       "categories": {
-        "A": 10.2,
+        "A": 24.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 11,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 34,
-      "links_working": 1,
+      "links_total": 49,
+      "links_working": 16,
       "datasets": [
         {
           "id": "A01",
@@ -40439,16 +41628,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005053-ferrere/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -40458,16 +41676,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005053-ferrere/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -41373,19 +42620,19 @@
       "directory": "territories/01-piemonte/005-asti/005054-fontanile",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 36.7,
+      "census_progress": 40,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 29,
+      "links_total": 46,
       "links_working": 0,
       "datasets": [
         {
@@ -41701,19 +42948,59 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2020",
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 1,
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005054-fontanile/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/modello_2020_C_3093_1_RALN.pdf",
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/FontanileDGC19del26_07_23ApprPIAO23_25.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/FontanileDGC19del26_07_23PIAO23_25.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/FontanileDGC19del26_07_23PIAO23_25PianoFabbPers.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/DGC%20n%2013%20del%202024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/PIAO%202024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/Allegato%20A%20-%20Piano%20della%20performance.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/GC-2025-00013.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/PIAO%202025-2027.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/Allegato%20A%20Piano%20della%20performance.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -41970,16 +43257,87 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005054-fontanile/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/FontanileDGC19del26_07_23ApprPIAO23_25.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/FontanileDGC19del26_07_23PIAO23_25.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/FontanileDGC19del26_07_23PIAO23_25PianoFabbPers.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/DGC%20n%2013%20del%202024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/PIAO%202024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/Allegato%20A%20-%20Piano%20della%20performance.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/GC-2025-00013.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/PIAO%202025-2027.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.fontanile.at.it/portals/1919/SiscomArchivio/8/Allegato%20A%20Piano%20della%20performance.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -48285,22 +49643,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005062-maretto",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 18.3,
+      "coverage_index": 20,
       "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 18.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
-      "missing": 5,
+      "published": 7,
+      "missing": 3,
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 18,
-      "links_working": 0,
+      "links_total": 33,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -48310,18 +49668,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005062-maretto/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -48332,18 +49716,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005062-maretto/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -49091,22 +50501,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005063-moasca",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 26.7,
+      "publication_index": 18.3,
+      "coverage_index": 20,
+      "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 18.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 8,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 22,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 11,
-      "links_working": 0,
+      "links_total": 26,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -49116,16 +50526,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005063-moasca/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -49135,16 +50574,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005063-moasca/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -49879,22 +51347,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005064-mombaldone",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 23.3,
+      "publication_index": 20,
+      "coverage_index": 22.2,
+      "census_progress": 30,
       "categories": {
-        "A": 0,
+        "A": 20,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 3,
+      "published": 5,
       "missing": 4,
       "not_applicable": 0,
-      "to_verify": 23,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 10,
-      "links_working": 0,
+      "links_total": 25,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -49904,16 +51372,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005064-mombaldone/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -49923,16 +51420,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005064-mombaldone/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -51669,22 +53195,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005066-mombercelli",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 33.3,
+      "publication_index": 24.8,
+      "coverage_index": 27.3,
+      "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 24.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 3,
+      "published": 10,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 26,
-      "links_working": 0,
+      "links_total": 39,
+      "links_working": 12,
       "datasets": [
         {
           "id": "A01",
@@ -51696,21 +53222,21 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
@@ -51718,12 +53244,14 @@
             "max": 10
           },
           "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 4,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005066-mombercelli/datasets/A01-budget-forecast.yaml",
           "link_problems": [
             {
@@ -51748,7 +53276,10 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -51759,16 +53290,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005066-mombercelli/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -51898,18 +53458,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005066-mombercelli/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -52180,16 +53766,36 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
-          "links_total": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005066-mombercelli/datasets/A10-town-planning.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10009/SiscomArchivio/8/2022-000394-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
           "actions": [
-            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -52558,22 +54164,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005067-monale",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 18.3,
+      "coverage_index": 20,
       "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 18.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
-      "missing": 2,
+      "published": 10,
+      "missing": 0,
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 29,
-      "links_working": 0,
+      "links_total": 44,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -52583,18 +54189,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005067-monale/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -52605,18 +54237,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005067-monale/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55103,22 +56761,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005070-moncucco-torinese",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 7.6,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 7.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 4,
+      "published": 9,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 32,
-      "links_working": 0,
+      "links_total": 43,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -55403,18 +57061,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005070-moncucco-torinese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -55448,34 +57132,54 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2024",
+          "latest_listed_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 4,
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005070-moncucco-torinese/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/WEB-0-MONCUCCO_TORINESE-DELIBEREGIUNTA-ALBOPRETORIO-635417920412411933--1535097492.DOC",
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Moncucco.docx",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/WEB-1-MONCUCCO_TORINESE-DELIBEREGIUNTA-ALBOPRETORIO-635417921635691901--1770121530.DOC",
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Moncucco.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Fabbisognotriennalepersonale2023_2025.pdf",
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/1_%20PIAO%202025.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
-              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/conto%20annuale%202024_dati%202023.pdf",
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_MoncuccoTorinese.docx",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_MoncuccoTorinese.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/DGC-2026-00009_PIAO%202026-2028.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_Moncucco.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_Moncucco.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             }
           ],
           "actions": [
@@ -55679,16 +57383,72 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005070-moncucco-torinese/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/GC-2024-00022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/1_%20PIAO%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/PIAO%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/GC-2025-00003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/DGC-2026-00009_PIAO%202026-2028.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.moncucco.asti.it/portals/2030/SiscomArchivio/8/PIAO%20schema_2026-2028_Moncucco.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -58503,19 +60263,19 @@
       "directory": "territories/01-piemonte/005-asti/005074-montaldo-scarampi",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 30,
+      "census_progress": 36.7,
       "categories": {
         "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 9,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 15,
+      "links_total": 33,
       "links_working": 0,
       "datasets": [
         {
@@ -58737,16 +60497,87 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005074-montaldo-scarampi/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/Moduloproposteeosservazioni-PIAO2024-2026.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2025-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/Moduloproposteeosservazioni-PIAO2025-2027.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-4.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-7.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -58978,16 +60809,87 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005074-montaldo-scarampi/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-2.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2024-000084-3.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-4.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2025-000101-5.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-4.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://www.comune.montaldoscarampi.at.it/portals/2212/SiscomArchivio/8/_2026-000151-7.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -60360,22 +62262,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005076-montegrosso-d-asti",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 10.8,
+      "coverage_index": 12.5,
       "census_progress": 26.7,
       "categories": {
-        "A": 0,
+        "A": 10.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
-      "missing": 2,
+      "published": 7,
+      "missing": 1,
       "not_applicable": 0,
       "to_verify": 22,
       "unreadable": 0,
-      "links_total": 17,
-      "links_working": 0,
+      "links_total": 20,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -60533,18 +62435,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005076-montegrosso-d-asti/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -60582,7 +62510,7 @@
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 4,
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005076-montegrosso-d-asti/datasets/A06-staff-headcount-and-cost.yaml",
@@ -60601,6 +62529,16 @@
               "url": "https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/CONTO%20ANNUALE_2024_C_4568_1_RALN.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-20T01:14:09+00:00"
+            },
+            {
+              "url": "https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202024-2026.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
+            },
+            {
+              "url": "https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T10:47:09+00:00"
             },
             {
               "url": "https://comune.montegrossodasti.at.it/portals/1744/SiscomArchivio/8/CONTO%20ANNUALE_2025_C_4568_1_RALN_2CERT_08092026.pdf",
@@ -63539,7 +65477,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T19:50:42+00:00"
+        "surveyed_at": "2026-12-22T07:59:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -64158,11 +66096,11 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/005-asti/005083-penango",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 17.6,
+      "coverage_index": 18.2,
       "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 17.6,
         "B": null,
         "C": null
       },
@@ -64172,8 +66110,8 @@
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 34,
-      "links_working": 0,
+      "links_total": 39,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -64185,64 +66123,42 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2022",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 5,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005083-penango/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2006%2007052020%20VERBALE%20REVISORE%20n.%203%20del%2023.04.2020%20-%20Parere%20Bilancio%20Previsione%202020%202022.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2006%2031032021%20Parere_Bilancio_Previsione_2021-2023penango%20copia.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2024%2015112021%20dups%2022_24%20bilancio%2022_24.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2024%2015112021%20ALLEGATI%20BILANCIO%20E%20DUPS%2022%2024.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2024%2015112021%20PAREREBILPENANGO2224.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -64255,61 +66171,38 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 6.7,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2021",
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "format_class": "none",
-          "links_total": 8,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/005-asti/005083-penango/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2011%2025062020%20%20RENDICONTO%202019%20e%20Allegati.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2011%2025062020%20Verbale%20n.%207%20del%2019.06.2020%20-%20Relazione%20Rendiconto%20della%20gestione%2020....pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2009%2029042020%20Esame%20ed%20approvazione%20del%20rendiconto%20della%20gestione%20dellesercizio%20finanziario%202020.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2009%2029042021%20ALLEGATI%20DELIBERA.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/CC%2009%2029042021%20Relazione_Rendiconto_della_gestione_2020penango.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
             {
               "url": "https://www.comune.penango.at.it/portals/2275/SiscomArchivio/8/08%2028042022%20del%20Rendiconto%20per%20la%20gestione%20finanziaria%202021.pdf",
               "outcome": "blocked_by_robots",
@@ -64327,7 +66220,10 @@
             }
           ],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today.",
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -81028,7 +82924,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T19:50:43+00:00"
+        "surveyed_at": "2026-12-22T07:59:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -82585,7 +84481,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T19:50:44+00:00"
+        "surveyed_at": "2026-12-22T07:59:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -85962,7 +87858,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T19:50:46+00:00"
+        "surveyed_at": "2026-12-22T07:59:05+00:00"
       },
       "links_total": 0,
       "links_working": 0,

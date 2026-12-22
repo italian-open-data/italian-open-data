@@ -6,9 +6,9 @@ ISTAT 002164 · Province of Vercelli · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 40 % | 0 / 39 |
+| 23.5 | 25 % | 40 % | 14 / 51 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,20 +16,28 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
-
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Publish "Grants, subsidies and economic benefits" as CSV.
-
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 65, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 71.7, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -57,12 +65,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Stampebilancio.zip> | blocked_by_robots | 2026-12-19 |
-| A01 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Stampe%20bilancio.zip> | blocked_by_robots | 2026-12-19 |
 | A01 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/DUP%202026_2028.PDF> | blocked_by_robots | 2026-12-19 |
 | A01 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/NOTA%20DI%20AGGIORNAMENTO%20DUP%202026_2028.pdf> | blocked_by_robots | 2026-12-19 |
-| A02 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/rendiconto2021.rar> | blocked_by_robots | 2026-12-19 |
-| A02 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Stamperendiconto2022.zip> | blocked_by_robots | 2026-12-19 |
 | A02 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/CC-2024-00007-A1.zip> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Aprile2023.csv> | blocked_by_robots | 2026-12-19 |
 | A03 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/giugno2023.csv> | blocked_by_robots | 2026-12-19 |
@@ -71,12 +75,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A04 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/doc00723320260416153403.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/doc01114920260728102108.pdf> | blocked_by_robots | 2026-12-19 |
 | A04 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/doc00083020261026095730.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/gc-2020-00074.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/modello_2021_C_8117_1_RALN%201.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/gc-2022-00016.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/modello_2022_C_8117_1_RALN.pdf> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/_GC-2023-00008.PDF> | blocked_by_robots | 2026-12-19 |
-| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/modello_2023_C_8117_1_RALN%207.pdf> | blocked_by_robots | 2026-12-19 |
+| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/PIAO%20Villata%20%20DEFINITIVO%20%202025-2027agg.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/doc00346520260119110718.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/doc00231020261126161338.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029.docx> | blocked_by_robots | 2026-12-22 |
 | A07 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/tassi%20di%20assenza%202022_001.pdf> | blocked_by_robots | 2026-12-19 |
 | A07 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/tassi%20di%20assenza%202023.pdf> | blocked_by_robots | 2026-12-19 |
 | A07 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/doc00824820250624081341.pdf> | blocked_by_robots | 2026-12-19 |
@@ -94,26 +99,27 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 03:05 UTC �
 | A11 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/CC-2021-00019-Allegato%201.pdf> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/CC-2021-00019-Allegato2.pdf> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/delibera%20approvazione%20PEF%202021.pdf> | blocked_by_robots | 2026-12-19 |
-| A12 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/GC-2022-00056_002.pdf> | blocked_by_robots | 2026-12-19 |
-| A12 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/PIAOpianoVillatadocx_002.pdf> | blocked_by_robots | 2026-12-19 |
+| A12 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/PIAO%20Villata%20%20DEFINITIVO%20%202025-2027agg.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028.docx> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.villata.vc.it/portals/2117/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029.docx> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 7 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 7 | 71.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 65 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

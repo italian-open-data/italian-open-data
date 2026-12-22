@@ -9,20 +9,26 @@ landing_page: https://www.comune.castelnuovodiceva.cn.it/Menu?IDDettaglio=338030
 license: null
 documented: false
 editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Castelnuovo%20di%20Ceva/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Quadro%20Generale%20Riassuntivo.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Castelnuovo%20di%20Ceva/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Riepilogo%20Generale%20delle%20Entrate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Castelnuovo%20di%20Ceva/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Riepilogo%20Generale%20delle%20Spese.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Castelnuovo%20di%20Ceva/2021/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2021-Quadro%20Generale%20Riassuntivo.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Castelnuovo%20di%20Ceva/2021/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2021-Verifica%20Equilibri.PDF
+        declared_format: PDF
   - period: "2014"
     distributions:
       - url: https://www.comune.castelnuovodiceva.cn.it/portals/2277/SiscomArchivio/8/CONTOCONSUNTIVO_001.pdf
         declared_format: PDF
-  - period: "2013"
-    distributions:
-      - url: https://www.comune.castelnuovodiceva.cn.it/portals/2277/SiscomArchivio/8/CONTOCONSUNTIVO_002.pdf
-        declared_format: PDF
-  - period: "2012"
-    distributions:
-      - url: https://www.comune.castelnuovodiceva.cn.it/portals/2277/SiscomArchivio/8/CONTOCONSUNTIVO.pdf
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'conto del bilancio'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'conto del bilancio'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
