@@ -89,7 +89,25 @@ public static class DatabaseBuilder
                 Execute(connection, Schema());
                 result = Fill(connection, sources, now);
                 Execute(connection, "VACUUM;");
+            }
+
+            // The two only read, each on connections of its own: together they take the time of the longer one.
+            var check = Task.Run(() =>
+            {
+                using var connection = Open(draft);
                 Check(connection, result);
+            });
+            var verification = Task.Run(() => DatabaseVerifier.Differences(draft, sources));
+            Task.WhenAll(check, verification).ContinueWith(_ => { }, TaskScheduler.Default).Wait(); // failures come out below
+
+            // A damaged database is the first thing to say: the comparison would only show its consequences.
+            check.GetAwaiter().GetResult();
+            var differences = verification.GetAwaiter().GetResult();
+            if (differences.Count > 0)
+            {
+                throw new InvalidDataException(
+                    $"the database is not what the files say, {differences.Count} differences (a field added to the files needs a column in schema.sql, and its place in DatabaseBuilder and DatabaseReader):\n  "
+                    + string.Join("\n  ", differences.Take(20)));
             }
 
             File.Move(draft, path, overwrite: true);
@@ -154,14 +172,15 @@ public static class DatabaseBuilder
         {
             var urls = new UrlTable(Table("url", "id", "hash", "url"));
             var survey = sources.Survey.Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
-            var known = sources.Repository.Municipalities.Select(m => m.Info.IstatCode).ToHashSet(StringComparer.Ordinal);
+            var names = sources.Repository.Municipalities.ToDictionary(m => m.Info.IstatCode, m => m.Info.Name, StringComparer.Ordinal);
+            var known = names.Keys.ToHashSet(StringComparer.Ordinal);
             var datasets = sources.Repository.Catalog.Datasets.Select(d => d.Id).ToHashSet(StringComparer.Ordinal);
 
             WriteMeta(Table("meta", "key", "value"), sources, now);
             WriteCatalog(Table, sources.Repository.Catalog);
             WritePlaces(Table, sources.Repository, survey);
-            WriteSurvey(Table, sources.Survey, known, leftOut);
-            WriteDiscoveries(Table, sources.Discoveries, known, datasets, urls, leftOut);
+            WriteSurvey(Table, sources.Survey, names, leftOut);
+            WriteDiscoveries(Table, sources.Discoveries, names, datasets, urls, leftOut);
             WriteRecords(Table, sources.Repository, urls);
             WriteLinks(Table, sources.Links, urls, leftOut);
             WriteScores(Table, sources.Scores, known, leftOut);
@@ -196,7 +215,12 @@ public static class DatabaseBuilder
         Add("reference_date", sources.Scores.ReferenceDate.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
         Add("platforms_version", sources.Survey.PlatformsVersion);
         Add("sections_version", sources.Discoveries.SectionsVersion);
+        Add("survey_updated_at", Time(sources.Survey.UpdatedAt));
+        Add("discoveries_updated_at", Time(sources.Discoveries.UpdatedAt));
+        Add("links_updated_at", Time(sources.Links.UpdatedAt));
         Add("license", "CC BY 4.0");
+
+        static string? Time(DateTimeOffset? time) => time?.UtcDateTime.ToString("yyyy-MM-ddTHH:mm:ssZ", CultureInfo.InvariantCulture);
     }
 
     private static void WriteCatalog(TableFactory table, Catalog catalog)
@@ -236,47 +260,47 @@ public static class DatabaseBuilder
         }
     }
 
-    private static void WriteSurvey(TableFactory table, SurveyFile file, HashSet<string> known, List<string> leftOut)
+    private static void WriteSurvey(TableFactory table, SurveyFile file, Dictionary<string, string> names, List<string> leftOut)
     {
         var survey = table(
-            "survey", "istat_code", "surveyed_at", "result", "reason", "problem", "failures", "website_listed", "website", "website_http_status",
+            "survey", "istat_code", "listed_name", "surveyed_at", "result", "reason", "problem", "failures", "website_listed", "website", "website_http_status",
             "website_platform", "website_generator", "website_server", "website_dns", "transparency_url", "transparency_http_status",
             "transparency_platform", "transparency_generator", "transparency_dns", "adapter", "platforms_version");
         var missing = 0;
         foreach (var e in file.Municipalities)
         {
-            if (!known.Contains(e.IstatCode))
+            if (!names.ContainsKey(e.IstatCode))
             {
                 missing++;
                 continue;
             }
 
             survey.Add(
-                e.IstatCode, e.SurveyedAt, e.Result, e.Reason, e.Problem, e.Failures, e.WebsiteListed, e.Website, e.WebsiteHttpStatus,
-                e.WebsitePlatform, e.WebsiteGenerator, e.WebsiteServer, JsonColumn.List(e.WebsiteDns), e.TransparencyUrl, e.TransparencyHttpStatus,
-                e.TransparencyPlatform, e.TransparencyGenerator, JsonColumn.List(e.TransparencyDns), e.Adapter, e.PlatformsVersion);
+                e.IstatCode, e.Name == names[e.IstatCode] ? null : e.Name, e.SurveyedAt, e.Result, e.Reason, e.Problem, e.Failures, e.WebsiteListed, e.Website, e.WebsiteHttpStatus,
+                e.WebsitePlatform, e.WebsiteGenerator, e.WebsiteServer, JsonColumn.ListOrEmpty(e.WebsiteDns), e.TransparencyUrl, e.TransparencyHttpStatus,
+                e.TransparencyPlatform, e.TransparencyGenerator, JsonColumn.ListOrEmpty(e.TransparencyDns), e.Adapter, e.PlatformsVersion);
         }
 
         Note(leftOut, missing, "surveys of municipalities without a folder");
     }
 
-    private static void WriteDiscoveries(TableFactory table, DiscoveryFile file, HashSet<string> known, HashSet<string> datasets, UrlTable urls, List<string> leftOut)
+    private static void WriteDiscoveries(TableFactory table, DiscoveryFile file, Dictionary<string, string> names, HashSet<string> datasets, UrlTable urls, List<string> leftOut)
     {
-        var discovery = table("discovery", "istat_code", "discovered_at", "platform", "transparency_url", "reason", "problem", "failures", "reader_version");
+        var discovery = table("discovery", "istat_code", "listed_name", "discovered_at", "platform", "transparency_url", "reason", "problem", "failures", "reader_version");
         var finding = table("finding", "istat_code", "dataset_id", "outcome", "section_urls", "note", "without_period_withheld", "withheld_formats");
-        var edition = table("edition", "istat_code", "dataset_id", "period", "whole_year", "withheld", "item_count", "files_not_loaded");
+        var edition = table("edition", "istat_code", "dataset_id", "period", "position", "whole_year", "withheld", "item_count", "files_not_loaded");
         var publication = table("publication", "id", "istat_code", "dataset_id", "period", "title", "published_on");
         var document = table("document", "publication_id", "position", "url_id", "name", "format");
         var missing = 0;
         foreach (var m in file.Municipalities)
         {
-            if (!known.Contains(m.IstatCode))
+            if (!names.ContainsKey(m.IstatCode))
             {
                 missing++;
                 continue;
             }
 
-            discovery.Add(m.IstatCode, m.DiscoveredAt, m.Platform, m.TransparencyUrl, m.Reason, m.Problem, m.Failures, m.ReaderVersion);
+            discovery.Add(m.IstatCode, m.Name == names[m.IstatCode] ? null : m.Name, m.DiscoveredAt, m.Platform, m.TransparencyUrl, m.Reason, m.Problem, m.Failures, m.ReaderVersion);
             foreach (var d in m.Datasets.Where(d => datasets.Contains(d.Dataset)))
             {
                 finding.Add(m.IstatCode, d.Dataset, d.Outcome, JsonColumn.List(d.SectionUrls) ?? "[]", d.Note, d.WithoutPeriodWithheld, JsonColumn.List(d.WithheldFormats));
@@ -285,9 +309,10 @@ public static class DatabaseBuilder
                     publication.Add(publication.Count + 1, m.IstatCode, d.Dataset, null, title, null);
                 }
 
-                foreach (var e in d.Editions)
+                for (var p = 0; p < d.Editions.Count; p++)
                 {
-                    edition.Add(m.IstatCode, d.Dataset, e.Period, e.WholeYear, e.Withheld, e.ItemCount, e.FilesNotLoaded);
+                    var e = d.Editions[p];
+                    edition.Add(m.IstatCode, d.Dataset, e.Period, p, e.WholeYear, e.Withheld, e.ItemCount, e.FilesNotLoaded);
                     foreach (var item in e.Items)
                     {
                         var id = publication.Count + 1;
@@ -313,10 +338,12 @@ public static class DatabaseBuilder
         {
             foreach (var r in m.Datasets.Values.Where(r => !IsTemplate(r)).OrderBy(r => r.Expected, StringComparer.Ordinal))
             {
-                var program = r.Curation?.VerifiedBy is null or DiscoveryApplier.MachineCurator;
+                // The program always signs. A record without a signature is a person's who forgot it: the program never
+                // replaces it (DiscoveryApplier.MayReplace), and must not take it for its own.
+                var program = r.Curation?.VerifiedBy == DiscoveryApplier.MachineCurator;
                 record.Add(
                     m.Info.IstatCode, r.Expected, program ? "program" : "person", EnumText.ToSnake(r.Status), r.Holder, r.LandingPage, r.License, r.Documented,
-                    program ? null : r.Curation!.VerifiedBy, r.Curation?.VerifiedOn, r.Curation?.Notes);
+                    program ? null : r.Curation?.VerifiedBy, r.Curation?.VerifiedOn, r.Curation?.Notes);
                 var position = 0;
                 foreach (var e in r.Editions)
                 {

@@ -56,6 +56,8 @@ that stops loses only the step it was in.
 Any failure stops the publication, leaves the previous version as the latest and opens an issue:
 
 - `PRAGMA integrity_check` and `PRAGMA foreign_key_check` find nothing;
+- until the switch (step 4), the database read back is equal to the files, field by field: municipalities, records,
+  survey, discoveries, links, scores and their history. The scores computed again from the database are the same too;
 - no municipality is missing, and the version of the schema is the same;
 - records, documents and links are not more than 5% fewer than in the previous version. A person can allow a larger
   drop, for a run started by hand (*Actions → Update → Run workflow*, "allow_drops").
@@ -189,7 +191,7 @@ are added.
 |---|---|---|---|
 | 1 | This document | Merged | done, 2026-12-22 |
 | 2 | The update also builds the database from today's files and publishes it. Nothing else changes | A week of updates publishes it without failures | in progress since 2026-12-22 |
-| 3 | Compare the database with the files, at every update | A week with no difference in counts, records, links and scores | to do |
+| 3 | Compare the database with the files, at every update | A week with no difference in counts, records, links and scores | in progress since 2026-12-22 |
 | 4 | The switch: the update writes to the database; site and scores read it; corrections are read from `corrections/` | The site is the same before and after | to do |
 | 5 | Clean up: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` and `survey/latest.json` leave git | The update commits no data | to do |
 

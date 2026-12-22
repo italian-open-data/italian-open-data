@@ -100,6 +100,9 @@ internal static class JsonColumn
         json.WriteEndArray();
     });
 
+    /// <summary>As <see cref="List"/>, where an empty list says something else than none: asked, and nothing answered.</summary>
+    public static string? ListOrEmpty(IReadOnlyCollection<string>? values) => values is { Count: 0 } ? "[]" : List(values);
+
     /// <summary>Flags by name, null for unknown; null when there are none.</summary>
     public static string? Flags(IReadOnlyDictionary<string, bool?> values) => values.Count == 0 ? null : Write(json =>
     {

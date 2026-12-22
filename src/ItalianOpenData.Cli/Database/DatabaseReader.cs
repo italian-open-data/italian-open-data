@@ -1,0 +1,429 @@
+using System.Globalization;
+using System.Text.Json;
+using ItalianOpenData.Checks;
+using ItalianOpenData.Discovery;
+using ItalianOpenData.Loading;
+using ItalianOpenData.Model;
+using ItalianOpenData.Scoring;
+using ItalianOpenData.Survey;
+using ItalianOpenData.Yaml;
+using Microsoft.Data.Sqlite;
+
+namespace ItalianOpenData.Database;
+
+/// <summary>
+/// Reads the database back into the objects the program works with, the same it reads from the files today. For now it
+/// serves to prove that the database holds what the files hold (<see cref="DatabaseVerifier"/>); after the switch
+/// (docs/STORAGE.md, step 4) the program will start from here.
+/// </summary>
+public static class DatabaseReader
+{
+    public static string? Meta(SqliteConnection connection, string key)
+    {
+        using var command = new SqliteCommand("SELECT value FROM meta WHERE key = $key", connection);
+        command.Parameters.AddWithValue("$key", key);
+        return command.ExecuteScalar() as string;
+    }
+
+    /// <summary>
+    /// The municipalities and their records. The catalog comes from git. A dataset still to verify has no record: the
+    /// scorer treats the two alike. Folders and files are those of the repository, which the database does not know.
+    /// </summary>
+    public static Repository Repository(SqliteConnection connection, Catalog catalog)
+    {
+        var files = new Dictionary<(string, string), List<(string? Period, string Status, string? Url, string? Format, string? Publisher)>>();
+        foreach (var r in Rows(connection, "SELECT istat_code, dataset_id, period, status, url, declared_format, publisher FROM record_file LEFT JOIN url ON url.id = url_id ORDER BY istat_code, dataset_id, position"))
+        {
+            var key = (r.Text(0), r.Text(1));
+            if (!files.TryGetValue(key, out var list))
+            {
+                files[key] = list = [];
+            }
+
+            list.Add((r.TextOrNull(2), r.Text(3), r.TextOrNull(4), r.TextOrNull(5), r.TextOrNull(6)));
+        }
+
+        var records = new Dictionary<string, Dictionary<string, DatasetRecord>>(StringComparer.Ordinal);
+        foreach (var r in Rows(connection, "SELECT istat_code, dataset_id, origin, status, holder, landing_page, license, documented, verified_by, verified_on, notes FROM record"))
+        {
+            var (istat, id) = (r.Text(0), r.Text(1));
+            var listed = files.GetValueOrDefault((istat, id)) ?? [];
+            var verifiedOn = r.DateOrNull(9);
+            var verifiedBy = r.Text(2) == "program" ? DiscoveryApplier.MachineCurator : r.TextOrNull(8);
+            if (!records.TryGetValue(istat, out var byId))
+            {
+                records[istat] = byId = new Dictionary<string, DatasetRecord>(StringComparer.Ordinal);
+            }
+
+            byId[id] = new DatasetRecord
+            {
+                Expected = id,
+                Status = Enum<DatasetStatus>(r.Text(3)),
+                Holder = r.TextOrNull(4),
+                LandingPage = r.TextOrNull(5),
+                License = r.TextOrNull(6),
+                Documented = r.Flag(7),
+                Editions = Editions(listed.Where(f => f.Publisher is null)),
+                OtherSources = listed.Where(f => f.Publisher is not null).Select(f => new OtherSource(f.Publisher!, f.Url!, f.Format)).ToList(),
+                Curation = new Curation(verifiedBy, verifiedOn, r.TextOrNull(10)),
+                File = $"{istat}/{id}",
+            };
+        }
+
+        var municipalities = Rows(connection, """
+            SELECT m.istat_code, m.name, p.istat_code, p.name, p.code, r.istat_code, r.name, m.size_class, m.population, m.population_year,
+                   m.population_source, m.website, m.transparency_section, m.open_data_portal, m.federated_catalogs, m.services
+            FROM municipality m JOIN province p ON p.istat_code = m.province_code JOIN region r ON r.istat_code = p.region_code
+            ORDER BY m.istat_code
+            """)
+            .Select(r => new MunicipalityEntry
+            {
+                Info = new Municipality
+                {
+                    IstatCode = r.Text(0),
+                    Name = r.Text(1),
+                    Province = new AreaRef(r.Text(2), r.Text(3), r.TextOrNull(4)),
+                    Region = new AreaRef(r.Text(5), r.Text(6), null),
+                    SizeClass = Enum<SizeClass>(r.Text(7)),
+                    Population = r.IntOrNull(8) is { } people ? new Population(people, r.Int(9), r.TextOrNull(10)) : null,
+                    Website = r.TextOrNull(11),
+                    TransparencySection = r.TextOrNull(12),
+                    OpenDataPortal = r.TextOrNull(13),
+                    FederatedCatalogs = r.List(14) ?? [],
+                    Services = r.Flags(15),
+                },
+                Directory = r.Text(0),
+                RelativeDirectory = r.Text(0),
+                Datasets = records.GetValueOrDefault(r.Text(0)) ?? [],
+            })
+            .ToList();
+        return new Repository { Root = string.Empty, Catalog = catalog, Municipalities = municipalities };
+    }
+
+    public static SurveyFile Survey(SqliteConnection connection) => new()
+    {
+        UpdatedAt = Time(Meta(connection, "survey_updated_at")) ?? default,
+        PlatformsVersion = Meta(connection, "platforms_version"),
+        Municipalities = Rows(connection, """
+            SELECT s.istat_code, coalesce(s.listed_name, m.name), m.ipa_code, s.surveyed_at, s.result, s.website_listed, s.website, s.website_http_status,
+                   s.website_platform, s.website_generator, s.website_server, s.website_dns, s.transparency_url, s.transparency_dns,
+                   s.transparency_http_status, s.transparency_platform, s.transparency_generator, s.adapter, s.problem, s.reason,
+                   s.failures, s.platforms_version
+            FROM survey s JOIN municipality m USING (istat_code) ORDER BY s.istat_code
+            """)
+            .Select(r => new SurveyEntry
+            {
+                IstatCode = r.Text(0),
+                Name = r.Text(1),
+                IpaCode = r.TextOrNull(2),
+                SurveyedAt = r.TimeOrNull(3)!.Value,
+                Result = r.Text(4),
+                WebsiteListed = r.TextOrNull(5),
+                Website = r.TextOrNull(6),
+                WebsiteHttpStatus = r.IntOrNull(7),
+                WebsitePlatform = r.TextOrNull(8),
+                WebsiteGenerator = r.TextOrNull(9),
+                WebsiteServer = r.TextOrNull(10),
+                WebsiteDns = r.List(11),
+                TransparencyUrl = r.TextOrNull(12),
+                TransparencyDns = r.List(13),
+                TransparencyHttpStatus = r.IntOrNull(14),
+                TransparencyPlatform = r.TextOrNull(15),
+                TransparencyGenerator = r.TextOrNull(16),
+                Adapter = r.TextOrNull(17),
+                Problem = r.TextOrNull(18),
+                Reason = r.TextOrNull(19),
+                Failures = r.Int(20),
+                PlatformsVersion = r.TextOrNull(21),
+            })
+            .ToList(),
+    };
+
+    public static DiscoveryFile Discoveries(SqliteConnection connection)
+    {
+        var file = new DiscoveryFile
+        {
+            UpdatedAt = Time(Meta(connection, "discoveries_updated_at")) ?? default,
+            SectionsVersion = Meta(connection, "sections_version"),
+        };
+        var municipalities = new Dictionary<string, MunicipalityDiscovery>(StringComparer.Ordinal);
+        foreach (var r in Rows(connection, """
+            SELECT d.istat_code, coalesce(d.listed_name, m.name), d.platform, d.transparency_url, d.discovered_at, d.problem, d.reason, d.failures, d.reader_version
+            FROM discovery d JOIN municipality m USING (istat_code) ORDER BY d.istat_code
+            """))
+        {
+            var discovery = new MunicipalityDiscovery
+            {
+                IstatCode = r.Text(0),
+                Name = r.Text(1),
+                Platform = r.Text(2),
+                TransparencyUrl = r.TextOrNull(3),
+                DiscoveredAt = r.TimeOrNull(4)!.Value,
+                Problem = r.TextOrNull(5),
+                Reason = r.TextOrNull(6),
+                Failures = r.Int(7),
+                ReaderVersion = r.Int(8),
+            };
+            municipalities[discovery.IstatCode] = discovery;
+            file.Municipalities.Add(discovery);
+        }
+
+        var findings = new Dictionary<(string, string), DatasetDiscovery>();
+        foreach (var r in Rows(connection, "SELECT istat_code, dataset_id, outcome, section_urls, note, without_period_withheld, withheld_formats FROM finding ORDER BY istat_code, dataset_id"))
+        {
+            var finding = new DatasetDiscovery
+            {
+                Dataset = r.Text(1),
+                Outcome = r.Text(2),
+                SectionUrls = r.List(3) ?? [],
+                Note = r.TextOrNull(4),
+                WithoutPeriodWithheld = r.Int(5),
+                WithheldFormats = r.List(6) ?? [],
+            };
+            findings[(r.Text(0), finding.Dataset)] = finding;
+            municipalities[r.Text(0)].Datasets.Add(finding);
+        }
+
+        var editions = new Dictionary<(string, string, string), DiscoveredEdition>();
+        foreach (var r in Rows(connection, "SELECT istat_code, dataset_id, period, whole_year, withheld, item_count, files_not_loaded FROM edition ORDER BY istat_code, dataset_id, position"))
+        {
+            var edition = new DiscoveredEdition { Period = r.Text(2), WholeYear = r.Flag(3), Withheld = r.Flag(4), ItemCount = r.Int(5), FilesNotLoaded = r.Int(6) };
+            editions[(r.Text(0), r.Text(1), edition.Period)] = edition;
+            findings[(r.Text(0), r.Text(1))].Editions.Add(edition);
+        }
+
+        DiscoveredItem? item = null;
+        long last = 0;
+        foreach (var r in Rows(connection, """
+            SELECT p.id, p.istat_code, p.dataset_id, p.period, p.title, p.published_on, u.url, d.name, d.format
+            FROM publication p LEFT JOIN document d ON d.publication_id = p.id LEFT JOIN url u ON u.id = d.url_id
+            ORDER BY p.id, d.position
+            """))
+        {
+            var (id, title) = (r.Long(0), r.Text(4));
+            if (r.TextOrNull(3) is not { } period)
+            {
+                findings[(r.Text(1), r.Text(2))].WithoutPeriod.Add(title);
+                continue;
+            }
+
+            if (item is null || id != last)
+            {
+                item = new DiscoveredItem { Title = title, PublishedOn = r.DateOrNull(5) };
+                last = id;
+                editions[(r.Text(1), r.Text(2), period)].Items.Add(item);
+            }
+
+            if (r.TextOrNull(6) is { } url)
+            {
+                item.Documents.Add(new DiscoveredDocument(url, r.TextOrNull(7) ?? title, r.TextOrNull(8)));
+            }
+        }
+
+        return file;
+    }
+
+    public static StateFile Links(SqliteConnection connection)
+    {
+        var state = new StateFile { UpdatedAt = Time(Meta(connection, "links_updated_at")) };
+        foreach (var r in Rows(connection, """
+            SELECT u.url, l.first_seen_at, l.last_checked_at, l.outcome, l.problem, l.http_status, l.final_url, l.content_type, l.detected_format,
+                   l.bytes, l.etag, l.last_modified, lower(hex(l.sha256)), l.last_changed_at, l.failing_since, l.reason, l.failures, l.detail
+            FROM link l JOIN url u ON u.id = l.url_id
+            """))
+        {
+            state.Urls[r.Text(0)] = new UrlState
+            {
+                Url = r.Text(0),
+                FirstSeenAt = r.TimeOrNull(1)!.Value,
+                LastCheckedAt = r.TimeOrNull(2)!.Value,
+                Outcome = r.Text(3),
+                Problem = r.TextOrNull(4),
+                HttpStatus = r.IntOrNull(5),
+                FinalUrl = r.TextOrNull(6),
+                ContentType = r.TextOrNull(7),
+                DetectedFormat = r.TextOrNull(8),
+                Bytes = r.LongOrNull(9),
+                ETag = r.TextOrNull(10),
+                LastModified = r.TimeOrNull(11),
+                Sha256 = r.TextOrNull(12) is { Length: > 0 } hash ? hash : null, // hex(NULL) is ''
+                LastChangedAt = r.TimeOrNull(13),
+                FailingSince = r.TimeOrNull(14),
+                Reason = r.TextOrNull(15),
+                Failures = r.Int(16),
+                Detail = r.TextOrNull(17),
+            };
+        }
+
+        return state;
+    }
+
+    /// <summary>The score of each dataset as it is written, without what comes from the catalog and from the links.</summary>
+    public static IEnumerable<(string IstatCode, DatasetScore Score)> Scores(SqliteConnection connection) =>
+        Rows(connection, """
+            SELECT s.istat_code, d.id, d.category, d.title, d.title_it, d.priority, d.frequency, d.holder, s.status, s.score, s.availability, s.format,
+                   s.timeliness, s.completeness, s.license, s.expected_latest_period, s.expected_latest_due_date, s.latest_listed_period,
+                   s.latest_available_period, s.best_format, s.format_class, s.links_total, s.links_working, s.available_anywhere, s.actions
+            FROM score s JOIN dataset d ON d.id = s.dataset_id ORDER BY s.istat_code, s.dataset_id
+            """)
+            .Select(r => (r.Text(0), new DatasetScore
+            {
+                Id = r.Text(1),
+                Category = r.Text(2),
+                Title = r.Text(3),
+                TitleIt = r.TextOrNull(4),
+                Priority = r.Text(5),
+                Frequency = r.Text(6),
+                Holder = r.Text(7),
+                Status = r.Text(8),
+                Score = r.NumberOrNull(9),
+                Availability = Points(r, 10),
+                Format = Points(r, 11),
+                Timeliness = Points(r, 12),
+                Completeness = Points(r, 13),
+                License = Points(r, 14),
+                ExpectedLatestPeriod = r.TextOrNull(15),
+                ExpectedLatestDueDate = r.DateOrNull(16),
+                LatestListedPeriod = r.TextOrNull(17),
+                LatestAvailablePeriod = r.TextOrNull(18),
+                BestFormat = r.TextOrNull(19),
+                FormatClass = r.TextOrNull(20),
+                LinksTotal = r.Int(21),
+                LinksWorking = r.Int(22),
+                AvailableAnywhere = r.Flag(23),
+                Actions = r.List(24) ?? [],
+            }));
+
+    /// <summary>The indexes of each municipality as they are written, without its details and its datasets.</summary>
+    public static IEnumerable<MunicipalityScore> Totals(SqliteConnection connection) =>
+        Rows(connection, """
+            SELECT istat_code, publication_index, coverage_index, census_progress, category_a, category_b, category_c, links_total, links_working
+            FROM municipality_score ORDER BY istat_code
+            """)
+            .Select(r => new MunicipalityScore
+            {
+                IstatCode = r.Text(0),
+                Name = string.Empty,
+                Province = string.Empty,
+                Region = string.Empty,
+                SizeClass = string.Empty,
+                Directory = string.Empty,
+                PublicationIndex = r.NumberOrNull(1),
+                CoverageIndex = r.NumberOrNull(2),
+                CensusProgress = r.NumberOrNull(3) ?? 0,
+                Categories = new(StringComparer.Ordinal) { ["A"] = r.NumberOrNull(4), ["B"] = r.NumberOrNull(5), ["C"] = r.NumberOrNull(6) },
+                LinksTotal = r.Int(7),
+                LinksWorking = r.Int(8),
+                Datasets = [],
+            });
+
+    /// <summary>The value of a metric at a date: the last row up to it.</summary>
+    public static Dictionary<(string IstatCode, string Method, string Metric), List<(string Date, double? Value)>> ScoreHistory(SqliteConnection connection)
+    {
+        var history = new Dictionary<(string, string, string), List<(string, double?)>>();
+        foreach (var r in Rows(connection, "SELECT istat_code, method_version, metric, date, value FROM score_history ORDER BY istat_code, method_version, metric, date"))
+        {
+            var key = (r.Text(0), r.Text(1), r.Text(2));
+            if (!history.TryGetValue(key, out var values))
+            {
+                history[key] = values = [];
+            }
+
+            values.Add((r.Text(3), r.NumberOrNull(4)));
+        }
+
+        return history;
+    }
+
+    private static List<Edition> Editions(IEnumerable<(string? Period, string Status, string? Url, string? Format, string? Publisher)> files)
+    {
+        // The files of an edition follow one another: a new period, or a new status, is a new edition.
+        var editions = new List<(string Period, string Status, List<Distribution> Files)>();
+        foreach (var f in files)
+        {
+            if (editions.Count == 0 || editions[^1].Period != f.Period || editions[^1].Status != f.Status)
+            {
+                editions.Add((f.Period!, f.Status, []));
+            }
+
+            if (f.Url is not null)
+            {
+                editions[^1].Files.Add(new Distribution(f.Url, f.Format));
+            }
+        }
+
+        return editions.Select(e => new Edition
+        {
+            Period = Period.TryParse(e.Period, out var period) ? period : throw new InvalidDataException($"'{e.Period}' is not a period"),
+            Status = Enum<DatasetStatus>(e.Status),
+            Distributions = e.Files,
+        }).ToList();
+    }
+
+    private static ScoreComponent? Points(Row r, int column) => r.NumberOrNull(column) is { } points ? new ScoreComponent(points, 0) : null;
+
+    private static T Enum<T>(string text)
+        where T : struct, Enum =>
+        EnumText.TryParse<T>(text, out var value) ? value : throw new InvalidDataException($"'{text}' is not a {typeof(T).Name}");
+
+    private static DateTimeOffset? Time(string? text) =>
+        text is null ? null : DateTimeOffset.Parse(text, CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal);
+
+    private static IEnumerable<Row> Rows(SqliteConnection connection, string sql)
+    {
+        using var command = new SqliteCommand(sql, connection);
+        using var reader = command.ExecuteReader();
+        var row = new Row(reader);
+        while (reader.Read())
+        {
+            yield return row;
+        }
+    }
+
+    /// <summary>The current row of a query, by column number.</summary>
+    private sealed class Row(SqliteDataReader reader)
+    {
+        public string Text(int i) => reader.GetString(i);
+
+        public string? TextOrNull(int i) => reader.IsDBNull(i) ? null : reader.GetString(i);
+
+        public int Int(int i) => reader.GetInt32(i);
+
+        public int? IntOrNull(int i) => reader.IsDBNull(i) ? null : reader.GetInt32(i);
+
+        public long Long(int i) => reader.GetInt64(i);
+
+        public long? LongOrNull(int i) => reader.IsDBNull(i) ? null : reader.GetInt64(i);
+
+        public double? NumberOrNull(int i) => reader.IsDBNull(i) ? null : reader.GetDouble(i);
+
+        public bool Flag(int i) => reader.GetInt64(i) != 0;
+
+        public DateTimeOffset? TimeOrNull(int i) => Time(TextOrNull(i));
+
+        public DateOnly? DateOrNull(int i) => TextOrNull(i) is { } text ? DateOnly.ParseExact(text, "yyyy-MM-dd", CultureInfo.InvariantCulture) : null;
+
+        public List<string>? List(int i)
+        {
+            if (TextOrNull(i) is not { } text)
+            {
+                return null;
+            }
+
+            using var json = JsonDocument.Parse(text);
+            return json.RootElement.EnumerateArray().Select(v => v.GetString()!).ToList();
+        }
+
+        public Dictionary<string, bool?> Flags(int i)
+        {
+            if (TextOrNull(i) is not { } text)
+            {
+                return [];
+            }
+
+            using var json = JsonDocument.Parse(text);
+            return json.RootElement.EnumerateObject().ToDictionary(
+                p => p.Name, p => p.Value.ValueKind == JsonValueKind.Null ? (bool?)null : p.Value.GetBoolean(), StringComparer.Ordinal);
+        }
+    }
+}
