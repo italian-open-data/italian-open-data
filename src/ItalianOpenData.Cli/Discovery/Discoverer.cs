@@ -1,4 +1,5 @@
 using System.Text.RegularExpressions;
+using ItalianOpenData.Discovery.Adapters;
 using ItalianOpenData.Model;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Web;
@@ -212,6 +213,20 @@ public sealed partial class Discoverer
             }
         }
 
+        // The budget portal Siscom hosts is linked from the sites of several vendors: read here unless the adapter did.
+        if (target.Dataset is "A01" or "A02" && !listings.Any(l => l.Items.Any(i => i.Documents.Any(d => SiscomBilanci.IsFile(d.Url)))))
+        {
+            foreach (var url in urls)
+            {
+                var page = await run.PageAsync(url, cancellationToken);
+                if (page.Ok && SiscomBilanci.Link(page.Html!, page.FinalUrl!) is { } budget && await run.ListingAsync(budget, cancellationToken) is { } listing)
+                {
+                    listings.Add(listing);
+                    break;
+                }
+            }
+        }
+
         // Two addresses of the same section lead to the same listing: read its publications once.
         listings = listings.DistinctBy(l => l.Url.AbsoluteUri).ToList();
         if (listings.Count == 0 || listings.All(l => !l.Recognised))
@@ -414,7 +429,9 @@ public sealed partial class Discoverer
             }
 
             var page = await PageAsync(url, cancellationToken);
-            var listing = page.Ok
+            var listing = page.Ok && SiscomBilanci.IsPortal(page.Html!)
+                ? await SiscomBilanci.ReadAsync(owner._web, page.FinalUrl!, page.Html!, cancellationToken)
+                : page.Ok
                 ? await adapter.ReadSectionAsync(owner._web, Index!, page.FinalUrl!, page.Html!, cancellationToken)
                 : new SectionListing { Url = url, Recognised = false, Note = $"the section page could not be downloaded: {page.Problem}{(AsksForLogin(page.FinalUrl) ? " (it asks for a login)" : string.Empty)}" };
             _listings[url.AbsoluteUri] = listing;
@@ -456,7 +473,7 @@ public sealed partial class Discoverer
 
         private List<(string Text, Uri Url)> Links(WebPage page) =>
             (adapter.SectionLinks(page.Html!, page.FinalUrl!) ?? HtmlLinks.Anchors(page.Html!, page.FinalUrl!).Select(l => (l.Text, l.Url)))
-                .Where(l => HtmlLinks.SameSite(l.Url.Host, page.FinalUrl!.Host) || adapter.ReadsOffSite(l.Url))
+                .Where(l => HtmlLinks.SameSite(l.Url.Host, page.FinalUrl!.Host) || adapter.ReadsOffSite(l.Url) || SiscomBilanci.Is(l.Url))
                 .Select(l => (SectionNames.Normalize(l.Text), Clean(l.Url)))
                 .ToList();
 

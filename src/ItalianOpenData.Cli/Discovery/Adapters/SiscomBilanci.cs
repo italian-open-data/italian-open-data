@@ -9,7 +9,8 @@ namespace ItalianOpenData.Discovery.Adapters;
 /// "Bilancio on line", the budget portal Siscom hosts for its municipalities (A01, A02):
 /// <c>www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune di &lt;nome&gt;</c>.
 /// <list type="bullet">
-/// <item>A municipality's "Bilancio preventivo e consuntivo" section links it, or leads to it directly.</item>
+/// <item>A municipality's "Bilancio preventivo e consuntivo" section links it, or leads to it directly, on the sites of
+/// several vendors (Siscom, ComWeb, CIC, MyCity): the discoverer reads it for every platform.</item>
 /// <item>Three levels: the years ("Bilancio 2025", <c>&amp;Anno=2025</c>), the kinds of budget of a year
 /// (<c>&amp;Tipo=BILANCIO PREVENTIVO</c>, <c>BILANCIO CONSUNTIVO</c>, <c>BILANCIO CONSOLIDATO</c>), the files of a kind
 /// (<c>/bilanci/&lt;ente&gt;/&lt;anno&gt;/&lt;tipo&gt;/…</c>, names and extensions only: files are never opened).</item>
@@ -24,6 +25,12 @@ public static partial class SiscomBilanci
 
     /// <summary>Whether a page is the portal itself (a section can redirect to it).</summary>
     public static bool IsPortal(string html) => html.Contains("SiscomBilanciTrasparenza", StringComparison.Ordinal);
+
+    /// <summary>Whether an address is a municipality's page on the portal.</summary>
+    public static bool Is(Uri url) => url.AbsolutePath.Contains("/cms/pubblicazioni/", StringComparison.OrdinalIgnoreCase) && EnteRegex().IsMatch(url.Query);
+
+    /// <summary>Whether an address is a file of the portal.</summary>
+    public static bool IsFile(string url) => url.StartsWith("https://www.servizipubblicaamministrazione.it/", StringComparison.OrdinalIgnoreCase) && url.Contains("/bilanci/", StringComparison.OrdinalIgnoreCase);
 
     /// <summary>The portal's index for the municipality a section links, without year or kind; null if none is linked.</summary>
     public static Uri? Link(string html, Uri sectionUrl)
@@ -161,7 +168,7 @@ public static partial class SiscomBilanci
         }
     }
 
-    [GeneratedRegex(@"href=""([^""]*/cms/pubblicazioni/[^""]*\bEnte=[^""]*)""", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"href=(?:""|')([^""']*/cms/pubblicazioni/[^""]*?\bEnte=[^""]*?)(?:""|'(?=[\s>]))", RegexOptions.IgnoreCase)]
     private static partial Regex LinkRegex();
 
     [GeneratedRegex(@"\bEnte=([^&]*)", RegexOptions.IgnoreCase)]

@@ -99,6 +99,12 @@ public sealed class SectionPagesAdapter(SectionPages vendor) : ITransparencyAdap
 
     public string PlatformId => vendor.Platform;
 
+    /// <summary>2: the budgets in the portal Siscom hosts.</summary>
+    public int ReaderVersion => 2;
+
+    public bool ReadsMoreOf(DatasetDiscovery previous) =>
+        previous.Dataset is "A01" or "A02" && (previous.Outcome is "section_not_found" or "section_empty" or "no_matching_items");
+
     public Uri Root(Uri transparencyUrl) => transparencyUrl;
 
     public async Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)

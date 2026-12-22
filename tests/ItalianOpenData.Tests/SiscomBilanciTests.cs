@@ -1,7 +1,10 @@
 using System.Net;
 using System.Text;
 using ItalianOpenData.Discovery.Adapters;
+using ItalianOpenData.Discovery;
+using ItalianOpenData.Survey;
 using ItalianOpenData.Web;
+using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Tests;
 
@@ -38,6 +41,9 @@ public class SiscomBilanciTests
 
         Assert.Equal("https://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20di%20Esempio", plain!.AbsoluteUri);
         Assert.Equal("https://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20d%27Esempio", mirror!.AbsoluteUri);
+        // CIC: single quotes around the address, which may hold an apostrophe.
+        Assert.EndsWith("?Ente=Comune%20di%20Esempio", SiscomBilanci.Link($"<a href='{Base}?Ente=Comune%20di%20Esempio' title='Bilanci'>Bilanci</a>", section)!.OriginalString, StringComparison.Ordinal);
+        Assert.EndsWith("?Ente=Comune%20d%27Esempio", SiscomBilanci.Link($"<a href=\"{Base}?Ente=Comune d'Esempio\" title=\"Bilanci\">Bilanci</a>", section)!.OriginalString, StringComparison.Ordinal);
         Assert.Null(SiscomBilanci.Link("""<a href="https://www.comune.esempio.to.it/Menu?IDDettaglio=2">Bilancio</a>""", section));
     }
 
@@ -114,17 +120,73 @@ public class SiscomBilanciTests
         Assert.Contains(listing.Items, i => i.Title == "Rendiconto 2025");
     }
 
+    [Theory]
+    [InlineData(true)] // the index of the sections links the portal itself (ComWeb)
+    [InlineData(false)] // the section's page links it (CIC, MyCity)
+    public async Task The_portal_is_read_whatever_platform_links_it(bool direct)
+    {
+        const string link = $"<a href=\"{Base}?Ente=Comune di Esempio\">Bilancio preventivo e consuntivo</a>";
+        var portal = new Portal
+        {
+            Site =
+            {
+                ["https://www.comune.esempio.no.it/at"] = $"<main>{(direct ? link : "<a href=\"/at/bilanci\">Bilancio preventivo e consuntivo</a>")}</main>",
+                ["https://www.comune.esempio.no.it/at/bilanci"] = $"<main>{link}</main>",
+            },
+        };
+        using var client = new HttpClient(portal);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var map = YamlMap.Parse(new StringReader("""
+            version: "1"
+            datasets:
+              - dataset: A01
+                sections: ["Bilanci > Bilancio preventivo e consuntivo"]
+                include: 'previsio'
+              - dataset: A02
+                sections: ["Bilanci > Bilancio preventivo e consuntivo"]
+                include: 'rendicont'
+            """), TransparencySections.FileName, new Diagnostics());
+        var discoverer = new Discoverer(web, [new EmptyAdapter()], TransparencySections.Parse(map!, Fixtures.Catalog())!, Fixtures.Catalog(), new DiscoveryOptions(),
+            () => new DateTimeOffset(2026, 12, 22, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
+
+        var result = await discoverer.DiscoverAsync(new SurveyEntry
+        {
+            IstatCode = "003999", Name = "Esempio", Result = "known_platform", TransparencyPlatform = "empty", TransparencyUrl = "https://www.comune.esempio.no.it/at",
+        }, CancellationToken.None);
+
+        Assert.Equal(["found", "found"], result.Datasets.Select(d => d.Outcome));
+        Assert.Equal("Bilancio di previsione 2027", result.Datasets[0].Editions[0].Items[0].Title);
+        Assert.Equal(portal.Asked.Count, portal.Asked.Distinct().Count());
+    }
+
+    /// <summary>A platform whose section pages hold no document of their own.</summary>
+    private sealed class EmptyAdapter : ITransparencyAdapter
+    {
+        public string PlatformId => "empty";
+
+        public Uri Root(Uri transparencyUrl) => transparencyUrl;
+
+        public Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken) =>
+            Task.FromResult(new SectionListing { Url = sectionUrl, Recognised = true });
+
+        public Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken) => Task.CompletedTask;
+    }
+
     /// <summary>The portal's pages by year and kind; robots.txt is not there (everything allowed).</summary>
     private sealed class Portal : HttpMessageHandler
     {
         public List<string> Asked { get; } = [];
+
+        /// <summary>Pages of the municipality's own site.</summary>
+        public Dictionary<string, string> Site { get; } = [];
 
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
         {
             var url = Uri.UnescapeDataString(request.RequestUri!.AbsoluteUri);
             Asked.Add(url);
             var anno = url.Split("Anno=") is [_, var a, ..] ? int.Parse(a[..4]) : 0;
-            var html = !url.Contains("/cms/pubblicazioni/", StringComparison.Ordinal) ? null
+            var html = Site.TryGetValue(url, out var own) ? own
+                : !url.Contains("/cms/pubblicazioni/", StringComparison.Ordinal) ? null
                 : url.Contains("Tipo=BILANCIO PREVENTIVO", StringComparison.Ordinal) ? Kind(anno, "BILANCIO PREVENTIVO", "BilancioPreventivo")
                 : url.Contains("Tipo=BILANCIO CONSUNTIVO", StringComparison.Ordinal) ? Kind(anno, "BILANCIO CONSUNTIVO", "BilancioConsuntivo")
                 : url.Contains("Tipo=", StringComparison.Ordinal) ? Kind(anno, "BILANCIO CONSOLIDATO", "BilancioConsolidato")

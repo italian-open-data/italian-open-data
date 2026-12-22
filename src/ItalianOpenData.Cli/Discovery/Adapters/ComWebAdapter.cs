@@ -35,6 +35,12 @@ public sealed partial class ComWebAdapter : ITransparencyAdapter
 
     public string PlatformId => "comweb";
 
+    /// <summary>2: the budgets in the portal Siscom hosts.</summary>
+    public int ReaderVersion => 2;
+
+    public bool ReadsMoreOf(DatasetDiscovery previous) =>
+        previous.Dataset is "A01" or "A02" && (previous.Outcome is "section_not_found" or "section_empty" or "no_matching_items");
+
     public Uri Root(Uri transparencyUrl) => transparencyUrl;
 
     /// <summary>"Atti di concessione" in the index often is a link to SaturnWeb.</summary>
@@ -45,11 +51,6 @@ public sealed partial class ComWebAdapter : ITransparencyAdapter
         if (SaturnWeb.Is(sectionUrl))
         {
             return await SaturnWeb.ReadAsync(web, sectionUrl, html, cancellationToken);
-        }
-
-        if (SiscomBilanci.IsPortal(html))
-        {
-            return await SiscomBilanci.ReadAsync(web, sectionUrl, html, cancellationToken);
         }
 
         if (Read(sectionUrl, html) is not { } page)
