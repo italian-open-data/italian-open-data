@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -23672,7 +23672,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 89,
+              "item_count": 87,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -23946,17 +23946,6 @@
                     {
                       "url": "https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/tav8vincoliscala1-5000.pdf",
                       "name": "TAV 8 vincoli Scala 1-5000",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Nomina Commissione Edilizia Comunale \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
-                  "published_on": "2018-03-27",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DeliberaGCn48_001.pdf",
-                      "name": "Nomina Commissione Edilizia Comunale",
                       "format": "PDF"
                     }
                   ]
@@ -24628,17 +24617,6 @@
                     {
                       "url": "https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/tav8vincoliscala1-5000.pdf",
                       "name": "TAV 8 vincoli Scala 1-5000",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Nomina Commissione Edilizia Comunale",
-                  "published_on": "2018-03-27",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DeliberaGCn48_001.pdf",
-                      "name": "Nomina Commissione Edilizia Comunale",
                       "format": "PDF"
                     }
                   ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1868,7 +1868,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -2056,37 +2056,6 @@
                     {
                       "url": "https://altopascio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7297921\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Delibera di Consiglio n. 00003/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE DELL\u0027AVVISO PUBBLICO FINALIZZATO ALLA NOMINA DEI COMPONENTI DELLA COMMISSIONE PER IL PAESAGGIO TRIENNIO 2025-2028",
-                  "published_on": "2025-03-11",
-                  "documents": [
-                    {
-                      "url": "https://altopascio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7108447\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00153 11 03 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://altopascio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7108448\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Visto Contabile DGS firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://altopascio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7108449\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "all 1 avviso",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://altopascio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7108450\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "all 2 schema domanda",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://altopascio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7108451\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00153/2025",
                       "format": "P7M"
                     }
                   ]

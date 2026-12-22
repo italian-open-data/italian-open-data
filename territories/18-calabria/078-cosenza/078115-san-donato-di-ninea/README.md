@@ -6,9 +6,9 @@ ISTAT 078115 · Province of Cosenza · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 33.3 % | 0 / 36 |
+| 0 | 0 % | 33.3 % | 0 / 33 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -79,11 +79,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A11 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/INFORMAZIONI_RELATIVE_AI_COSTI_UNITARI_DI_REALIZZAZIONE_OOPP2022_002.pdf> | blocked_by_robots | 2026-12-17 |
 | A11 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/INFORMAZIONI_RELATIVE_AI_COSTI_UNITARI_DI_REALIZZAZIONE_OOPP2023_001.pdf> | blocked_by_robots | 2026-12-17 |
 | A11 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/INFORMAZIONI_RELATIVE_AI_COSTI_UNITARI_DI_REALIZZAZIONE_OOPP2024_001.pdf> | blocked_by_robots | 2026-12-17 |
-| A12 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Prot_Par0005414del10-10-2023-DocumentoNominareferentiPIAO.pdf> | blocked_by_robots | 2026-12-17 |
 | A12 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/P.I.A.O.%202023-2025_001.PDF> | blocked_by_robots | 2026-12-17 |
-| A12 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Prot_Par0005414del10-10-2023-DocumentoNominareferentiPIAO_001.pdf> | blocked_by_robots | 2026-12-17 |
 | A12 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/PRGC-2024-00045-A1_001.pdf> | blocked_by_robots | 2026-12-17 |
-| A12 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Prot_Arr%200004352%20del%2011-07-2024%20-%20Nomina%20referenti%20PIAO.pdf> | blocked_by_robots | 2026-12-17 |
 | A12 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/1%20Deliberazione%20di%20Giunta%20Comunale%20n%2060-2025%20-%20Approvazione%20PIAO%202025-2027_001.PDF> | blocked_by_robots | 2026-12-17 |
 | A12 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/ALL_%201-%20Piao_2025-2027_SANDONATO%20DI%20NINEA_001.pdf> | blocked_by_robots | 2026-12-17 |
 | A12 | <https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/All_%20A%20-%20Performance%20-%20obiettivi_001.pdf> | blocked_by_robots | 2026-12-17 |
@@ -104,7 +101,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

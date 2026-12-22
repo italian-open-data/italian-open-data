@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1820,9 +1820,7 @@
               ]
             }
           ],
-          "without_period": [
-            "Indicatore dei tempi di pagamento del Comune di Castelsilano (KR). Il Responsabile Finanziario Rag. Giovanni Lamanna \u00B7 Indicatore annuale di tempestivit\u00E0 dei pagamenti"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -3714,7 +3712,7 @@
               "period": "2025",
               "whole_year": true,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -3730,17 +3728,6 @@
                       "url": "https://isoladicaporizzuto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10948733\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "ATTESTAZIONE INDICATORE TEMPESTIVITA DEI PAGAMENTI ANNO 2025 signed",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "LIQUIDAZIONE DEL SERVIZIO PROFESSIONALE DI VERIFICA DEL PROGETTO ESECUTIVO - APPALTO INTEGRATO PER LA REALIZZAZIONE DI UN POLO PER L\u2019INFANZIA IN LOCALIT\u00C0 CENTRO NEL COMUNE DI ISOLA DI CAPO RIZZUTO (PNRR/MISSIONE 4/COMPONENTE 1/INVESTIMENTO 1.1 \u201CPIANO PER ASILO NIDO E SCUOLE DELL\u2019INFANZIA E SERVIZI DI EDUCAZIONE E CURA PER LA PRIMA INFANZIA\u201D) \u2013 FINANZIAMENTO DALL\u2019UNIONE EUROPEA NEXT GENERATION \u2013 STUDIO TECNICO SIT PROGETTI ING. CARLO CONSOLI P.IVA 02654010780 CUP J41B21004270001 - CIG A01B2FB5DF",
-                  "published_on": "2026-02-26",
-                  "documents": [
-                    {
-                      "url": "https://isoladicaporizzuto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10490845\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00056/2025",
-                      "format": "P7M"
                     }
                   ]
                 },
@@ -3857,7 +3844,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 6,
+              "item_count": 4,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -3983,28 +3970,6 @@
                       "format": "P7M"
                     }
                   ]
-                },
-                {
-                  "title": "BANDO R.G. N. 759 DEL 23/08/2021 AVENTE AD OGGETTO N. 5 VERTICALIZZAZIONI DA \u201CB\u201D A \u201CC1\u201D \u2013 PROFILO PROFESSIONALE \u201CISTRUTTORE AMMINISTRATIVO\u201D. APPROVAZIONE GRADUATORIA FINALE E NOMINA DEI VINCITORI.",
-                  "published_on": "2026-08-12",
-                  "documents": [
-                    {
-                      "url": "https://isoladicaporizzuto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11212764\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00921/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA RESPONSABILE SETTORE N. 4 \u2013 GESTIONE DEL TERRITORIO/DATORE DI LAVORO.",
-                  "published_on": "2026-07-16",
-                  "documents": [
-                    {
-                      "url": "https://isoladicaporizzuto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11101827\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Decreto n. 00010/2026",
-                      "format": "P7M"
-                    }
-                  ]
                 }
               ]
             },
@@ -4073,8 +4038,7 @@
             "PRESA D\u0027ATTO RIENTRO IN SERVIZIO DEL DIPENDENTE MATRICOLA N. 75 A SEGUITO DI RECESSO DAL PERIODO DI PROVA PRESSO ALTRA AMMINISTRAZIONE AI SENSI DELL\u2019ART. 20 C.C.N.L. DEL 21/05/2018.",
             "COLLOCAMENTO A RIPOSO PER PENSIONAMENTO DI ANZIANITA\u0027 DELLA DIPENDENTE MATRICOLA N. 33, CON DECORRENZA DAL 01/05/2026.",
             "RIORGANIZZAZIONE SETTORE N.3 SETTORE LL.PP. - MANUTENTIVO - AMBIENTE - RIFIUTI - S.I.I. - BENI CONFISCATI - EUROPROGETTAZIONE - PNRR - PROTEZIONE CIVILE - INFORMATICO",
-            "PROCEDURA DI MOBILITA\u2019 ESTERNA VOLONTARIA, AI SENSI ART. 30, D.LGS. N. 165/2001 E S.M.I., PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE (50%) E INDETERMINATO NEL PROFILO PROFESSIONALE DI FUNZIONARIO TECNICO (POS. EC. D1) \u2013 AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE. APPROVAZIONE AVVISO DI SELEZIONE.",
-            "NOMINA RESPONSABILE SETTORE N. 3 \u2013 TECNICO LL.PP. \u2013 MANUTENTIVO \u2013 AMBIENTE \u2013 RIFIUTI \u2013 S.I.I. \u2013 BENI CONFISCATI \u2013 EUROPROGETTAZIONE \u2013 PNRR \u2013 PROTEZIONE CIVILE \u2013 INFORMATICO."
+            "PROCEDURA DI MOBILITA\u2019 ESTERNA VOLONTARIA, AI SENSI ART. 30, D.LGS. N. 165/2001 E S.M.I., PER LA COPERTURA DI N. 1 POSTO A TEMPO PARZIALE (50%) E INDETERMINATO NEL PROFILO PROFESSIONALE DI FUNZIONARIO TECNICO (POS. EC. D1) \u2013 AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE. APPROVAZIONE AVVISO DI SELEZIONE."
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -4348,7 +4312,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -4419,17 +4383,6 @@
                     {
                       "url": "https://isoladicaporizzuto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10698777\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00313/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA RESPONSABILE UNICO DEL PROGETTO REALIZZAZIONE DELLA PAVIMENTAZIONE ED ILLUMINAZIONE VIA BAGAROTTI-- CAPO RIZZUTO CUP: J42F26000030004",
-                  "published_on": "2026-04-16",
-                  "documents": [
-                    {
-                      "url": "https://isoladicaporizzuto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10698566\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00323/2026",
                       "format": "P7M"
                     }
                   ]
@@ -4573,7 +4526,6 @@
             }
           ],
           "without_period": [
-            "APPROVAZIONE DEL CERTIFICATO DI COLLAUDO STATICO E LIQUIDAZIONE DELLE RELATIVE COMPETENZE TECNICHE - PROGETTO PER LA REALIZZAZIONE MENSA A SERVIZIO DEI PLESSI SCOLASTICI IN LOCALIT\u00C0 LE CASTELLA \u2013 ING. TOMMASO CORDA CODICE FISCALE CRDTMS51P05E339T CUP J45E22000410006 \u2013 CIG B74FADAE1A",
             "ANNULLAMENTO IN AUTOTUTELA DET. R.G. N. 23 DEL 13/01/2026 LIQUIDAZIONE DELLE RELATIVE COMPETENZE TECNICHE PER IL COLLAUDO STATICO - PROGETTO PER LA REALIZZAZIONE MENSA A SERVIZIO DEI PLESSI SCOLASTICI IN LOCALIT\u00C0 LE CASTELLA CUP J45E22000410006 \u2013 CIG B74FADAE1A",
             "ANNULLAMENTO IN AUTOTUTELA DET. R.G. N. 23 DEL 13/01/2026 LIQUIDAZIONE DELLE RELATIVE COMPETENZE TECNICHE PER IL COLLAUDO STATICO - PROGETTO PER LA REALIZZAZIONE MENSA A SERVIZIO DEI PLESSI SCOLASTICI IN LOCALIT\u00C0 LE CASTELLA CUP J45E22000410006 \u2013 CIG B74FADAE1A",
             "REALIZZAZIONE DI OPERE DI COMPLETAMENTO ED EFFICIENTAMENTO DEL SISTEMA FOGNARIO COMUNALE. IMPEGNO DI SPESA PER LIQUIDAZIONE CERTIFICATI DI PAGAMENTO STRAORDINARI, AI SENSI DECRETO LEGGE 17 MAGGIO 2022, N. 50 ART. 26 COMMA 1 CONVERTITO, CON MODIFICAZIONI, DALLA LEGGE 15 LUGLIO 2022, N. 91",

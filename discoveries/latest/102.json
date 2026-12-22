@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -3070,26 +3070,6 @@
           ],
           "editions": [
             {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "INCARICO DI ELEVATA QUALIFICAZIONE AI SENSI DEL CONTRATTO COLLETTIVO NAZIONALE DI LAVORO DEL COMPARTO FUNZIONI LOCALI-SETTORE TRIBUTI,PERSONALE E AFFARI ISTITUZIONALI AD INTERIM AL SEGRETARIO DOTT.DOMENICO LIBERO SCUGLIA",
-                  "published_on": "2026-01-22",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzapizzo.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=645\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
-                      "name": "DECRETO_N.2_DEL_12.01.2026.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "period": "2025",
               "whole_year": false,
               "withheld": false,
@@ -3212,7 +3192,6 @@
             "TRASFORMAZIONE DEL RAPPORTO DI LAVORO DA PART TIME A FULL TIME PER LO SCHIAVO MARCELLA",
             "TRASFORMAZIONE RAPPORTO DI LAVORO PER N.3 DIPENDENTI AREA PROFESSIONALE DEGLI ISTRUTTORI DA PART TIME( 30 ORE SETTIMANALI) A FULL TIME (36 ORE SETTIMANALI)-APPROVAZIONE SCHEMA CONTRATTO INDIVIDUALE DI LAVORO.",
             "TRASFORMAZIONE RAPPORTO DI LAVORO N.5 DIPENDENTI AREA OPERATORI DA PART TOME A FULL TIMRE (36 ORE SETTIMANALI) APPROVAZIONE SCHEMA DI CONTATTO INDIVIDUALE DI LAVORO.",
-            "PRESA ATTO ASSUNZIONE A TEMPO PIENO INDETERMINATO DEL DIPENDENTE DOTT.AMOROSO DOMENICO-FUNZIONARIO AD E.Q.-A FAR DATA DEL 16.09.2025",
             "LIQUIDAZIONE ORE RECUPERATE SULL\u0027ESTENSIONE DELL\u0027ORARIO CONTESTUALE EFFETTUATE AL PERSONALE DIPENDENTE PART.TIME DA LUGLIO A DICEMBRE",
             "IMPEGNO E LIQUIDAZIONE ANF AL PRSONALE DIPENDENTE",
             "INCREMENTO ORARIO DI LAVORO DA 23 ORE SETTIMANALI A 35 AL DIPENDENTE MINICO PASQUALE AUTISTA DELLO SCUOLABUS ASSUNTO A TEMPO DETERMINATO PART.TIME",

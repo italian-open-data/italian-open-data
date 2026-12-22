@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pavarolo"
+landing_page: https://www.comune.pavarolo.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pavarolo.to.it/it-it/download/scheda-a-463013-31-1075-0cffd40630d2e07a1ff0708447532586
+        declared_format: PDF
+      - url: https://www.comune.pavarolo.to.it/it-it/download/scheda-b-463014-31-1075-00e5907595647cf101eca682c5e0db3a
+        declared_format: PDF
+      - url: https://www.comune.pavarolo.to.it/it-it/download/scheda-c-463015-31-1075-8823f691ebf2bca40f1932ed4c00a56c
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pavarolo.to.it/it-it/download/gg-9-23-328226-31-1075-093920c046817312ec5fbce06ba403b6
+        declared_format: PDF
+      - url: https://www.comune.pavarolo.to.it/it-it/download/scheda-a-328227-31-1075-2e923ad5b0991925ab3916df439a939c
+        declared_format: PDF
+      - url: https://www.comune.pavarolo.to.it/it-it/download/scheda-b-328228-31-1075-7b8d8bef0294e49b43d08dab45b99eee
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

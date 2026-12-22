@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pertusio"
+landing_page: https://www.comune.pertusio.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pertusio.to.it/it-it/download/mese-di-agosto-517920-31-1082-354eb42cb9f7907172c496f8f8403fd7
+        declared_format: PDF
+      - url: https://www.comune.pertusio.to.it/it-it/download/mese-di-aprile-517916-31-1082-33c767dd12d402906b9e401a460de264
+        declared_format: PDF
+      - url: https://www.comune.pertusio.to.it/it-it/download/mese-di-febbraio-517914-31-1082-7549cd06ca7803d72bbc8335afad1635
+        declared_format: PDF
+  - period: "2013-Q4"
+    distributions:
+      - url: https://www.comune.pertusio.to.it/it-it/download/assenze2013-pdf-31098-31-1082-25bfbec3ecf0a99ea70dd550d7ab4d40
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

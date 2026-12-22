@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pinasca"
+landing_page: https://comune.pinasca.to.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.pinasca.to.it/wp-content/uploads/sites/91/2026/03/GC-2026-00038_PIAO-2026_2028.pdf
+        declared_format: PDF
+      - url: https://comune.pinasca.to.it/wp-content/uploads/sites/91/2026/03/PIAO-2026_2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.pinasca.to.it/wp-content/uploads/sites/91/2025/03/Deliberazione-GC-27_2025-di-approvazione-del-PIAO-2025_2027.pdf
+        declared_format: PDF
+      - url: https://comune.pinasca.to.it/wp-content/uploads/sites/91/2025/03/PIAO-2025_2027.pdf
+        declared_format: PDF
+      - url: https://comune.pinasca.to.it/wp-content/uploads/sites/91/2025/03/Allegato-A-al-PIAO-2025_2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.pinasca.to.it/wp-content/uploads/sites/91/2024/05/PIAO-2024_2026.pdf
+        declared_format: PDF
+      - url: https://comune.pinasca.to.it/wp-content/uploads/sites/91/2024/05/GC-28_2024_PIAO-2024_2026.pdf
+        declared_format: PDF
+      - url: https://comune.pinasca.to.it/wp-content/uploads/sites/91/2024/04/PIAO-2023_2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

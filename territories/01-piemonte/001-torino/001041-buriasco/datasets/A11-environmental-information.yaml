@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Buriasco"
+landing_page: https://comune.buriasco.to.it/servizi/amministrazione-trasparente-dett/97/Informazioni-ambientali/interni_20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.buriasco.to.it/cgi-bin/trasparenza/20170327500724871211341743159148962247478060345170315361.pdf
+        declared_format: PDF
+      - url: https://comune.buriasco.to.it/cgi-bin/trasparenza/2017032749889825554774417649258229568081149467854648695.pdf
+        declared_format: PDF
+      - url: https://comune.buriasco.to.it/cgi-bin/trasparenza/2019053041059792524472387446227927537878119165831628492.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

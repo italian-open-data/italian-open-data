@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garzigliana"
+landing_page: https://www.comune.garzigliana.to.it/servizi/amministrazione-trasparente-dett/89/Indicatore-di-tempestivit-c3-a0-dei-pagamenti/interni_17
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.garzigliana.to.it/cgi-bin/trasparenza/0430202682733_COMUNE_DI_GARZIGLIANA.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.garzigliana.to.it/cgi-bin/trasparenza/02092026105120_COMUNE_DI_GARZIGLIANA.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.garzigliana.to.it/cgi-bin/trasparenza/1014202591356_COMUNE_DI_GARZIGLIANA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

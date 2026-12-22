@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barone Canavese"
+landing_page: https://www.comune.barone.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.barone.to.it/it-it/download/carta-dei-servizi-pdf-46711-122-918-28440f3cc701a7deb35476a3be9e4031
+        declared_format: PDF
+      - url: https://www.comune.barone.to.it/it-it/download/relazione-120913-9-918-7037912ef9cc5d8dd7837481746f9b41
+        declared_format: PDF
+      - url: https://www.comune.barone.to.it/it-it/download/tavolozza-colori-120914-9-918-7b4011bdf2fc0699818a1785a1793978
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Treiso"
+landing_page: https://comune.treiso.cn.it/amministrazione-trasparente/sezioni/2508853-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5216848/DGC-38-2026---Programma-triennale-acquisti-beni-e-servizi-e-opere-pubbliche-2027-2029---Comunicazione-negativa.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4407538/DGC-41_2024---Programma-triennale-opere-pubbliche-2025_2027.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4210766/Programma-triennale-opere-pubbliche-2023_2025---aggiornamento.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4210767/DGC-45_2023---Programma-triennale-opere-pubbliche-2024_2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4407541/Programma-triennale-opere-pubbliche-2023-2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

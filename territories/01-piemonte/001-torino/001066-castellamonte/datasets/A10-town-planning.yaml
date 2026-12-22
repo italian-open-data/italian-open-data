@@ -11,11 +11,11 @@ documented: false
 editions:
   - period: "current"
     distributions:
-      - url: https://www.comune.castellamonte.to.it/it-it/download/1-musso-relazione-pdr-06-2017-137053-31-961-ce656c7c7a135cc3f1ac51a989ec8d77
+      - url: https://www.comune.castellamonte.to.it/it-it/download/doc-pdf-24127-122-961-f003d1dac985d4dbfaecdc8077387a19
         declared_format: PDF
-      - url: https://www.comune.castellamonte.to.it/it-it/download/10-musso-pdr-tav-3-137063-31-961-f61c891ffa1224a22180bb62203c33f7
+      - url: https://www.comune.castellamonte.to.it/it-it/download/a-relazione-illustrativa-def-rev-dicembre-2016-pdf-57189-9-961-c85e34b5019058b0eb7eea2ac1b68d95
         declared_format: PDF
-      - url: https://www.comune.castellamonte.to.it/it-it/download/11-musso-pdr-tav-4-137064-31-961-755fbe2e2101c017dba8020a5b00dc17
+      - url: https://www.comune.castellamonte.to.it/it-it/download/a-1-dossier-fotografico-pdf-57188-9-961-1c7b240fd9249d42477c8363035ff042
         declared_format: PDF
 other_sources: []
 curation:

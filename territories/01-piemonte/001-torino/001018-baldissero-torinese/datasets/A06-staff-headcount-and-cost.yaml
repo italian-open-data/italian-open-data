@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Baldissero Torinese"
+landing_page: https://comune.baldisserotorinese.to.it/trasparenza/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://comune.baldisserotorinese.to.it/wp-content/uploads/sites/59/2024/02/conto-annuale-2022_20230920104635.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://comune.baldisserotorinese.to.it/wp-content/uploads/sites/59/2024/02/conto-annuale-2021_20220816173002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 2 periods are listed. 2 more publications whose title gives no period, e.g. 'Costo personale tempo indeterminato'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ghemme"
+landing_page: https://comune.ghemme.novara.it/amministrazione-trasparente/sezioni/2804493-dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4621662/modello_2023_C_3360_1_RALN.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4621664/Costo-personale-a-tempo-indeterminato---dati-aggiornati-al-10.09.2024.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3975162/modello_2022_C_3360_1_RALN.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4102175/2022.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4098959/2021.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4102180/2021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

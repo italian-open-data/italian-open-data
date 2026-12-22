@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ingria"
+landing_page: https://www.comune.ingria.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ingria.to.it/it-it/download/conto-annuale-437335-31-1016-04a82e7ac9bbb3776cf57a7330fe9b64
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.ingria.to.it/it-it/download/delibera-di-approvazione-piano-integrato-di-attivita-ed-organizzazione-2022-2024-276433-31-1016-e2d6b89cdbce50fcf911bd8e67d8a2bd
+        declared_format: PDF
+      - url: https://www.comune.ingria.to.it/it-it/download/piano-integrato-di-attivita-ed-organizzazione-2022-2024-276434-31-1016-49682ade4e3bb9629b5a37e2c72bc931
+        declared_format: PDF
+      - url: https://www.comune.ingria.to.it/it-it/download/conto-annuale-437337-31-1016-023b7684545ab707cc39a1c4d887b4ec
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.ingria.to.it/it-it/download/conto-annuale-437338-31-1016-06360e8e92cbb901d951b3159c2e2a7c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

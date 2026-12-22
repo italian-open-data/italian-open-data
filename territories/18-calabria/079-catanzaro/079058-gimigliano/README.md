@@ -6,9 +6,9 @@ ISTAT 079058 · Province of Catanzaro · Calabria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 41.2 | 88.9 % | 30 % | 44 / 44 |
+| 41.2 | 88.9 % | 30 % | 43 / 43 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -81,7 +81,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2024 | 2026 | PDF-TEXT | 6 / 6 | 43.3 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2024 | 2026 | PDF-TEXT | 5 / 5 | 43.3 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torino"
+landing_page: https://trasparenza.comune.torino.it/pianificazione-governo-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: http://geoportale.comune.torino.it/web/sites/default/files/mediafiles/attiedocumentidelconsigliocomunale_del-123-2026.pdf
+        declared_format: PDF
+      - url: http://geoportale.comune.torino.it/web/sites/default/files/mediafiles/DEL_459_2026%20-%20File%20primario%20-%20DEL-459-2026_0.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -11,11 +11,11 @@ documented: false
 editions:
   - period: "current"
     distributions:
-      - url: https://www.comune.monchiero.cn.it/portals/2096/SiscomArchivio/8/2022-000101-1.pdf
-        declared_format: PDF
       - url: https://www.comune.monchiero.cn.it/portals/2096/SiscomArchivio/8/Decreto%20Sindaco%20n%203%20Attivazione%20COC.pdf
         declared_format: PDF
-      - url: https://www.comune.monchiero.cn.it/portals/2096/SiscomArchivio/8/Decreto%20Sindacale%20n%2011%20del%2029_10_2024_001.pdf
+      - url: https://www.comune.monchiero.cn.it/portals/2096/SiscomArchivio/8/1%20-%20ORDINANZA%20N%201%20-%20ATTIVAZIONE%20CENTRO%20OPERATIVO%20COMUNALE%20DEL%2016042025.pdf
+        declared_format: PDF
+      - url: https://www.comune.monchiero.cn.it/portals/2096/SiscomArchivio/8/Decreto%203%20-%20%20ATTIVAZIONE%20GRUPPO%20PROTEZIONE%20CIVILE%20MONCHIERO.pdf
         declared_format: PDF
 other_sources: []
 curation:

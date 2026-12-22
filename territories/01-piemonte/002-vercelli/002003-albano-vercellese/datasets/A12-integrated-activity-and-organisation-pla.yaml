@@ -3,14 +3,22 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albano Vercellese"
+landing_page: https://comune.albanovercellese.vc.it/amministrazione-trasparente/sezioni/3016957-prevenzione-corruzione
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5017276/PIAO-2026-2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5017278/DELIBERA-PIANO-INTEGRATO-DI-ATTIVITA%27-E-ORGANIZZAZIONE-2026---2028.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5017279/2.3.1-Allegato-Unico-Piano-rischi-2026_albano.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

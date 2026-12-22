@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monteu da Po"
+landing_page: https://www.comune.monteudapo.to.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.monteudapo.to.it/it-it/download/01-monteu-da-po-piao-2025-2027-pdf-520229-31-1057-d7928c41816fdad70eeaecf2553aa1e4
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.monteudapo.to.it/it-it/download/01-monteu-da-po-allegato-ii-piao-2024-2026-sez-2-3-rischi-corruttivi-e-trasparenza-conferma-per-l-520236-31-1057-c8b5939e5bc74be1949928496d8bb2fd
+        declared_format: PDF
+      - url: https://www.comune.monteudapo.to.it/it-it/download/03-monteu-da-po-allegato-ii-piao-2024-2026-sez-2-3-allegato-a-sistema-di-gestione-del-risch-520237-31-1057-a045df2233914eb636c8a730735f61ed
+        declared_format: PDF
+      - url: https://www.comune.monteudapo.to.it/it-it/download/02-monteu-da-po-allegato-ii-piao-2024-2026-sez-2-3-allegato-a-sistema-di-gestione-del-rischio-520238-31-1057-b67309cb655392264b8c78685414250c
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.monteudapo.to.it/it-it/download/deliberazione-giunta-comunale-n-48-2022-289125-31-1057-45acc804539564e9e57ba271efe4a601
+        declared_format: PDF
+      - url: https://www.comune.monteudapo.to.it/it-it/download/piano-piao-2022-2024-289126-31-1057-7863e66e4ef0ea1581fc774301a9a397
+        declared_format: PDF
+      - url: https://www.comune.monteudapo.to.it/it-it/download/deliberazione-giunta-comunale-n-48-2022-289122-31-1057-5a50fa3f7fa0f7d9f783133f4b3636e3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

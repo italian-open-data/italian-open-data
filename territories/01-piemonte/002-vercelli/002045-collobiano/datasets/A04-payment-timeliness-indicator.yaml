@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Collobiano"
+landing_page: https://comune.collobiano.vc.it/amministrazione-trasparente/sezioni/3017133-indicatore-tempestivita-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5212625/2%C2%B0-semestre-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5380970/3%C2%B0-Trimestre.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5015775/1-trimestre-2026.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4665455/2%C2%B0-trimestre.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4918223/IV-TRIMENSTRE-2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4918224/ANNO-2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

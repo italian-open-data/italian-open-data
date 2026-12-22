@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "064001",
@@ -38645,18 +38645,26 @@
       "region": "Campania",
       "size_class": "small",
       "directory": "territories/15-campania/064-avellino/064064-moschiano",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-22T16:55:02+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -38668,8 +38676,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -38677,7 +38686,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A02",
@@ -38687,8 +38698,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -38696,7 +38708,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A03",
@@ -38706,8 +38720,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -38715,7 +38730,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A04",
@@ -38725,8 +38742,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -38734,7 +38752,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A05",
@@ -38744,8 +38764,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -38753,7 +38774,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A06",
@@ -38763,8 +38786,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -38772,7 +38796,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A07",
@@ -38782,8 +38808,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -38791,7 +38818,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A08",
@@ -38801,8 +38830,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -38810,7 +38840,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A09",
@@ -38820,8 +38852,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -38829,7 +38862,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A10",
@@ -38839,14 +38874,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A11",
@@ -38856,14 +38894,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A12",
@@ -38873,8 +38914,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -38882,7 +38924,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B01",
@@ -38892,14 +38936,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -38909,14 +38956,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -38926,8 +38976,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -38935,7 +38986,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -38945,14 +38998,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -38962,14 +39018,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -38979,14 +39038,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -38996,14 +39058,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -39013,14 +39078,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -39030,14 +39098,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064064-moschiano/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",
@@ -43501,18 +43572,26 @@
       "region": "Campania",
       "size_class": "small",
       "directory": "territories/15-campania/064-avellino/064072-pietradefusi",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-22T16:55:03+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -43524,8 +43603,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -43533,7 +43613,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A02",
@@ -43543,8 +43625,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -43552,7 +43635,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A03",
@@ -43562,8 +43647,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -43571,7 +43657,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A04",
@@ -43581,8 +43669,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -43590,7 +43679,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A05",
@@ -43600,8 +43691,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -43609,7 +43701,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A06",
@@ -43619,8 +43713,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -43628,7 +43723,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A07",
@@ -43638,8 +43735,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -43647,7 +43745,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A08",
@@ -43657,8 +43757,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -43666,7 +43767,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A09",
@@ -43676,8 +43779,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -43685,7 +43789,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A10",
@@ -43695,14 +43801,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A11",
@@ -43712,14 +43821,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A12",
@@ -43729,8 +43841,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -43738,7 +43851,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B01",
@@ -43748,14 +43863,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -43765,14 +43883,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -43782,8 +43903,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -43791,7 +43913,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -43801,14 +43925,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -43818,14 +43945,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -43835,14 +43965,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -43852,14 +43985,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -43869,14 +44005,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -43886,14 +44025,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064072-pietradefusi/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",
@@ -53298,8 +53440,8 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 65,
-      "links_working": 65,
+      "links_total": 64,
+      "links_working": 64,
       "datasets": [
         {
           "id": "A01",
@@ -53675,8 +53817,8 @@
           "expected_latest_due_date": "2026-03-01",
           "best_format": "BINARY",
           "format_class": "none",
-          "links_total": 9,
-          "links_working": 9,
+          "links_total": 8,
+          "links_working": 8,
           "available_anywhere": true,
           "record_file": "territories/15-campania/064-avellino/064088-santa-lucia-di-serino/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
@@ -60876,18 +61018,26 @@
       "region": "Campania",
       "size_class": "small",
       "directory": "territories/15-campania/064-avellino/064100-sirignano",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "unreachable",
+        "problem": "website: TLS/certificate error (Received an unexpected EOF or 0 bytes from the transport stream.)",
+        "surveyed_at": "2026-12-22T16:55:09+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -60899,8 +61049,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -60908,7 +61059,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A02",
@@ -60918,8 +61071,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -60927,7 +61081,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A03",
@@ -60937,8 +61093,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -60946,7 +61103,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A04",
@@ -60956,8 +61115,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -60965,7 +61125,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A05",
@@ -60975,8 +61137,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -60984,7 +61147,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A06",
@@ -60994,8 +61159,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -61003,7 +61169,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A07",
@@ -61013,8 +61181,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -61022,7 +61191,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A08",
@@ -61032,8 +61203,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -61041,7 +61213,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A09",
@@ -61051,8 +61225,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -61060,7 +61235,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A10",
@@ -61070,14 +61247,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A11",
@@ -61087,14 +61267,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A12",
@@ -61104,8 +61287,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -61113,7 +61297,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B01",
@@ -61123,14 +61309,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B02",
@@ -61140,14 +61329,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B03",
@@ -61157,8 +61349,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -61166,7 +61359,9 @@
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B04",
@@ -61176,14 +61371,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B05",
@@ -61193,14 +61391,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B06",
@@ -61210,14 +61411,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B07",
@@ -61227,14 +61431,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B08",
@@ -61244,14 +61451,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B09",
@@ -61261,14 +61471,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "C01",

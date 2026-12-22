@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "005001",
@@ -25594,7 +25594,7 @@
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 27,
+      "links_total": 26,
       "links_working": 1,
       "datasets": [
         {
@@ -26122,16 +26122,11 @@
           },
           "latest_listed_period": "current",
           "format_class": "none",
-          "links_total": 3,
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005031-castelnuovo-don-bosco/datasets/A10-town-planning.yaml",
           "link_problems": [
-            {
-              "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/DS-NOMINACOMMISSIONEEDILIZIA2019-00255.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-22T10:47:09+00:00"
-            },
             {
               "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/CRITERIRILASCIOAUTORIZZAZIONICOMMERCIOTAVOLA1.pdf",
               "outcome": "blocked_by_robots",
@@ -34966,7 +34961,7 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 45,
+      "links_total": 43,
       "links_working": 1,
       "datasets": [
         {
@@ -35487,7 +35482,7 @@
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "format_class": "none",
-          "links_total": 6,
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005041-coazzolo/datasets/A09-public-works-programme.yaml",
@@ -35504,16 +35499,6 @@
             },
             {
               "url": "https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Piano%20triennale%20delle%20opere%20pubblico%202022-2024.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-22T14:56:46+00:00"
-            },
-            {
-              "url": "https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Lavori%20manutenzione%20strada%20Piani%20-%20Nomina%20RUP.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-22T14:56:46+00:00"
-            },
-            {
-              "url": "https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Lavori%20riqualificazione%20urbana%20abbattimento%20barriere%20architettoniche%20-%20Nomina%20RUP.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-22T14:56:46+00:00"
             },
@@ -56788,7 +56773,7 @@
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 44,
+      "links_total": 43,
       "links_working": 15,
       "datasets": [
         {
@@ -57105,7 +57090,7 @@
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 5,
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/005-asti/005067-monale/datasets/A06-staff-headcount-and-cost.yaml",
@@ -57122,11 +57107,6 @@
             },
             {
               "url": "https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/MODIFICAFABBISOGNOTRIENNALEDGC38_001.rar",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/GC-2022-00045.rar",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-20T01:14:09+00:00"
             },

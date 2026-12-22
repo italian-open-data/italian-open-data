@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Civiasco"
+landing_page: https://comune.civiasco.vc.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q3"
+    distributions:
+      - url: https://comune.civiasco.vc.it/it-it/download/3-trimestre-407329-31-272-a3865033374b40268d5c4bd33d653602
+        declared_format: XLS
+  - period: "2024-Q2"
+    distributions:
+      - url: https://comune.civiasco.vc.it/it-it/download/2-trimestre-396984-31-272-f6151a5529638098b293a8e6233c1702
+        declared_format: XLS
+  - period: "2024-Q1"
+    distributions:
+      - url: https://comune.civiasco.vc.it/it-it/download/1-trimestre-370426-31-272-04a82d2056daff85eba62c7636cf8085
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'CertificazioneTempiPagamentoDcpm22-9-14Trim1.pdf · Certificazione tempi di pagamento - 1° trimestre · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

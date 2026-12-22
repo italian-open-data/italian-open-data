@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saluzzo"
+landing_page: https://saluzzo.sipalinformatica.it/atti/AmministrazioneTrasparente.aspx?tipo=9997&LoadFromMenu=S
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pnJSNhfiw99zXGbla0lM16ZlkOip-wNMl
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8p6llwbyZ9k3sQHmjUS0nmqr68t5MSpA0z
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8p0AlUjQ6Hlz-75qAtcbj4gnizWDlolmov
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-sipal); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

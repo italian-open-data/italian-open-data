@@ -6,9 +6,9 @@ ISTAT 086013 · Province of Enna · Sicilia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 61.3 | 90.9 % | 36.7 % | 39 / 39 |
+| 61 | 90.9 % | 36.7 % | 37 / 37 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -52,13 +52,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A06 · Staff headcount and cost** — score 68.3, medium priority
-- Also publish it in a machine-readable format (CSV).
+**A08 · Real estate and asset management** — score 65, medium priority
+- Also publish it in a machine-readable format (CSV or GEOJSON).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A08 · Real estate and asset management** — score 68.3, medium priority
-- Also publish it in a machine-readable format (CSV or GEOJSON).
+**A06 · Staff headcount and cost** — score 68.3, medium priority
+- Also publish it in a machine-readable format (CSV).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -81,7 +81,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 65 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | PDF-TEXT | 4 / 4 | 68.3 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | PDF-TEXT | 6 / 6 | 68.3 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | PDF-TEXT | 4 / 4 | 65 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2027 | 2026 | PDF-TEXT | 6 / 6 | 68.3 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |

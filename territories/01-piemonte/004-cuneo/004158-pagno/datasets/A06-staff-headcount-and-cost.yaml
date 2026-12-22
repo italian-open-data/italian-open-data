@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pagno"
+landing_page: https://www.comune.pagno.cn.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/01072025103854_COMUNE_DI_PAGNO.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/04182024145340_COMUNE_DI_PAGNO.pdf
+        declared_format: PDF
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/101020231154_COMUNE_DI_PAGNO.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/11102022114116_COMUNE_DI_PAGNO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'PASSAGGIO DEL PERSONALE DEL COMUNE DI PAGNO ALL'UNIONE MONTANA DEI COMUNI DEL MONVISO PER EFFETTO DEL TRASFERIMENTO DELLE FUNZIONI FONDAMENTALI DI CUI ALL'ART. 19 - COMMA 1 DEL D.L. N. 95/2012 CONVERTITO NELLA LEGGE N. 135/2012 CON DECORRENZA 01.07.2015'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

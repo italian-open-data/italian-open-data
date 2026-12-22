@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "087001",
@@ -11288,11 +11288,11 @@
       "region": "Sicilia",
       "size_class": "medium",
       "directory": "territories/19-sicilia/087-catania/087017-giarre",
-      "publication_index": 57,
+      "publication_index": 56.8,
       "coverage_index": 100,
       "census_progress": 40,
       "categories": {
-        "A": 57,
+        "A": 56.8,
         "B": null,
         "C": null
       },
@@ -11302,8 +11302,8 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 57,
-      "links_working": 57,
+      "links_total": 54,
+      "links_working": 54,
       "datasets": [
         {
           "id": "A01",
@@ -11703,13 +11703,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 34,
+          "score": 32,
           "availability": {
             "points": 30,
             "max": 30
           },
           "format": {
-            "points": 2,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
@@ -11728,10 +11728,10 @@
           "latest_available_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "best_format": "PDF-IMAGE",
-          "format_class": "image",
-          "links_total": 4,
-          "links_working": 4,
+          "best_format": "BINARY",
+          "format_class": "none",
+          "links_total": 1,
+          "links_working": 1,
           "available_anywhere": true,
           "record_file": "territories/19-sicilia/087-catania/087017-giarre/datasets/A09-public-works-programme.yaml",
           "link_problems": [],

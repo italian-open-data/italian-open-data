@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1165,7 +1165,6 @@
           ],
           "without_period": [
             "PRESA D\u2019ATTO DIMISSIONI VOLONTARIE DIPENDENTE A TEMPO DETERMINATO E PARZIALE EX ART.1 C.557 L.311/2004 ALEGRE GIANINA LORENA.",
-            "APPROVAZIONE SCHEMA DI ACCORDO TRA IL COMUNE DI ALSENO ED IL COMUNE DI BUSSETO PER L\u2019UTILIZZO DELLA GRADUATORIA DI MERITO DEL CONCORSO PUBBLICO PER ESAMI, UTILE ALLA COSTITUZIONE DI RAPPORTI DI LAVORO A TEMPO PIENO ED INDETERMINATO. CAT. C (ORA AREA ISTRUTTORI ).",
             "ASSUNZIONE A TEMPO DETERMINATO E PARZIALE, AI SENSI DELL\u0027ART.1 COMMA 557 DELLA LEGGE N.311/2004 DI UN ISTRUTTORE AMMINISTRATIVO (AREA ISTRUTTORI) IN SUPPORTO AL\u2019UFFICIO DEMOGRAFICO- APPROVAZIONE SCHEMA DI CONTRATTO INDIVIDUALE DI LAVORO-DAL 01.04.2023 AL 30.08.2023",
             "PRESA D\u2019ATTO DIMISSIONI VOLONTARIE DIPENDENTE G. R."
           ],
@@ -1274,26 +1273,6 @@
                     {
                       "url": "https://alseno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26286255\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00266/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2025",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "OGGETTO: DETERMINA DI AGGIUDICAZIONE DEI LOTTI DI TERRENO N. 2-3 SITI NELLA FRAZ. DI CORTINA, CENSITI AL C.T. AL FOGLIO N. 35 MAPP. 548, AL SIG. LUIGI MASSARI.",
-                  "published_on": "2025-05-27",
-                  "documents": [
-                    {
-                      "url": "https://alseno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23679539\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00170/2025",
                       "format": "P7M"
                     }
                   ]
@@ -4436,33 +4415,13 @@
                   ]
                 }
               ]
-            },
-            {
-              "period": "2018",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 1,
-              "items": [
-                {
-                  "title": "UTILIZZO CONDIVISO DEL DIPENDENTE DOTT. MARCO MERLI, AI SENSI DELL\u0027ART. 23 C.C.N.L. FUNZIONI LOCALI DEL 16/11/2022 ED EX ART. 1 COMMA 124 DELLA LEGGE 145 DEL 2018. APPROVAZIONE SCHEMA DI CONVENZIONE TRA IL COMUNE DI CORTEMAGGIORE (PC) ED IL COMUNE DI CADEO (PC).",
-                  "published_on": "2024-05-17",
-                  "documents": []
-                }
-              ]
             }
           ],
           "without_period": [
             "DECRETO NR. 12 DEL 20.12.2024",
             "DECRETO NR. 11 DEL 20.12.2024",
-            "PRESA D\u0027ATTO SUPERAMENTO PERIODO DI PROVA E CONFERMA NOMINA IN RUOLO DEL DIPENDENTE DOTT. ROBERTO NOVI",
-            "ASSUNZIONE DOTT. MERLI MARCO IN QUALIT\u00C0 DI ISPETTORE DIRETTIVO DI POLIZIA LOCALE \u2013 AREA DEI FUNZIONARI-, TRAMITE CONVENZIONE CON IL COMUNE DI CORTEMAGGIORE.( UTILIZZO CONDIVISO EX ART. 23 CCNL 16/11/2022)",
-            "ASSUNZIONE SIGNORA ROBERTA CORASANITI IN QUALIT\u00C0 DI ISTRUTTORE AMMINISTRATIVO CONTABILE \u2013 AREA DEGLI ISTRUTTORI-, TRAMITE PROCEDURA D\u2019INTERPELLO PER L\u2019ASSUNZIONE A TEMPO PARZIALE (18 ORE) ED INDETERMINATO DI N.1 ISTRUTTORE AMMINISTRATIVO CONTABILE -AREA DEGLI ISTRUTTORI- RIVOLTO AGLI IDENEI DELL\u2019ELENCO DI CUI ALL\u2019ART. 3 BIS DEL D.L. 80/2021 APPROVATO DALLA PROVINCIA DI PIACENZA",
-            "ASSUNZIONE SIG. NOVI ROBERTO IN QUALIT\u00C0 DI ISTRUTTORE AMMINISTRATIVO CONTABILE \u2013 AREA DEGLI ISTRUTTORI-, TRAMITE GRADUATORIA DI MERITO, APPROVATA DAL COMUNE DI CADEO, RELATIVA ALLA PROCEDURA D\u2019INTERPELLO PER L\u2019ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI N.1 ISTRUTTORE AMMINISTRATIVO CONTABILE -AREA DEGLI ISTRUTTORI- RIVOLTO AGLI IDENEI DELL\u2019ELENCO DI CUI ALL\u2019ART. 3 BIS DEL D.L. 80/2021 APPROVATO DALLA PROVINCIA DI PIACENZA",
-            "PRESA D\u0027ATTO SUPERAMENTO PERIODO DI PROVA E CONFERMA NOMINA IN RUOLO DEL DIPENDENTE DOTT. GIUSEPPE PAPA",
             "RIENTRO IN SERVIZIO DELLA DIPENDENTE A TEMPO INDETERMINATO S.M",
             "PRESA D\u0027ATTO DIMISSIONI DAL SERVIZIO RASSEGNATE DA UNA DIPENDENTE PER PENSIONAMENTO",
-            "APPROVAZIONE LAVORI DELLA COMMISSIONE GIUDICATRICE DELLA PROCEDURA DI TRASFORMAZIONE DEL CFL STIPULATO PER LA COPERTURA DI UN POSTO DI ISTRUTTORE TECNICO \u2013 CAT.C IN UN CONTRATTO A TEMPO INDETERMINATO DI ANALOGO PROFILO E ASSUNZIONE GEOM. MALVICINI MATTEO CON CONTRATTO DI LAVORO A TEMPO INDETERMINATO",
             "TRASFORMAZIONE CONTRATTO DI FORMAZIONE E LAVORO PER LA COPERTURA DEL POSTO ISTRUTTORE TECNICO- GEOMETRA - CAT. C, IN CONTRATTO DI LAVORO A TEMPO INDETERMINATO",
             "APPROVAZIONE DEL CODICE DI COMPORTAMENTO DEI DIPENDENTI DELL\u2019ENTE AI SENSI DELL\u2019ART. 54, COMMA 5, DEL D. LGS. N. 165/2001 E S.M.I. - DPR N. 62/2013 CODICE NAZIONALE DI COMPORTAMENTO DEI DIPENDENTI PUBBLICI COME MODIFICATO CON IL DPR N.81/2023."
           ],
@@ -7349,7 +7308,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 18,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -8057,16 +8016,6 @@
                 },
                 {
                   "title": "\u201CPROPOSTA DI ACCORDO OPERATIVO\u201D AI SENSI DELL\u2019ART. 38 DELLA L.R. N. 24/2017, RELATIVO ALL\u2019AMBITO AN2 - NORD EST (PARTE) DEL VIGENTE PSC, VIA ANNA FRANK, MANIFESTAZIONE DI INTERESSE N. 08, SOCIET\u00C0 GAIA \u0026 PARTNERS S.R.L \u2013 PRESA D\u2019ATTO DEL PARERE MOTIVATO DEL COMITATO UR-BANISTICO DI AREA VASTA LA GIUNTA COMUNALE",
-                  "published_on": "2024-05-28",
-                  "documents": []
-                },
-                {
-                  "title": "\u201CPROPOSTA DI ACCORDO OPERATIVO\u201D AI SENSI DELL\u2019ART. 38 DELLA L.R. N. 24/2017, RELATIVO ALL\u2019AMBITO AN5 \u2013 SUD (PARTE) DEL VIGENTE PSC, VIA GALILEI, MANIFESTAZIONE DI INTERESSE N. 06, SOCIET\u00C0 PRATO VERDE S.A.S. DI CROCI GEOM. MAURIZIO \u0026 C. - PRESA D\u2019ATTO DEL PARERE MOTIVATO DEL COMITATO URBANISTICO DI AREA VASTA",
-                  "published_on": "2024-05-28",
-                  "documents": []
-                },
-                {
-                  "title": "\u201CPROPOSTA DI ACCORDO OPERATIVO\u201D AI SENSI DELL\u2019ART. 38 DELLA L.R. N. 24/2017, RELATIVO ALL\u2019AMBITO AN5 \u2013 SUD (PARTE) DEL VIGENTE PSC, VIA GALILEI, MANIFESTAZIONE DI INTERESSE N. 06, SOCIET\u00C0 PRATO VERDE S.A.S. DI CROCI GEOM. MAURIZIO \u0026 C. - VALUTAZIONE DI CONFORMIT\u00C0 DELLA PROPOSTA A SEGUITO DI INTEGRAZIONE DOCUMENTALE VOLONTARIA DA PARTE DEL SOGGETTO ATTUATORE - AUTORIZZAZIONE AL DEPOSITO",
                   "published_on": "2024-05-28",
                   "documents": []
                 }

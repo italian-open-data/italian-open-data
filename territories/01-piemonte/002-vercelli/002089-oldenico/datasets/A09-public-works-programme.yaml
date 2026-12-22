@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oldenico"
+landing_page: https://comune.oldenico.vc.it/amministrazione-trasparente/sezioni/2480513-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5302211/Programma-triennale-opere-pubbliche-2026-2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5396914/DGC-15_2026---Piano-triennale-opere-pubbliche-2027-2029---Presa-atto-non-adozione.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5302208/DGC-25_2025---Programma-triennale-opere-pubbliche-2025-2027---Presa-atto-non-redazione.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5302210/DGC-36_2024---Programma-triennale-opere-pubbliche-2025-2027---Presa-atto-non-redazione.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5302209/Programma-triennale-opere-pubbliche-2024-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 6 more publications whose title gives no period, e.g. 'Gravi illeciti professionali · Atti e documenti di carattere generale riferiti a tutte le procedure'. Adapter note: 8 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -374,7 +374,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 6,
+              "item_count": 5,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -532,17 +532,6 @@
                     {
                       "url": "https://bagnolosanvito.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25109310\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Parere Contabile firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 AGENTE DI POLIZIA LOCALE \u2013 AREA DEGLI ISTRUTTORI \u2013 MEDIANTE UTILIZZO DELLA GRADUATORIA DELLA PROVINCIA DI MANTOVA",
-                  "published_on": "2026-10-24",
-                  "documents": [
-                    {
-                      "url": "https://bagnolosanvito.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26869696\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione FIN n. 00135/2026",
                       "format": "P7M"
                     }
                   ]
@@ -1089,7 +1078,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 18,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -1523,16 +1512,6 @@
                 {
                   "title": "ADEGUAMENTO COSTO DI COSTRUZIONE PER L\u0027ANNO 2025 IN ADEMPIMENTO A QUANTO PREVISTO DALL\u0027ART. 48, COMMA 2, DELLA LEGGE REGIONALE 11 MARZO 2005, N. 12, LEGGE PER IL GOVERNO DEL TERRITORIO - COMUNE DI BAGNOLO SAN VITO",
                   "published_on": "2025-01-13",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA DEI COMPONENTI DELLA COMMISSIONE PER IL PAESAGGIO DEL COMUNE DI BAGNOLO SAN VITO AI SENSI DELL\u2019ART. 81 DELLA L.R. N. 12/2005 E S.M.I., IN ATTUAZIONE DEI CRITERI REGIONALI APPROVATI CON D.G.R. N. XI/4348 DEL 22 FEBBRAIO 2021.",
-                  "published_on": "2024-09-23",
-                  "documents": []
-                },
-                {
-                  "title": "AVVIO DI PROCEDIMENTO PER LA NOMINA DELLA NUOVA COMMISSIONE DEL PAESAGGIO DEL COMUNE DI BAGNOLO SAN VITO",
-                  "published_on": "2024-07-16",
                   "documents": []
                 },
                 {
@@ -8068,25 +8047,9 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "ACCORDO TRA ENTI PER COMANDO TEMPORANEO DEL DIPENDENTE DOTT.SSA NADIA CHIARI DEL COMUNE DI SAN MARTINO DALL\u0027ARGINE PRESSO IL COMUNE DI COMMESSAGGIO PER IL SECONDO SEMESTRE 2024. APPROVAZIONE.",
-                  "published_on": "2024-07-11",
-                  "documents": [
-                    {
-                      "url": "https://commessaggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9243100\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 05 07 2024 13 46 14.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://commessaggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9243101\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "schema accordo Commessaggio secondo semestre 2024 Chiari N",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "SELEZIONE EX ART.110 COMMA 1 DEL D.LGS. N. 267/2000 PER LA COSTITUZIONE DI UN RAPPORTO DI LAVORO A TEMPO PARZIALE E DETERMINATO-RESPONSABILE DELL\u0027AREA TECNICA - ATTO DI INDIRIZZO",
                   "published_on": "2024-08-22",
@@ -8181,25 +8144,9 @@
               "period": "2021",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "ACCORDO TRA ENTI PER COMANDO TEMPORANEO DEL DIPENDENTE DOTT. SAVERIO MAIOCCHI DEL COMUNE DI SAN MARTINO DALL\u0027ARGINE PRESSO IL COMUNE DI COMMESSAGGIO PER IL SECONDO SEMESTRE 2021.",
-                  "published_on": "2021-06-30",
-                  "documents": [
-                    {
-                      "url": "https://commessaggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4256519\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 29 06 2021 13 38 43.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://commessaggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4256520\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Schema di accordo Maiocchi Saverio anno 2021",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "APPROVAZIONE PIANO TRIENNALE DEL FABBISOGNO DI PERSONALE 2021-2023 E PIANO ANNUALE DELLE ASSUNZIONI 2021. RICOGNIZIONE ANNUALE DELLE ECCEDENZE DI PERSONALE",
                   "published_on": "2021-04-14",
@@ -10380,35 +10327,9 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "APPROVAZIONE DELLA GRADUATORIA PROVVISORIA RELATIVA ALL\u2019AVVISO DI ASSEGNAZIONE DEGLI ALLOGGI SAP DI PROPRIETA\u2019 COMUNALE N.11221/2025 #alloggi comunali",
-                  "published_on": "2025-07-10",
-                  "documents": [
-                    {
-                      "url": "https://curtatone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23965354\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00488 10 07 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://curtatone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23965355\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Firma DIGITALE Esecutivita\u0027 (Ragioniere) firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://curtatone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23965356\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "graduatoria provvisoria bando 11221 2025 comune di curtatone",
-                      "format": "XLSX"
-                    },
-                    {
-                      "url": "https://curtatone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23965357\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00488/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "CESSIONE DI PROPRIET\u00C1 DELL\u0027AUTOVETTURA ALFA 147 TARGATA CT001PG - ALIENAZIONE DI BENI MOBILI DI PROPRIET\u00C0 COMUNALE #CESSIONE AUTOVETTURA ALFA 147",
                   "published_on": "2025-05-09",
@@ -12847,30 +12768,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 12,
+              "item_count": 11,
               "files_not_loaded": 4,
               "items": [
-                {
-                  "title": "SPORTELLO UNICO PER LE ATTIVIT\u00C0 PRODUTTIVE (SUAP) AI SENSI DELL\u0027ART. 8 DEL D.P.R. 160/2010 E DELL\u0027ART. 97 DELLA L.R. 12/2005 \u2013 PROGETTO DI REALIZZAZIONE DI UN PARCHEGGIO PRIVATO, PREVIA DEMOLIZIONE DI RUSTICI ESISTENTI NELL\u0027AREA SITA IN VIA ROMA N. 52, PRESENTATO DALLA FONDAZIONE \u201CCONTE DR. CARLO CARACCI\u201D, IN VARIANTE AL VIGENTE PIANO DI GOVERNO DEL TERRITORIO (PGT). PRESA D\u2019ATTO DEI VERBALI DELLE CONFERENZA DEI SERVIZI DECISORIE E CONSEGUENTE ADOZIONE DI RELATIVA VARIANTE AL VIGENTE P.G.T.",
-                  "published_on": "2026-11-16",
-                  "documents": [
-                    {
-                      "url": "https://gazzuolo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14780440\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det TEC 00100 13 11 2026",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://gazzuolo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14780441\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "2026.11.05 verbale progetto edilizio RSA Caracci",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://gazzuolo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14780442\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "2026.11.05 verbale VAS RSA Caracci",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "APPROVAZIONE DEL PROGETTO DI VARIANTE AL P.G.T. VIGENTE MEDIANTE PROCEDURA EX ART. 8 DEL D.P.R. N.160/2010 E S.M.I. PER LA REALIZAZZIONE DI NUOVO MAGAZZINO IN AMPLIAMENTO ALL\u2019OPIFICIO ESISTENTE IN VIA BELVEDERE N. 2 NELLA FRAZIONE DI BELFORTE, PRESENTATO DALLA DITTA \u201CVERDIKART DI VERDI CLAUDIO \u0026 C. S.N.C.\u201D.",
                   "published_on": "2024-10-23",
@@ -14905,7 +14805,6 @@
           "without_period": [
             "PATRIMONIO IMMOBILIARE: ELENCO IMMOBILI DEL COMUNE DI GONZAGA",
             "AGGIUDICAZIONE DEFINITIVA ASTA PUBBLICA INDETTA CON DETERMINAZIONE N. 187 DEL 26/10/2023 ED ESPERITA COME DA AVVISO DI VENDITA PROT. N. 18018 DEL 26/10/2023 PER LA VENDITA DELL\u2019IMMOBILE DENOMINATO \u00ABCASA PADRONALE \u201CCORTE FIERA MILLENARIA\u201D\u00BB SITO IN VIALE FIERA MILLENARIA N. 13 A GONZAGA (MN)",
-            "APPROVAZIONE GRADUATORIA PER ASSEGNAZIONE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI- AVVISO PUBBLICO ID.4980",
             "AVVISO DI PROCEDURA AD EVIDENZA PUBBLICA PER LA LOCAZIONE DI TERRENO DI PROPRIET\u00C0 COMUNALE A SCOPI AGRICOLI SITO IN STRADA PECCATI MORTALI"
           ],
           "without_period_withheld": 0,
@@ -20148,16 +20047,9 @@
             "TRASFERIMENTO PER MOBILITA\u0027 DIRETTA TRA ENTI ART. 30 COMMA 2 D.LGS. N. 165/2001 - APPROVAZIONE ACCORDO - ISTRUTTORE ANAGRAFE",
             "CONCESSIONE ASPETTATIVA NON RETRIBUITA AI SENSI DELL\u0027ART. 110 COMMA 5, D.LGS 165/01 E SMI AL DIPENDENTE COMUNALE OMISSIS.",
             "COPERTURA DI UN POSTO DI ISTRUTTORE AMMINISTRATIVO CONTABILE A TEMPO PIENO E INDETERMINATO - AREA DEGLI ISTRUTTORI - VACANTE A SEGUITO DEL TRASFERIMENTO PER MOBILIT\u00C0 VOLONTARIA CON DECORRENZA 01.10.2024",
-            "TRASFERIMENTO PER MOBILITA\u0027 VOLONTARIA AI SENSI DELL\u0027ART.30, COMMA 1 DEL D.LGS. 165/2001 DELL\u0027ISTRUTTORE AMMINISTRATIVO CONTABILE SIG.RA ZANIBONI PAOLA",
-            "PRESA D\u0027ATTO DELLE DIMISSIONI VOLONTARIE DELLA DIPENDENTE A TEMPO INDETERMINATO ISTRUTTORE AMMINISTRATIVO SIG.RA ZATTI CLAUDIA A PARTIRE DAL 01.01.2023",
-            "ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DELLA SIG.RA SAVI RAMONA A SEGUITO DELLA PROCEDURA DI MOBILITA\u0027 VOLONTARIA ESTERNA AI SENSI DELL\u0027ART. 30 DEL D.LGS. N. 165/2001",
-            "TRASFERIMENTO PER MOBILITA\u0027 VOLONTARIA AI SENSI DELL\u0027ART. 30, COMMA 1 DEL D.LGS. N. 165/2001 DEL DIPENDENTE ARCH. MATTIA SOLERA AL COMUNE DI SUZZARA",
             "STABILIZZAZIONE DI UN UNITA\u0027 DI PERSONALE A TEMPO DETERMINATO AI SENSI DELL\u0027ART. 20, COMMA 1, DEL D.LGS. 75/2017 CON IL PROFILO PROFESSIONALE DI ISTRUTTORE DIRETTIVO TECNICO CAT D POS. ECON. D1 - PROVVEDIMENTO DI ASSUNZIONE",
             "NUOVO ORGANIGRAMMA PERSONALE DIPENDENTE DAL 28/09/2021",
-            "PRESA D\u0027ATTO DELLE DIMISSIONI VOLONTARIE DEL DIPENDENTE A T.D. SIG. STAGNI ANDREA A PARTIRE DAL 15/11/2021",
-            "COPERTURA DI UN POSTO DI AGENTE DI POLIZIA LOCALE A TEMPO PIENO E INDETERMINATO CAT C POS. ECON. C1 - A SEGUITO ESPLETAMENTO DEL CONCORSO PUBBLICO: ASSUNZIONE SIG.RA SCARAVELLI FEDERICA.",
-            "MODIFICA DELLA STRUTTURA ORGANIZZATIVA / DOTAZIONE ORGANICA DEL PERSONALE DELL\u0027ENTE.",
-            "PRESA D\u0027ATTO DELLE DIMISSIONI VOLONTARIE PRESENTATE DALL\u0027AGENTE DI POLIZIA LOCALE SIG.RA MUSSANI TATIANA CON DECORRENZA DAL 14.02.2020"
+            "MODIFICA DELLA STRUTTURA ORGANIZZATIVA / DOTAZIONE ORGANICA DEL PERSONALE DELL\u0027ENTE."
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -20675,7 +20567,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 18,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -20854,16 +20746,6 @@
                 {
                   "title": "VARIANTE GENERALE AL PIANO DI GOVERNO DEL TERRITORIO VAR.3 REV.2 \u2013 VARIANTE GENERALE N. 1/2020 \u2013 RIADOZIONE",
                   "published_on": "2024-02-28",
-                  "documents": []
-                },
-                {
-                  "title": "REDAZIONE DEGLI ELABORATI AI FIN DELL\u2019APPROVAZIONE DELLA VARIANTE GENERALE N\u00B0 1/2020 AL P.G.T. AI SENSI DELLA L.R. 12/2005 \u2013 PRESA D\u0027ATTO DELLA RINUNCIA ALL\u0027INCARICO E DELLA LIBERATORIA ALL\u0027UTILIZZO DEL LAVORO SVOLTO DA PARTE DELL\u0027ARCH. ZANDONELLA MAIUCCO GIOVANNI E CONTESTUALE NOMINA PER L \u0027INCARICO ALL\u0027ARCH. MORIGGI LUIGI",
-                  "published_on": "2023-09-04",
-                  "documents": []
-                },
-                {
-                  "title": "REDAZIONE DEGLI ELABORATI AI FIN DELL\u2019APPROVAZIONE DELLA VARIANTE GENERALE N\u00B0 1/2020 AL P.G.T. AI SENSI DELLA L.R. 12/2005 \u2013 PRESA D\u0027ATTO DELLA RINUNCIA ALL\u0027INCARICO E DELLA LIBERATORIA ALL\u0027UTILIZZO DEL LAVORO SVOLTO DA PARTE DELL\u0027ARCH. ZANDONELLA MAIUCCO GIOVANNI E CONTESTUALE NOMINA PER L \u0027INCARICO ALL\u0027ARCH. MORIGGI LUIGI",
-                  "published_on": "2023-08-29",
                   "documents": []
                 },
                 {
@@ -21994,9 +21876,7 @@
           "without_period": [
             "ORGANIGRAMMA ALL\u002701.09.2025",
             "ORGANIGRAMMA ALL\u002711.08.2025",
-            "COPERTURA, MEDIANTE SCORRIMENTO DI GRADUATORIA DI ALTRO COMUNE, DEL POSTO DI AGENTE DI POLIZIA LOCALE \u2013 AREA ISTRUTTORI, A TEMPO PIENO ED INDETERMINATO DAL 15.04.2024 PRESSO IL SETTORE POLIZIA LOCALE.",
             "ASSUNZIONE OPERATORE ESPERTO AMMINISTRATIVO (EX CATEGORIA B1) - A TEMPO INDETERMINATO E A TEMPO PARZIALE 20/H SETTIMANALI, AI SENSI DELL\u0027ART. 11 DELLA LEGGE N.68/1999 S.M.I. E DELL\u0027ART. 35 DEL D.LGS. 165/2001.",
-            "APPROVAZIONE GRADUATORIA DEFINITIVA PER L\u0027ATTRIBUZIONE DELLE POSIZIONI ECONOMICHE ORIZZONTALI CON DECORRENZA DALL\u201901/01/2023.",
             "ORGANIGRAMMA ALL\u002701.01.2024",
             "ATTO DI INDIRIZZO ALLA RESPONSABILE DEL PERSONALE PER L\u2019ATTRIBUZIONE TEMPORANEA DELLE MANSIONI SUPERIORI PER VACANZA DI POSTO IN DOTAZIONE ORGANICA",
             "AFFIDAMENTO DIRETTO SERVIZIO PER REDAZIONE PRATICA DI PENSIONE DIPENDENTE MATR. 149CL, QUALIFICA OPERATORE ESPERTO EX CAT. B1 \u2013 B7 IN APE SOCIALE DAL 01/01/2024. CIG. ZCD3D393E6",
@@ -28315,7 +28195,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -28338,38 +28218,6 @@
                       "format": "PDF"
                     }
                   ]
-                },
-                {
-                  "title": "APPROVAZIONE BOZZA DI CONVENZIONE ART. 23 CCNL 16/11/2022 TRA IL COMUNE DI GAZZUOLO ED IL COMUNE DI SAN MARTINO DALL\u2019ARGINE PER L\u2019UTILIZZO PARZIALE DELLA DIPENDENTE SIG.RA MONICA BRESCIANI PER IL PERIODO 01/07/2026-31/12/2026.",
-                  "published_on": "2026-07-06",
-                  "documents": [
-                    {
-                      "url": "https://sanmartinodallargine.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13957364\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 29 06 2026 12 54 19.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sanmartinodallargine.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13957365\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato A Convenzione utilizzo Bresciani 2026",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE BOZZA DI CONVENZIONE ART. 23 CCNL 16/11/2022 TRA IL COMUNE DI GAZZUOLO ED IL COMUNE DI SAN MARTINO DALL\u2019ARGINE PER L\u2019UTILIZZO PARZIALE DEL DIPENDENTE SIG. DAVIDE COMINI PER IL PERIODO 01/07/2026-31/12/2026.",
-                  "published_on": "2026-07-06",
-                  "documents": [
-                    {
-                      "url": "https://sanmartinodallargine.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13957026\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 29 06 2026 12 55 53.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sanmartinodallargine.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13957027\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato A Convenzione utilizzo Davide C. 2026",
-                      "format": "PDF"
-                    }
-                  ]
                 }
               ]
             },
@@ -28387,31 +28235,6 @@
                     {
                       "url": "https://sanmartinodallargine.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11322754\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "dlg Delibera 03 06 2025 15 26 05.pdf originale pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2023",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "ACCORDO TRA ENTI PER COMANDO TEMPORANEO DEL DIPENDENTE DOTT. ANDREA GOLETTI DEL COMUNE DI SAN MARTINO DALL\u0027ARGINE PRESSO IL COMUNE DI COMMESSAGGIO PER IL SECONDO SEMESTRE DELL\u0027ANNO 2023. APPROVAZIONE.",
-                  "published_on": "2023-07-17",
-                  "documents": [
-                    {
-                      "url": "https://sanmartinodallargine.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7062849\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 07 07 2023 13 50 37.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sanmartinodallargine.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7062850\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Schema di accordo Goletti 2023",
                       "format": "PDF"
                     }
                   ]
@@ -28713,7 +28536,6 @@
             "ENEL X WAY ITALIA S.R.L. - APPROVAZIONE PROTOCOLLO D\u2019INTESA PER LA CONCESSIONE DI UN\u2019AREA PER LA REALIZZAZIONE DI UNA RETE DI RICARICA",
             "APPROVAZIONE PROGETTO ESECUTIVO \u201CINTERVENTI DI MESSA IN SICUREZZA E MANUTENZIONE STRAORDINARIA DELLA VIABILIT\u00C0 LOCALE\u201D CUP F85F24000180001 - \u00ABFONDO INVESTIMENTI STRADALI NEI PICCOLI COMUNI\u00BB ART. 19 DEL D.L. 104/2023.",
             "\u00ABFONDO INVESTIMENTI STRADALI NEI PICCOLI COMUNI\u00BB ART. 19 DEL D.L. 104/2023 \u2013 ACCETTAZIONE CONTRIBUTO PROGETTO \u201CINTERVENTI DI MESSA IN SICUREZZA DEL TERRITORIO COMUNALE AMBITI STRADALI\u201D CUP F85F24000180001.",
-            "APPROVAZIONE PROGETTO ESECUTIVO PER L\u2019ESECUZIONE DEI LAVORI DI \u201CMESSA IN SICUREZZA DI VIA SPINATA VALLE A SAN MARTINO DALL\u2019ARGINE\u201D \u2013 SCORRIMENTO GRADUATORIA L. 145/2018 DI CUI AL DECRETO MINISTERIALE DEL 19.05.2023 \u2013 MEDIE OPERE CUP: F87H21000080005",
             "APPROVAZIONE PROGETTO \u201CS.MART. HUB \u2013S(AN) MART(INO) HUB TURISTICO CULTURALE MULTIMEDIALE\u201D E PARTECIPAZIONE AVVISO PUBBLICO SUL FONDO DI CUI ALL\u2019ARTICOLO 1, COMMA 607 DELLA LEGGE 29 DICEMBRE 2022, N .197, DESTINATO A FINANZIARE PROGETTI DI VALORIZZAZIONE DEI COMUNI CON POPOLAZIONE INFERIORE A 5.000 ABITANTI, CLASSIFICATI DALL\u2019ISTITUTO NAZIONALE DI STATISTICA COME COMUNI A VOCAZIONE TURISTICA, AL FINE DI INCENTIVARE INTERVENTI INNOVATIVI DI ACCESSIBILITA\u2019, MOBILITA\u2019, RIGENERAZIONE URBANA E SOSTENIBILITA\u2019 AMBIENTALE.",
             "APPROVAZIONE DEL PROGETTO DI FATTIBILIT\u00C0 TECNICO ECONOMICA PER LA \u201CREALIZZAZIONE NUOVI MARCIAPIEDI PEDONALI E AREE DI SOSTA VEICOLI, MESSA IN SICUREZZA STRADA COMUNALE E ADEGUAMENTO DI VIA PIAZZA VECCHIA\u201D.",
             "APPROVAZIONE DEL PROGETTO DI FATTIBILIT\u00C0 TECNICO ECONOMICA DELLA RIQUALIFICAZIONE DEL PARCO PUBBLICO, MODIFICA DEI PERCORSI PEDONALI E SISTEMAZIONE DELLA AREE VERDI PERIMETRALI, CON AUMENTO DELLA DOTAZIONE DI VERDE PUBBLICO COMUNALE DI PIAZZA MATTEOTTI \u0022VEGRO\u0022 E AREE LIMITROFE PER MIGLIORAMENTO DEI SERVIZI PER LA COLLETTIVITA\u0027, LO SPORT E IL TEMPO LIBERO"
@@ -31122,25 +30944,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 10,
+              "item_count": 7,
               "files_not_loaded": 2,
               "items": [
-                {
-                  "title": "ASSUNZIONE DI N. 1 ISTRUTTORE AMMINISTRATIVO - AREA ISTRUTTORI (EX CAT. C) - A TEMPO PARZIALE 18 ORE ED INDETERMINATO, MEDIANTE SCORRIMENTO DELLA GRADUATORIA DEL CONCORSO CODICE C_M36_1_2026 DEL COMUNE DI BORGO MANTOVANO, APPROVATA CON DETERMINA 204/2026, DA ASSEGNARE ALL\u2019AREA SERVIZI GENERALI, SPORTELLO AL CITTADINO E SERVIZI DEMOGRAFICI DEL COMUNE DI BORGO MANTOVANO. (CODICE CONCORRENTE M4X8ST8PXY )",
-                  "published_on": "2026-11-25",
-                  "documents": [
-                    {
-                      "url": "https://borgomantovano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3130333\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestazione impegno firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://borgomantovano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3130334\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00627/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "ASSUNZIONE DI N. 1 FUNZIONARIO (EX CAT. D) A TEMPO PIENO E INDETERMINATO, VINCITORE DEL CONCORSO PUBBLICO PER ESAMI E PER TITOLI (CODICE C_M36_2_2026) A TEMPO PIENO ED INDETERMINATO DA DESTINARE ALL\u2019 AREA SERVIZI GENERALI, SPORTELLO AL CITTADINO E SERVIZI DEMOGRAFICI. (CODICE CONCORRENTE T2F5WMS22B)",
                   "published_on": "2026-11-04",
@@ -31206,11 +31012,6 @@
                   ]
                 },
                 {
-                  "title": "ASSUNZIONE DI N. 1 ISTRUTTORE AMMINISTRATIVO CONTABILE - AREA ISTRUTTORI (EX CAT. C) - A TEMPO PARZIALE 18 ORE ED INDETERMINATO, MEDIANTE SCORRIMENTO DELLA GRADUATORIA DEL CONCORSO CODICE C_M36_1_2026 DEL COMUNE DI BORGO MANTOVANO, APPROVATA CON DETERMINA 204/2026, DA ASSEGNARE ALL\u2019AREA SERVIZI GENERALI, SPORTELLO AL CITTADINO E SERVIZI DEMOGRAFICI DEL COMUNE DI BORGO MANTOVANO. (CODICE CONCORRENTE P1FWYEDSRR)",
-                  "published_on": "2026-05-12",
-                  "documents": []
-                },
-                {
                   "title": "APPROVAZIONE P.I.A.O. - PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE - 2026/2028 DEL COMUNE DI BORGO MANTOVANO",
                   "published_on": "2026-04-01",
                   "documents": []
@@ -31222,17 +31023,6 @@
                     {
                       "url": "https://borgomantovano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3113147\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00611/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE DI N. 1 ISTRUTTORE AMMINISTRATIVO - AREA ISTRUTTORI (EX CAT. C) - A TEMPO PIENO E INDETERMINATO DA ASSEGNARE ALL\u2019AREA AMMINISTRATIVA E DEI SERVIZI SOCIO CULTURALI DAL 15/9/2026, , MEDIANTE SCORRIMENTO DELLA GRADUATORIA DEL COMUNE DI PEGOGNAGA APPROVATA CON DETERMINAZIONE N. 370 DEL 29.07.2025 \u201CCORSO-CONCORSO PUBBLICO PER SOLI ESAMI PER LA COPERTURA A TEMPO PIENO ED INDETERMINATO DI N. 2 ISTRUTTORI AMMINISTRATIVI - AREA DEGLI ISTRUTTORI \u0022,",
-                  "published_on": "2026-09-01",
-                  "documents": [
-                    {
-                      "url": "https://borgomantovano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3004608\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00446/2026",
                       "format": "P7M"
                     }
                   ]
@@ -31254,17 +31044,12 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 3,
               "items": [
                 {
                   "title": "CONTO ANNUALE DEL PERSONALE 2025",
                   "published_on": "2026-08-11",
-                  "documents": []
-                },
-                {
-                  "title": "CONCORSO PUBBLICO PER 3 AGENTI DI POLIZIA LOCALE COMUNI DI BORGO MANTOVANO E POGGIO RUSCO, (CON RISERVA A FAVORE DEI VOLONTARI DELLE FF.AA). CODICE CONCORSO C_M36_2_2025 - DETERMINA DI ASSUNZIONE DI N. 1 AGENTE A TEMPO PIENO E INDETERMINATO - GRADUATORIA APPROVATA CON DETERMINAZIONE N. 539 DEL 3.10.2025 - DECORRENZA ASSUNZIONE 01.11.2025",
-                  "published_on": "2025-10-28",
                   "documents": []
                 },
                 {
@@ -31280,7 +31065,6 @@
             "ASSUNZIONE DI N. 1 ISTRUTTORE AMMINISTRATIVO CONTABILE - AREA ISTRUTTORI (EX CAT. C) - A TEMPO PARZIALE 18 ORE ED INDETERMINATO DA ASSEGNARE ALL\u2019AREA SERVIZI GENERALI, SPORTELLO AL CITTADINO E SERVIZI DEMOGRAFICI DEL COMUNE DI BORGO MANTOVANO.",
             "AVVISO PER LA PROGRESSIONE TRA LE AREE EX ARTICOLO 13, COMMI 6 E 8 DEL C.C.N.L. FUNZIONI LOCALI 16.11.2022 E ART. 52 COMMA 1 BIS D.LGS 165/2001 PER LA COPERTURA DI N. 2 POSTI PERSONALE DIPENDENTE A TEMPO INDETERMINATO - IMMISSIONE IN RUOLO DEI VINCITORI CON DECORRENZA 01/01/2026",
             "AVVISO PER PROGRESSIONE TRA LE AREE EX ARTICOLO 13, COMMI 6 E 8 DEL C.C.N.L. FUNZIONI LOCALI 16.11.2022 E ART. 52 COMMA 1 BIS D.LGS 165/2001 PER LA COPERTURA DI N. 2 POSTI PERSONALE DIPENDENTE A TEMPO INDETERMINATO \u2013 AMMISSIONE CANDIDATI E NOMINA COMMISSIONE.",
-            "ASSUNZIONE DI N. 1 ISTRUTTORE AMMINISTRATIVO CONTABILE - AREA ISTRUTTORI (EX CAT. C) - A TEMPO PIENO 36 ORE ED INDETERMINATO DA ASSEGNARE ALL\u2019AREA SERVIZI GENERALI, SPORTELLO AL CITTADINO E SERVIZI DEMOGRAFICI DEL COMUNE DI BORGO MANTOVANO. DECORRENZA 16.12.2025 - SCORRIMENTO GRADUATORIA DEL COMUNE DI MAGNACAVALLO E E IMPEGNO DI SPESA PER RIMBORSO SPESE",
             "DIPENDENTE T.S. MATRICOLA N. 23 - . DIMISSIONI DAL SERVIZIO CON DECORRENZA 25.03.2026 E DIRITTO ALLA PENSIONE DI VECCHIAIA.",
             "TRASFERIMENTO PER MOBILITA\u2019 ESTERNA VOLONTARIA, AI SENSI DELL\u0027ART. 30 DEL D.LGS. N. 165/2001, DEL DIPENDENTE CODICE IDENTIFICATIVO MATR. N. 82 PRESSO IL COMUNE DI MANTOVA."
           ],
@@ -31476,36 +31260,6 @@
             "https://borgomantovano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=4253\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=4254"
           ],
           "editions": [
-            {
-              "period": "2024",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "SERVIZI ABITATIVI PUBBLICI - APPROVAZIONE GRADUATORIA DEFINITIVA - AVVISO 9320 DEL 2024",
-                  "published_on": "2024-06-05",
-                  "documents": [
-                    {
-                      "url": "https://borgomantovano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=891229\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00255/2024",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://borgomantovano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=891230\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Graduatoria definitiva 1717583093882",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://borgomantovano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=891231\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Graduatoria definitiva 1717583093882",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
-            },
             {
               "period": "2023",
               "whole_year": false,

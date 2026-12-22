@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -18316,32 +18316,11 @@
         },
         {
           "dataset": "A08",
-          "outcome": "found",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.casaleggioboiro.al.it/Menu?IDDettaglio=301543"
           ],
-          "editions": [
-            {
-              "period": "2015",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "Nomina aggiudicatrice gara bando vendita immobile di proprieta comunale-2015",
-                  "published_on": "2025-06-05",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.casaleggioboiro.al.it/portals/2201/SiscomArchivio/8/Nomina%20aggiudicatrice%20gara%20bando%20vendita%20immobile%20di%20proprieta%20comunale-2015.pdf",
-                      "name": "Nomina aggiudicatrice gara bando vendita immobile di proprieta comunale-2015",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
+          "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -20726,7 +20705,6 @@
             }
           ],
           "without_period": [
-            "Nomina del responsabile stazione appaltante",
             "Programma Opere Pubbliche"
           ],
           "without_period_withheld": 0,
@@ -59601,7 +59579,6 @@
           "without_period": [
             "dichiarazione assenza Piano OO",
             "AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE PER L\u2019AFFIDAMENTO DEI LAVORI MANUTENZIONE STRAORDINAR",
-            "DECRETO NOMINA RASA",
             "MANIFESTAZIONE DI INTERESSE MANUTENZIONE STRAORDINARIA CENTRO STORICO",
             "provvedimento ai sensi lart 53 comma 23 della Legge 23 dicembre 2000 n 388_002",
             "contributi ricevuti"

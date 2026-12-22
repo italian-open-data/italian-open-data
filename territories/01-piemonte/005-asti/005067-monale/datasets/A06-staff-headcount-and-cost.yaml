@@ -19,8 +19,6 @@ editions:
         declared_format: null
       - url: https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/MODIFICAFABBISOGNOTRIENNALEDGC38_001.rar
         declared_format: null
-      - url: https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/GC-2022-00045.rar
-        declared_format: null
   - period: "2021"
     distributions:
       - url: https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/FABBISOGNOTRIENNALE2021.rar
@@ -28,5 +26,5 @@ editions:
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'PRESA D'ATTO DIMISSIONE VOLONTARIE DIPENDENTE'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'PRESA D'ATTO DIMISSIONE VOLONTARIE DIPENDENTE'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

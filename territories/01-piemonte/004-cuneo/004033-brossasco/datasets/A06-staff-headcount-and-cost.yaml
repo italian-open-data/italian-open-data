@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Brossasco"
+landing_page: https://www.comune.brossasco.cn.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.brossasco.cn.it/cgi-bin/trasparenza/ceec13c5-03d5-4aac-989f-3a20c4900d70_GC-2026-00021.pdf
+        declared_format: PDF
+      - url: https://www.comune.brossasco.cn.it/cgi-bin/trasparenza/09235a60-aeac-4ee6-9599-3731f47b6e98_PIAO.PDF
+        declared_format: PDF
+      - url: https://www.comune.brossasco.cn.it/cgi-bin/trasparenza/9524fd4e-a0ed-4a0b-b528-6f5de4ee8638_ALLEGATO-A.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.brossasco.cn.it/cgi-bin/trasparenza/0528202511543_COMUNE_DI_BROSSASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.brossasco.cn.it/cgi-bin/trasparenza/05282025115431_COMUNE_DI_BROSSASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.brossasco.cn.it/cgi-bin/trasparenza/05282025115446_COMUNE_DI_BROSSASCO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.brossasco.cn.it/cgi-bin/trasparenza/03292024103949_COMUNE_DI_BROSSASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.brossasco.cn.it/cgi-bin/trasparenza/03292024104222_COMUNE_DI_BROSSASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.brossasco.cn.it/cgi-bin/trasparenza/0329202410436_COMUNE_DI_BROSSASCO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

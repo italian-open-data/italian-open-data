@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Damiano Macra"
+landing_page: https://comune.sandamianomacra.cn.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.sandamianomacra.cn.it/wp-content/uploads/sites/128/2026/03/2026-000070-1.pdf
+        declared_format: PDF
+      - url: https://comune.sandamianomacra.cn.it/wp-content/uploads/sites/128/2026/03/2026-000072-1.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.sandamianomacra.cn.it/wp-content/uploads/sites/128/2025/10/cc-2025-00003.pdf
+        declared_format: PDF
+      - url: https://comune.sandamianomacra.cn.it/wp-content/uploads/sites/128/2025/10/cc-2025-00004.pdf
+        declared_format: PDF
+      - url: https://comune.sandamianomacra.cn.it/wp-content/uploads/sites/128/2025/10/triennale2021.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.sandamianomacra.cn.it/wp-content/uploads/sites/128/2025/10/cc-2024-00005.pdf
+        declared_format: PDF
+      - url: https://comune.sandamianomacra.cn.it/wp-content/uploads/sites/128/2025/10/cc-2024-00006.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

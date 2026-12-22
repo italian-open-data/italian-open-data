@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monteu da Po"
+landing_page: https://www.comune.monteudapo.to.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.monteudapo.to.it/it-it/download/variante-strutturale-n-1-al-prgc-pdf-278807-31-1057-63b8269438f477d42766dc20d04c1a07
+        declared_format: PDF
+      - url: https://www.comune.monteudapo.to.it/it-it/download/tav3-progetto-5000-pdf-278808-31-1057-a854114092db99621a822de33ce244f3
+        declared_format: PDF
+      - url: https://www.comune.monteudapo.to.it/it-it/download/tav-7-carta-di-sintesi-definitiva-pdf-278809-31-1057-3831d13a6f4ca9283f0d5586c38eafdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -13,9 +13,9 @@ editions:
     distributions:
       - url: https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/_2025-000347-2PDF.pdf
         declared_format: PDF
-      - url: https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/110657-1-Decreto_Sindacale_4_2026_Nomina_RUP_arredo_asilo_nido.pdf
-        declared_format: PDF
       - url: https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/D7-2026-00054-00013.PDF
+        declared_format: PDF
+      - url: https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/D7-2026-00077-00025.PDF
         declared_format: PDF
   - period: "2025"
     distributions:

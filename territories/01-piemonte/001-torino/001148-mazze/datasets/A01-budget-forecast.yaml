@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mazze'"
+landing_page: https://comune.mazze.to.it/amministrazione-trasparente/sezioni/1969845-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4376636/20-Previsioni%20annuali%20di%20competenza%20e%20di%20cassa%20-%20Entrata%202025.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4376642/21-Previsioni%20annuali%20di%20competenza%20e%20di%20cassa%20-%20Spesa%202025.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3615320/01-Entrate.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3615316/02-Spese.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3615321/03-Riepilogo-entrate-per-titoli.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3304267/deliberazione-cc-11-2023.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3304271/bilancio-di-previsione-entrate.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3304270/bilancio-di-previsione-spese.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 5 more publications whose title gives no period, e.g. 'Allegato 16 - Bilancio di previsione - Entrate.PDF'. Adapter note: 11 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

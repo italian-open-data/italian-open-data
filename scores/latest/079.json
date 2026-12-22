@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "079002",
@@ -19479,8 +19479,8 @@
       "not_applicable": 0,
       "to_verify": 21,
       "unreadable": 0,
-      "links_total": 44,
-      "links_working": 44,
+      "links_total": 43,
+      "links_working": 43,
       "datasets": [
         {
           "id": "A01",
@@ -19928,8 +19928,8 @@
           "expected_latest_due_date": "2026-05-01",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 6,
-          "links_working": 6,
+          "links_total": 5,
+          "links_working": 5,
           "available_anywhere": true,
           "record_file": "territories/18-calabria/079-catanzaro/079058-gimigliano/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],

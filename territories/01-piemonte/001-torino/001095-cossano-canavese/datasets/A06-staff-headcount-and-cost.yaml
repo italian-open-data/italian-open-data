@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cossano Canavese"
+landing_page: https://www.comune.cossano.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cossano.to.it/it-it/download/piao-2025-2027-pdf-426273-31-990-7733d4d6f06d69cd45e4ff027b595412
+        declared_format: PDF
+      - url: https://www.comune.cossano.to.it/it-it/download/gc-2025-00010-piao-pdf-426297-31-990-ce226ea47476aa307fdd2529de1d9f21
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cossano.to.it/it-it/download/piao-2024-2026-pdf-403703-31-990-adfa2193db839c492c39608aa11fe1cd
+        declared_format: PDF
+      - url: https://www.comune.cossano.to.it/it-it/download/delibera-gc-approvazione-piao-2024-2026-pdf-403704-31-990-8d03aaa49d9d3818634a45983cc6a27d
+        declared_format: PDF
+      - url: https://www.comune.cossano.to.it/it-it/download/delibera-gc-12-2024-pdf-403719-31-990-2170bc8b83c87f9408ae341cfb915f9b
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cossano.to.it/it-it/download/piao-2023-2025-pdf-403701-31-990-0c7f06ba8863025abf4260ce980f09cb
+        declared_format: PDF
+      - url: https://www.comune.cossano.to.it/it-it/download/delibera-gc-adozione-piao-2023-2025-pdf-403702-31-990-c5cb93a6f96f9d5cab3a89dcecddec47
+        declared_format: PDF
+      - url: https://www.comune.cossano.to.it/it-it/download/conto-del-personale-2023-490192-31-990-cef7c270386412e2be1dcea2bb7d5a3b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

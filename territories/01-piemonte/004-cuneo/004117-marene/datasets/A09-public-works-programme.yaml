@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marene"
+landing_page: https://www.comune.marene.cn.it/servizi/amministrazione-trasparente-dett/94/Atti-di-programmazione-delle-opere-pubbliche/interni_18
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.marene.cn.it/cgi-bin/trasparenza/0202202185219_COMUNE_DI_MARENE.pdf
+        declared_format: PDF
+      - url: https://www.comune.marene.cn.it/cgi-bin/trasparenza/07222021144218_COMUNE_DI_MARENE.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.marene.cn.it/cgi-bin/trasparenza/0605202011344_COMUNE_DI_MARENE.pdf
+        declared_format: PDF
+      - url: https://www.comune.marene.cn.it/cgi-bin/trasparenza/07012020115924_COMUNE_DI_MARENE.pdf
+        declared_format: PDF
+      - url: https://www.comune.marene.cn.it/cgi-bin/trasparenza/03122020161557_COMUNE_DI_MARENE.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.marene.cn.it/cgi-bin/trasparenza/0802201811260_COMUNE_DI_MARENE.pdf
+        declared_format: PDF
+      - url: https://www.comune.marene.cn.it/cgi-bin/trasparenza/032020191260_COMUNE_DI_MARENE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

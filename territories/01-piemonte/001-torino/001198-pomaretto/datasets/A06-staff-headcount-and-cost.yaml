@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pomaretto"
+landing_page: https://www.comune.pomaretto.to.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pomaretto.to.it/cgi-bin/trasparenza/09232026133355_COMUNE_DI_POMARETTO.pdf
+        declared_format: PDF
+      - url: https://www.comune.pomaretto.to.it/cgi-bin/trasparenza/134314_modello_2025_C_5610_1_RALN_pdf.p7m.p7m
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pomaretto.to.it/cgi-bin/trasparenza/08112025134821_COMUNE_DI_POMARETTO.pdf
+        declared_format: PDF
+      - url: https://www.comune.pomaretto.to.it/cgi-bin/trasparenza/134836_modello_2024_C_5610_1_RALN.pdf.p7m
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pomaretto.to.it/cgi-bin/trasparenza/03212023141440_COMUNE_DI_POMARETTO.PDF
+        declared_format: PDF
+      - url: https://www.comune.pomaretto.to.it/cgi-bin/trasparenza/11112024115922_COMUNE_DI_POMARETTO.pdf
+        declared_format: PDF
+      - url: https://www.comune.pomaretto.to.it/cgi-bin/trasparenza/0130202514544_COMUNE_DI_POMARETTO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 5 more publications whose title gives no period, e.g. 'DELIBERA GC N. 38/2025 RICOGNIZIONE ANNUALE ECCEDENZE DI PERSONALE EX ART. 33 D.LGS. 165/01'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

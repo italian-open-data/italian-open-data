@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oleggio"
+landing_page: https://www.comune.oleggio.no.it/amministrazione-trasparente/sezioni/608054-tassi-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5451610/Ottobre-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5389389/Settembre-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5344061/Agosto-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5265522/Luglio-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5265523/Giugno-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5265524/Maggio-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5265525/Aprile-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

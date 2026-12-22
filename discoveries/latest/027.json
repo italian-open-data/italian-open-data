@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1104,7 +1104,6 @@
             }
           ],
           "without_period": [
-            "PROCEDURA DI MOBILIT\u00C0 VOLONTARIA FRA ENTI PER LA COPERTURA DI UN ISTRUTTORE TECNICO A TEMPO PIENO E INDETERMINATO - APPROVAZIONE GRADUATORIA FINALE DI MERITO",
             "AFFIDAMENTO DEL SERVIZIO SOMMINISTRAZIONE DI PERSONALE A TEMPO DETERMINATO E PART TIME FINO AL 31.12.2023 PER SUPPORTO ALL\u0027AREA AMMINISTRATIVA ECONOMICO FINANZIARIA E DEI SERVIZI",
             "DETERMINA ORGANIZZATIVA PER IL RE-INQUADRAMENTO DEL PERSONALE (RECEPIMENTO DEL CCNL 16.11.2022)",
             "ORGANIGRAMMA DEL COMUNE DI ANNONE VENETO ALL\u002701.11.2022"
@@ -1816,7 +1815,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -2155,11 +2154,6 @@
                 {
                   "title": "AVVISO PUBBLICO DI RIAPERTURA TERMINI PER IL RINNOVO DEI COMPONENTI DELLA COMMISSIONE EDILIZIA",
                   "published_on": "2025-05-08",
-                  "documents": []
-                },
-                {
-                  "title": "AVVISO PUBBLICO PER LA NOMINA DEI COMPONENTI DELLA COMMISSIONE EDILIZIA",
-                  "published_on": "2025-04-08",
                   "documents": []
                 },
                 {
@@ -9348,9 +9342,7 @@
               ]
             }
           ],
-          "without_period": [
-            "NOMINA ECONOMO COMUNALE"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
           "note": "first page of 7 read (newest publications)"
@@ -10480,7 +10472,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -10674,11 +10666,6 @@
                 {
                   "title": "ACCORDO DI PROGRAMMA - APPROVAZIONE PIANO URBANISTICO ATTUATIVO - P.U.A. - DENOMINATO \u0022SVILUPPO E RIQUALIFICAZIONE AMBITO INSEDIATIVO BARBARIGA NORD\u0022 - RIF. P. 2023/0095 - ART. 20 L.R. 11/04",
                   "published_on": "2023-11-29",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA ISPETTORE AMBIENTALE",
-                  "published_on": "2023-11-28",
                   "documents": []
                 },
                 {
@@ -18485,7 +18472,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 129,
+              "item_count": 128,
               "files_not_loaded": 121,
               "items": [
                 {
@@ -19178,11 +19165,6 @@
                 {
                   "title": "PROROGA TERMINI PER LA STIPULA DI CONVENZIONE RELATIVA ALLA DELIBERAZIONE DI CONSIGLIO COMUNALE N.107 DEL 04/11/2014 \u201CAPPLICAZIONE DELLO STRUMENTO DELLA COMPENSAZIONE ART.37 DELLA L.R.V. N.11/2004 E L.R.V. 14/2009 S.M.I. \u2013 ART. 3 QUATER \u2013 PER INTERVENTO DI DELOCALIZZAZIONE EDIFICABILIT\u00C0 DA AREA A ELEVATO RISCHIO IDRAULICO UBICATA IN VIA M.L. KING DITTE FA.MA. SRL , IDEE IMMOBILIARE SRL E ALTRI\u201D. \u00B7 Documentazione Art. 39, c. 2, d.lgs. n. 33/2013",
                   "published_on": "2022-12-31",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA DEI MEMBRI ELETTI DELLA COMMISSIONE LOCALE PER IL PAESAGGIO. \u00B7 Documentazione Art. 39, c. 2, d.lgs. n. 33/2013",
-                  "published_on": "2021-12-31",
                   "documents": []
                 },
                 {

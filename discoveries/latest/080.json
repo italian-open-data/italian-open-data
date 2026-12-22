@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8976,9 +8976,7 @@
               ]
             }
           ],
-          "without_period": [
-            "NOMINA FUNZIONARIO RESPONSABILE DELLA RISCOSSIONE"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },

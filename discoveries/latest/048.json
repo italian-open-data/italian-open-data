@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8345,7 +8345,7 @@
               "period": "2022",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 7,
               "files_not_loaded": 1,
               "items": [
                 {
@@ -8457,22 +8457,6 @@
                   "title": "CIMITERI COMUNALI \u2013 ACCERTAMENTO DI ENTRATA PER CONCESSIONE LOCULI E OSSARINI NEL CIMITERO COMUNALE \u2013MAGGIO 2022",
                   "published_on": "2023-02-07",
                   "documents": []
-                },
-                {
-                  "title": "CIMITERI COMUNALI - RINUNCIA AL DIRITTO DI USO DEI LOCULI E RINUNCIA QUOTA RIMBORSO DA PARTE DEL SIG. PERTICI IDO - RITORNO DEL LOCULO IN DISPONIBILITA\u0027 DEL COMUNE",
-                  "published_on": "2023-02-07",
-                  "documents": [
-                    {
-                      "url": "https://certaldo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6048327\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00057 01 02 2022.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://certaldo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6048328\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00057/2022",
-                      "format": "P7M"
-                    }
-                  ]
                 },
                 {
                   "title": "PATRIMONIO COMUNALE \u2013 ALIENAZIONE DI IMMOBILI COMUNALI INDIVIDUATI ALLA SCHEDA 8 DEL \u201CPIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI\u201D APPROVATO AI SENSI DELL\u2019ART. 58 DELLA L. 133/2008 E SM.I. \u2013 INDIZIONE ASTA PUBBLICA - APPROVAZIONE AVVISO D\u0027ASTA",
@@ -14119,7 +14103,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -14218,11 +14202,6 @@
                 {
                   "title": "STATO DELLA SALUTE E DELLA SICUREZZA UMANA (INFORMAZIONI RIVOLTE ALLA CITTADINANZA A CURA DEL COMUNE, DEL MINISTERO DELL\u0027AMBIENTE E DELLA SICUREZZA ENERGETICA, DELL\u0027AZIENDA USL TOSCANA CENTRO E DELLA REGIONE. TOSCANA).",
                   "published_on": "2025-11-26",
-                  "documents": []
-                },
-                {
-                  "title": "OSSERVATORIO RIFIUTI ZERO: NOMINA MEMBRI PREVISTI DALL\u2019ART.1 DEL REGOLAMENTO APPROVATO CON DELIBERAZIONE CONSILIARE N.38 DEL 20 APRILE 2021",
-                  "published_on": "2021-08-13",
                   "documents": []
                 },
                 {
@@ -20347,7 +20326,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -20394,17 +20373,6 @@
                       "url": "https://impruneta.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3096116\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00743/2026",
                       "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "CONVENZIONE AREA PEEP - TRASFORMAZIONE DEL DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIET\u00C0 ED ELIMINAZIONE DI VINCOLI CONVENZIONALI AI SENSI DELL\u2019ART. 31, LEGGE 448/1998 \u2013 SIG. OMISSIS , - APPROVAZIONE SCHEMA DI CONTRATTO.",
-                  "published_on": "2026-07-08",
-                  "documents": [
-                    {
-                      "url": "https://impruneta.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=2935081\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00408 25 06 2026",
-                      "format": "PDF"
                     }
                   ]
                 }
@@ -20456,8 +20424,6 @@
             "ELENCO IMMOBILI POSSEDUTI AL 31/12/2024",
             "ELENCO IMMOBILI POSSEDUTI AL 31/12/2022",
             "DECRETO ACQUISIZIONE SANANTE AI SENSI DELL\u2019ART. 42 BIS DEL DPR N. 327/2001 DEL TERRENO OVE \u00C8 UBICATO IL PALAZZETTO DELLO SPORT DI IMPRUNETA.",
-            "ALIENAZIONE IMMOBILE DI PROPRIETA\u0027 COMUNALE POSTO IN VIA CAVALLEGGERI N. 20 - AGGIUDICAZIONE DEFINITIVA ALLA SIGNORA LIA CHERICI.",
-            "ALIENAZIONE IMMOBILE DI PROPRIETA\u0027 COMUNALE POSTO IN VIA CAVALLEGGERI N. 20 - AGGIUDICAZIONE DEFINITIVA ALLA SIGNORA LIA CHERICI",
             "ELENCO IMMOBILI POSSESDUTI AL 31.12.2020",
             "ELENCO IMMOBILI POSSESDUTI AL 31.12.2020"
           ],
@@ -20777,7 +20743,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -20832,17 +20798,6 @@
                       "url": "https://impruneta.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3044767\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "5 Seduta Commissione Paesaggistica del 5 ottobre 2026",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "ATTRIBUZIONE DELLE FUNZIONI DI RESPONSABILE DEL PROCEDIMENTO IN MATERIA URBANISTICA E PAESAGGISTICA E IN MATERIA EDILIZIA ALL\u2019ARCH. GIANO ARDINGHI, ALL\u2019ARCH. CLAUDIA ZACCAGNINI E AL P.E. LEONARDO TANTURLI",
-                  "published_on": "2026-09-29",
-                  "documents": [
-                    {
-                      "url": "https://impruneta.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3037495\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00631/2026",
-                      "format": "P7M"
                     }
                   ]
                 },
@@ -23823,7 +23778,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -24148,42 +24103,6 @@
                     {
                       "url": "https://montespertoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8458273\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Delibera di Giunta n. 00298/2024",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "NUOVO PIANO OPERATIVO COMUNALE - VARIAZIONE ALLA NOMINA DEL GARANTE DELL\u0027INFORMAZIONE E DELLA PARTECIPAZIONE",
-                  "published_on": "2024-10-09",
-                  "documents": [
-                    {
-                      "url": "https://montespertoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8084323\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pdf del testo dlc 00081 26 09 2024.odt",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://montespertoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8084324\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Tecnico firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://montespertoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8084325\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://montespertoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8084326\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Esecutivita firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://montespertoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8084327\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere II Commissione consiliare",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://montespertoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8084328\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Consiglio n. 00081/2024",
                       "format": "P7M"
                     }
                   ]
@@ -25978,7 +25897,6 @@
             }
           ],
           "without_period": [
-            "ACCORDO CON IL COMUNE DI LATERINA PERGINE VALDARNO PER L\u0027UTILIZZO DELLA GRADUATORIA DEL CONCORSO PUBBLICO DI ISTRUTTORE DI POLIZIA MUNICIPALE - AREA DEGLI ISTRUTTORI CCNL 16/11/2022- EX CATEGORIA C PER L\u0027ASSUNZIONE DI N. 1 DIPENDENTE A TEMPO INDETERMINATO - DETERMINAZIONI -",
             "ADESIONE ALL\u0027ACCORDO CON LA PROVINCIA DI AREZZO PER LA DEFINIZIONE DEI RAPPORTI E DELLE MODALITA\u0027 DI GESTIONE DELLE SELEZIONI UNICHE PER LA FORMAZIONE DI ELENCHI DI IDONEI ALL\u0027ASSUNZIONE.",
             "PIANO INTEGRATO ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) \u2013 INDIRIZZI PER ISTITUZIONE STRUTTURA DI RIFERIMENTO"
           ],
@@ -26536,7 +26454,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 19,
+              "item_count": 18,
               "files_not_loaded": 11,
               "items": [
                 {
@@ -26738,22 +26656,6 @@
                     {
                       "url": "https://rignanosullarno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5260636\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Delibera di Consiglio n. 00060/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE DELL\u2019AVVISO PUBBLICO PER LA NOMINA DEI COMPONENTI DELLA COMMISSIONE COMUNALE PER IL PAESAGGIO",
-                  "published_on": "2025-10-07",
-                  "documents": [
-                    {
-                      "url": "https://rignanosullarno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4867219\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "All.01 Avviso Pubblico rinnovo CCP",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://rignanosullarno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4867220\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "All.02 Schema Domanda",
                       "format": "P7M"
                     }
                   ]

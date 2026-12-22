@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -960,10 +960,7 @@
           "without_period": [
             "BANDO DI INTERPELLO \u201CELENCO IDONEI\u201D PER ENTI SOTTOSCRITTORI ACCORDO AGGREGATO EX ART.3-BIS DL N.80/2021 COMUNE DI GRAZZANISE (CE) FUNZIONARIO TECNICO (AREA DEI FUNZIONARI E DELL\u2019ELEVATA QUALIFICAZIONE) EX PROFILO DI ISTRUTTORE DIRETTIVO TECNICO CAT.D1",
             "TRASFORMAZIONE FULL-TIME (36 ORE SETTIMANALI) DEL RAPPORTO DI LAVORO DELL\u2019 AGENTE DI POLIZIA: MARGIORE ITALIA, CATEG. C, POSIZIONE ECONOMICA C1, ASSUNTI CON CONTRATTO DI LAVORO A TEMPO INDETERMINATO, PART-TIME PER 18 ORE SETTIMANALI A FAR DATA DAL 01/01/2024;",
-            "MODIFICA DEL RAPPORTO DI LAVORO DEL DIPENDENTE SIG. MARTUCCI LUCA CAT. C \u2013 APPROVAZIONE SCHEMA DI CONTRATTO E ASSUNZIONE",
-            "CESSIONE CONTRATTO DI LAVORO TRA IL COMUNE DI GRAZZANISE E IL COMUNE DI CASAGIOVE",
-            "ASSUNZIONE DI N. 3 DIPENDENTI CON CONTRATTO DI LAVORO A TEMPO INDETERMINATO PART-TIME 18 ORE SETTIMANALI CATEGORIA C1 CON PROFILO PROFESSIONALE \u201CAGENTE DI POLIZIA LOCALE\u201D CON RISERVA DI UN POSTO A FAVORE DEI VOLONTARI DELLE FORZE ARMATE, DA GRADUATORIA DI SELEZIONE PUBBLICA. APPROVAZIONE SCHEMA DI CONTRATTO",
-            "ASSUNZIONE DI N. 3 DIPENDENTI CON CONTRATTO DI LAVORO A TEMPO INDETERMINATO CATEGORIA \u201CC1\u201D, CON PROFILO PROFESSIONALE \u201CISTRUTTORE AMMINISTRATIVO\u201D, DA GRADUATORIA DI SELEZIONE PUBBLICA. APPROVAZIONE SCHEMA DI CONTRATTO."
+            "CESSIONE CONTRATTO DI LAVORO TRA IL COMUNE DI GRAZZANISE E IL COMUNE DI CASAGIOVE"
           ],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -3561,7 +3558,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -3713,17 +3710,6 @@
                       "url": "https://santarpino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4357595\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "PARERE REVISORE.stamped",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE A TEMPO INDETERMINATO E PART-TIME (18 ORE SETTIMANALI) DI N. 1 FUNZIONARIO TECNICO \u2013 AREA DEI FUNZIONARI E DELL\u2019ELEVATA QUALIFICAZIONE MEDIANTE SCORRIMENTO DI GRADUATORIA DI PUBBLICO CON-CORSO APPROVATA DAL COMUNE DI S.ARPINO CON DETERMINAZIONE N. 337 DEL 27/06/2024",
-                  "published_on": "2025-09-22",
-                  "documents": [
-                    {
-                      "url": "https://santarpino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4805832\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00620/2025",
-                      "format": "P7M"
                     }
                   ]
                 }
@@ -3951,7 +3937,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -3984,17 +3970,6 @@
                       "format": "PDF"
                     }
                   ]
-                },
-                {
-                  "title": "INDIZIONE DELLA PROCEDURA PUBBLICA PER LA FORMAZIONE DELLA GRADUATORIA FINALIZZATA ALLA CESSIONE IN PROPRIET\u00C0 DI N. 17 ALLOGGI DI EDILIZIA RESIDENZIALE SOCIALE (ERS) E RELATIVE PERTINENZE \u2013 APPROVAZIONE DEL BANDO/AVVISO PUBBLICO, DELL\u2019ALLEGATO A.1 (LOTTI E PREZZI DI CESSIONE), DELL\u2019ALLEGATO A.2 (SCHEDE INVENTARIALI ED ECONOMICHE) E DELL\u2019ALLEGATO B (MODELLO DI DOMANDA).",
-                  "published_on": "2026-11-10",
-                  "documents": [
-                    {
-                      "url": "https://santarpino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6227169\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00855/2026",
-                      "format": "P7M"
-                    }
-                  ]
                 }
               ]
             },
@@ -4002,7 +3977,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -4032,17 +4007,6 @@
                     {
                       "url": "https://santarpino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4083927\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "ALLEGATO 1 PIANO DI ALIENAZIONE E VALORIZZZIONE PATRIMONIO IMMOBILIARE",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DECRETO DIRIGENZIALE N. 62 DEL 27/06/2022 DELLA REGIONE CAMPANIA\u2013 AVVISO PUBBLICO PER L\u2019INSERIMENTO NELL\u2019ANAGRAFE DEL FABBISOGNO ABITATIVO E NELLE RELATIVE GRADUATORIE DEGLI AVENTI DIRITTO ALL\u2019ASSEGNAZIONE DI ALLOGGI ERP (ART. 11 DEL REGOLAMENTO REGIONALE N. 11/2019 E S.M.I.). PRESA D\u0027ATTO GRADUATORIE DEFINITIVE DELLA REGIONE CAMPANIA.",
-                  "published_on": "2025-04-11",
-                  "documents": [
-                    {
-                      "url": "https://santarpino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4209979\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00262 11 04 2025",
                       "format": "PDF"
                     }
                   ]
@@ -6826,18 +6790,9 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "DECRETO DI NOMINA A MEMBRO DELLA CABINA DI REGIA TASK FORCE. SIG. STANISLAO VERRENGIA \u00B7 2025",
-                  "documents": [
-                    {
-                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscellole/portale/trasparenza/getfile.aspx?ref=1720",
-                      "name": "decreto 29"
-                    }
-                  ]
-                },
                 {
                   "title": "Conto annuale del personale 2025",
                   "documents": [

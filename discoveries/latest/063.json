@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -497,7 +497,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -508,88 +508,15 @@
                       "name": "Modifica PIAO 24-26"
                     }
                   ]
-                },
-                {
-                  "title": "sig. Acampora Claudio \u00B7 Dotazione Organica",
-                  "documents": [
-                    {
-                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=21577",
-                      "name": "cc_019_elezioni_amministrative_dell8_e_9_giugno_2024_esame_delle_condizioni_di_eleggibilit_e_compatibilit_del_sindaco_e_dei_consiglieri_comunali_provvedimenti"
-                    }
-                  ]
                 }
               ]
             }
           ],
           "without_period": [
-            "dott.ssa ALBERINO ALISIA \u00B7 Dotazione Organica",
-            "arch. ALBERINO ARIANNA \u00B7 Dotazione Organica",
-            "dott.ssa ALBERINO PAOLA \u00B7 Dotazione Organica",
-            "sig.ra Amabile Virginia \u00B7 Dotazione Organica",
-            "geom. AURIGINO MONICA \u00B7 Dotazione Organica",
-            "sig. BRUNETTI MICHELE \u00B7 Dotazione Organica",
-            "sig. CACACE SAVERIO \u00B7 Dotazione Organica",
-            "sig. CACCIOPPOLI LUIGI \u00B7 Dotazione Organica",
-            "dott. CAPUANO LORENZO \u00B7 Dotazione Organica",
-            "sig.ra CARMELA SCARRICA \u00B7 Dotazione Organica",
-            "sig.ra CASO GIOVANNA \u00B7 Dotazione Organica",
-            "sig. CASO GIUSEPPE \u00B7 Dotazione Organica",
-            "sig. CASO RAFFAELE \u00B7 Dotazione Organica",
-            "dott.ssa Catuogno Valentina \u00B7 Dotazione Organica",
-            "sig. CERROTTA FRANCESCO \u00B7 Dotazione Organica",
-            "sig.ra COPPOLA FRANCESCA \u00B7 Dotazione Organica",
-            "sig. CUOMO LANFRANCO \u00B7 Dotazione Organica",
             "sig. D\u0027AGOSTINO MARCO \u00B7 Dotazione Organica",
             "arch. D\u0027AMATO ROBERTO \u00B7 Dotazione Organica",
-            "sig.ra DELLA FEMINA ANNALISA \u00B7 Dotazione Organica",
-            "sig. DELLA FEMINA GAETANO \u00B7 Dotazione Organica",
-            "sig.ra DI DONNA SILVIA \u00B7 Dotazione Organica",
-            "dott.ssa DI SENNA VINCENZA \u00B7 Dotazione Organica",
-            "dott.ssa ESPOSITO FRANCESCA \u00B7 Dotazione Organica",
-            "sig.ra FARACE GAIA \u00B7 Dotazione Organica",
-            "dott. FEDERICO MARCO \u00B7 Dotazione Organica",
-            "sig. Ferraiuolo Massimiliano \u00B7 Dotazione Organica",
-            "sig. Fiore Francesco \u00B7 Dotazione Organica",
-            "sig. FIORENTINO FABRIZIO \u00B7 Dotazione Organica",
-            "sig. GARGIULO ANTONIO \u00B7 Dotazione Organica",
-            "sig.ra GARGIULO COLOMB \u00B7 Dotazione Organica",
-            "sig.ra GARGIULO GELSOMINA \u00B7 Dotazione Organica",
-            "sig. GENTILE VINCENZO \u00B7 Dotazione Organica",
-            "ing. GIORDANO GESSICA \u00B7 Dotazione Organica",
-            "sig.ra Giordano Maria \u00B7 Dotazione Organica",
-            "sig.ra GUIDA PATRIZIA \u00B7 Dotazione Organica",
-            "sig.ra Guidetti Sonia \u00B7 Dotazione Organica",
-            "sig. IACCARINO CRISTIANO \u00B7 Dotazione Organica",
-            "sig.ra Iachel Mariarosaria \u00B7 Dotazione Organica",
-            "dott.ssa IPOMEA ADELE \u00B7 Dotazione Organica",
-            "sig.ra IPOMEA PAOLA \u00B7 Dotazione Organica",
-            "sig.ra LONARDO ANTONIA \u00B7 Dotazione Organica",
-            "sig.ra MARESCA MARIA \u00B7 Dotazione Organica",
-            "sig. MAZZARELLA BRUNO \u00B7 Dotazione Organica",
-            "dott. MAZZARELLA FABIO \u00B7 Dotazione Organica",
-            "sig.ra MELE SARA \u00B7 Dotazione Organica",
-            "sig. ORONZO GIOVANNI \u00B7 Dotazione Organica",
-            "dott.ssa PALUMBO BARBARA \u00B7 Dotazione Organica",
-            "dr. Paolino Dario \u00B7 Dotazione Organica",
-            "sig.ra Pelli Stefania \u00B7 Dotazione Organica",
-            "dott.ssa PICCOLO STEFANIA \u00B7 Dotazione Organica",
             "POLLIO EMANUELA \u00B7 Dotazione Organica",
-            "sig. PONTICORVO ANTONIO \u00B7 Dotazione Organica",
-            "sig. ROSANOVA FRANCESCO PIO \u00B7 Dotazione Organica",
-            "sig.ra RUGGIERO MARIA \u00B7 Dotazione Organica",
-            "sig.ra SANTORO CLAUDIA \u00B7 Dotazione Organica",
-            "dott.ssa SAVASTANO PAOLA \u00B7 Dotazione Organica",
-            "sig. SCHETTINO GIANNI \u00B7 Dotazione Organica",
             "prof.ssa Schiano Manuela \u00B7 Dotazione Organica",
-            "dr. Scoppa Armando \u00B7 Dotazione Organica",
-            "dott.ssa SICA LAURA \u00B7 Dotazione Organica",
-            "sig. STAIANO NICOLA \u00B7 Dotazione Organica",
-            "arch. STORIA VINCENZO \u00B7 Dotazione Organica",
-            "sig. VALENTE DANIELE \u00B7 Dotazione Organica",
-            "sig. VALENTI MASSIMO \u00B7 Dotazione Organica",
-            "geom. VANACORE ALESSIO \u00B7 Dotazione Organica",
-            "sig. VINACCIA GIANLUIGI \u00B7 Dotazione Organica",
-            "sig.ra VISONE ROSSANA \u00B7 Dotazione Organica",
             "DELIBERA NR.13 ( GIUNTA COMUNALE) del: 29/01/2025 \u00B7 Piano integrato di attivit\u00E0 e organizzazione",
             "DELIBERA NR.23 ( GIUNTA COMUNALE) del: 28/01/2026 \u00B7 Piano integrato di attivit\u00E0 e organizzazione",
             "Reinquadramento del personale dipendente \u00B7 Costo personale tempo indeterminato"
@@ -1286,7 +1213,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 42,
+              "item_count": 41,
               "files_not_loaded": 34,
               "items": [
                 {
@@ -1581,10 +1508,6 @@
                 },
                 {
                   "title": "VI009_26 - Proponente: Soc. Sirena Inc. - Progetto: \u0022Condono edilizio ex L. 47/85 e L. 724/94, pratica n. 306/95, prot. 2650 del 27/02/1995\u0022 - Valutazione Appropriata ex post - IN FASE ISTRUTTORIA \u00B7 VIncA - Valutazione di Incidenza Ambientale",
-                  "documents": []
-                },
-                {
-                  "title": "VI010_26 - Proponente: dott. Di Martino Giancarlo, Responsabile Unico del Progetto \u2013 Ministero della Cultura \u2013 Musei e parchi archeologici di Capri - Progetto: \u0022Intervento di adeguamento dei servizi di accoglienza e assistenza mediante il miglioramento delle condizioni di sicurezza e accessibilit\u00E0, il monitoraggio dei flussi di visitatori e l\u2019adeguamento degli impianti di sorveglianza\u0022 - Valutazione Appropriata - ACQUISITA \u00B7 VIncA - Valutazione di Incidenza Ambientale",
                   "documents": []
                 },
                 {
@@ -2518,7 +2441,6 @@
           "editions": [],
           "without_period": [
             "Patrimonio immobiliare",
-            "Determina presa d\u0027atto della graduatoria regionale definitiva e comunicazione alloggi disponibili. \u00B7 Patrimonio immobiliare",
             "Regolamento per il recupero dellle morosit\u00E0 locative relative ad alloggi ERP. \u00B7 Patrimonio immobiliare"
           ],
           "without_period_withheld": 0,
@@ -4955,7 +4877,6 @@
             "ELENCO TERRENI DI PROPRIET\u00C0 COMUNALE",
             "IMMOBILI ABUSIVI ACQUISITI AL PATRIMONIO COMUNALE",
             "ELENCO DEI BENI IMMOBILI CONFISCATI ALLA CRIMINALIT\u00C0 ORGANIZZATA",
-            "ASSEGNAZIONE ALLOGGIO DI EDILIZIA RESIDENZIALE PUBBLICA (ERP) SITO IN LOCALIT\u00C0 \u0022PARCO VERDE\u0022, ISOLATO A5, SCALA 5, PIANO TERRA, INTERNO 1, AL NUCLEO FAMILIARE POSIZIONATO AL PRIMO POSTO DELLA GRADUATORIA DEFINITIVA, PUBBLICATA REGOLARMENTE SUL BURC N.38 DEL 19/05/2023",
             "ELENCO DEI BENI CONFISCATI E DESTINATI DALL\u2019ANBSC AL COMUNE DI CAIVANO",
             "IMMOBILI IN COMODATO"
           ],
@@ -5512,20 +5433,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 18,
               "files_not_loaded": 12,
               "items": [
-                {
-                  "title": "DISCIPLINARE PER AFFIDAMENTO INCARICO PER PRESTAZIONE LAVORO AUTONOMO DI NATURA INTELLETUALE A PROFESSIONISTI - ING. MARIO MONTANARI SUPPORTO AL RUP GARA RIFIUTI",
-                  "published_on": "2024-06-04",
-                  "documents": [
-                    {
-                      "url": "https://caivano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7633471\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "SCHEMA.CONVENZIONE INCARICO SUPPORTO R02 16.05.24 SIGNED",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "AVVISO PUBBLICAZIONE SUL SITO DEL COMUNE SEZIONE PROTEZIONE CIVILE - PIANO DI EMERGENZA COMUNALE (P.E.C.) DI PROTEZIONE CIVILE",
                   "published_on": "2024-02-22",
@@ -5736,11 +5646,6 @@
                 {
                   "title": "ORDINANZA SINDACALE N\u00B0 3305 DEL 1/6/2023 PER RIPULITURA, CURA E MANUTENZIONE DEL VERDE PRIVATO, PULIZIA DELLE AREE SCOPERTE E DEI TERRENI INCOLTI, A TUTELA DELLA SALUTE E DELL\u2019INCOLUMIT\u00C0 PUBBLICA E PER LA PREVENZIONE DELLO STATO DI GRAVE PERICOLO PER GLI INCENDI",
                   "published_on": "2023-06-01",
-                  "documents": []
-                },
-                {
-                  "title": "PERSISTENZA ED AGGRAVIO DI ACCUMULO DI RIFIUTI SPECIALI E NON, IN GRAN PARTE COMBUSTI, SUL FONDO SITO IN LOCALIT\u00C0 PADRAGONE ALLA VIA CINQUEVIE INDIVIDUATO AL CATASTO DEL COMUNE DI CAIVANO AL FOGLIO 24 P.LLE 95 - 70 E 170 DI PROPRIET\u00C0 DEL SIG. DE CHIARA PIETRO \u2013 PRESA D\u2019ATTO E CONTESTAZIONE DELLA PERSISTENTE MANCATA OTTEMPERANZA A QUANTO DISPOSTO CON ORDINANZA COMMISSARIALE N\u00B0 3030 DEL 30/6/2020 NOTIFICATA A MANI PROPRIE AL DE CHIARA IN DATA 31/7/2020 \u2013 INTIMAZIONE ULTIMATIVA AD OTTEMPERARE AI SENSI E PER GLI EFFETTI DI CUI ALL\u2019ART. 21-TER L. 241/90 \u2013 PREAVVISO DI ESECUZIONE IN DANNO, AI SENSI DELL\u2019ART. 54, CO. 7\u00B0 T.U.E.L. PER IL CASO DI MANCATA ADEMPIENZA. \u2013 TRASMISSIONE ORDINANZA SINDACALE N\u00B0 3288 DEL 4/5/2023",
-                  "published_on": "2023-05-04",
                   "documents": []
                 },
                 {
@@ -8506,7 +8411,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 200,
+              "item_count": 198,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -8539,22 +8444,6 @@
                       "url": "http://trasparenzacercola.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=2114\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
                       "name": "AVVISIO_RILASCIO_PDC_PRATICA_124-2025.pdf",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "\u201CPIANO DI RECUPERO E RIGENERAZIONE URBANA IN VIA MATTEOTTI\u201D, richiedente Sig. DI SARNO DOMENICO in qualit\u00E0 di L.R. IMMOBILIARE DI SARNO Conferenza di Servizi in forma semplificata ed in modalit\u00E0 asincrona ai sensi dell\u2019art. 14, c. 2, legge n. 241/1990 come modificato dal D. Lgs. 127/2016 \u2013 Forma semplificata, modalit\u00E0 asincrona. Localizzazione geografica dell\u2019intervento: (40.858194, 14.353322) VERBALE DI CHIUSURA VERBALE CONCLUSIVO CONFERENZA DI SERVIZI DECISORIA DETERMINA CONCLUSIVA DEL PROCEDIMENTO",
-                  "published_on": "2026-11-27",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzacercola.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=2113\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
-                      "name": "VERBALE_DETERMINAZIONE_CONCLUSIVA_DEL_27.11.2026.pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "http://trasparenzacercola.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=2113\u0026seq=fileupload_1\u0026allegato=fileupload\u0026bid=632",
-                      "name": "ALLEGATI.zip",
-                      "format": "ZIP"
                     }
                   ]
                 },
@@ -10197,17 +10086,6 @@
                   ]
                 },
                 {
-                  "title": "nomina commissione locale sismica anno 2022",
-                  "published_on": "2022-09-08",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzacercola.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=1130\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
-                      "name": "DECRETO_COMMISSARIALE_N._10_2022.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
                   "title": "AVVISO RILASCIO PDC prat. 168_2020",
                   "published_on": "2022-09-08",
                   "documents": [
@@ -11366,57 +11244,6 @@
           ],
           "editions": [
             {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 2,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "ARGO SOCIET\u00C0 COOPERATIVA EDILIZIA A.R.L. ADEMPIMENTI CONSEGUENTI ALLA SENTENZA TAR CAMPANIA SEZIONE SESTA N. 2997/2017. TRASFERIMENTO AL DEMANIO COMUNALE DELLE OPERE DI URBANIZZAZIONE DI CUI AL VERBALE DI ACQUISIZIONE REDATTO DAL RESPONSABILE P.T. DEL SERVIZIO PATRIMONIO IN DATA 08.11.2018. PERMUTA DELL\u2019AREA DI CIRCA MQ 150 ALL\u2019EPOCA TRA LA MAGGIORE CONSISTENZA DELLA PARTICELLA N\u00B0 1463 DEL FOGLIO 14 DEL COMUNE DI LSCHIA, ORA PARTICELLA N\u00B0 4354, DI PROPRIET\u00C0 DEL SIG. DI IORIO MARIANO E OCCUPATA DALLA ARGO SOC. COOP. EDILIZIA A.R.L., CON LA PARTICELLA N\u00B0 4352 (EX N.1213) PARI A MQ 93 E PARTICELLA N. 4353.",
-                  "published_on": "2026-07-28",
-                  "documents": [
-                    {
-                      "url": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11148087\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "DELIBERA C.C. N. 19 2026",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "TRASFORMAZIONE DEL DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIET\u00C0 PER L\u2019IMMOBILE EX \u201CCOOPERATIVA EDILIZIA SEIA SPES\u201D, SITO IN ISCHIA IN VIA G. B. VICO N. 104, RIPORTATO IN CATASTO AL FOGLIO N\u00B0 N\u00B015, PARTICELLA N\u00B0 353 SUB. 6. RICHIEDENTE SIG.RA CIVETTI FRANCESCA",
-                  "published_on": "2026-06-04",
-                  "documents": [
-                    {
-                      "url": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10906583\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00168/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2025",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "TRASFORMAZIONE DEL DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIET\u00C0 PER L\u2019IMMOBILE EX COOPERATIVA U.G.O. RIPORTATO IN CATASTO AL FOGLIO N\u00B0 15 P.LLA N\u00B0 458 SUB.2. RICHIEDENTE SIG.RA CORBINO SAVERIA.",
-                  "published_on": "2026-06-04",
-                  "documents": [
-                    {
-                      "url": "https://ischia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10906562\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 02873/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "period": "2016",
               "whole_year": false,
               "withheld": false,
@@ -11438,7 +11265,6 @@
             }
           ],
           "without_period": [
-            "TRASFORMAZIONE DEL DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIET\u00C0. RICHIEDENTE SIG. MARTI LUIGI. APPROVAZIONE PREZZO DI AFFRANCAZIONE ED ADEMPIMENTI CONSEQUENZIALI.",
             "LEGITTIMAZIONE ED AFFRANCAZIONE DEL DIRITTO DI ENFITEUSI IN FAVORE DELLA STAZIONE ZOOLOGICA ANTON DOHRN. APPROVAZIONE PREZZO DI AFFRANCAZIONE ED ADEMPIMENTI CONSEQUENZIALI",
             "LEGITTIMAZIONE ED AFFRANCAZIONE DEL DIRITTO DI ENFITEUSI. RICHIEDENTI SIGG. GIOVINAZZI GIUSEPPE, GIOVINAZZI GIOIA, GIOVINAZZI SERENA. APPROVAZIONE PREZZO DI AFFRANCAZIONE ED ADEMPIMENTI CONSEQUENZIALI.",
             "PROCEDURA DI ACQUISIZIONE SANANTE, EX ART. 42- BIS DEL D.P.R. 8 GIUGNO 2001 N. 327 A FAVORE DEL COMUNE DI ISCHIA DEI BENI IMMOBILI INDICATI NELL\u2019ISTANZA DEL 30.07.2021",
@@ -11447,11 +11273,9 @@
             "DECISIONE A CONTRARRE PER L\u2019AFFIDAMENTO IN CONCESSIONE, PER LA DURATA DI CINQUE ANNI, DELLA GESTIONE E CONDUZIONE DELL\u2019IMPIANTO SPORTIVO COMUNALE \u2013 CAMPI DA TENNIS E DEI LOCALI ANNESSI \u2013 SITO IN ISCHIA ALLA VIA LUNGOMARE CRISTOFORO COLOMBO, AI SENSI DEL COMBINATO DISPOSTO DEGLI ARTT. 186, 71 E 108 DEL D.LGS. N. 36/2023. APPROVAZIONE ATTI DI GARA.",
             "DECISIONE A CONTRARRE PER LA CONCESSIONE PATRIMONIALE DELL\u2019IMMOBILE DENOMINATO \u201CANTICO MERCATO ISCHITANO\u201D \u2013 INDIZIONE PROCEDURA DI EVIDENZA PUBBLICA E APPROVAZIONE ATTI DI GARA.",
             "BOX MERCATO COMUNALE N. 3 SITO ALLA VIA MORGIONI \u2013 COMPLESSO POLIFUNZIONALE. APPROVAZIONE DELLO SCHEMA DI RATEIZZO DELLE SOMME DOVUTE ALL\u2019ENTE",
-            "LEGITTIMAZIONE ED AFFRANCAZIONE DEL DIRITTO DI ENFITEUSI IN FAVORE AL SIG. SCOTTI GIOVANNI. APPROVAZIONE PREZZO DI AFFRANCAZIONE ED ADEMPIMENTI CONSEQUENZIALI.",
             "DELIBERA DI G.C. N. 78 DEL 17.07.2024. IMPEGNO DI SPESA PER ONERI DI MANUTENZIONE E CUSTODIA DELL\u2019IMMOBILE COMUNALE CHIESA DI SANTA MARIA DELLE GRAZIE IN SAN PIETRO. ADEMPIMENTI CONSEQUENZIALI.",
             "IMMOBILE SITO ALLA VIA TRAVERSA LUIGI MAZZELLA N\u00B0 1. APPROVAZIONE DELLO SCHEMA DI RATEIZZO DELLE SOMME DOVUTE ALL\u2019ENTE",
             "LEGITTIMAZIONE ED AFFRANCAZIONE DEL DIRITTO DI ENFITEUSI. RICHIEDENTI SIGG. FERRANDINO CRISTINA, FERRANDINO TERESA E FERRANDINO GIOVANNI. APPROVAZIONE PREZZO DI AFFRANCAZIONE ED ADEMPIMENTI CONSEQUENZIALI.",
-            "LEGITTIMAZIONE ED AFFRANCAZIONE DEL DIRITTO DI ENFITEUSI. RICHIEDENTE SIG. BUONO MATTIA. APPROVAZIONE PREZZO DI AFFRANCAZIONE ED ADEMPIMENTI CONSEQUENZIALI.",
             "RICHIESTA RIMBORSO SOMME PER L\u2019AFFRANCAZIONE DEL DIRITTO DI ENFITEUSI IN DIRITTO DI PIENA PROPRIET\u00C0. IMPEGNO SPESA.",
             "RINNOVO DI CONCESSIONE IN USO DELLA STRUTTURA COMUNALE CAMPI DI BOCCE \u201CLIDO\u201D. CONCESSIONE TRIENNALE GRATUITA ALL\u2019ASSOCIAZIONE \u201CBOCCIOFILA ISOLA D\u2019ISCHIA\u201D APPROVAZIONE DELLO SCHEMA DI CONVENZIONE"
           ],
@@ -11773,7 +11597,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 15,
+              "item_count": 14,
               "files_not_loaded": 7,
               "items": [
                 {
@@ -11890,11 +11714,6 @@
                 {
                   "title": "RELAZIONI E REPORT SULLA QUALITA\u0027 DELL\u0027ARIA - ARPA CAMPANIA",
                   "published_on": "2025-07-07",
-                  "documents": []
-                },
-                {
-                  "title": "DELIEBRA C.C. N. 13/2023 - NOMINA COMPONENTI DELLA COMMISIONE PAESAGGIO PER IL TRIENNIO 2023 \u2013 2026",
-                  "published_on": "2023-05-12",
                   "documents": []
                 }
               ]
@@ -24001,9 +23820,7 @@
               ]
             }
           ],
-          "without_period": [
-            "MOBILIT\u00C0 VOLONTARIA AREA 4 PER N. 1 POSTO DI ISTRUTTORE, PUBBLICAZIONE GRADUATORIA PROVVISORIA"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -24040,27 +23857,12 @@
         },
         {
           "dataset": "A08",
-          "outcome": "found",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://santanastasia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=31830\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=31831",
             "https://santanastasia.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=31830\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=31831"
           ],
-          "editions": [
-            {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "CON RIFERIMENTO ALL\u0027AVVISO REGIONALE PER LE GRADUATORIE ERP 2026, SI RENDE NOTO CHE PER 369 DOMANDE \u00C8 NECESSARIO IL SOCCORSO ISTRUTTORIO E CHE LO STESSO SAR\u00C0 EFFETTUATO DALL\u00278 AL 24 LUGLIO PV ESCLUSIVAMENTE TRAMITE LA PIATTAFORMA ERP REGIONALE. DI SEGUITO IL LINK CONTENENTE L\u2019ELENCO DELLE DOMANDE ABILITATE E I MODELLI DA COMPILARE: HTTPS://WWW.TERRITORIO.REGIONE.CAMPANIA.IT/NEWS-BLOG/AVVISO-ERP-2026/SOCCORSO-ISTRUTTORIO",
-                  "published_on": "2026-07-09",
-                  "documents": []
-                }
-              ]
-            }
-          ],
+          "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -24986,30 +24788,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "PROCEDURA DI SELEZIONE PER LA PROGRESSIONE TRA LE AREE ( EX ARTICOLO 52, COMMA 1-BIS, DEL DECRETO LEGISLATIVO N. 165/2001) RISERVATA AI DIPENDENTI A TEMPO INDETERMINATO DEL COMUNE DI SAN VITALIANO DI N. 1 DIPENDENTE PER LA PROGRESSIONE DA ISTRUTTORE AMMINISTRATIVO A FUNZIONARIO AMMINISTRATIVO DA ASSEGNARE AL SETTORE GIURIDICO AMMINISTRATIVO. AVVIO PROCEDURA ED APPROVAZIONE BANDO DI SELEZIONE IN ESECUZIONE DEL PIAO 2026/2028 SEZIONE 3.3. \u0022FABBISOGNO DEL PERSONALE\u0022 ADOTTATO CON DELIBERAZIONE N. 49/2026 DEL 22/05/2026. PRESA D\u0027ATTO VERBALI COMMISSIONE.APPROVAZIONE NUOVO CONTRATTO DI LAVORO CON LA DIPENDENTE DOTT.SSA MARIANGELA DI MAIO",
-                  "published_on": "2026-06-24",
-                  "documents": [
-                    {
-                      "url": "https://sanvitaliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11002802\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00273 24 06 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sanvitaliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11002803\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione DG firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://sanvitaliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11002804\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "contratto di maio",
-                      "format": "DOCX"
-                    }
-                  ]
-                },
                 {
                   "title": "PROCEDURA DI SELEZIONE PER LA PROGRESSIONE TRA LE AREE ( EX ARTICOLO 52, COMMA 1-BIS, DEL DECRETO LEGISLATIVO N. 165/2001) RISERVATA AI DIPENDENTI A TEMPO INDETERMINATO DEL COMUNE DI SAN VITALIANO DI N. 1 DIPENDENTE PER LA PROGRESSIONE DA ISTRUTTORE AMMINISTRATIVO A FUNZIONARIO AMMINISTRATIVO DA ASSEGNARE AL SETTORE GIURIDICO AMMINISTRATIVO. AVVIO PROCEDURA ED APPROVAZIONE BANDO DI SELEZIONE IN ESECUZIONE DEL PIAO 2026/2028 SEZIONE 3.3. \u0022FABBISOGNO DEL PERSONALE\u0022 ADOTTATO CON DELIBERAZIONE N. 49/2026 DEL 22/05/2026. NOMINA COMMISSIONE.CORREZIONE MATERIALE DETERMINAZIONE N. GENERALE 255/N. SETT. 85 DEL 15/06/2026.",
                   "published_on": "2026-06-15",
@@ -25069,7 +24850,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 9,
+              "item_count": 8,
               "files_not_loaded": 5,
               "items": [
                 {
@@ -25096,11 +24877,6 @@
                 {
                   "title": "ESECUZIONE DELLA DELIBRAZIONE DI G.C. N. 89/2025 DI ADOZIONE DEL PIAO 2025/2027 SEZIONE 3.3 PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE. PRESA D\u0027ATTO TRATTENIMENTO IN SERVIZIO AI SENSI DELL\u2019ART. 1 COMMA 165 DELLA LEGGE DI BILANCIO 2025, 30 DICEMBRE 2024, N. 207 DELLA DIPEDENTE PATRIZIA BELLUCCIO. APPROVAZIONE NUOVO CONTRATTO DI LAVORO.",
                   "published_on": "2026-01-08",
-                  "documents": []
-                },
-                {
-                  "title": "PROCEDURA DI SELEZIONE PER LA PROGRESSIONE TRA LE AREE ( EX ARTICOLO 52, COMMA 1-BIS, DEL DECRETO LEGISLATIVO N. 165/2001) RISERVATA AI DIPENDENTI A TEMPO INDETERMINATO DEL COMUNE DI SAN VITALIANO DI N. 1 DIPENDENTE PER LA PROGRESSIONE DA ISTRUTTORE DI VIGILANZA A FUNZIONARIO ELEVATA QUALIFICAZIONE (PROFILO VIGILANZA) DA ASSEGNARE AL SETTORE VIGILANZA, IN ESECUZIONE DEL PIAO 2025/2027 SEZIONE 3.3. \u0022FABBISOGNO DEL PERSONALE\u0022 ADOTTATO CON DELIBERAZIONE N. 89/2025 DEL 09/09/2025. PRESA D\u0027ATTO VERBALI\u0027 COMMISSIONE.APPROVAZIONE NUOVO CONTRATTO DI LAVORO CON IL DIPENDENTE DOTT. CIARLEGLIO CRISTIANO.",
-                  "published_on": "2025-11-12",
                   "documents": []
                 },
                 {
@@ -26876,7 +26652,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -26897,27 +26673,6 @@
                     {
                       "url": "https://sanvitaliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11678363\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "ORDINANZA POLVERI SOTTILI 2025. N. 18",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "LIQUIDAZIONE SPESA A SEGUITO DI AFFIDAMENTO DIRETTO ALL\u2019ING. CLAUDIO DELLA ROCCA PER LA REDAZIONE DELLA RELAZIONE TECNICO DESCRITTIVA DELLE INDAGINI PRELIMINARI EX ART. 242, COMMA 2, DEL D.LGS. 152/2006 E S.M.I. \u2013 ISOLA ECOLOGICA - CIG: B8A4040D73",
-                  "published_on": "2026-10-27",
-                  "documents": [
-                    {
-                      "url": "https://sanvitaliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11499035\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00464 21 10 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sanvitaliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11499036\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestazione Liquidazione firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://sanvitaliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11499037\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione DG firma digitale",
                       "format": "P7M"
                     }
                   ]
@@ -27913,7 +27668,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -28030,17 +27785,6 @@
                       "url": "https://scisciano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8763529\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Verbale n. 13 del 11.05.2026 signed",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Proroga dell\u2019incarico a tempo determinato e pieno conferito all\u2019 Ing. Rosa Fusco ai sensi dell\u2019art. 110, comma 1, del D.Lgs. n. 267/2000 e conferma dell\u2019incarico di Responsabile del Servizio Urbanistica, con attribuzione delle funzioni di cui all\u2019art. 107 del medesimo decreto.",
-                  "published_on": "2026-11-17",
-                  "documents": [
-                    {
-                      "url": "https://scisciano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8735528\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Decreto n. 00013/2026",
-                      "format": "P7M"
                     }
                   ]
                 }
@@ -30484,7 +30228,6 @@
             }
           ],
           "without_period": [
-            "UTILIZZO GRADUATORIA COMUNE DI META - ASSUNZIONE UNITA\u0027 PROFILO ISTRUTTORE CONTABILE",
             "REGOLAMENTO CONCERNENTE MODIFICHE AL DECRETO DEL PRESIDENTE DELLA REPUBBLICA 16 APRILE 2013, N. 62, RECANTE: \u00ABCODICE DI COMPORTAMENTO DEI DIPENDENTI PUBBLICI, A NORMA DELL\u0027ARTICOLO 54 DEL DECRETO LEGISLATIVO 30 MARZO 2001, N. 165\u00BB.",
             "PROGRAMMAZIONE FABBISOGNI DEL PERSONALE - MODIFICA"
           ],
@@ -30801,7 +30544,6 @@
           ],
           "without_period": [
             "CONCESSIONE IN USO NON ESCLUSIVA DI INFRASTRUTTURE SOTTERRANEE, DI PROPRIET\u00C0 COMUNALE, ATTE AD OSPITARE RETI DI COMUNICAZIONE ELETTRONICA E CAVI IN FIBRA OTTICA - STIPULAZIONE ATTO CONCESSIONE",
-            "AVVISO PER APERTURA DEI TERMINI PER LA PRESENTAZIONE DELLA DOMANDA PER L\u2019INSERIMENTO NELL\u2019ANAGRAFE DEL FABBISOGNO ABITATIVO E NELLE RELATIVE GRADUATORIE DEGLI AVENTI DIRITTO ALL\u2019ASSEGNAZIONE DI ALLOGGI ERP",
             "APPROVAZIONE DELL\u2019AGGIORNAMENTO ORDINARIO DELL\u2019INVENTARIO E DEL PATRIMONIO COMUNALE AL 31.12.2025",
             "OGGETTO: ASTA PUBBLICA PER LA CONCESSIONE PER MESI 36 DI LOTTI AUTONOMA-MENTE FUNZIONALI IN CUI \u00C8 DIVISA LA PORZIONE DELLA EX S.S. 145 SORRENTINA NEL TRATTO COMPRESO TRA IL KM 13,270 E 15,300, CAPISALDI DI INIZIO E FINE SVINCOLO DI POZZANO INNESTO VARCO DI SICUREZZA GALLERIA S. MARIA DI POZZANO, PER SOSTA VEICOLI - LOTTI 1 E 2 \u2013 PUBBLICAZIONE QUESITI.",
             "BANDO D\u2019ASTA PUBBLICA PER LA CONCESSIONE PER MESI 36 DI LOTTI AUTONOMAMENTE FUNZIONALI IN CUI \u00C8 DIVISA LA PORZIONE DELLA EX S.S. 145 SORRENTINA NEL TRATTO COMPRESO TRA IL KM 13,270 E 15,300, CAPISALDI DI INIZIO E FINE SVINCOLO DI POZZANO INNESTO VARCO DI SICUREZZA GALLERIA S. MARIA DI POZZANO, PER SOSTA VEICOLI \u2013 LOTTO 1 E LOTTO 2 [COME DISPOSTO CON DETERMINAZIONE N. 492/2025].",

@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Perlo"
+landing_page: https://www.comune.perlo.cn.it/servizi/amministrazione-trasparente-dett/73/Bilancio-preventivo-e-consuntivo/interni_13
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/090820238117_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202381120_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/09152023115310_COMUNE_DI_PERLO.rtf
+        declared_format: null
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202381028_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202381057_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

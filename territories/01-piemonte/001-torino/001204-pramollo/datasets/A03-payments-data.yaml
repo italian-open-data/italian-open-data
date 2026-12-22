@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pramollo"
+landing_page: https://www.comune.pramollo.to.it/servizi/amministrazione-trasparente-dett/87/Dati-sui-pagamenti/interni_17
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pramollo.to.it/cgi-bin/trasparenza/06122026152853_COMUNE_DI_PRAMOLLO.CSV
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.pramollo.to.it/cgi-bin/trasparenza/01212026101141_COMUNE_DI_PRAMOLLO.xlsx
+        declared_format: XLSX
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.pramollo.to.it/cgi-bin/trasparenza/01212026101115_COMUNE_DI_PRAMOLLO.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'pagamenti al 31/12/2019'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

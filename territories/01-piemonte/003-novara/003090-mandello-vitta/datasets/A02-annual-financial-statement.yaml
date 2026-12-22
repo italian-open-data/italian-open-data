@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mandello Vitta"
+landing_page: https://comune.mandellovitta.no.it/amministrazione-trasparente/sezioni/3241335-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4779439/01_Conto_del_bilancio_entrate_2024.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4779440/02_Conto_del_bilancio_entrate_%28riepilogo_titoli%29_2024.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4779441/03_Conto_del_bilancio_spese_2024.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

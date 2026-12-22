@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "040001",
@@ -15310,8 +15310,8 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 64,
-      "links_working": 64,
+      "links_total": 62,
+      "links_working": 62,
       "datasets": [
         {
           "id": "A01",
@@ -15731,8 +15731,8 @@
           "expected_latest_due_date": "2026-05-01",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 9,
-          "links_working": 9,
+          "links_total": 7,
+          "links_working": 7,
           "available_anywhere": true,
           "record_file": "territories/08-emilia-romagna/040-forli-cesena/040041-san-mauro-pascoli/datasets/A09-public-works-programme.yaml",
           "link_problems": [],

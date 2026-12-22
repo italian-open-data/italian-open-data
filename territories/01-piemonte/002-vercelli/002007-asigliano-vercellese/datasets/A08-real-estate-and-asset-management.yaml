@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Asigliano Vercellese"
+landing_page: https://www.comune.asiglianovercellese.vc.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/riepilogo-fabbricati-406123-31-253-9dc6995d336f4f6cd03407c51e272c8e
+        declared_format: PDF
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/riepilogo-terreni-406122-31-253-d9c16ac629f4cdea0a3f24c9e5d09437
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/patrimonio-immobiliare-387037-31-253-8f522ea7ff3f02943c1933f4f04c792c
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/piano-alienazioni-e-valorizzazioni-immobiliari-2018-2020-101967-31-253-ab97f69c3fd0e76f6445b42094d87377
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

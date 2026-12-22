@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mercenasco"
+landing_page: https://www.comune.mercenasco.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.mercenasco.to.it/it-it/download/10-ottobre-2026-524240-31-1045-394edcba8595b018a1dd717ca8395d25
+        declared_format: PDF
+      - url: https://www.comune.mercenasco.to.it/it-it/download/11-novembre-2026-528531-31-1045-4d7a618c6b8ea9c41bf263fa78701f4c
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.mercenasco.to.it/it-it/download/07-luglio-2026-520775-31-1045-735475167a82a18d23447c3003ca8054
+        declared_format: PDF
+      - url: https://www.comune.mercenasco.to.it/it-it/download/08-agosto-2026-520777-31-1045-64cfe8602341567f816583ca67647637
+        declared_format: PDF
+      - url: https://www.comune.mercenasco.to.it/it-it/download/09-settembre-2026-520778-31-1045-cc62e5b21b9485f2d532c156f5eb54e3
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.mercenasco.to.it/it-it/download/04-aprile-2026-496996-31-1045-6db28cd7755161f6f92b886e297fc8bd
+        declared_format: PDF
+      - url: https://www.comune.mercenasco.to.it/it-it/download/05-maggio-2026-496997-31-1045-fd43ffe180ba2208160d4e16ae45404f
+        declared_format: PDF
+      - url: https://www.comune.mercenasco.to.it/it-it/download/06-giugno-2026-503912-31-1045-c045345ce6422964a5d49c1a7fa60b1f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

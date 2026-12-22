@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -4886,7 +4886,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 18,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -5175,16 +5175,6 @@
                 {
                   "title": "ZONE A DESTINAZIONE PRODUTTIVA D1-D2 DEL PRG. VARIANTE NON SOSTANZIALE AL PIANO REGOLATORE GENERALE EX ART.12 CO.3 LETT. E) BIS E LETT. E) QUATER L.R. 20/2001. ESAME E PRONUNCIA SULLE OSSERVAZIONI. APPROVAZIONE DEFINITIVA. #variante non sostanziale al PRG # zone D",
                   "published_on": "2026-01-07",
-                  "documents": []
-                },
-                {
-                  "title": "REDAZIONE DEL PUG \u2013 REDAZIONE DEL PIANO ATTUATIVO ZONE D DEL PRG. COMPARTO UMI 1. AFFIDAMENTO SERVIZI TECNICI. IMPEGNO DI SPESA. CIG: B96E38627B #Servizi tecnici #Arch. Andreassi",
-                  "published_on": "2025-12-30",
-                  "documents": []
-                },
-                {
-                  "title": "REDAZIONE DEL PUG - INVARIANTI STRUTTURALI. ADEGUAMENTO DEL PRG AL PPTR - AFFIDAMENTO SERVIZI TECNICI RELATIVI AD ATTIVIT\u00C0 ARCHEOLOGICA AL DOTT. DOMENICO TAMBORRINO. IMPEGNO DI SPESA. CIG B984CE267E #Servizi tecnici # Dott. Tamborrino",
-                  "published_on": "2025-12-29",
                   "documents": []
                 },
                 {

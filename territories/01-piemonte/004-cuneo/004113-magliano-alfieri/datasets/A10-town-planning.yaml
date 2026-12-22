@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Magliano Alfieri"
+landing_page: https://www.comune.maglianoalfieri.cn.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/norme-di-attuazione-prgc-vigenti-coordinate-agg-agosto-2014-pdf-57367-31-758-4ae1684a67a4a363802c851e17a42dfb
+        declared_format: PDF
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/magliano-var7-c5-def-norme-giu14-pdf-57139-31-758-69370e244549468f631132ef0d86139b
+        declared_format: PDF
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/magliano-var7-c5-def-giu14-tav3-pdf-57450-31-758-60efcba81b9aed07a172b8f0187f755b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torino"
+landing_page: https://trasparenza.comune.torino.it/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.torinovivibile.it/wp-content/uploads/2021/06/PianoResilienzaClimatica_TORINO.pdf
+        declared_format: PDF
+      - url: https://www.torinovivibile.it/wp-content/uploads/2022/03/Piano-gestione-sostenibile-acque-in-ambito-urbano_CWC.pdf
+        declared_format: PDF
+      - url: https://servizi.comune.torino.it/consiglio/prg/documenti1/atti/testi/2018_05923.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

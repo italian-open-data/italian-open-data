@@ -17,10 +17,6 @@ editions:
     distributions:
       - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/Programma%20triennale%20opere%20pubbliche%202023-2025.PDF
         declared_format: PDF
-      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/GC-2023-00052.pdf
-        declared_format: PDF
-      - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/GC-2023-00053.pdf
-        declared_format: PDF
   - period: "2022"
     distributions:
       - url: https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/CC-2022-00036-A2%201.PDF

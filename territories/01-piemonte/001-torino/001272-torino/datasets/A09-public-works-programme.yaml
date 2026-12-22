@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torino"
+landing_page: https://trasparenza.comune.torino.it/bandi-gara-contratti/atti-relativi-programmazione-lavori-opere-servizi-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.comune.torino.it/media/2667/download
+        declared_format: PDF
+      - url: https://trasparenza.comune.torino.it/media/2668/download
+        declared_format: PDF
+      - url: https://trasparenza.comune.torino.it/media/2669/download
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.comune.torino.it/media/2670/download
+        declared_format: PDF
+      - url: https://trasparenza.comune.torino.it/media/1791/download
+        declared_format: null
+      - url: https://trasparenza.comune.torino.it/media/1792/download
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.comune.torino.it/media/1787/download
+        declared_format: null
+      - url: https://trasparenza.comune.torino.it/media/1788/download
+        declared_format: null
+      - url: https://trasparenza.comune.torino.it/media/1789/download
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

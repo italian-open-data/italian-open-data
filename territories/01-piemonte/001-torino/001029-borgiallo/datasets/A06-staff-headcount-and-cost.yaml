@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgiallo"
+landing_page: https://www.comune.borgiallo.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-2025-2027-421233-31-924-a09d091c32069d4bb73e6244bffe7e8f
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-2025-2027-allegati-421235-31-924-c1bd552df6232e4cc3f2b747821d4de4
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/conto-annuale-anno-2025-509670-31-924-05ab869d71e5aa0e36974b0d5051c41a
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-2024-2026-362660-31-924-bbb94f9f8190cc03b035bcb786b44491
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/conto-annuale-del-personale-anno-2024-458936-31-924-223332f54aa476ea8c528cc7220da1c1
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/relazione-al-conto-annuale-del-personale-competenza-anno-2024-435116-31-924-cb59fadd35619e8d6387e79712b91ca8
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.borgiallo.to.it/it-it/download/conto-annuale-anno-2023-409073-31-924-f1af2cebd734d6e470825e7039b52ae9
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/relazione-al-conto-annuale-del-personale-competenza-anno-2023-382827-31-924-032bd45fb5ebd017a6804e49ca9041eb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

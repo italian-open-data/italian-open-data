@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "017001",
@@ -1781,11 +1781,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/017-brescia/017004-alfianello",
-      "publication_index": 67,
+      "publication_index": 69.1,
       "coverage_index": 100,
       "census_progress": 36.7,
       "categories": {
-        "A": 67,
+        "A": 69.1,
         "B": null,
         "C": null
       },
@@ -2240,13 +2240,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 49.2,
+          "score": 76.9,
           "availability": {
             "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 18,
             "max": 25
           },
           "license": {
@@ -2255,8 +2255,8 @@
           },
           "latest_listed_period": "current",
           "latest_available_period": "current",
-          "best_format": "BINARY",
-          "format_class": "none",
+          "best_format": "XLSX",
+          "format_class": "spreadsheet",
           "links_total": 3,
           "links_working": 3,
           "available_anywhere": true,
@@ -58785,18 +58785,26 @@
       "region": "Lombardia",
       "size_class": "medium",
       "directory": "territories/03-lombardia/017-brescia/017092-lonato-del-garda",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "unreachable",
+        "problem": "website: no answer within 25 s",
+        "surveyed_at": "2026-12-22T16:49:29+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -58808,8 +58816,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -58817,7 +58826,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A02",
@@ -58827,8 +58838,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -58836,7 +58848,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A03",
@@ -58846,8 +58860,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -58855,7 +58870,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A04",
@@ -58865,8 +58882,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -58874,7 +58892,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A05",
@@ -58884,8 +58904,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -58893,7 +58914,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A06",
@@ -58903,8 +58926,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -58912,7 +58936,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A07",
@@ -58922,8 +58948,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -58931,7 +58958,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A08",
@@ -58941,8 +58970,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -58950,7 +58980,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A09",
@@ -58960,8 +58992,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -58969,7 +59002,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A10",
@@ -58979,14 +59014,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A11",
@@ -58996,14 +59034,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A12",
@@ -59013,8 +59054,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -59022,7 +59064,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B01",
@@ -59032,14 +59076,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B02",
@@ -59049,14 +59096,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B03",
@@ -59066,8 +59116,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -59075,7 +59126,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B04",
@@ -59085,14 +59138,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B05",
@@ -59102,14 +59158,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B06",
@@ -59119,14 +59178,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B07",
@@ -59136,14 +59198,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B08",
@@ -59153,14 +59218,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B09",
@@ -59170,14 +59238,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/017-brescia/017092-lonato-del-garda/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "C01",
@@ -63151,11 +63222,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/017-brescia/017099-mairano",
-      "publication_index": 65.1,
+      "publication_index": 64.9,
       "coverage_index": 100,
       "census_progress": 40,
       "categories": {
-        "A": 65.1,
+        "A": 64.9,
         "B": null,
         "C": null
       },
@@ -63165,8 +63236,8 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 71,
-      "links_working": 71,
+      "links_total": 70,
+      "links_working": 70,
       "datasets": [
         {
           "id": "A01",
@@ -63517,7 +63588,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 67,
+          "score": 63.7,
           "availability": {
             "points": 30,
             "max": 30
@@ -63531,7 +63602,7 @@
             "max": 25
           },
           "completeness": {
-            "points": 10,
+            "points": 6.7,
             "max": 10
           },
           "license": {
@@ -63544,8 +63615,8 @@
           "expected_latest_due_date": "2026-03-01",
           "best_format": "BINARY",
           "format_class": "none",
-          "links_total": 3,
-          "links_working": 3,
+          "links_total": 2,
+          "links_working": 2,
           "available_anywhere": true,
           "record_file": "territories/03-lombardia/017-brescia/017099-mairano/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],

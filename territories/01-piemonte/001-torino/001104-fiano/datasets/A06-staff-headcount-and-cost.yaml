@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fiano"
+landing_page: https://www.comune.fiano.to.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.fiano.to.it/it-it/download/organigramma-2026-pdf-483262-31-999-aeb1f8ed77a5504db9676b2990b75744
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.fiano.to.it/it-it/download/organigramma-2025-431005-31-999-2893a58f2919c78917aa87417df1124a
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/modello-2025-c-3001-1-raln-pdf-521371-31-999-8cde1748f96e6cd4fcc8de2556cf57d2
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/costo-personale-fiano-2025-pdf-522586-31-999-3775ad8c701f34e36f50cc7ce230dbbd
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.fiano.to.it/it-it/download/organigramma-2024-387824-31-999-aa3f65826513f5ab058aea52f7f90357
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/modello-2024-c-3001-1-raln-pdf-521375-31-999-0bc13f3389ce741a7799878b56f89100
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/costo-personale-fiano-2024-pdf-522585-31-999-117d9b42450a2c1b8085ca980ae6aaeb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

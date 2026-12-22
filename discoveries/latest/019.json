@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -4548,56 +4548,6 @@
             "https://casalbuttano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=11940\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=11941"
           ],
           "editions": [
-            {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "CONTRATTO DI COMODATO MODALE DI IMMOBILE IN VIA JACINI, 23 CON LA SIG.RA NODELLO RITA. RINNOVO PER IL PERIODO 01.09.2026-31.08.2027.",
-                  "published_on": "2026-06-29",
-                  "documents": [
-                    {
-                      "url": "https://casalbuttano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13905131\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 26 06 2026 09 36 13.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://casalbuttano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13905132\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "2026 all. comodato d\u0027uso gratuito Nodello",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2025",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "CONTRATTO DI COMODATO MODALE DI IMMOBILE IN VIA JACINI, 23 CON LA SIG.RA NODELLO RITA. RINNOVO PER IL PERIODO 01.09.2025-31.08.2026.",
-                  "published_on": "2025-07-04",
-                  "documents": [
-                    {
-                      "url": "https://casalbuttano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11477705\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 02 07 2025 13 23 21.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://casalbuttano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11477706\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "2025 all. comodato d\u0027uso gratuito Nodello",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
             {
               "period": "2024",
               "whole_year": false,
@@ -21354,7 +21304,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -21389,17 +21339,6 @@
                     {
                       "url": "https://offanengo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=2642380\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Delibera di Giunta n. 00026/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA DELLA COMMISSIONE ESAMINATRICE RELATIVA ALLA PROCEDURA DI MOBILIT\u00C0 VOLONTARIA AI SENSI DELL\u0027ART. 30 DEL D. LGS. 165/2001 PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI N. 1 POSTO DI \u0022ISTRUTTORE AMMINISTRATIVO\u0022 AREA DEGLI ISTRUTTORI (EX CATEGORIA C).",
-                  "published_on": "2026-07-01",
-                  "documents": [
-                    {
-                      "url": "https://offanengo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=2925788\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00268/2026",
                       "format": "P7M"
                     }
                   ]
@@ -24286,7 +24225,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -24297,39 +24236,6 @@
                       "url": "https://pievedolmi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25092122\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Decreto Conferimento Incarico G.R",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DETERMINAZIONE DEL RESPONSABILE DEL SETTORE AMMINISTRATIVO N. 43/2026 - COPERTURA DI N.1 POSTO DI ISTRUTTORE AMMINISTRATIVO, AREA DEGLI ISTRUTTORI, A TEMPO PIENO E INDETERMINATO MEDIANTE UTILIZZO DELLA GRADUATORIA DEL CONCORSO PUBBLICO INDETTO DAL COMUNE DI GAVARDO (BS). PRESA D\u0027ATTO DEL PERFEZIONAMENTO DELL\u0027ACCORDO AI SENSI DELL\u0027ART. 3, COMMA 61, DELLA LEGGE N.350/2003, RICORRENZA DEI PRESUPPOSTI DI CUI ALL\u0027ART. 17, COMMA 1-BIS DEL D.L. N.162/2019 E APPROVAZIONE DELLE MODALIT\u00C0 DI INTERPELLO CONTESTUALE DEI CANDIDATI IDONEI",
-                  "published_on": "2026-09-30",
-                  "documents": [
-                    {
-                      "url": "https://pievedolmi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26722895\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione AMM n. 00043/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "DELIBERAZIONE DELLA GIUNTA COMUNALE N.24/2026 - PRESA D\u0027ATTO DELLE DIMISSIONI VOLONTARIE PER COLLOCAMENTO IN QUIESCENZA DEL DOTT. FRANCO POZZARI, DIPENDENTE A TEMPO PIENO E INDETERMINATO",
-                  "published_on": "2026-09-30",
-                  "documents": [
-                    {
-                      "url": "https://pievedolmi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26722880\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00024/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "DETERMINAZIONE DEL RESPONSABILE DEL SETTORE AMMINISTRATIVO N. 43/2026 - COPERTURA DI N.1 POSTO DI ISTRUTTORE AMMINISTRATIVO, AREA DEGLI ISTRUTTORI, A TEMPO PIENO E INDETERMINATO MEDIANTE UTILIZZO DELLA GRADUATORIA DEL CONCORSO PUBBLICO INDETTO DAL COMUNE DI GAVARDO (BS). PRESA D\u0027ATTO DEL PERFEZIONAMENTO DELL\u0027ACCORDO AI SENSI DELL\u0027ART. 3, COMMA 61, DELLA LEGGE N.350/2003, RICORRENZA DEI PRESUPPOSTI DI CUI ALL\u0027ART. 17, COMMA 1-BIS DEL D.L. N.162/2019 E APPROVAZIONE DELLE MODALIT\u00C0 DI INTERPELLO CONTESTUALE DEI CANDIDATI IDONEI",
-                  "published_on": "2026-09-09",
-                  "documents": [
-                    {
-                      "url": "https://pievedolmi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26602091\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione AMM n. 00043/2026",
-                      "format": "P7M"
                     }
                   ]
                 }
@@ -24361,11 +24267,7 @@
               ]
             }
           ],
-          "without_period": [
-            "DELIBERAZIONE DELLA GIUNTA COMUNALE N.24/2026 - PRESA D\u0027ATTO DELLE DIMISSIONI VOLONTARIE PER COLLOCAMENTO IN QUIESCENZA DEL DOTT. FRANCO POZZARI, DIPENDENTE A TEMPO PIENO E INDETERMINATO",
-            "NOMINA RESPONSABILE DELLA GESTIONE DOCUMENTALE E DELLA CONSERVAZIONE DIGITALE DIPENDENTE E.R.",
-            "NOMINA A MESSO COMUNALE E MESSO NOTIFICATORE DIPENDENTE F.Z.\u2013 DECORRENZA 22.03.2023"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -33028,7 +32930,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -33048,22 +32950,6 @@
                     {
                       "url": "https://soncino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5312449\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00011/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "CESSIONE DIRITTO DI PROPRIETA\u0027 AREA GIA\u0027 CONCESSA IN DIRITTO DI SUPERFICIE AL SIG. BREVI PIETRO",
-                  "published_on": "2026-02-03",
-                  "documents": [
-                    {
-                      "url": "https://soncino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5312450\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00026 19 01 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://soncino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5312452\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00026/2026",
                       "format": "P7M"
                     }
                   ]
@@ -33104,12 +32990,9 @@
             }
           ],
           "without_period": [
-            "RIMOZIONE VINCOLI SUGLI IMMOBILI REALIZZATI NEL PEEP DALLA SOCIETA\u0027 COOPERATIVA IL TETTO IN VIA NOBILINI SIG. ZANABONI MARIO",
             "MODIFICA CONTRATTO DEI SERVIZI DI MANUTENZIONE ORDINARIA DEL VERDE PUBBLICO, MANUTENZIONE DELLE AREE CIMITERIALI E PULIZIA ORDINARIA DEGLI SPAZI PUBBLICI. RIDETERMINAZIONE IMPORTI E CONSEGUENTE RETTIFIICA DEGLI IMPEGNI DI SPESA. RETTIFICA DETERMINAZIONE N. 244/2025",
             "AGGIUDICAZIONE VENDITA DI AREA DI PROPRIET\u00C0 COMUNALE SITA IN LOCALITA\u0027 ISENGO, FG. 14 MAPP. 255 PARTE A SEGUITO DI ASTA PUBBLICA",
-            "AVVISO DI ASTA PUBBLICA PER ALIENAZIONE DI AREA DI PROPRIET\u00C0 COMUNALE SITA IN LOCALITA\u0027 ISENGO, FG. 14 MAPP. 255 PARTE",
-            "VENDITA AREA AL SIGNOR RICCARDO BIANCHI IN VIA NUOVA \u2013 LOC. ISENGO: INDIVIDUAZIONE CATASTALE DELL\u0027AREA ED AUTORIZZAZIONE ALLA STIPULA NOTARILE",
-            "RIMOZIONE VINCOLI SUGLI IMMOBILI REALIZZATI NEL PEEP DALLA COOPERATIVA EDILIZIA G. BELFANTI SOC. COOP. A.R.L. ED ASSEGNATA ALLA SIG.RA ZANCHIN MARIA ROSA \u2013 PROPRIETA\u0027 BRAY MONICA, BRAY LUCA GINO, BRAY PAOLA"
+            "AVVISO DI ASTA PUBBLICA PER ALIENAZIONE DI AREA DI PROPRIET\u00C0 COMUNALE SITA IN LOCALITA\u0027 ISENGO, FG. 14 MAPP. 255 PARTE"
           ],
           "without_period_withheld": 0,
           "withheld_formats": []

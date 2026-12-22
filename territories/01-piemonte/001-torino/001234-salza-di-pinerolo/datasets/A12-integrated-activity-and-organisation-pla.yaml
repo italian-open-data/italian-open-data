@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Salza di Pinerolo"
+landing_page: https://www.comune.salzadipinerolo.to.it/servizi/amministrazione-trasparente-dett/1/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/interni_1
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.salzadipinerolo.to.it/cgi-bin/trasparenza/04142026125235_COMUNE_DI_SALZA_DI_PINEROLO.P7M
+        declared_format: null
+      - url: https://www.comune.salzadipinerolo.to.it/cgi-bin/trasparenza/04142026125246_COMUNE_DI_SALZA_DI_PINEROLO.PDF
+        declared_format: PDF
+      - url: https://www.comune.salzadipinerolo.to.it/cgi-bin/trasparenza/0414202612560_COMUNE_DI_SALZA_DI_PINEROLO.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.salzadipinerolo.to.it/cgi-bin/trasparenza/03262025182524_COMUNE_DI_SALZA_DI_PINEROLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.salzadipinerolo.to.it/cgi-bin/trasparenza/03262025182630_COMUNE_DI_SALZA_DI_PINEROLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.salzadipinerolo.to.it/cgi-bin/trasparenza/182642_GC%2015-2025.pdf.p7m.p7m
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.salzadipinerolo.to.it/cgi-bin/trasparenza/0312202416729_COMUNE_DI_SALZA_DI_PINEROLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.salzadipinerolo.to.it/cgi-bin/trasparenza/0312202416757_COMUNE_DI_SALZA_DI_PINEROLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.salzadipinerolo.to.it/cgi-bin/trasparenza/03122024161531_COMUNE_DI_SALZA_DI_PINEROLO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saluzzo"
+landing_page: https://saluzzo.sipalinformatica.it/atti/AmministrazioneTrasparente.aspx?tipo=8028&LoadFromMenu=S
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pFQCwR5its4R8thfvvG2GFrSqhpBitGN7
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pFQCwR5its4TMAf8M56MVKdhTRco94RVm
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2BftGY2rDoltY_G3EiVjTSw
+        declared_format: null
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2C1bU0VwX49uJtJo9w0PoWqjwocnIp70O
+        declared_format: PDF
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pFQCwR5its4StD_X-NuSmiN1y40P0EMQJ
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-sipal); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

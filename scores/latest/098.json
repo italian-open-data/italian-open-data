@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "098001",
@@ -15812,11 +15812,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/098-lodi/098026-fombio",
-      "publication_index": 66.7,
+      "publication_index": 66.2,
       "coverage_index": 100,
       "census_progress": 36.7,
       "categories": {
-        "A": 66.7,
+        "A": 66.2,
         "B": null,
         "C": null
       },
@@ -16177,13 +16177,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 75,
+          "score": 69,
           "availability": {
             "points": 30,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 2,
             "max": 25
           },
           "timeliness": {
@@ -16202,8 +16202,8 @@
           "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "best_format": "PDF-IMAGE",
+          "format_class": "image",
           "links_total": 7,
           "links_working": 7,
           "available_anywhere": true,
@@ -31376,8 +31376,8 @@
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 61,
-      "links_working": 61,
+      "links_total": 60,
+      "links_working": 60,
       "datasets": [
         {
           "id": "A01",
@@ -31724,8 +31724,8 @@
           "expected_latest_due_date": "2026-03-01",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 6,
-          "links_working": 6,
+          "links_total": 5,
+          "links_working": 5,
           "available_anywhere": true,
           "record_file": "territories/03-lombardia/098-lodi/098048-san-martino-in-strada/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],

@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cossano Canavese"
+landing_page: https://www.comune.cossano.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.cossano.to.it/it-it/download/iii-trimestre-2026-523804-31-990-c8a38ba2f93907e6db74d321c18bae9f
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.cossano.to.it/it-it/download/tassi-assenza-2024-436462-31-990-35a9b3a04bd86f00992658dab70aef64
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 5 more publications whose title gives no period, e.g. 'tassi assenza personale 2 trimestre.xlsx · tasso di assenza del personale periodo 01/01/2026 - 31/12/2026'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

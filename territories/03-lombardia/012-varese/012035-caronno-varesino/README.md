@@ -6,9 +6,9 @@ ISTAT 012035 · Province of Varese · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 48.9 | 91.7 % | 40 % | 34 / 34 |
+| 48.9 | 91.7 % | 40 % | 32 / 32 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -89,7 +89,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2023-Q1 | 2026-Q3 | PDF-TEXT | 4 / 4 | 40 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2025-Q4 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 71.7 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | PDF-TEXT | 7 / 7 | 71.7 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | PDF-TEXT | 5 / 5 | 71.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2022-Q4 | 2026-Q3 | PDF-TEXT | 1 / 1 | 40 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2022 | 2025 | BINARY | 1 / 1 | 32 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2025 | 2026 | BINARY | 6 / 6 | 47.3 |

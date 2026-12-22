@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saluzzo"
+landing_page: https://saluzzo.sipalinformatica.it/atti/AmministrazioneTrasparente.aspx?tipo=8032&LoadFromMenu=S
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pi7M_DGo7zbvXrjgonLZtytq2J_9-G783
+        declared_format: PDF
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pi7M_DGo7zbtwX2efJvgaTeGusTBHPIkM
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pi7M_DGo7zbvejGbzbVvxViaFWunBscCv
+        declared_format: PDF
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pi7M_DGo7zbs7oQrgE2v444WPKWnXYBf1
+        declared_format: PDF
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pi7M_DGo7zbuNkU8F6ITQnNsQbWPF8_sW
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pDJkXlcOEFsNkMCUKsxSLp3-PbRNeVHy4
+        declared_format: PDF
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pDJkXlcOEFsN8IwN9DC8iXm8ZV-xg5015
+        declared_format: PDF
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pDJkXlcOEFsO9exrySnYVSflm35FBH2h-
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-sipal); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

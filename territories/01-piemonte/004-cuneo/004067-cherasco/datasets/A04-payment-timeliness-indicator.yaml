@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cherasco"
+landing_page: https://www.comune.cherasco.cn.it/servizi/amministrazione-trasparente-dett/89/Indicatore-di-tempestivit-c3-a0-dei-pagamenti/interni_17
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.cherasco.cn.it/cgi-bin/trasparenza/05192026122244_COMUNE_DI_CHERASCO.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.cherasco.cn.it/cgi-bin/trasparenza/05192026122214_COMUNE_DI_CHERASCO.pdf
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.cherasco.cn.it/cgi-bin/trasparenza/0519202612222_COMUNE_DI_CHERASCO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

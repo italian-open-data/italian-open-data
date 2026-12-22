@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalvolone"
+landing_page: https://www.comune.casalvolone.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.casalvolone.no.it/it-it/download/pagamenti-ii-trimestre-504782-31-22-0f3be670cb0ff57b948fe84f60c7e32b
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.casalvolone.no.it/it-it/download/pagamenti-i-trimestre-504740-31-22-7bda6e15cd27745ef27984604f33dd8e
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.casalvolone.no.it/it-it/download/pagamenti-iv-trimestre-479062-31-22-bf8ab1f144157265a70837504abb75d5
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

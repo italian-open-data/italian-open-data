@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pagno"
+landing_page: https://www.comune.pagno.cn.it/servizi/amministrazione-trasparente-dett/89/Indicatore-di-tempestivit-c3-a0-dei-pagamenti/interni_17
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/1020202684443_COMUNE_DI_PAGNO.pdf
+        declared_format: PDF
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/1020202684627_COMUNE_DI_PAGNO.xls
+        declared_format: XLS
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/1020202684432_COMUNE_DI_PAGNO.pdf
+        declared_format: PDF
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/1020202684615_COMUNE_DI_PAGNO.xls
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/102020268433_COMUNE_DI_PAGNO.pdf
+        declared_format: PDF
+      - url: https://www.comune.pagno.cn.it/cgi-bin/trasparenza/040920268588_COMUNE_DI_PAGNO.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 15 more publications whose title gives no period, e.g. 'Piano Interventi riduzione tempi di pagamento'. Adapter note: 6 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

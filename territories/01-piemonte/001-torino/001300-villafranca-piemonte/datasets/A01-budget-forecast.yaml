@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villafranca Piemonte"
+landing_page: https://www.comune.villafrancapiemonte.to.it/servizi/amministrazione-trasparente-dett/73/Bilancio-preventivo-e-consuntivo/interni_13
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/12232025113412_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/12232025113422_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/12232025113526_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/0207202516414_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/0207202516537_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/0207202516548_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/0521202510316_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/052120251046_COMUNE_DI_VILLAFRANCA_PIEMONTE.PDF
+        declared_format: PDF
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/0521202510447_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Adapter note: 2 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

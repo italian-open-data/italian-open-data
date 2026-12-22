@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oglianico"
+landing_page: https://www.comune.oglianico.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/ii-trimestre-2026-506603-31-1065-949f603bedb2d3d6c7f128825d9419ef
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/i-trimestre-2026-506602-31-1065-24485ddcecf8d23c2e0e74376c474624
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/iv-trimestre-2025-506601-31-1065-ca04fceb4dd829ebda8d7a49f9f13795
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

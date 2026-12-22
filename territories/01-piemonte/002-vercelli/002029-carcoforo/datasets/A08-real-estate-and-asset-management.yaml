@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carcoforo"
+landing_page: https://www.comune.carcoforo.vc.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.carcoforo.vc.it/it-it/download/aggiornamento-a-maggio-2021-207951-31-264-49991c0a3bac1eb2d63580b978a2e02d
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.carcoforo.vc.it/it-it/download/patrimonio-immobiliare-73422-31-264-351022ab36da3605cfddacb700cfa22c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

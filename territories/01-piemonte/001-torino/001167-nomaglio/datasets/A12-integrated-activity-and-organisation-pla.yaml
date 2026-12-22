@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nomaglio"
+landing_page: https://www.comune.nomaglio.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.nomaglio.to.it/it-it/download/g-c-487782-31-1062-0ca87c525f10028a01ddecf985b92371
+        declared_format: PDF
+      - url: https://www.comune.nomaglio.to.it/it-it/download/piao-2026-2028-487784-31-1062-f0ad2a206bda292457764706152ea85a
+        declared_format: PDF
+      - url: https://www.comune.nomaglio.to.it/it-it/download/g-c-487780-31-1062-6c1254cb780dc4c5c6291b6b0e461a44
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.nomaglio.to.it/it-it/download/allegato-1-456340-31-1062-e60920c43df2f5891a374effa9c3a0f6
+        declared_format: PDF
+      - url: https://www.comune.nomaglio.to.it/it-it/download/delibera-441558-31-1062-5eca80bbb196453395d633c9d78ba955
+        declared_format: PDF
+      - url: https://www.comune.nomaglio.to.it/it-it/download/mappature-processi-456341-31-1062-26a9f8c27514d484ed621022f9a1fdf4
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.nomaglio.to.it/it-it/download/delibera-371828-31-1062-20f83cb0ce4ee2b244659b9fb821f1c2
+        declared_format: PDF
+      - url: https://www.comune.nomaglio.to.it/it-it/download/piao-2024-26-371829-31-1062-2de0d8ac0213a20e7dda032c7b3d08c9
+        declared_format: PDF
+      - url: https://www.comune.nomaglio.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-441533-31-1062-daf0608489b8ab9a73dcba7418372b41
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'PIAO · Piano della Performance'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

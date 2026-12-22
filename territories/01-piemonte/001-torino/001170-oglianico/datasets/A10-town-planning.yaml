@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oglianico"
+landing_page: https://www.comune.oglianico.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/collegamento-tra-gli-acquedotti-di-oglianico-favria-busano-e-rivara-intervento-di-adeguamento-ca-378257-31-1065-3192f6e69490668623e2d4b7af117f38
+        declared_format: PDF
+      - url: https://www.comune.oglianico.to.it/it-it/download/collegamento-tra-gli-acquedotti-di-oglianico-favria-busano-e-rivara-intervento-di-adeguamento-cam-378255-31-1065-ad61c928d5054abd18f422b16ca357e5
+        declared_format: PDF
+      - url: https://www.comune.oglianico.to.it/it-it/download/oglianico-regolamento-pdf-28042-122-1065-87b0e0a0157f1482fc3c2fdeef8ac601
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alba"
+landing_page: https://website.pa-online.it/alba-trasparenza/trasparenza/patrimonio-immobiliare/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://website.pa-online.it/alba-trasparenza/wp-content/uploads/sites/200/2026/08/Elenco-beni-confiscati-e-destinati-dallANBSC-al-Comune-di-Alba-al-31.12.2024-D.lgs-159-2011-art-48-comma-3.pdf
+        declared_format: PDF
+      - url: https://website.pa-online.it/alba-trasparenza/wp-content/uploads/sites/200/2026/08/Elenco-fabbricati-per-nuovo-sito-Comune.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. 81 more publications whose title gives no period, e.g. 'Amministrazione Trasparente'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

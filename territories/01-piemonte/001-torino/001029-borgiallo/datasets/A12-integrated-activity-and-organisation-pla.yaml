@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgiallo"
+landing_page: https://www.comune.borgiallo.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-triennio-2026-2028-474815-31-924-7fb41d753f3bef577e143b37215bf225
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-triennio-2026-2028-474816-31-924-dc26cca507cf18464de1e91367b03a57
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-triennio-2026-2028-474817-31-924-270c9f0f83b1c4ae204374b0b6da4e66
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-2025-2027-421238-31-924-0b664ee78d4cb0da5008d9cf0ab16a84
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-2025-2027-allegati-421240-31-924-332ccebc6a91bd739892f978c9f79f37
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-2025-2027-421230-31-924-7a4c1e2ec91169f36c8525a13583bfeb
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-2024-2026-362662-31-924-67b7083da2b1ae9ba340cd85975ef07f
+        declared_format: PDF
+      - url: https://www.comune.borgiallo.to.it/it-it/download/piao-2024-2026-362661-31-924-ffd3bd8467aaae37d2b2c55bc96bba78
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

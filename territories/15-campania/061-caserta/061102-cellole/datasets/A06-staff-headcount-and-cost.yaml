@@ -11,8 +11,6 @@ documented: false
 editions:
   - period: "2025"
     distributions:
-      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscellole/portale/trasparenza/getfile.aspx?ref=1720
-        declared_format: null
       - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscellole/portale/trasparenza/getfile.aspx?ref=2842
         declared_format: null
       - url: https://servizionline.hspromilaprod.hypersicapp.net/cmscellole/portale/trasparenza/getfile.aspx?ref=2845

@@ -11,11 +11,11 @@ documented: false
 editions:
   - period: "current"
     distributions:
-      - url: https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/Monforte%20n4.pdf
-        declared_format: PDF
       - url: https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/AVVISO.pdf.p7m
         declared_format: null
       - url: https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/AVVISO.pdf
+        declared_format: PDF
+      - url: https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/Monforte%20DCC%2013%20del%2022_04_24%20VarParz27PRGC.PDF
         declared_format: PDF
 other_sources: []
 curation:

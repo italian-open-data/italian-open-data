@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Massino Visconti"
+landing_page: https://www.comune.massinovisconti.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.massinovisconti.no.it/it-it/download/conto-annuale-2025-riferito-al-2024-507742-31-51-4b90661beec4795f6fd98688bf73fb80
+        declared_format: PDF
+      - url: https://www.comune.massinovisconti.no.it/it-it/download/costo-personale-conto-annuale-2025-riferito-al-2024-507353-31-51-7433b35f54f1d5fd5f98ec0e6bd5c2e1
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.massinovisconti.no.it/it-it/download/struttura-organizzativa-399352-31-51-1ef1922a389846de403d7132e84b52b6
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.massinovisconti.no.it/it-it/download/dotazione-organica-al-01-01-2013-pdf-10534-31-51-d21a0527e0f79de7dd6c99da139a1f3f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

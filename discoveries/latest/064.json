@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -4365,7 +4365,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -4410,17 +4410,6 @@
                     {
                       "url": "https://cesinali.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11631932\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "VERBALE N. 40 del 27 10 2025 signed ori.stamped",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DECRETO SINDACALE DI NOMINA DEL DOTT. A.SPINA NEL RUOLO DI RESPONSABILE DELLA TRANSIZIONE DIGITALE",
-                  "published_on": "2025-09-23",
-                  "documents": [
-                    {
-                      "url": "https://cesinali.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9659361\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "11 Decreto Sindacale 11 2025 Nomina Aniello Spina RTD",
                       "format": "PDF"
                     }
                   ]
@@ -7687,9 +7676,7 @@
               ]
             }
           ],
-          "without_period": [
-            "ATTO NOMINA REFERENTE PIAO \u00B7 ANTICORRUZIONE"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         }
@@ -9404,20 +9391,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "AFFRANCAZIONE SIG.RA D.D.V. \u2013 ISTANZA PROT. N. 4601 DEL 01/12/2026",
-                  "published_on": "2026-12-01",
-                  "documents": [
-                    {
-                      "url": "https://santaluciadiserino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14899606\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00379/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "INDIZIONE GARA MEDIANTE ASTA PUBBLICA CON IL SISTEMA DELLE OFFERTE SEGRETE AI SENSI DELL\u0027ART. 73 C. 1 LETT. C) DEL R.D. N. 827/1924 PER L\u0027ALIENAZIONE DI BENI IMMOBILI DI PROPRIET\u00C0 COMUNALE. APPROVAZIONE VERBALE DI GARA DEL 30/06/2026 PROT. N\u00B02591",
                   "published_on": "2026-06-30",
@@ -9526,7 +9502,6 @@
           ],
           "without_period": [
             "RICHIESTA DI AFFRANCAZIONE SIG. C.G. \u2013 ISTANZA PROT. N. 778 DEL 25/02/2026 - RETTIFICA NOMINATIVO UFFICIALE ROGANTE",
-            "RICHIESTA DI AFFRANCAZIONE SIG.RA PELOSI MARIA \u2013 ISTANZA PROT. N. 603 DEL 17/02/2026 \u2013 RETTIFICA NOMINATIVO UFFICIALE ROGANTE",
             "INDIZIONE GARA MEDIANTE ASTA PUBBLICA CON IL SISTEMA DELLE OFFERTE SEGRETE AI SENSI DELL\u0027ART. 73 C. 1 LETT. C) DEL R.D. N. 827/1924 PER L\u0027ALIENAZIONE DI BENI IMMOBILI DI PROPRIET\u00C0 COMUNALE. APPROVAZIONE BANDO E ALLEGATI DI GARA.",
             "RICHIESTA DI AFFRANCAZIONE SIG. A. G. \u2013 ISTANZA PROT. N. 788 DEL 26/02/2026",
             "RICHIESTA DI AFFRANCAZIONE DEL SIGNOR I.C. \u2013 ISTANZA PROT. N. 1347 DEL 21/03/2025",

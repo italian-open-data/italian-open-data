@@ -5,12 +5,12 @@
 expected: A05
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://www.comune.porte.to.it/servizi/amministrazione-trasparente-dett/72/Atti-di-concessione/interni_12
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Publications found, but their titles give no period: set the periods by hand. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

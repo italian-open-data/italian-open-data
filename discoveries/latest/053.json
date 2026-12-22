@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1090,36 +1090,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "period": "2026",
-              "whole_year": true,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "AMMINISTRATORI COMUNALI - RIMBORSO DOVUTO PER LE ASSENZE DAL LAVORO ASSESSORE SIG.RA NANNI RACHELE MESE DI GENNAIO 2026 .",
-                  "published_on": "2026-03-05",
-                  "documents": [
-                    {
-                      "url": "https://arcidosso.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19445206\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione AFG n. 00040/2026",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://arcidosso.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19445207\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestazione e regolarit\u00E0 digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://arcidosso.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19445208\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione DG",
-                      "format": "DOC"
-                    }
-                  ]
-                }
-              ]
             }
           ],
           "without_period": [
@@ -1695,16 +1665,12 @@
             }
           ],
           "without_period": [
-            "CONCESSIONE TEMPORANEA A TITOLO ONEROSO DELLA STRUTTURA COMUNALE DENOMINATA \u201CNIDO DI FATE\u201D PER EVENTO PRIVATO \u2013 APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE A FAVORE DELLA SIG.RA AMMENDOLA SILVIA",
             "EVENTO DENOMINATO \u201CORIZZONTI LIBERI\u201D - CONCESSIONE TEMPORANEA A TITOLO GRATUITO DELLA SALA N. 1 DEL CASTELLO ALDOBRANDESCO ALLA FONDAZIONE POLO UNIVERSITARIO GROSSETANO ETS \u2013 APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE",
-            "CONCESSIONE TEMPORANEA A TITOLO ONEROSO DELLA STRUTTURA COMUNALE DENOMINATA \u201CNIDO DI FATE\u201D PER EVENTO PRIVATO \u2013 APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE A FAVORE DELLA SIG.RA GJONI VALDETE",
-            "FORMAZIONE DELLA GRADUATORIA INERENTE L\u2019ASSEGNAZIONE IN LOCAZIONE SEMPLICE DI ALLOGGI DI EDILIZIA RESIDENZIALE PUBBLICA - APPROVAZIONE VERBALE E GRADUATORIA DEFINITIVA POST DELIBERAZIONE G.R. N. 163 DEL 26/02/2026",
             "EVENTO DENOMINATO \u201CTORNEO BEYBLADE\u201D - CONCESSIONE TEMPORANEA A TITOLO GRATUITO DELLA STRUTTURA COMUNALE DENOMINATA \u201CNIDO DI FATE\u201D ALL\u2019ASSOCIAZIONE PRO LOCO ARCIDOSSO APS \u2013 APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE",
             "CONCESSIONE TEMPORANEA A TITOLO GRATUITO DEL TEATRO DEGLI UNANIMI ALL\u2019I.S.I.S. \u201CPOLO AMIATA OVEST\u201D PER LA RICORRENZA DEGLI 80 ANNI DELL\u2019ISTITUTO \u201CG.D. PERI\u201D - APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE",
             "ALIENAZIONE DI TERRENO DI PROPRIETA\u2019 COMUNALE UBICATO IN LOCALITA\u2019 SALAIOLA \u2013 APPROVAZIONE BOZZA ATTO DI COMPRAVENDITA - ERRATA CORRIGE",
             "ALIENAZIONE DI TERRENO DI PROPRIETA\u2019 COMUNALE UBICATO IN LOCALITA\u2019 SALAIOLA \u2013 APPROVAZIONE BOZZA ATTO DI COMPRAVENDITA.",
             "CONCESSIONE TEMPORANEA A TITOLO GRATUITO DELLA SALA CONSILIARE PER LA PRESENTAZIONE DEL LIBRO \u201CSFRUTTAMENTO MADE IN ITALY\u201D DI IVAN CIMMARUSTI E SARA MONACI \u2013 APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE",
-            "CONCESSIONE TEMPORANEA A TITOLO GRATUITO DELLA SALA CONSILIARE AL SIG. PAOLO LORENZONI PER LA PRESENTAZIONE DEL LIBRO INTITOLATO \u201CIO E MONTE LABARO\u201D SCRITTO DA PAOLO LORENZONI \u2013 APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE",
             "CONCESSIONE TEMPORANEA A TITOLO GRATUITO DELLA SALA N. 4 UBICATA AL PRIMO PIANO DEL CASTELLO ALDOBRANDESCO ALL\u2019ASSOCIAZIONE PRO LOCO DI ARCIDOSSO PER LA PRESENTAZIONE DEL LIBRO \u201CA OGNUNA IL SUO MONDO\u201D DI DEBORAH SANTINI \u2013 APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE",
             "CONCESSIONE TEMPORANEA A TITOLO GRATUITO DEL TEATRO DEGLI UNANIMI PER LABORATORIO DI TEATRO \u201CGIOCO ANCORA\u201D E SPETTACOLO TEATRALE \u201CUN GIOCO NUOVO\u201D \u2013 APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE",
             "CONCESSIONE TEMPORANEA A TITOLO ONEROSO DEL TEATRO DEGLI UNANIMI PER EVENTO PRIVATO \u201CCONFERENZA CON DITTA SPONSOR\u201D \u2013 CONCESSIONE TEMPORANEA DEL TEATRO DEGLI UNANIMI ALL\u2019ASSOCIAZIONE PRO LOCO ARCIDOSSO APS \u2013 APPROVAZIONE BOZZA DI ATTO DI CONCESSIONE",

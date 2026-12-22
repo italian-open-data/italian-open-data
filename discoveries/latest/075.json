@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -7527,7 +7527,6 @@
             }
           ],
           "without_period": [
-            "Assunzione per scorrimento della graduatoria in corso di validit\u00E0, della candidata posizionata al 2\u00B0 posto, per il profilo professionale di \u0027Collaboratore Amministrativo\u0027, Area degli Operatori Esperti, di n. 1 (una) unit\u00E0 a tempo indeterminato part time 18 ore settimanali, presso il Comune di Martano - da assegnare al 1\u00B0 Settore Affari Generali. - Procedura di Interpello rivolto agli idonei iscritti nell\u2019elenco della selezione unica presso la Provincia di Lecce.",
             "Delibere di Giunta N. 240 del 30112023",
             "Delibere di Giunta N. 322 del 30122024",
             "Delibere di Giunta N. 161 del 05/07/2024",
@@ -11133,9 +11132,7 @@
               ]
             }
           ],
-          "without_period": [
-            "Nomina Messo notificatore"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -14143,26 +14140,6 @@
           ],
           "editions": [
             {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "Dott. Ciccarese Francesco Raffaele - II SETTORE",
-                  "published_on": "2026-10-01",
-                  "documents": [
-                    {
-                      "url": "https://trasparenza.parsec326.it/repo/docs/H708/35/4235171_DecS_2026_12_v3_000024477.pdf",
-                      "name": "4235171_DecS_2026_12_v3_000024477.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "period": "2024",
               "whole_year": false,
               "withheld": false,
@@ -14214,12 +14191,7 @@
               ]
             }
           ],
-          "without_period": [
-            "Dott. Innocente Renato - III e IV SETTORE",
-            "Dott.ssa Puricella Maria - II SETTORE",
-            "Dott. Papa Stefano - V SETTORE",
-            "Dott. Fina Francesco -I SETTORE"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -21155,31 +21127,9 @@
           "section_urls": [
             "https://trasparenza.parsec326.it/it/web/uggiano-la-chiesa/patrimonio-immobiliare"
           ],
-          "editions": [
-            {
-              "period": "2024",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "BANDO DI CONCORSO PER LA FORMAZIONE DI UNA GRADUATORIA FINALIZZATA ALL\u2019ASSEGNAZIONE DI ALLOGGI DI EDILIZIA RESIDENZIALE PUBBLICA DISPONIBILI E/O CHE SI RENDERANNO DISPONIBILI NEL COMUNE DI UGGIANO LA CHIESA, SALVO EVENTUALI RISERVE DI ALLOGGI PREVISTE DALLA LEGGE",
-                  "published_on": "2024-11-12",
-                  "documents": [
-                    {
-                      "url": "https://trasparenza.parsec326.it/repo/docs/L485/61/3347225_000140057-0001-bando-erp-2024_(6)_000011859.pdf",
-                      "name": "3347225_000140057-0001-bando-erp-2024_(6)_000011859.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
+          "editions": [],
           "without_period": [
             "PATRIMONIO IMMOBILIARE",
-            "BANDO DI CONCORSO PER LA FORMAZIONE DI UNA GRADUATORIA FINALIZZATA ALL\u0027ASSEGNAZIONE DI ALLOGGI DI EDILIZIA RESIDENZIALE PUBBLICA DISPONIBILI E/O CHE SI RENDERANNO DISPONIBILI NEL COMUNE DI UGGIANO LA CHIESA (L. R. n. 10/2014).",
             "Elenco beni immobili"
           ],
           "without_period_withheld": 0,

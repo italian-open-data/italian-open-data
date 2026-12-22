@@ -6,9 +6,9 @@ ISTAT 017004 · Province of Brescia · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 67 | 100 % | 36.7 % | 44 / 44 |
+| 69.1 | 100 % | 36.7 % | 44 / 44 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -41,11 +41,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A10 · Town planning** — score 49.2, medium priority
-- Also publish it in a machine-readable format (SHP or GEOJSON).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
 **A11 · Environmental information** — score 61.5, medium priority
 - Also publish it in a machine-readable format (CSV).
 - Declare an explicit open license (e.g. CC BY 4.0).
@@ -63,6 +58,11 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 
 **A04 · Payment timeliness indicator** — score 75, medium priority
 - Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A10 · Town planning** — score 76.9, medium priority
+- Also publish it in a machine-readable format (SHP or GEOJSON).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -85,7 +85,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 3 / 3 | 68.3 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2025 | 2025 | BINARY | 5 / 5 | 63.7 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2026 | 2026 | BINARY | 9 / 9 | 63.7 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | BINARY | 3 / 3 | 49.2 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | XLSX | 3 / 3 | 76.9 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | TEXT | 2 / 2 | 61.5 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |

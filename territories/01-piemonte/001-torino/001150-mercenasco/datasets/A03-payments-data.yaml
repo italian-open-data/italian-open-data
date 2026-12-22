@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mercenasco"
+landing_page: https://www.comune.mercenasco.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q3"
+    distributions:
+      - url: https://www.comune.mercenasco.to.it/it-it/download/fatture-pagate-3-trimestre-2023-347033-31-1045-f0d4741bd30b3bea31abb76559dcfb6e
+        declared_format: PDF
+  - period: "2023-Q2"
+    distributions:
+      - url: https://www.comune.mercenasco.to.it/it-it/download/fatture-pagate-2-trimestre-2023-347030-31-1045-4111c76e8f9a1905e1a879606fabf394
+        declared_format: PDF
+  - period: "2023-Q1"
+    distributions:
+      - url: https://www.comune.mercenasco.to.it/it-it/download/fatture-pagate-1-trimestre-2023-347031-31-1045-54d392827d224784ec8b5b6a28c93a41
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

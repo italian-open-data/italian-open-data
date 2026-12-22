@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Airasca"
+landing_page: https://www.comune.airasca.to.it/servizi/amministrazione-trasparente-dett/97/Informazioni-ambientali/interni_20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/20191015382681437878077398157146288131346271001836971927.pdf
+        declared_format: PDF
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/20120904443146385362855215730562103661629575486684456775.pdf
+        declared_format: PDF
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/2014120240485972070639056926440974571969629108311980210.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 1 periods are listed. Adapter note: 7 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

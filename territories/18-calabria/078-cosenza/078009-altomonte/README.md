@@ -8,7 +8,7 @@ ISTAT 078009 · Province of Cosenza · Calabria · small municipality
 |---|---|---|---|
 | 0 | 0 % | 33.3 % | 0 / 25 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -72,9 +72,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A09 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2020-00004_001.pdf> | blocked_by_robots | 2026-12-17 |
 | A09 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/gc-2021-00036.pdf> | blocked_by_robots | 2026-12-17 |
 | A09 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/allegato_100320211350.pdf> | blocked_by_robots | 2026-12-17 |
-| A10 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-00470-00089_NominaCommissioneAssegnazioneAreaPIP.pdf> | blocked_by_robots | 2026-12-17 |
 | A10 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-00395-00078_AccertamentoOneriGennaio-Maggio.pdf> | blocked_by_robots | 2026-12-17 |
 | A10 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-01060-00171su-2019-00395-00078_AccertamentoOneriGiugno-Dicembre.pdf> | blocked_by_robots | 2026-12-17 |
+| A10 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/cp-2019-00006_ApprovazionePianodelleAlienazioni2019-2021.pdf> | blocked_by_robots | 2026-12-22 |
 | A11 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/RelazionesullostatodellambientedelMinisterodellAmbienteedellatuteladelterritorio.pdf> | blocked_by_robots | 2026-12-17 |
 | A11 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/2021-02-08_mattm_rsa_web.pdf> | blocked_by_robots | 2026-12-17 |
 | A11 | <https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/Relazione_Edison_2020.pdf> | blocked_by_robots | 2026-12-17 |

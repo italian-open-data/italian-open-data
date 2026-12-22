@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgomanero"
+landing_page: https://trasparenza.comune.borgomanero.no.it/amministrazione-trasparente/trsid70-dati-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.comune.borgomanero.no.it/amministrazione-trasparente/trsalid3985-tabella-iii-trimestre
+        declared_format: PDF
+      - url: https://trasparenza.comune.borgomanero.no.it/amministrazione-trasparente/trsalid3986-dati-al-iii-trimestre-2026
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.comune.borgomanero.no.it/amministrazione-trasparente/trsalid3929-tabella-ii-trimestre
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.comune.borgomanero.no.it/amministrazione-trasparente/trsalid3854-tabella-i-trimestre
+        declared_format: PDF
+      - url: https://trasparenza.comune.borgomanero.no.it/amministrazione-trasparente/trsalid3855-dati-al-i-trimestre-2026
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Tabella II trimestre'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

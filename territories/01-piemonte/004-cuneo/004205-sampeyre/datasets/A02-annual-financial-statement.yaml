@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sampeyre"
+landing_page: https://www.comune.sampeyre.cn.it/servizi/amministrazione-trasparente-dett/73/Bilancio-preventivo-e-consuntivo/interni_13
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/04092026115947_COMUNE_DI_SAMPEYRE.PDF
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/04092026115318_COMUNE_DI_SAMPEYRE.PDF
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/04092026115325_COMUNE_DI_SAMPEYRE.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/011720239591_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/0117202310244_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/09072022112344_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 2 periods are listed. 14 more publications whose title gives no period, e.g. 'DELIBERA C.C. N. 8 DEL 26/04/2023 AD OGGETTO · Bilancio consuntivo'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

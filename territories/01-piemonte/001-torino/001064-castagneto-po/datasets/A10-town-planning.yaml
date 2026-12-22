@@ -11,12 +11,10 @@ documented: false
 editions:
   - period: "current"
     distributions:
-      - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/GC-2026-00045.PDF
-        declared_format: PDF
       - url: https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/GC-2024-00053.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

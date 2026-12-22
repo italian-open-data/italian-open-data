@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Campiglione Fenile"
+landing_page: https://comune.campiglionefenile.to.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.campiglionefenile.to.it/wp-content/uploads/sites/95/2026/04/DELIBERA_Num_22__Allegato8_DELIBERA_Num_21__Allegato8_Piao-Campiglione_2026_2028.pdf
+        declared_format: PDF
+      - url: https://comune.campiglionefenile.to.it/wp-content/uploads/sites/95/2026/04/DELIBERA_Num_22__Allegato4_DELIBERA_Num_21__Allegato4_Piao-Campiglione_2026_2028_Fabbisogno_personale_POLA_Piano_Formazione.pdf
+        declared_format: PDF
+      - url: https://comune.campiglionefenile.to.it/wp-content/uploads/sites/95/2026/04/DELIBERA_Num_22__Allegato7_DELIBERA_Num_21__Allegato7_DELIBERA_Num_21__Allegato11_Allegato-della-SEZIONE-2.3-del-PIAO-_-Mappa-d.xls
+        declared_format: XLS
+  - period: "2025"
+    distributions:
+      - url: https://comune.campiglionefenile.to.it/wp-content/uploads/sites/95/2025/04/Allegato-della-SEZIONE-2.3-del-PIAO-_-Mappa-della-Trasparenza-ANAC-2025.xls
+        declared_format: XLS
+      - url: https://comune.campiglionefenile.to.it/wp-content/uploads/sites/95/2025/04/PIAO-2025-2027_Comune-di-Campiglione-Fenile-corretta.pdf
+        declared_format: PDF
+      - url: https://comune.campiglionefenile.to.it/wp-content/uploads/sites/95/2025/04/PIAO_-ID-31356-Portale-della-Performance.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.campiglionefenile.to.it/wp-content/uploads/sites/95/2024/12/DELIBERA_40_PIAO-2024-2026_Comune-di-Campiglione-Fenile-v2.pdf
+        declared_format: PDF
+      - url: https://comune.campiglionefenile.to.it/wp-content/uploads/sites/95/2024/12/DELIBERA_Num_13__Allegato8_PIAO-2024-2026_Comune-di-Campiglione-Fenile.pdf
+        declared_format: PDF
+      - url: https://comune.campiglionefenile.to.it/wp-content/uploads/sites/95/2024/05/PIAO-23-25_comune-Campiglione-Fenile.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

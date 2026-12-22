@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Romano Canavese"
+landing_page: https://comune.romanocanavese.to.it/amministrazione-trasparente/sezioni/2579029-pagamenti-amministrazione/contenuti/2580085-indicatore-tempestivita-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5260832/2_Indicatore-II-trimestre-tempestivit%C3%A0-pagamenti-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5260833/1_Indicatore-I-trimestre-tempestivit%C3%A0-pagamenti-2026.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5260811/4_Indicatore-IV-trimestre-tempestivit%C3%A0-pagamenti-2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

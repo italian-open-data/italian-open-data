@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalvolone"
+landing_page: https://www.comune.casalvolone.no.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.casalvolone.no.it/it-it/download/p-i-a-o-2026-2028-479121-31-22-7e0216a927d4485bacf6c4c396ec8a44
+        declared_format: PDF
+      - url: https://www.comune.casalvolone.no.it/it-it/download/p-i-a-o-2026-2028-479127-31-22-df86f722bf3709fb78f439f328df814a
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.casalvolone.no.it/it-it/download/p-i-a-o-2025-2027-432181-31-22-980099f41f77064f9a84dbbd74344956
+        declared_format: PDF
+      - url: https://www.comune.casalvolone.no.it/it-it/download/p-i-a-o-2025-2027-432180-31-22-35f8a83d1d2680e0972fb471ebbd4361
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

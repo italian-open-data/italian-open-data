@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ciconio"
+landing_page: https://www.comune.ciconio.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.ciconio.to.it/it-it/download/tempestivita-dei-pagamenti-secondo-trimestre-anno-2026-507420-31-978-72c57038465760837d2714c593bb6b41
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.ciconio.to.it/it-it/download/tempestivita-dei-pagamenti-primo-trimestre-anno-2026-502696-31-978-1d23c28b1dd17a17519003afe0e1b6dc
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.ciconio.to.it/it-it/download/tempestivita-dei-pagamenti-quarto-trimestre-anno-2025-502693-31-978-18967fa350fb5725daccf7fc6740fc17
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

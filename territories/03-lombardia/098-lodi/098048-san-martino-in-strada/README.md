@@ -6,9 +6,9 @@ ISTAT 098048 · Province of Lodi · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 66.8 | 100 % | 36.7 % | 61 / 61 |
+| 66.8 | 100 % | 36.7 % | 60 / 60 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -85,7 +85,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | PDF-TEXT | 9 / 9 | 71.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2025-Q1 | 2026-Q3 | XLS | 8 / 8 | 50 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2024 | 2025 | PDF-TEXT | 6 / 6 | 58.7 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2024 | 2025 | PDF-TEXT | 5 / 5 | 58.7 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2024 | 2026 | BINARY | 7 / 7 | 35.3 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | ZIP | 3 / 3 | 61.5 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | DOCX | 1 / 1 | 61.5 |

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ingria"
+landing_page: https://www.comune.ingria.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ingria.to.it/it-it/download/prgc-in-vigore-131266-31-1016-385f3121e18c51e1e939a7fb242cdbfc
+        declared_format: PDF
+      - url: https://www.comune.ingria.to.it/it-it/download/prgc-in-vigore-131267-31-1016-b3c374b729743b958fa318ac4a8701f5
+        declared_format: PDF
+      - url: https://www.comune.ingria.to.it/it-it/download/prgc-in-vigore-131268-31-1016-afd1c73b25668ac45f32d4652d61cf49
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

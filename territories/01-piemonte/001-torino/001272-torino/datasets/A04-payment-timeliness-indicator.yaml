@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torino"
+landing_page: https://trasparenza.comune.torino.it/pagamenti-dellamministrazione/indicatori-tempestivita-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.comune.torino.it/media/2776/download
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.comune.torino.it/media/2701/download
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.comune.torino.it/media/2549/download
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Riepilogo indicatori di pagamento.ods'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

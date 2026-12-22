@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1055,9 +1055,7 @@
             }
           ],
           "without_period": [
-            "AGGIORNAMENTO STRUTTURA ORGANIZZATIVA COMUNALE E RELATIVO ORGANIGRAMMA.",
-            "APPROVAZIONE ACCORDO TRA COMUNE DI GOTTOLENGO ED IL COMUNE DI ALFIANELLO PER L\u0027UTILIZZO DELLA GRADUATORIA DEL CONCORSO PUBBLICO PER SOLI ESAMI PER UN POSTO DI ISTRUTTORE AMMINISTRATIVO, SETTORE CONTABILE, CATEGORIA C1, A TEMPO PIENO E INDETERMINATO, INDETTO DAL COMUNE DI GOTTOLENGO",
-            "UTILIZZO ATTIVITA\u0027 LAVORATIVA DELLA SIG.RA GAIA GABRIELLA BAREZZANI - DIPENDENTE A TEMPO PIENO E INDETERMINATO DEL COMUNE DI ORZINUOVI (BS) - PERIODO DAL 24.10.2022 AL 31.12.2022."
+            "AGGIORNAMENTO STRUTTURA ORGANIZZATIVA COMUNALE E RELATIVO ORGANIGRAMMA."
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -1574,30 +1572,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 12,
+              "item_count": 11,
               "files_not_loaded": 4,
               "items": [
-                {
-                  "title": "APPROVAZIONE DEFINITIVA PIANO ATTUATIVO (PIANO DI RECUPERO) CONFORME AL P.G.T. VIGENTE PRESENTATO DAL SIG. CARLO VACCHELLI, AI SENSI DELL\u0027ART. 14 DELLA L.R. 12/2005",
-                  "published_on": "2026-11-27",
-                  "documents": [
-                    {
-                      "url": "https://alfianello.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20723382\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00086/2026",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://alfianello.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20723383\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Tecnico firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://alfianello.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20723384\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Firma pubblicazione firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "ELENCO ATTI DI PIANFICAZIONE DEL TERRITORIO",
                   "published_on": "2026-07-09",
@@ -1974,9 +1951,7 @@
               ]
             }
           ],
-          "without_period": [
-            "DECRETO SINDACO N. 08/2023 NOMINA REFERENTE DELL\u0027AMMINISTRAZIONE PER IL PORTALE PIAO D.SSA ALBINI"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
           "note": "first page of 2 read (newest publications)"
@@ -9145,7 +9120,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -9245,17 +9220,6 @@
                       "format": "P7M"
                     }
                   ]
-                },
-                {
-                  "title": "ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI UN\u0027ASSISTENTE SOCIALE MEDIANTE SCORRIMENTO DELLA GRADUATORIA APPROVATA DAL COMUNE DI MONTICHIARI CON DETERMINAZIONE N. 579 DEL 12/09/2024",
-                  "published_on": "2025-06-25",
-                  "documents": [
-                    {
-                      "url": "https://calcinato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=18198138\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00321/2025 [...]",
-                      "format": "PDF"
-                    }
-                  ]
                 }
               ]
             },
@@ -9342,15 +9306,12 @@
             }
           ],
           "without_period": [
-            "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN ISTRUTTORE AMMINISTRATIVO MEDIANTE SCORRIMENTO DELLA GRADUATORIA DEL CONCORSO PUBBLICO APPROVATA CON DETERMINAZIONE N. 704 DEL 24/12/2024",
-            "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN ISTRUTTORE AMMINISTRATIVO MEDIANTE SCORRIMENTO DELLA GRADUATORIA DEL CONCORSO PUBBLICO APPROVATA CON DETERMINAZIONE N. 704 DEL 24/12/2024",
             "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN ISTRUTTORE TECNICO \u2013 AREA DEGLI ISTRUTTORI - VINCITORE DEL CONCORSO PUBBLICO INDETTO CON DETERMINAZIONE N.40 DEL 21/01/2025",
             "APPROVAZIONE DELLO SCAVALCO DI ECCEDENZA DI UN ISTRUTTORE TECNICO, EX ART. 1 C. 557 DELLA L. 311/2004 E S.M.I., DAL COMUNE DI MANERBA DEL GARDA AL COMUNE DI CALCINATO NEL PERIODO DAL 01/03/2025 AL 31/08/2025",
             "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN ISTRUTTORE TECNICO \u2013 AREA DEGLI ISTRUTTORI - VINCITORE DEL CONCORSO PUBBLICO INDETTO CON DETERMINAZIONE N.558 DEL 29/10/2024",
             "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN ISTRUTTORE AMMINISTRATIVO \u2013 AREA DEGLI ISTRUTTORI - VINCITORE DEL CONCORSO PUBBLICO INDETTO CON DETERMINAZIONE N.604 DEL 15/11/2024",
             "APPROVAZIONE AGGIORNAMENTO ORGANIGRAMMA DELL\u0027ENTE CON DECORRENZA DALL\u00271/01/2025",
-            "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN FUNZIONARIO TECNICO \u2013 AREA DEI FUNZIONARI E DELL\u2019ELEVATA QUALIFICAZIONE - VINCITORE PROCEDURA DI INTERPELLO",
-            "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN ISTRUTTORE AMMINISTRATIVO \u2013 AREA DEGLI ISTRUTTORI - MEDIANTE SCORRIMENTO DELLA GRADUATORIA DEL CONCORSO PUBBLICO APPROVATA DAL COMUNE DI BEDIZZOLE CON DETERMINAZIONE N.120 DEL 7/11/2024 - AREA ECONOMICO FINANZIARIA."
+            "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN FUNZIONARIO TECNICO \u2013 AREA DEI FUNZIONARI E DELL\u2019ELEVATA QUALIFICAZIONE - VINCITORE PROCEDURA DI INTERPELLO"
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -11722,7 +11683,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -11748,17 +11709,6 @@
                       "url": "https://calvisano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11080349\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "PROVVEDIMENTO DI ESCLUSIONE VAS",
                       "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "INDIZIONE CONFERENZA DI SERVIZI EX ARTICOLO 8 DEL DECRETO DEL PRESIDENTE DELLA REPUBBLICA 07/09/2010, N. 160 PER L\u0027APPROVAZIONE DEL PROGETTO IN VARIANTE ALLO STRUMENTO URBANISTICO COMUNALE PRESENTATA DAL SIG. FERRARI GIOVANNI (C.F. FRRGNN53E13B450W) IN QUALIT\u00C0 DI LEGALE RAPPRESENTANTE DELLA DITTA TERCOMPOSTI S.P.A (P.IVA 02015480987) CON SEDE LEGALE IN CALVISANO (BS) VIA ZILIE INFERIORI, N. 42 ,IN DATA 19/02/2021 PROT. N. 2021/0001701.",
-                  "published_on": "2024-07-01",
-                  "documents": [
-                    {
-                      "url": "https://calvisano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7731488\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Convocazione Conferenza di Servizi",
-                      "format": "PDF"
                     }
                   ]
                 }
@@ -14253,7 +14203,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -14340,28 +14290,6 @@
                     {
                       "url": "https://castrezzato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20041927\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00238/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI NR. 1 ISTRUTTORE AMMINISTRATIVO (EX CAT.\u0022C\u0022) MEDIANTE SCORRIMENTO DI GRADUATORIA.",
-                  "published_on": "2026-06-12",
-                  "documents": [
-                    {
-                      "url": "https://castrezzato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19918624\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00200/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI NR. 1 ISTRUTTORE AMMINISTRATIVO (EX CAT.\u0022C\u0022) SIG. CARPELLA STEFANO",
-                  "published_on": "2026-06-12",
-                  "documents": [
-                    {
-                      "url": "https://castrezzato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19918187\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00197/2026",
                       "format": "P7M"
                     }
                   ]
@@ -14476,11 +14404,8 @@
             }
           ],
           "without_period": [
-            "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN ISTRUTTORE PRESSO L\u0027U.O. AMMINISTRATIVA E SERVIZI AI CITTADINI MEDIANTE UTILIZZO GRADUATORIA",
-            "ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DELL\u0027ASSISTENTE SOCIALE DOTT. DE FALCO DAVIDE",
             "PRESA D\u0027ATTO DIMISSIONI DI DIPENDENTE COMUNALE",
             "PRESA D\u0027ATTO DELLE DIMISSIONI VOLONTARIE DEL DIPENDENTE FRANCESCA LORINI",
-            "ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DELL\u0027ASSISTENTE SOCIALE DOTT.SSA LORINI FRANCESCA",
             "ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI UN ISTRUTTORE AMMINISTRATIVO-CONTABILE"
           ],
           "without_period_withheld": 0,
@@ -14708,7 +14633,6 @@
             "ALIENAZIONE DEI BENI IN ESECUZIONE DEL PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI. INDIRIZZI.",
             "ACQUISIZIONE DI UN\u0027AREA FINALIZZATA ALL\u0027AMPLIAMENTO DEL CENTRO DI RACCOLTA RIFIUTI COMUNALE IN LOCALITA\u0027 MONTICELLE 3 A CASTREZZATO",
             "APPROVAZIONE PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI - ELENCO DEGLI IMMOBILI NON AVENTI UTILIZZO STRUMENTALE E SUSCETTIBILI DI DISMISSIONE E VALORIZZAZIONE",
-            "RISOLUZIONE DEL CONTRATTO DI CONCESSIONE DEL DIRITTO DI SUPERFICIE SU AREA DI PROPRIETA\u2019 DEL COMUNE DI CASTREZZATO (EDILIZIA ECONOMICA POPOLARE), GIA\u2019 ASSEGNATA AI SIG.RI FESTA NADIA E BARUCCO - RETROCESSIONE DEL DIRITTO DI SUPERFICIE AL COMUNE. APPROVAZIONE PERIZIA DI STIMA E SCHEMA ATTO DI RECESSIONE.",
             "ELENCO DEI BENI CONFISCATI ALLA CRIMINALIT\u00C0 ORGANIZZATA TRASFERITI AL COMUNE DI CASTREZZATO",
             "PIANO DELLE ALIENAZIONI E VALORIZZAZIONI COMUNALI; ELENCO DEGLI IMMOBILI NON AVENTI UTILIZZO STRUMENTALE SUSCETTIBILI DI DISMISSIONE E VALORIZZAZIONE ED APPROVAZIONE DEL PIANO DELLE ALIENAZIONI."
           ],
@@ -14985,7 +14909,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 17,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -15226,16 +15150,6 @@
                   "documents": []
                 },
                 {
-                  "title": "PRESA D\u0027ATTO DELLE DETERMINAZIONI RIFERITE ALL\u0027ALIENAZIONE AREA DI PROPRIETA\u0027 COMUNALE IN VIA FALCONE BORSELLINO A FAVORE DEL SIG. BOLIS ALBERTO",
-                  "published_on": "2025-10-08",
-                  "documents": []
-                },
-                {
-                  "title": "PROVVEDIMENTO AUTORIZZATIVO UNICO IN VARIANTE AL P.G.T. VIGENTE-SUAP PROPONENTE SIG. FACCHETTI EMILIO- PRESA ATTO DECRETO ESCLUSIONE VAS",
-                  "published_on": "2025-07-03",
-                  "documents": []
-                },
-                {
                   "title": "PROCEDIMENTO AI SENSI DELL\u2019ART. 8 DEL D.P.R. 160/2010 E ART. 97 DELLA L.R. N. 12/2005, PER L\u2019AMPLIAMENTO ALL\u2019ATTIVIT\u00C0 DELLA SOCIET\u00C0 FACCHETTI MACCHINE AGRICOLE SRL SITA IN VIA BARGNANA, COMPORTANTE VARIANTE ALLO STRUMENTO URBANISTICO; VERBALE CONCLUSIVO DELLA CONFERENZA DI SERVIZI - AVVISO DI MESSA A DISPOSIZIONE",
                   "published_on": "2025-06-27",
                   "documents": []
@@ -15248,11 +15162,6 @@
                 {
                   "title": "PRESA D\u0027ATTO DELLA PROPOSTA DI INTERVENTO SUL COMPARTO EDIFICATORIO DENOMINATO PA8 PREVISTO IN VARIANTE AL PGT VIGENTE PER CAMBIO DI DESTINAZIONE D\u0027USO DA RICETTIVO A COMMERCIALE E FORMULAZIONE DI PARERE PREVENTIVO",
                   "published_on": "2025-05-16",
-                  "documents": []
-                },
-                {
-                  "title": "PROPOSTE DI VARIANTE AL PGT AVVIATE CON DELIBERAZIONI N. 74 DEL 23/08/2023, N. 127 DEL 13/12/2023 E N. 27 DEL 11/03/2025; REVOCA DI NOMINA AD AUTORIT\u00C0 COMPETENTE PER LA VALUTAZIONE AMBIENTALE STRATEGICA ALL\u0027ARCH. PAOLA ZANCANATO E NOMINA NEL RUOLO DI AUTORIT\u00C0 COMPETENTE PER LA VALUTAZIONE AMBIENTALE STRATEGICA DELL\u0027ARCH, MONICA RAINERI.",
-                  "published_on": "2025-05-08",
                   "documents": []
                 },
                 {
@@ -16716,7 +16625,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -17295,11 +17204,6 @@
                 {
                   "title": "ESAME ED APPROVAZIONE DEL PROGETTO ESECUTIVO DELLE OPERE DI URBANIZZAZIONE DELLA VARIANTE AL PII \u201C EX MAGAZZINI COMUNALI\u201D CONFORME AL PGT VIGENTE IN VIA ROTA A CHIARI, APPROVATA CON D.G.C. N. 35 DEL 03/03/2025",
                   "published_on": "2025-05-06",
-                  "documents": []
-                },
-                {
-                  "title": "CONTRODEDUZIONE ALL\u0027OSSERVAZIONE ED APPROVAZIONE DEFINITIVA AI SENSI DELLA L.R. 12/2005 E S.M.I. DELLA VARIANTE AL PII \u201C EX MAGAZZINI COMUNALI\u201D CONFORME AL PGT VIGENTE IN VIA ROTA A CHIARI, GI\u00C0 APPROVATO CON D.C.C. N\u00B0 70 DEL 30/10/2007 ED INTEGRAZIONE/MODIFICA DELLA CONVENZIONE FIRMATA IN DATA 03/12/2008 REP. N\u00B016002 RACC. N\u00B0 5004, PRESSO IL NOTAIO CHIARA GRAZIOLI. ISTANZA PRESENTATA DELLA G.B. ROTA 33 S.R.L., TRAMITE I PROGETTISTI PROCURATORI, ARCH. GIULIANO VENTURELLI E ARCH. FRANCO FOGAZZI.",
-                  "published_on": "2025-05-05",
                   "documents": []
                 }
               ]
@@ -21321,7 +21225,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -21353,17 +21257,6 @@
                     {
                       "url": "https://dello.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24491586\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00292/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "DIMISSIONI VOLONTARIE PER COLLOCAMENTO A RIPOSO SIG. ROSSI GIANFRANCO CON DECORRENZA DAL 16.03.2025.",
-                  "published_on": "2025-01-15",
-                  "documents": [
-                    {
-                      "url": "https://dello.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22888665\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00008/2025",
                       "format": "P7M"
                     }
                   ]
@@ -21423,8 +21316,7 @@
           ],
           "without_period": [
             "INDIVIDUAZIONE DELL\u2019AREA ORGANIZZATIVA OMOGENEA, ISTITUZIONE DEL SERVIZIO PER LA TENUTA DEL PROTOCOLLO INFORMATICO, NOMINA DEL RESPONSABILE DEL SERVIZIO GESTIONE DOCUMENTALE E DEL RESPONSABILE DELLA CONSERVAZIONE",
-            "CONTO ANNUALE DEL PERSONALE (ARTT. 16 E 17 DEL D.LGS. N. 33/2013), DELLE TABELLE 15 E SCHEDE SICI (ART. 21, COMMA 2, D.LGS. N. 33/2013) HTTPS://WWW.CONTOANNUALE.MEF.GOV.IT/TRASPARENZA #https://www.contoannuale.mef.gov.it/trasparenza",
-            "DIMISSIONI VOLONTARIE PER COLLOCAMENTO A RIPOSO SIG.RA ALGHISI MARIA ANGELA CON DECORRENZA DAL 01.10.2021."
+            "CONTO ANNUALE DEL PERSONALE (ARTT. 16 E 17 DEL D.LGS. N. 33/2013), DELLE TABELLE 15 E SCHEDE SICI (ART. 21, COMMA 2, D.LGS. N. 33/2013) HTTPS://WWW.CONTOANNUALE.MEF.GOV.IT/TRASPARENZA #https://www.contoannuale.mef.gov.it/trasparenza"
           ],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -21646,7 +21538,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 7,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -21836,22 +21728,6 @@
                     {
                       "url": "https://dello.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=18602770\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "visto contabile",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "AVVISO DI AVVIO DEL PROCEDIMENTO E CONTESTUALE DEPOSITO DEL RAPPORTO PRELIMINARE RELATIVO ALLA VERIFICA DI ESCLUSIONE DALLA VALUTAZIONE AMBIENTALE STRATEGICA (VAS) DELLA PROPOSTA DI INTERVENTO (SUAP) IN VARIANTE ALLO STRUMENTO URBANISTICO GENERALE VIGENTE AI SENSI DEL CAPO IV, ARTICOLO 8 DEL DECRETO DEL PRESIDENTE DELLA REPUBBLICA 07/09/2010, N. 160, PRESENTATA DALLA SIG. SBARAINI ANNA IN QUALITA\u0027 DI LEGALE RAPPRESENTANTE DELLA DITTA SBARAINI TRASPORTI E DEPOSITI S.R.L.",
-                  "published_on": "2023-03-22",
-                  "documents": [
-                    {
-                      "url": "https://dello.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=18602705\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "04 AVVISO AVVIO E DEPOSITO RAPPORTO REV",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://dello.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=18602706\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "04 AVVISO AVVIO E DEPOSITO RAPPORTO REV",
                       "format": "PDF"
                     }
                   ]
@@ -25770,7 +25646,6 @@
             ": DISPOSIZIONI IN MATERIA DI TRASPARENZA NELLE PUBBLICHE AMMINISTRAZIONI - D. LGS 33/2013 MODIFICATO DA D. LGS DEL 25/05/2016 N. 97 ART. 26",
             "ALIENAZIONE MEDIANTE IL SISTEMA DELLA TRATTATIVA PRIVATA DI RELIQUATO VERDE IN VIA CERRETO A SEGUITO DI ASTA PUBBLICA DESERTA CON RIDUZIONE DEL PREZZO DI VENDITA - GC N.122/2021 - DETERMINA A CONTRARRE -PUBBLICAZIONE AVVISO PUBBLICO SENZA SCADENZA -",
             "AVVISO ESPLORATIVO DI INTERESSE PER EVENTUALE ACQUISTO DI IMMOBILE DA DESTINARE AD AMPLIAMENTO DEI SERVIZI CULTURALI- SCADENZA 06/08/2021",
-            "APPROVAZIONE GRADUATORIA DEFINITIVA RELATIVA ALL\u0027AVVISO N. 3220 PER L\u0027ASSEGNAZIONE DI UNIT\u00C0 ABITATIVE DESTINATE A SERVIZI ABITATIVI PUBBLICI (SAP) AI SENSI DELLA L.R. N. 16/2016 E DEL R.R. N. 4/2017 E S.M.I.",
             "PIANO ANNUALE SERVIZI ABITATIVI PUBBLICI E SOCIALI AMBITO 9 BASSA BRESCIANA CENTRALE",
             "AGGIUDICAZIONE ALIENAZIONE MEDIANTE TRATTATIVA PRIVATA DIRETTA DI FABBRICATI SITI IN COMUNE DI GOTTOLENGO VIA PIAVE \u2013 DELIBERA CC N.45/2019 - GC N.246/2020 - SIGNORA S.C. -"
           ],
@@ -29751,7 +29626,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -29875,17 +29750,6 @@
                       "url": "https://leno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14125174\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "valutazione costo straordinario",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "AVVISO DI ADOZIONE DI PIANO DI RECUPERO IN SANATORIA \u0022ALPI\u0022, CONFORME ALLE PREVISIONI DEL PGT, DELL\u0027IMMOBILE UBICATO IN VIA VITTORIO, N. 17 PRESENTATO DAL SIG. ALPI TOMASO",
-                  "published_on": "2025-09-29",
-                  "documents": [
-                    {
-                      "url": "https://leno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11987076\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "08 Avviso adozione",
-                      "format": "P7M"
                     }
                   ]
                 },
@@ -33859,26 +33723,6 @@
               ]
             },
             {
-              "period": "2024",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "APPROVAZIONE GRADUATORIA PROVVISORIA RELATIVA ALL\u0027AVVISO N. 10180 PER L\u0027ASSEGNAZIONE DI UNIT\u00C0 ABITATIVE DESTINATE A SERVIZI ABITATIVI PUBBLICI (SAP) AI SENSI DELLA L.R. N. 16/2016 E DEL R.R. N. 4/2017 E S.M.I.",
-                  "published_on": "2024-11-04",
-                  "documents": [
-                    {
-                      "url": "https://mairano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=17008646\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00220/2024",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "period": "2023",
               "whole_year": false,
               "withheld": false,
@@ -37589,16 +37433,13 @@
         },
         {
           "dataset": "A08",
-          "outcome": "found",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://monticellibrusati.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=19552\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=19553",
             "https://monticellibrusati.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=19552\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=19553"
           ],
           "editions": [],
-          "without_period": [
-            "GRADUATORIA DEFINITIVA ASSEGNAZIONE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI DISPONIBILI NEL COMUNE DI MONTICELLI BRUSATI",
-            "GRADUATORIA PROVVISORIA ASSEGNAZIONE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI DISPONIBILE NEL COMUNE DI MONTICELLI BRUSATI"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -51955,7 +51796,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 4,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -52052,17 +51893,6 @@
                   ]
                 },
                 {
-                  "title": "APPROVAZIONE INCARICO, AI SENSI DELL\u2019ART.1 C. 557 LEGGE 311/2004, PER PRESTAZIONI LAVORATIVE A SUPPORTO AREA TECNICA - ARCH. MARCO DOMENICO ORIZIO, IN CONTINUIT\u00C0 ALLA PRECEDENTE, DAL 09.06.2024 AL 31.07.2024",
-                  "published_on": "2024-07-30",
-                  "documents": [
-                    {
-                      "url": "https://paitone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9346641\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00058/2024",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
                   "title": "ESAME ED APPROVAZIONE ACCORDO CON LA PROVINCIA DI BRESCIA PER LA FORMAZIONE DI ELENCHI DI IDONEI DA ASSUMERE NEGLI ENTI LOCALI ADERENTI. PROFILO DI ISTRUTTORE AMMINISTRATIVO CONTABILE",
                   "published_on": "2024-07-30",
                   "documents": [
@@ -52153,13 +51983,10 @@
             }
           ],
           "without_period": [
-            "APPROVAZIONE SCHEMA CONVENZIONE COMANDO TEMPORANEO RAG. CONSUELO PASINI.",
             "ELEZIONI AMMINISTRATIVE E DI ELEZIONE DEI MEMBRI DEL PARLAMENTO EUROPEO SPETTANTI ALL\u0027ITALIA DELL\u0027 8-9/06/2024 - LIQUIDAZIONE LAVORO STRAORDINARIO AL PERSONALE DIPENDENTE NEL PERIODO DAL 15/04/2024 AL 14/06/2024",
             "APPROVAZIONE SCHEMA CONVENZIONE COMANDO TEMPORANEO CONSUELO PASINI.",
             "RIORGANIZZAZIONE DEGLI UFFICI E DEI SERVIZI",
-            "ACCORDO TRA IL COMUNE DI VOBARNO E IL COMUNE DI PAITONE PER L\u0027UTILIZZO DELLA GRADUATORIA DEI CANDIDATI IDONEI AL CONCORSO PUBBLICO, PER SOLI ESAMI, PER LA COPERTURA DI N. 1 POSTO DI \u201CESECUTORE AMMINISTRATIVO - MESSO COMUNALE\u0022 - CAT. B.1 - PRESSO L\u2019AREA AMMINISTRATIVA COMUNALE CON CONTRATTO A TEMPO PIENO ED INDETERMINATO (36 ORE SETTIMANALI)",
             "ACCORDO PER IL PASSAGGIO DIRETTO DI PERSONALE TRA AMMINISTRAZIONI DIVERSE AI SENSI DELL\u2019ART. 30, COMMA 2, DEL D.LGS. 165/2001",
-            "ACCORDO TRA IL COMUNE DI MONTIRONE E IL COMUNE DI PAITONE PER L\u0027UTILIZZO DELLA GRADUATORIA DEI CANDIDATI IDONEI AL CONCORSO PUBBLICO, PER SOLI ESAMI, INDETTO DAL COMUNE DI MONTIRONE, PER LA COPERTURA A TEMPO PIENO ED INTERMINATO DI N.1 POSTO NEL PROFILO PROFESSIONALE DI FUNZIONARIO AMMINISTRATIVO-CONTABILE - AREA FUNZIONARI E DELLE ELEVATE QUALIFICAZIONI EX CAT.D DA PARTE DEL COMUNE DI PAITONE",
             "RIMODULAZIONE ORARI DI LAVORO/SERVIZIO DEI DIPENDENTI DEL COMUNE DI PAITONE A FAR DATA DAL 15.01.2024"
           ],
           "without_period_withheld": 0,
@@ -52525,7 +52352,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 6,
+              "item_count": 5,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -52573,32 +52400,6 @@
                       "url": "https://paitone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11396268\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "pgt",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "COSTITUZIONE E NOMINA COMMISSIONE PAESAGGIO",
-                  "published_on": "2024-07-30",
-                  "documents": [
-                    {
-                      "url": "https://paitone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9346586\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00062/2024",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://paitone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9346587\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere tecnico GC digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://paitone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9346588\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere contabile GC digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://paitone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9346589\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Firma pubblicazione firma digitale",
-                      "format": "P7M"
                     }
                   ]
                 },
@@ -58796,17 +58597,10 @@
             "AVVISO PUBBLICO DI MOBILITA\u0027 VOLONTARIA ESTERNA PER IL PASSAGGIO DIRETTO TRA AMMINISTRAZIONI, AI SENSI DELL\u0027ARTICOLO 30 DEL D.LGS.165/2001, PER LA COPERTURA DI N.1 POSTO DI ISTRUTTORE TECNICO, A TEMPO PIENTO ED INDETERMINATO DA INSERIRE NELL\u0027AREATECNICA: PRESA D\u0027ATTO DEL VERBALE DELLA COMMISSIONE DEL 11.03.2025.",
             "APPROVAZIONE AVVISO DI MOBILITA\u0027 VOLONTARIA, AI SENSI ART.30 COMMA 1, DEL D.LGS. N. 165/2001, DI UNA UNIT\u00C0 DI PERSONALE, AREA DEGLI ISTRUTTORI PROFILO PROFESSIONALE: AGENTE DI POLIZIA LOCALE - CCNL FUNZIONI LOCALI 16/11/2022, A TEMPO PIENO ED INDETERMINATO, DA INSERIRE PRESSO L\u2019AREA POLIZIA LOCALE.",
             "CV ENRICO IACCARINO DPO",
-            "PUBBLICAZIONE GRADUATORIA FINALE DI MERITO DEL CONCORSO PUBBLICO CONGIUNTO TRA IL COMUNE DI URAGO D\u0027OGLIO E IL COMUNE DI ROCCAFRANCA, PER SOLI ESAMI, PER L\u0027ASSUNZIONE DI N.2 UNITA\u0027 DI PERSONALE CON RAPPORTO DI LAVORO PART TIME A 18 ORE E INDETERMINATO - ASSISTENTE SOCIALE - AREA DEI FUNZIONARI E DELL\u0027ELEVATA QUALIFICAZIONE (EX CATEGORIA D1) SETTORE SERVIZI ALLAM PERSONA.",
             "ORGANIGRAMMA",
-            "ASSUNZIONE PER SCORRIMENTO DI GRADUATORIA DI ALTRO ENTE DI N. 1 ISTRUTTORE TECNICO CATEGORIA C POSIZIONE ECONOMICA C1 TEMPO PIENO E INDETERMINATO CON DECORRENZA 15.05.2021.",
-            "ASSUNZIONE PER SCORRIMENTO DI GRADUATORIA DI ALTRO ENTE DI N. 1 OPERAIO SPECIALIZZATO CATEGORIA B POSIZIONE ECONOMICA B3 TEMPO PIENO E INDETERMINATO CON DECORRENZA 15.05.2021.",
-            "ASSUNZIONE PER SCORRIMENTO DI GRADUATORIA DI ALTRO ENTE DI N. 1 ISTRUTTORE DI POLIZIA LOCALE CATEGORIA C POSIZIONE ECONOMICA C1 TEMPO PIENO E INDETERMINATO CON DECORRENZA 01.10.2021.",
-            "ASSUNZIONE PER SCORRIMENTO DI GRADUATORIA DI ALTRO ENTE DI N.1 AGENTE DI POLIZIA LOCALE, CATEGORIA C, POSIZIONE ECONOMICA C1, A TEMPO PIENO ED INDETERMINATO CON DECORRENZA 30.12.2021.",
             "AVVISO DI SELEZIONE INTERNA PER TITOLI PER LA PROGRESSIONE VERTICALE, AI SENSI DELL\u0027ART. 22, COMMA 15 DEL D.LGS 75/2017, RISERVATO AI DIPENDENTI DEL COMUNE DI ROCCAFRANCA, PER LA COPERTURA DI N.1 POSTO A TEMPO PIENO E INDETERMINATO DI \u0022ISTRUTTORE AMMINISTRATIVO\u0022 CAT.C. POSIZIONE ECONOMICA C1 DA ASSEGNARE ALL\u0027 AREA FINANZIARIA E TRIBUTI.",
             "AVVISO DI SELEZIONE INTERNA PER TITOLI PER LA PROGRESSIONE VERTICALE, AI SENSI DELL\u0027ART. 22, COMMA 15 DEL D.LGS 75/2017, RISERVATO AI DIPENDENTI DEL COMUNE DI ROCCAFRANCA, PER LA COPERTURA DI N.1 POSTO A TEMPO PIENO E INDETERMINATO DI \u0022ISTRUTTORE AMMINISTRATIVO\u0022 CAT.C. POSIZIONE ECONOMICA C1 DA ASSEGNARE ALL\u0027 AREA FINANZIARIA E TRIBUTI.",
-            "APPROVAZIONE ELENCO DEI CANDIDATI AMMESSI, AMMESSI CON RISERVA ED ESCLUSI DELLA SELEZIONE INTERNA PER TITOLI PER LA PROGRESSIONE VERTICIALE, RISERVATA AI DIPENDENTI DEL COMUNE DI ROCCAFRANCA, PER LA COPERTURA DI N.1 POSTO A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE AMMINISTRATIVO CATEGORIA C, POSIZIONE ECONOMICA C 1, DA ASSEGNARE ALL\u0027AREA FINANZIARIA E TRIBUTI.",
-            "NOMINA COMMISSIONE GIUDICATRICE PER LA SELEZIONE INTERNA PER TITOLI PER LA PROGRESSIONE VERTICALE, RISERVATA AI DIPENDENTI DEL COMUNE DI ROCCAFRANCA, PER LA COPERTURA DI N.1 POSTO A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE AMMINISTRATIVO CATEGORIA C, POSIZIONE ECONOMICA C1, DA ASSEGNARE ALL\u0027AREA FINANZIARIA E TRIBUTI.",
-            "GRADUATORIA FINALE DEFINITIVA DELLA SELEZIONE INTERNA PER TITOLI PER LA PROGRESSIONE VERTICALE, RISERVATI AI DIPENDENTI DEL COMUNE DI ROCCAFRANCA, PER LA COPERTURA DI N.1 POSTO A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE AMMINISTRATIVO, CATEGORIA C, POSIZIONE ECONOMICA C1, DA ASSEGNARSI ALL\u0027AREA FINANZIARIA E TRIBUTI."
+            "APPROVAZIONE ELENCO DEI CANDIDATI AMMESSI, AMMESSI CON RISERVA ED ESCLUSI DELLA SELEZIONE INTERNA PER TITOLI PER LA PROGRESSIONE VERTICIALE, RISERVATA AI DIPENDENTI DEL COMUNE DI ROCCAFRANCA, PER LA COPERTURA DI N.1 POSTO A TEMPO PIENO E INDETERMINATO DI ISTRUTTORE AMMINISTRATIVO CATEGORIA C, POSIZIONE ECONOMICA C 1, DA ASSEGNARE ALL\u0027AREA FINANZIARIA E TRIBUTI."
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -60346,28 +60140,7 @@
             "https://roncadelle.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=1489183653\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1489183654",
             "https://roncadelle.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=1489183653\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1489183654"
           ],
-          "editions": [
-            {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "APPROVAZIONE GRADUATORIE DEFINITIVE PER LA DESTINAZIONE DI DUE ALLOGGI COMUNALI PER LA REALIZZAZIONE DEL PROGETTO PNRR \u2013 M5C2 INVESTIMENTO 1.1.2. \u201CAUTONOMIA DEGLI ANZIANI NON AUTOSUFFFICIENTI\u201D CUP: C84H22000100007",
-                  "published_on": "2026-05-14",
-                  "documents": [
-                    {
-                      "url": "https://roncadelle.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19769118\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00322/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
+          "editions": [],
           "without_period": [
             "ELENCO DEGLI IMMOBILI DI PROPRIET\u00C0 DEL COMUNE DI RONCADELLE AL 31.12.2023",
             "ELENCO DEI BENI IMMOBILI CONFISCATI ALLA CRIMINALIT\u00C0 ORGANIZZATA TRASFERITI AL PATRIMONIO DEL COMUNE"
@@ -66625,7 +66398,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -66676,38 +66449,6 @@
                     {
                       "url": "https://verolavecchia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25116758\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00351/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "CONFERMA IN RUOLO DOTT.SSA GATTO FRANCESCA CON IL PROFILO GIURIDICO DI \u201CISTRUTTORE AMMINISTRATIVO - AREA DEGLI ISTRUTTORI\u201D A SEGUITO SUPERAMENTO PERIODO DI PROVA",
-                  "published_on": "2025-11-17",
-                  "documents": [
-                    {
-                      "url": "https://verolavecchia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24673246\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00312 11 11 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://verolavecchia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24673249\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00312/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "CONFERMA IN RUOLO GEOM. ANNA CHERUBINI - CON IL PROFILO GIURIDICO DI \u201CISTRUTTORE TECNICO AREA DEGLI ISTRUTTORI\u201D A SEGUITO SUPERAMENTO PERIODO DI PROVA",
-                  "published_on": "2025-10-01",
-                  "documents": [
-                    {
-                      "url": "https://verolavecchia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24377640\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00282 30 09 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://verolavecchia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24377643\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00282/2025",
                       "format": "P7M"
                     }
                   ]
@@ -66808,8 +66549,6 @@
             }
           ],
           "without_period": [
-            "ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI N.1 ISTRUTTORE SIG. SAMMARTINO GABRIELE, TRAMITE MOBILITA\u2019 VOLONTARIA AI SENSI DELL\u2019ART. 30, COMMA 2, DEL D.LGS 30 MARZO 2001, N. 165.",
-            "ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI N.1 ISTRUTTORE SIG.RA CARERA ROBERTA, TRAMITE MOBILITA\u2019 VOLONTARIA AI SENSI DELL\u2019ART. 30, COMMA 2, DEL D.LGS 30 MARZO 2001, N. 165",
             "APPROVAZIONE ACCORDO PER LA REGOLAZIONE DEL PASSAGGIO DIRETTO DELLA DIPENDENTE GONZINI MICHELA DAL COMUNE DI VEROLAVECCHIA (BS) AL COMUNE DI ORZINUOVI (BS), AI SENSI DELL\u2019ART. 30, COMMA 2, DEL DECRETO LEGISLATIVO 30 MARZO 2001 N. 165 CON DECORRENZA DAL 26/05/2025",
             "MODIFICA PIAO SEZ. 3.3. FABBISOGNI TRIENNALE DEL PERSONALE",
             "ASSUNZIONE \u201CFUNZIONARIO E.Q.\u201D A TEMPO PIENO E INDETERMINATO EX CAT. D POSIZIONE ECONOMICA D4 AI SENSI DELL\u2019ART. 30, COMMA 2, DEL D.LGS 30 MARZO 2001, N. 165.",

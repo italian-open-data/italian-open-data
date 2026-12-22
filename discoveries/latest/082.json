@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -10770,7 +10770,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 13,
+              "item_count": 11,
               "files_not_loaded": 5,
               "items": [
                 {
@@ -10964,16 +10964,6 @@
                 {
                   "title": "AVVISO DELL\u2019AVVIO DEL PROCEDIMENTO PER LA RITIPIZZAZIONE, IN VARIANTE AL P.R.G. VIGENTE, DI UN LOTTO DI TERRENO DISTINTO IN CATASTO AL FOGLIO DI MAPPA N. 3 PART.LLE N. 771 E 775 IN ESECUZIONE DELLA SENTENZA DEL T.A.R. SICILIA, SEZ. III DI PALERMO N. 1654/2021.",
                   "published_on": "2022-02-08",
-                  "documents": []
-                },
-                {
-                  "title": "RITIPIZZAZIONE URBANISTICA DELL\u2019AREA IDENTIFICATA IN CATASTO AL FOGLIO DI MAPPA N. 16, PARTICELLA N. 281 (F.R.) E N. 1549 A SEGUITO DELLA DECADENZA DEI VINCOLI ESPROPRIATIVI PER EFFETTO DELL\u2019ART. 9 DEL D.P.R. 327/2001 E SS.MM.II. SU RICORSO N. 833 PROPOSTO DALLA SIG.RA MARCHESE PIZZO ROSALIA CONTRO IL COMUNE DI CINISI IN ESECUZIONE SENTENZA TAR SICILIA, SEZIONE II DI PALERMO, N. 2141/2016. ADOZIONE VARIANTE URBANISTICA.",
-                  "published_on": "2021-10-13",
-                  "documents": []
-                },
-                {
-                  "title": "RITIPIZZAZIONE URBANISTICA DELL\u2019AREA IDENTIFICATA IN CATASTO AL FOGLIO DI MAPPA N. 16, PARTICELLA N. 281 (F.R.) E N. 1549 A SEGUITO DELLA DECADENZA DEI VINCOLI ESPROPRIATIVI PER EFFETTO DELL\u2019ART. 9 DEL D.P.R. 327/2001 E SS.MM.II. SU RICORSO N. 833 PROPOSTO DALLA SIG.RA PIZZO ROSALIA MARCHESE CONTRO IL COMUNE DI CINISI IN ESECUZIONE SENTENZA TAR SICILIA, SEZIONE II DI PALERMO, N. 2141/2016. ADOZIONE VARIANTE URBANISTICA.",
-                  "published_on": "2021-10-07",
                   "documents": []
                 },
                 {
@@ -19674,7 +19664,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 18,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -19756,77 +19746,6 @@
                     {
                       "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8772183\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Parere ASp",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "PUBBLICAZIONE PROGETTO PIANO PARTICOLAREGGIATO ATTUATIVO (P.P.A.), IN VARIANTE AL PIANO DI LOTTIZZAZIONE (PDL) IN AMBITO CHIUSO SITO IN C/DA BRAGONE, APPROVATO, DA ULTIMO, CON DELIBERAZIONE DI CONSIGLIO COMUNALE N.26 DEL 23/04/2012 E CONVENZIONATO IN DATA 14/02/2013, RELATIVO AI LOTTI INDIVIDUATI NEL P.D.L. CON I NN. 1, 2 E 4, IDENTIFICATI AL C.T. AL FG.5 PARTICELLE NN. 197, 198, 710, 814, 2301, 2303 E 2304 E AL C.F. AL FG.5 PART.LLA 2388, RICADENTI IN ZONA OMOGENA \u201C C6- RESIDENZIALE ESTENSIVA\u201D, DI CUI ALL\u2019ARTICOLO 52 DELLE NORME DI ATTUAZIONE DEL VIGENTE P.R.G., PRESENTATO DAI SIG.RI SALVATORE SEMINARA E SALVATORE CIRONE CON ISTANZA DEL 10/10/2025 PROT. N. 46321.",
-                  "published_on": "2026-08-19",
-                  "documents": [
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508199\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Relazione Geologica signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508200\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 00 Variante Piano di lottizzazione 2012 signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508201\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 01 Rel. Tecn. Illust signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508202\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 02 Inq. Territoriale signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508203\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 03 Rilev. Fotografico signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508204\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 04 Rel. Paesaggistica signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508205\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 05 Planimetrie generali PPA compressed signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508206\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 06 Plan.Curve di Livello e Profili Stato Attuale e Futuro compressed signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508207\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 07 Render e Inserimenti Futuri signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508208\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 08 Studio Invar. Idraul. ed Impianto Prima Pioggia signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508209\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 09 Schema Distr. Elettr. e Idrico signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508210\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 10 Impianto Fognario signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://termini-imerese.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8508211\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "TAV 11 Relazione Tecnica su NON Assoggettabilit\u00E0 a VAS signed",
                       "format": "PDF"
                     }
                   ]
@@ -19957,11 +19876,6 @@
                 {
                   "title": "CONVOCAZIONE CONFERENZA DI PIANIFICAZIONE PER P.P.A. - DITTA DI BLASI COSTRUZIONI SRL",
                   "published_on": "2025-10-06",
-                  "documents": []
-                },
-                {
-                  "title": "PUBBLICAZIONE PIANO PARTICOLAREGGIATO ATTUATIVO (P.P.A.) PRESENTATO DAI SIG.RI PALMISANO MATTEO E SFERLAZZA ROSETTA AI SENSI DELLA L.R. N. 19/2020 E SS.MM.II. CON ISTANZA DEL 19/02/2024 PROT. N. 8642 E RELATIVO AD UN TERRENO DI MQ. 6.879,00 SITO IN CONTRADA \u201CSAN GIROLAMO\u201D ALLE PARTICELLE: NN. 368 - 1356 E 1357 (QUEST\u2019ULTIMA UNIT\u00C0 EDILIZIA COLLABENTE \u2013 DA DEMOLIRE) DEL FOGLIO DI MAPPA N. 23",
-                  "published_on": "2025-08-28",
                   "documents": []
                 }
               ]

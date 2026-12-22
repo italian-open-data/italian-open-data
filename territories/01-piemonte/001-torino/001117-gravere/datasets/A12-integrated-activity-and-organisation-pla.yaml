@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gravere"
+landing_page: https://www.comune.gravere.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.gravere.to.it/it-it/download/piao-2026-2028-481680-31-1012-3a40be2ab771d826773886ae6d9fc191
+        declared_format: PDF
+      - url: https://www.comune.gravere.to.it/it-it/download/modulo-osservazioni-470036-31-1012-1dbf11b13d63c244155c530ae8cbdf72
+        declared_format: DOC
+      - url: https://www.comune.gravere.to.it/it-it/download/piao-2026-2028-481688-31-1012-6a3eb272d25955a2cea2b983323594f5
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gravere.to.it/it-it/download/piao-2025-2027-496031-31-1012-689889b91dba7c1f2f6d0669bc8f52c4
+        declared_format: PDF
+      - url: https://www.comune.gravere.to.it/it-it/download/scheda-obiettivi-2025-servizio-amministrativo-contabile-499621-31-1012-18a98ef3284130c828e16f0dcfe3ad53
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gravere.to.it/it-it/download/piao-2024-2026-372734-31-1012-819189a3614ffe1d5b2bec694610de10
+        declared_format: PDF
+      - url: https://www.comune.gravere.to.it/it-it/download/all-sott-sez-2-3-mappa-processi-catalogo-dei-rischi-372735-31-1012-5619fe04adb68068853abfb12e168e20
+        declared_format: PDF
+      - url: https://www.comune.gravere.to.it/it-it/download/all-sott-sez-2-3-analisi-dei-rischi-372736-31-1012-e4a322b45ae389f1cd95f739404dc294
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

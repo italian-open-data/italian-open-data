@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ozegna"
+landing_page: https://comune.ozegna.to.it/trasparenza/dati-sui-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://comune.ozegna.to.it/wp-content/uploads/sites/61/2026/05/pagamenti-1-10-2025_31-12-2025.xls
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://comune.ozegna.to.it/wp-content/uploads/sites/61/2026/05/Pagamenti-1%C2%B0-trimestre-2026.xls
+        declared_format: XLS
+  - period: "2025-Q4"
+    distributions:
+      - url: https://comune.ozegna.to.it/wp-content/uploads/sites/61/2025/07/pagamenti-01-01-2025-31-03-2025.csv
+        declared_format: CSV
+      - url: https://comune.ozegna.to.it/wp-content/uploads/sites/61/2025/07/pagamenti-01-04-2025-30-06-2025.csv
+        declared_format: CSV
+      - url: https://comune.ozegna.to.it/wp-content/uploads/sites/61/2025/10/pagamenti-1-7-2025_30-9-2025.csv
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

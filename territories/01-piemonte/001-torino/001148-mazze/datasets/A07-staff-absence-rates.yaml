@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mazze'"
+landing_page: https://comune.mazze.to.it/amministrazione-trasparente/sezioni/1969769-tassi-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4928090/Tassi-di-assenza-2025.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4362284/Tassi-di-assenza-2024.pdf
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3591686/DICEMBRE-2023.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3591685/NOVEMBRE.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3591681/OTTOBRE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Adapter note: 9 older or minor subsections not read; 8 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

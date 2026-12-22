@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "035001",
@@ -12590,11 +12590,11 @@
       "region": "Emilia-Romagna",
       "size_class": "small",
       "directory": "territories/08-emilia-romagna/035-reggio-nell-emilia/035021-fabbrico",
-      "publication_index": 62.3,
+      "publication_index": 62,
       "coverage_index": 100,
       "census_progress": 40,
       "categories": {
-        "A": 62.3,
+        "A": 62,
         "B": null,
         "C": null
       },
@@ -12604,8 +12604,8 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 53,
-      "links_working": 53,
+      "links_total": 52,
+      "links_working": 52,
       "datasets": [
         {
           "id": "A01",
@@ -12858,7 +12858,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 71.7,
+          "score": 68.3,
           "availability": {
             "points": 30,
             "max": 30
@@ -12872,7 +12872,7 @@
             "max": 25
           },
           "completeness": {
-            "points": 6.7,
+            "points": 3.3,
             "max": 10
           },
           "license": {
@@ -12885,8 +12885,8 @@
           "expected_latest_due_date": "2026-07-01",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 7,
-          "links_working": 7,
+          "links_total": 6,
+          "links_working": 6,
           "available_anywhere": true,
           "record_file": "territories/08-emilia-romagna/035-reggio-nell-emilia/035021-fabbrico/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castiglione Tinella"
+landing_page: https://comune.castiglionetinella.cn.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.castiglionetinella.cn.it/files/2024/06/regolamento_edilizio_comunale_cc_n.34_del_2018.pdf
+        declared_format: PDF
+      - url: https://comune.castiglionetinella.cn.it/files/2024/06/delib._cc_n.4_del_2021_appr._prog._def._variante_p.r.g.c.pdf
+        declared_format: PDF
+      - url: https://comune.castiglionetinella.cn.it/files/2026/04/2026-000119-1.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

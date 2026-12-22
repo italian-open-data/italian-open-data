@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
 # Field reference: CONTRIBUTING.md
 expected: A05
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Murello"
+landing_page: https://comune.murello.cn.it/trasparenza/atti-di-concessione/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://comune.murello.cn.it/trasparenza/atti-di-concessione/
+        declared_format: HTML
+  - period: "2019"
+    distributions:
+      - url: https://comune.murello.cn.it/trasparenza/atti-di-concessione/
+        declared_format: HTML
+  - period: "2015"
+    distributions:
+      - url: https://comune.murello.cn.it/trasparenza/atti-di-concessione/
+        declared_format: HTML
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. These publications name the people who received the money: only the section page is linked here, never the files. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -8,7 +8,7 @@ ISTAT 004152 · Province of Cuneo · Piemonte · small municipality
 |---|---|---|---|
 | 7.9 | 9.1 % | 36.7 % | 1 / 26 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -73,8 +73,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A09 | <https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/PRCC-2023-00029-A1PDF.pdf> | blocked_by_robots | 2026-12-19 |
 | A09 | <https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/_2024-000260-2PDF.pdf> | blocked_by_robots | 2026-12-19 |
 | A09 | <https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/_2025-000347-2PDF.pdf> | blocked_by_robots | 2026-12-19 |
-| A09 | <https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/110657-1-Decreto_Sindacale_4_2026_Nomina_RUP_arredo_asilo_nido.pdf> | blocked_by_robots | 2026-12-19 |
 | A09 | <https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/D7-2026-00054-00013.PDF> | blocked_by_robots | 2026-12-19 |
+| A09 | <https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/D7-2026-00077-00025.PDF> | blocked_by_robots | 2026-12-22 |
 | A10 | <https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/tavola%201-geomorfologica.pdf> | blocked_by_robots | 2026-12-19 |
 | A10 | <https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/tavola%202-sintesi.pdf> | blocked_by_robots | 2026-12-19 |
 | A10 | <https://www.comune.novello.cn.it/portals/2091/SiscomArchivio/8/TAV1_1Novello_5000.pdf> | blocked_by_robots | 2026-12-19 |

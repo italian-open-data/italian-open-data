@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1901,7 +1901,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 14,
+              "item_count": 12,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -1966,28 +1966,6 @@
                     {
                       "url": "https://www.comune.bederovalcuvia.va.it/portals/2312/SiscomArchivio/8/burl_13_02_13.pdf",
                       "name": "D.G.G. 19 MARZO 2013 - N. 2579",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "CRITERI PER LA NOMINA DEI COMPONENTI DELLE COMMISSIONI PER IL PAESAGGIO",
-                  "published_on": "2024-06-12",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.bederovalcuvia.va.it/portals/2312/SiscomArchivio/8/DGRN4348DEL22_02_2021_Z1_7-1.pdf",
-                      "name": "CRITERI PER LA NOMINA DEI COMPONENTI DELLE COMMISSIONI PER IL PAESAGGIO",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "ALLEGATO A \u00B7 CRITERI PER LA NOMINA DEI COMPONENTI DELLE COMMISSIONI PER IL PAESAGGIO",
-                  "published_on": "2024-06-12",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.bederovalcuvia.va.it/portals/2312/SiscomArchivio/8/RL_RLAOOZ1_2021_20-1.pdf",
-                      "name": "ALLEGATO A",
                       "format": "PDF"
                     }
                   ]
@@ -13914,31 +13892,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "ASSUNZIONE NEI RUOLI ORGANICI DELL\u0027ENTE DI UN ISTRUTTORE CONTABILE PRESSO IL SETTORE CONTABILE A SEGUITO DI SCORRIMENTO GRADUATORIA CONCORSO PUBBLICO",
-                  "published_on": "2026-10-13",
-                  "documents": [
-                    {
-                      "url": "https://caronnovaresino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14544844\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00312/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "PRESA D\u0027ATTO DIMISSIONI DIPENDENTE E AVVIO ITER PER SCORRIMENTO GRADUATORIA",
-                  "published_on": "2026-09-29",
-                  "documents": [
-                    {
-                      "url": "https://caronnovaresino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14456957\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00303/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "DOTAZIONE ORGANICA",
                   "published_on": "2026-06-19",
@@ -14072,7 +14028,6 @@
             }
           ],
           "without_period": [
-            "ATTRIBUZIONE INCARICO PER SPECIFICHE RESPONSABILITA\u2019. INDIVIDUAZIONE DELLA DIPENDENTE SIG. LOREDANA ROMAN PER L\u2019ASSEGNAZIONE DEL COMPENSO AI SENSI DELL\u2019ART. 84 DEL CCNL 16.11.2022 \u2013 PERIODO DAL 01.06.2025 AL 31.12.2025.",
             "MODIFICA DELLA MACROSTRUTTURA COMUNALE VIGENTE CON RIARTICOLAZIONE ORGANIZZATIVA SETTORI E SERVIZI: ACCORPAMENTO ED ISTITUZIONE DI NUOVI PROFILI PROFESSIONALI",
             "MODIFICA DELLA MACROSTRUTTURA COMUNALE VIGENTE CON RIARTICOLAZIONE ORGANIZZATIVA SETTORI E SERVIZI: ACCORPAMENTO DEL SETTORE LAVORI PUBBLICI-ECOLOGIA E AMBIENTE E DEL SETTORE EDILIZIA PRIVATA-URBANISTICA, IN UN UNICO SETTORE TECNICO"
           ],
@@ -21002,7 +20957,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 11,
+              "item_count": 9,
               "files_not_loaded": 5,
               "items": [
                 {
@@ -21069,11 +21024,6 @@
                   ]
                 },
                 {
-                  "title": "ASSUNZIONE DELLA SIG.RA MENNELLA ALESSANDRA A TEMPO INDETERMINATO E PIENO 36 ORE SETTIMANALI, PRESSO IL SETTORE POLIZIA LOCALE, IN QUALIT\u00C0 DI ISTRUTTORE DI POLIZIA LOCALE, AREA DEGLI ISTRUTTORI, A FAR DATA DAL 4 MAGGIO 2026, MEDIANTE UTILIZZO DELLA GRADUATORIA DEL CONCORSO PUBBLICO, PER ESAMI, PER LA COPERTURA A TEMPO PIENO INDETERMINATO DI N. 1 POSTO DI \u201CAGENTE DI POLIZIA LOCALE\u201D, AREA DEGLI ISTRUTTORI, ESPLETATO DAL COMUNE DI LONATE CEPPINO.",
-                  "published_on": "2026-04-14",
-                  "documents": []
-                },
-                {
                   "title": "APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026-2028 \u2013 AI SENSI DELL\u2019ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021.",
                   "published_on": "2026-02-19",
                   "documents": []
@@ -21092,22 +21042,6 @@
                   "title": "ART. 33 DEL D.LGS. 165/2001, COME SOSTITUITO DALL\u2019ART. 16 COMMA 1 DELLA LEGGE 12 NOVEMBRE 2011 N. 183: RICOGNIZIONE DELLE ECCEDENZE DI PERSONALE - ANNO 2026.",
                   "published_on": "2025-11-17",
                   "documents": []
-                },
-                {
-                  "title": "PROROGA DELL\u2019INCARICO EX ART. 110 COMMA 1 D.LGS. N. 267/2000 DI RESPONSABILE DEL SETTORE GESTIONE DEL TERRITORIO A TEMPO DETERMINATO - 18 ORE SETTIMANALI - DAL 01.01.2027 AL 30.06.2027 - ARCH. BEIA FEDERICA.",
-                  "published_on": "2026-12-10",
-                  "documents": [
-                    {
-                      "url": "https://cocquiotrevisago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11714572\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00967 10 12 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://cocquiotrevisago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11714575\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00967/2026",
-                      "format": "P7M"
-                    }
-                  ]
                 },
                 {
                   "title": "APPROVAZIONE ATTO DI CESSIONE DEL CONTRATTO INDIVIDUALE DI LAVORO PER PASSAGGIO DIRETTO TRA PUBBLICHE AMMINISTRAZIONI AI SENSI DELL\u0027ARTICOLO 30, COMMA 2 DEL D.LGS. 30 MARZO 2001, N. 165. TRASFERIMENTO DIPENDENTE GIULIANI LEONARDO PRESSO IL COMUNE DI LEGGIUNO DAL 01.01.2027.",
@@ -21147,7 +21081,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 3,
               "items": [
                 {
@@ -21158,11 +21092,6 @@
                 {
                   "title": "RELAZIONE AL CONTO ANNUALE ANNO 2025 RIF. 2024",
                   "published_on": "2025-05-30",
-                  "documents": []
-                },
-                {
-                  "title": "UTILIZZO GRADUATORIA CONCORSO PUBBLICO PER LA COPERTURA A TEMPO INDETERMINATO ED ORARIO PIENO 36 ORE SETTIMANALI DI UN POSTO DI ISTRUTTORE DI POLIZIA LOCALE - AREA DEGLI ISTRUTTORI, ESPLETATO DAL COMUNE DI PORTO CERESIO. ASSUNZIONE DAL 1\u00B0 GIUGNO 2025 DEL SIG. INSERRA LUCIO A TEMPO INDETERMINATO E PIENO 36 ORE SETTIMANALI, PRESSO IL SETTORE POLIZIA LOCALE.",
-                  "published_on": "2025-05-22",
                   "documents": []
                 }
               ]
@@ -21628,7 +21557,6 @@
             }
           ],
           "without_period": [
-            "BANDO PUBBLICO PER LA FORMAZIONE DI UNA GRADUATORIA PER LA ASSEGNAZIONE DI N. 1 ALLLOGGIO IN EDILIZIA CONVENZIONATA",
             "ALIENAZIONE IMMOBILI DI PROPRIETA\u2019 COMUNALE SITI IN COCQUIO TREVISAGO.",
             "ASTA PUBBLICA PER ALIENAZIONE IMMOBILI DI PROPRIETA\u2019 COMUNALE - APPROVAZIONE ASTA E DOCUMENTAZIONE ALLEGATA",
             "PROCEDURA DI GARA MEDIANTE ASTA PUBBLICA PER ALIENAZIONE PORZIONE DI TERRENO DI PROPRIETA\u2019 COMUNALE SITO IN COCQUIO TREVISAGO VIA CASCINA LAGHETTI-AGGIUDICAZIONE DEFINITIVA",
@@ -21881,7 +21809,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 18,
+              "item_count": 16,
               "files_not_loaded": 10,
               "items": [
                 {
@@ -21973,32 +21901,6 @@
                     {
                       "url": "https://cocquiotrevisago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11280172\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Delibera di Giunta n. 00048/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA DELLA COMMISSIONE CONSILIARE TEMPORANEA PER LA VARIANTE DEL PIANO DI GOVERNO DEL TERRITORIO",
-                  "published_on": "2025-11-28",
-                  "documents": [
-                    {
-                      "url": "https://cocquiotrevisago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10048878\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pdf del testo dlc 00020 27 11 2025.doc",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://cocquiotrevisago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10048879\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Tecnico Digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://cocquiotrevisago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10048880\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione DC firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://cocquiotrevisago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10048881\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Consiglio n. 00020/2025",
                       "format": "P7M"
                     }
                   ]
@@ -22100,11 +22002,6 @@
                 {
                   "title": "AVVISO DELL\u2019AVVIO DEL PROCEDIMENTO DI REDAZIONE DI VARIANTE GENERALE AL PIANO DI GOVERNO DEL TERRITORIO VIGENTE",
                   "published_on": "2025-10-28",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA DEI COMPONENTI DELLA COMMISSIONE PER IL PAESAGGIO DEL COMUNE DI COCQUIO TREVISAGO AI SENSI DELL\u2019ART. 81 DELLA L.R. N. 12/2005 E S.M.I., IN ATTUAZIONE DEI CRITERI REGIONALI APPROVATI CON D.G.R. N. XI/4348 DEL 22 FEBBRAIO 2021",
-                  "published_on": "2025-03-28",
                   "documents": []
                 },
                 {
@@ -23199,7 +23096,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -23309,17 +23206,6 @@
                       "format": "PDF"
                     }
                   ]
-                },
-                {
-                  "title": "SELEZIONE PUBBLICA, PER ESAMI, FINALIZZATA ALLA COPERTURA DI N. 1 POSTO DI FUNZIONARIO SPECIALISTA IN ATTIVITA\u2019 TECNICHE, TEMPO PARZIALE 18 0RE, TEMPO DETERMINATO PER 12 MESI, AREA PARCO E INNOVAZIONE. APPROVAZIONE GRADUATORIA.",
-                  "published_on": "2025-01-22",
-                  "documents": [
-                    {
-                      "url": "https://cuassoalmonte.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1589720\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione AG n. 00002/2025",
-                      "format": "P7M"
-                    }
-                  ]
                 }
               ]
             },
@@ -23344,9 +23230,7 @@
               ]
             }
           ],
-          "without_period": [
-            "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO DI N. 1 FIGURA DI CATEGORIA C - AREA DEGLI ISTRUTTORI \u2013 SPECIALISTA IN ATTIVIT\u00C0 TECNICHE (EX CATEGORIA GIURIDICA C DEL CCNL 31/03/1999). ASSUNZIONE PRIMO CLASSIFICATO IN GRADUATORIA"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -23627,8 +23511,6 @@
             "APPROVAZIONE DEL PROGETTO ESECUTIVO \u201CSISTEMAZIONE DEL TORRENTE GEROSA PRESSO VILLA SABAJNO\u201D",
             "APPROVAZIONE STATO AVANZAMENTO DEI LAVORI (SAL 2) LAVORI DI MESSA IN SICUREZZA CON ABBATTIMENTO BARRIERE ARCHITETTONICHE DI VIA PER CUASSO AL PIANO. CUP H95F22000950001",
             "VARIANTE PUNTUALE AL PGT VIGENTE FINALIZZATA \u201CALL\u2019INDIVIDUAZIONE DELL\u2019AREA DESTINATA AL VILLAGGIO SPORTIVO CINQUE VETTE E ULTERIORI MODESTI ADEGUAMENTI DEL PIANO DEI SERVIZI DEL PGT\u201D",
-            "NOMINA RESPONSABILE UNICO DEL PROGETTO \u201CSISTEMAZIONE DEL TORRENTE GEROSA PRESSO VILLA SABAJNO\u201D",
-            "NOMINA RESPONSABILE UNICO DEL PROGETTO (RUP) A SEGUITO DI DIMISSIONI DEL RESPONSABILE DELL\u0027AREA TECNICA, RELATIVO ALLO SVILUPPO DEL PROGETTO \u201CRIQUALIFICAZIONE DEL VILLAGGIO SPORTIVO PARCO DELLE CINQUE VETTE \u2013 CUP H95B23000460006 \u2013 DI CUI ALL\u2019ACCORDO LOCALE SEMPLIFICATO TRA REGIONE LOMBARDIA E COMUNE DI CUASSO AL MONTE",
             "APPROVAZIONE DEL PROGETTO DI \u201CSISTEMAZIONE DEL TORRENTE GEROSA PRESSO VILLA SABAJNO\u201D",
             "RIQUALIFICAZIONE DEL VILLAGGIO SPORTIVO PARCO DELLE CINQUE VETTE \u2013 CUP H95B23000460006 - CUP H95B24000160004 \u2013 APPROVAZIONE SECONDA RELAZIONE SEMESTRALE.",
             "RIQUALIFICAZIONE DEL VILLAGGIO SPORTIVO PARCO DELLE CINQUE VETTE \u2013 CUP H95B23000460006 - CUP H95B24000160004 \u2013 APPROVAZIONE SECONDA RELAZIONE SEMESTRALE.",
@@ -37287,9 +37169,7 @@
             }
           ],
           "without_period": [
-            "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 (UNO) POSTO DI \u201CSPECIALISTA TECNICO\u201D - AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE A TEMPO PIENO E INDETERMINATO, DA ASSEGNARE AL SETTORE TERRITORIO - GRADUATORIA FINALE",
             "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 (UNO) POSTO DI \u201CSPECIALISTA TECNICO\u201D - AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE A TEMPO PIENO E INDETERMINATO, DA ASSEGNARE AL SETTORE TERRITORIO - ELENCO CANDIDATI AMMESSI ALLA PROVA ORALE",
-            "GRADUATORIA FINALE - BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA A TEMPO PIENO E INDETERMINATO DI 1 (UNO) POSTO A TEMPO PIENO E INDETERMINATO DELL\u2019AREA DEI FUNZIONARI \u2013 EX CATEGORIA D \u2013 PROFILO PROFESSIONALE DI \u201CASSISTENTE SOCIALE\u201D.",
             "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 2 POSTI A TEMPO PIENO ED INDETERMINATO DI ISTRUTTORE AMMINISTRATIVO AVVISO ESITO CONCORSO",
             "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO DI \u201CSPECIALISTA AMMINISTRIVO-GIURIDICO\u201D - AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE AVVISO ESITO CONCORSO",
             "BANDO DI CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO ED INDETERMINATO DI \u201CSPECIALISTA AMMINISTRIVO-GIURIDICO\u201D - AREA DEI FUNZIONARI E DELLA ELEVATA QUALIFICAZIONE ELENCO CANDIDATI AMMESSI ALLA PROVA ORALE",
@@ -44533,7 +44413,6 @@
             "PATRIMONIO IMMOBILIARE DEL COMUNE DI MARNATE AL 31.12.2021",
             "PATRIMONIO IMMOBILIARE DEL COMUNE DI MARNATE AL 31.12.2020",
             "PATRIMONIO IMMOBILIARE DEL COMUNE DI MARNATE AL 31.12.2019",
-            "CONTRATTO DI LOCAZIONE CON LA \u201CFARMACIA SANTA MARIA \u2013 DOTT.SSA ELISABETTA APPOLONIA E DOTT.SSA LAURA POZZI SNC\u201D PER I LOCALI DI VIA ALIGI SASSU N. 42 DI PROPRIET\u00C0 COMUNALE \u2013 NULLA OSTA AL RINNOVO",
             "ATTO DI INDIRIZZO PER LOCAZIONE DELL\u0027IMMOBILE DI PROPRIETA\u0027 COMUNALE DI VIA ALIGI SASSU N. 68 DA ADIBIRE A SEDE DI FARMACIA DEI SERVIZI",
             "MODIFICA PIANO DELLE ALIENAZIONI PER ALIENAZIONE IMMOBILE VIA CISLAGO 25"
           ],
@@ -60078,7 +59957,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -60088,22 +59967,6 @@
                     {
                       "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26893943\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Dotazione organica anno 2026",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO DI STRUTTORE AMMINISTRATORE PART - TIME (18 ORE SETTIMANALI) - AREA ISTRUTTORI DA ASSEGNARE ALL\u0027AREA TECNICA - ASSUNZIONE SIG. LEGNANI FABIO",
-                  "published_on": "2026-12-11",
-                  "documents": [
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27247039\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 01142 11 12 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27247041\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 01142/2026",
                       "format": "PDF"
                     }
                   ]
@@ -60201,12 +60064,8 @@
             "ASSUNZIONE N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI \u0022OPERATORE TECNICO MANUTENTIVO\u0022 AREA OPERATORI ESPERTI - TERMINE PERIODO DI PROVA - VERMIGLIO FEDERICO",
             "ASSUNZIONE N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI \u0022OPERATORE TECNICO MANUTENTIVO\u0022 AREA OPERATORI ESPERTI - TERMINE PERIODO DI PROVA - MARTINOIA GIACOMO",
             "ATTO DI INDIRIZZO PER INDIZIONE BANDO DI CONCORSO PUBBLICO PER L\u0027ASSUNZIONE DI N. 1 ISTRUTTORE AMMINISTRATIVO PART-TIME - AREA ISTRUTTORI - DA ASSEGNARE ALL\u0027AREA TECNICA",
-            "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI \u0022OPERATORE TECNICO MANUTENTIVO\u0022 - AREA OPERATORI ESPERTI DA ASSEGNARE ALL\u0027AREA TECNICO-MANUTENTIVA - ASSUNZIONE SIG. VERMIGLIO FEDERICO",
-            "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI \u0022OPERATORE TECNICO MANUTENTIVO\u0022 - AREA OPERATORI ESPERTI DA ASSEGNARE ALL\u0027AREA TECNICO-MANUTENTIVA - ASSUNZIONE SIG. MARTINOIA GIACOMO",
-            "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI \u0022OPERATORE TECNICO MANUTENTIVO\u0022 - AREA OPERATORI ESPERTI DA ASSEGNARE ALL\u0027AREA TECNICO-MANUTENTIVA - ASSUNZIONE SIG. CATENAZZI LORENZO",
             "ASSUNZIONE N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI \u0022OPERATORE TECNICO MANUTENTIVO\u0022 AREA OPERATORI ESPERTI - TERMINE PERIODO DI PROVA",
-            "ASSUNZIONE N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI \u0022OPERATORE TECNICO MANUTENTIVO\u0022 AREA OPERATORI ESPERTI - TERMINE PERIODO DI PROVA",
-            "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI \u0022AGENTE DI POLIZIA LOCALE\u0022 - AREA DEGLI ISTRUTTORI DA ASSEGNARE ALL\u0027AREA POLIZIA LOCALE - ASSUNZIONE SIG. ZAFFIRO CHRISTIAN"
+            "ASSUNZIONE N. 2 POSTI A TEMPO PIENO E INDETERMINATO DI \u0022OPERATORE TECNICO MANUTENTIVO\u0022 AREA OPERATORI ESPERTI - TERMINE PERIODO DI PROVA"
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -60797,86 +60656,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 6,
+              "item_count": 4,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "APPROVAZIONE BOZZA DI PERMESSO DI COSTRUIRE CONVENZIONATO AI SENSI DELL\u0027ART. 20 DEL DPR 06/06/2001 N. 380 E ART. 7 DEL DPR 07/09/2010 N. 160 - SIG. FROCHINO FABRIZIO",
-                  "published_on": "2026-06-15",
-                  "documents": [
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147130\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta N.132 del 09/06/2025",
-                      "format": "DOC"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147131\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere tecnico firma digitale",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147132\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Contabile firma digitale",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147133\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Visto Eseguibilita firma digitale",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147134\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Visto Pubblicazione firma digitale",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147135\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "PINO Convenzione 17 04 2025",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147136\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00132/2025",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE BOZZA DI PERMESSO DI COSTRUIRE CONVENZIONATO AI SENSI DELL\u0027ART. 20 DEL DPR 06/06/2001 N. 380 E ART. 7 DEL DPR 07/09/2010 N. 160 - SIG. FROCHINO FABRIZIO",
-                  "published_on": "2026-06-15",
-                  "documents": [
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147124\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg 00132 31 07 2024.doc originale compilato",
-                      "format": "DOC"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147125\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere tecnico firma digitale",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147126\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Contabile firma digitale",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147127\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Visto Pubblicazione firma digitale",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147128\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "PINO Convenzione 29 07 2024",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maccagnopinoveddasca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26147129\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00132/2024",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "AMBITO DI TRASFORMAZIONE (AT 09) LOCALIT\u00C0 SARANGIO - APPROVAZIONE PIANO ATTUATIVO ART. 14 LEGGE N. 12/2002 - APPROVAZIONE BOZZA DI CONVENZIONE DI CUI ALL\u0027ART. 46 LEGGE N. 12/2005",
                   "published_on": "2026-06-15",

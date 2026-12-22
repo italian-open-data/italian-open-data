@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arignano"
+landing_page: https://comune.arignano.to.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2026/01/Conferma-sottosezione-rischi-corruttivi-2026.pdf
+        declared_format: PDF
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2026/04/PRGC-2026-00053-A1.pdf
+        declared_format: PDF
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2026/04/PIAO-2026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2025/01/GC-2025-00008.pdf
+        declared_format: PDF
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2025/03/GC-2025-00029.pdf
+        declared_format: PDF
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2025/03/PIAO_ARIGNANO_2025.2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2024/04/DELIBERA-22.pdf
+        declared_format: PDF
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2024/04/DELIBERA-23.pdf
+        declared_format: PDF
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2024/04/approvazione-piao-2024-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

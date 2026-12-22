@@ -13,4 +13,4 @@ other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-17
-  notes: "Publications found, but their titles give no period: set the periods by hand. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."
+  notes: "Publications found (latest: 2025), but no file or page of theirs has an address a program can read. Adapter note: first page of the listing only (25 most recent publications). Proposed by iod discover on 2026-12-17: not reviewed by a person yet."

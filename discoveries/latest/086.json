@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -5560,7 +5560,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 6,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -5639,28 +5639,6 @@
                   ]
                 },
                 {
-                  "title": "INCREMENTO TEMPORANEO DELL\u0027ORARIO DI LAVORO DA 24 A 34 ORE SETTIMANALI DEL DIPENDENTE ARCH. ANTONIO SPINNATO, ISTRUTTORE TECNICO, A SUPPORTO DEL SERVIZIO DI PROTOCOLLO FINO AL 31/12/2026, SALVA CESSAZIONE ANTICIPATA DELLE ESIGENZE ORGANIZZATIVE.",
-                  "published_on": "2026-11-14",
-                  "documents": [
-                    {
-                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27028330\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 14 11 2026 09 11 41.pdf originale pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE SCHEMA DI ACCORDO TRA IL COMUNE DI NISSORIA ED IL COMUNE DI SAN GREGORIO DI CATANIA PER L\u0027 UTILIZZO DELLA GRADUATORIA CONCORSUALE PER L\u0027ASSUNZIONE DI DUE UNITA\u0027 DI PERSONALE DELL\u0027AREA DEGLI \u0022OPERATORI ESPERTI\u0022 (EX CAT. B) DI CUI ALLA DETERMINA DIRIGENZIALE N\u00B0 188 DEL 05/12/2024",
-                  "published_on": "2026-01-13",
-                  "documents": [
-                    {
-                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25113619\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 13 01 2026 20 38 39.pdf originale pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
                   "title": "APPROVAZIONE SCHEMA DI CONVNZIONE - EX ART. 23 DEL CCNL DEL 16/11/2022 DEL COMPARTO FUNZIONI LOCALI - DA STIPULARSI TRA IL COMUNE DI SANT\u0027ALFIO ED IL COMUNE DI NISSORIA PER L\u0027UTILIZZO CONGIUNTO DI RISORSE UMANE RELATIVE AL SERVIZIO FINANZIARIO. AUTORIZZAZIONE ALLA RELATIVA STIPULAZIONE",
                   "published_on": "2025-12-19",
                   "documents": [
@@ -5705,15 +5683,8 @@
             }
           ],
           "without_period": [
-            "CONVENZIONE PER UTILIZZO GRADUATORIA - APPROVAZIONE SCHEMA DI ACCORDO TRA IL COMUNE DI NISSORIA ED IL COMUNE DI VITTORIA PER L\u0027UTILIZZO DELLA GRADUATORIA CONCORSUALE DI \u0022ISTRUTTORE DEI SERVIZI TECNICI\u0022 AREA DEGLI ISTRUTTORI",
-            "PRESA D\u0027ATTO DELLA DELIBERA DI G.M. DEL COMUNE DI POLIZZI GENEROSA N\u00B0 84 DEL 29/05/2025 - APPROVAZIONE SCHEMA DI ACCORDO TRA IL COMUNE DI POLIZZI GENEROSA ED IL COMUNE DI NISSORIA PER L\u0027UTILIZZO DELLA GRADUATORIA DEL CONCORSO PUBBLICO PER L\u0027ASSUNZIONE, A TEMPO INDETERMINATO E PARZIALE, DI N\u00B0 02 ISTRUTTORI TECNICI - AUTORIZZAZIONE ALLA SOTTOSCRIZIONE.",
-            "PROCEDURA PER L\u0027ASSUNZIONE, CON CONTRATTO A TEMPO PIENO ED INDETERMINATO, PER LA COPERTURA DI UN POSTO CON PERSONALE DEL PROFILO DI \u0022FUNZIONARIO SOCIO ASSISTENZIALE - ASSISTENTE SOCIALE\u0022, EX CAT. \u0022D/1\u0022, AREA \u0022E.P.\u0022 - APPROVAZIONE SCHEMA DI CONVENZIONE PER L\u0027UTILIZZO DELLA GRADUATORIA IN CORSO DI VALIDITA\u0027 PRESSO IL COMUNE DI AGIRA",
             "APPROVAZIONE SCHEMA DI CONVENZIONE - EX ART. 23 DEL CCNL DEL 16/11/2022 DEL COMPARTO FUNZIONI LOCALI - DA STIPULARSI TRA IL COMUNE DI CALASCIBETTA ED IL COMUNE DI NISSORIA PER L\u0027UTILIZZO CONGIUNTO DI RISORSE UMANE RELATIVE AL SERVIZIO DI POLIZIA LOCALE. AUTORIZZAZIONE ALLA RELATIVA STIPULAZIONE.",
-            "INDIZIONE SELEZIONE PUBBLICA ED APPROVAZIONE AVVISO DI MANIFESTAZIONE DI INTERESSE PER LA PROCEDURA PER L\u0027ASSUNZIONE - TRAMITE SCORRIMENTO DI VALIDA GRADUATORIA DI CONCORSO PUBBLICO ESPLETATO DA ALTRO ENTE DEL COMPARTO EE.LL. - DI N\u00B0 02 ISTRUTTORI TECNICI GEOMETRI EX CAT. C/1 (AREA ISTRUTTORI), CON CONTRATTO A TEMPO PARZIALE (24 ORE) ED INDETERMINATO",
-            "INDIZIONE SELEZIONE PUBBLICA ED APPROVAZIONE AVVISO DI MANIFESTAZIONE DI INTERESSE PER LA PROCEDURA PER L\u0027ASSUNZIONE - TRAMITE SCORRIMENTO DI VALIDE GRADUATORIE DI CONCORSO PUBBLICO ESPLETATO DA ALTRO ENTE DEL COMPARTO EE.LL. - DI N\u00B0 02 COLLABORATORI AMMINISTRATIVI, EX CAT. B/1, CON CONTRATTO A TEMPO PARZIALE (22 ORE) ED INDETERMINATO",
-            "PROCEDURA PER L\u0027ASSUNZIONE, CON CONTRATTO A TEMPO PIENO E INDETERMINATO, DI UN \u0022ISTRUTTORE CONTABILE\u0022 EX CAT.C/1, MEDIANTE UTILIZZO DI VALIDE GRADUATORIE ESISTENTI PRESSO ENTI DEL MEDESIMO COMPARTO - ART.22 BIS DEL REGOLAMENTO DI CUI ALLA DELIBERA DI G.M. N\u00B0 74 DEL 07/12/2022 - APPROVAZIONE SCHEMA DI CONVENZIONE PER L\u0027UTILIZZO DELLA GRADUATORIA IN CORSO DI VALIDITA\u0027 PRESSO IL COMUNE DI CALTANISSETTA",
             "INDIZIONE SELEZIONE PUBBLICA PER N\u00B0 01 POSTO DI RESPONSABILE SETTORE SERVIZI SOCIALI /ASSISTENTE SOCIALE PROFESSIONALE",
-            "INDIZIONE SELEZIONE PUBBLICA ED APPROVAZIONE AVVISO DI MANIFESTAZIONE DI INTERESSE PER LA PROCEDURA PER L\u0027ASSUNZIONE - TRAMITE SCORRIMENTO DI VALIDA GRADUATORIA DI CONCORSO PUBBLICO ESPLETATO DA ALTRO ENTE DEL COMPARTO EE.LL. - DI UN POSTO DI FUNZIONARIO EX I.D. RESPONSABILE SETTORE SERVIZI SOCIALI/ASSISTENTE SOCIALE PROFESSIONALE (AREA DEI FUNZIONARI DI \u0022E.Q.\u0022), CAT. D, CON CONTRATTO A TEMPO PIENO ED INDETERMINATO",
             "APPROVAZIONE BANDO DI MOBILITA\u0027 ESTERNA, AI SENSI DELL\u0027 ART. 30 D. LGS 165/2001 E SS.MM.II. PER LA COPERTURA, CON CONTRATTO A TEMPO INDETERMINATO E PARZIALE (24 ORE), DI UN POSTO DI \u0022ISTRUTTORE DI VIGILANZA\u0022 AREA DEGLI ISTRUTTORI (EX CAT.C)"
           ],
           "without_period_withheld": 0,
@@ -5791,31 +5762,6 @@
                       "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25828752\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "dlc Delibera 23 04 2026 19 46 12.pdf originale pdf",
                       "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2024",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "APPROVAZIONE GRADUATORIA PROVVISORIA DEL BANDO DI CONCORSO - ANNO 2024 - PER L\u0027ASSEGNAZIONE DI ALLOGGI DI E.R.P. UBICATI NEL COMUNE DI NISSORIA.",
-                  "published_on": "2025-05-27",
-                  "documents": [
-                    {
-                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23673293\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00251 27 05 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23673294\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00251/2025",
-                      "format": "P7M"
                     }
                   ]
                 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2438,8 +2438,6 @@
           ],
           "without_period": [
             "INDIZIONE CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO DI ISTRUTTORE AMMINISTRATIVO-CONTABILE, AREA DEGLI ISTRUTTORI \u2013 A TEMPO PIENO ED INDETERMINATO. ATTO DI INDIRIZZO",
-            "SCORRIMENTO GRADUATORIA DEL CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 1 POSTO DI OPERAIO SPECIALIZZATO \u2013 AREA DEGLI OPERATORI EPSERTI \u2013 A TEMPO PIENO ED INDETERMINATO",
-            "AVVISO DI SELEZIONE PUBBLICA MEDIANTE MOBILITA\u2019 ESTERNA VOLONTARIA AI SENSI DELL\u2019ART. 30, COMMA 1 DEL D.LGS. N. 165/2001 E S.M.I, PER NR. 1 POSTO AREA DEGLI ISTRUTTORI \u2013 AREA AMMINISTRATIVA-PERSONALE (EX CATEGORIA C) A TEMPO PIENO ED INDETERMINATO APPROVAZIONE VERBALI E GRADUATORIA FINALE",
             "SELEZIONE, PER TITOLI ED ESAMI, PER L\u2019ASSUNZIONE A TEMPO INDETERMINATO E PIENO DI N. 1 \u201COPERAIO SPECIALIZZATO\u201D \u2013 AREA DEGLI OPERATORI ESPERTI (EX CATEGORIA B POSIZIONE ECONOMICA B3).",
             "PROCEDURA SELETTIVA PUBBLICA PER TITOLI E COLLOQUIO, MEDIANTE MOBILITA\u0027 VOLONTARIA ESTERNA EX ART. 30 DEL D. LGS. N. 165/200, PER LA COPERTURA A TEMPO PIENO E INDETERMINATO, DI N. 1 ISTRUTTORE AMMINISTRATIVO, AREA DEGLI OPERATORI ESPERTI, (EX CATEGORIA C) PROVENIENTE DA AMMINISTRAZIONI PUBBLICHE DI CUI ALLART. 1, COMMA 2 DEL D. LGS. N. 165/2001.",
             "AVVISO DI SELEZIONE PUBBLICA MEDIANTE MOBILITA\u2019 ESTERNA VOLONTARIA AI SENSI DELL\u2019ART. 30, COMMA 1 DEL D.LGS. N. 165/2001 E S.M.I, PER NR. 1 POSTO AREA DEGLI ISTRUTTORI \u2013 AREA AMMINISTRATIVA-PERSONALE (EX CATEGORIA C) A TEMPO PIENO ED INDETERMINATO",
@@ -7913,7 +7911,7 @@
               "period": "2022",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -7922,16 +7920,6 @@
                     {
                       "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/trasparenza/getfile.aspx?ref=634",
                       "name": "Dichiarazione assenza progetti PNRR e PNC anno 2022"
-                    }
-                  ]
-                },
-                {
-                  "title": "Dichiarazione assenza nomina commissione giudicatrice \u00B7 Atti di programmazione delle opere pubbliche",
-                  "documents": [
-                    {
-                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscassinarizzardi/portale/trasparenza/getfile.aspx?ref=635",
-                      "name": "LLPPdichcommissionegiudicatrice2022.pdf",
-                      "format": "PDF"
                     }
                   ]
                 },
@@ -13147,26 +13135,6 @@
             "https://figinoserenza.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=5339\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=5337"
           ],
           "editions": [
-            {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "AVVISO PUBBLICO PER LA FORMAZIONE DI UNA GRADUATORIA PER L\u0027ASSEGNAZIONE TEMPORANEA IN CONCESSIONE D\u2019USO DI ORTI URBANI SU AREA DI PROPRIET\u00C0 COMUNALE",
-                  "published_on": "2026-05-04",
-                  "documents": [
-                    {
-                      "url": "https://figinoserenza.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26331718\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Det. n. 217 del 14 07 2026 Approvazione graduatoria orti urbani",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
             {
               "period": "2023",
               "whole_year": false,
@@ -29371,7 +29339,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -29735,42 +29703,6 @@
                     {
                       "url": "https://turate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11714319\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Relazione variante 2025 Livello1",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "VERBALE DELLA CONFERENZA DI SERVIZI PER VARIANTE URBANISTICA_AMPLIAMENTO DI COMPARTO INDUSTRIALE ESISTENTE CON VARIANTE URBANISTICA \u2013 PROPRIET\u00C0/UTILIZZATORE: SOCIET\u00C0 GEOM. LOCATELLI S.N.C. DI GIUSEPPE LOCATELLI \u0026 C. (P.IVA 01835170158) DI TURATE - P.E. N\u00B0 88/2025: PERMESSO DI COSTRUIRE DPR 380/2001 E ARTICOLO 8 DEL DPR 160/2010 - VARIANTE URBANISTICA",
-                  "published_on": "2026-02-03",
-                  "documents": [
-                    {
-                      "url": "https://turate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11634798\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "LOCATELLI verbale confServizi variante 03.02.2026 signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://turate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11634799\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "prot n 0000583 2026 Provincia all.a",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://turate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11634800\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "prot n 0001502 2026 alfaall.b",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://turate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11634801\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "prot n 0001383 2026 ufficio d\u0027ambito all.c",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://turate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11634802\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "prot n 0001468 2026 arpa all.d",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://turate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11634803\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "prot n 0000128 2026 parere Regione all.e",
                       "format": "PDF"
                     }
                   ]
@@ -32533,72 +32465,9 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 6,
+              "item_count": 3,
               "files_not_loaded": 2,
               "items": [
-                {
-                  "title": "BANDO PER L\u0027ASSEGNAZIONE DELLE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI PUBBLICI DISPONIBILI NELL\u0027AMBITO TERRITORIALE DELL\u0027OLGIATESE. AVVISO N. 12522 DEL 2025. APPROVAZIONE GRADUATORIA DEFINITIVA PER L\u0027ALLOGGIO DEL COMUNE DI VILLA GUARDIA.",
-                  "published_on": "2026-01-12",
-                  "documents": [
-                    {
-                      "url": "https://villaguardia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19179265\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00035 12 01 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://villaguardia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19179266\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "pubblicazione LF firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://villaguardia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19179267\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Graduatoria definitiva bando 12522",
-                      "format": "XLSX"
-                    },
-                    {
-                      "url": "https://villaguardia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19179268\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00035/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "BANDO ALLOGGI PUBBLICI N. 12522 - GRADUATORIA PROVVISORIA ANNO 2025",
-                  "published_on": "2025-12-20",
-                  "documents": [
-                    {
-                      "url": "https://villaguardia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19085618\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "graduatoria provvisoria bando 12522 anno 2025",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "BANDO N. 12522 PER L\u0027ASSEGNAZIONE DELLE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI PUBBLICI DISPONIBILI NELL\u0027AMBITO TERRITORIALE DELL\u0027OLGIATESE. APPROVAZIONE GRADUATORIA PROVVISORIA PER L\u0027 ALLOGGIO DEL COMUNE DI VILLA GUARDIA. ANNO 2025.",
-                  "published_on": "2025-12-20",
-                  "documents": [
-                    {
-                      "url": "https://villaguardia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19085610\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 01262 03 12 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://villaguardia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19085611\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "pubblicazione LF firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://villaguardia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19085612\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Graduatoria provvisoria 2025",
-                      "format": "XLSX"
-                    },
-                    {
-                      "url": "https://villaguardia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19085613\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 01262/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "NOTE ESPLICATIVE BANDO ASSEGNAZIONE ALLOGGI PUBBLICI 2025 (N. 12522) RETTIFICATE (SOSTITUISCONO LE PRECEDENTI)",
                   "published_on": "2025-11-24",
@@ -32624,20 +32493,6 @@
                       "format": "P7M"
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "period": "2024",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 1,
-              "items": [
-                {
-                  "title": "BANDO PER L\u0027ASSEGNAZIONE DELLE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI PUBBLICI DISPONIBILI NELL\u0027AMBITO TERRITORIALE DELL\u0027OLGIATESE. AVVISO N. 10600 DEL 2024. APPROVAZIONE GRADUATORIA DEFINITIVA PER GLI ALLOGGI DEL COMUNE DI VILLA GUARDIA.",
-                  "published_on": "2025-01-10",
-                  "documents": []
                 }
               ]
             }

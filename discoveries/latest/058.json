@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -5689,13 +5689,10 @@
           ],
           "without_period": [
             "DICHIARAZIONE COMPLETEZZA DEI DATI",
-            "PRESA D\u0027ATTO GRADUATORIA ALLOGGI E.R.P. AGGIORNATA AL 31.12.2023",
             "TRASFORMAZIONE DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIETA\u0027, AFFRANCAZIONE DEL PREZZO MASSIMO DI CESSIONE E RELATIVO ACCERTAMENTO DI ENTRATA. L.B.- LM- B.F.",
             "COMUNE DI CASTEL GANDOLFO - CENSIMENTO BENI IMMOBILI",
-            "PRESA D\u0027ATTO GRADUATORIA ALLOGGI E.R.P. AGGIORNATA AL 31.12.2022",
             "TRASFORMAZIONE DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIETA\u0027, AFFRANCAZIONE DEL PREZZO MASSIMO DI CESSIONE E RELATIVO ACCERTAMENTO DI ENTRATA. C.S.-O.L.",
             "TRASFORMAZIONE DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIETA\u0027, AFFRANCAZIONE DEL PREZZO MASSIMO DI CESSIONE E RELATIVO ACCERTAMENTO DI ENTRATA. C.S.-O.L.",
-            "PRESA D\u0027ATTO GRADUATORIA ALLOGGI E.R.P. AGGIORNATA AL 31.12.2022 #patrim",
             "TRASFORMAZIONE DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIETA\u0027, AFFRANCAZIONE DEL PREZZO MASSIMO DI CESSIONE E RELATIVO ACCERTAMENTO DI ENTRATA. L.S.",
             "TRASFORMAZIONE DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIETA\u0027, AFFRANCAZIONE DEL PREZZO MASSIMO DI CESSIONE E RELATIVO ACCERTAMENTO DI ENTRATA. C.S.-O.L."
           ],
@@ -7679,15 +7676,13 @@
         },
         {
           "dataset": "A08",
-          "outcome": "found",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://colonna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=15151\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15152",
             "https://colonna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=15151\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15152"
           ],
           "editions": [],
-          "without_period": [
-            "BANDO PER L\u2019AGGIORNAMENTO DELLA GRADUATORIA DEGLI AVENTI DIRITTO ALL\u0027ASSEGNAZIONE DEGLI ALLOGGI DI EDILIZIA RESIDENZIALE PUBBLICA (ERP) DESTINATI ALL\u0027ASSISTENZA ABITATIVA"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -10112,7 +10107,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -10178,17 +10173,6 @@
                       "url": "https://genzanodiroma.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23152006\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "PIAO 20252027",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA REFERENTE PORTALE PIAO",
-                  "published_on": "2025-03-25",
-                  "documents": [
-                    {
-                      "url": "https://genzanodiroma.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23294042\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Decreto n. 00002/2025",
-                      "format": "P7M"
                     }
                   ]
                 }
@@ -11018,26 +11002,6 @@
             "https://labico.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=4085\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=4087"
           ],
           "editions": [
-            {
-              "period": "2024",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "DECRETO SINDACALE N.1 DEL 07/02/2024-NOMINA RESPONSABILE DELL\u0027ANAGRAFE PER LA STAZIONE APPALTANTE (RASA) DEL COMUNE DI LABICO ARCH. ERMANNO MILANA.",
-                  "published_on": "2024-02-12",
-                  "documents": [
-                    {
-                      "url": "https://labico.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4084230\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Decreto Sindacale n.1 2024.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
             {
               "period": "2022",
               "whole_year": false,
@@ -12299,66 +12263,7 @@
             }
           ],
           "without_period": [
-            "arch. Di Pietro Francesca \u00B7 Personale amministrativo-arch. Di Pietro Francesca",
-            "Grottelli Debora \u00B7 Personale amministrativo-Grottelli Debora",
-            "dott. Di Cerbo Albino \u00B7 Personale amministrativo-dott. Di Cerbo Albino",
-            "dott.ssa Linari Alice \u00B7 Personale amministrativo-dott.ssa Linari Alice",
-            "dott. Severoni Emilio \u00B7 Personale amministrativo-dott. Severoni Emilio",
-            "arch. Capomagi Giancarlo \u00B7 Personale amministrativo-arch. Capomagi Giancarlo",
-            "arch. Baldini Maria Grazia \u00B7 Personale amministrativo-arch. Baldini Maria Grazia",
-            "geom. Bitocchi Mara \u00B7 Personale amministrativo-geom. Bitocchi Mara",
-            "geom. De Zotti Andrea \u00B7 Personale amministrativo-geom. De Zotti Andrea",
-            "dott.ssa Formiconi Barbara \u00B7 Personale amministrativo-dott.ssa Formiconi Barbara",
-            "sig.ra Grottelli Debora \u00B7 Personale amministrativo-sig.ra Grottelli Debora",
-            "geom. Guardati Nicola \u00B7 Personale amministrativo-geom. Guardati Nicola",
-            "dott.ssa Lisandri Antonella \u00B7 Personale amministrativo-dott.ssa Lisandri Antonella",
-            "ing. Magni Silvia \u00B7 Personale amministrativo-ing. Magni Silvia",
-            "sig.ra Frezza Fiorella \u00B7 Personale amministrativo-sig.ra Frezza Fiorella",
-            "sig. Galieti Augusto \u00B7 Personale amministrativo-sig. Galieti Augusto",
-            "dott. Garofolo Alessandro \u00B7 Personale amministrativo-dott. Garofolo Alessandro",
-            "sig.ra Montesanti Monica \u00B7 Personale amministrativo-sig.ra Montesanti Monica",
-            "sig.ra Palma Teresa \u00B7 Personale amministrativo-sig.ra Palma Teresa",
-            "rag. Anaclerio Luana \u00B7 Personale amministrativo-rag. Anaclerio Luana",
-            "sig.ra Faccia Claudia \u00B7 Personale amministrativo-sig.ra Faccia Claudia",
-            "dott. Falciglia Gianluigi \u00B7 Personale amministrativo-dott. Falciglia Gianluigi",
-            "dott.ssa Trombetta Gina \u00B7 Personale amministrativo-dott.ssa Trombetta Gina",
-            "dott.ssa Ciotta Cristina \u00B7 Personale amministrativo-dott.ssa Ciotta Cristina",
-            "dott. Ierace Sergio \u00B7 Personale amministrativo-dott. Ierace Sergio",
-            "sig.ra Calantuomo Maria Luisa \u00B7 Personale amministrativo-sig.ra Calantuomo Maria Luisa",
-            "sig. Coloni Cristian \u00B7 Personale amministrativo-sig. Coloni Cristian",
-            "dott.ssa Colonia Viviana \u00B7 Personale amministrativo-dott.ssa Colonia Viviana",
-            "Dott. Di Meo Daniele \u00B7 Personale amministrativo-Dott. Di Meo Daniele",
-            "sig.ra Di Pietro Veronica \u00B7 Personale amministrativo-sig.ra Di Pietro Veronica",
-            "sig.ra Grossi Stefania \u00B7 Personale amministrativo-sig.ra Grossi Stefania",
-            "sig. Ieva Damiano \u00B7 Personale amministrativo-sig. Ieva Damiano",
-            "sig. Lecce Massimo \u00B7 Personale amministrativo-sig. Lecce Massimo",
-            "dott.ssa Leoni Veronica \u00B7 Personale amministrativo-dott.ssa Leoni Veronica",
-            "dott.ssa Marotti Cristiana \u00B7 Personale amministrativo-dott.ssa Marotti Cristiana",
-            "dott.ssa Pancotti Luana \u00B7 Personale amministrativo-dott.ssa Pancotti Luana",
-            "sig.ra Ricciardi Anna Paola \u00B7 Personale amministrativo-sig.ra Ricciardi Anna Paola",
-            "sig. Stevanato Juri \u00B7 Personale amministrativo-sig. Stevanato Juri",
-            "dott. Attenni Luca \u00B7 Personale amministrativo-dott. Attenni Luca",
-            "rag. Coldagelli Daniele \u00B7 Personale amministrativo-rag. Coldagelli Daniele",
-            "sig.ra De Santis Tania \u00B7 Personale amministrativo-sig.ra De Santis Tania",
-            "dott.ssa Furzi Carmela \u00B7 Personale amministrativo-dott.ssa Furzi Carmela",
-            "sig.ra Gozzi Marisa \u00B7 Personale amministrativo-sig.ra Gozzi Marisa",
-            "sig. Manconi Giorgio \u00B7 Personale amministrativo-sig. Manconi Giorgio",
-            "sig.ra Martufi Catia \u00B7 Personale amministrativo-sig.ra Martufi Catia",
-            "dott.ssa Mattaliano Giulia \u00B7 Personale amministrativo-dott.ssa Mattaliano Giulia",
-            "sig.ra Mollicone Martina \u00B7 Personale amministrativo-sig.ra Mollicone Martina",
-            "sig.ra Pallante Immacolata \u00B7 Personale amministrativo-sig.ra Pallante Immacolata",
-            "dott.ssa Siracusa Monica \u00B7 Personale amministrativo-dott.ssa Siracusa Monica",
-            "dott.ssa Sugamele Patrizia \u00B7 Personale amministrativo-dott.ssa Sugamele Patrizia",
-            "sig. Tenti Emiliano Maria \u00B7 Personale amministrativo-sig. Tenti Emiliano Maria",
-            "sig.ra Ursomando Deborah \u00B7 Personale amministrativo-sig.ra Ursomando Deborah",
-            "avv. Nucciarelli Lara \u00B7 Personale amministrativo-avv. Nucciarelli Lara",
-            "sig. Marcon Andriy \u00B7 Personale amministrativo-sig. Marcon Andriy",
-            "Ing. Magni Silvia \u00B7 Personale amministrativo- Ing. Magni Silvia",
-            "Dott.ssa Mancini Lunalisa \u00B7 Personale amministrativo-Dott.ssa Mancini Lunalisa",
-            "Arch. Marlen Frezza \u00B7 Personale amministrativo-Arch. Marlen Frezza",
-            "sig.ra Pilozzi Cristina \u00B7 Personale amministrativo-sig.ra Pilozzi Cristina",
-            "sig. Codo Daniele \u00B7 Personale amministrativo-sig. Codo Daniele",
-            "Avv. Foligno Alessio \u00B7 Personale amministrativo-Avv. Foligno Alessio"
+            "Grottelli Debora \u00B7 Personale amministrativo-Grottelli Debora"
           ],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -14075,7 +13980,6 @@
             }
           ],
           "without_period": [
-            "APPROVAZIONE SCHEMA DI ACCORDO TRA IL COMUNE DI MANZIANA ED IL COMUNE DI SUTRI PER UTILIZZO DELLA GRADUATORIA DELLA SELEZIONE PUBBLICA PER ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI N. 2 UNIT\u00C0 DI \u201CISTRUTTORE AMMINISTRATIVO\u201D AREA ISTRUTTORI EX CAT. C.",
             "MODIFICHE E INTEGRAZIONI ALLO SCHEMA ORGANIZZATIVO DELLA STRUTTURA GENERALE E ALLA DOTAZIONE ORGANICA DELL\u0027ENTE ADOTTATA CON DELIBERA DELLA G.C. N. 59 DEL 06.05.2019 - DETERMINAZIONI."
           ],
           "without_period_withheld": 0,

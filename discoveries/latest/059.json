@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1350,7 +1350,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 103,
+              "item_count": 99,
               "files_not_loaded": 95,
               "items": [
                 {
@@ -1710,10 +1710,6 @@
                   "documents": []
                 },
                 {
-                  "title": "AUTORIZZAZIONE VINCOLO IDROGEOLOGICO TAB.A AL SIG. mATTEI ENZO \u00B7 2020",
-                  "documents": []
-                },
-                {
                   "title": "RICHIESTA VINCOLO IDROGEOLOGICO TAB A DITTA DE FILIPPIS LUCIO \u00B7 2020",
                   "documents": []
                 },
@@ -1742,23 +1738,11 @@
                   "documents": []
                 },
                 {
-                  "title": "RICHIESTA VINCOLO IDROGEOLOGICO SIG.RA PANNOZZO MARIA LAURA \u00B7 2019",
-                  "documents": []
-                },
-                {
                   "title": "AUTORIZZAZIONE VINCOLO IDROGEOLOGICO IACOVELLO EGIDIO \u00B7 2019",
                   "documents": []
                 },
                 {
                   "title": "RICHIESTA AUTORIZZAZIONE VINCOLO IDROGEOLOGICO - GUGLIETTA ABRAMO \u00B7 2019",
-                  "documents": []
-                },
-                {
-                  "title": "RICHIESTA AUTORIZZAZIONE VINCOLO IDROGEOLOGICO TAB. A SIG.RA TATARELLI ROSSANA \u00B7 2019",
-                  "documents": []
-                },
-                {
-                  "title": "RICHIESTA AUTORIZZAZIONE VINCOLO IDROGEOLOGICO TAB A SIG. DI CICCO GIUSEPPE \u00B7 2019",
                   "documents": []
                 },
                 {
@@ -2542,10 +2526,7 @@
             "CONCESSIONE PERMESSI RETRIBUITI PER L\u0027ASSISTENZA AL FAMILIARE EX ART. 33 COMMA 3 LEGGE 104/1992 AL DIPENDENTE MATRICOLA N\u00B0 150",
             "CONCESSIONE PERMESSI RETRIBUITI PER L\u0027ASSISTENZA AL FAMILIARE EX ART. 33 COMMA 3 LEGGE 104/1992 AL DIPENDENTE MATRICOLA N\u00B0 1046",
             "CONCESSIONE PERMESSI RETRIBUITI PER L\u0027ASSISTENZA AL FAMILIARE EX ART. 33 COMMA 3 LEGGE 104/1992 AL DIPENDENTE MATRICOLA N\u00B0 60241",
-            "CONFERIMENTO INCARICO DI VICE SEGRETARIO DOTT. ANTONIO VITELLI",
-            "ASSUNZIONE NEI RUOLI DELL\u0027ENTE A SEGUITO DI SOTTOSCRIZIONE DI ACCORDO DI CESSIONE DELLA GRADUATORIA DEL COMUNE DI TERRACINA D.D. N. 575/2026. APPROVAZIONE SCHEMA DI CONTRATTO.",
             "PRESA D\u0027ATTO DELLA PROCEDURA DI MOBILIT\u00C0 ESTERNA E VOLONTARIA ART. 30 D.LGS 165/2001 PRESSO ALTRO ENTE E CESSIONE DEL CONTRATTO DI LAVORO DI DIPENDENTE COMUNALE .",
-            "NOMINA SEGRETARIO GENERALE DELL\u0027ENTE REGGENTE A SCAVALCO PER IL PERIODO DAL 07/10/2026 AL 06/11/2026- DOTT.SSA GIULIA DI MATTEO",
             "RIPRESA IN SERVIZIO A SEGUITO DI CESSAZIONE DELLA MISURA INTERDITTIVA DEL DIPENDENTE DI QUESTO ENTE",
             "PROROGA INCARICO DI ELEVATA QUALIFICAZIONE DEL SETTORE IX LAVORI PUBBLICI ATTRIBUITO CON DECRETO N. 17 DEL 11/06/2026 FINO AL 31/12/2026."
           ],
@@ -2790,10 +2771,8 @@
             "LIQUIDAZIONE DI SPESA PREVENTIVAMENTE IMPEGNATA PER RIMBORSO CORRISPETTIVI DI ALIENAZIONE VERSATI PER ATTI DI ALIENAZIONE IMMOBILI IN LOC. MOLELLA/PALAZZO. ATTO DI COMPRAVENDITA DEL 18/04/2011 REP. 4075 \u2013 CENTRA SECONDA/COMUNE DI SABAUDIA",
             "BANDO DI GARA PER LA CONCESSIONE DI UN CHIOSCO DI PROPRIET\u00C0 COMUNALE E RELATIVE PERTINENZE DA ADIBIRE A BAR/RISTORO -LOC. SABAUDIA CENTRO LARGO TOIGO N. 4/5 -",
             "LIQUIDAZIONE SOMME PREVENTIVAMENTE IMPEGNATE - AGGIUDICAZIONE AFFIDAMENTO PROFESSIONALE PER PREDISPOSIZIONE, DEPOSITO ATTI E REDAZIONE DI SEGNALAZIONE CERTIFICATA DI AGIBILIT\u00C0 AI SENSI DELL\u2019ART. 24 DEL DPR 380/01 E S.M.I.- CENTRO ANZIANI \u2013 PIAZZA ALBERTO MORAVIA- SEDE DELEGAZIONE DI SPIAGGIA \u2013 VIA PRINCIPE DI PIEMONTE CIG: Z6A3DD21F5.",
-            "APPROVAZIONE SCHEMA DI CONVENZIONE AI SENSI DELL\u0027ART. 18 DEL D.P.R. 6 GIUGNO 2001 N. 380 PER L\u0027ELIMINAZIONE DEI VINCOLI DELLA CONVENZIONE STIPULATA AI SENSI DEGLI ARTT. 51 DELLA LEGGE 22 OTTOBRE 1971 N\u00B0 865, CON ATTO A ROGITO DEL NOTAIO IN GAETA DOTT. RAFFAELLO FARANO DEL 19/01/1977 REP. 1694, REGISTRATO A FORMIA IL 01/02/1977 E IVI TRASCRITTO IL 27/05/1978 AL N. 6479 \u00C8 STATA STIPULATA TRA IL COMUNE DI SABAUDIA E LA SOC. \u0022RINASCITA SABAUDIA SOCIET\u00C0 COOPERATIVA EDILIZIA\u0022, RELATIVA AD UN ALLOGGIO IN SABAUDIA (LT), PARTE DI MAGGIORE CONSISTENZA, COSTRUITO IN AREA RICADENTE NELL\u0027AMBITO DEL P.D.Z. \u201CZONA NORD\u201D \u2013 P.C.",
             "BANDO PER LA CONCESSIONE DI IMMOBILE COMMERCIALE DI PROPRIET\u00C0 COMUNALE E RELATIVE PERTINENZE DI LOC. SABAUDIA CENTRO LARGO TOIGO N. 4/5 - FOGLIO 109 - PARTICELLE 1082 E 1083 RITORNO SULLA DELIBERA N. 312 DEL 05/12/2025.",
             "IMPEGNO DI SPESA - IMPOSTE DI REGISTRO \u2013 UFFICIO POSTALE DI BORGO VODICE",
-            "APPROVAZIONE SCHEMA DI CONVENZIONE AI SENSI DELL\u0027ART. 18 DEL D.P.R. 6 GIUGNO 2001 N. 380 PER LA TRASFORMAZIONE DEL DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIET\u00C0 E L\u0027ELIMINAZIONE DEI VINCOLI DELLA CONVENZIONE STIPULATA AI SENSI DEGLI ARTT. 51 DELLA LEGGE 22 OTTOBRE 1971 N\u00B0 865, CON ATTO DEL 12/06/1985 REP. 223897 A ROGITO DEL NOTAIO IN LATINA DOTT. MARIO ORSINI, REGISTRATO A LATINA IL 26/06/1985 AL N\u00B0 4036 ED IVI TRASCRITTO IL 26/06/1985 REG. GEN. 8606 REG. PART. 6800 CON CUI IL COMUNE DI SABAUDIA HA CONCESSO ALLA SOC. \u0022DUE FIORI\u0022 SRL IL DIRITTO DI SUPERFICIE SU DI UN LOTTO DI TERRENO SITO NEL COMUNE DI SABAUDIA UBICATO NEL PIANO DI ZONA \u201CZONA NORD\u201D LOTTO 1, PARTE DI MAGGIORE CONSISTENZA, COSTRUITO IN AREA RICADENTE NELL\u0027AMBITO DEL P.D.Z. \u201CZONA NORD\u201D \u2013 P.L.",
             "AFFIDAMENTO INCARICO PROFESSIONALE PER AGGIORNAMENTO CATASTALE CAMPO DA BASKET E REDAZIONE CERTIFICAZIONE IMPIANTO ELETTRICO CENTRO ANZIANI \u2013 CIG: BA2EAA9E5F."
           ],
           "without_period_withheld": 0,
@@ -2884,25 +2863,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 18,
               "files_not_loaded": 12,
               "items": [
-                {
-                  "title": "APPROVAZIONE DELLO SCHEMA DI CONVENZIONE AI SENSI DELL\u0027ART. 31, COMMI 45 E SS., DELLA LEGGE N. 448/1998 E DELL\u0027ART. 18 DEL D.P.R. 6 GIUGNO 2001 N. 380 PER LA TRA-SFORMAZIONE DEL DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIET\u00C0 E L\u0027ELIMINAZIONE DEI VINCOLI CONVENZIONALI RELATIVI AL PREZZO MASSIMO DI CESSIONE E AL CANONE MAS-SIMO DI LOCAZIONE DERIVANTI DALLA CONVENZIONE ORIGINARIA A ROGITO DEL NOTAIO DOTT. FARANO DEL 02/03/1977 (REP. 2981) \u2013 ALLOGGIO SITO IN SABAUDIA, LOC. BORGO VODICE \u2013 PIANO DI ZONA 167, IDENTIFICATO AL CATASTO FABBRICATI AL FOGLIO 80, PART. 298, SUB. 11 \u2013 D. R. L. E R. C.",
-                  "published_on": "2026-12-04",
-                  "documents": [
-                    {
-                      "url": "https://sabaudia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11695177\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 02813/2026 [...]",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sabaudia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11695178\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestazione e regolarit\u00E0 digitale firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "ELENCHI RELATIVI AGLI IMMOBILI E ALLE OPERE REALIZZATI ABUSIVAMENTE E AI PROVVEDIMENTI REPRESSIVI E SANZIONATORI. ART. 31, COMMA 7, DEL D.P.R. N. 380 DEL 06.06.2001 E DALL\u0027ART. 10 NDELLA L.R. N. 15 DEL 11.08.2008. - AGOSTO 2026",
                   "published_on": "2026-09-03",
@@ -2965,17 +2928,6 @@
                     {
                       "url": "https://sabaudia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10437508\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Ordinanza n. 00012/2026 [...]",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "ORDINANZA DI DEMOLIZIONE E RIPRISTINO DELLO STATO DEI LUOGHI DELLE OPERE ABUSIVE REALIZZATE IN SABAUDIA, LOCALIT\u00C0 MOLELLA III, VIA PALAZZO SNC, SU LOTTO DI TERRENO DISTINTO IN CATASTO AL FOGLIO N\u00B0 121 PARTICELLA 1184/P IN POSSESSO AL SIG. CESTRA DANIEL NATO A LATINA IL 03/11/1996. (ART. 35 DEL D.P.R. 6 GIUGNO 2001, N.380 E S.M.I ED ART. 21 DELLA L.R. 15/08).",
-                  "published_on": "2026-02-13",
-                  "documents": [
-                    {
-                      "url": "https://sabaudia.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10437504\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Ordinanza n. 00011/2026 [...]",
                       "format": "PDF"
                     }
                   ]
@@ -3060,7 +3012,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 16,
+              "item_count": 15,
               "files_not_loaded": 8,
               "items": [
                 {
@@ -3254,11 +3206,6 @@
                 {
                   "title": "ADEMPIMENTI NORMATIVA REGIONALE IN MATERIA DI DEMANIO MARITTIMO CON FINALIT\u00C0 TURISTICO RICREATIVA LL.RR. 13/2007 E 8/2015. APPROVAZIONE SCHEDA RIEPILOGATIVA CONCESSIONI DEMANIALI MARITTIME AL 31/12/2023",
                   "published_on": "2024-02-26",
-                  "documents": []
-                },
-                {
-                  "title": "GRADUATORIA ASSEGNAZIONE COMPOSTIERE AGGIORNATA AL 19.10.23 - IN TRASPARENZA",
-                  "published_on": "2023-10-19",
                   "documents": []
                 },
                 {

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Giaveno"
+landing_page: https://www.comune.giaveno.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.giaveno.to.it/it-it/download/delibera-g-c-n-34-del-27-02-2026-490276-31-1010-602eabdc737c059665dcc005ee134199
+        declared_format: PDF
+      - url: https://www.comune.giaveno.to.it/it-it/download/piao-2026-2028-490277-31-1010-2c1f77e3dbb98a43cb0a6ac00c4e978c
+        declared_format: PDF
+      - url: https://www.comune.giaveno.to.it/it-it/download/conto-annuale-2026-dati-2025-525293-31-1010-b39ff1a8329c6d80ced4931598571085
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.giaveno.to.it/it-it/download/gc-n-43-del-28-03-2025-458900-31-1010-863f152fda81861d5268855bc1a3704b
+        declared_format: PDF
+      - url: https://www.comune.giaveno.to.it/it-it/download/piao-2025-2027-430355-31-1010-41ac9bd640cd5712e94792b3d97fb2da
+        declared_format: PDF
+      - url: https://www.comune.giaveno.to.it/it-it/download/g-c-131-del-12-09-2025-primo-aggiornamento-al-piao-2025-2027-458901-31-1010-e95519beefe064e7f71ea0e11221d45a
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.giaveno.to.it/it-it/download/conto-annuale-2024-dati-2023-448755-31-1010-55f56fa5320c31d1049bef63b05b5632
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

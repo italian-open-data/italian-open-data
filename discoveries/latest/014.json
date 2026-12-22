@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1240,7 +1240,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 15,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -1542,130 +1542,6 @@
                   ]
                 },
                 {
-                  "title": "APPROVAZIONE PIANO DI RECUPERO AI SENSI DELL\u2019ART.14 DELLA L.R. 12/2005 E S.M.I. PER L\u2019INTERVENTO DI RISTRUTTURAZIONE MEDIANTE DEMOLIZIONE E RICOSTRUZIONE CON CAMBIO DI DESTINAZIONE D\u2019USO E REALIZZAZIONE VANO TECNICO INTERRATO NEL FABBRICATO ESISTENTE SITO IN VIA FEDARIA CONTRADDISTINTO CATASTALMENTE AL FG.N\u00B018 MAPP.N\u00B0672-685; RICHIEDENTE: SIG.RA LUMINA DANIELA",
-                  "published_on": "2026-11-30",
-                  "documents": [
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155409\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg 00061 27 04 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155410\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere tecnico firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155411\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155412\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Immediata eseguibilita firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155413\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00061/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE PIANO DI RECUPERO AI SENSI DELL\u2019ART.14 DELLA L.R. 12/2005 E S.M.I. PER L\u2019INTERVENTO DI RISTRUTTURAZIONE MEDIANTE DEMOLIZIONE E RICOSTRUZIONE CON CAMBIO DI DESTINAZIONE D\u2019USO E REALIZZAZIONE VANO TECNICO INTERRATO NEL FABBRICATO ESISTENTE SITO IN VIA FEDARIA CONTRADDISTINTO CATASTALMENTE AL FG.N\u00B018 MAPP.N\u00B0672-685; RICHIEDENTE: SIG.RA LUMINA DANIELA",
-                  "published_on": "2026-11-30",
-                  "documents": [
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155404\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg 00061 27 04 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155405\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere tecnico firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155406\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155407\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Immediata eseguibilita firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155408\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00061/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE PIANO DI RECUPERO AI SENSI DELL\u2019ART.14 DELLA L.R. 12/2005 E S.M.I. PER L\u2019INTERVENTO DI RISTRUTTURAZIONE MEDIANTE DEMOLIZIONE E RICOSTRUZIONE CON CAMBIO DI DESTINAZIONE D\u2019USO E REALIZZAZIONE VANO TECNICO INTERRATO NEL FABBRICATO ESISTENTE SITO IN VIA FEDARIA CONTRADDISTINTO CATASTALMENTE AL FG.N\u00B018 MAPP.N\u00B0672-685; RICHIEDENTE: SIG.RA LUMINA DANIELA",
-                  "published_on": "2026-11-30",
-                  "documents": [
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155399\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg 00061 27 04 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155400\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere tecnico firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155401\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155402\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Immediata eseguibilita firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155403\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00061/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE PIANO DI RECUPERO AI SENSI DELL\u2019ART.14 DELLA L.R. 12/2005 E S.M.I. PER L\u2019INTERVENTO DI RISTRUTTURAZIONE MEDIANTE DEMOLIZIONE E RICOSTRUZIONE DEL FABBRICATO ESISTENTE E REALIZZAZIONE DI UN PIANO INTERRATO ADIBITO AD AUTORIMESSA E LOCALI ACCESSORI RICAVATO MEDIANTE L\u2019ABBASSAMENTO DELLE FONDAZIONI PER ADEGUAMENTO ALLA NORMATIVA ANTISISMICA ED IGIENICO SANITARIA (GAS RADON), NEL FABBRICATO SITO IN VIA PRESOT CONTRADDISTINTO CATASTALMENTE AL FG.N\u00B044 MAPP.N\u00B0341-1528; RICHIEDENTE: SIG. CASTELLANI ERCOLE STEFANO",
-                  "published_on": "2026-11-30",
-                  "documents": [
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155394\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg 00062 27 04 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155395\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere tecnico firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155396\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155397\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Immediata eseguibilita firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://livigno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27155398\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00062/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
                   "title": "APPROVAZIONE DEFINITIVA PROGRAMMA INTEGRATO DI INTERVENTO DI INIZIATIVA PRIVATA AI SENSI DEL TITOLO VI CAPO I DELLA L.R. 12/2005 PER LA \u201CDEMOLIZIONE E RICOSTRUZIONE DEL BAR CENTRO SCI FONDO CON AMPLIAMENTO DELLE SUPERFICI COMMERCIALI E REALIZZAZIONE DI NUOVE SUPERFICI RESIDENZIALI, REALIZZAZIONE DI PARCHEGGI PUBBLICI E PREDISPOSIZIONE PROGETTO PER PISTA CICLOPEDONALE IN CONVENZIONE CON IL COMUNE, IN VARIANTE ALLO STRUMENTO URBANISTICO VIGENTE (P.G.T.) AI SENSI DELL\u2019ART. 14 DELLA L.R. 12/2005 E S.M.I. SUI TERRENI SITI IN VIA ISOLA E CONTRADDISTINTI CATASTALMENTE AL FG.N\u00B028 MAPP.N\u00B063-574-781-2115-998-780-778-1392-1991-1989-54-1223-1228-1232-2113\u201D.",
                   "published_on": "2026-11-30",
                   "documents": [
@@ -1728,11 +1604,6 @@
                 },
                 {
                   "title": "ADOZIONE PIANO DI RECUPERO AI SENSI DELL\u2019ART.14 DELLA L.R. 12/2005 E S.M.I. PER L\u2019INTERVENTO DI RISTRUTTURAZIONE INTERNA ED ARCHITETTONICA MEDIANTE DEMOLIZIONE E RICOSTRUZIONE DI UNA PORZIONE DI EDIFICIO, CON CONTESTUALE CAMBIO DI DESTINAZIONE D\u2019USO E REALIZZAZIONE NUOVI VANI ACCESSORI AD USO AUTORIMESSA, NEL FABBRICATO SITO IN VIA STEFAN CONTRADDISTINTO CATASTALMENTE AL FG.N\u00B032 MAPP.N\u00B0170-171-594-988-172; RICHIEDENTE: SOC. AZIENDA AGRICOLA PICCOLO",
-                  "published_on": "2026-11-30",
-                  "documents": []
-                },
-                {
-                  "title": "ADOZIONE PIANO DI RECUPERO AI SENSI DELL\u2019ART.14 DELLA L.R. 12/2005 E S.M.I. PER L\u2019INTERVENTO DI RISTRUTTURAZIONE MEDIANTE DEMOLIZIONE E RICOSTRUZIONE CON CAMBIO DI DESTINAZIONE D\u2019USO E REALIZZAZIONE VANO TECNICO INTERRATO NEL FABBRICATO ESISTENTE SITO IN VIA FEDARIA CONTRADDISTINTO CATASTALMENTE AL FG.N\u00B018 MAPP.N\u00B0672-685; RICHIEDENTE: SIG.RA LUMINA DANIELA",
                   "published_on": "2026-11-30",
                   "documents": []
                 },
@@ -9299,40 +9170,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "AVVIO DEI PROCEDIMENTI PER L\u2019APPROVAZIONE IN VARIANTE AL PIANO DI GOVERNO DEL TERRITORIO (P.G.T.) E PER LA VERIFICA DI ESCLUSIONE DALLA PROCEDURA DI VALUTAZIONE AMBIENTALE STRATEGICA (V.A.S.) DELLO SPORTELLO UNICO ATTIVIT\u00C0 PRODUTTIVE (S.U.A.P.) PROPOSTO DAL SIG. DEI CAS FRANCO PER REALIZZAZIONE DI UN MAGAZZINO E LOCALI TECNOLOGICI INTERRATI A SERVIZIO DEL FABBRICATO TURISTICO RICETTIVO ESISTENTE IN LOCALIT\u00C0 BUCELLINA, DISTINTO IN MAPPA AL FOGLIO 19, MAPP. 212 E 214 DEL COMUNE DI VALDISOTTO.",
-                  "published_on": "2026-03-27",
-                  "documents": [
-                    {
-                      "url": "https://valdisotto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19549791\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg 00069 19 04 2023.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://valdisotto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19549792\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato Tecnico",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://valdisotto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19549793\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato Pubblicazione",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://valdisotto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19549794\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestato Esecutivita\u0027",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://valdisotto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19549795\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00069/2023",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "LEGGE 21/11/2000, N. 353. PROCEDIMENTO DI FORMAZIONE DEL CATASTO DELLE AREE PERCORSE DAL FUOCO. ADOZIONE ATTI DI AGGIORNAMENTO ANNUALE 2025",
                   "published_on": "2026-03-27",

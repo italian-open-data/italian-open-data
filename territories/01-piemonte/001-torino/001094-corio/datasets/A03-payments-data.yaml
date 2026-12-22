@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Corio"
+landing_page: https://comune.corio.to.it/trasparenza/dati-sui-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q3"
+    distributions:
+      - url: https://comune.corio.to.it/wp-content/uploads/sites/96/2025/10/CertificazioneDebiti_Imprese_Art33Trim3.pdf
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://comune.corio.to.it/wp-content/uploads/sites/96/2025/10/CertificazioneDebiti_Imprese_Art33Trim2.pdf
+        declared_format: PDF
+  - period: "2025-Q1"
+    distributions:
+      - url: https://comune.corio.to.it/wp-content/uploads/sites/96/2025/10/CertificazioneDebiti_Imprese_Art33Trim1.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

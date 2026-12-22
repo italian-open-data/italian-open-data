@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lagnasco"
+landing_page: https://www.comune.lagnasco.cn.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/09222026172216_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/03302026114815_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/0915202685745_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/0704202592726_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/0704202592714_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/09052025124552_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/04022024114555_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

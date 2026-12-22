@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Savigliano"
+landing_page: https://comune.savigliano.cn.it/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.savigliano.cn.it/wp-content/uploads/sites/122/2026/01/DUP_2026_2028.pdf
+        declared_format: PDF
+      - url: https://comune.savigliano.cn.it/wp-content/uploads/sites/122/2026/01/NOTA-DI-AGGIORNAMENTO-AL-DUP-2026-2028.pdf
+        declared_format: PDF
+      - url: https://comune.savigliano.cn.it/wp-content/uploads/sites/122/2026/01/Bilancio-di-previsione-2026-2027-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.savigliano.cn.it/wp-content/uploads/sites/122/2025/08/DUP_2025_2027_784_25045.pdf
+        declared_format: PDF
+      - url: https://comune.savigliano.cn.it/wp-content/uploads/sites/122/2025/08/NotadiaggiornamentoalDup20252027_784_25049.pdf
+        declared_format: PDF
+      - url: https://comune.savigliano.cn.it/wp-content/uploads/sites/122/2025/08/Bilanciodiprevisione20252027_784_25050.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.savigliano.cn.it/wp-content/uploads/sites/122/2024/09/DUP_2024_2026_784_22588.pdf
+        declared_format: PDF
+      - url: https://comune.savigliano.cn.it/wp-content/uploads/sites/122/2024/09/NOTAD_2024_2026_784_23029.pdf
+        declared_format: PDF
+      - url: https://comune.savigliano.cn.it/wp-content/uploads/sites/122/2024/09/BILANCIO202420252026_784_23025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

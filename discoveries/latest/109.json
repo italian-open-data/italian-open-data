@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -3346,30 +3346,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
-                {
-                  "title": "DECISIONE A CONTRARRE PER AFFIDAMENTO DIRETTO AI SENSI DELL\u2019ART. 50, COMMA 1, LETT. B) DEL D.LGS. N. 36/2023 PER PRESTAZIONI PROFESSIONALI PROPEDEUTICHE ALLA REDAZIONE DEL PUG, CONSISTENTI NELLA TRASPOSIZIONE DIGITALE DI AREE CON DESTINAZIONE PUBBLICA COSTITUENTI STANDARD PRESENTI ALL\u2019INTERNO DEL TERRITORIO COMUNALE ELABORATE IN FORMATO CAD, AL GEOM. LUCA VIOZZI DI PORTO SANT\u2019ELPIDIO. CIG: BE2D014FDD",
-                  "published_on": "2026-12-14",
-                  "documents": [
-                    {
-                      "url": "https://portosantelpidio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3167470\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 01460/2026",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://portosantelpidio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3167471\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Visto Contabile firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://portosantelpidio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3167472\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Certificato di Pubblicazione firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "VARIANTE PARZIALE ALLE N.T.A. DEL PRG ART. 29 E 30 ED INTRODUZIONE NUOVO ART. 41 TER, AI SENSI DELLA L.R. 19/2023 ART. 33 (NORME TRANSITORIE) \u2013 ART. 15 COMMA 5 L.R. 34/92",
                   "published_on": "2026-11-16",

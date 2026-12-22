@@ -11,10 +11,6 @@ documented: false
 editions:
   - period: "2026"
     distributions:
-      - url: https://caronnovaresino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14544844&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio
-        declared_format: null
-      - url: https://caronnovaresino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14456957&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio
-        declared_format: null
       - url: https://caronnovaresino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet&p_p_lifecycle=2&p_p_state=pop_up&p_p_mode=view&p_p_resource_id=downloadAllegato&p_p_cacheability=cacheLevelPage&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13853083&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio&_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio
         declared_format: PDF
   - period: "2025"
@@ -33,4 +29,4 @@ other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-jcitygov); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'ATTRIBUZIONE INCARICO PER SPECIFICHE RESPONSABILITA’. INDIVIDUAZIONE DELLA DIPENDENTE SIG. LOREDANA ROMAN PER L’ASSEGNAZIONE DEL COMPENSO AI SENSI DELL’ART. 84 DEL CCNL 16.11.2022 – PERIODO DAL 01.06.2025 AL 31.12.2025.'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-jcitygov); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'MODIFICA DELLA MACROSTRUTTURA COMUNALE VIGENTE CON RIARTICOLAZIONE ORGANIZZATIVA SETTORI E SERVIZI: ACCORPAMENTO ED ISTITUZIONE DI NUOVI PROFILI PROFESSIONALI'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

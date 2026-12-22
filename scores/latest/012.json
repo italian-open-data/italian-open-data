@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "012001",
@@ -20538,8 +20538,8 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 34,
-      "links_working": 34,
+      "links_total": 32,
+      "links_working": 32,
       "datasets": [
         {
           "id": "A01",
@@ -20820,8 +20820,8 @@
           "expected_latest_due_date": "2026-07-01",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 7,
-          "links_working": 7,
+          "links_total": 5,
+          "links_working": 5,
           "available_anywhere": true,
           "record_file": "territories/03-lombardia/012-varese/012035-caronno-varesino/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],

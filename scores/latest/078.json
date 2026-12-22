@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "078001",
@@ -5952,11 +5952,6 @@
           "record_file": "territories/18-calabria/078-cosenza/078009-altomonte/datasets/A10-town-planning.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-00470-00089_NominaCommissioneAssegnazioneAreaPIP.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-17T19:31:30+00:00"
-            },
-            {
               "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-00395-00078_AccertamentoOneriGennaio-Maggio.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-17T19:31:30+00:00"
@@ -5965,6 +5960,11 @@
               "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-01060-00171su-2019-00395-00078_AccertamentoOneriGiugno-Dicembre.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-17T19:31:30+00:00"
+            },
+            {
+              "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/cp-2019-00006_ApprovazionePianodelleAlienazioni2019-2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T19:29:24+00:00"
             }
           ],
           "actions": [
@@ -53139,11 +53139,11 @@
       "region": "Calabria",
       "size_class": "small",
       "directory": "territories/18-calabria/078-cosenza/078077-marano-principato",
-      "publication_index": 64.5,
+      "publication_index": 63.8,
       "coverage_index": 100,
       "census_progress": 33.3,
       "categories": {
-        "A": 64.5,
+        "A": 63.8,
         "B": null,
         "C": null
       },
@@ -53348,13 +53348,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 65,
+          "score": 57,
           "availability": {
             "points": 30,
             "max": 30
           },
           "format": {
-            "points": 8,
+            "points": 0,
             "max": 25
           },
           "timeliness": {
@@ -53373,8 +53373,8 @@
           "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "best_format": "PDF-TEXT",
-          "format_class": "document",
+          "best_format": "BINARY",
+          "format_class": "none",
           "links_total": 3,
           "links_working": 3,
           "available_anywhere": true,
@@ -77948,7 +77948,7 @@
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 36,
+      "links_total": 33,
       "links_working": 0,
       "datasets": [
         {
@@ -78526,33 +78526,18 @@
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "format_class": "none",
-          "links_total": 8,
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078115-san-donato-di-ninea/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [
-            {
-              "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Prot_Par0005414del10-10-2023-DocumentoNominareferentiPIAO.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-17T19:31:30+00:00"
-            },
             {
               "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/P.I.A.O.%202023-2025_001.PDF",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-17T19:31:30+00:00"
             },
             {
-              "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Prot_Par0005414del10-10-2023-DocumentoNominareferentiPIAO_001.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-17T19:31:30+00:00"
-            },
-            {
               "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/PRGC-2024-00045-A1_001.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-17T19:31:30+00:00"
-            },
-            {
-              "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Prot_Arr%200004352%20del%2011-07-2024%20-%20Nomina%20referenti%20PIAO.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-17T19:31:30+00:00"
             },
@@ -96677,18 +96662,26 @@
       "region": "Calabria",
       "size_class": "small",
       "directory": "territories/18-calabria/078-cosenza/078142-spezzano-albanese",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-22T16:56:35+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -96700,8 +96693,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -96709,7 +96703,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A02",
@@ -96719,8 +96715,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -96728,7 +96725,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A03",
@@ -96738,8 +96737,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -96747,7 +96747,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A04",
@@ -96757,8 +96759,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -96766,7 +96769,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A05",
@@ -96776,8 +96781,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -96785,7 +96791,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A06",
@@ -96795,8 +96803,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -96804,7 +96813,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A07",
@@ -96814,8 +96825,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -96823,7 +96835,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A08",
@@ -96833,8 +96847,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -96842,7 +96857,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A09",
@@ -96852,8 +96869,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -96861,7 +96879,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A10",
@@ -96871,14 +96891,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A11",
@@ -96888,14 +96911,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "A12",
@@ -96905,8 +96931,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -96914,7 +96941,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B01",
@@ -96924,14 +96953,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -96941,14 +96973,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -96958,8 +96993,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -96967,7 +97003,9 @@
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -96977,14 +97015,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -96994,14 +97035,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -97011,14 +97055,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -97028,14 +97075,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -97045,14 +97095,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -97062,14 +97115,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/18-calabria/078-cosenza/078142-spezzano-albanese/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",

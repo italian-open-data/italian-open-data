@@ -8,7 +8,7 @@ ISTAT 004132 · Province of Cuneo · Piemonte · small municipality
 |---|---|---|---|
 | 8.6 | 9.1 % | 36.7 % | 1 / 52 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -94,9 +94,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A09 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/Monforte%20DCC%2019%20del%2013_07_26%20OOPP26_281Var.PDF> | blocked_by_robots | 2026-12-19 |
 | A09 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/PROGRAMMA%20TRIENNALE%20LLPP%202027-2029.pdf> | blocked_by_robots | 2026-12-19 |
 | A09 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/AVVISO%20DI%20PUBBLICAZIONE%20MONFORTE%20DALBA.pdf> | blocked_by_robots | 2026-12-19 |
-| A10 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/Monforte%20n4.pdf> | blocked_by_robots | 2026-12-19 |
 | A10 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/AVVISO.pdf.p7m> | blocked_by_robots | 2026-12-19 |
 | A10 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/AVVISO.pdf> | blocked_by_robots | 2026-12-19 |
+| A10 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/Monforte%20DCC%2013%20del%2022_04_24%20VarParz27PRGC.PDF> | blocked_by_robots | 2026-12-22 |
 | A11 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/RegionePiemontePericolositIncendidd2195del19072022-1.pdf> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/Monforte%20DGC%2013%20del%2028_05_26%20PEF26_27PDF.xlsx> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.monforte.cn.it/portals/2095/SiscomArchivio/8/Monforte%20DGC%2013%20del%2028_05_26%20ApprPEF26_27.PDF> | blocked_by_robots | 2026-12-19 |

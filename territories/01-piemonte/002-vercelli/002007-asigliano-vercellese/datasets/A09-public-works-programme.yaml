@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Asigliano Vercellese"
+landing_page: https://www.comune.asiglianovercellese.vc.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/elenco-determine-352656-31-253-d88132f00e4925555961599cd3f2e5ae
+        declared_format: PDF
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/piano-triennale-lavori-pubblici-2023-2025-325154-31-253-efe9d6e86b940541a1113464ffc56aa4
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/approvazione-del-progetto-di-fattibilita-tecnico-economica-dei-lavori-di-messa-in-sicurezza-della-p-126678-31-253-8953bb088baf8e808cdb5eadc0bc0619
+        declared_format: PDF
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/approvazione-della-variazione-di-bilancio-n-1-al-bilancio-di-previsione-2019-2021-e-al-documento-un-126676-31-253-c4fc2c98780685c5a4f085e1c38a5398
+        declared_format: PDF
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/incarico-professionale-per-la-redazione-di-progetto-e-dl-lavori-di-messa-in-sicurezza-della-percorri-126685-31-253-56dd1566362c3aaf2f17893fb219fc2e
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/piano-triennale-opere-pubbliche-2014-2016-79200-31-253-78c1472ada3e0de119292d8e621855bb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

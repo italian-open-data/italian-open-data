@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -13131,7 +13131,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 26,
+              "item_count": 25,
               "files_not_loaded": 18,
               "items": [
                 {
@@ -13608,10 +13608,6 @@
                 },
                 {
                   "title": "Avviso avvio del procedimento \u00B7 VARIANTE PARZIALE DOCUMENTO DI PIANO PGT ANNO 2025 - LOGISTICA DISTRIBUZIONE AUTOVEICOLI",
-                  "documents": []
-                },
-                {
-                  "title": "Nomina autorit\u00E0 procedente e competente \u00B7 VARIANTE PARZIALE DOCUMENTO DI PIANO PGT ANNO 2025 - LOGISTICA DISTRIBUZIONE AUTOVEICOLI",
                   "documents": []
                 },
                 {
@@ -36075,76 +36071,12 @@
         },
         {
           "dataset": "A06",
-          "outcome": "found",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://vidigulfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178187"
           ],
-          "editions": [
-            {
-              "period": "2023",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN \u201CCOLLABORATORE PROFESSIONALE-CAPO OPERAIO CAT. GIURIDICA B3\u0022 - SETTORE POLIZIA LOCALE \u2013 MEDIANTE UTILIZZO DI GRADUATORIA CONCORSUALE VIGENTE IN ALTRO ENTE",
-                  "published_on": "2023-05-04",
-                  "documents": [
-                    {
-                      "url": "https://vidigulfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14418826\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det FIN 00043 04 05 2023.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://vidigulfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14418828\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione FIN n. 00043/2023",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2022",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 2,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "ASSUNZIONE A TEMPO INDETERMINATO DI UN \u0022COLLABORATORE CAT. B - SETTORE AMMINISTRAZIONE GENERALE E SERVIZI ALLA PERSONA - MEDIANTE UTILIZZO GRADUATORIA CONCORSUALE VIGENTE IN ALTRO ENTE - ANNO 2022",
-                  "published_on": "2023-06-27",
-                  "documents": [
-                    {
-                      "url": "https://vidigulfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14694596\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Assunzione collaboratore amministrativo B3",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN \u201CISTRUTTORE AMMINISTRATIVO\u201D CAT. C POSIZIONE ECONOMICA C1 - SETTORE AMMINISTRAZIONE GENERALE E SERVIZI ALLA PERSONA \u2013 MEDIANTE UTILIZZO DI GRADUATORIA CONCORSUALE VIGENTE IN ALTRO ENTE",
-                  "published_on": "2022-12-02",
-                  "documents": [
-                    {
-                      "url": "https://vidigulfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13650398\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det FIN 00100 02 12 2022.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://vidigulfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13650400\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione FIN n. 00100/2022",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "without_period": [
-            "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI UN \u201CCOLLABORATORE AMMINISTRATIVO\u201D CAT. B - SETTORE AMMINISTRAZIONE GENERALE E SERVIZI ALLA PERSONA \u2013 MEDIANTE UTILIZZO DI GRADUATORIA CONCORSUALE VIGENTE IN ALTRO ENTE"
-          ],
+          "editions": [],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },

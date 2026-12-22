@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cavaglio d'Agogna"
+landing_page: https://www.comune.cavagliodagogna.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cavagliodagogna.no.it/it-it/download/avviso-pubblicazione-150008-31-26-8e15da01c3114226499299740fd8f3fe
+        declared_format: PDF
+      - url: https://www.comune.cavagliodagogna.no.it/it-it/download/delibera-di-giunta-comunale-n-15-del-12-02-2019-150009-31-26-9e3f2a6c74a88518edd1c8003eb8cd54
+        declared_format: PDF
+      - url: https://www.comune.cavagliodagogna.no.it/it-it/download/tabella-estesa-150011-31-26-f5028d928c732513e4963948ac28face
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

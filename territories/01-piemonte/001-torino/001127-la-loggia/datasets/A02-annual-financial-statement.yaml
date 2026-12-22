@@ -5,12 +5,12 @@
 expected: A02
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://www.comune.laloggia.to.it/servizi/amministrazione-trasparente-dett/73/Bilancio-preventivo-e-consuntivo/interni_13
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "The section lists publications, but none looks like this dataset: check by hand. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

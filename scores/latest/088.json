@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "088001",
@@ -26,8 +26,8 @@
       "not_applicable": 0,
       "to_verify": 21,
       "unreadable": 0,
-      "links_total": 33,
-      "links_working": 33,
+      "links_total": 32,
+      "links_working": 32,
       "datasets": [
         {
           "id": "A01",
@@ -249,8 +249,8 @@
           "expected_latest_due_date": "2026-07-01",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 7,
-          "links_working": 7,
+          "links_total": 6,
+          "links_working": 6,
           "available_anywhere": true,
           "record_file": "territories/19-sicilia/088-ragusa/088001-acate/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
@@ -2671,8 +2671,8 @@
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 22,
-      "links_working": 22,
+      "links_total": 21,
+      "links_working": 21,
       "datasets": [
         {
           "id": "A01",
@@ -3057,8 +3057,8 @@
           "latest_available_period": "current",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 3,
-          "links_working": 3,
+          "links_total": 2,
+          "links_working": 2,
           "available_anywhere": true,
           "record_file": "territories/19-sicilia/088-ragusa/088005-ispica/datasets/A10-town-planning.yaml",
           "link_problems": [],

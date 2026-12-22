@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -305,7 +305,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -357,22 +357,6 @@
                     {
                       "url": "https://busseto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8252694\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00269/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE A TEMPO PIENO E INDETERMINATO DI N. 1 ISTRUTTORE AMMINISTRATIVO CONTABILE \u2013 AREA DEGLI ISTRUTTORI \u2013 MEDIANTE SCORRIMENTO DI GRADUATORIA CONCORSUALE VIGENTE",
-                  "published_on": "2026-05-19",
-                  "documents": [
-                    {
-                      "url": "https://busseto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8252700\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00230 13 04 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://busseto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8252703\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00230/2026",
                       "format": "P7M"
                     }
                   ]
@@ -17244,7 +17228,6 @@
             }
           ],
           "without_period": [
-            "PRESA D\u2019ATTO DELLA CESSAZIONE DEL RAPPORTO DI LAVORO DELLA DIPENDENTE SIG.RA ROBERTA DARACCHI A FAR DATA DAL 01/10/2026 CON ULTIMO GIORNO DI SERVIZIO IL 30/09/2026.",
             "INTERPELLO PER LA MANIFESTAZIONE DI INTERESSE AI CANDIDATI ISCRITTI NELL\u2019ELENCO DEGLI IDONEI DENOMINATO \u201CCOLLABORATORE TECNICO (AREA DEGLI OPERATORI ESPERTI)\u201D PER L\u2019INDIVIDUAZIONE DI N.1 UNITA\u2019 A TEMPO PIENO E A TEMPO INDETERMINATO PER LA COPERTURA DI N. 1 POSTO DI OPERAIO, PRESSO IL SETTORE SERVIZI TECNICI DEL COMUNE SAN SECONDO PARMENSE. ASSUNZIONE CANDIDATO VINCITORE CON DECORRENZA DALLA DATA DEL 01/03/2026.",
             "INTERPELLO PER LA MANIFESTAZIONE DI INTERESSE AI CANDIDATI ISCRITTI NELL\u2019ELENCO DEGLI IDONEI DENOMINATO \u201CCOLLABORATORE TECNICO (AREA DEGLI OPERATORI ESPERTI)\u201D PER L\u2019INDIVIDUAZIONE DI N.1 UNITA\u2019 A TEMPO PIENO E A TEMPO INDETERMINATO PER LA COPERTURA DI N. 1 POSTO DI OPERAIO, PRESSO IL SETTORE SERVIZI TECNICI DEL COMUNE SAN SECONDO PARMENSE. RIMBORSO SPESE A PROVINCIA DI PARMA, UNIONE BASSA OVEST PARMENSE E COMPONENTE ESTERNO DI COMMISSIONE.",
             "MOBILITA\u2019 VOLONTARIA, MEDIANTE PASSAGGIO DIRETTO (ART. 30 DEL TESTO UNICO SULL\u2019ORDINAMENTO DEL LAVORO ALLE DIPENDENZE DELLE AMMINISTRAZIONI PUBBLICHE APPROVATO CON D. LGS. 30 MARZO 2001, N. 165, E SUCCESSIVE MODIFICAZIONI), PER IL RECLUTAMENTO DI UN FUNZIONARIO AMMINISTRATIVO, DA ASSEGNARE A TEMPO PIENO ED INDETERMINATO PRESSO IL SETTORE \u0022AFFARI GENERALI-SERVIZI ALLA PERSONA-CULTURA E TURISMO\u0022 DEL COMUNE DI SAN SECONDO PARMENSE. ASSUNZIONE CANDIDATO VINCITORE CON DECORRENZA DALLA DATA DEL 01/03/2026.",
@@ -17647,29 +17630,13 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
                   "title": "PIANO URBANISTICO GENERALE (PUG) - ATTI DEL PROCEDIMENTO DI FORMAZIONE EX ARTT. 43 SS. L.R. EMILIA-ROMAGNA 24/2017: D.G.C. N. 58 DEL 30/07/2026, N. 59 DEL 30/07/2026, N. 60 DEL 03/08/2026 E N. 76 DEL 19/10/2026",
                   "published_on": "2026-12-04",
                   "documents": []
-                },
-                {
-                  "title": "PIANO URBANISTICO GENERALE \u2013 NOMINA DEI COMPONENTI DELL\u2019UFFICIO DI PIANO E DEL GARANTE DELLA COMUNICAZIONE E DELLA PARTECIPAZIONE AI SENSI DEGLI ARTT. 55 E 56 DELLA L.R. 24/2017",
-                  "published_on": "2024-10-02",
-                  "documents": [
-                    {
-                      "url": "https://sansecondoparmense.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6663561\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 29 06 2024 11 15 56.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sansecondoparmense.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6663562\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "pareri",
-                      "format": "PDF"
-                    }
-                  ]
                 },
                 {
                   "title": "PIANO URBANISTICO GENERALE \u2013 ATTO D\u2019INDIRIZZO ALL\u2019UFFICIO SERVIZI TECNICI",

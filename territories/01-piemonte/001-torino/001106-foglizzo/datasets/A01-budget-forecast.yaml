@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Foglizzo"
+landing_page: https://www.comune.foglizzo.to.it/amministrazione-trasparente/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2026/03/cc-2025-00032.pdf
+        declared_format: PDF
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2026/03/PRCC-2025-00032-A2.pdf
+        declared_format: PDF
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2026/03/PRCC-2025-00032-A3.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2026/03/cc-2025-00031.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2025/01/cc-2024-00034-approv-bilancio-e-agg-DUP-2025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2024/06/all-nota-dup.pdf
+        declared_format: PDF
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2024/06/Allegati-Approvazione-bilancio-preventivo-2024.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

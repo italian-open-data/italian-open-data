@@ -6,9 +6,9 @@ ISTAT 053001 · Province of Grosseto · Toscana · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 70.8 | 100 % | 40 % | 60 / 60 |
+| 70.5 | 100 % | 40 % | 57 / 57 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,12 +16,12 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 
 ## What is missing and how to fix it
 
-**A05 · Grants, subsidies and economic benefits** — score 71.7, high priority
+**A03 · Payments data** — score 71.7, high priority
 - Also publish it in a machine-readable format (CSV).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
-**A03 · Payments data** — score 75, high priority
+**A05 · Grants, subsidies and economic benefits** — score 71.7, high priority
 - Also publish it in a machine-readable format (CSV).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
@@ -83,7 +83,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 |---|---|---|---|---|---|---|---|
 | A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2027 | 2026 | XLS | 8 / 8 | 81.7 |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2026 | 2025 | XLS | 8 / 8 | 81.7 |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 5 / 5 | 75 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 2 / 2 | 71.7 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 3 / 3 | 75 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 71.7 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | BINARY | 8 / 8 | 63.7 |

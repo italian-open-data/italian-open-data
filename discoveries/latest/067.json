@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1199,7 +1199,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -1210,17 +1210,6 @@
                       "url": "https://corropoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11557736\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "modello 2024 C 2613 1 RALN signed signed",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "COLLOCAMENTO A RIPOSO DELLA DIPENDENTE SIG.RA MONTERO SUSANA PER RAGGIUNTI LIMITI DI ET\u00C0.",
-                  "published_on": "2024-08-27",
-                  "documents": [
-                    {
-                      "url": "https://corropoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9464378\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00708/2024",
-                      "format": "P7M"
                     }
                   ]
                 }
@@ -1280,7 +1269,6 @@
             }
           ],
           "without_period": [
-            "COLLOCAMENTO A RIPOSO DELLA DIPENDENTE SIG.RA MONTERO SUSANA PER RAGGIUNTI LIMITI DI ET\u00C0.",
             "AREA DEGLI ISTRUTTORI - DIPENDENTE MATRICOLA 41 - ISTRUTTORE DI VIGILANZA - AGENTE DI POLIZIA LOCALE A TEMPO PARZIALE ED INDETERMINATO - INCREMENTO ORARIO - TRASFORMAZIONE DEL RAPPORTO DI LAVORO DA PARZIALE A TEMPO PIENO - APPROVAZIONE SCHEMA DI CONTRATTO INDIVIDUALE - DETERMINAZIONI",
             "AREA DEGLI ISTRUTTORI - DIPENDENTE MATRICOLA 41 - ISTRUTTORE DI VIGILANZA - AGENTE DI POLIZIA LOCALE A TEMPO PARZIALE ED INDETERMINATO - INCREMENTO ORARIO - TRASFORMAZIONE DEL RAPPORTO DI LAVORO DA PARZIALE A TEMPO PIENO - APPROVAZIONE SCHEMA DI CONTRATTO INDIVIDUALE - DETERMINAZIONI"
           ],
@@ -2249,7 +2237,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -2351,17 +2339,6 @@
                     {
                       "url": "https://silvi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3916273\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "prot n 0003094 2026 Nucleo di Valutazione Parere PIAO 2026 2028",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA DEI RESPONSABILI DEL PROCEDIMENTO AI SENSI DELL\u0027ART. 5 DELLA L. 241/1990 AFFERENTI L\u0027AREA 2 TECNICA \u2013 SERVIZIO 2.2 (SUAP \u2013 URBANISTICA \u2013 EDILIZIA PRIVATA \u2013 PEEP)",
-                  "published_on": "2026-10-05",
-                  "documents": [
-                    {
-                      "url": "https://silvi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4812567\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 02690/2026",
                       "format": "PDF"
                     }
                   ]
@@ -2802,7 +2779,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 14,
+              "item_count": 12,
               "files_not_loaded": 6,
               "items": [
                 {
@@ -2898,36 +2875,6 @@
                     {
                       "url": "https://silvi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4519286\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "26.PDC ORDINARIO Rilascio",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "AVVISO RILASCIO DI PERMESSO DI COSTRUIRE P.D.C. N.\u00B0 11/SUAP/N DEL 09.04.2026 AVVISO RILASCIO DI PERMESSO DI COSTRUIRE IL DIRIGENTE DELL\u2019AREA 2 TECNICA RENDE NOTO A NORMA DEL T.U. APPROVATO CON D.P.R. N.\u00B0 380/01, DEL REGOLAMENTO EDILIZIO COMUNALE, DELLE N.T.A., CHE IN DATA 9 APRILE 2026 \u00C8 STATO RILASCIATO P.D.C. N.\u00B0 11/SUAP/N DEL 09.04.2026 LOCALIZZAZIONE DELL\u2019IMMOBILE INTERESSATO: SILVI, (FG. 17 MAP. 1234) UBICATO IN VIA D\u2019ANNUNZIO INTERVENTI ASSENTITI: \u201CDEMOLIZIONE DEI MANUFATTI ESISTENTI E CONTESTUALE REALIZZAZIONE DI UNO STABILIMENTO BALNEARE EX-NOVO CON FUSIONE DELLE CONCESSIONI DEMANIALI N. 21 E 30 SITE SULL\u0027ARENILE DEMANIALE DI SILVI CON ACCESSO DAL PARCO DELLA PACE\u201D VARIANTE AL PDC N.17/SUAP/N DEL 04.06.2024 CHIUNQUE ABBIA INTERESSE ALLA TUTELA DI SITUAZIONI GIURIDICAMENTE RILEVANTI PU\u00D2 PRENDERE VISIONE ED ESTRARRE COPIA DEL SUDDETTO PROVVEDIMENTO E DEI RELATIVI ATTI PROGETTUALI, PRESSO IL COMUNE DI SILVI (TE) \u2013 SERVIZIO SUAP. L\u2019UFFICIO COMPETENTE \u00C8 POSTO AL SECONDO PIANO DELLO STESSO EDIFICIO NEL QUALE, AL PIANO TERRA, HA SEPARATA SEDE LA LOCALE STAZIONE DEI CARABINIERI, IN VIALE PO DI SILVI MARINA ED \u00C8 APERTO AL PUBBLICO \u2013 PREVIO APPUNTAMENTO NEI GIORNI DI MARTED\u00CC E DI GIOVED\u00CC, DALLE ORE 9,00 ALLE ORE 12,00 E DALLE ORE 16:00 ALLE ORE 18:00 (TEL. 085-9357358). SI INFORMA CHE OGNI COMUNICAZIONE ALL\u2019UFFICIO IN INTESTAZIONE PU\u00D2 AVVENIRE PER VIA TELEMATICA AL SEGUENTE INDIRIZZO DI POSTA ELETTRONICA CERTIFICATA (P.E.C.) : UFFICIO.PROTOCOLLO@PEC.COMUNE.SILVI.TE.IT. SILVI, 13.4.2026 IL RESPONSABILE DEL PROCEDIMENTO (GEOM. MAURO D\u2019ANTEO) FIRMA AUTOGRAFA SOSTITUITA A MEZZO STAMPA AI SENSI DELL\u0027ART. 3 COMMA 2 DEL D. LGS. N. 39/1993",
-                  "published_on": "2026-04-16",
-                  "documents": []
-                },
-                {
-                  "title": "VARIANTE PUNTUALE ALLO STRUMENTO URBANISTICO GENERALE, PROPOSTA DAL SIG.GUIDO SORRICCHIO - PROGRAMMA INTEGRATO DI INTERVENTO",
-                  "published_on": "2026-02-11",
-                  "documents": [
-                    {
-                      "url": "https://silvi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4000222\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "SORRICCHIO GUIDO PROGRAMMA INTEGRATO DI INTERVENTO ACCRODO PROCEDIMENTALE"
-                    },
-                    {
-                      "url": "https://silvi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4235537\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "23781TitoloDigitale 1",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://silvi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4294437\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "DCC. 95 19 12 2025 APPROVAZIONE DEFINITIVA VARIANTE",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://silvi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4294438\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "BURA ordinario n.17 del 29 04 2026",
                       "format": "PDF"
                     }
                   ]

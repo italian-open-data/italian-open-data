@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Civiasco"
+landing_page: https://comune.civiasco.vc.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.civiasco.vc.it/it-it/download/piao-2026-2028-492629-31-272-cbec80d9866fa80f9ae5a29e7dbe7efe
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.civiasco.vc.it/it-it/download/piao-2025-2027-492611-31-272-ac5fd44c8b9ffe3b2bc2b1a9dc0ecbfc
+        declared_format: PDF
+      - url: https://comune.civiasco.vc.it/it-it/download/piao-2025-465112-31-272-e5daf4a97251be7366569c320005b3cb
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.civiasco.vc.it/it-it/download/piao-2024-2026-pdf-372141-31-272-6f704a2a80e7aa1c741c36360714dd89
+        declared_format: PDF
+      - url: https://comune.civiasco.vc.it/it-it/download/delibera-g-c-n-26-dell-11-09-2024-modifica-piao-405775-31-272-78d84b6e6e51b6aa09057eb8d1c026a3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

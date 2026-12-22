@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gravere"
+landing_page: https://www.comune.gravere.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.gravere.to.it/it-it/download/pagamenti-1-trimestre-2026-493087-31-1012-26c544eb1370dd6aa2df259a03da91f7
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.gravere.to.it/it-it/download/pagamenti-4-trimestre-2025-493086-31-1012-6aa935e1a1ee0f10d32791bc012f71c9
+        declared_format: CSV
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.gravere.to.it/it-it/download/pagamenti-3-trimestre-2025-493085-31-1012-5f10f3c46e337be4e67f50e524c8a6a6
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

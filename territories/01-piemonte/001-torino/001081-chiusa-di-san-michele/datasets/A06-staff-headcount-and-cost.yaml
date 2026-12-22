@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Chiusa di San Michele"
+landing_page: https://www.comune.chiusadisanmichele.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.chiusadisanmichele.to.it/it-it/download/gc-2023-00039-pdf-321397-31-976-9ebd53dabf56e4346da48ef86c01449a
+        declared_format: PDF
+      - url: https://www.comune.chiusadisanmichele.to.it/it-it/download/declaratorie-dei-profili-professionali-2023-00042-a1-pdf-321398-31-976-48dc784652cef8ed3a37a5189bc1c5a9
+        declared_format: PDF
+      - url: https://www.comune.chiusadisanmichele.to.it/it-it/download/nuovo-sistema-di-classificazione-2023-00042-a2-pdf-321400-31-976-8428861b787e82eb5250b8ed10ea7c59
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.chiusadisanmichele.to.it/it-it/download/tabella-t15-2022-434258-31-976-60d9cbd1e07b9254d437a61b4c21de8a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

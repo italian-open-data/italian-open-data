@@ -17,10 +17,6 @@ editions:
         declared_format: null
       - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssandonatocomino/portale/trasparenza/getfile.aspx?ref=1328
         declared_format: null
-  - period: "2024"
-    distributions:
-      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssandonatocomino/portale/trasparenza/getfile.aspx?ref=725
-        declared_format: null
   - period: "2022"
     distributions:
       - url: https://servizionline.hspromilaprod.hypersicapp.net/cmssandonatocomino/portale/trasparenza/getfile.aspx?ref=727
@@ -29,4 +25,4 @@ other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Determina n. 248 del 19-12-2024-Assunzione Agente Polizia Locale'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 2 periods are listed. 3 more publications whose title gives no period, e.g. 'Determina n. 248 del 19-12-2024-Assunzione Agente Polizia Locale'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

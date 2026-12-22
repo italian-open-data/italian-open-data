@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2719,7 +2719,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -2904,22 +2904,6 @@
                     {
                       "url": "https://castellinainchianti.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=18411032\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Parere Contabile firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE IN LINEA TECNICA DEL PROGETTO ESECUTIVO RELATIVO ALLA REALIZZAZIONE DI UN NUOVO POLO SCOLASTICO INNOVATIVO 0 \u2013 6 ANNI IN LOC. FONTE AL COSCIO - ARCH. CLAUDIO ZANIRATO CON STUDIO A BOLOGNA (BO) IN QUALIT\u00C0 DI MANDATARIO/CAPOGRUPPO DI COSTITUENDO RTP - CUP D65E23000070005.",
-                  "published_on": "2025-02-06",
-                  "documents": [
-                    {
-                      "url": "https://castellinainchianti.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=17523070\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00127/2024",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://castellinainchianti.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=17523071\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Tecnico firma digitale",
                       "format": "P7M"
                     }
                   ]
@@ -5140,7 +5124,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -5390,11 +5374,6 @@
                       "format": "P7M"
                     }
                   ]
-                },
-                {
-                  "title": "NOMINA MEMBRI COMMISSIONE COMUNALE PER IL PAESAGGIO AI SENSI DELL\u0027ART. 153 DELLA L.R. 65/2014 E SS.MM.II.",
-                  "published_on": "2026-06-01",
-                  "documents": []
                 },
                 {
                   "title": "VARIANTI PUNTUALI AL PIANO STRUTTURALE E AL PIANO OPERATIVO - AVVIO DEL PROCEDIMENTO AI SENSI DELL\u0027ART.17 DELLA LRT N.65/2014 E DELLA FASE PRELIMINARE VAS AI SENSI DELL\u0027ART. 23 DELLA LRT N.10/2010",
@@ -9471,7 +9450,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -11839,11 +11818,6 @@
                 },
                 {
                   "title": "PIANO STRUTTURALE ADOTTATO CON D.C.C. N. 23 DEL 04.042025, RIADOTTATO IN PARTE CON D.C.C. N. 54 DEL 25.11.25: CONTRODEDUZIONI ALLE OSSERVAZIONI",
-                  "published_on": "2026-06-15",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA NUOVO COMPONENTE COMMISSIONE PAESAGGIO",
                   "published_on": "2026-06-15",
                   "documents": []
                 },

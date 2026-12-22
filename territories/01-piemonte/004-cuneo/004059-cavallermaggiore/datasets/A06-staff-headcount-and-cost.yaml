@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cavallermaggiore"
+landing_page: https://comune.cavallermaggiore.cn.it/trasparenza/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2025/07/Conto-annuale-2024.pdf
+        declared_format: PDF
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/01222018182914_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2025/07/modello_2023_C_2091_1_RALN-4.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/02082022152825_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/09062022155843_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/0906202215591_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

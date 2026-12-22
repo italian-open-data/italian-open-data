@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cherasco"
+landing_page: https://www.comune.cherasco.cn.it/servizi/amministrazione-trasparente-dett/73/Bilancio-preventivo-e-consuntivo/interni_13
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cherasco.cn.it/cgi-bin/trasparenza/020420259543_COMUNE_DI_CHERASCO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cherasco.cn.it/cgi-bin/trasparenza/0204202595343_COMUNE_DI_CHERASCO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 2 periods are listed. Adapter note: 5 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

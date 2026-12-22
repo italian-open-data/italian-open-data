@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sanfront"
+landing_page: https://www.comune.sanfront.cn.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanfront.cn.it/cgi-bin/trasparenza/12302024161434_COMUNE_DI_SANFRONT.Doc
+        declared_format: DOC
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sanfront.cn.it/cgi-bin/trasparenza/04112024115915_COMUNE_DI_SANFRONT.pdf
+        declared_format: PDF
+      - url: https://www.comune.sanfront.cn.it/cgi-bin/trasparenza/0922202585222_COMUNE_DI_SANFRONT.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sanfront.cn.it/cgi-bin/trasparenza/0824202393656_COMUNE_DI_SANFRONT.pdf
+        declared_format: PDF
+      - url: https://www.comune.sanfront.cn.it/cgi-bin/trasparenza/0922202585215_COMUNE_DI_SANFRONT.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

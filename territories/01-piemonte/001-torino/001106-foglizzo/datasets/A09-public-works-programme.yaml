@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Foglizzo"
+landing_page: https://www.comune.foglizzo.to.it/amministrazione-trasparente/atti-di-programmazione-delle-opere-pubbliche
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2026/09/Triennio-2027-29.pdf
+        declared_format: PDF
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2026/09/Avv-Pubb-Progr-Triennale-lp-e-fs-signed.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2026/09/Schede-Triennio-2026-28-Var-2.pdf
+        declared_format: PDF
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2026/09/Avv-Pubb-Progr-Triennale-Biennale-fs-signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2026/09/Triennio-2026-28-Var-1-FS.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2025/07/TRIENNIO-2025-27-VARIAZIONE-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2025/07/TRIENNIO-2025-27-VARIAZIONE-1-AVVISO.pdf
+        declared_format: PDF
+      - url: https://www.comune.foglizzo.to.it/files/amministrazione-trasparente/2024/07/Avv-Pubb-Progr-Triennale-Biennale-fs-2025-27.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

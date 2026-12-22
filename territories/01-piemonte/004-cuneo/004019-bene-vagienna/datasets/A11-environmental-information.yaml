@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bene Vagienna"
+landing_page: https://comune.benevagienna.cn.it/trasparenza/informazioni-ambientali/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.benevagienna.cn.it/wp-content/uploads/sites/30/2023/10/Determina-dirigenziale-DD.pdf
+        declared_format: PDF
+      - url: https://comune.benevagienna.cn.it/wp-content/uploads/sites/30/2023/10/Determina-DD.pdf
+        declared_format: PDF
+      - url: https://comune.benevagienna.cn.it/wp-content/uploads/sites/30/2023/10/Determina-DD-40.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "033001",
@@ -649,11 +649,11 @@
       "region": "Emilia-Romagna",
       "size_class": "small",
       "directory": "territories/08-emilia-romagna/033-piacenza/033002-alseno",
-      "publication_index": 69.9,
+      "publication_index": 69.7,
       "coverage_index": 100,
       "census_progress": 40,
       "categories": {
-        "A": 69.9,
+        "A": 69.7,
         "B": null,
         "C": null
       },
@@ -663,8 +663,8 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 54,
-      "links_working": 54,
+      "links_total": 53,
+      "links_working": 53,
       "datasets": [
         {
           "id": "A01",
@@ -1011,7 +1011,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 63.7,
+          "score": 60.3,
           "availability": {
             "points": 30,
             "max": 30
@@ -1025,7 +1025,7 @@
             "max": 25
           },
           "completeness": {
-            "points": 6.7,
+            "points": 3.3,
             "max": 10
           },
           "license": {
@@ -1038,8 +1038,8 @@
           "expected_latest_due_date": "2026-03-01",
           "best_format": "BINARY",
           "format_class": "none",
-          "links_total": 5,
-          "links_working": 5,
+          "links_total": 4,
+          "links_working": 4,
           "available_anywhere": true,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033002-alseno/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
@@ -12981,9 +12981,11 @@
       "region": "Emilia-Romagna",
       "size_class": "medium",
       "directory": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
@@ -12991,8 +12993,14 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 18,
+      "unreadable": 12,
+      "access": {
+        "scope": "transparency",
+        "reason": "unreachable",
+        "problem": "transparency page: no answer within 25 s",
+        "surveyed_at": "2026-12-22T16:52:07+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -13004,8 +13012,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -13013,7 +13022,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A02",
@@ -13023,8 +13034,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -13032,7 +13044,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A03",
@@ -13042,8 +13056,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -13051,7 +13066,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A04",
@@ -13061,8 +13078,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -13070,7 +13088,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A05",
@@ -13080,8 +13100,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -13089,7 +13110,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A06",
@@ -13099,8 +13122,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -13108,7 +13132,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A07",
@@ -13118,8 +13144,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -13127,7 +13154,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A08",
@@ -13137,8 +13166,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -13146,7 +13176,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A09",
@@ -13156,8 +13188,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -13165,7 +13198,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A10",
@@ -13175,14 +13210,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A11",
@@ -13192,14 +13230,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A12",
@@ -13209,8 +13250,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -13218,7 +13260,9 @@
           "available_anywhere": false,
           "record_file": "territories/08-emilia-romagna/033-piacenza/033021-fiorenzuola-d-arda/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B01",

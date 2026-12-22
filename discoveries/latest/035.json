@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2528,7 +2528,6 @@
             }
           ],
           "without_period": [
-            "CONFERIMENTO DELL\u0027 INCARICO DI FUNZIONARIO TECNICO ALL\u2019ARCH. VIOLA CAMPIOLI E NOMINA DEL MEDESIMO RESPONSABILE DEL IV\u00B0 SETTORE URBANISTICA, EDILIZIA E AMBIENTE",
             "RIATTRIBUZIONE PROVVISORIA INCARICHI DI ELEVATA QUALIFICZIONE EX ART. 22 COMMA 5 REGOLAMENTO UNICO DI ORGANIZZAZIONE DEGLI UFFICI E DEI SERVIZI DELL\u0027UNIONE TRESINARO SECCHIA"
           ],
           "without_period_withheld": 0,
@@ -8341,7 +8340,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 17,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -8547,11 +8546,6 @@
                   "documents": []
                 },
                 {
-                  "title": "AUTORIZZAZIONE ALLA VENDITA DI ALLOGGIO DI EDILIZIA CONVENZIONATA DI PROPRIETA\u2019 DEL SIG. O. S. E DELLA SIG.RA T. A.. - DETERMINAZIONE DEL PREZZO MASSIMO DI VENDITA",
-                  "published_on": "2026-06-15",
-                  "documents": []
-                },
-                {
                   "title": "[annullato] AGGIORNAMENTO DEI COMPONENTI L\u0027UFFICIO DI PIANO E NOMINA DEL GARANTE DELLA COMUNICAZIONE E DELLA PARTECIPAZIONE AI SENSI DEGLI ARTT. 55 E 56 DELLA L.R. N. 24/2017",
                   "published_on": "2026-06-15",
                   "documents": []
@@ -8579,16 +8573,6 @@
                 {
                   "title": "AUTORIZZAZIONE ALLA VENDITA DI ALLOGGIO DI EDILIZIA CONVENZIONATA DI PROPRIETA\u2019 DEL SIG. L. P. - DETERMINAZIONE DEL PREZZO MASSIMO DI VENDITA",
                   "published_on": "2026-04-30",
-                  "documents": []
-                },
-                {
-                  "title": "AREA P.E.E.P. 3 ROTEGLIA: ACCOGLIMENTO ISTANZA DEI SUPERFICIARI PER RISCATTO DIRITTO DI SUPERFICIE LOTTO 16A FG.55 M.434 SUB.NI 1-2-3-4 - U.I.U. DEI SIG.RI \u0022OMISSIS\u201D (I CUI DATI IDENTIFICATIVI SONO RIPORTATI NELL\u0027ALLEGATO \u0027A\u0027 AL PRESENTE PROVVEDIMENTO MA NON PUBBLICABILE NEL RISPETTO DELLE DISPOSIZIONI PREVISTE DAL REGOLAMENTO EUROPEO 2016/679). ACCERTAMENTI N\u00B0 12367/2026 \u2013 UR10 E N\u00B012310/2026.",
-                  "published_on": "2026-02-10",
-                  "documents": []
-                },
-                {
-                  "title": "AUTORIZZAZIONE ALLA VENDITA DI ALLOGGIO DI EDILIZIA CONVENZIONATA DI PROPRIETA\u2019 DELLA SIG.RA M.G. - DETERMINAZIONE DEL PREZZO MASSIMO DI VENDITA.",
-                  "published_on": "2025-12-30",
                   "documents": []
                 },
                 {
@@ -14498,7 +14482,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 2,
               "items": [
                 {
@@ -14510,24 +14494,11 @@
                   "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) PER IL TRIENNIO 2024-2026 - APPROVAZIONE. #PIAO",
                   "published_on": "2024-06-07",
                   "documents": []
-                },
-                {
-                  "title": "NOMINA DEL RESPONSABILE DEL PROCEDIMENTO AI SENSI DELL\u2019ART.5 DELLA L. N.241/1990 PER LE ATTIVITA\u2019 DELL\u2019UFFICIO URBANISTICA, SPORTELLO UNICO PER L\u2019EDILIZIA E COMMERCIO",
-                  "published_on": "2024-06-07",
-                  "documents": [
-                    {
-                      "url": "https://fabbrico.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7651151\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00161/2024",
-                      "format": "P7M"
-                    }
-                  ]
                 }
               ]
             }
           ],
           "without_period": [
-            "NOMINA DEL RESPONSABILE DEL PROCEDIMENTO AI SENSI DELL\u2019ART.5 DELLA L. N.241/1990 PER LE ATTIVIT\u00C0 DELL\u2019UFFICIO LAVORI PUBBLICI",
-            "NOMINA DEL RESPONSABILE DEL PROCEDIMENTO AI SENSI DELL\u2019ART.5 DELLA L. N.241/1990 PER LE ATTIVIT\u00C0 DELL\u2019UFFICIO MANUTENZIONI E GESTIONE SQUADRA OPERATIVA ESTERNA",
             "RICLASSIFICAZIONE DEL PERSONALE DEL COMUNE DI FABBRICO AI SENSI DELL\u0027ART.12 DEL CONTRATTO COLLETTIVO NAZIONALE DI LAVORO RELATIVO AL PERSONALE DEL COMPARTO FUNZIONI LOCALI DEL 16.11.2022."
           ],
           "without_period_withheld": 0,
@@ -24392,7 +24363,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -24490,11 +24461,6 @@
                 },
                 {
                   "title": "COMPARTO EDILIZIO POSTO IN VIA LARGA A SAN RUFFINO. APPROVAZIONE PROGETTO DI COMPARTO E SCHEMA DI ATTO UNILATERALE D\u2019OBBLIGO",
-                  "published_on": "2025-11-07",
-                  "documents": []
-                },
-                {
-                  "title": "APPROVAZIONE DELL\u0027AVVISO PUBBLICO PER LA NOMINA DEI COMPONENTI ESTERNI DELLA COMMISSIONE PER LA QUALIT\u00C0\u0027 ARCHITETTONICA E IL PAESAGGIO PER IL PERIODO 2025-2030 IN SOSTITUZIONE DELLA COMMISSIONE IN SCADENZA",
                   "published_on": "2025-11-07",
                   "documents": []
                 },
@@ -26070,25 +26036,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 11,
+              "item_count": 10,
               "files_not_loaded": 3,
               "items": [
-                {
-                  "title": "DECRETO DI NOMINA DEI RESPONSABILI DELLE FUNZIONI DI SUPPORTO DI PROTEZIONE CIVILE PER LA FORMAZIONE CENTRO OPERATIVO COMUNALE (COC) FUNZIONI AUGUSTUS",
-                  "published_on": "2026-06-15",
-                  "documents": [
-                    {
-                      "url": "https://viano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13805741\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dec 00002 14 05 2026",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://viano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13805742\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Decreto n.2 2026",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "LINEE PROGRAMMATICHE E DEFINIZIONE DEGLI INDIRIZZI STRATEGICI AL FINE DELLA FORMAZIONE ED ASSUNZIONE DEL PIANO URBANISTICO GENERALE ( PUG). APPROVAZIONE",
                   "published_on": "2026-06-15",

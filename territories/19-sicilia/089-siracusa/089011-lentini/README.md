@@ -6,9 +6,9 @@ ISTAT 089011 · Province of Siracusa · Sicilia · medium municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 66.4 | 100 % | 36.7 % | 45 / 45 |
+| 66.4 | 100 % | 36.7 % | 43 / 43 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -87,7 +87,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 6 | 71.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2026-Q2 | 2026-Q3 | ODS | 7 / 7 | 68.7 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2023 | 2025 | XLS | 3 / 3 | 53.3 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2025 | 2026 | PDF-TEXT | 7 / 7 | 58.7 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2025 | 2026 | PDF-TEXT | 5 / 5 | 58.7 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-IMAGE | 3 / 3 | 52.3 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2025 | 2026 | PDF-TEXT | 3 / 3 | 55.3 |

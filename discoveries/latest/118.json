@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -7061,7 +7061,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 55,
+              "item_count": 53,
               "files_not_loaded": 47,
               "items": [
                 {
@@ -7088,101 +7088,6 @@
                     {
                       "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=4559",
                       "name": "RELAZIONE TECNICA.pdf (P7M)"
-                    }
-                  ]
-                },
-                {
-                  "title": "ADOZIONE VARIANTE AL PIANO DI ASSETTO IDROGEOLOGICO AI SENSI DELL\u2019ART. 37 COMMA 3 LETT. E DELLE NTA DEL PAI - LOCALIT\u00C0 S. MARIA - RICHIEDENTE SIG. BRUNO CABRAS. \u00B7 ANNO 2026 \u00B7 Pianificazione e governo del territorio",
-                  "published_on": "2026-10-05",
-                  "documents": [
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5063",
-                      "name": "Relazione idrologica RevAprile2026 (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5064",
-                      "name": "All_03_Relazione idraulica RevAprile2026 (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5065",
-                      "name": "All_05 Verifica sicurezza attraversamenti (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5066",
-                      "name": "D000002275_034000_OCN_2275"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5067",
-                      "name": "D000002275_034000_OCN_2275 (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5068",
-                      "name": "D000002275_041000_CN_2949 (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5069",
-                      "name": "P000002949_001000_All_1_Relazione illustrativaCabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5070",
-                      "name": "P000002949_003000_All_3a_Allegati HecRasCabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5071",
-                      "name": "P000002949_005000_All_4_Schede InterventiCabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5072",
-                      "name": "P000002949_006000_Istanza Variante PAI"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5073",
-                      "name": "P000002949_007000_Istruttoria_Cabras"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5074",
-                      "name": "P000002949_008000_Tav 01 Inquadramento territoriale_CabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5075",
-                      "name": "P000002949_009000_Tav 02 VincoloVigenteCabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5076",
-                      "name": "P000002949_010000_Tav 03 Carta Reticolo idrograficoCabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5077",
-                      "name": "P000002949_011000_Tav 04 Pericolosita PropostaCabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5078",
-                      "name": "P000002949_012000_Tav 04a Pericolosita Propostabase GeodbMpCabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5079",
-                      "name": "P000002949_014000_Tav 06 Carta Danno PotenzialeCabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5080",
-                      "name": "P000002949_015000_Tav 07 Carta del RischioCabrasMelis (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5081",
-                      "name": "P000002949_017000_PA_2949"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5082",
-                      "name": "P000002949_020000_PA_2949.pdf (P7M)"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5083",
-                      "name": "Tav 08 BacinoIdrografico.pdf.p7m",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://servizionline.comunedimuravera.it/portale/trasparenza/getfile.aspx?ref=5084",
-                      "name": "P000002949_017000_PA_2949 (P7M)"
                     }
                   ]
                 },
@@ -7444,11 +7349,6 @@
                 {
                   "title": "Lottizzazione Mela Francesco \u00B7 Fascicolo documentale",
                   "published_on": "2026-01-27",
-                  "documents": []
-                },
-                {
-                  "title": "ADOZIONE VARIANTE AL PIANO DI ASSETTO IDROGEOLOGICO AI SENSI DELL\u2019ART. 37 COMMA 3 LETT. E DELLE NTA DEL PAI - LOCALIT\u00C0 S. MARIA - RICHIEDENTE SIG. BRUNO CABRAS. \u00B7 ANNO 2026",
-                  "published_on": "2026-10-05",
                   "documents": []
                 },
                 {
@@ -10753,7 +10653,7 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 7,
               "files_not_loaded": 3,
               "items": [
                 {
@@ -11095,27 +10995,6 @@
                   "documents": []
                 },
                 {
-                  "title": "AVVISO DI PROCEDURA COMPARATIVA PER PASSAGGIO DI CARRIERA (PROGRESSIONE VERTICALE), PER LA COPERTURA N. 1 UNITA\u0027 DI PERSONALE NELL\u2019AREA FUNZIONARI TECNICI EX ISTRUTTORE DIRETTIVO TECNICO CAT. D1. APPROVAZIONE GRADUATORIA E NOMINA VINCITORE.",
-                  "published_on": "2023-06-23",
-                  "documents": [
-                    {
-                      "url": "https://sanvitoca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6936048\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00443 19 06 2023.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sanvitoca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6936050\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00443/2023",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://sanvitoca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6936051\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00443/2023",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
                   "title": "REINQUADRAMENTO DEL PERSONALE DIPENDENTE SULLA BASE DELLE PREVISIONI DETTATE DAL CCNL 16.11.2022. ATTRIBUZIONE NUOVI PROFILI PROFESSIONALI.",
                   "published_on": "2023-03-31",
                   "documents": [
@@ -11417,20 +11296,9 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "AVVISO DI PUBBLICAZIONE DELLA GRADUATORIA PROVVISORIA PER L\u2019ASSEGNAZIONE DELLE AREE P.I.P. II\u00B0 INTERVENTO \u2013 PIANO PER INSEDIAMENTI PRODUTTIVI ARTIGIANALI IN SAN VITO LOCALITA\u2019 \u201CPRANU NARBONIS\u201D \u2013 BANDO DEL 19/07/2023 (1\u00B0 BANDO 2023).",
-                  "published_on": "2023-08-22",
-                  "documents": [
-                    {
-                      "url": "https://sanvitoca.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7237553\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "AVVISO PUBBLICAZ. GRADUATORIA PROVVISORIA SIGNED SIGNED",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "BANDO PUBBLICO PER L\u2019ASSEGNAZIONE DI AREE P.I.P. II\u00B0 INTERVENTO (TOTALE N. 1 LOTTO): LOTTO N\u00B0: 2\u2019\u2019 - PIANO PER INSEDIAMENTI PRODUTTIVI ARTIGIANALI IN SAN VITO - LOCALITA\u2019 \u201CPRANU NARBONIS\u201D (ZONA INDUSTRIALE) - 1\u00B0 BANDO ANNO 2023",
                   "published_on": "2023-07-19",
@@ -11677,7 +11545,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 17,
+              "item_count": 16,
               "files_not_loaded": 9,
               "items": [
                 {
@@ -12724,11 +12592,6 @@
                 {
                   "title": "PIANO PARTICOLAREGGIATO DEL CENTRO MATRICE- AVVISO RICHIESTA SEGNALAZIONE ERRORI MATERIALI/INCONGRUENZE",
                   "published_on": "2022-03-29",
-                  "documents": []
-                },
-                {
-                  "title": "VARIANTE NON SOSTANZIALE AL PIANO DEGLI INSEDIAMENTI PRODUTTIVI (P.I.P.) IN LOCALITA\u0027 PRANU NARBONIS - APPROVAZIONE PROPOSTA PROGETTUALE FUSIONE URBANISTICA LOTTI E NUOVE TIPOLOGIE EDILIZIE SU ISTANZA PRESENTATA DAL SIG. LOBINA ANTONIO, IN QUALIT\u00C0 DI LEGALE RAPPRESENTANTE DELLA DITTA PRESSTECK S.P.A",
-                  "published_on": "2022-03-07",
                   "documents": []
                 },
                 {

@@ -8,7 +8,7 @@ ISTAT 004139 · Province of Cuneo · Piemonte · small municipality
 |---|---|---|---|
 | 7.2 | 8.3 % | 40 % | 1 / 42 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -93,9 +93,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A10 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/GC-2019-00026.pdf> | blocked_by_robots | 2026-12-19 |
 | A10 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/a164cdb23e5fMonterossoGrana_TAVII-geomorfologica_001.pdf> | blocked_by_robots | 2026-12-19 |
 | A10 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/4aeb5cd631f2MonterossoGrana_TAVIII-valanghe_001.pdf> | blocked_by_robots | 2026-12-19 |
-| A11 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/2019-000424-1.PDF> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/cc-2022-00007.pdf> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/PRCC-2022-00006-A1.XLSX> | blocked_by_robots | 2026-12-19 |
+| A11 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/Revocastatomassimapericolisitincendiboschivi.pdf> | blocked_by_robots | 2026-12-22 |
 | A12 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/2023-000056-1.PDF> | blocked_by_robots | 2026-12-22 |
 | A12 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/2023-000056-2.PDF> | blocked_by_robots | 2026-12-22 |
 | A12 | <https://www.comune.monterossograna.cn.it/portals/2019/SiscomArchivio/8/GC-2024-00026.pdf> | blocked_by_robots | 2026-12-22 |

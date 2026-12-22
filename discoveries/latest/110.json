@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -758,7 +758,6 @@
             "AVVISO - APERTURA BUSTA CONTENENTE ISTANZA DI PARTECIPAZIONE ALL\u0027AVVISO PUBBLICATO IN DATA 20/11/2025, PER L\u0027AFFIDAMENTO IN CONCESSIONE GRATUITA, PER FINALIT\u00C0 SOCIALI, DEI BENI CONFISCATI ALLA CRIMINALIT\u00C0 ORGANIZZATA, DI PROPRIET\u00C0 COMUNALE. #BENI CONFISCATI",
             "AVVISO DI ASTA PUBBLICA PER L\u0027ALIENAZIONE DEGLI \u0027IMMOBILI DI PROPRIET\u00C0\u0027 COMUNALE #ASTA ALIENAZIONE IMMOBILI",
             "INDIZIONE GARA MEDIANTE ASTA PUBBLICA PER L\u0027ALIENAZIONE DI IMMOBILI DI PROPRIET\u00C0 COMUNALE DELLA CITT\u00C0 DI ANDRIA #ASTA ALIENAZIONE IMMOBILI",
-            "NOMINA COMMISSIONE GIUDICATRICE - AVVISO PUBBLICO DEL 20/11/2025 -AFFIDAMENTO IN CONCESSIONE GRATUITA, PER FINALIT\u00C0 SOCIALI, DEI BENI CONFISCATI ALLA CRIMINALIT\u00C0 ORGANIZZATA, DI PROPRIET\u00C0 COMUNALE, A FAVORE DI SOGGETTI PRIVATI. DESTINAZIONE DI BENI CONFISCATI AI SENSI DELL\u2019ART.3 DELLA LEGGE 07/03/1996 N.109 E S.M.I E DELL\u0027ART. 48 COMMA 3, LETTERA C) DEL D.LGS 159 DEL 06/09/2011. #BENI CONFISCATI",
             "ALIENAZIONE DELL\u2019ALLOGGIO E.R.P. UBICATO IN VIA DELL\u2019INDIPENDENZA N.10, PIANO PRIMO_SUB.2_INTERNO 2, CON RELATIVE PERTINENZE COSTITUITE DA UN LOCALE DEPOSITO AL PIANO 4\u00B0_ N.6 E UN BOX AUTO A PIANO TERRA #BENI IMMOBILI",
             "AVVISO PUBBLICO (APPROVATO CON DETERMINAZIONE DIRIGENZIALE N. 4787 DEL 16/11/2025) PER L\u2019AFFIDAMENTO IN CONCESSIONE GRATUITA, PER FINALIT\u00C0 SOCIALI, DEI BENI CONFISCATI ALLA CRIMINALIT\u00C0 ORGANIZZATA, DI PROPRIET\u00C0 COMUNALE, A FAVORE DI OGGETTI PRIVATI. DESTINAZIONE DI BENI CONFISCATI AI SENSI DELL\u2019ART.3 DELLA LEGGE 07/03/1996 N.109 E S.M.I E DELL\u0027ART. 48 COMMA 3, LETTERA C) DEL D.LGS 159 DEL 06/09/2011. #BENI CONFISCATI",
             "APPROVAZIONE SCHEMA DI CONVEZIONE RELATIVA ALLA CONCESSIONE IN COMODATO D\u2019USO DELL\u0027IMMOBILE DI PROPRIET\u00C0 COMUNALE SITO IN VIALE ORAZIO (ANG. VIA TACITO), IN FAVORE DELL\u0027ASSOCIAZIONE LABORATORIO VERDE DI FAREAMBIENTE DI ANDRIA - ODV. #BENI IMMOBILI"
@@ -10817,7 +10816,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -10853,17 +10852,6 @@
                       "url": "https://trani.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5377851\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Elenco B Beni immobili da valorizzare signed",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE SCHEMA DI BANDO DI CONCORSO E ALLEGATO PER LA FORMAZIONE DI UNA GRADUATORIA FINALIZZATA ALL\u2019ASSEGNAZIONE DI ALLOGGI DI EDILIZIA RESIDENZIALE PUBBLICA DISPONIBILI E/O CHE SI RENDERANNO DISPONIBILI NEL COMUNE DI TRANI (AI SENSI DELLA L.R. N. 10 DEL 07.04.2014).",
-                  "published_on": "2026-08-11",
-                  "documents": [
-                    {
-                      "url": "https://trani.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5996946\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 01197/2026",
-                      "format": "P7M"
                     }
                   ]
                 }

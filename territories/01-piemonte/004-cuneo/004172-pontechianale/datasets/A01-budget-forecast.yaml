@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pontechianale"
+landing_page: https://comune.pontechianale.cn.it/amministrazione-trasparente/sezioni/2412229-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5247606/DUP-2027-2029.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5247605/CC-2026-00014.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5247613/PIAO-2026-2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5247612/GC-2026-00026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5247611/AGGIORNAMENTO-SOTTOSEZIONE-3.3-PIAO-2026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4417334/DUP-2025-2027-NOTA-DI-AGGIORNAMENTO.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4886821/AllegatoB_FondoPluriennaleVincolato2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4886820/AllegatoC_FondoCreditiDubbiaEsigibilit%C3%A0_2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Adapter note: 8 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

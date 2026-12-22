@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -3702,63 +3702,6 @@
           ],
           "editions": [
             {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 3,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "PROCEDURA AD EVIDENZA PUBBLICA PER L\u2019AFFIDAMENTO IN CONCESSIONE DELL\u2019IMMOBILE DI PROPRIET\u00C0 COMUNALE DENOMINATO \u201CBAR\u201D, SITO ALL\u2019INTERNO DELL\u2019AREA SPORTIVA DELLA FRAZIONE DI SANTA RUFINA IN VIA 1\u00B0 MAGGIO \u2013 APPROVAZIONE VERBALE N. 1 DELLA COMMISSIONE GIUDICATRICE, PRESA D\u2019ATTO DELLA GRADUATORIA E AVVIO DELLE VERIFICHE NEI CONFRONTI DEL CONCORRENTE PRIMO CLASSIFICATO MAKOSWATER O\u00DC.",
-                  "published_on": "2026-09-25",
-                  "documents": [
-                    {
-                      "url": "https://cittaducale.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26700794\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det SETT5 00082 11 09 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://cittaducale.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26700795\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione SETT5 n. 00082/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ALIENAZIONE DI N. 2 CICLOMOTORI DI PROPRIET\u00C0 COMUNALE ACQUISITI NELL\u2019AMBITO DELL\u2019EREDIT\u00C0 DEL SIG. RENZO MIGLIORETTO. SECONDO ESPERIMENTO DELLA PROCEDURA DI TRATTATIVA PRIVATA PRECEDUTA DA AVVISO PUBBLICO. APPROVAZIONE DEL SECONDO AVVISO PUBBLICO.",
-                  "published_on": "2026-09-25",
-                  "documents": [
-                    {
-                      "url": "https://cittaducale.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26700787\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det SETT5 00081 10 09 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://cittaducale.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26700793\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione SETT5 n. 00081/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ALIENAZIONE DI N. 2 CICLOMOTORI DI PROPRIET\u00C0 COMUNALE ACQUISITI NELL\u0027AMBITO DELL\u0027EREDIT\u00C0 DEL SIG. RENZO MIGLIORETTO. PRESA D\u0027ATTO DELL\u0027ESITO DESERTO DELLA PROCEDURA DI TRATTATIVA PRIVATA PRECEDUTA DA AVVISO PUBBLICO INDETTA CON DETERMINAZIONE N. 72 DELL\u002711/08/2026.",
-                  "published_on": "2026-09-25",
-                  "documents": [
-                    {
-                      "url": "https://cittaducale.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26700775\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det SETT5 00080 09 09 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://cittaducale.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26700776\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione SETT5 n. 00080/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "period": "2024",
               "whole_year": false,
               "withheld": false,
@@ -3805,11 +3748,9 @@
             }
           ],
           "without_period": [
-            "ALIENAZIONE DI N. 2 CICLOMOTORI DI PROPRIET\u00C0 COMUNALE ACQUISITI NELL\u0027AMBITO DELL\u0027EREDIT\u00C0 DEL SIG. RENZO MIGLIORETTO. APPROVAZIONE DELL\u0027AVVISO PUBBLICO PER L\u0027ACQUISIZIONE DI OFFERTE IRREVOCABILI DI ACQUISTO MEDIANTE PROCEDURA DI TRATTATIVA PRIVATA AI SENSI DELL\u0027ART. 9 DEL VIGENTE REGOLAMENTO COMUNALE E APPROVAZIONE DELLA RELATIVA DOCUMENTAZIONE.",
             "APPROVAZIONE SCHEMA DI ATTO PER TRASFORMAZIONE IN DIRITTO DI PROPRIET\u00C0 DEL DIRITTO DI SUPERFICIE DELL\u0027IMMOBILE, SITO NEL COMUNE DI CITTADUCALE, MEGLIO INDIVIDUATO ALL\u2019AGENZIA DELLE ENTRATE UFFICIO PROVINCIALE RIETI TERRITORIO AL FOGLIO 6 PARTICELLA 767 SUB 7, FOGLIO 6 PART.767 SUB 12 , RICHIEDENTI : COLANTONI VITTORIA , COLANTONI LUCIANO , COLANTONI MATTEO, SERLONI RITA (ESERCENTE PODEST\u00C0 GENITORIALE DI COLANTONI MARTINA).",
             "CONCESSIONE TEMPORANEA DI PORZIONE DI TERRENO COMUNALE SITO IN LOCALIT\u00C0 \u0022CINQUE CONFINI\u0022, CENSITO AL CATASTO TERRENI DEL COMUNE DI CITTADUCALE AL FOGLIO 1 PARTICELLA N. 2 (PARTE), AL CIRCOLO IPPICO TERMINILLO APS PER LO SVOLGIMENTO DI ATTIVIT\u00C0 IPPICA CON INSTALLAZIONI PRECARIE ED AMOVIBILI. APPROVAZIONE DELLO SCHEMA DI CONCESSIONE, DETERMINAZIONE DEL CANONE CONCESSORIO E DEL DEPOSITO CAUZIONALE.",
             "PRESA D\u0027ATTO DELLA GARA DESERTA RELATIVA ALLA PROCEDURA AD EVIDENZA PUBBLICA PER L\u0027AFFIDAMENTO IN CONCESSIONE DELL\u0027IMMOBILE DI PROPRIET\u00C0 COMUNALE DENOMINATO \u0022BAR\u0022 SITO ALL\u0027INTERNO DELL\u0027AREA SPORTIVA DELLA FRAZIONE DI SANTA RUFINA IN VIA 1\u00B0 MAGGIO.",
-            "NOMINA DELLA COMMISSIONE GIUDICATRICE PER LA PROCEDURA AD EVIDENZA PUBBLICA RELATIVA ALL\u0027AFFIDAMENTO IN CONCESSIONE DELL\u0027IMMOBILE DI PROPRIET\u00C0 COMUNALE DENOMINATO \u0022BAR\u0022, SITO ALL\u0027INTERNO DELL\u0027AREA SPORTIVA DELLA FRAZIONE DI SANTA RUFINA IN VIA 1\u00B0 MAGGIO.",
             "APPROVAZIONE SCHEMA DI ATTO PER TRASFORMAZIONE IN DIRITTO DI PROPRIET\u00C0 DEL DIRITTO DI SUPERFICIE DELL\u0027IMMOBILE, SITO NEL COMUNE DI CITTADUCALE, MEGLIO INDIVIDUATO ALL\u2019AGENZIA DELLE ENTRATE UFFICIO PROVINCIALE RIETI TERRITORIO AL FOGLIO 6 PARTICELLA 953 SUB. 1-7, FG.6 PART.765 SUBB.15-16, FG.6 PART.953 SUB.6, FG.6 PART.765 SUBB.19-20. RICHIEDENTI: FABRIZI CLAUDIO - FORNARA SANDRA, GELAIN ROBERTO, MARCHETTI SANTE CERARETTI ANNA RITA, PAONE BERNARDINO D\u0027ANGELI MARIA.",
             "AVVISO PUBBLICO PER L\u2019AFFIDAMENTO IN CONCESSIONE DI IMMOBILE DI PROPRIETA\u2019 COMUNALE BAR ALL\u2019INTERNO DELL\u2019AREA SPORTIVA DELLA FRAZIONE DI SANTA RUFINA SITA IN VIA 1\u00B0 MAGGIO \u2013 APPROVAZIONE.",
             "APPROVAZIONE AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE FINALIZZATO ALLA CONCESSIONE IN USO DEI LOCALI COMUNALI SITI IN VIA DRITTA \u2013 SANTA RUFINA.",
@@ -4068,7 +4009,6 @@
             }
           ],
           "without_period": [
-            "PERIZIA DI VARIANTE AI SENSI DELL\u0027ART.106 COMMA 1 LETT. C) D.LGS. N.50/2016 PER I LAVORI DI \u201CADEGUAMENTO IMPIANTO SPORTIVO CAPOLUOGO\u201D AI SENSI DELL\u2019AVVISO PUBBLICO \u201CSPORT IN/E MOVIMENTO \u2013 INTERVENTI PER L\u2019IMPIANTISTICA SPORTIVA\u201D DI CUI ALLA DELIBERAZIONE DEL 31/10/2017 N. 711, REDATTA DALL\u2019ING. FABRIZIO LANCIA; CUP: H32J18000320006 CIG: 8227852E40",
             "DIRETTIVA INCARICO SUPPORTO OPERATIVO E TECNICO PER L\u2019APPLICAZIONE DELLE FUNZIONI DI CUI AGLI ARTT. 18-22 DEL CONTRATTO DI SERVIZIO RELATIVO ALL\u2019AFFIDAMENTO IN CONCESSIONE DELLA GESTIONE INTEGRATA DEI RIFIUTI E ATTIVIT\u00C0 CONNESSE E CORRELATE ALLA GESTIONE NEL COMUNE DI CITTADUCALE",
             "VERIFICA DELLA QUANTIT\u00C0 E DELLA QUALIT\u00C0 DI AREE E FABBRICATI DA DESTINARSI ALLA RESIDENZA, ALLE ATTIVIT\u00C0 PRODUTTIVE E TERZIARIE \u2013 AI SENSI DELLE LEGGI 18 APRILE 1972 N. 167, 22 OTTOBRE 1971 N. 865 E 5 AGOSTO 1978 N. 457, CHE POTRANNO ESSERE CEDUTI IN PROPRIET\u00C0 O IN DIRITTO DI SUPERFICIE \u2013 DETERMINAZIONI.",
             "LAVORI DI SCAVO E MANOMISSIONE DI SUOLO PUBBLICO IN CITTADUCALE FRAZ. S.RUFINA VIA DELL\u2019INDUSTRIA PER MANUTENZIONE STRAORDINARIA CON RIFACIMENTO COLLETTORE FOGNARIO PER UN TRATTO DI ML 160,00, A CURA DI ACQUA PUBBLICA SABINA SPA - DETERMINAZIONI"
@@ -6745,9 +6685,7 @@
               ]
             }
           ],
-          "without_period": [
-            "Dr.ssa Angela Maria Vicari \u00B7 Dotazione organica"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -13485,7 +13423,6 @@
           "without_period": [
             "assunzione di 1 unit\u00E0 area amministrativa -contabile . \u00B7 Fascicolo documentale",
             "nulla osta svolgimento incarico retribuito da impiego privato M.A. \u00B7 Fascicolo documentale",
-            "LIQUIDAZIONE INDENNITA\u0027 SOSTITUTIVA DEL PREAVVISO E INDENNITA\u0027 SOSTITUTIVA PER FERIE MATURATE E E NON GODUTE IN FAVORE DELLA SIG.RA(**) \u00B7 Fascicolo documentale \u00B7 Costo personale tempo indeterminato",
             "TRASFORMAZIONE RAPPORTO DI LAVORO DA PART -TIME A FULL TIME DIPENDENTE *** \u00B7 Fascicolo documentale \u00B7 Costo personale tempo indeterminato",
             "ELEVAZIONE PART- TIME DA 14.40 A 24 ORE SETTIMANALI DI 1 UNITA\u0027 DI PERSONALE, AREA DEGLI ISTRUTTORI \u00B7 Fascicolo documentale \u00B7 Costo personale tempo indeterminato",
             "ATTIBUZIONE DIFFERENZIALI STIPENDIALI CON DECORRENNZA 01.01.2024 \u00B7 Fascicolo documentale \u00B7 Costo personale tempo indeterminato",
@@ -21032,24 +20969,6 @@
             "https://servizionline.hspromilaprod.hypersicapp.net/cmsvarcosabino/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=39"
           ],
           "editions": [
-            {
-              "period": "2025",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "DECRETO DI NOMINA N. 5 DEL 29.12.2025 RESPONSABILE AREA TECNICA - C.V. \u00B7 Dotazione organica",
-                  "documents": [
-                    {
-                      "url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsvarcosabino/portale/trasparenza/getfile.aspx?ref=355",
-                      "name": "DECRETO N. 5 - 2025"
-                    }
-                  ]
-                }
-              ]
-            },
             {
               "period": "2023",
               "whole_year": false,

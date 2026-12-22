@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mercenasco"
+landing_page: https://www.comune.mercenasco.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mercenasco.to.it/it-it/download/piao-2026-2028-510676-31-1045-972c4371b5194e255820ac7e37177933
+        declared_format: PDF
+      - url: https://www.comune.mercenasco.to.it/it-it/download/mappa-della-trasparenza-2026-519884-31-1045-0e87280ca8d32c96b73144304eacbae8
+        declared_format: PDF
+      - url: https://www.comune.mercenasco.to.it/it-it/download/piano-rischi-2026-519885-31-1045-8d228d0a0315104c6953e1e7ced7e95d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mercenasco.to.it/it-it/download/piao-2025-2027-429761-31-1045-a9b8da2e5c2e997350e0f5dd464c22c2
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mercenasco.to.it/it-it/download/piao-2024-2026-519878-31-1045-3ba1b036d8d29093cdb6645ad82c8ca9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

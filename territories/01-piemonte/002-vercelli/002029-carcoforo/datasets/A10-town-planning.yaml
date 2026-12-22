@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carcoforo"
+landing_page: https://www.comune.carcoforo.vc.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.carcoforo.vc.it/it-it/download/allegato-127153-31-264-69f25964c67b4056632ee57989f4c64b
+        declared_format: PDF
+      - url: https://www.comune.carcoforo.vc.it/it-it/download/approvazione-regolamento-edilizio-127154-31-264-4f07603285924a9c92ee1f3ffc5bbd77
+        declared_format: PDF
+      - url: https://www.comune.carcoforo.vc.it/it-it/download/regolamento-edilizio-carcoforo-integrazioni-127157-31-264-8ecfdb7b79f1037c3999736a80d69534
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

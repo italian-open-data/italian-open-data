@@ -6,9 +6,9 @@ ISTAT 005067 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 18.3 | 20 % | 33.3 % | 15 / 44 |
+| 18.3 | 20 % | 33.3 % | 15 / 43 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -70,7 +70,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A06 | <https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/FABBISOGNOTRIENNALE2021.rar> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/FABBISOGNOTRIENNALE2022-2024.rar> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/MODIFICAFABBISOGNOTRIENNALEDGC38_001.rar> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/GC-2022-00045.rar> | blocked_by_robots | 2026-12-20 |
 | A06 | <https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/sico%20conto%20ANNUALE%20MONALE%20certificato%20anno%202023.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/MONALEtassiassenzeANNO2017.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/MONALEtassiassenzeANNO2018.pdf> | blocked_by_robots | 2026-12-20 |
@@ -98,7 +97,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 5 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |

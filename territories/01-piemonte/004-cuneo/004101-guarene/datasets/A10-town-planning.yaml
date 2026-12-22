@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Guarene"
+landing_page: https://www.guarene.it/servizi/amministrazione-trasparente-dett/96/Pianificazione-e-governo-del-territorio/interni_19
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.guarene.it/cgi-bin/trasparenza/09282026122057_COMUNE_DI_GUARENE.pdf
+        declared_format: PDF
+      - url: https://www.guarene.it/cgi-bin/trasparenza/0928202612212_COMUNE_DI_GUARENE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

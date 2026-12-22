@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Airasca"
+landing_page: https://www.comune.airasca.to.it/servizi/amministrazione-trasparente-dett/1/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/interni_1
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/03252026123230_COMUNE_DI_AIRASCA.PDF
+        declared_format: PDF
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/03252026123247_COMUNE_DI_AIRASCA.pdf
+        declared_format: PDF
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/03252026123314_COMUNE_DI_AIRASCA.xlsx
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/04012025105734_COMUNE_DI_AIRASCA.PDF
+        declared_format: PDF
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/04012025105743_COMUNE_DI_AIRASCA.pdf
+        declared_format: PDF
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/04012025105756_COMUNE_DI_AIRASCA.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/01242024113720_COMUNE_DI_AIRASCA.PDF
+        declared_format: PDF
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/01242024113657_COMUNE_DI_AIRASCA.pdf
+        declared_format: PDF
+      - url: https://www.comune.airasca.to.it/cgi-bin/trasparenza/0124202411356_COMUNE_DI_AIRASCA.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Adapter note: 3 older or minor subsections not read; 1 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

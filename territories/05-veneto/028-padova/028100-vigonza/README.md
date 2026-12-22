@@ -6,9 +6,9 @@ ISTAT 028100 · Province of Padova · Veneto · medium municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 65.7 | 100 % | 40 % | 50 / 50 |
+| 65.7 | 100 % | 40 % | 49 / 49 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -87,7 +87,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2027 | 2025 | HTML | 1 / 1 | 65 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | BINARY | 7 / 7 | 63.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2026-Q2 | 2026-Q3 | PDF-TEXT | 8 / 8 | 58.7 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | BINARY | 7 / 7 | 63.7 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | BINARY | 6 / 6 | 63.7 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2027 | 2026 | BINARY | 6 / 6 | 60.3 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-IMAGE | 3 / 3 | 52.3 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | ODT | 3 / 3 | 61.5 |

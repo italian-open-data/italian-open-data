@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -3193,7 +3193,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 12,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -3353,17 +3353,6 @@
                   ]
                 },
                 {
-                  "title": "ISTANZA TRASMESSA DAL SIG. DONVITO FRANCESCO CON PEC DEL 22.02.2024: \u201CISTANZA DI RETTIFICA DEGLI ELABORATI DEL PPTR EX ART. 104 DELLE NTA\u201D. ISTRUTTORIA E PROPOSTA DI PARERE DEL SERVIZIO OSSERVATORIO E PIANIFICAZIONE PAESAGGISTICA - REGIONE PUGLIA.",
-                  "published_on": "2024-07-17",
-                  "documents": [
-                    {
-                      "url": "https://taranto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9272018\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Istanza 104 Donvito Taranto signed signed signed ori.stamped",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
                   "title": "REDAZIONE DEL PIANO URBANISTICO GENERALE (PUG) E ULTERIORI ADEMPIMENTI AI SENSI DELL\u2019ART. 11 DELLA L.R. 20/2001, DEL D.LGS. 152/2006 E DELLA L.R. 44/2012 \u2013 PRESA D\u2019ATTO DELL\u2019ULTIMAZIONE DELLA \u201CFASE 1\u201D \u2013 RELATIVA ALLA REVISIONE DEL DOCUMENTO PROGRAMMATICO PRELIMINARE (D.P.P.) ADOTTATO CON D.C.C. N. 108 DEL 06 GIUGNO 2019 \u2013 ED APPROVAZIONE DEI RELATIVI ELABORATI. #Piano Urbanistico Generale",
                   "published_on": "2024-05-31",
                   "documents": [
@@ -3380,43 +3369,8 @@
                   "documents": []
                 },
                 {
-                  "title": "NOMINA COMMISSIONE COMUNALE PER IL PAESAGGIO DI CUI ALL\u2019AVVISO PUBBLICO APPROVATO CON DETERMINA DIRIGENZIALE REG. GEN. N. 8140 DEL 20.10.2023 \u2013 MODIFICA ED INTEGRAZIONI ALLA D.D. N. REG. GEN. N. 962 DEL 02.02.2024 E SUCCESSIVA D.D. N. REG. GEN. N. 2691 DEL 04.04.2024. #COMMISSIONE PAESAGGIO",
-                  "published_on": "2024-05-23",
-                  "documents": []
-                },
-                {
-                  "title": "AVVISO PUBBLICO PER LA NOMINA DELLA COMMISSIONE COMUNALE PER IL PAESAGGIO: COSTITUZIONE NUCLEO DI VALUTAZIONE PER LA VERIFICA E VALUTAZIONE DELLE ISTANZE DI PARTECIPAZIONE DI CUI ALLA \u2019AVVISO PUBBLICO\u201D APPROVATO CON DETERMINA DIRIGENZIALE N. 8140 DEL 20.10.2023. SURROGA COMPONENTE DEL NUCLEO DI VALUTAZIONE. #COMMISSIONE PAESAGGIO",
-                  "published_on": "2024-05-23",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA COMMISSIONE COMUNALE PER IL PAESAGGIO DI CUI ALL\u2019AVVISO PUBBLICO APPROVATO CON DETERMINA DIRIGENZIALE REG. GEN. N. 8140 DEL 20.10.2023 \u2013 MODIFICA ED INTEGRAZIONI DETERMINA DIRIGENZIALE N. REG. GEN. N. 962 DEL 02.02.2024. #COMMISSIONE PAESAGGIO",
-                  "published_on": "2024-05-23",
-                  "documents": []
-                },
-                {
                   "title": "COMMISSIONE COMUNALE PER IL PAESAGGIO: \u201CAVVISO PUBBLICO\u201D APPROVATO CON DETERMINA DIRIGENZIALE REG. GEN. N. 8140 - DEL 20.10.2023\u2013 PRESA D\u2019ATTO DEGLI ESITI DEI LAVORI DEL NUCLEO DI VALUTAZIONE E NOMINA NUOVI COMPONENTI DELLA COMMISSIONE #COMMISSIONE PAESAGGIO",
                   "published_on": "2024-05-23",
-                  "documents": []
-                },
-                {
-                  "title": "AVVISO PUBBLICO PER LA NOMINA DELLA COMMISSIONE COMUNALE PER IL PAESAGGIO: COSTITUZIONE NUCLEO DI VALUTAZIONE PER LA VERIFICA E VALUTAZIONE DELLE ISTANZE DI PARTECIPAZIONE DI CUI ALLA \u2019AVVISO PUBBLICO\u201D APPROVATO CON DETERMINA DIRIGENZIALE N. 8140 DEL 20/10/2023. #COMMISSIONE PAESAGGIO",
-                  "published_on": "2024-05-23",
-                  "documents": []
-                },
-                {
-                  "title": "AVVISO PUBBLICO PER LA NOMINA DELLA \u201CNUOVA COMMISSIONE COMUNALE PER IL PAESAGGIO\u201D \u2013 RIAPERTURA DEI TERMINI. #COMMISSIONE PAESAGGIO - AVVISO PUBBLICO N. 25 del 20.10.2023",
-                  "published_on": "2023-11-10",
-                  "documents": []
-                },
-                {
-                  "title": "AVVISO PUBBLICO PER LA NOMINA DELLA \u201CNUOVA COMMISSIONE COMUNALE PER IL PAESAGGIO\u201D \u2013 RIAPERTURA DEI TERMINI. #COMMISSIONE PAESAGGIO - AVVISO PUBBLICO N. 25 del 20.10.2023",
-                  "published_on": "2023-11-10",
-                  "documents": []
-                },
-                {
-                  "title": "AVVISO PUBBLICO PER LA NOMINA DELLA \u201CNUOVA COMMISSIONE COMUNALE PER IL PAESAGGIO\u201D. #COMMISSIONE PAESAGGIO - AVVISO PUBBLICO N. 25 del 20.10.2023",
-                  "published_on": "2023-10-20",
                   "documents": []
                 },
                 {

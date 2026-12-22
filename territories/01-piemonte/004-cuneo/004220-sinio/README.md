@@ -8,7 +8,7 @@ ISTAT 004220 · Province of Cuneo · Piemonte · small municipality
 |---|---|---|---|
 | 8 | 8.3 % | 40 % | 1 / 56 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -105,9 +105,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A10 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Allegato%201%20-%20Allegato%20A%20alla%20delibera%20G.C.%20n.%20382023.PDF> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Testo%20Delibera.PDF> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20storico%20varianti%20PRGC.pdf> | blocked_by_robots | 2026-12-20 |
-| A11 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%206%20nomina%20unit%20di%20crisi.pdf> | blocked_by_robots | 2026-12-20 |
-| A11 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%205%20nomina%20COC.doc> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/2022-000061-1.PDF> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/2022-000232-2.xlsx> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%205%20del%2024_04_24%20ApprPEF24.PDF> | blocked_by_robots | 2026-12-22 |
 | A12 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%205%20del%2029_01_25%20ApprPIAO25_27.PDF> | blocked_by_robots | 2026-12-20 |
 | A12 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Allegato%20alla%20delibera%20GC%20n%2052025.PDF> | blocked_by_robots | 2026-12-20 |
 | A12 | <https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DGC%2026%20del%2024_03_26%20ApprPIAO26_28.PDF> | blocked_by_robots | 2026-12-20 |

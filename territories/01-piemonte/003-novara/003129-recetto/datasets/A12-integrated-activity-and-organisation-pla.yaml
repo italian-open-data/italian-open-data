@@ -3,14 +3,22 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Recetto"
+landing_page: https://comune.recetto.no.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.recetto.no.it/wp-content/uploads/sites/69/2025/07/PRGC-2025-00020-A1.pdf
+        declared_format: PDF
+      - url: https://comune.recetto.no.it/wp-content/uploads/sites/69/2025/07/PRGC-2025-00020-A2.pdf
+        declared_format: PDF
+      - url: https://comune.recetto.no.it/wp-content/uploads/sites/69/2025/07/PRGC-2025-00020-A3.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

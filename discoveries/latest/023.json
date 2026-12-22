@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -14877,26 +14877,6 @@
             "https://www.comune.isoladellascala.vr.it/Menu?IDDettaglio=281176"
           ],
           "editions": [
-            {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "Nomina Commissione \u00B7 Bando pubblico per la concessione del Chiosco Bar sito in via Cavour (presso il parco Budenheim)",
-                  "published_on": "2026-05-07",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.isoladellascala.vr.it/portals/1932/SiscomArchivio/8/D1-2026-00296-00074.PDF",
-                      "name": "Nomina Commissione",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
             {
               "period": "2025",
               "whole_year": false,
@@ -32308,7 +32288,7 @@
               "period": "2027",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -32338,27 +32318,6 @@
                     {
                       "url": "https://torridelbenaco.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27068804\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Parere Contabile Digitale firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA DEL REFERENTE PER LA REDAZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2027-2029, DEL PROGRAMMA TRIENNALE DEGLI ACQUISTI DI BENI E SERVIZI 2027-2029 E DEI RISPETTIVI ELENCHI ANNUALI DI AGGIORNAMENTO, AI SENSI DELL\u0027ALLEGATO I.5 AL D.LGS. N. 36/2023",
-                  "published_on": "2026-11-18",
-                  "documents": [
-                    {
-                      "url": "https://torridelbenaco.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27062387\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00223/2026",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://torridelbenaco.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27062388\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Tecnico Digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://torridelbenaco.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27062389\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestato Pubblicazione Digitale firma digitale",
                       "format": "P7M"
                     }
                   ]
@@ -34713,7 +34672,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -35107,11 +35066,6 @@
                 {
                   "title": "APPROVAZIONE SCHEMA DI CONVENZIONE CON IL PARCO NATURALE REGIONALE DELLA LESSINIA PER L\u0027ESPLETAMENTO DELLA FASE ISTRUTTORIA E RILASCIO DI AUTORIZZAZIONI PAESAGGISTICHE AI SENSI DEL D.LGS 42/2004.",
                   "published_on": "2023-02-02",
-                  "documents": []
-                },
-                {
-                  "title": "REDAZIONE PIANO DEGLI INTERVENTI N. 4 TRAMITE AFFIDAMENTO DIRETTO AI SENSI ART. 36 CO. 2 LETT. A) CODICE APPALTI AL PROFESSIONISTA ARCH. ANDREA MANTOVANI - CIG ZF838F4DE3",
-                  "published_on": "2022-12-23",
                   "documents": []
                 },
                 {

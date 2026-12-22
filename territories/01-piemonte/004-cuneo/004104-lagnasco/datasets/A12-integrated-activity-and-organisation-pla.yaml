@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lagnasco"
+landing_page: https://www.comune.lagnasco.cn.it/servizi/amministrazione-trasparente-dett/1/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/interni_1
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/09222026172338_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/03302026115018_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/09222026172256_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/070420259294_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/04012025135258_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/0704202592035_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/0401202513554_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lagnasco.cn.it/cgi-bin/trasparenza/04022024114255_COMUNE_DI_LAGNASCO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Adapter note: 6 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

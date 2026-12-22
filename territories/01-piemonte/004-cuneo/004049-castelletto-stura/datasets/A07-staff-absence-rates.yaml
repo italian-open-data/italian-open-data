@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelletto Stura"
+landing_page: https://www.comune.castellettostura.cn.it/servizi/amministrazione-trasparente-dett/43/Tassi-di-assenza-/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022-Q3"
+    distributions:
+      - url: https://www.comune.castellettostura.cn.it/cgi-bin/trasparenza/1004202216518_COMUNE_DI_CASTELLETTO_STURA.pdf
+        declared_format: PDF
+  - period: "2022-Q2"
+    distributions:
+      - url: https://www.comune.castellettostura.cn.it/cgi-bin/trasparenza/07062022124715_COMUNE_DI_CASTELLETTO_STURA.pdf
+        declared_format: PDF
+  - period: "2022-Q1"
+    distributions:
+      - url: https://www.comune.castellettostura.cn.it/cgi-bin/trasparenza/04072022112226_COMUNE_DI_CASTELLETTO_STURA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Adapter note: 7 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

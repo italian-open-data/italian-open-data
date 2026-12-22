@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torino"
+landing_page: https://trasparenza.comune.torino.it/pagamenti-dellamministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.comune.torino.it/media/2775/download
+        declared_format: ODS
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.comune.torino.it/media/2700/download
+        declared_format: ODS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.comune.torino.it/media/2551/download
+        declared_format: ODS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Scarica l'ultimo schema pubblicato'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -813,7 +813,7 @@
               "period": "2022",
               "whole_year": false,
               "withheld": false,
-              "item_count": 6,
+              "item_count": 5,
               "files_not_loaded": 2,
               "items": [
                 {
@@ -855,17 +855,6 @@
                     {
                       "url": "https://acquappesa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5718490\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00681/2022",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "SELEZIONE PUBBLICA, PER TITOLI ED ESAME, PER LA FORMAZIONE DI UNA GRADUATORIA DALLA QUALE ATTINGERE PER L\u2019ASSUNZIONE A TEMPO PIENO E DETERMINATO \u2013 MESI TRE- DI AGENTI DI POLIZIA LOCALE CATEGORIA C, POSIZIONE ECONOMICA C1. APPROVAZIONE SCHEMA DI BANDO E AVVIO DEL PROCEDIMENTO",
-                  "published_on": "2022-06-23",
-                  "documents": [
-                    {
-                      "url": "https://acquappesa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4648861\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00309/2022",
                       "format": "P7M"
                     }
                   ]
@@ -2424,19 +2413,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 17,
+              "item_count": 16,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "Nomina Commissione Assegnazione Area PIP Pubblicato il 15/06/2020(307,86 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/su-2019-00470-00089_NominaCommissioneAssegnazioneAreaPIP.pdf",
-                      "name": "Nomina Commissione Assegnazione Area PIP Pubblicato il 15/06/2020(307,86 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "Accertamento Oneri Gennaio-Maggio Pubblicato il 15/06/2020(372,51 KB)",
                   "documents": [
@@ -2657,33 +2636,13 @@
         },
         {
           "dataset": "A12",
-          "outcome": "found",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.altomonte.cs.it/Menu.aspx?IDDettaglio=130893",
             "https://www.comune.altomonte.cs.it/Menu.aspx?IDDettaglio=130942",
             "https://www.comune.altomonte.cs.it/Menu.aspx?IDDettaglio=130877"
           ],
-          "editions": [
-            {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "NOMINA REFERENTI DEL PIAO-RISCHI CORRUTTIVI E TRASPARENZA 2026 Pubblicato il 15/05/2026(682,38 KB)",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/doc05507020260515133956.pdf",
-                      "name": "NOMINA REFERENTI DEL PIAO-RISCHI CORRUTTIVI E TRASPARENZA 2026 Pubblicato il 15/05/2026(682,38 KB)",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
+          "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -4695,7 +4654,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 4,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -4808,17 +4767,6 @@
                     {
                       "url": "https://belvederemarittimo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6008399\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00437/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE DI N. 2 UNITA\u2019 CON PROFILO PROFESSIONALE DI OPERATORE ESPERTO AREA TECNICO URBANISTICA, EX CAT. B, CCNL COMPARTO FUNZIONI LOCALI, A TEMPO PARZIALE E INDETERMINATO, TRAMITE SCORRIMENTO DI GRADUATORIA DELL\u2019ENTE IN CORSO DI VALIDITA\u2019",
-                  "published_on": "2026-08-14",
-                  "documents": [
-                    {
-                      "url": "https://belvederemarittimo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6005861\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00387/2026",
                       "format": "P7M"
                     }
                   ]
@@ -6257,7 +6205,6 @@
             }
           ],
           "without_period": [
-            "NOMINA DEL VICARIO PERMANENTE DEL RESPONSABILE DEL SETTORE.",
             "APPROVAZIONE NUOVA DOTAZIONE ORGANICA A SEGUITO DEL DISSESTO"
           ],
           "without_period_withheld": 0,
@@ -6412,9 +6359,7 @@
               ]
             }
           ],
-          "without_period": [
-            "AVVISO PUBBLICO PER LA NOMINA DEL NUCLEO DI VALUTAZIONE, COSTITUITO IN FORMA COLLEGIALE, DEL COMUNE DI BISIGNANO"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -14074,13 +14019,10 @@
             }
           ],
           "without_period": [
-            "COLLOCAMENTO A RIPOSO D\u2019UFFICIO, PER RAGGIUNTI LIMITI DI ET\u00C0 ORDINAMENTALE E SUPERAMENTO PROROGA ULTERIORI 6 MESI (DATA ULTIMA 30-06-2026), DELLA DIPENDENTE COMUNALE SIG.RA ELIA CHIERA, INQUADRATA NEL SETTORE AMMINISTRATIVO SEGRETERIA, OPERATORE ESPERTO EX CAT. B1/B4, DAL 01/07/2026.",
             "MOBILIT\u00C0 INTERNA PRESSO UFFICIO SEGRETERIA. ASSEGNAZIONE UNIT\u00C0 LAVORATIVA.",
             "RICOGNIZIONE DOTAZIONE ORGANICA. RILEVAZIONE PERSONALE IN ECCEDENZA E/O SOPRANNUMERO\u201D AL 31-12-2025",
             "[annullato] FILE ERRATO",
-            "TRATTENIMENTO IN SERVIZIO DEL DIPENDENTE COMUNALE OLTRE IL LIMITE DI 67 ANNI DI ETA\u0027 AI SENSI DELL\u0027ART. 1 COMMA 165 DELLA L.30/12/2024 N. 207 \u2013 MATRICOLA 696",
-            "DECRETO DEL SINDACO - NOMINA VICESEGRETARIO COMUNALE",
-            "NOMINA DIRETTORE DELL\u2019ESECUZIONE DEL CONTRATTO (DEC) PER I PROGETTI \u201CPA DIGITALE\u201D FINANZIATI NELL\u2019AMBITO DEL PNRR \u2013 MISURE E FINALIT\u00C0."
+            "TRATTENIMENTO IN SERVIZIO DEL DIPENDENTE COMUNALE OLTRE IL LIMITE DI 67 ANNI DI ETA\u0027 AI SENSI DELL\u0027ART. 1 COMMA 165 DELLA L.30/12/2024 N. 207 \u2013 MATRICOLA 696"
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -14425,7 +14367,6 @@
             }
           ],
           "without_period": [
-            "APPROVAZIONE PERMUTA TERRENO COMUNALE GRAVATO DA USO CIVICO (PROCEDURA DI DECLASSIFICAZIONE E AFFRANCAZIONE DEI DIRITTI DI USO CIVICO), SITO NEL COMUNE DI CELICO (CS), TRA IL COMUNE DI CASTIGLIONE COSENTINO ED IL SIG. TARASI SALVATORE.",
             "\u201CART. 58 L. 133/2008 E SS.MM. IMMOBILI SUSCETTIBILI DI VALORIZZAZIONE O DISMISSIONE\u201D \u2013 LOTTO N. 3 TERRENO COMUNALE DI VIA E. DE NICOLA - AGGIUDICAZIONE DEFINITIVA",
             "ACQUISTO IMMOBILE SITO IN CORSO DELLA LIBERT\u00C0 \u2013 IDENTIFICATO AL CATASTO FABBRICATI AL FOGLIO N. 15, PARTICELLE N\u00B0 220-221-626 \u2013 DA DESTINARE ALLA DEMOLIZIONE E ALLA REALIZZAZIONE DI AREE DI PARCHEGGIO PUBBLICO E AREA GIOCHI IN PROSSIMIT\u00C0 DEL \u201CFRANTOIO DEI SAPERI\u201D, DEL POLIFUNZIONALE \u201CTEATRO IL PICCOLO\u201D E AREA ATTREZZATA PER LA CULTURA E IL TEMPO LIBERO .",
             "AGGIORNAMENTO INVENTARIO E CONTO DEL PATRIMONIO COMUNALE DECRETO LEGISLATIVO N. 267 DEL 18 AGOSTO 2000 - AL 31/12/2024.",
@@ -14712,7 +14653,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 17,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -14885,68 +14826,6 @@
                   ]
                 },
                 {
-                  "title": "RICHIESTA PER LA REALIZZAZIONE DI UN INTERVENTO EDILIZIO RESIDENZIALE IN ZONA \u201CPERIFERIA DIFFUSA\u201D DEL PSA VIGENTE, MEDIANTE PERMESSO DI COSTRUIRE CONVENZIONATO CON MONETIZZAZIONE DELLE AREE DA CEDERE- SIG. PREITE WILLIAM.",
-                  "published_on": "2025-08-05",
-                  "documents": [
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11669798\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlc 00030 29 07 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11669799\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Tecnico Digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11669800\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Contabile Digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11669801\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato (A) SCHEMA DI CONVENZIONE URBANISTICA",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11669802\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Consiglio n. 00030/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "RICHIESTA PER LA REALIZZAZIONE DI UN INTERVENTO EDILIZIO RESIDENZIALE IN ZONA \u201CPERIFERIA DIFFUSA\u201D DEL PSA VIGENTE, MEDIANTE PERMESSO DI COSTRUIRE CONVENZIONATO CON MONETIZZAZIONE DELLE AREE DA CEDERE- SIG. PREITE WILLIAM.",
-                  "published_on": "2025-08-04",
-                  "documents": [
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11665722\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlc 00030 29 07 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11665723\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Tecnico Digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11665724\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Contabile Digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11665725\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato (A) SCHEMA DI CONVENZIONE URBANISTICA",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://castiglionecosentino.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11665726\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Consiglio n. 00030/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
                   "title": "ADOZIONE E PUBBLICAZIONE DELLA MODULISTICA EDILIZIA UNIFICATA AGGIORNATA AI SENSI DEL DECRETO-LEGGE 29 MAGGIO 2024, N. 69 (\u201CDECRETO SALVA CASA\u201D), CONVERTITO CON MODIFICAZIONI DALLA LEGGE 24 LUGLIO 2024, N. 105 \u2013 RECEPIMENTO DELL\u2019ACCORDO IN CONFERENZA UNIFICATA (REPERTORIO ATTI N. 35/CU) \u2013 NELLE MORE DI ADOZIONE DA PARTE DELLA REGIONE CALABRIA",
                   "published_on": "2025-07-08",
                   "documents": [
@@ -15007,11 +14886,6 @@
                       "format": "P7M"
                     }
                   ]
-                },
-                {
-                  "title": "LEGGE 9 GENNAIO 1989 N. 13 \u2013 CONTRIBUTI PER IL SUPERAMENTO E L\u2019ELIMINAZIONE DELLE BARRIERE ARCHITETTONICHE NEGLI EDIFICI PRIVATI \u2013 APPROVAZIONE GRADUATORIA ANNO 2025 \u2013 DETERMINAZIONE FABBISOGNO COMUNALE. -",
-                  "published_on": "2025-03-14",
-                  "documents": []
                 },
                 {
                   "title": "ELENCO PROVVEDIMENTI EDILIZI ADOTTATI ANNO 2024 PIATTAFORMA REGIONALE SUE CALABRIA PUBBLICAZIONE",
@@ -16472,7 +16346,6 @@
             "LAVORI DI REALIZZAZIONE DI UN PERCORSO BENESSERE - PRIMO STRALCIO. \u201CREALIZZAZIONE DI UN AREA SPORTIVA OUTDOOR CON LA CREAZIONE DI SPAZI RICREATIVI E IL RESTYLING DELLE AREE ADIACENTI SU VIA FAUSTO GULLO\u201D. AVVISO PUBBLICO DI AVVIO DEL PROCEDIMENTO DI ESPROPRIAZIONE PER PUBBLICA UTILIT\u00C0. DEPOSITO ATTI. ART. 16, C. 8, D.P.R. 327/2001.",
             "CONCESSIONE IN USO TEMPORANEO EDIFICIO COMUNALE, GIA\u0027 EDIFICIO SCOLASTICO, C.DA LOC. LAGARO\u0027 AL CENTRO DI ASSISTENZA AGRICOLA -ALPA CALABRIA-",
             "CONCESSIONE IN USO TEMPORANEO LOCALI COMUNALI ALLA ASSOCIAZIONE DI PROMOZIONE SOCIALE \u201CCIRCOLO RICREATIVO ABATE GIOACCHINO\u201D C.F. 98146170786 - APPROVAZIONE SCHEMA DI CONTRATTO DI COMODATO D\u0027USO GRATUITO E AUTORIZZAZIONE AL RESPONSABILE DEL SETTORE N. 2 PER LA SOTTOSCRIZIONE DEL CONTRATTO.",
-            "DIRETTIVA AL RESPONSABILE DEL SETTORE N. 2 TECNICO MANUTENTIVO PER LA FORMAZIONE DELLA GRADUATORIA FINALIZZATA ALL\u0027ASSEGNAZIONE DEGLI ALLOGGI E.R.P. AI SENSI DELLA LEGGE REGIONALE N. 32 DEL 25 NOVEMBRE 1996.",
             "ESAME RICHIESTA ATTENTO MARISA E FRANCESCA \u2013 PROPOSTA DI PERMUTA - SDEMANIALIZZAZIONE PORZIONE DI AREA DI PROPRIETA\u2019 COMUNALE CON CONSEGUENTE PERMUTA",
             "CESSIONE DI DIRITTI REALI A TITOLO GRATUITO DI BENI DI PROPRIET\u00C0 A.R.S.A.C. AL PATRIMONIO DEL COMUNE DI CELICO, CESPITI UBICATI NEL TERRITORIO COMUNALE DI CELICO \u2013 AUTORIZZAZIONE AL RESPONSABILE DEL SETTORE 2 AD INTERVENIRE NEL ROGITO IN NOME E PER CONTO DEL COMUNE DI CELICO"
           ],
@@ -36978,20 +36851,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 13,
+              "item_count": 4,
               "files_not_loaded": 5,
               "items": [
-                {
-                  "title": "AUTORIZZAZIONE AI SENSI DELL\u2019EX ART. 53 D.LGS. N. 165/2001 AL DIPENDENTE COMUNALE DR. GEOM. GIOVANNI TENUTA PER SVOLGIMENTO INCARICO DI COMPONENTE COMMISSIONE GIUDICATRICE PER GLI ESAMI DI STATO ABILITAZIONE ALLA LIBERA PROFESSIONE DI GEOMETRA SESSIONE 2026.",
-                  "published_on": "2026-11-02",
-                  "documents": [
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6204171\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "AUTORIZZAZIONE GEOM. TENUTA ESAMI ABILITAZIONE 2026 OMISSIS",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "MODIFICA AL PIANO TRIENNALE DEI FABBISOGNI DEL PERSONALE 2026 \u2013 2028. SEZIONE PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) APPROVATO CON DELIBERAZIONE DI GIUNTA COMUNALE N. 19 DEL 16/02/2026.",
                   "published_on": "2026-10-21",
@@ -37060,27 +36922,6 @@
                   ]
                 },
                 {
-                  "title": "NOMINA DEL RESPONSABILE DEL PROCEDIMENTO SETTORE I AMMINISTRATIVO/DEMOGRAFICO DOTT.SSA ESPOSITO ORTENZIA - ANNO 2026.",
-                  "published_on": "2026-03-16",
-                  "documents": [
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5794870\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00120/2026",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5794871\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestazione e regolarit\u00E0 digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5794872\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione DG firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
                   "title": "ATTO DI INDIRIZZO PER AUMENTO ORARIO LAVORATIVO NELL\u2019AREA DEGLI ISTRUTTORI. ESECUZIONE DEL PIANO TRIENNALE FABBISOGNI DI PERSONALE 2026/2028 APPROVATO CON DELIBERAZIONE DI GC. N. 19 DEL 16/02/2026.",
                   "published_on": "2026-02-25",
                   "documents": []
@@ -37089,59 +36930,6 @@
                   "title": "PIANO TRIENNALE DEI FABBISOGNI DEL PERSONALE 2026 \u2013 2028. SEZIONE PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO).",
                   "published_on": "2026-02-20",
                   "documents": []
-                },
-                {
-                  "title": "NOMINA DEL RESPONSABILE DEL PROCEDIMENTO SETTORE I AMMINISTRATIVO/DEMOGRAFICO SIG. RUFFOLO FRANCESCO - ANNO 2026.",
-                  "published_on": "2026-01-19",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA A RESPONSABILE DEL PROCEDIMENTO DEL III SETTORE TECNICO LL.PP. E MANUTENZIONE DOTT. GEOM. GIOVANNI TENUTA - ANNO 2026.",
-                  "published_on": "2026-01-08",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA A RESPONSABILE DEL PROCEDIMENTO DEL IV SETTORE TECNICO URBANISTICA DOTT. GEOM. GIOVANNI TENUTA - ANNO 2026.",
-                  "published_on": "2026-01-08",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA A RESPONSABILE DEL PROCEDIMENTO DEL III SETTORE TECNICO LL.PP. E MANUTENZIONE SIG. FRANCESCO ESPOSITO - ANNO 2026.",
-                  "published_on": "2026-01-08",
-                  "documents": []
-                },
-                {
-                  "title": "SUPERAMENTO PERIODO DI PROVA E CONFERMA IN SERVIZIO A TEMPO INDETERMINATO DEL DIPENDENTE COMUNALE, SIG. NACCARATO FRANCO.",
-                  "published_on": "2026-10-12",
-                  "documents": [
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6138870\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00519/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "SUPERAMENTO PERIODO DI PROVA E CONFERMA IN SERVIZIO A TEMPO INDETERMINATO DEL DIPENDENTE COMUNALE, SIG. RUFFOLO SALVATORE ANTONIO.",
-                  "published_on": "2026-10-12",
-                  "documents": [
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6138858\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00518/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "SUPERAMENTO PERIODO DI PROVA E CONFERMA IN SERVIZIO A TEMPO INDETERMINATO DEL DIPENDENTE COMUNALE, SIG. TARSITANO GIOVANNI.",
-                  "published_on": "2026-09-29",
-                  "documents": [
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6100219\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00482/2026",
-                      "format": "P7M"
-                    }
-                  ]
                 }
               ]
             },
@@ -37174,13 +36962,7 @@
               ]
             }
           ],
-          "without_period": [
-            "SUPERAMENTO PERIODO DI PROVA E CONFERMA IN SERVIZIO A TEMPO INDETERMINATO DEL DIPENDENTE COMUNALE, SIG. DOMENICO RUSSO.",
-            "AUTORIZZAZIONE AL DIPENDENTE COMUNALE DR. GEOM. GIOVANNI TENUTA PER SVOLGIMENTO ATTIVIT\u00C0 LAVORATIVA PRESSO IL COMUNE DI CERISANO (CS) AL DI FUORI DEL NORMALE ORARIO DI LAVORO (EX ART. 1 COMMA 557 LEGGE N. 311/2004) PERIODO DAL 01/07/2026 AL 30/06/2027.",
-            "AUTORIZZAZIONE AL DIPENDENTE COMUNALE DR. GEOM. GIOVANNI TENUTA PER SVOLGIMENTO ATTIVIT\u00C0 LAVORATIVA PRESSO IL COMUNE DI CERISANO (CS) AL DI FUORI DEL NORMALE ORARIO DI LAVORO (EX ART. 1 COMMA 557 LEGGE N. 311/2004) PERIODO DAL 01/07/2026 AL 30/06/2027.",
-            "INCREMENTO ORARIO LAVORATIVO DELLA DIPENDENTE COMUNALE IN SERVIZIO PRESSO IL SETTORE ECONOMICO/FINANZIARIO SIG.RA ELEONORA DE SANTO \u2013 ISTRUTTORE EX CAT C. RECEPIMENTO DELIBERAZIONI DI G.C. N. 19 DEL 16/02/2026 E N. 32 DEL 23/02/2026.",
-            "SUPERAMENTO PERIODO DI PROVA E CONFERMA IN SERVIZIO A TEMPO INDETERMINATO DELLA DIPENDENTE COMUNALE, SIG.RA GIADA UGHETTA TREVISAN."
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
           "note": "first page of 3 read (newest publications)"
@@ -37417,7 +37199,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 11,
+              "item_count": 9,
               "files_not_loaded": 6,
               "items": [
                 {
@@ -37453,27 +37235,6 @@
                       "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6082226\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Parere revisore AGG. PIANO ALIENAZIONI 2026 signed",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI A VALERE PER IL TRIENNIO 2026-2027-2028 - BP 2026 - ART. 58 L. 133/2008 E SS.MM.II. - ASTA PUBBLICA PER L\u2019ALIENAZIONE DI BENI COMUNALI SECONDO ESPERIMENTO BANDO PROT. 0005214 DEL 01/07/2026 \u2013 AGGIUDICAZIONE DEFINITIVA LOTTO N. 6 IN FAVORE DEL SIG. ALFANO DANIELE E PRESA D\u2019ATTO ASTA DESERTA LOTTI N. 1-2-3-4.",
-                  "published_on": "2026-08-05",
-                  "documents": [
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5982494\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00387/2026 [...]",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5982495\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestazione e regolarit\u00E0 digitale firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://maranoprincipato.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5982496\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione DG firma digitale",
-                      "format": "P7M"
                     }
                   ]
                 },
@@ -37522,11 +37283,6 @@
                 {
                   "title": "AGGIORNAMENTO SCHEMA PIANO DELLE ALIENAZIONI, DISMISSIONI E VALORIZZAZIONE BENI COMUNALI ART. 58 D.L. 112/2000 CONV. IN L. 133/2008 - BP 2026/2028 - ANNO 2026",
                   "published_on": "2026-06-10",
-                  "documents": []
-                },
-                {
-                  "title": "PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI A VALERE PER IL TRIENNIO 2026-2027-2028 - BP 2026 - ART. 58 L. 133/2008 E SS.MM.II. - ASTA PUBBLICA PER L\u2019ALIENAZIONE DI BENI COMUNALI BANDO PROT. 0002043 DEL 10/03/2026 \u2013 AGGIUDICAZIONE DEFINITIVA LOTTO N. 5 IN FAVORE DEI SIGNORI TROZZO MARIO E SALERNO GIUSEPPE E PRESA D\u2019ATTO ASTA DESERTA LOTTI N. 1-2-3-4-6;",
-                  "published_on": "2026-04-23",
                   "documents": []
                 },
                 {
@@ -38928,31 +38684,11 @@
         },
         {
           "dataset": "A07",
-          "outcome": "found",
+          "outcome": "no_matching_items",
           "section_urls": [
             "http://trasparenzamarzi.asmenet.it/index.php?action=index\u0026p=314"
           ],
-          "editions": [
-            {
-              "period": "2011",
-              "whole_year": true,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "Categoria B: Segretario Comunale Dott. Farina Giovanni Posizione economica C4: Dott.ssa Diana Maria Posizione economica B3 : Venneri Giovanni Posizione economica A1: Altimari Armanda - Gabriele Antonio - Gabriele Silvio - Oliveti Sonia - Rizzo Stella - Tucci Ovidio - Tucci Pietro Paolo Riepologo tassi di assenza dell\u0027ultimo triennio",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzamarzi.asmenet.it/index.php?action=index\u0026p=314\u0026event=vediallegato\u0026id=55\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=590",
-                      "name": "Tassi_di_assenza_2011-2013.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
+          "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -40429,7 +40165,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 10,
+              "item_count": 8,
               "files_not_loaded": 2,
               "items": [
                 {
@@ -40551,27 +40287,6 @@
                   ]
                 },
                 {
-                  "title": "SCORRIMENTO DELLA GRADUATORIA APPROVATA CON DETERMINAZIONE N. 281 DEL 30/04/2026 \u2013 ASSUNZIONE A TEMPO PARZIALE (18 ORE SETTIMANALI) E INDETERMINATO DI N. 1 UNIT\u00C0 DI PERSONALE, PROFILO PROFESSIONALE \u201CUSCIERI E PROFESSIONI ASSIMILATE\u201D \u2013 CODICE ISTAT 8.1.2.1.0 \u2013 APPROVAZIONE SCHEMA DI CONTRATTO INDIVIDUALE DI LAVORO \u2013 DECORRENZA 15 SETTEMBRE 2026.",
-                  "published_on": "2026-09-10",
-                  "documents": [
-                    {
-                      "url": "https://montaltouffugo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1611700\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00621/2026",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://montaltouffugo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1611701\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "VISTO CONTABILE firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://montaltouffugo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1611702\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione DG firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
                   "title": "PROROGA INTEGRAZIONE ORARIA PER DIPENDENTE SERVIZIO DEMOGRAFICO - PERIODO LUGLIO-SETTEMBRE 2026.",
                   "published_on": "2026-06-30",
                   "documents": [
@@ -40614,17 +40329,6 @@
                     {
                       "url": "https://montaltouffugo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1797290\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Delibera di Giunta n. 00302/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "PRESA ATTO COMUNICAZIONI DIPARTIMENTO REGIONE CALABRIA PER AUTORIZZAZIONE SCORRIMENTO GRADUATORIA DI UNA UNIT\u00C0, SELEZIONATA AI SENSI DELL\u2019ARTT. 16 LEGGE N. 56/87 E 35 COMMA 1, LETT. B) D.LGS. N.165/2001 PER L\u2019ASSUNZIONE A TEMPO PARZIALE (18 ORE SETTIMANALI) E INDETERMINATO DI N. 1 (UNA ) UNIT\u00C0 DI PERSONALE,PROFILO PROFESSIONALE \u0022USCIERI E PROFESSIONI ASSIMILATE\u0022 - CODICE ISTAT 8.L .2.L.0 \u2013 INDIRIZZO UFFICIO PERSONALE PER CONTRATTUALIZZAZIONE CON DECORRENZA 15.09.2026",
-                  "published_on": "2026-09-08",
-                  "documents": [
-                    {
-                      "url": "https://montaltouffugo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=1608374\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00217/2026",
                       "format": "P7M"
                     }
                   ]
@@ -40869,9 +40573,7 @@
               ]
             }
           ],
-          "without_period": [
-            "APPROVAZIONE ACCORDO PER UTILIZZO LOCALE DELLA EX COMUNIT\u00C0 MONTANA A AMBULATORIO MEDICO DI BASE \u2013 DOTT.SSA ANNA MAURO"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -45816,7 +45518,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -45836,28 +45538,6 @@
                     {
                       "url": "https://papasidero.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=2541138\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Parere Contabile Digitale firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "AFFRANCAZIONE DEI TERRENI GRAVATI DA CANONE ENFITEUTICO INDIVIDUATI CATASTALMENTE AL FOGLIO N. 26 PARTICELLE N. 56, 57, 58, 59, 102, 103 E 108. PRESA D\u0027ATTO DELL\u0027ISTRUTTORIA CONCLUSA FAVOREVOLMENTE, DELL\u0027AVVENUTO PAGAMENTO DEL CANONE DI AFFRANCAZIONE E RILASCIO DEL NULLA OSTA ALLA STIPULA DELL\u0027ATTO PUBBLICO DI AFFRANCAZIONE IN FAVORE DEL SIG. VINCENZO MARINO",
-                  "published_on": "2026-10-24",
-                  "documents": [
-                    {
-                      "url": "https://papasidero.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=3076725\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00190/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "AFFRANCAZIONE DEI TERRENI GRAVATI DA CANONE ENFITEUTICO INDIVIDUATI CATASTALMENTE AL FOGLIO N. 26 PARTICELLE N. 56, 57, 58, 59, 102, 103 E 108. PRESA D\u0027ATTO DELL\u0027ISTRUTTORIA CONCLUSA FAVOREVOLMENTE, DELL\u0027AVVENUTO PAGAMENTO DEL CANONE DI AFFRANCAZIONE E RILASCIO DEL NULLA OSTA ALLA STIPULA DELL\u0027ATTO PUBBLICO DI AFFRANCAZIONE IN FAVORE DEL SIG. VINCENZO MARINO.",
-                  "published_on": "2026-06-30",
-                  "documents": [
-                    {
-                      "url": "https://papasidero.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=2922053\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00114/2026",
                       "format": "P7M"
                     }
                   ]
@@ -51277,26 +50957,6 @@
           ],
           "editions": [
             {
-              "period": "2024",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "BANDO DI CONCORSO 2024 graduatoria alloggi ERP",
-                  "published_on": "2026-09-22",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/BANDO%20DI%20CONCORSO%202024%20graduatoria%20alloggi%20ERP.pdf",
-                      "name": "BANDO DI CONCORSO 2024 graduatoria alloggi ERP",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "period": "2022",
               "whole_year": false,
               "withheld": false,
@@ -51913,7 +51573,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -51926,17 +51586,6 @@
                       "format": "PDF"
                     }
                   ]
-                },
-                {
-                  "title": "Conferma nomina referenti PIAO 2024-2026 \u00B7 REFERENTI ANTICORRUZIONE E TRASPARENZA",
-                  "published_on": "2024-07-11",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Prot_Arr%200004352%20del%2011-07-2024%20-%20Nomina%20referenti%20PIAO.pdf",
-                      "name": "Conferma nomina referenti PIAO 2024-2026",
-                      "format": "PDF"
-                    }
-                  ]
                 }
               ]
             },
@@ -51944,20 +51593,9 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "Nomina Referenti 2023-2025 sezione 2 - sottosezione 2.3 del PIAO - Anticorruzione e Trasparenza",
-                  "published_on": "2023-12-13",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Prot_Par0005414del10-10-2023-DocumentoNominareferentiPIAO.pdf",
-                      "name": "Nomina Referenti 2023-2025 sezione 2 - sottosezione 2.3 del PIAO - Anticorruzione e Trasparenza",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "P.I.A.O. 2023-2025_001 \u00B7 PIANO TRIENNALE PREVENZIONE CORRUZIONE 2023-2025",
                   "published_on": "2023-10-17",
@@ -51965,17 +51603,6 @@
                     {
                       "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/P.I.A.O.%202023-2025_001.PDF",
                       "name": "P.I.A.O. 2023-2025_001",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Nomina Referenti 2023-2025 sezione 2 - sottosezione 2.3 del PIAO - Anticorruzione e Trasparenza \u00B7 REFERENTI ANTICORRUZIONE E TRASPARENZA",
-                  "published_on": "2023-10-10",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.sandonatodininea.cs.it/portals/1871/SiscomArchivio/8/Prot_Par0005414del10-10-2023-DocumentoNominareferentiPIAO_001.pdf",
-                      "name": "Nomina Referenti 2023-2025 sezione 2 - sottosezione 2.3 del PIAO - Anticorruzione e Trasparenza",
                       "format": "PDF"
                     }
                   ]
@@ -52447,9 +52074,7 @@
               ]
             }
           ],
-          "without_period": [
-            "IL RESPONSABILE DEL SERVIZIO FINANZIARIO COMUNICA CHE IN DATA 03/07/2013 E\u2019 STATO PUBBLICATO L\u2019ELENCO DEI DEBITI DI CUI ALL\u2019ART. 6 COMMA 9 DEL D.L. N 35/2013 E S.M.I NELL\u2019APPOSITA SEZIONE DEL PORTALE ISTITUZIONALE DELL\u2019ENTE. DISPONE CHE LA PRESENTE COMUNICAZIONE SIA PUBBLICATA NELLA SEZIONE AVVISI DELL\u2019ALBO PRETORIO ON-LINE DEL COMUNE DI SANGINETO. SANGINETO 03/07/2013 IL RESPONSABILE DEL SERVIZIO FINANZIARIO DOTT.SSA ROMINA DE LUCA"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -60464,7 +60089,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -60530,17 +60155,6 @@
                     {
                       "url": "https://santostefanodirogliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13871314\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Delibera di Giunta n. 00044/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA REVISORE DEI CONTI",
-                  "published_on": "2026-01-23",
-                  "documents": [
-                    {
-                      "url": "https://santostefanodirogliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12824789\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Consiglio n. 00002/2026",
                       "format": "P7M"
                     }
                   ]
@@ -60646,7 +60260,6 @@
             }
           ],
           "without_period": [
-            "AVVISO MANIFESTAZIONE DI INTERESSE UTILIZZO GRADUATORIE ALTRI COMUN",
             "COMUNICAZIONE RELATIVA ALLA MOBILITA\u0027 OBBLIGATORIA (ART. 34 E 34BIS D:LGS N. 165/2001"
           ],
           "without_period_withheld": 0,
@@ -66814,18 +66427,13 @@
             "DEVOLUZIONE DEI PRESTITI CONTRATTI CON CASSA DD.PP. SPA - POS. N. 4362682/02, 4420327/02, 4451050/02, PER IL FINANZIAMENTO DEI LAVORI DI \u201CManutenzione straordinaria di tratti comunali: Luccio e Farina\u201D. \u00B7 Bilancio preventivo",
             "Compensazione pagamenti a credito del contribuente Legge 296 /2006 art 1 c 167 compensazione debiti e crediti nei confronti del dipendente omissis; \u00B7 Bilancio preventivo",
             "Approvazione richieste di rateizzazione titolari delle domande prot.n. 1315_1431_1566_1849 \u00B7 Bilancio preventivo",
-            "Accettazioni dimissioni senza indennit\u00E0 di preavviso del dipendente Dott. Osvaldo Ominelli a far data dal 22.02.2023 \u00B7 Bilancio preventivo",
-            "Compensazione debiti e crediti nei confronti della Sig.ra omissis titolare della domanda prot.n. 1439/2023 \u00B7 Bilancio preventivo",
-            "Vertenza Sig. Lucio Garofalo c/Comune Torano Castello - Atto di transazione (Deliberazione di G.C. n. 141/2021) \u00B7 Bilancio preventivo",
             "RATIFICA DETERMINAZIONE DEL SETTORE TECNICO N. 78 DEL 25/11/2022, REG. GEN. N. 671/2022, AVENTE AD OGGETTO \u00ABAPPROVAZIONE PROGETTO DEFINITIVO-ESECUTIVO \u201CLAVORI DI REALIZZAZIONE DI IMPIANTO SPORTIVO POLIVALENTE IN LOC. SCALO NEL COMUNE DI TORANO CASTELLO\u0022 - CODICE CUP E35B22000520006\u00BB. \u00B7 Bilancio preventivo",
             "APPROVAZIONE ISTANZE DI RATEIZZAZONE TRIIBUTI COMUNALI -prot. n . 8309-9521-9662-8309-9993 \u00B7 Bilancio preventivo",
             "Progetto \u0022Citt\u00E0 che legge\u0022- Sottoscrizione del patto locale per la lettura della citt\u00E0 di Cosenza \u00B7 Bilancio preventivo",
             "Presa d\u0027atto Scrittura Privata di Transazione \u2013 Liquidazione ore di Straordinario/Prestazioni aggiuntive effettuate alla data del 31/12/2019 Dipendente Urlandini Vincenti L. \u00B7 Bilancio preventivo",
             "Presa d\u0027atto Scrittura Privata di Transazione \u2013 Liquidazione ore di Straordinario/Prestazioni aggiuntive effettuate alla data del 31/12/2019.- Al dipendente Francesco Palmisano \u00B7 Bilancio preventivo",
-            "Compensazione pagamenti a credito del contribuente Legge 296 /2006 art 1 c 167 compensazione debiti e crediti nei confronti del signor Roberto Mattia, titolare della Mattia S.r.l., con sede legale in Contrada Lacone 4, Torano Castello, partita Iva IT02347620789, a seguito di richiesta prot. n. 12771 del 20.12.2021. \u00B7 Bilancio preventivo",
             "COSTITUZIONE FONDO GARANZIA DEBITI COMMERCIALI. LEGGE 145/2018 ART. 1, COMMI DA 859 A 873. \u00B7 Bilancio preventivo",
             "Rinegoziazione anticipazione di liquidit\u00E0 ai sensi dell\u0027art. 1, commi 598 e 599 della Legge n. 234 del 30.12.2021 \u00B7 Bilancio preventivo",
-            "Vertenza Comune di Torano Castello c/ Sig. Garofalo Lucio per opposizione ad atto di citazione Ns. prot. 10532 del 25.10.2021 - Conferimento incarico legale Avv. Anselmo Provenzano. \u00B7 Bilancio preventivo",
             "Riconoscimento debiti fuori bilancio, riconoscimento di legittimit\u00E0 e provvedimento di ripiano ai sensi degli artt. 193 e 194 del D.lgs. 267/2000 - Vertenza Ditta Salerno Lucia Antonella \u00B7 Bilancio preventivo",
             "Riconoscimento debiti fuori bilancio e provvedimento di ripiano ai sensi degli artt. 193 e 194 del D.lgs n. 267/2000 - Deliberazione di G.C. n. 92 del 09.7.2021 ad oggetto: \u0022 Vertenza SORICAL Spa - Cessione fatture a Soc. Vittoria Spe srl c/Comune Torano Castello - D.I. n. 959/2017 \u20AC 189.145,14 interessi e IVA compresi come per legge - TRANSAZIONE\u0022 \u00B7 Bilancio preventivo",
             "Cessione credito tra la Societ\u00E0 Servizio Elettrico nazionale Spa gi\u00E0 ENEL Spa (cedente) e Banca Sistema Spa (cessionario) - Approvazione piano di rientro \u00B7 Bilancio preventivo",
@@ -66835,15 +66443,11 @@
             "MPEGNO E SPESA E LIQUIDAZIONE QUOTA ASSOCIATIVA - ASSOCIAZIONE NAZIONALE PICCOLI COMUNI D\u0027ITALIA A.N.P.C.I. \u00B7 Bilancio preventivo",
             "Sentenza Tribunale Ordinario di Cosenza n. 2689/2016. Liquidazione per compensi professionali \u20AC2.625,59 in favore dei Sigg. Lo Gullo E.V. e Lo Gullo V.zo. \u00B7 Bilancio preventivo",
             "Servizio Idrico Integrato del Comune di Torano Castello. Adesione allo schema regolatorio di convergenza previsto dall\u0027art. 9 della deliberazione ARERA n. 580/ 2019/R/IDR( MTI-3). \u00B7 Bilancio preventivo",
-            "IMPEGNO SPESA PER INCARICO LEGALE ALL. AVV. GUIDO SICILIANO PER PROCEDIMENTO PENALE N 511/2021 RGNR A CARICO DEL SINDACO PRO TEMPORE - CIG: Z61317AA7C \u00B7 Bilancio preventivo",
             "IMPEGNO DI SPESA PER INCARICO LEGALE AVV. A. BAFFA - PER RECUPERO COATTIVO SOMME DI CUI IL COMUNE E\u0027 CREDITORE - EX TRANSAZIONE INADEMPIUTA.- DELIBERAZIONE DI G.C.N. 50/2021 \u00B7 Bilancio preventivo",
             "PRESA ATTO AVVISO/INVITO INAIL PER REGOLARIZZAZIONE POLIZZE DIPENDENTI E IMPEGNO E LIQUIDAZIONE DELLE SOMME DOVUTE. \u00B7 Bilancio preventivo",
             "PRESA ATTO AVVISI DI ACCERTAMENTO TASSE AUTOMOBILISTICHE E LIQUIDAZIONE DELLA SPESA IN FAVORE DELLA REGIONE CALABRIA. \u00B7 Bilancio preventivo",
             "PRESA ATTO AVVISI BONARI INPS E LIQUIDAZIONE DELLE SOMME PER REGOLARIZZAZIONE POSIZIONI CONTRIBUTIVE RELATIVE AL PERSONALE DIPENDENTE \u00B7 Bilancio preventivo",
-            "Compensazione pagamenti a credito del contribuente Legge 296 /2006 art 1 c 167 compensazione debiti e crediti nei confronti del sig. OMISSIS ...titolare domanda prot.n. 1272/2019 \u00B7 Bilancio preventivo",
-            "Compensazione pagamenti a credito del contribuente Legge 296 /2006 art 1 c 167. Compensazione debiti e crediti nei confronti della sig.ra omissis titolare domanda prot.n. 13049 \u00B7 Bilancio preventivo",
             "Presa d\u2019atto di cessione del credito tra Servizio Elettrico Nazionale Spa gi\u00E0 Enel Servizio Elettrico Spa in qualit\u00E0 di cedente e Banca sistema S.p.A., in qualit\u00E0 di cessionario dei crediti derivanti dalla fornitura di energia Elettrica.Rep. 5431 Racc.4784 del 18.12.2020 Notaio Nicola Giovanni Cerini \u2013 Roma. \u00B7 Bilancio preventivo",
-            "PRESA D\u0027ATTO SCRITTURA PRIVATA DI TRANSAZIONE \u2013 PAGAMENTO COMPENSI TECNICI DOTT.SSA MARIELLA RUSSO \u00B7 Bilancio preventivo",
             "Debiti fuori bilancio: Riconoscimento di legittimit\u00E0 e provvedimento di ripiano ai sensi degli articoli 193 e 194 del D.Lgs.n. 267/2000. Ditta Servizi ecologici di Marchese Gios\u00E8. \u00B7 Bilancio preventivo",
             "Vertenza Societ\u00E0 Duferco Energia Spa c/Comune Torano Castello - Ricorso per D.I. - TRANSAZIONE \u00B7 Bilancio preventivo",
             "VERTERNZA SOCIETA\u0027 DUFERCO ENERGIA SPA c/Comune di TORANO CASTELLO - TRANSAZIONE G.C. 7 DEL 19/01/2021 \u00B7 Bilancio preventivo"
@@ -67138,7 +66742,7 @@
               "period": "2022",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 7,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -67164,17 +66768,6 @@
                     {
                       "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=2253\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
                       "name": "Delibera_g.c_4.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Disponibilit\u00E0 a titolo gratuito di supporto e collaborazione al Settore Vigilanza del Sig. Camillo Orrico \u2013 Modifica PTFP 2022/2024 Anno 2022.-",
-                  "published_on": "2022-08-05",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=312\u0026event=vediallegato\u0026id=2081\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=588",
-                      "name": "DELIBERA_G.C._100.pdf",
                       "format": "PDF"
                     }
                   ]
@@ -67654,20 +67247,9 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 8,
+              "item_count": 5,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "Accettazione cessione gratuita da parte della Sig.ra Angotti Rosina di un fabbricato su piazza San pietro da destinarsi ad uso pubblico",
-                  "published_on": "2023-11-24",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=2534\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
-                      "name": "DELIBERA_CC_39.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "Acquisizione immobile di propriet\u00E0 privata ubicato in via Castello , identificato nel N.C.E.U. al Foglio 16 Particella 53 sub 3.",
                   "published_on": "2023-11-24",
@@ -67686,28 +67268,6 @@
                     {
                       "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=2532\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
                       "name": "DELIBERA_CC_37.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Accettazione cessione gratuita da parte della Sig.ra Zingone Rita di reliquato di terreno da destinarsi ad uso pubblico",
-                  "published_on": "2023-08-29",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=2455\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
-                      "name": "DELIBERA_CC_24.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Accettazione cessione gratuita da parte del Signor Manzo e altri di reliquato di terreno in via Santa Caterina da Siena e di un fabbricato su via Piazza da destinarsi ad uso pubblico",
-                  "published_on": "2023-08-29",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=2454\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
-                      "name": "DELIBERA_CC_23.pdf",
                       "format": "PDF"
                     }
                   ]
@@ -67751,31 +67311,9 @@
               "period": "2022",
               "whole_year": false,
               "withheld": false,
-              "item_count": 11,
+              "item_count": 9,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "LEGGE 431/98 ART. 11 - FONDO NAZIONALE PER IL SOSTEGNO ALL\u0027ACCESSO ALLE ABITAZIONI IN LOCAZIONE -APPROVAZIONE GRADUATORIA DEFINITIVA AVENTI DIRITTO \u2013 ANNO 2022",
-                  "published_on": "2023-05-30",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=2382\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
-                      "name": "Determina82.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "LEGGE 431/98 ART. 11 - FONDO NAZIONALE PER IL SOSTEGNO ALL\u0027ACCESSO ALLE ABITAZIONI IN LOCAZIONE -APPROVAZIONE GRADUATORIA PROVVISORIA AVENTI DIRITTO \u2013 ANNO 2022",
-                  "published_on": "2023-05-30",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=339\u0026event=vediallegato\u0026id=2369\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=621",
-                      "name": "Determina50.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "ELENCO IMMOBILI SUSCETTIBILI DI VALORIZZAZIONE O DISMISSIONE -PIANO 2022/2024",
                   "published_on": "2022-06-22",
@@ -67897,39 +67435,18 @@
             "Nuova denominazione dello storico Palazzo baronale della frazione Sartano di propriet\u00E0 comunale in \u0022Palazzo Cavalcanti - Mayer\u00E0\u0022",
             "Intitolazione spazi pubblici e posa targa commemorativa",
             "Presa d\u2019atto per l\u2019assegnazione e la determinazione dei canoni di locazione degli alloggi di edilizia residenziale pubblica.",
-            "Concessione Loculo cimiteriale n. 6 Blocco A nuovo cimitero, per anni 20 al Sig. Trombino Virgilio per la defunta Cucumo Maria;",
-            "Concessione Loculo cimiteriale n. 3 Blocco A nuovo cimitero, per anni 20 alla Sig.ra Trombino Vera per il defunto Le Fosse Bryan;",
             "CONCESSIONE RELIQUATO RICADENTE NELL\u0027AREA DEL CIMITERO COMUNALE",
-            "L.R. n. 32 del 26-11-1996 con mod. e int. L.R. n. 57 del 22/12/2017 - Approvazione graduatoria Definitiva per l\u0027assegnazione degli alloggi di Edilizia Residenziale Pubblica disponibili nel territorio del Comune di Torano Castello.",
-            "Concessione Loculo cimiteriale n. 22 Blocco X nuovo cimitero, per anni 20 alla Sig.ra Mansueto Maria per il defunto Vetere Biagio Salvatore.",
-            "Concessione Loculo cimiteriale n. 11 Blocco A nuovo cimitero, per anni 20 al Sig. Dodaro Carmine per il defunto Dodaro Antonio;",
-            "Concessione Ossario cimiteriale n. 3 Blocco J nuovo cimitero, per anni 99 alla Sig.ra Salerno Catarina per il defunto Salerno Francesco Mario;",
-            "Rinnovo Concessione Loculo cimiteriale comunale n. 15 Blocco S per anni 30 alla Sig.ra Luca Ornella.",
-            "Concessione Loculo cimiteriale n. 12 Blocco A nuovo cimitero, per anni 20 alla Sig.ra Madotto Emilia per il defunto Micieli Mario;",
             "INTITOLAZIONE IMPIANTO SPORTIVO LOCALITA\u0027 \u0022PEZZE\u0022 DI TORANO CASTELLO AD EMANUELE MOLINARO",
             "Voltura della concessione cimiteriale Lotto n. 119 ai Sigg. Masellis Francesco e Masellis Teresa Angela eredi di Masellis Luigi;",
             "Impegno di spesa per atto di acquisizione immobile dei terreni censiti al Foglio 26 mappale n. 660-663 tra il Comune di Torano Castello e Sigg. Mari per lavori di \u201CCostruzione Campo Polivalente\u201D in Loc. Scalo; CIG: Z423AE8E7B;",
-            "Concessione Loculo cimiteriale n. 8 Blocco A nuovo cimitero, per anni 20 alla Sig.ra De Luca Maria per la defunta Tucci Enrichetta;",
-            "Concessione Loculo cimiteriale n. 7 Blocco A nuovo cimitero, per anni 20 alla Sig.ra Cesario Giuseppina per la defunta Aquino Antonietta;",
             "Acquisizione per cessione volontaria e gratuita di immobili necessari per i lavori di realizzazione strada interpoderale Ariella - Cozzo Sale - Santa Maria",
-            "Impegno di spesa per atto di cessione gratuita da parte Sig.ra Perrone Erminia e altri di un fabbricato in Via Portogliastro, 42 - Torano Castello, da destinarsi ad uso pubblico; CIG:ZFA37AB672;",
             "Presa atto e approvazione schema atto di compravendita immobiliare dei terreni censiti al Foglio 26 mappale n. 660-663 tra il Comune di Torano Castello e Sigg. Mari per Lavori di \u201CCostruzione Campo Polivalente\u201D in Loc. Scalo.",
             "Impegno di spesa per acquisizione terreni di propriet\u00E0 dei Sigg. Mari censiti al Foglio 26 mappale n. 660-663 per Lavori di \u201CCostruzione Campo Polivalente\u201D in Loc. Scalo di \u20AC 30.115,00.",
-            "Accettazione per cessione gratuita da parte della Sig.ra Perrone Erminia e altri di un fabbricato in Via Portogliastro, 42 - Torano Castello, da destinarsi ad uso pubblico.",
             "Apposizione di una targa commemorativa in ricordo dell\u0027Ambasciatore Franco Micieli De Biase",
             "Manifestazione di volont\u00E0 e richiesta di autorizzazione per l\u0027intitolazione del largo antistante la sede comunale di Torano Castello centro al giudice Paolo Borsellino",
             "PNRR - Missione 6 salute componente M6C1 - Casa di Comunit\u00E0 - Determinazione in ordine all\u0027individuazione e cessione in comodato d\u0027uso dell\u0027immobile e contestuale cambio destinazione d\u0027uso",
-            "Delibera di C. C. 11 del 07.04.2022 - Acquisizione immobile di propriet\u00E0 privata ubicato in Piazza Duomo fraz. Sartano, Sig. Cariati Sergio Amedeo \u2013 Impegno spesa",
             "Manifestazione di interesse non vincolante da parte di soggetti privati alla cessione in locazione di immobili ad uso residenziale da destinare al progetto di accoglienza SIPROIMI.-",
-            "Concessione Loculo cimiteriale N. 42 Blocco J per anni 30 al Sig. Piattello Giorgio per la defunta Cariati Maria Giuseppina;",
-            "Concessione Loculo cimiteriale N. 41 Blocco J per anni 99 al Sig. Piattello Giorgio per il defunto Piattello Vincenzo;",
-            "Concessione Loculo cimiteriale n. 92 Blocco J per anni 30 ai Sig.ri Cervo Francesco, Cervo Gloria e Cervo Jlenia.",
             "Atto di indirizzo - Manifestazione di volont\u00E0 di trasferimento a titolo gratuito di un terreno comunale per la costruzione di una nuova sede della Stazione Carabinieri di Torano Castello - Individuazione area",
-            "Concessione Loculo cimiteriale n. 94 Blocco J per anni 30 al Sig. Cariati Guido Tonino.",
-            "Concessione Loculo cimiteriale n. 72 Blocco J per anni 30 al Sig. Cozza Paolino.",
-            "Approvazione dell\u0027iniziativa e autorizzazione alla realizzazione di un \u0022murales\u0022 in ricordo del giovane Emanuele Molinaro, proposta dal Sig. Silvio Vita sul muro di contenimento della strada Provinciale in Viale San Marco di Torano Castello di propriet\u00E0 comunale.",
-            "Concessione Loculo cimiteriale n. 91 blocco J per anni 30 alla Sig.ra D\u2019Angelo Michelina.",
-            "Concessione Loculo Cimiteriale n. 95 Blocco J per anni 30 alla Sig.ra Aquino Emilia.",
             "Atto di indirizzo - Approvazione di una targa commemorativa in ricordo di Edmondo Caccuri",
             "ELENCO IMMOBILI COMUNALI"
           ],
@@ -68068,7 +67585,7 @@
               "period": "2022",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -68109,17 +67626,6 @@
                     {
                       "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=384\u0026event=vediallegato\u0026id=2012\u0026seq=fileupload_4\u0026allegato=fileupload\u0026bid=1123",
                       "name": "ALLEGATO_II.pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Nomina dei referenti per la redazione del programma triennale dei lavori pubblici 2022-2024 e del programma biennale degli acquisti di fornitura beni e servizi 2022-2023 e dei rispettivi elenchi annuali di aggiornamento ai sensi dell\u0027art. 21 del D.lgs 50/20216 e s.m.i. - Decreto MIT n. 14/16.01.2018 G.U. 57/09.03.2018 (in vigore dal 24.3.2018)",
-                  "published_on": "2021-11-04",
-                  "documents": [
-                    {
-                      "url": "http://trasparenzatoranocastello.asmenet.it/index.php?action=index\u0026p=384\u0026event=vediallegato\u0026id=1540\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=1123",
-                      "name": "DELIBERA_G.C._N._112.pdf",
                       "format": "PDF"
                     }
                   ]

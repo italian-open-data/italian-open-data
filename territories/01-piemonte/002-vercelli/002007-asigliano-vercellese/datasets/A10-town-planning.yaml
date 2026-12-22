@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Asigliano Vercellese"
+landing_page: https://www.comune.asiglianovercellese.vc.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/oneri-di-urbanizzazione-521175-31-253-2053667ee3426c83d7a9c2efacbe6dca
+        declared_format: PDF
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/asigliano-vercellese-pdf-63056-122-253-e9870b5f36926800266b1669cd4c5eee
+        declared_format: PDF
+      - url: https://www.comune.asiglianovercellese.vc.it/it-it/download/asigliano-vercellese-pdf-60237-122-253-d922cc0df588c9e7470a21ad46364a49
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

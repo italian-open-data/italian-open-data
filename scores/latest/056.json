@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "056001",
@@ -2753,11 +2753,11 @@
       "region": "Lazio",
       "size_class": "small",
       "directory": "territories/12-lazio/056-viterbo/056005-bassano-romano",
-      "publication_index": 55.9,
+      "publication_index": 55.6,
       "coverage_index": 90,
       "census_progress": 33.3,
       "categories": {
-        "A": 55.9,
+        "A": 55.6,
         "B": null,
         "C": null
       },
@@ -2767,8 +2767,8 @@
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 38,
-      "links_working": 38,
+      "links_total": 34,
+      "links_working": 34,
       "datasets": [
         {
           "id": "A01",
@@ -2995,7 +2995,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 63.7,
+          "score": 60.3,
           "availability": {
             "points": 30,
             "max": 30
@@ -3009,7 +3009,7 @@
             "max": 25
           },
           "completeness": {
-            "points": 6.7,
+            "points": 3.3,
             "max": 10
           },
           "license": {
@@ -3022,8 +3022,8 @@
           "expected_latest_due_date": "2026-07-01",
           "best_format": "BINARY",
           "format_class": "none",
-          "links_total": 7,
-          "links_working": 7,
+          "links_total": 3,
+          "links_working": 3,
           "available_anywhere": true,
           "record_file": "territories/12-lazio/056-viterbo/056005-bassano-romano/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
@@ -8359,11 +8359,11 @@
       "region": "Lazio",
       "size_class": "small",
       "directory": "territories/12-lazio/056-viterbo/056014-capranica",
-      "publication_index": 63.4,
+      "publication_index": 63.1,
       "coverage_index": 100,
       "census_progress": 33.3,
       "categories": {
-        "A": 63.4,
+        "A": 63.1,
         "B": null,
         "C": null
       },
@@ -8373,8 +8373,8 @@
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 49,
-      "links_working": 49,
+      "links_total": 46,
+      "links_working": 46,
       "datasets": [
         {
           "id": "A01",
@@ -8570,7 +8570,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 71.7,
+          "score": 68.3,
           "availability": {
             "points": 30,
             "max": 30
@@ -8584,7 +8584,7 @@
             "max": 25
           },
           "completeness": {
-            "points": 6.7,
+            "points": 3.3,
             "max": 10
           },
           "license": {
@@ -8597,8 +8597,8 @@
           "expected_latest_due_date": "2026-07-01",
           "best_format": "OLE2",
           "format_class": "document",
-          "links_total": 9,
-          "links_working": 9,
+          "links_total": 6,
+          "links_working": 6,
           "available_anywhere": true,
           "record_file": "territories/12-lazio/056-viterbo/056014-capranica/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],

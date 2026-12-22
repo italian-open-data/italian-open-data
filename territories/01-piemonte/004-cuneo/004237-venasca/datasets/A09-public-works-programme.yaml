@@ -3,14 +3,20 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Venasca"
+landing_page: https://www.comune.venasca.cn.it/servizi/amministrazione-trasparente-dett/94/Atti-di-programmazione-delle-opere-pubbliche/interni_18
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.venasca.cn.it/cgi-bin/trasparenza/0118202193533_COMUNE_DI_VENASCA.pdf
+        declared_format: PDF
+      - url: https://www.comune.venasca.cn.it/cgi-bin/trasparenza/0118202193615_COMUNE_DI_VENASCA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 1 periods are listed. 11 more publications whose title gives no period, e.g. 'AVVISO · LAVORI DI MESSA IN SICUREZZA DISSESTI IDROGEOLOGICI A SALVAGUARDIA DELLE STRADE COMUNALI – PIANO NAZIONALE RIPRESA E RESILIENZA – M2C4 I2.2'. Adapter note: 49 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

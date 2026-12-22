@@ -6,9 +6,9 @@ ISTAT 001064 · Province of Torino · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 17.6 | 18.2 % | 36.7 % | 15 / 46 |
+| 17.6 | 18.2 % | 36.7 % | 15 / 45 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -79,7 +79,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A09 | <https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/001_schede%20piano%20triennale%20-%202023-2025%20-%2027-07-2021%20firmate.pdf.p7m> | blocked_by_robots | 2026-12-19 |
 | A09 | <https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/001_schede%20piano%20triennale%20-%202024-2026.pdf.p7m> | blocked_by_robots | 2026-12-19 |
 | A09 | <https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/sub_8673428464100881835_001_schede%20piano%20triennale%20-%202026-2028.pdf> | blocked_by_robots | 2026-12-19 |
-| A10 | <https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/GC-2026-00045.PDF> | blocked_by_robots | 2026-12-19 |
 | A10 | <https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/GC-2024-00053.PDF> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/Informazioni%20ambientali.zip> | blocked_by_robots | 2026-12-19 |
 | A11 | <https://www.comune.castagnetopo.to.it/portals/1301/SiscomArchivio/8/Centrale%20Edipower.pdf> | blocked_by_robots | 2026-12-19 |
@@ -107,7 +106,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 2 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 1 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |

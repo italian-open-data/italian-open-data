@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Giaveno"
+landing_page: https://www.comune.giaveno.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.giaveno.to.it/it-it/download/programma-lavori-pubblici-in-conformita-al-programma-triennale-2026-2028-504513-31-1010-45cbe3994632ec1ff287b34e6fea326e
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.giaveno.to.it/it-it/download/programma-triennale-opere-pubbliche-2025-2027-448601-31-1010-a8902f701d23e3b98318277cfeebcc7a
+        declared_format: PDF
+      - url: https://www.comune.giaveno.to.it/it-it/download/programma-lavori-pubblici-in-conformita-al-programma-triennale-2025-2027-504512-31-1010-b534f54879096557262c4b51679dd25c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.giaveno.to.it/it-it/download/programma-triennale-opere-pubbliche-2024-2026-448606-31-1010-86c150925d85da7013bb260b2ea6a571
+        declared_format: PDF
+      - url: https://www.comune.giaveno.to.it/it-it/download/programma-lavori-pubblici-in-conformita-al-programma-triennale-2024-2026-383802-31-1010-8db1431737dafb2381f65f7e4f3f5595
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

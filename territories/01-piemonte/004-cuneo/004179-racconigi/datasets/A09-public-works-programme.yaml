@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Racconigi"
+landing_page: https://www.comune.racconigi.cn.it/servizi/amministrazione-trasparente-dett/94/Atti-di-programmazione-delle-opere-pubbliche/interni_18
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.racconigi.cn.it/cgi-bin/trasparenza/08202025132041_COMUNE_DI_RACCONIGI.zip
+        declared_format: ZIP
+      - url: https://www.comune.racconigi.cn.it/cgi-bin/trasparenza/11252025114035_COMUNE_DI_RACCONIGI.zip
+        declared_format: ZIP
+      - url: https://www.comune.racconigi.cn.it/cgi-bin/trasparenza/0115202611449_COMUNE_DI_RACCONIGI.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.racconigi.cn.it/cgi-bin/trasparenza/12192024102120_COMUNE_DI_RACCONIGI.zip
+        declared_format: ZIP
+      - url: https://www.comune.racconigi.cn.it/cgi-bin/trasparenza/12179_LP004731700412025001.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.racconigi.cn.it/cgi-bin/trasparenza/01292025141015_COMUNE_DI_RACCONIGI.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.racconigi.cn.it/cgi-bin/trasparenza/11302023183533_COMUNE_DI_RACCONIGI.zip
+        declared_format: ZIP
+      - url: https://www.comune.racconigi.cn.it/cgi-bin/trasparenza/10152024105950_COMUNE_DI_RACCONIGI.zip
+        declared_format: ZIP
+      - url: https://www.comune.racconigi.cn.it/cgi-bin/trasparenza/10222024124616_COMUNE_DI_RACCONIGI.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 8 more publications whose title gives no period, e.g. 'LAVORI DI MESSA IN SICUREZZA DI UN TRATTO DELLA STRADA ANTICA PER CARMAGNOLA - CUP F47H22002250001 – CIG 9317694455. AVVISO'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

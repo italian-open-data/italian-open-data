@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Moncenisio"
+landing_page: https://comune.moncenisio.to.it/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://comune.moncenisio.to.it/wp-content/uploads/sites/10/2023/07/Monce.bil20.22.def_.pubbl_.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://comune.moncenisio.to.it/wp-content/uploads/sites/10/2023/07/Moncenisio-Bilancio-19_21-fasc-pubb.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://comune.moncenisio.to.it/wp-content/uploads/sites/10/2023/07/Moncenisio.fascicolo.bil2018.2020.pubblicazione.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

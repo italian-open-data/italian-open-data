@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ciconio"
+landing_page: https://www.comune.ciconio.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ciconio.to.it/it-it/download/giunta-comunale-n-18-del-30-03-2026-approvazione-piao-2026-2028-483997-31-978-a0bf614fcee11a984b64547dd2f04f24
+        declared_format: PDF
+      - url: https://www.comune.ciconio.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2026-2028-483998-31-978-2c5e23e55cf7fa844dafc5308c3b938c
+        declared_format: PDF
+      - url: https://www.comune.ciconio.to.it/it-it/download/giunta-comunale-n-18-del-30-03-2026-approvazione-piao-2026-2028-483992-31-978-a3f0d8fad8d3eb65c0d705a094347f72
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ciconio.to.it/it-it/download/giunta-comunale-n-19-del-31-03-2025-approvazione-piao-2025-2027-483995-31-978-35f7442a2e8158db7ff4eabc57786c78
+        declared_format: PDF
+      - url: https://www.comune.ciconio.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2025-2027-483996-31-978-c8280df264ecffb86188449583e36262
+        declared_format: PDF
+      - url: https://www.comune.ciconio.to.it/it-it/download/giunta-comunale-n-19-del-31-03-2025-approvazione-piao-2025-2027-483987-31-978-2c5a75a82b2e3f6b06364c3b8ebf0b9f
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ciconio.to.it/it-it/download/giunta-comunale-n-17-del-27-03-2024-approvazione-piao-2024-2026-411333-31-978-16fc9f6036b3e6f6107f97d596016c71
+        declared_format: PDF
+      - url: https://www.comune.ciconio.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2024-2026-411334-31-978-40c3d81019964ecff682a39a3da654ab
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -6,9 +6,9 @@ ISTAT 016160 · Province of Bergamo · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 64.4 | 100 % | 36.7 % | 66 / 66 |
+| 64.4 | 100 % | 36.7 % | 65 / 65 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -84,7 +84,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2027 | 2025 | HTML | 1 / 1 | 65 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | BINARY | 9 / 9 | 63.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2026-Q2 | 2026-Q3 | PDF-TEXT | 5 / 5 | 55.3 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | BINARY | 7 / 7 | 57 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | BINARY | 6 / 6 | 57 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2027 | 2026 | PDF-TEXT | 9 / 9 | 71.7 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | BINARY | 3 / 3 | 49.2 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | BINARY | 3 / 3 | 49.2 |

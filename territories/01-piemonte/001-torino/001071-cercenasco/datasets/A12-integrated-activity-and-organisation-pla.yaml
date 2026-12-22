@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cercenasco"
+landing_page: https://www.comune.cercenasco.to.it/servizi/amministrazione-trasparente-dett/1/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/interni_1
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cercenasco.to.it/cgi-bin/trasparenza/1030202511238_COMUNE_DI_CERCENASCO.PDF
+        declared_format: PDF
+      - url: https://www.comune.cercenasco.to.it/cgi-bin/trasparenza/04112025124538_COMUNE_DI_CERCENASCO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cercenasco.to.it/cgi-bin/trasparenza/0419202411452_COMUNE_DI_CERCENASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.cercenasco.to.it/cgi-bin/trasparenza/04192024114541_COMUNE_DI_CERCENASCO.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cercenasco.to.it/cgi-bin/trasparenza/01232024114228_COMUNE_DI_CERCENASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.cercenasco.to.it/cgi-bin/trasparenza/01232024114347_COMUNE_DI_CERCENASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.cercenasco.to.it/cgi-bin/trasparenza/01232024115552_COMUNE_DI_CERCENASCO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Deliberazione Gc n. 11 del 7/2/2024 Conferma della sottosezione rischi corruttivi e trasparenza del piano integrato di azione e organizzazione · LINK SEZIONE PREVENZIONE DELLA CORRUZIONE'. Adapter note: 2 older or minor subsections not read; 1 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

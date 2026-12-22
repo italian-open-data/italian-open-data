@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cavagnolo"
+landing_page: https://comune.cavagnolo.to.it/trasparenza/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2026/07/Parere-revisore-sulla-sez.-3.3.-Piano-triennale-dei-fabbisogni-di-personale-2026-2028.pdf
+        declared_format: PDF
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2026/07/Piano-della-Performance-2026.pdf
+        declared_format: PDF
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2026/07/PIAO-2026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2026/07/Allegato-Piano-triennale-di-prevenzione-della-corruzione-2025-2027.pdf
+        declared_format: PDF
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2025/05/PIAO-2025-2027.pdf
+        declared_format: PDF
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2025/05/Delibera-di-approvazione-GC-2025-00004.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2024/10/PIAO-2024-2026.pdf
+        declared_format: PDF
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2024/10/delibera-di-approvazione-PIAO-2024-2026.pdf
+        declared_format: PDF
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2024/10/allegato-Piano-Performance-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

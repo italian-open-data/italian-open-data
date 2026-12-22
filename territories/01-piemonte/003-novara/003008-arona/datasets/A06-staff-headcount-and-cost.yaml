@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arona"
+landing_page: https://comune.arona.no.it/trasparenza/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.arona.no.it/wp-content/uploads/2026/07/t1_2025.pdf
+        declared_format: PDF
+      - url: https://comune.arona.no.it/wp-content/uploads/2026/07/t2_2025.pdf
+        declared_format: PDF
+      - url: https://comune.arona.no.it/wp-content/uploads/2026/07/t2a_2025.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.arona.no.it/wp-content/uploads/2025/09/2024_C_555_1_RALN_T1.pdf
+        declared_format: PDF
+      - url: https://comune.arona.no.it/wp-content/uploads/2025/09/2024_C_555_1_RALN_T2.pdf
+        declared_format: PDF
+      - url: https://comune.arona.no.it/wp-content/uploads/2025/09/2023_C_555_1_RALN_T1.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://comune.arona.no.it/wp-content/uploads/2023/11/modello_2018.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

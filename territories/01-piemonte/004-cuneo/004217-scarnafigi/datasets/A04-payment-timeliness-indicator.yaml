@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Scarnafigi"
+landing_page: https://www.comune.scarnafigi.cn.it/servizi/amministrazione-trasparente-dett/89/Indicatore-di-tempestivit-c3-a0-dei-pagamenti/interni_17
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.scarnafigi.cn.it/cgi-bin/trasparenza/1002202693833_COMUNE_DI_SCARNAFIGI.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.scarnafigi.cn.it/cgi-bin/trasparenza/0407202616553_COMUNE_DI_SCARNAFIGI.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.scarnafigi.cn.it/cgi-bin/trasparenza/12657_07-ATTESTAZIONE%20TEMPI%20DI%20PAGAMENTO.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.scarnafigi.cn.it/cgi-bin/trasparenza/11042026115734_COMUNE_DI_SCARNAFIGI.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 8 more publications whose title gives no period, e.g. 'MISURE ORGANIZZATIVE PER GARANTIRE LA TEMPESTIVITA' DEI PAGAMENTI · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

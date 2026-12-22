@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sampeyre"
+landing_page: https://www.comune.sampeyre.cn.it/servizi/amministrazione-trasparente-dett/73/Bilancio-preventivo-e-consuntivo/interni_13
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/120120239480_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/0125202412230_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/01252024122330_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/01172023101846_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/01172023101958_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/01172023101613_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/011220229059_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/011220229134_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
+      - url: https://www.comune.sampeyre.cn.it/cgi-bin/trasparenza/0112202291654_COMUNE_DI_SAMPEYRE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 19 more publications whose title gives no period, e.g. 'DELIBERA C.C. N. 26 DEL 21/12/2022: · Bilancio preventivo'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

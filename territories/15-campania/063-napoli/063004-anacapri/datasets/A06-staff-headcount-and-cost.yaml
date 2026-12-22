@@ -25,10 +25,8 @@ editions:
     distributions:
       - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=21705
         declared_format: null
-      - url: https://servizionline.hspromilaprod.hypersicapp.net/cmsanacapri/portale/trasparenza/getfile.aspx?ref=21577
-        declared_format: null
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-18
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 71 more publications whose title gives no period, e.g. 'dott.ssa ALBERINO ALISIA · Dotazione Organica'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform apkappa-hypersic); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'sig. D'AGOSTINO MARCO · Dotazione Organica'. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

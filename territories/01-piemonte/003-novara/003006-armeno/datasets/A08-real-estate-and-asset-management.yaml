@@ -25,8 +25,6 @@ editions:
     distributions:
       - url: https://www.comune.armeno.no.it/it-it/download/dgc-29-2023-396796-31-3-3ecd72e800bf070c717aa81d4bbbf442
         declared_format: PDF
-      - url: https://www.comune.armeno.no.it/it-it/download/dgc-2-2023-396797-31-3-bd72434e72cd34123eba0a96a1e6ff8b
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover

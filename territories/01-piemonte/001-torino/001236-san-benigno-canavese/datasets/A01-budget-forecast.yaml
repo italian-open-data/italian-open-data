@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Benigno Canavese"
+landing_page: https://comune.sanbenignocanavese.to.it/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/02/bilancio-di-previsione-2026-2028.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/02/entrate-bilancio-di-previsione-2026-2028.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/02/spese-bilancio-di-previsione-2026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2025/03/parte-Entrata-Bilancio-di-previsione-2025-2027.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2025/03/parte-Spesa-bilancio-di-previsione-2025-2027.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2025/06/BILANCIO-DI-PREVISIONE-2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2024/08/DUP-2024-2026.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2024/08/DUP-parte-1-di-2-.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2024/08/DUP-parte-d-2-di-2-.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

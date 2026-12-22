@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Recetto"
+landing_page: https://comune.recetto.no.it/trasparenza/patrimonio-immobiliare/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.recetto.no.it/wp-content/uploads/sites/69/2024/03/TABELLA-CONSIST.-PATRIMONIALE-AL-31.12.2012.pdf
+        declared_format: PDF
+      - url: https://comune.recetto.no.it/wp-content/uploads/sites/69/2024/03/DOC175.pdf
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://comune.recetto.no.it/wp-content/uploads/sites/69/2024/03/CONTO-DEL-PATRIMONIO-2016.pdf
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://comune.recetto.no.it/wp-content/uploads/sites/69/2024/03/Consistenze-patrimoniali-2015.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

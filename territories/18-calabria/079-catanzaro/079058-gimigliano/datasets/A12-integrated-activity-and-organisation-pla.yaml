@@ -17,8 +17,6 @@ editions:
         declared_format: PDF
   - period: "2023"
     distributions:
-      - url: http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558&event=vediallegato&id=707&seq=fileupload&allegato=fileupload&bid=738
-        declared_format: PDF
       - url: http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558&event=vediallegato&id=656&seq=fileupload&allegato=fileupload&bid=738
         declared_format: PDF
       - url: http://trasparenzagimigliano.asmenet.it/index.php?action=index&p=558&event=vediallegato&id=656&seq=fileupload_1&allegato=fileupload&bid=738

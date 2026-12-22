@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oldenico"
+landing_page: https://comune.oldenico.vc.it/amministrazione-trasparente/sezioni/2480543-patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5437100/DCC-17_2026---Piano-alienazioni-e-valorizzazioni-immobiliari-2027_2029.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5437099/DCC-17_2026---Piano-alienazioni-e-valorizzazioni-immobiliari-2027_2029---Approvazione.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pavarolo"
+landing_page: https://www.comune.pavarolo.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pavarolo.to.it/it-it/download/indicatore-tempestitiva-di-pagamenti-iii-trim-2026-523161-31-1075-a0331aa24d91f7b21c394d0a20c6d2f6
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pavarolo.to.it/it-it/download/indicatore-di-tempestiviita-dei-pagamenti-ii-trim-26-506086-31-1075-74e83bf38f05d12662365a06c0aaca12
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pavarolo.to.it/it-it/download/indicatore-di-tempestiviita-dei-pagamenti-i-trim-26-506085-31-1075-e97a984c0043d38662f79d044df3cc53
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piasco"
+landing_page: https://www.comune.piasco.cn.it/ita/dettaglio_trasparenza_amministrativa.asp?id=37
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.piasco.cn.it/cgi-bin/trasparenza/1212202593940_COMUNE_DI_PIASCO.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.piasco.cn.it/cgi-bin/trasparenza/052020259959_COMUNE_DI_PIASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.piasco.cn.it/cgi-bin/trasparenza/04032025115340_COMUNE_DI_PIASCO.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.piasco.cn.it/cgi-bin/trasparenza/052020259913_COMUNE_DI_PIASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.piasco.cn.it/cgi-bin/trasparenza/0411202411483_COMUNE_DI_PIASCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.piasco.cn.it/cgi-bin/trasparenza/04112024114455_COMUNE_DI_PIASCO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 13 more publications whose title gives no period, e.g. 'DGC N. 85/2022 creazione: 27/12/2022 ultima modifica: 27/12/2022 · Link per consultazione PIAO'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

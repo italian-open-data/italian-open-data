@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montanera"
+landing_page: https://www.comune.montanera.cn.it/servizi/amministrazione-trasparente-dett/73/Bilancio-preventivo-e-consuntivo/interni_13
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montanera.cn.it/cgi-bin/trasparenza/04282026173544_COMUNE_DI_MONTANERA.pdf
+        declared_format: PDF
+      - url: https://www.comune.montanera.cn.it/cgi-bin/trasparenza/04282026173636_COMUNE_DI_MONTANERA.pdf
+        declared_format: PDF
+      - url: https://www.comune.montanera.cn.it/cgi-bin/trasparenza/04282026173654_COMUNE_DI_MONTANERA.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.montanera.cn.it/cgi-bin/trasparenza/04282026174452_COMUNE_DI_MONTANERA.pdf
+        declared_format: PDF
+      - url: https://www.comune.montanera.cn.it/cgi-bin/trasparenza/04282026174522_COMUNE_DI_MONTANERA.pdf
+        declared_format: PDF
+      - url: https://www.comune.montanera.cn.it/cgi-bin/trasparenza/04282026174532_COMUNE_DI_MONTANERA.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.montanera.cn.it/cgi-bin/trasparenza/0510202315454_COMUNE_DI_MONTANERA.pdf
+        declared_format: PDF
+      - url: https://www.comune.montanera.cn.it/cgi-bin/trasparenza/05102023154640_COMUNE_DI_MONTANERA.pdf
+        declared_format: PDF
+      - url: https://www.comune.montanera.cn.it/cgi-bin/trasparenza/05102023154653_COMUNE_DI_MONTANERA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Adapter note: 8 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

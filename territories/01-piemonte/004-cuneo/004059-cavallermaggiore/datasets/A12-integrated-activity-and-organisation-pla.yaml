@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cavallermaggiore"
+landing_page: https://comune.cavallermaggiore.cn.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/09062022155647_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/09062022155711_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/02162023141827_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/0208202411199_COMUNE_DI_CAVALLERMAGGIORE.zip
+        declared_format: ZIP
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/05/04262024113653_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/05/04262024113722_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/0216202392120_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/02162023123510_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
+      - url: https://comune.cavallermaggiore.cn.it/wp-content/uploads/sites/86/2024/04/021620239225_COMUNE_DI_CAVALLERMAGGIORE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

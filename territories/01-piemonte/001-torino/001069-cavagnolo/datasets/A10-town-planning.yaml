@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cavagnolo"
+landing_page: https://comune.cavagnolo.to.it/trasparenza/pianificazione-e-governo-del-territorio/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2024/10/Regolamento-edilizio.pdf
+        declared_format: PDF
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2024/10/Variante-ai-sensi-dellarticolo-17-dodicesimo-comma-della-L.R.-5677.pdf
+        declared_format: PDF
+      - url: https://comune.cavagnolo.to.it/wp-content/uploads/sites/97/2024/10/NORME-DI-ATTUAZIONE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

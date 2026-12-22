@@ -11,14 +11,14 @@ documented: false
 editions:
   - period: "current"
     distributions:
-      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%206%20nomina%20unit%20di%20crisi.pdf
-        declared_format: PDF
-      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%205%20nomina%20COC.doc
-        declared_format: DOC
       - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/2022-000061-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/2022-000232-2.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.sinio.cn.it/portals/1887/SiscomArchivio/8/Sinio%20DCC%205%20del%2024_04_24%20ApprPEF24.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-21
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."

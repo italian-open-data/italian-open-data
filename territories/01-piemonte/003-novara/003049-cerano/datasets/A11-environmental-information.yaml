@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cerano"
+landing_page: https://comune.cerano.no.it/trasparenza/informazioni-ambientali/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.cerano.no.it/wp-content/uploads/sites/154/2026/10/Cerano_VerificaAssoggettabilita_20260219_LT.pdf.p7m
+        declared_format: null
+      - url: https://comune.cerano.no.it/wp-content/uploads/sites/154/2026/10/RAPPORTO-DI-ESCLUSIONE-DALLA-VAS-0226_signed.pdf
+        declared_format: PDF
+      - url: https://comune.cerano.no.it/wp-content/uploads/sites/154/2026/10/relazione-Cerano-2026_signed.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

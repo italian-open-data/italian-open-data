@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barbaresco"
+landing_page: https://www.comune.barbaresco.cn.it/ita/trasparenza_amministrativa.asp?idarea=19
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.barbaresco.cn.it/cgi-bin/trasparenza/01292021165445_COMUNE_DI_BARBARESCO.pdf
+        declared_format: PDF
+      - url: https://www.comune.barbaresco.cn.it/cgi-bin/trasparenza/0209202194810_COMUNE_DI_BARBARESCO.zip
+        declared_format: ZIP
+      - url: https://www.comune.barbaresco.cn.it/cgi-bin/trasparenza/0310202515747_COMUNE_DI_BARBARESCO.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Martiniana Po"
+landing_page: https://www.comune.martinianapo.cn.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.martinianapo.cn.it/cgi-bin/trasparenza/04082026165318_COMUNE_DI_MARTINIANA_PO.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.martinianapo.cn.it/cgi-bin/trasparenza/05192025154357_COMUNE_DI_MARTINIANA_PO.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.martinianapo.cn.it/cgi-bin/trasparenza/05192025154327_COMUNE_DI_MARTINIANA_PO.PDF
+        declared_format: PDF
+      - url: https://www.comune.martinianapo.cn.it/cgi-bin/trasparenza/05192025154344_COMUNE_DI_MARTINIANA_PO.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Dotazione organica degli uffici e dei servizi al 26/09/2013'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

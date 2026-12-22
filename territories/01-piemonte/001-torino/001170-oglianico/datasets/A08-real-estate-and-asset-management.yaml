@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oglianico"
+landing_page: https://www.comune.oglianico.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/immobili-2025-pdf-502306-31-1065-c1c549ae7627eba469d3f4ce17d90ea1
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/immobili-2024-pdf-502305-31-1065-fc134934d19a1e6df66db596fd978f2f
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/20240515084900-rotated-pdf-378197-31-1065-a483992a46cad1dfcabc4832b6efe0d6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

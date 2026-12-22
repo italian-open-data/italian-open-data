@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Roccaforte Mondovi'"
+landing_page: https://www.comune.roccafortemondovi.cn.it/servizi/amministrazione-trasparente-dett/96/Pianificazione-e-governo-del-territorio/interni_19
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.roccafortemondovi.cn.it/cgi-bin/trasparenza/128175259_Strumenti%20urbanistici.rtf
+        declared_format: null
+      - url: https://www.comune.roccafortemondovi.cn.it/cgi-bin/trasparenza/16629_norme%20di%20attuazione%20e%20tabelle%20di%20zona(1).pdf.p7m
+        declared_format: null
+      - url: https://www.comune.roccafortemondovi.cn.it/cgi-bin/trasparenza/16658_relazione%20e%20rapporto%20preliminare(1).pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

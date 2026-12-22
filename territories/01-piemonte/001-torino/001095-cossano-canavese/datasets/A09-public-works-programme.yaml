@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cossano Canavese"
+landing_page: https://www.comune.cossano.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cossano.to.it/it-it/download/aggiornamento-dups-2024-2026-439500-31-990-8d83411a61997d2a92176f1993dd6dcb
+        declared_format: PDF
+      - url: https://www.comune.cossano.to.it/it-it/download/dup-semplificato-2024-2026-439499-31-990-e8ff1503e24f60b569c0aaf3b07823a6
+        declared_format: PDF
+      - url: https://www.comune.cossano.to.it/it-it/download/presa-d-atto-di-aggiornamento-dups-2024-2026-439501-31-990-2d103fb026c2176ff697e1d1f1be9c3e
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cossano.to.it/it-it/download/cc-2023-00008-pdf-304015-31-990-b79337acc8136b4f1341888760523624
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cossano.to.it/it-it/download/cc-2022-00018-pdf-270812-31-990-dee30b2bbcc6443c2f60c487f565a4fa
+        declared_format: PDF
+      - url: https://www.comune.cossano.to.it/it-it/download/cc-2022-00005-pdf-270811-31-990-a00b12cf82fdcd93299b6df21069d0ce
+        declared_format: PDF
+      - url: https://www.comune.cossano.to.it/it-it/download/gc-2022-00024-pdf-271093-31-990-7d81a6dd5213161d72ccdd7b1445596d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Scalenghe"
+landing_page: https://www.comune.scalenghe.to.it/servizi/amministrazione-trasparente-dett/96/Pianificazione-e-governo-del-territorio/interni_19
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/0715202610110_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/173732_9%202026-0001477%20Verifica%20RUP%20mancanza-insufficienza%20di%20aree%20idonee%20art.%208%20DPR%20160-2010.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/03242026173744_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

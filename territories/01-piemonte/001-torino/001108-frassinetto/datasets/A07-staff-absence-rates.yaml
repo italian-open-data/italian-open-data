@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frassinetto"
+landing_page: https://www.comune.frassinetto.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.frassinetto.to.it/it-it/download/tassi-di-assenza-personale-507931-31-1003-93800fd948be0e2a8a6aed4ddab7b8bb
+        declared_format: XLSX
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.frassinetto.to.it/it-it/download/tassi-di-assenza-personale-507930-31-1003-c22e9ee4930da431ac219e679e46e50c
+        declared_format: XLSX
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.frassinetto.to.it/it-it/download/tassi-di-assenza-personale-507929-31-1003-91490f28c58811c79c0e52ff243ebca1
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

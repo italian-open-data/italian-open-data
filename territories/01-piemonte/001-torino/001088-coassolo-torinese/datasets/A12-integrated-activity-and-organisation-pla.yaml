@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Coassolo Torinese"
+landing_page: https://www.comune.coassolo.to.it/Menu?IDDettaglio=101994
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.coassolo.to.it/portals/1276/SiscomArchivio/8/PIAO%202026-2028_004.PDF
+        declared_format: PDF
+      - url: https://www.comune.coassolo.to.it/portals/1276/SiscomArchivio/8/DGC%20approvazione%20PIAO%202026-2028_003.PDF
+        declared_format: PDF
+      - url: https://www.comune.coassolo.to.it/portals/1276/SiscomArchivio/8/PIAO%202026-2028_002.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.coassolo.to.it/portals/1276/SiscomArchivio/8/PIAO%202025-2027_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.coassolo.to.it/portals/1276/SiscomArchivio/8/Delibera%20di%20approvazione%20PIAO%202025-2025%20n%2015%20del%202025.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.coassolo.to.it/portals/1276/SiscomArchivio/8/PIAO%202024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.coassolo.to.it/portals/1276/SiscomArchivio/8/gc-2024-00025_002.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

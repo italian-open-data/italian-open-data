@@ -13,4 +13,4 @@ other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-20
-  notes: "Publications found, but their titles give no period (e.g. 'CONFERMA DELLA SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIANO INTEGRATO DI AZIONE E ORGANIZZAZIONI APPROVATO CON DELIBERA DI GIUNTA COMUNALE N.16 DEL 29/01/2024'): set the periods by hand. Adapter note: first page of 2 read (newest publications). Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  notes: "Publications found (latest: 2026), but no file or page of theirs has an address a program can read. Adapter note: first page of 2 read (newest publications). Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

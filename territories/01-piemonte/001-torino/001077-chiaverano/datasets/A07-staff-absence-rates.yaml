@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Chiaverano"
+landing_page: https://comune.chiaverano.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://comune.chiaverano.to.it/it-it/download/tassi-di-assenza-2025-501709-31-972-f407eb9dc6d9e6a153ace255ebfc8e53
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://comune.chiaverano.to.it/it-it/download/tassi-di-assenza-2024-gennaio-dicembre-455898-31-972-9022b99c71865f5f4afde5de2e912e38
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://comune.chiaverano.to.it/it-it/download/tassi-di-assenza-2023-gennaio-dicembre-455897-31-972-8464d75d4f2f3056b690d1f38193501c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

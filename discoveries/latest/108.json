@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T02:57:24+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -34507,45 +34507,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "AGGIORNAMENTO N. 1 DEL PROGRAMMA TRIENNALE LAVORI PUBBLICI 2026-2028 AI SENSI DELL\u2019ART. 37 DEL D.LGS. 36/2023 \u2013 ESITO GRADUATORIA BANDO SEED INTERVENTO DI RIQUALIFICAZIONE ENERGETICA EDIFICIO COMUNALE VIA ROMA N. 5. CUP I99I24001120002",
-                  "published_on": "2026-07-13",
-                  "documents": [
-                    {
-                      "url": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26309785\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg 00077 20 06 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26309786\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "parere tecnico firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26309787\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "parere contabile firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26309788\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "firma pubblicazione firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26309789\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "aggiornamento n. triennale llpp",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://renate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26309790\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00077/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026/2028, ELENCO ANNUALE 2026 E PIANO TRIENNALE DEGLI ACQUISTI 2026/2028 - APPROVAZIONE.",
                   "published_on": "2026-02-03",
@@ -34711,7 +34675,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 10,
+              "item_count": 9,
               "files_not_loaded": 2,
               "items": [
                 {
@@ -34910,11 +34874,6 @@
                 {
                   "title": "PIANO DELLE ALIENAZIONI 2024",
                   "published_on": "2024-05-28",
-                  "documents": []
-                },
-                {
-                  "title": "INDIVIDUAZIONE DELLO STANDARD QUALITATIVO DI PEREQUAZIONE DOVUTO DALLA SOCIET\u00C0 PARI S.R.L CON SEDE IN RENATE VIA UMBERTO I\u00B0 N\u00B0 16 DI CUI ALLA CONVENZIONE A ROGITO DOTT. GIOVANNI PICONE NOTAIO IN LISSONE, SOTTOSCRITTA IN DATA 23/09/2019 N\u00B0 69543/30968 DI REPERTORIO. AMPLIAMENTO DI SUPERFICIE LORDA DI PAVIMENTO (S.L.P.) INTERNA A FABBRICATO A DESTINAZIONE PRODUTTIVA IN VIA C. BATTISTI RENATE.",
-                  "published_on": "2022-10-26",
                   "documents": []
                 }
               ]

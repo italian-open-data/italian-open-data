@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villafranca Piemonte"
+landing_page: https://www.comune.villafrancapiemonte.to.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/01282026173912_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/01282026173926_COMUNE_DI_VILLAFRANCA_PIEMONTE.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/01282026173936_COMUNE_DI_VILLAFRANCA_PIEMONTE.xlsx
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/0324202594637_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/0324202594654_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/032420259474_COMUNE_DI_VILLAFRANCA_PIEMONTE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/0530202511241_COMUNE_DI_VILLAFRANCA_PIEMONTE.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.villafrancapiemonte.to.it/cgi-bin/trasparenza/05192025112248_COMUNE_DI_VILLAFRANCA_PIEMONTE.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

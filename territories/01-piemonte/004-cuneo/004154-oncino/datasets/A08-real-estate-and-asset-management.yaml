@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oncino"
+landing_page: https://comune.oncino.cn.it/amministrazione-trasparente/sezioni/1779321-patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4869057/CC-2025-00041.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4869061/CC-2025-00041.PDF.P7M
+        declared_format: null
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5238114/GC-2026-00046.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4353585/_CC-2024-00036.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4353607/CC-2024-00036.PDF.P7M
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

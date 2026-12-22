@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2825,9 +2825,7 @@
               ]
             }
           ],
-          "without_period": [
-            "DISPOSIZIONE DIRETTORIALE N. 40 - CONFERMA NOMINA REFERENTI PER LA REDAZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E DEL PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },

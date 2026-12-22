@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Corio"
+landing_page: https://comune.corio.to.it/trasparenza/pianificazione-e-governo-del-territorio/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.corio.to.it/wp-content/uploads/sites/96/2025/03/Corio_Regolamento_Edilizio.pdf
+        declared_format: PDF
+      - url: https://comune.corio.to.it/wp-content/uploads/sites/96/2025/03/Avviso_VPRGC.pdf
+        declared_format: PDF
+      - url: https://comune.corio.to.it/wp-content/uploads/sites/96/2025/03/VP4_PREL_NORME_DI_ATTUAZIONE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

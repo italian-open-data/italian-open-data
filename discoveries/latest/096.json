@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -20448,7 +20448,7 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -20458,28 +20458,6 @@
                     {
                       "url": "https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/Programma%20triennale%20opere%20pubbliche%202023-2025.PDF",
                       "name": "Programma triennale opere pubbliche 2023/2025",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DGC 52/2023 - Nomina RUP",
-                  "published_on": "2023-11-23",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/GC-2023-00052.pdf",
-                      "name": "DGC 52/2023 - Nomina RUP",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DGC 53/2023 - Nomina RUP",
-                  "published_on": "2023-11-23",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.mottalciata.bi.it/portals/1852/SiscomArchivio/8/GC-2023-00053.pdf",
-                      "name": "DGC 53/2023 - Nomina RUP",
                       "format": "PDF"
                     }
                   ]

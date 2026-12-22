@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T02:57:24+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -7977,12 +7977,10 @@
           ],
           "without_period": [
             "AUTORIZZAZIONE ALLA PERMUTA DI TERRENI TRA IL COMUNE DI GATTEO E LA SOC. MARTINI ALIMENTARE S.R.L. \u2013 RETTIFICA DELIBERA C.C. N. 31 DEL 29/11/2024",
-            "APPROVAZIONE PROPOSTA DI PERMUTA CON CONGUAGLIO CON LE SIGNORE FIERRO GIUSEPPINA, FATTORI CARLA, FATTORI LAURA E FATTORI GIULIA. PROVVEDIMENTI.",
             "CONVENZIONE PER L\u2019ATTUAZIONE DI PROGETTI ED INIZIATIVE DI PUBBLICO INTERESSE CONNESSE ALLA REALIZZAZIONE DI LAVORI DI RISTRUTTURAZIONE DELLA FILIALE DELLA BANCA DI CREDITO COOPERATIVO ROMAGNOLO BCC DI CESENA E GATTEO S.C. - LOCALITA\u2019 GATTEO MARE. PROVVEDIMENTI.",
             "AUTORIZZAZIONE AI SENSI DELL\u2019ART. 42 DEL T.U. N. 267/2000 ALLA PERMUTA DI BENI IMMOBILI CON LA SOCIET\u00C0 \u201CVILLAGGIO CAMPING DELLE ROSE DI BAIOCCHI GIOVANNI \u0026 C. SNC\u201D. PROVVEDIMENTI.",
             "AUTORIZZAZIONE ALLA PERMUTA DI TERRENI TRA IL COMUNE DI GATTEO E LA SOC. \u0022MARTINI ALIMENTARE S.R.L.\u0022",
             "APPROVAZIONE DELLO SCHEMA DI CONVENZIONE PER L\u0027INTERVENTO DI RISTRUTTURAZIONE, AMPLIAMENTO DI EDIFICIO DA DESTINARE AD ATTIVITA\u2019 DI ARTIGIANATO DI SERVIZIO RICHIESTO DALLA DITTA \u201CASAL S.R.L.\u201D",
-            "AUTORIZZAZIONE ALL\u0027ACQUISTO DI FRUSTOLO DI TERRENO PER IL COMPLETAMENTO DI PERCORSO CICLOPEDONALE LUNGO IL COLLEGAMENTO DELLE VIE SALVADOR ALLENDE E SIGNORI CON L\u0027ARGINE DEL FIUME RIGOSSA",
             "APPROVAZIONE \u201CACCORDO DI COOPERAZIONE TRA IL COMUNE DI GATTEO E AZIENDA CASA EMILIA-ROMAGNA DELLA PROVINCIA DI FORL\u00CC-CESENA PER LO SVOLGIMENTO CONGIUNTO TRAMITE CONCESSIONE DELLE FUNZIONI PUBBLICHE DI GESTIONE DEL PATRIMONIO DI EDILIZIA RESIDENZIALE PUBBLICA\u201D"
           ],
           "without_period_withheld": 0,
@@ -12789,7 +12787,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -12800,38 +12798,6 @@
                       "url": "https://sanmauropascoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12354301\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "LP810015504092026001 2026",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA DEL RESPONSABILE DELL\u2019ANAGRAFE PER LA STAZIONE APPALTANTE (RASA) DEL COMUNE DI SAN MAURO PASCOLI",
-                  "published_on": "2026-11-13",
-                  "documents": [
-                    {
-                      "url": "https://sanmauropascoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14766209\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dec 00011 13 11 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sanmauropascoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14766210\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Decreto n. 00011/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA DEL RESPONSABILE DELL\u2019ANAGRAFE PER LA STAZIONE APPALTANTE (RASA) DEL COMUNE DI SAN MAURO PASCOLI",
-                  "published_on": "2026-11-13",
-                  "documents": [
-                    {
-                      "url": "https://sanmauropascoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14766201\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dec 00011 13 11 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://sanmauropascoli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14766202\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Decreto n. 00011/2026",
-                      "format": "P7M"
                     }
                   ]
                 }
@@ -14316,10 +14282,8 @@
           "without_period": [
             "ASSUNZIONE ISTRUTTORE TECNICO",
             "ASSUNZIONE ISTRUTTORE AMMINISTRATIVO CAT. C1 PRESSO SETTORE FINANZIARIO",
-            "ASSUNZIONE, CON RAPPORTO DI LAVORO SUBORDINATO A TEMPO INDETERMINATO E PIENO, DELLA SIG.RA SILVIA CAPACCI IN QUALIT\u00C0 DI \u0022ISTRUTTORE TECNICO GEOMETRA\u0022, CAT. C1 - DETERMINAZIONI",
             "PRESA ATTO DIMISSIONI VOLONTARIE DIPENDENTE COMUNALE",
-            "ATTRIBUZIONE A PARTE DEL PERSONALE DIPENDENTE DELLA C.D. \u201CPROGRESSIONE ORIZZONTALE\u201D \u2013 EX ART. 16 DEL CCNL DEL 28/05/2018 - DETERMINAZIONI",
-            "DIPENDENTE SIG. GREGORI MARINA \u2013 ACCETTAZIONE DOMANDA DI TRASFORMAZIONE RAPPORTO DI LAVORO DA TEMPO PIENO A TEMPO PARZIALE VERTICALE - DETERMINAZIONI"
+            "ATTRIBUZIONE A PARTE DEL PERSONALE DIPENDENTE DELLA C.D. \u201CPROGRESSIONE ORIZZONTALE\u201D \u2013 EX ART. 16 DEL CCNL DEL 28/05/2018 - DETERMINAZIONI"
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -18156,7 +18120,6 @@
             "MODIFICHE ALLO SCHEMA DI COMODATO APPROVATO CON DELIBERA DI G.M. N. 17/2010 RELATIVO ALLA STRUTTURA PER ANZIANI SITA IN RIOFREDDO",
             "RICOGNIZIONE E CLASSIFICAZIONE DELLE STRADE COMUNALI E VICINALI DI USO PUBBLICO \u2013 APPROVAZIONE ELENCO;",
             "PERMUTA DI AREE IN LOC. VILLA S. ALESSIO;",
-            "APPROVAZIONE SCHEMA DI CONTRATTO DI COMODATO TRA IL COMUNE DI VERGHERETO E IL DOTTORE IN SERVIZIO PRESSO IL COMUNE DI VERGHERETO, PER L\u2019UTILIZZO DELL\u2019IMMOBILE ADIBITO AD AMBULATORIO MEDICO POSTO IN COMUNE DI VERGHERETO CAPOLUOGO",
             "REALIZZAZIONE DI DEPURATORE ACQUE REFLUE \u201CRISANAMENTO SCARICHI 7-33 LOCALITA\u2019 ALFERO\u201D IN COMUNE DI VERGHERETO (FC) \u2013 CUP H82E22000130001 \u2013 APPROVAZIONE SCHEMA DI CONTRATTO PER ACQUISTO TERRENO;",
             "SVINCOLO DAL SERVIZIO IDRICO INTEGRATO DI ALCUNI SERBATOI IDRICI E SUE PERTINENZE \u2013 DEMOLIZIONE E RIPRISTINO STATO DEI LUOGHI",
             "DETERMINA APPROVAZIONE BANDO D\u2019ASTA E RELATIVI ALLEGATI RELATIVO ALLA LOCAZIONE IMMOBILE SITO IN COMUNE DI VERGHERETO PIAZZA SAN MICHELE 1",

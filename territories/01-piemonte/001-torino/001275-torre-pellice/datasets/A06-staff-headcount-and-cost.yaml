@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre Pellice"
+landing_page: https://www.comune.torrepellice.to.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.torrepellice.to.it/cgi-bin/trasparenza/082620269477_Comune_di_Torre_Pellice.pdf
+        declared_format: PDF
+      - url: https://www.comune.torrepellice.to.it/cgi-bin/trasparenza/0826202695215_Comune_di_Torre_Pellice.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.torrepellice.to.it/cgi-bin/trasparenza/11112025112629_Comune_di_Torre_Pellice.pdf
+        declared_format: PDF
+      - url: https://www.comune.torrepellice.to.it/cgi-bin/trasparenza/1111202511279_Comune_di_Torre_Pellice.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.torrepellice.to.it/cgi-bin/trasparenza/0130202593611_Comune_di_Torre_Pellice.pdf
+        declared_format: PDF
+      - url: https://www.comune.torrepellice.to.it/cgi-bin/trasparenza/013020259376_Comune_di_Torre_Pellice.pdf
+        declared_format: PDF
+      - url: https://www.comune.torrepellice.to.it/cgi-bin/trasparenza/0202202313201_COMUNE_DI_TORRE_PELLICE.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Dotazione organica al 17/07/2018'. Adapter note: 4 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

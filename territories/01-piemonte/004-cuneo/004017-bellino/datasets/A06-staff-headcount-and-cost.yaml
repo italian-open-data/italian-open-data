@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bellino"
+landing_page: https://www.comune.bellino.cn.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/0625202614413_COMUNE_DI_BELLINO.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/01302023174334_COMUNE_DI_BELLINO.pdf
+        declared_format: PDF
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/1121202513227.pdf
+        declared_format: PDF
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/1031202311714_COMUNE_DI_BELLINO.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/11102022124039_COMUNE_DI_BELLINO.pdf
+        declared_format: PDF
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/06092024104024_COMUNE_DI_BELLINO.pdf
+        declared_format: PDF
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/12192022174443_COMUNE_DI_BELLINO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Regolamento per lo svolgimento delle sedute del Consiglio comunale, della Giunta e degli altri Organi collegiali che si svolgono in videoconferenza - conferenza da remoto · Atti amministrativi generali'. Adapter note: 11 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

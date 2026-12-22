@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lequio Tanaro"
+landing_page: https://comune.lequiotanaro.cn.it/trasparenza/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.lequiotanaro.cn.it/wp-content/uploads/sites/63/2026/02/PRGC-2026-00015-A1-2.pdf
+        declared_format: PDF
+      - url: https://comune.lequiotanaro.cn.it/wp-content/uploads/sites/63/2026/02/PRGC-2026-00016-A1-1.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.lequiotanaro.cn.it/wp-content/uploads/sites/63/2025/12/PIAO-2025-2027.pdf
+        declared_format: PDF
+      - url: https://comune.lequiotanaro.cn.it/wp-content/uploads/sites/63/2026/02/2025-2027.pdf
+        declared_format: PDF
+      - url: https://comune.lequiotanaro.cn.it/wp-content/uploads/sites/63/2025/12/modello_2021_C_3791_1_RALN-1.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.lequiotanaro.cn.it/wp-content/uploads/sites/63/2025/12/modello_2024_C_3791_1_RALN-1.pdf
+        declared_format: PDF
+      - url: https://comune.lequiotanaro.cn.it/wp-content/uploads/sites/63/2025/12/PIAO-2024-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

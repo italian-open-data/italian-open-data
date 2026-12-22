@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Luserna San Giovanni"
+landing_page: https://www.comune.luserna.to.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.luserna.to.it/cgi-bin/trasparenza/04092025112856_Comune_di_Luserna_San_Giovanni.P7M
+        declared_format: null
+      - url: https://www.comune.luserna.to.it/cgi-bin/trasparenza/04092025112914_Comune_di_Luserna_San_Giovanni.PDF
+        declared_format: PDF
+      - url: https://www.comune.luserna.to.it/cgi-bin/trasparenza/112925_PIAO%202025_2027%20firmato%20digitalmente.pdf.p7m
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.luserna.to.it/cgi-bin/trasparenza/123245_Conto%20Annuale%202024.pdf.p7m
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.luserna.to.it/cgi-bin/trasparenza/121420221582_COMUNE_DI_LUSERNA_SAN_GIOVANNI.PDF
+        declared_format: PDF
+      - url: https://www.comune.luserna.to.it/cgi-bin/trasparenza/171347_249266-1-Conto_Annuale_2023_f.pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Programmazione triennale fabbisogno di personale'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

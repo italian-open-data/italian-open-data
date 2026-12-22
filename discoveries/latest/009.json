@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -474,82 +474,13 @@
         },
         {
           "dataset": "A06",
-          "outcome": "found",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://albenga.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026p_p_col_id=column-2\u0026p_p_col_count=1\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=64297\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=64349",
             "https://albenga.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=0\u0026p_p_state=normal\u0026p_p_mode=view\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=64297\u0026_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=64349"
           ],
-          "editions": [
-            {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "DOTT. SALVATICO MASSIMO - DIRIGENTE AREA RISORSE UMANE E FINANZIARIE",
-                  "published_on": "2026-06-15",
-                  "documents": [
-                    {
-                      "url": "https://albenga.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26148599\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "amt assenza cause di inconferibilit\u00E0 anno 2026 Salvatico Massimo Dirigente",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://albenga.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26148600\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "amt assenza cause di incompatibil\u00E0 anno 2026 Salvatico",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2025",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "DOTT. SALVATICO MASSIMO - DIRIGENTE AREA RISORSE UMANE E FINANZIARIE",
-                  "published_on": "2026-06-15",
-                  "documents": [
-                    {
-                      "url": "https://albenga.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23695613\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "curriculum vitae M.S. 2025",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2013",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "DR. ANDREA SPANU- CONFERIMENTO SINO AL 31.12.2026 DI INCARICO DIRIGENZIALE AREA SICUREZZA, PROTEZIONE CIVILE ED AMBIENTE",
-                  "published_on": "2026-06-15",
-                  "documents": [
-                    {
-                      "url": "https://albenga.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26150844\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Mod.4 assunzioni altre cariche o incarichi art.14 c.1 lett.d) ed e) d.lgs.33 2013 DG Paorici signed SPANU",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "without_period": [
-            "DR.ANDREA SPANU: CONFERIMENTO DI INCARICO DIRIGENZIALE AREA SICUREZZA, PROTEZIONE CIVILE ED AMBIENTE SAINO A AL 31.12.2026",
-            "ING. BRIANO FRANCA - DIRIGENTE AREA PIANIFICAZIONE E SVILUPPO INFRASTRUTTURALE"
-          ],
+          "editions": [],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -4336,7 +4267,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 55,
+              "item_count": 51,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -4500,28 +4431,6 @@
                     {
                       "url": "https://www.comune.bormida.sv.it/portals/2190/SiscomArchivio/8/LetteraRegioneLiguriaProt292201del11102019_002.pdf",
                       "name": "CAVA GIAMBRIGNE-RICHIESTA REGIONALE AL SUAP BORMIDA DI RILASCIO NUOVA AUTORIZZ. PAESAGGISTICA",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DELIBERAZIONE DI INCARICO ALLO STUDIO AVV. MAUCERI PER PRESENTAZIONE RICORSO TAR \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
-                  "published_on": "2020-07-08",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.bormida.sv.it/portals/2190/SiscomArchivio/8/DeliberaGC69-2019.pdf",
-                      "name": "DELIBERAZIONE DI INCARICO ALLO STUDIO AVV. MAUCERI PER PRESENTAZIONE RICORSO TAR",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "RICORSO PRESENTATO AL TAR LIGURIA DAL\u0027AVV. MAUCERI NELL\u0027INTERESSE COMUNE BORMIDA \u00B7 PIANIFICAZIONE E GOVERNO DEL TERRITORIO",
-                  "published_on": "2020-07-08",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.bormida.sv.it/portals/2190/SiscomArchivio/8/RicorsoalTARLiguria.pdf",
-                      "name": "RICORSO PRESENTATO AL TAR LIGURIA DAL\u0027AVV. MAUCERI NELL\u0027INTERESSE COMUNE BORMIDA",
                       "format": "PDF"
                     }
                   ]
@@ -4841,28 +4750,6 @@
                     {
                       "url": "https://www.comune.bormida.sv.it/portals/2190/SiscomArchivio/8/LetteraRegioneLiguriaProt292201del11102019_002.pdf",
                       "name": "CAVA GIAMBRIGNE-RICHIESTA REGIONALE AL SUAP BORMIDA DI RILASCIO NUOVA AUTORIZZ. PAESAGGISTICA",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DELIBERAZIONE DI INCARICO ALLO STUDIO AVV. MAUCERI PER PRESENTAZIONE RICORSO TAR",
-                  "published_on": "2020-07-08",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.bormida.sv.it/portals/2190/SiscomArchivio/8/DeliberaGC69-2019.pdf",
-                      "name": "DELIBERAZIONE DI INCARICO ALLO STUDIO AVV. MAUCERI PER PRESENTAZIONE RICORSO TAR",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "RICORSO PRESENTATO AL TAR LIGURIA DAL\u0027AVV. MAUCERI NELL\u0027INTERESSE COMUNE BORMIDA",
-                  "published_on": "2020-07-08",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.bormida.sv.it/portals/2190/SiscomArchivio/8/RicorsoalTARLiguria.pdf",
-                      "name": "RICORSO PRESENTATO AL TAR LIGURIA DAL\u0027AVV. MAUCERI NELL\u0027INTERESSE COMUNE BORMIDA",
                       "format": "PDF"
                     }
                   ]

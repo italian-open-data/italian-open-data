@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cavaglio d'Agogna"
+landing_page: https://www.comune.cavagliodagogna.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.cavagliodagogna.no.it/it-it/download/pubblicazione-pagamenti-art-4bis-comma-2-d-lgs-33-2013-delibera-anac-n-495-del-25-settembre-20-511059-31-26-7d8d6fb07585d9512454c61e0bc7d4fc
+        declared_format: CSV
+      - url: https://www.comune.cavagliodagogna.no.it/it-it/download/pubblicazione-pagamenti-art-4bis-comma-2-d-lgs-33-2013-delibera-anac-n-495-del-25-settembre-20-511060-31-26-9d4ee78ec1187674eacfa43def0cf33a
+        declared_format: CSV
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.cavagliodagogna.no.it/it-it/download/pagamenti-dell-amministrazione-anno-2023-376106-31-26-e91dacd9a0445ff81d88d7ab62eeaf73
+        declared_format: CSV
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.cavagliodagogna.no.it/it-it/download/pagamenti-anno-2022-320081-31-26-89a3c15b79410c8c1bf8845d16cb4f2f
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

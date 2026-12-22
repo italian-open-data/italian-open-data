@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Perlo"
+landing_page: https://www.comune.perlo.cn.it/servizi/amministrazione-trasparente-dett/73/Bilancio-preventivo-e-consuntivo/interni_13
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202375849_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202375917_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202375940_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202375727_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202375748_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/090820237581_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0907202313568_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202375435_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.perlo.cn.it/cgi-bin/trasparenza/0908202375458_COMUNE_DI_PERLO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 5 more publications whose title gives no period, e.g. 'nota integrativa · Bilancio preventivo'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -13,4 +13,4 @@ other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-20
-  notes: "Publications found, but their titles give no period (e.g. 'CONFERMA MACROSTRUTTURA DELL'ENTE ED AREE DIRIGENZIALI DEFINITE CON DELIBERAZIONE DI GIUNTA COMUNALE N. 32 DEL 03/03/2023 - PROROGA INCARICHI DI POSIZIONE ORGANIZZATIVA/ELEVATA QUALIFICAZIONE SINO AL 31.12.2023. AVVIO VERIFICA FUNZIONALITÀ DELL’ASSETTO ORGANIZZATIVO CON RIFERIMENTO ALLA PROGRAMMAZIONE DI MANDATO.'): set the periods by hand. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  notes: "Publications found (latest: 2026), but no file or page of theirs has an address a program can read. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

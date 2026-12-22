@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fiano"
+landing_page: https://www.comune.fiano.to.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.fiano.to.it/it-it/download/01-2026-trasparenzapresenzeassenze-pdf-523150-31-999-7e7bfe3eb88d930d345b2df7528d9aea
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/02-2026-trasparenzapresenzeassenze-pdf-523151-31-999-630fcbed78265e9b239a16a483c3a660
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/03-2026-trasparenzapresenzeassenze-pdf-523152-31-999-b7788c1495b03cc05dd587dec6bbdf05
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.fiano.to.it/it-it/download/01-2025-trasparenzapresenzeassenze-pdf-522081-31-999-999e4bb5c38c3a2deb8219208b04aae6
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/02-2025-trasparenzapresenzeassenze-pdf-522082-31-999-9cd8a81c8271964885ddd98a2f03e908
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/03-2025-trasparenzapresenzeassenze-pdf-522083-31-999-18926fdf4f90ac2e09d63ec3732f48a7
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.fiano.to.it/it-it/download/01-2024-trasparenzapresenzeassenze-pdf-522128-31-999-e40a45472ea0396d6365988b3d05548f
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/02-2024-trasparenzapresenzeassenze-pdf-522129-31-999-4ebbcaa8a14bc7ebf889c643a8f63cd4
+        declared_format: PDF
+      - url: https://www.comune.fiano.to.it/it-it/download/03-2024-trasparenzapresenzeassenze-pdf-522130-31-999-483abab871aaf548826993adf60337b0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

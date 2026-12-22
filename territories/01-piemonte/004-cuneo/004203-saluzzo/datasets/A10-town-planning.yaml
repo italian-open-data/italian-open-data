@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saluzzo"
+landing_page: https://saluzzo.sipalinformatica.it/atti/AmministrazioneTrasparente.aspx?tipo=8080&LoadFromMenu=S
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2slPClt9NMFGw-cy74GKmteDBRrjS_s7u
+        declared_format: PDF
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2slPClt9NMFGoedpHl5Dc4SREQ4UVU5I5
+        declared_format: PDF
+      - url: https://saluzzo.sipalinformatica.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2slPClt9NMFE39KXTZ1EZr2Nk4I0rrexn
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-sipal); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

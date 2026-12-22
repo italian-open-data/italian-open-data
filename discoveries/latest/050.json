@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T02:57:24+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -19565,7 +19565,6 @@
             }
           ],
           "without_period": [
-            "TRASFERIMENTO A SEGUITO DI MOBILIT\u00C0 VOLONTARIA AI SENSI DELL\u0027ART. 30 D.LGS. 165/2001. SIG. NICOLA VASETTI",
             "TRASFORMAZIONE DA PART TIME (18 ORE SETTIMANALI) A TEMPO PIENO (36 ORE SETTIMANALI) DEL CONTRATTO DI LAVORO DI N. 1 DIPENDENTE DI CATEGORIA C, POS. ECO C1 AREA DEGLI ISTRUTTORI. ISTRUTTORE AMMINISTRATIVO PRESSO IL SETTORE TECNICO",
             "INDIZIONE CONCORSO PUBBLICO, PER SOLO ESAMI, PER LA COPERTURA DI NUM. 2 POSTI DI \u201CISTRUTTORE AMMINITRATIVO\u201D CATEGORIA C POSIZIONE ECONOMICA C1 \u2013 SETTORE AMMINISTRATIVO-CONTABILE \u2013 A TEMPO INDETERMINATO UNO A TEMPO PIENO ED UNO PART-TIME ORE 18.00- APPROVAZIONE BANDO E SCHEMA DI DOMANDA"
           ],
@@ -30875,35 +30874,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 4,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "COMANDO PARZIALE DELLA DIPENDENTE DOTT.SSA ELISA BUDRONI AL COMUNE DI CASTAGNETO CARDUCCI PER IL PERIODO DAL 16 NOVEMBRE 2026 AL 31 GENNAIO 2027.",
-                  "published_on": "2026-11-26",
-                  "documents": [
-                    {
-                      "url": "https://riparbella.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8763784\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00098/2026",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://riparbella.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8763785\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Tecnico firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://riparbella.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8763786\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Contabile firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://riparbella.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8763787\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Bozza accordo comando Budroni",
-                      "format": "ODT"
-                    }
-                  ]
-                },
                 {
                   "title": "PIAO 2026\u20132028. MODIFICA CIRCOSCRITTA ALLA SOTTOSEZIONE PERFORMANCE E ALL\u2019OBIETTIVO INDIVIDUALE ASSEGNATO ALLA RESPONSABILE DELL\u2019AREA TECNICA.",
                   "published_on": "2026-11-24",
@@ -34499,7 +34472,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 9,
+              "item_count": 8,
               "files_not_loaded": 5,
               "items": [
                 {
@@ -34587,11 +34560,6 @@
                 {
                   "title": "PIANO INTEGRATO ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2025 - 2027 - INTEGRAZIONE PIANO DELLE PERFORMANCE (ALLEGATO Z)",
                   "published_on": "2025-10-24",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA DEL VICE SEGRETARIO NEI GIORNI DI 22, 23 E 30 SETTEMBRE 2025 DECRETO SINDACO 26/2025",
-                  "published_on": "2025-09-19",
                   "documents": []
                 },
                 {
@@ -36574,14 +36542,12 @@
           ],
           "without_period": [
             "AVVISO PUBBLICO DI MOBILIT\u00C0 VOLONTARIA TRA ENTI LOCALI, AI SENSI DELL\u0027ART. 30 DEL D.LGS. 165/2001. PER LA COPERTURA DI N. 1 POSTO A TEMPO PIENO E INDETERMINATO DI AGENTE DI POLIZIA LOCALE-AREA DEGLI ISTRUTTORI.",
-            "APPROVAZIONE GRADUATORIA PER BORSA DI STUDIO LAUREATI MERITEVOLI, RESIDENTI NEL COMUNE DI TERRICCIOLA, IN MEMORIA DEL DOTT. LEVRINI M. E DELLA MOGLIE, DELL\u0027ANTONE A.",
             "CONCORSO PUBBLICO PER ESAMI PER LA COPERTURA DI N. 3 POSTI A TEMPO PIENO E INDETERMINATO AREA \u201CFUNZIONARI ED E.Q.\u201D - PROFILO \u201CSPECIALISTA TECNICO\u201D \u2013 PER IL COMUNE DI PONTEDERA E PER IL COMUNE DI TERRICCIOLA, DI CUI N. 1 RISERVATO AI VOLONTARI FF.AA.",
             "AVVISO PUBBLICO DI MOBILITA\u2019 ESTERNA PER LA COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PIENO \u2013 AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE \u2013 PROFILO PROFESSIONALE \u201CSPECIALISTA TECNICO\u201D PER IL COMUNE DI TERRICCIOLA",
             "AVVISO PUBBLICO DI MOBILITA\u2019 ESTERNA PER LA COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PIENO \u2013 AREA DEGLI ISTRUTTORI \u2013 PROFILO PROFESSIONALE \u201CISTRUTTORE TECNICO\u201D PER IL COMUNE DI TERRICCIOLA",
             "AVVISO PUBBLICO DI MOBILITA\u2019 ESTERNA PER LA COPERTURA DI N. 2 POSTI A TEMPO INDETERMINATO E PIENO DI CAT. \u201CD\u201D - PROFILO PROFESSIONALE \u201CSPECIALISTA AMMINISTRATIVO/CONTABILE\u201D PER VARI SETTORI DEL COMUNE DI TERRICCIOLA",
             "AVVISO DI SELEZIONE PUBBLICA PER L\u2019ASSUNZIONE A TEMPO INDETERMINATO PIENO DI N. 1 UNIT\u00C0 DI CAT. \u201CB\u201D, P.E. \u201C1\u201D, PROFILO PROFESSIONALE \u201COPERAIO ESECUTORE\u201D, ADDETTO ALLA PULIZIA E MANUTENZIONE STRADE/VERDE, OPERATORE DI MEZZI D\u2019OPERA PRESSO IL COMUNE DI TERRICCIOLA.",
             "AVVISO PUBBLICO DI MOBILITA\u2019 ESTERNA PER LA COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PIENO DI CAT. \u201CD\u201D - PROFILO PROFESSIONALE \u201CISTRUTTORE DIRETTIVO AMMINISTRATIVO\u201D PER IL COMUNE DI TERRICCIOLA",
-            "AVVISO PUBBLICO PER LA NOMINA DEL NUCLEO DI VALUTAZIONE IN COMPOSIZIONE MONOCRATICA DEL COMUNE DI TERRICCIOLA",
             "AVVISO PUBBLICO DI MOBILITA\u2019 ESTERNA PER LA COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PIENO DI CAT. \u201CC\u201D - PROFILO PROFESSIONALE \u201CISTRUTTORE TECNICO\u201D",
             "AVVISO PUBBLICO DI MOBILITA\u2019 ESTERNA PER LA COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PIENO DI CAT. \u201CD\u201D - PROFILO PROFESSIONALE \u201CISTRUTTORE DIRETTIVO TECNICO\u201D",
             "AVVISO DI SELEZIONE PUBBLICA PER L\u2019EVENTUALE ASSUNZIONE A TEMPO INDETERMINATO PIENO DI N. 1 LAVORATORE DI CAT. \u201CB\u201D, P.E. \u201C1\u201D, PROFILO PROFESSIONALE \u201COPERAIO ESECUTORE\u201D, ADDETTO ALLA PULIZIA E MANUTENZIONE STRADE/VERDE, OPERATORE DI MEZZI D\u2019OPERA PRESSO IL COMUNE DI TERRICCIOLA.",

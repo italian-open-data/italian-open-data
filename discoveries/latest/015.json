@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -21704,7 +21704,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -22018,11 +22018,6 @@
                 {
                   "title": "COORDINAMENTO PIANO DELLE REGOLE \u2013 PIANO DEI SERVIZI: ATTREZZATURE RELIGIOSE",
                   "published_on": "2024-11-27",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA DEI MEMBRI E DEL PRESIDENTE DELLA COMMISSIONE COMUNALE PER IL PAESAGGIO PER IL MANDATO AMMINISTRATIVO 2024-2029",
-                  "published_on": "2024-10-10",
                   "documents": []
                 },
                 {
@@ -32901,25 +32896,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "ASSUNZIONE, A TEMPO PIENO E INDETERMINATO, DI N. 1 ISTRUTTORE AMMINISTRATIVO-CONTABILE APPARTENENTE ALL\u2019AREA DEGLI ISTRUTTORI MEDIANTE SCORRIMENTO DELLA GRADUATORIA FINALE DI MERITO.",
-                  "published_on": "2026-12-15",
-                  "documents": [
-                    {
-                      "url": "https://lacchiarella.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=15010925\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pdf della copia conforme del testo det AFF 00176 14 12 2026.odt",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://lacchiarella.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=15010928\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione AFF n. 00176/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "GIUDIZIO FAVOREVOLE IN MERITO AL PERIODO DI PROVA ASSOLTO DAL DIPENDENTE MATR. 674 \u2013 AGENTE DI POLIZIA LOCALE APPARTENENTE ALL\u2019AREA DEGLI ISTRUTTORI.",
                   "published_on": "2026-12-03",
@@ -33578,7 +33557,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 18,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -33695,11 +33674,6 @@
                   "documents": []
                 },
                 {
-                  "title": "APPROVAZIONE DEL PIANO DI LOTTIZZAZIONE \u201CBELLUSCI\u201D \u2013 FRAZIONE CASIRATE OLONA PRESENTATO DALL\u2019ARCH. FLAVIO RATEGNI PER CONTO DELLA SIG.RA FRANCESCA BELLUSCI",
-                  "published_on": "2025-02-12",
-                  "documents": []
-                },
-                {
                   "title": "AVVISO DI ADOZIONE - AI SENSI DELLA LEGGE REGIONALE 11 MARZO 2005, N. 12 - DEL PIANO ATTUATIVO URBANISTICO DI INIZIATIVA PRIVATA INERENTE I COMPARTI H2B E H2C DEL VIGENTE PIANO DI GOVERNO DEL TERRITORIO",
                   "published_on": "2025-01-10",
                   "documents": []
@@ -33717,11 +33691,6 @@
                 {
                   "title": "AVVISO DI AVVIO DEL PROCEDIMENTO DI REVISIONE DEL PIANO DI GOVERNO DEL TERRITORIO (P.G.T.) E DI VALUTAZIONE AMBIENTALE STRATEGICA (V.A.S.) AI SENSI DELLA LEGGE REGIONALE 11 MARZO 2005 N.12 E S.M.I.",
                   "published_on": "2024-11-18",
-                  "documents": []
-                },
-                {
-                  "title": "AVVISO DI ADOZIONE DEL PIANO URBANISTICO ATTUATIVO DI INIZIATIVA PRIVATA \u201CBELLUSCI\u201D \u2013 FRAZIONE CASIRATE OLONA PRESENTATO DALL\u2019ARCH. FLAVIO RATEGNI PER CONTO DELLA SIG.RA FRANCESCA BELLUSCI AI SENSI DELLA LEGGE REGIONALE 11 MARZO 2005, N. 12",
-                  "published_on": "2024-10-17",
                   "documents": []
                 },
                 {
@@ -51954,7 +51923,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 7,
+              "item_count": 6,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -52027,32 +51996,6 @@
                     {
                       "url": "https://pantigliate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11213804\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Parere Tecnico firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "PERMESSO DI COSTRUIRE CONVENZIONATO - APPROVAZIONE CONVENZIONE PER LA REALIZZAZIONE DI OPERE DI URBANIZZAZIONE RELATIVE ALL\u0027IMPLEMENTO DI SLP ESISTENTE AI SENSI DELL\u0027ART. 25 DELLE NTA DEL PDR DEL VIGENTE PGT PRESSO IMMOBILE ARTIGIANALE SITO IN PANTIGLIATE, VIA G. DI VITTORIO N. 2 DI PROPRIET\u00C0 DEL SIG. ISELLA FERRUCCIO",
-                  "published_on": "2024-05-28",
-                  "documents": [
-                    {
-                      "url": "https://pantigliate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9866819\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Delibera di Giunta n. 00087/2023",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://pantigliate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9866820\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Tecnico firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://pantigliate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9866821\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Contabile firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://pantigliate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9866822\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestato di Pubblicazione firma digitale",
                       "format": "P7M"
                     }
                   ]
@@ -54109,7 +54052,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -54200,17 +54143,6 @@
                       "url": "https://paullo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10601590\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "prot. n. 3967 Validazione Obiettivi Performance anno 2026 signed ori.stamped",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "NOMINA REFERENTE PORTALE PIAO - DECRETO SINDACALE N. 12 DEL 19.03.2026",
-                  "published_on": "2026-03-20",
-                  "documents": [
-                    {
-                      "url": "https://paullo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10588240\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "DECRETO NOMINA REFERENTE PORTALE PIAO 2026",
-                      "format": "P7M"
                     }
                   ]
                 }
@@ -59071,14 +59003,12 @@
           ],
           "without_period": [
             "LAVORI DI RISTRUTTURAZIONE EDILZIA DI IMMOBILI PUBBLICI DESTINATI AL SERVIZIO ABITATIVO PUBBLICO IN VIA GEMELLI E VIA ROMA CUP J47H21001810001- CIG 9891667DD3, FINANZIATO DA NEXT GENERATION EU M5C2 \u2013 I.2.1., NELL\u2019AMBITO DEL PIANO NAZIONALE DI RIPRESA E RESILIENZA (PNRR). INVESTIMENTI IN PROGETTI DI RIGENERAZIONE URBANA, VOLTI A RIDURRE SITUAZIONI DI EMARGINAZIONE E DEGRADO SOCIALE NONCHE\u2019 AL MIGLIORAMENTO DELLA QUALITA\u2019 DEL DECORO URBANO E DEL TESSUTO SOCIALE ED AMBIENTALE. APPROVAZIONE PERIZIA DI VARIANTE, AI SENSI DELL\u2019ART. 106 DEL D.LGS. N. 50/2016 A FAVORE DELLA SOCIETA\u2019 AFM CONSTRUCTION \u0026 SERVICE SRL DI CALVEZANO (BG)",
-            "APPROVAZIONE STUDI DI FATTIBILITA\u2019 TECNICO ED ECONOMICO DELL\u2019ABBATTIMENTO DELLA VECCHIA PIEZOMETRICA E MANUTENZIONE STRAORDINARIA IMPIANTI DI CLIMATIZZAZIONE DI VIA DEI GIGLI. REDATTI DAL RESPONSABILE UNICO DI PROGETTO E FUNZIONARIO INCARICATO DI E.Q. LAVORI PUBBLICI E URBANISTICA ING. PAOLO CARNEVALE CARLINO",
             "DECISIONE A CONTRARRE E APPROVAZIONE ATTI DI GARA PER L\u2019ASSEGNAZIONE IN CONCESSIONE A TITOLO ONEROSO DI UN\u2019AREA DI PROPRIETA\u2019 COMUNALE A SOGGETTI DEL TERZO SETTORE PER LA REALIZZAZIONE DI PROGETTI SOCIALI, CULTURALI, SPORTIVI, EDUCATIVI, DI TUTELA E VALORIZZAZIONE DEL TERRITORIO-",
             "MANUTENZIONE STRAORDINARIA DELLA TOMBINATURA DELLA ROGGIA CORIO DA VIA ROMA N. 11 A VIALE DEL POPOLO - APPROVAZIONE DELLA VALUTAZIONE DI COMPATIBILIT\u00C0 IDRAULICA E DELLO STUDIO DI FATTIBILIT\u00C0 TECNICA ED ECONOMICA",
             "DECISIONE A CONTRARRE. LAVORI DI MANUTENZIONE STRAORDINARIA PER MESSA IN SICUREZZA DELL\u2019EDIFICIO E MIGLIORAMENTO SISMICO, EFFICIENTAMENTO ENERGETICO, ADEGUAMENTO IMPIANTISTICO, ABBATTIMENTO BARRIERE ARCHITETTONICHE DELL\u2019EDIFICIO SCOLASTICO LUIGI GEMELLI FINANZIATO DA NEXT GENERATION EU -M2C4 \u2013 INV. 2.2 NELL\u2019AMBITO DEL PNRR. CIG B3109406AA - CUP J44H20001150001. APPROVAZIONE PROCEDURA SINTEL. AFFIDAMENTO ALLA SOCIETA\u2019 EDILJOLLY DI GARLASCO (PV)",
             "DECISIONE A CONTRARRE. AFFIDAMENTO DELL\u2019INCARICO PROFESSIONALE PER PRESTAZIONI TECNICHE PER LA PROGETTAZIONE DEFINITIVA/ESECUTIVA, DIREZIONE LAVORI, COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE ED ESECUZIONE E LA REDAZIONE DEL CERTIFICATO DI REGOLARE ESECUZIONE PER L\u2019INTERVENTO DI MANUTENZIONE STRAORDINARIA AGLI IMPIANTI DI CLIMATIZZAZIONE PRESSO IL POLIFUNZIONALE IN VIA GIGLI PIEVE EMANUELE. APPROVAZIONE REPORT SINTEL. AFFIDAMENTO ALLA SOCIETA\u2019 CHIORAZZO SRL DI NICOLA CHIORAZZO DI MILANO. CIG B42E5F2898",
             "RETE VERDE METROPOLITANA: RINATRURALIZZAZIONE AREE DISMESSE OVVERO DEGRADATE E AUMENTO DELLE SUPERFICI DA RIQUALIFICARE A VERDE, CON DIMINUZIONE DELLE AREE PAVIMENTATE TRA LA VIA OLMI E VIA LEONCAVALLOAI FINOI DEI FINANZIAMENTI NELL\u2019AMBIUTO DEL PNRR- ART. 21 D.L. 152/2021- PINAI INTEGRATI \u2013 M5C2 \u2013 INVESTIMENTO 2.2. MODIFICA DEL CONTRATTO AI SENSI DELL\u2019ART. 106 CO. 1 LETTERA C) PUNTO 1 E CO. 2 LETTERA B) DEL D.LGS. N. 50/2016, A FAVORE DELL\u2019AZIENDA AGRICOLO CATTANEO SRL DI BERGAMO. CIG 9573046777 CUP J47B220000300006",
             "LAVORI DI MANUTENZIONE STRAORDINARIA PER MESSA IN SICUREZZA DELL\u2019EDIFICIO E MIGLIORMANETRO SISMICO, EFFICIENTAMENTO ENERGETICO, ADEGUAMENTO IMPIANTISTICO, ABBATTIMENTO BARRIERE ARCHITETTONICHE EDIFICIO SCOLASTICO: RODARI - CUP J44H20001130001 CIG DERIVATO 9978108335, FINANZIATO DA NEXT GENERATION EU - M2C4 - INVESTIMENTO 2.2, NELL\u2019AMBITO DEL PIANO NAZIONALE DI RIPRESA E RESILIENZA (PNNR). APPROVAZIONE I\u00B0 SAL E CERTIFICATO DI PAGAMENTO N. 1 A FAVORE DELL\u2019IMPRESA CREA.MI SRL DI MILANO",
-            "DECISIONE A CONTRARRE PER L\u2019AFFIDAMENTO DEL SERVIZIO DI ESECUZIONE PROVE PENETROMETRICHE E PROVE SISMICHE RELATIVO AL PROGETTO DI RISTRUTTURAZIONE EDILIZIA DI IMMOBILI PUBBLICI DESTINATI AI SERVIZI EDUCATIVI SCOLASTICI, PRESSO LA SCUOLA PRIMARIA M.L. KING E PRESSO LA SCUOLA DELL\u2019INFANZIA DON ZENO - FINANZIATO DA NEXT GENERATION EU, NELL\u2019AMBITO DEL PNRR \u2013 M5C2 \u2013 2.1: \u201CINVESTIMENTI IN PROGETTI DI RIGENERAZIONE URBANA, VOLTI A RIDURRE SITUAZIONI DI EMARGINAZIONE E DEGRADO SOCIALE NONCH\u00C9 AL MIGLIORAMENTO DELLA QUALIT\u00C0 DEL DECORO URBANO E DEL TESSUTO SOCIALE ED AMBIENTALE.\u201D CIG A01BC0F3B3 - CUP: J47H21001830001. AFFIDAMENTO AL DOTT. GEOLOGO GIORGIO NEGRINI DI VOGHERA (PV).",
             "LAVORI DI RINATURALIZZAZIONE AREE DISMESSE OVVERO DEGRADATE E AUMENTO DELLE SUPERFICI DA RIQUALIFICARE A VERDE, CON DIMINUZIONE DELLE ARE PAVIMENTATE TRA VIA OLMI E VIA LEONCAVALLO, ART. 21 D.L. 152/2021 \u2013 PIANI INTEGRATI \u2013 M5C2 \u2013 INVESTIMENTO 2.2. LIQUIDAZIONE ANTICIPAZIONE, AI SENSI DELL\u2019ART. 35 CO. 18 DEL D.LGS. N. 50/2016 A FAVORE DELL\u2019AZIENDA AGRICOLA CATTANEO SRL DI BERGAMO. CIG 9573046777 CUP J47B220000300006",
             "AFFIDAMENTO LAVORI DI RISTRUTTURAZIONE EDILIZIA DI IMMOBILI PUBBLICI DESTINATI ALLE ATTIVITA\u2018 SPORTIVE IN VIA PINI E VIA MOLISE - CUP J47H21001820001, CIG A0127622C5. INTERVENTO FINANZIATO DA NEXT GENERATION EU, NELL\u2019AMBITO DEL PNRR \u2013 M5C2 \u2013 INV. 2.1: INVESTIMENTI IN PROGETTI DI RIGENERAZIONE URBANA, VOLTI A RIDURRE FENOMENI DI EMARGINAZIONE E DEGRADO SOCIALE NONCH\u00C9 AL MIGLIORAMENTO DELLA QUALIT\u00C0 DEL DECORO URBANO E DEL TESSUTO SOCIALE E AMBIENTALE. PRESA D\u2019ATTO DELL\u2018AGGIUDICAZIONE A PROCEDURA NEGOZIATA, ESPERITA DALLA SUA DI CITTA\u2018 METROPOLITANA MILANO, A FAVORE DELLA SOCIETA\u2018 TEKNO GREEN SRL DI MELITO DI NAPOLI. ASSUNZIONE IMPEGNI DI SPESA ."
           ],
@@ -62711,7 +62641,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -62743,28 +62673,6 @@
                     {
                       "url": "https://rescaldina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20828423\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Determinazione n. 00909/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "PRESA D\u2019ATTO INIZIO SERVIZIO DIPENDENTE SIG. TADDEO GIUSEPPE GIORDANO \u2013 \u201CISTRUTTORE AMMINISTRATIVO/CONTABILE\u201D",
-                  "published_on": "2026-12-02",
-                  "documents": [
-                    {
-                      "url": "https://rescaldina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20779302\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00872/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE A SEGUITO DI SCORRIMENTO DI GRADUATORIA, A TEMPO INDETERMINATO E ORARIO PIENO \u2013 AREA ISTRUTTORI \u2013 PROFILO PROFESSIONALE AGENTE DI POLIZIA LOCALE, DA ASSEGNARE ALL\u2019AREA 3 POLIZIA LOCALE E ATTIVITA\u2019 ECONOMICHE",
-                  "published_on": "2026-12-02",
-                  "documents": [
-                    {
-                      "url": "https://rescaldina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20779295\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00868/2026",
                       "format": "P7M"
                     }
                   ]
@@ -64827,7 +64735,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 3,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -64842,48 +64750,6 @@
                     {
                       "url": "https://rosate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9266960\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "INVENTARIO 2024 MODELLO C",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE GRADUATORIA DEFINITIVA - ASSEGNAZIONE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI \u2013 AVVISO 10140/2024.",
-                  "published_on": "2024-12-12",
-                  "documents": [
-                    {
-                      "url": "https://rosate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8390296\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00505/2024",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://rosate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8390297\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione DG firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://rosate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8390298\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato Graduatoria Definitiva Avviso 10140",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE GRADUATORIA PROVVISORIA - ASSEGNAZIONE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI \u2013 AVVISO 10140/2024.",
-                  "published_on": "2024-11-27",
-                  "documents": [
-                    {
-                      "url": "https://rosate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8294825\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00472/2024",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://rosate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8294826\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Pubblicazione DG firma digitale",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://rosate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8294827\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Graduatoria provvisoria 1732636916689",
                       "format": "PDF"
                     }
                   ]
@@ -64916,7 +64782,7 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 4,
+              "item_count": 2,
               "files_not_loaded": 2,
               "items": [
                 {
@@ -64936,16 +64802,6 @@
                   ]
                 },
                 {
-                  "title": "APPROVAZIONE GRADUATORIA DEFINITIVA - ASSEGNAZIONE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI \u2013 AVVISO 8220/2023.",
-                  "published_on": "2024-01-05",
-                  "documents": []
-                },
-                {
-                  "title": "APPROVAZIONE GRADUATORIA PROVVISORIA - ASSEGNAZIONE UNITA\u0027 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI \u2013 AVVISO 8220/2023.",
-                  "published_on": "2023-12-20",
-                  "documents": []
-                },
-                {
                   "title": "PRESA D\u2019ATTO ISTANZA MANIFESTAZIONE DI INTERESSE A PARTECIPARE ALLA PROCEDURA PER LA CONCESSIONE IN USO DI LOCALI PRESSO STABILE COMUNALE DI V.LE RIMEMBRANZE N. 24 PER ATTIVITA\u2019 DI PUNTO PRELIEVI",
                   "published_on": "2024-05-21",
                   "documents": [
@@ -64961,8 +64817,6 @@
           ],
           "without_period": [
             "AVVISO PUBBLICO PER L\u2019ASSEGNAZIONE DELLE UNIT\u00C0 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI DISPONIBILI NELL\u2019AMBITO TERRITORIALE N. 1 \u2013 ABBIATEGRASSO LOCALIZZATE NEI COMUNI DI: ABBIATEGRASSO, ALBAIRATE, BESATE, CASSINETTA DI LUGAGNANO, CISLIANO, GAGGIANO, MORIMONDO, ROSATE, VERMEZZO CON ZELO DI PROPRIET\u00C0 DEI COMUNI E DI ALER MILANO.",
-            "GRADUATORIA DEFINITIVA",
-            "GRADUATORIA PROVVISORIA - ASSEGNAZIONE UNITA\u0027 ABITATIVE IN ROSATE - AVVISO N. 6200",
             "AVVISO PUBBLICO PER L\u2019ASSEGNAZIONE DELLE UNIT\u00C0 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI DISPONIBILI NELL\u2019AMBITO TERRITORIALE N. 1"
           ],
           "without_period_withheld": 0,
@@ -67332,7 +67186,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -67601,11 +67455,6 @@
                 {
                   "title": "APPROVAZIONE PIANO ATTUATIVO RELATIVO ALL\u2019AMBITO DI TRASFORMAZIONE AT3 DI VIA TOGLIATTI, VIA DELLA COOPERAZIONE E VIA DELLA SOLIDARIET\u00C0, CONFORME AGLI ATTI DEL PGT VIGENTE.",
                   "published_on": "2026-06-25",
-                  "documents": []
-                },
-                {
-                  "title": "APPROVAZIONE SCHEMA DI CONVENZIONE STIPULATA AI SENSI DELL\u2019ART. 25 COMMA 1QUATER DEL D. LGS. N. 285/1992 E S.M.I. (NUOVO CODICE DELLA STRADA) A REGOLAZIONE DEI RAPPORTI RELATIVI ALLA GESTIONE E ALLA MANUTENZIONE DEL MANUFATTO \u201CSOVRAPPASSO\u201D ESISTENTE A SCAVALCO DELLA VIABILITA\u2019 AUTOSTRADALE SITUATO ALLE PROGRESSIVA KM 21\u002B740 (CV. N\u00B0 14), ED INTERESSATI DA VIABILITA\u2019 SECONDARIA IN GESTIONE AL COMUNE DI ROZZANO.",
-                  "published_on": "2026-06-05",
                   "documents": []
                 },
                 {
@@ -77206,7 +77055,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -77276,22 +77125,6 @@
                     {
                       "url": "https://trezzanorosa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19868630\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Delibera di Giunta N.29 del 11/05/2026 firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ASSUNZIONE A TEMPO INDETERMINATO E A TEMPO PIENO DI UNA UNITA\u2019 DI PERSONALE IN QUALITA\u2019 DI \u201CISTRUTTORE AMMINISTRATIVO CONTABILE\u201D \u2013 AREA DEGLI ISTRUTTORI, MEDIANTE UTILIZZO DELLA GRADUATORIA CONCORSUALE DI ALTRO ENTE",
-                  "published_on": "2026-09-15",
-                  "documents": [
-                    {
-                      "url": "https://trezzanorosa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20356249\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00252 15 09 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://trezzanorosa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20356252\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00252/2026",
                       "format": "P7M"
                     }
                   ]

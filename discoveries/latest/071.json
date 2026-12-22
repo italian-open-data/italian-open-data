@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2188,8 +2188,7 @@
             }
           ],
           "without_period": [
-            "Ricognizione dell\u0027assetto organizzativo e funzionale e dell\u0027assegnazione delle risorse umane del Comune di Cagnano Varano \u2013 Approvazione dell\u0027Organigramma e del Funzionigramma dell\u0027Ente.",
-            "DECRETO NOMINA MESSO C.LE"
+            "Ricognizione dell\u0027assetto organizzativo e funzionale e dell\u0027assegnazione delle risorse umane del Comune di Cagnano Varano \u2013 Approvazione dell\u0027Organigramma e del Funzionigramma dell\u0027Ente."
           ],
           "without_period_withheld": 0,
           "withheld_formats": []

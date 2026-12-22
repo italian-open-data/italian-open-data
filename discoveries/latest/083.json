@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -29608,7 +29608,6 @@
           ],
           "without_period": [
             "Personale a Tempo Indeterminato \u00B7 Dotazione Organica",
-            "Dott. PIERLUIGI ANTONINO MARCELLO DAV\u00CC \u00B7 Dotazione Organica",
             "Francesco Briguglio \u00B7 Dotazione Organica"
           ],
           "without_period_withheld": 0,
@@ -30800,32 +30799,11 @@
                   ]
                 }
               ]
-            },
-            {
-              "period": "2021",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "NOMINA DELLA DOTT.SSA MARIA CATANZARO QUALE RESPONSABILE UNICO DEL PROGETTO (RUP) PER LA PROCEDURA DI CO-PROGETTAZIONE E GESTIONE IN PARTNERSHIP DEL PIANO DI INSERIMENTO ACCOGLIENTE (P.I.A.) DELL\u2019AREA INTERNA \u201CSANTA TERESA DI RIVA DELLE VALLI JONICHE\u201D \u2013 PR FSE\u002B SICILIA 2021-2027 \u2013 PRIORIT\u00C0 5 \u201CAZIONI SOCIALI INNOVATIVE\u201D",
-                  "published_on": "2026-11-06",
-                  "documents": [
-                    {
-                      "url": "https://santateresadiriva.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20610734\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Decreto n. 00015/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                }
-              ]
             }
           ],
           "without_period": [
             "RIMODULAZIONE E RICOMPOSIZIONE DELL\u0027UFFICIO STAFF DEL SINDACO",
             "APPROVAZIONE SCHEMA CONVENZIONE PER L\u2019 UTILIZZO DI PERSONALE AI SENSI DELL\u2019ART. 18 CCNL DEL 23.02.2026 \u2013 COMPARTO FUNZIONI LOCALI DIPENDENTE STRACUZZI",
-            "ATTUAZIONE DELLA PROGRESSIONE ECONOMICA ALL\u2019INTERNO DELLA CATEGORIA CON DECORRENZA DAL 01.01.2025. APPROVAZIONE GRADUATORIA PROVVISORIA",
             "CONGEDO STRAORDINARIO RETRIBUITO ART. 42, COMMA 5, D.LGS. N. 151/2001 \u2013 DIPENDENTE \u201COMISSIS\u201D, PROSECUZIONE DAL 19.10.2026 AL 24.10.2026.",
             "AUTORIZZAZIONE ESTENSIONE ORARIA N. 1 UNITA\u2019 DI PERSONALE \u2013 ASSEGNATA ALLA 1^ DIREZIONE AREA FINANZIARIA \u2013 AMMINISTRATIVA \u2013 AFFARI GENERALI \u2013 DAL 01.10.2026 AL 31.12.2026.",
             "AUTORIZZAZIONE ESTENSIONE ORARIA N. 1 UNITA\u2019 DI PERSONALE -ASSEGNATA ALLA 2^ DIREZIONE AREA PIANIFICAZIONE E GESTIONE DEL TERRITORIO \u2013 ATTIVITA\u2019 PRODUTTIVE \u2013 DAL 01.10.2026 AL 31.12.2026.",
@@ -30837,8 +30815,7 @@
             "DIPENDENTE \u201COMISSIS\u201D ULTERIORE RICHIESTA CONGEDO STRAORDINARIO DI CUI ALL\u2019ART. 42, COMMA 5, DLGS N. 151/2001.",
             "APPROVAZIONE VERBALE SELEZIONE INTERNA FINALIZZATO ALL\u0027INDIVIDUAZIONE DI PERSONALE INTERNO CON CONTRATTO A TEMPO INDETERMINATO E PARZIALE, DA TRASFORMARE A TEMPO PIENO",
             "APPROVAZIONE VERBALE SELEZIONE INTERNA FINALIZZATO ALL\u0027INDIVIDUAZIONE DI PERSONALE INTERNO CON CONTRATTO A TEMPO INDETERMINATO E PARZIALE, DA TRASFORMARE A TEMPO PIENO.",
-            "DIPENDENTE \u201COMISSIS\u201D, RISOLUZIONE RAPPORTO DI LAVORO E COLLOCAMENTO IN QUIESCENZA PER RAGGIUNTI LIMITI DI ETA\u2019 - DECORRENZA DAL 01/11/2026",
-            "NOMINA DEL RUP E D.L. DEI LAVORI DI RIPRISTINO DELLA CONDOTTA SOTTOMARINA A SERVIZIO DELL\u2019IMPIANTO DI DEPURAZIONE DI C.DA CATALMO"
+            "DIPENDENTE \u201COMISSIS\u201D, RISOLUZIONE RAPPORTO DI LAVORO E COLLOCAMENTO IN QUIESCENZA PER RAGGIUNTI LIMITI DI ETA\u2019 - DECORRENZA DAL 01/11/2026"
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oglianico"
+landing_page: https://www.comune.oglianico.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/piao-2026-2028-518864-31-1065-70296b7345f357453014d701ae3d12eb
+        declared_format: PDF
+      - url: https://www.comune.oglianico.to.it/it-it/download/allegato-1-al-piao-piano-triennale-corruzione-2026-2028-518866-31-1065-f5586acf253904e2f8f2379027bed520
+        declared_format: PDF
+      - url: https://www.comune.oglianico.to.it/it-it/download/allegato-2-al-piao-obiettivi-di-performance-518867-31-1065-e411903e7d3cfef175ec5e6f3a3b244b
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/piao-2025-2027-518880-31-1065-49c103ae2a7027a508086e5340c1a041
+        declared_format: PDF
+      - url: https://www.comune.oglianico.to.it/it-it/download/allegato-1-al-piao-piano-triennale-corruzione-2025-2027-518881-31-1065-f50b3ff601df76498470dafc79dd3563
+        declared_format: PDF
+      - url: https://www.comune.oglianico.to.it/it-it/download/allegato-2-al-piao-obiettivi-di-performance-2025-2027-518884-31-1065-17f73331d34ea6fbd7b1647f204166bb
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.oglianico.to.it/it-it/download/piao-2024-2026-518902-31-1065-99a62d1da8c0b67470b78e60b75fd3f8
+        declared_format: PDF
+      - url: https://www.comune.oglianico.to.it/it-it/download/allegato-1-al-piao-piano-triennale-corruzione-2024-2026-518905-31-1065-952519200c63c65055d6e8e489c3612d
+        declared_format: PDF
+      - url: https://www.comune.oglianico.to.it/it-it/download/allegato-2-al-piao-obiettivi-di-performance-2024-2026-518904-31-1065-7bc7a007bf6f2eeb4647f0a46cc8a64c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

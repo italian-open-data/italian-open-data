@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caluso"
+landing_page: https://comune.caluso.to.it/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/9.a-ALLEGATO-A.1-Risorse-accantonate.pdf
+        declared_format: PDF
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/9.b-ALLEGATO-A.2-Risorse-vincolate.pdf
+        declared_format: PDF
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/9.c-ALLEGATO-A.3-Risorse-destinate-agli-investimenti.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/1.-REND-2025-GESTIONE-DELLE-ENTRATE.pdf
+        declared_format: PDF
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/2.-REND-2025-GESTIONE-DELLE-SPESE.pdf
+        declared_format: PDF
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/3.-REND-2025-RIEPILOGO-GENERALE-DELLE-ENTRATE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2025/11/RENDICONTO-2024-1.zip
+        declared_format: ZIP
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2025/11/RENDICONTO-DEL-GESTIONE-2024-PRESENTAZIONE-POWER-POINT.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

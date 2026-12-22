@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saluggia"
+landing_page: https://comune.saluggia.vc.it/trasparenza/dati-sui-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://comune.saluggia.vc.it/wp-content/uploads/sites/79/2026/10/3-trim-pagamenti.xlsx
+        declared_format: XLSX
+  - period: "2026-Q2"
+    distributions:
+      - url: https://comune.saluggia.vc.it/wp-content/uploads/sites/79/2026/07/Pagamenti2026-Comune-di-Saluggia-2-trimestre.xls
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://comune.saluggia.vc.it/wp-content/uploads/sites/79/2026/04/Dati-sui-pagamenti-1-trim-2026.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

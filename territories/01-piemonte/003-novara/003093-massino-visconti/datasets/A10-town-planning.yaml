@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Massino Visconti"
+landing_page: https://www.comune.massinovisconti.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.massinovisconti.no.it/it-it/download/individuazione-delle-aree-assimilabili-a-zone-omogenee-a-e-b-del-d-m-1444-1968-rappresentate-su-433792-31-51-9423ec0a53fcff6a0c8d68b76f96cfb2
+        declared_format: PDF
+      - url: https://www.comune.massinovisconti.no.it/it-it/download/norme-tecniche-di-attuazione-433780-31-51-5f86664dcf294e28a64f460f70da5787
+        declared_format: PDF
+      - url: https://www.comune.massinovisconti.no.it/it-it/download/prgc-carta-di-sintesi-dell-idoneita-all-utilizzazione-urbanistica-433783-31-51-62523647538262514ab5c01707bbae9b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

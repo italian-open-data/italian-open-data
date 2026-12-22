@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barone Canavese"
+landing_page: https://www.comune.barone.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.barone.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-3-trimestre-2026-520075-31-918-1ea8dad41d06c1f4f7a762246d53d431
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.barone.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-2-trimestre-2026-504253-31-918-813d6ecead9c84f0bfcea31365d1dd1e
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.barone.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-1-trimestre-2026-504252-31-918-5fe5d1952c36aa86668df8a7721cc08b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

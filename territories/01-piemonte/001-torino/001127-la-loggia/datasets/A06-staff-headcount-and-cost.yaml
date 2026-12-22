@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di La Loggia"
+landing_page: https://www.comune.laloggia.to.it/servizi/amministrazione-trasparente-dett/37/Dotazione-organica/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.laloggia.to.it/cgi-bin/trasparenza/0609202595414_COMUNE_DI_LA_LOGGIA.pdf
+        declared_format: PDF
+      - url: https://www.comune.laloggia.to.it/cgi-bin/trasparenza/0609202510912_COMUNE_DI_LA_LOGGIA.pdf
+        declared_format: PDF
+      - url: https://www.comune.laloggia.to.it/cgi-bin/trasparenza/10312023115442_COMUNE_DI_LA_LOGGIA.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.laloggia.to.it/cgi-bin/trasparenza/0609202595326_COMUNE_DI_LA_LOGGIA.pdf
+        declared_format: PDF
+      - url: https://www.comune.laloggia.to.it/cgi-bin/trasparenza/060920251090_COMUNE_DI_LA_LOGGIA.pdf
+        declared_format: PDF
+      - url: https://www.comune.laloggia.to.it/cgi-bin/trasparenza/10312023114014_COMUNE_DI_LA_LOGGIA.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.laloggia.to.it/cgi-bin/trasparenza/1030202313317_COMUNE_DI_LA_LOGGIA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'Delibera GC n. 78 del 28.09.2023. Revisione della struttura organizzativa dell'Ente · Accedi alla sezione dedicata'. Adapter note: 10 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

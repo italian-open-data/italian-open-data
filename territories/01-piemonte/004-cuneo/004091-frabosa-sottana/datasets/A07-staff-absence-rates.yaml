@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frabosa Sottana"
+landing_page: https://www.comune.frabosa-sottana.cn.it/amministrazione-trasparente/sezioni/614674-tassi-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2017-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/550810/AnalisiDati2017.csv
+        declared_format: CSV
+  - period: "2016-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/550808/AnalisiDati2016.csv
+        declared_format: CSV
+  - period: "2015-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/550809/Assenze%202015%20AnalisiDati2015.csv
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

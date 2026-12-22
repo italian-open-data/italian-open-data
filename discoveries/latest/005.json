@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -26461,20 +26461,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "NOMINA COMMISSIONE EDILIZIA 2019 \u00B7 Pianificazione e governo del territorio",
-                  "published_on": "2019-07-24",
-                  "documents": [
-                    {
-                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/DS-NOMINACOMMISSIONEEDILIZIA2019-00255.pdf",
-                      "name": "NOMINA COMMISSIONE EDILIZIA 2019",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "CRITERI RILASCIO AUTORIZZAZIONI COMMERCIO TAVOLA 1 \u00B7 Pianificazione e governo del territorio",
                   "published_on": "2020-02-17",
@@ -38641,31 +38630,9 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "Lavori manutenzione strada Piani - Nomina RUP \u00B7 Lavori 2023",
-                  "published_on": "2025-12-17",
-                  "documents": [
-                    {
-                      "url": "https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Lavori%20manutenzione%20strada%20Piani%20-%20Nomina%20RUP.pdf",
-                      "name": "Lavori manutenzione strada Piani - Nomina RUP",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Lavori riqualificazione urbana abbattimento barriere architettoniche - Nomina RUP \u00B7 Lavori 2023",
-                  "published_on": "2025-12-17",
-                  "documents": [
-                    {
-                      "url": "https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Lavori%20riqualificazione%20urbana%20abbattimento%20barriere%20architettoniche%20-%20Nomina%20RUP.pdf",
-                      "name": "Lavori riqualificazione urbana abbattimento barriere architettoniche - Nomina RUP",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "Riqualificazione energetica Municipio tramite coibentazione tetto e sostituzione serramenti - Nomina RUP \u00B7 Lavori 2023",
                   "published_on": "2025-12-17",
@@ -60293,7 +60260,6 @@
             }
           ],
           "without_period": [
-            "rideterminazione rapporto lavoro partime dott.ssa Bianco",
             "dimostrazione capacit assunzionale",
             "ricognizione annuale_002",
             "01032019102333_COMUNE_DI_MOMBARUZZO 2 \u00B7 costo personale a tempo indeterminato"
@@ -60517,7 +60483,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 10,
+              "item_count": 9,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -60583,17 +60549,6 @@
                       "url": "https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/affidamento%20lavori.doc",
                       "name": "affidamento lavori",
                       "format": "DOC"
-                    }
-                  ]
-                },
-                {
-                  "title": "Affidamento progettazione direzione lavori e nomina Rup \u00B7 Opere pubbliche 2024",
-                  "published_on": "2024-05-30",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.mombaruzzo.at.it/portals/1760/SiscomArchivio/8/D4-2023-00026%20direttore%20lavori%20rupDOC.pdf",
-                      "name": "Affidamento progettazione direzione lavori e nomina Rup",
-                      "format": "PDF"
                     }
                   ]
                 },
@@ -63801,7 +63756,7 @@
               "period": "2022",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -63822,17 +63777,6 @@
                     {
                       "url": "https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/MODIFICAFABBISOGNOTRIENNALEDGC38_001.rar",
                       "name": "MODIFICA FABBISOGNO TRIENNALE 2022-2024",
-                      "format": "RAR"
-                    }
-                  ]
-                },
-                {
-                  "title": "UTILIZZO GRADUATORIA CONCORSO ALTRO ENTE.",
-                  "published_on": "2022-09-16",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.monale.at.it/portals/1838/SiscomArchivio/8/GC-2022-00045.rar",
-                      "name": "UTILIZZO GRADUATORIA CONCORSO ALTRO ENTE.",
                       "format": "RAR"
                     }
                   ]
@@ -86587,9 +86531,7 @@
               ]
             }
           ],
-          "without_period": [
-            "Nomina RUP \u00B7 PNRR - Piano Nazionale di Ripresa e Resilienza"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -96015,32 +95957,11 @@
         },
         {
           "dataset": "A11",
-          "outcome": "found",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=90745\u0026Portale=10140"
           ],
-          "editions": [
-            {
-              "period": "current",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "Nomina responsabile del Servizio Ambiente e Tutela del Territorio \u00B7 Informazioni ambientali",
-                  "published_on": "2019-08-30",
-                  "documents": [
-                    {
-                      "url": "https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/NOMINARESPONSABILESERVIZIOAMBIENTEETUTELADELTERRITORIO_001.PDF",
-                      "name": "Nomina responsabile del Servizio Ambiente e Tutela del Territorio",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
+          "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []

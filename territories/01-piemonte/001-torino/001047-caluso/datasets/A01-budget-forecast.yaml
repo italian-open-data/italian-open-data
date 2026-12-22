@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caluso"
+landing_page: https://comune.caluso.to.it/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/9.2-AllegatoB_FondoPluriennaleVincolato_Esercizio2027.pdf
+        declared_format: PDF
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/10.2-AllegatoC_FondoCreditiDubbiaEsigibilita_Esercizio2027.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/01/2019_Delibera-GC-126-e-Allegati.pdf
+        declared_format: PDF
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/01/2020_Delibera-GC-36.zip
+        declared_format: ZIP
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/01/2020_Delibera-GC-38.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/2-BIL-2025-ENTRATE.pdf
+        declared_format: PDF
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/3-BIL-2025-SPESE.pdf
+        declared_format: PDF
+      - url: https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/05/4-BIL-2025-RIEPILOGO-GENERALE-ENTRATE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

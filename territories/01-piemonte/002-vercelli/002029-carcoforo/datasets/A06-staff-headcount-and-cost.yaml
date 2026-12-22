@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carcoforo"
+landing_page: https://www.comune.carcoforo.vc.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.carcoforo.vc.it/it-it/download/conto-annuale-del-personale-del-2025-516235-31-264-1d8a4ad9b4c948f72a5bbf4d9ca78229
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.carcoforo.vc.it/it-it/download/conto-annuale-del-personale-2024-516233-31-264-e8a7780150af755cb96325e6a2c6902f
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.carcoforo.vc.it/it-it/download/conto-annuale-del-personale-2023-516227-31-264-3bd65873ef57b8c9692660fe21a8a256
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

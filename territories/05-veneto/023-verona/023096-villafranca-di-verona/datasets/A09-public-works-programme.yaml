@@ -13,4 +13,4 @@ other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-20
-  notes: "Publications found, but their titles give no period (e.g. 'LAVORI FINANZIATI DALL'ART. 1 COMMA 411 DELLA LEGGE N. 234 DEL 30/12/2021'): set the periods by hand. Adapter note: first page of 2 read (newest publications). Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  notes: "Publications found (latest: 2024), but no file or page of theirs has an address a program can read. Adapter note: first page of 2 read (newest publications). Proposed by iod discover on 2026-12-20: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Chiaverano"
+landing_page: https://comune.chiaverano.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.chiaverano.to.it/it-it/download/chiarimento-relazione-incidenza-331563-31-972-07a41130b49321a2dec82cdb6f4599a4
+        declared_format: PDF
+      - url: https://comune.chiaverano.to.it/it-it/download/convenzione-331561-31-972-10c7ce2e898414b1341b94495076a839
+        declared_format: PDF
+      - url: https://comune.chiaverano.to.it/it-it/download/indagine-geognostica-relativa-alla-costruzione-di-n-2-case-di-civile-abitazione-in-chiaverano-331547-31-972-6fb088ed53f4578a5488bd6f26ea2ec5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

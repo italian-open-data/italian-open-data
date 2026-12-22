@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8117,7 +8117,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 11,
+              "item_count": 10,
               "files_not_loaded": 3,
               "items": [
                 {
@@ -8458,22 +8458,6 @@
                       "url": "https://cabras.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14779083\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "inserzione BURAS",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "PROCEDURA NEGOZIATA SENZA BANDO PER L\u0027AFFIDAMENTO DI INCARICO PROFESSIONALE DEL SERVIZIO DI URBANISTICA ED ARCHITETTURA PAESAGGISTICA PER LA REDAZIONE DEL PIANO PARTICOLAREGGIATO DEL CENTRO DI PRIMA E ANTICA FORMAZIONE DEL COMUNE DI CABRAS E FRAZIONE DI SOLANAS. AGGIUDICAZIONE APPALTO IN FAVORE DEL COSTITUENDO RTP PLANS SRL\u2013 GEOLOGO MARIO NONNE \u2013 ING. IDRAULICO VITTORIA GIOVANNA PIRODDI C.I.G. 9270277A94 C.U.P.C82E20000220002",
-                  "published_on": "2023-07-05",
-                  "documents": [
-                    {
-                      "url": "https://cabras.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14748347\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Proposta Determine PROCEDURA NEGOZIATA SENZA BANDO PER L\u0027AFFIDAMENTO DI INCARICO PROFESSIONALE DEL SERVIZIO DI URBANISTICA ED ARCHITETTURA PAESAGGISTICA PER LA REDAZIONE DEL PIANO PARTICOLAREGGIATO DEL CENTRO DI PRIMA E ANTICA FORMAZIONE DEL COMUNE DI CABRAS E FRAZIONE DI SOLANAS. AGGIUDICAZIONE APPALTO IN FAVORE DEL COSTITUENDO RTP PLANS\u2013 GEOLOGO MARIO NONNE \u2013 ING. IDRAULICO VITTORIA GIOVANNA PIRODDI C.I.G. 9270277A94 C.U.P.C82E20000220002",
-                      "format": "DOC"
-                    },
-                    {
-                      "url": "https://cabras.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14748348\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione PGT n. 00157/2022",
-                      "format": "P7M"
                     }
                   ]
                 },

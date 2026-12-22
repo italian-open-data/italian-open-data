@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -12926,7 +12926,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 4,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -13097,22 +13097,6 @@
                       "format": "P7M"
                     }
                   ]
-                },
-                {
-                  "title": "APPROVAZIONE GRADUATORIA FINALE RELATIVA ALLA PROCEDURA VALUTATIVA, RISERVATA AL PERSONALE INTERNO DEL COMUNE DI CERVIGNANO D\u2019ADDA INQUADRATO NELL\u2019AREA DEGLI ISTRUTTORI, FINALIZZATA ALLA PROGRESSIONE VERTICALE AI SENSI DELL\u2019ARTICOLO 13, COMMA 6, DEL CCNL DEL 16/11/2022 DI N. 1 (UNA) UNITA\u2019 DI FUNZIONARIO ED EQ DA ASSEGNARE AL SERVIZIO CONTABILE FINANZIARIO.",
-                  "published_on": "2025-12-11",
-                  "documents": [
-                    {
-                      "url": "https://cervignanodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24870387\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00354 09 12 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://cervignanodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24870390\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00354/2025",
-                      "format": "P7M"
-                    }
-                  ]
                 }
               ]
             },
@@ -13205,8 +13189,6 @@
           ],
           "without_period": [
             "PROCEDURA VALUTATIVA RISERVATA AL PERSONALE INTERNO DEL COMUNE DI CERVIGNANO D\u2019ADDA INQUADRATO NELL\u2019AREA DEGLI ISTRUTTORI, FINALIZZATA ALLA PROGRESSIONE VERTICALE AI SENSI DELL\u2019ARTICOLO 13, COMMA 6 DEL CCNL DEL 16/11/2022 DI N. 1 (UNA) UNITA\u2019 DI FUNZIONARIO ED E.Q. DA SSEGNARE AL SERVIZIO CONTABILE FINANZIARIO - AMMISSIONE/ESCLUSIONE CANDIDATI.",
-            "CONFERIMENTO INCARICO A TITOLO GRATUITO A LAVORATORE PRIVATO IN QUIESCENZA - ING. GIOVANNI OLDINI - , AI SENSI DELL\u0027ART. 5, COMMA 9 DEL D.L. N. 95/2012 COME NOVELLATO DALL\u0027ART. 6 COMMA 2 DEL D.L. N. 90/2014.",
-            "ASSUNZIONE ISTRUTTORE AMMINISTRATIVO EX CAT. C - A TEMPO PIENO E INDETERMINATO - DA ASSEGNARE AL SETTORE AFFARI GENERALI - SERVIZI ALLA PERSONA - SERVIZI URP - MEDIANTE UTILIZZO GRADUATORIA VIGENTE DELL\u0027UNIONE NORD LODIGIANO.",
             "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE"
           ],
           "without_period_withheld": 0,
@@ -13628,14 +13610,11 @@
             "CUP E62F22000520004 \u2013 CIG 957994872D \u2013 LAVORI DI MANUTENZIONE STRAORDINARIA DEI LOCALI INTERNI EX SCUOLA PRIMARIA DI VIA ROMA. AGGIUDICATARIO : SOCIETA\u2019 EDIL A.G.A. DI G.A.A. CON SEDE IN CASALETTO LODIGIANO (LO) - P.IVA 05558560966. APPROVAZIONE STATO AVANZAMENTO LAVORI N. 1 CORRISPONDENTE AL FINALE",
             "CUP: E64J22001020001 CIG 9878969F1A \u2013 FINANZIAMENTO PNRR MISSIONE 2 COMPONENTE 4 INVESTIMENTO 2.2.. LAVORI DI EFFICIENTAMENTO ENERGETICO IMPIANTO TERMICO \u2013 RIFACIMENTO CENTRALE TERMICA DEL CAMPO DI CALCIO \u201CGARBIELLO\u201D. AGGIUDICAZIONE ALLA SOCIET\u00C0 IDROTERMICA GENERALE SERVIZI DI MARTINELLI FERRUCCIO E MIRKO SRL CON SEDE IN SAN GIULIANO MILANESE (MI), IN VIA COMO, CIVICO 3/5 C.F. E P.IVA 13005730158.",
             "CIG 9895768616 - LAVORI DI MANUTENZIONE ORDINARIA E MESSA IN SICUREZZA IMPIANTO ELETTRICO EX SCUOLA PRIMARIA DI VIA ROMA. AGGIUDICAZIONE ALLA SOCIETA\u2019 F.LLI POZZOLI S.N.C. DI POZZOLI MARIO E POZZOLI MAURIZIO CON SEDE IN DRESANO (MI) VIA DELLE INDUSTRIE, 11/F \u2013 P.IVA 06344970154",
-            "CUP E65F21004750006 \u2013 LOTTO 1 CIG. 9409494018 \u2013 EX SCUOLA PRIMARIA DI VIA ROMA: LAVORI DI MANUTENZIONE STRAORDINARIA CON RIMOZIONE COPERTURA IN FIBROCEMENTO E SUCCESSIVO RIFACIMENTO. AGGIUDICATARIO: SOCIETA\u2019 FASANI CO.PROG. DI GEOM. ALBERTO FASANI SRL CON SEDE IN CASTIRAGA VIDARDO (LO) \u2013 P.IVA 05607140968 \u2013 APPROVAZIONE CERTIFICATO DI REGOLARE ESECUZIONE LOTTO 1",
             "CIG 9895768616 AFFIDAMENTO DIRETTO LAVORI DI MANUTENZIONE ORDINARIA E MESSA IN SICUREZZA IMPIANTO ELETTRICO EX SCUOLA PRIMARIA DI VIA ROMA. DETERMINA A CONTRARRE E CONTESTUALE APPROVAZIONE DOCUMENTAZIONE DI GARA.",
             "CIG Z0E3B9805F \u2013 LAVORI DI MANUTENZIONE ORDINARIA EX SCUOLA PRIMARIA DI VIA ROMA. AGGIUDICAZIONE IN FAVORE DELLA SOCIETA\u2019 EDIL A.G.A. DI G.A.A. CON SEDE IN CASALETTO LODIGIANO (LO) - P.IVA 05558560966",
             "CUP: E64J22001020001 CIG 9878969F1A \u2013 FINANZIAMENTO PNRR MISSIONE 2 COMPONENTE 4 INVESTIMENTO 2.2.. AFFIDAMENTO DIRETTO LAVORI DI EFFICIENTAMENTO ENERGETICO IMPIANTO TERMICO \u2013 RIFACIMENTO CENTRALE TERMICA DEL CAMPO DI CALCIO \u201CGARBIELLO\u201D. DETERMINA A CONTRARRE E CONTESTUALE APPROVAZIONE DOCUMENTAZIONE DI GARA.",
-            "CUP E65F21004750006 \u2013 LOTTO 1 CIG. 9409494018 \u2013 EX SCUOLA PRIMARIA DI VIA ROMA: LAVORI DI MANUTENZIONE STRAORDINARIA CON RIMOZIONE COPERTURA IN FIBROCEMENTO E SUCCESSIVO RIFACIMENTO. AGGIUDICATARIO: SOCIETA\u2019 FASANI CO.PROG. DI GEOM. ALBERTO FASANI SRL CON SEDE IN CASTIRAGA VIDARDO (LO) \u2013 P.IVA 05607140968 \u2013 APPROVAZIONE STATO AVANZAMENTO LAVORI N. 2 CORRISPONDENTE AL FINALE DEL LOTTO 1",
             "CUP E62F22000520004 \u2013 CIG 957994872D \u2013 LAVORI DI MANUTENZIONE STRAORDINARIA DEI LOCALI INTERNI EX SCUOLA PRIMARIA DI VIA ROMA. AGGIUDICATARIO SOCIETA\u2019 EDIL A.G.A. DI G.A.A. CON SEDE IN CASALETTO LODIGIANO (LO) - P.IVA 05558560966 \u2013 AUTORIZZAZIONE AL SUBAPPALTO",
             "CUP E62F22000520004 \u2013 CIG 957994872D \u2013 LAVORI DI MANUTENZIONE STRAORDINARIA DEI LOCALI INTERNI EX SCUOLA PRIMARIA DI VIA ROMA. APPROVAZIONE DEL VERBALE DI GARA E AGGIUDICAZIONE IN FAVORE DELLA SOCIETA\u2019 EDIL A.G.A. DI G.A.A. CON SEDE IN CASALETTO LODIGIANO (LO) - P.IVA 05558560966",
-            "CUP E65F21004750006 \u2013 LOTTO 1 CIG. 9409494018 \u2013 EX SCUOLA PRIMARIA DI VIA ROMA: LAVORI DI MANUTENZIONE STRAORDINARIA CON RIMOZIONE COPERTURA IN FIBROCEMENTO E SUCCESSIVO RIFACIMENTO. AGGIUDICATARIO: SOCIETA\u2019 FASANI CO.PROG. DI GEOM. ALBERTO FASANI SRL CON SEDE IN CASTIRAGA VIDARDO (LO) \u2013 P.IVA 05607140968 \u2013 APPROVAZIONE STATO AVANZAMENTO LAVORI N. 1 DEL LOTTO 1",
             "CUP: E61B21012900006 \u2013 CIG: Z823725FFA \u2013LAVORI DI REALIZZAZIONE DI UN\u2019AREA SKYFITNESS (CALISTHENICS \u0026 FITNESS) CONFIGURAZIONE \u201CMEDIUM\u201D NELL\u2019AREA ADIBITA A CENTRO RICREATIVO IN VIA FANFULLA 2 \u2013 AGGIUDICATARIO: STEBO AMBIENTE S.R.L. DI GARGAZZONE (BZ) P.IVA 01432260212\u2019 \u2013 APPROVAZIONE CERTIFICATO DI REGOLARE ESECUZIONE"
           ],
           "without_period_withheld": 0,
@@ -15108,7 +15087,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -15123,17 +15102,6 @@
                     {
                       "url": "https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19601671\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "STATO PATRIMONIALE0",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DETERMINAZIONE DEL RESPONSABILE DEL SERVIZIO N. 12:APPROVAZIONE GRADUATORIA DEFINITIVA DEL BANDO PER L\u2019ASSEGNAZIONE IN LOCAZIONE DI ALLOGGI SOCIALI COMUNALI DESTINATI AGLI ANZIANI",
-                  "published_on": "2026-02-13",
-                  "documents": [
-                    {
-                      "url": "https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19352006\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "GraduatoriaBando2025",
                       "format": "PDF"
                     }
                   ]
@@ -15203,7 +15171,6 @@
             }
           ],
           "without_period": [
-            "DETERMINAZIONE DEL RESPONSABILE DEL SERVIZIO N. 17 DEL 09.02.206: APPROVAZIONE GRADUATORIA DEFINITIVA DEGLI ASPIRANTI ALL\u2019ASSEGNAZIONE IN LOCAZIONE DEGLI ALLOGGI SOCIALI DI PROPRIET\u00C0 COMUNALE DESTINATI AI NUCLEI FAMILIARI DEBOLI.",
             "DELIBERAZIONE GIUNTA COMUNALE NR.88 DEL 12.11.2025: RICOGNIZIONE DEGLI IMMOBILI DI PROPRIET\u00C0 COMUNALE SUSCETTIBILI DI ALIENAZIONE VALORIZZAZIONE, AI SENSI DELL\u2019ART. 58 DEL DL NR. 112/2008 CONVERTITO CON MODIFICAZIONI DALLA LEGGE N. 133/2008.",
             "DELIBERAZIONE CONSIGLIO COMUNALE NR.4 DEL 16.04.2025: SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE A MEZZO DI RETE URBANA NEL TERRITORIO COMUNALE DI FOMBIO \u2013 APPROVAZIONE MODIFICA CONTRATTUALE A NORMA DELL\u2019ART. 189 DEL D.LGS. N. 36/2023.",
             "DELIBERAZIONE CONSIGLIO COMUNALE NR.2 DEL 16.04.2025:ISTITUZIONE VINCOLO A BOSCO SU AREA A VERDE PUBBLICO ATTREZZATO \u201CLAGHETTO TRAVACON\u201D \u2013 ATTO DI INDIRIZZO AI SENSI DELL\u2019ART. 42 DELLA L.R. N.31/2008.",
@@ -15212,8 +15179,6 @@
             "DELIBERAZIONE GIUNTA COMUNALE NR.50 DEL 26.06.2024: PIANO ATTUATIVO DI INIZIATIVA PRIVATA CONFORME AL VIGENTE P.G.T. IN VIA EMILIA N. 2 \u2013 APPROVAZIONE PROGETTO ESECUTIVO DI NUOVA COSTRUZIONE DELLA RETE FOGNARIA DI SCARICO ACQUE NERE IN FREGIO A VIA EMILIA FINO ALLA CONNESSIONE CON L\u2019ESISTENTE PUBBLICA FOGNATURA.",
             "DELIBERAZIONE GIUNTA COMUNALE NR.44 DEL 17.05.2024:IMMOBILE DI PROPRIET\u00C0 COMUNALE SITO IN VIA DUCA D\u2019AOSTA,27 DESTINATO A SERVIZI PER L\u2019ISTRUZIONE \u2013 DETERMINAZIONE CRITERI PER L\u2019AFFIDAMENTO IN GESTIONE. APPROVAZIONE AVVISO DI MANIFESTAZIONE DI INTERESSE.",
             "BANDO PER L\u2019ASSEGNAZIONE IN LOCAZIONE DI ALLOGGIO SOCIALE DI PROPRIETA\u2019 COMUNALE SITUATO IN VIA ROMA 2/4",
-            "DELIBERAZIONE GIUNTA COMUNALE NR.52 DEL 27.04.2023: APPROVAZIONE BANDO PER LA FORMAZIONE DI UNA GRADUATORIA FINALIZZATA ALL\u0027ASSEGNAZIONE IN LOCAZIONE DI ALLOGGIO DENOMINATA \u201CCASA DEL CUSTODE\u201D NELL\u2019AMBITO DEGLI ALLOGGI PUBBLICI DI PROPRIET\u00C0 COMUNALE (SERVIZI ABITATIVI PUBBLICI).",
-            "DELIBERAZIONE GIUNTA COMUNALE NR.101 DEL 12.10.2022: APPROVAZIONE BANDO PER LA FORMAZIONE DI UNA GRADUATORIA FINALIZZATA ALL\u0027ASSEGNAZIONE IN LOCAZIONE DI ALLOGGI SOCIALI (SERVIZI ABITATIVI SOCIALI SAS) NELL\u2019AMBITO DEGLI ALLOGGI PUBBLICI DI PROPRIET\u00C0 COMUNALE.",
             "DELIBERAZIONE GIUNTA COMUNALE NR.45 DEL 28.04.2022: SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE A MEZZO DI RETE URBANA NEL TERRITORIO COMUNALE DI FOMBIO \u2013 AUTORIZZAZIONE ALL\u2019ESECUZIONE DELLE OPERE SOSTITUTIVE E PRESA D\u2019ATTO AI SENSI DELL\u2019ART. 9 DEL VIGENTE CONTRATTO DI SERVIZIO.",
             "DETERMINAZIONE AREA TECNICA N. 51 DEL 06/04/2022 - CUP N. C51B21001480004 - CIG N. Z6535EAE6F E N. 91772656A7 - ACQUISIZIONE BENE IMMOBILE IN VIA ROMA IN ATTUAZIONE ALLA DELIBERAZIONE CONSIGLIO COMUNALE N. 20/2021"
           ],
@@ -16703,7 +16668,6 @@
             "BANDO PER L\u0027ASSEGNAZIONE IN LOCAZIONE DI IMMOBILE ED AREE ESTERNE DI PERTINENZA DI PROPRIETA\u0027 COMUNALI DENOMINATO \u0022LE DUE COLOMBE\u0022. PRESA D\u0027ATTO GARA DESERTA.",
             "RETTIFICA PER MERO ERRORE MATERIALE DI TRASCRIZIONE DELLA QUOTA A BASE DI GARA RELATIVA AL BANDO DI GARA PER L\u0027ASSEGNAZIONE IN LOCAZIONE DI IMMOBILE ED AREE ESTERNE DI PERTINENZA DI PROPRIETA\u0027 COMUNALI DENOMINATO \u0022LE DUE COLOMBE\u0022",
             "IMPEGNO DI SPESA PER ULTERIORE INTERVENTO STRAORDINARIO ALL\u0027ASCENSORE DEL CENTRO POLIFUNZIONALE \u0022LE DUE COLOMBE\u0022. CIG. ZC21CA56FB.",
-            "ALIENAZIONE DELMAPPALE 276 DEL FOGLIO 1 DI MQ. 17 CIRCA. AGGIUDICAZIONE ALLA SIG.RA PAPETTI MARGHERITA E DETERMINAZIONI CONSEGUENTI.",
             "IMPEGNO DI SPESA PER RIPARAZIONE VEICOLO DI PROPRIETA\u0027 COMUNALE (VEM OPEN TARGA EZ838F). CIG. Z193166140.",
             "APPROVAZIONE DEL BANDO PER L\u0027ASSEGNAZIONE IN LOCAZIONE ANNUALE DI UNA UNITA\u0027 IMMOBILIARE AD USO DIVERSO DA ABITAZIONE DENOMINATO \u0022EX EDICOLA\u0022."
           ],
@@ -19877,7 +19841,6 @@
             "ASSUNZIONE A TEMPO PIENO ED INDETERMINATO DI NR. 01 AGENTE DI POLIZIA LOCALE - AREA ISTRUTTORI",
             "RECESSO UNILATERALE DALLA CONVENZIONE PER LA GESTIONE ASSOCIATA DEL SERVIZIO DI SEGRETERIA COMUNALE (FIGURA DEL SEGRETARIO COMUNALE) TRA I COMUNI DI MIRADOLO TERME, MALEO, GUARDAMIGLIO, CAVENAGO D\u0027ADDA E SAN FIORANO",
             "CONVENZIONE PER LA GESTIONE ASSOCIATA DEL SERVIZIO DI SEGRETERIA COMUNALE (FIGURA DEL SEGRETARIO COMUNALE) TRA I COMUNI DI MIRADOLO TERME, GUARDAMGLIO, CAVENAGO D\u0027ADDA , SAN FIORANO E MALEO - IMPEGNO DI SPESA E LIQUIDAZIONE PERIODICA",
-            "UTILIZZAZIONE GRADUATORIE DI ALTRI ENTI - ATTO DI INDIRIZZO",
             "ASSUNZIONE CON RAPPORTO DI LAVORO A TEMPO PIENO E INDETERMINATO DI N. 1 UNITA\u0027 AREA DEGLI ISTRUTTORI (EX CATEGORIA C) - PROFILO PROFESSIONALE AMMINISTRATIVO - DA ASSEGNARE ALLA MACROAREA 1 \u2013 SERVIZIO AFFARI GENERALI: SERVIZI DEMOGRAFICI- CCNL 16.11.2022 FUNZIONI LOCALI - POSIZIONE ECONOMICA C1 \u2013 MEDIANTE MOBILITA\u0027 VOLONTARIA ESTERNA",
             "APPROVAZIONE CONVENZIONE TRA LA PROVINCIA DI LODI ED IL COMUNE DI GUARDAMIGLIO PER L\u2019ESERCIZIO DELLA FUNZIONE DI ORGANIZZAZIONE E GESTIONE DEI CONCORSI E SELEZIONE DEL PERSONALE (ART.1, COMMA 88, L.N.56/2014)"
           ],
@@ -25902,7 +25865,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 36,
+              "item_count": 34,
               "files_not_loaded": 31,
               "items": [
                 {
@@ -26099,10 +26062,6 @@
                   "documents": []
                 },
                 {
-                  "title": "APPROVAZIONE NUOVA GRADUATORIA PER L\u2019ASSEGNAZIONE E GESTIONE DEGLI ORTI URBANI \u00B7 2022",
-                  "documents": []
-                },
-                {
                   "title": "ADOZIONE NUOVO REGOLAMENTO EDILIZIO COMUNALE \u00B7 2022",
                   "documents": []
                 },
@@ -26112,10 +26071,6 @@
                 },
                 {
                   "title": "APPROVAZIONE NUOVO REGOLAMENTO EDILIZIO COMUNALE \u00B7 2022",
-                  "documents": []
-                },
-                {
-                  "title": "BANDO PUBBLICO PER LA FORMAZIONE DI NUOVA GRADUATORIA PER ASSEGNAZIONE DI ORTI URBANI GIA\u2019 REALIZZATI O EVENTUALMENTE DA REALIZZARSI NEL TERRITORIO COMUNALE \u00B7 2022",
                   "documents": []
                 },
                 {
@@ -29154,7 +29109,6 @@
             }
           ],
           "without_period": [
-            "DECRETO NOMINA MESSO COMUNALE",
             "INCARICHI ESTERNI CONFERITI AI DIPENDENTI."
           ],
           "without_period_withheld": 0,
@@ -32962,7 +32916,7 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -32973,17 +32927,6 @@
                       "url": "https://sanmartinoinstrada.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22037765\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Immobili anno 2023",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "APPROVAZIONE GRADUATORIA PROVVISORIA PER L\u2019ASSEGNAZIONE DELLE UNITA\u2019 ABITATIVE DESTINATE AI SERVIZI ABITATIVI PUBBLICI DISPONIBILI NELL\u2019AMBITO TERRITORIALE DI LODI (BANDO SAP).",
-                  "published_on": "2023-05-17",
-                  "documents": [
-                    {
-                      "url": "https://sanmartinoinstrada.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=18938028\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00128/2023",
-                      "format": "P7M"
                     }
                   ]
                 }
@@ -34268,7 +34211,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -34330,17 +34273,6 @@
                       "url": "https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19435093\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "ALLEGATO 2) RISCHI CORRUTTIVI E TRASPARENZA 2026 2028",
                       "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "COPERTURA DI 1 POSTO DI ISTRUTTORE AMMINISTRATIVO- AREA ISTRUTTORI A TEMPO PIENO E INDETERMINATO MEDIANTE UTILIZZO DELLA GRADUATORIA DEL COMUNE DI ROTTOFRENO (PC) #",
-                  "published_on": "2026-04-28",
-                  "documents": [
-                    {
-                      "url": "https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19688169\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00129/2026",
-                      "format": "P7M"
                     }
                   ]
                 }

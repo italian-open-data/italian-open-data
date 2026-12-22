@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frabosa Sottana"
+landing_page: https://www.comune.frabosa-sottana.cn.it/amministrazione-trasparente/sezioni/614719-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/859809/VERCONC_PDFUNICO.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/859841/VERCONC_PDFUNICO.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/859834/VERCONC_PDFUNICO.PDF
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/859789/VERCONC.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

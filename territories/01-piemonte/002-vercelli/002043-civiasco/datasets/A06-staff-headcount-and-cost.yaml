@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Civiasco"
+landing_page: https://comune.civiasco.vc.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.civiasco.vc.it/it-it/download/conto-annuale-2024-465133-31-272-b3775a140b3b910e8a5e8876e274a681
+        declared_format: PDF
+      - url: https://comune.civiasco.vc.it/it-it/download/costo-del-personale-2024-tabellare-465136-31-272-e61c97f3856843fdd784b007c97f1a81
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://comune.civiasco.vc.it/it-it/download/conto-annuale-2018-162341-31-272-aad49508cb3c5e803d1dc8ca732cde77
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://comune.civiasco.vc.it/it-it/download/conto-annuale-2017-155833-31-272-8cf1bbebbc8dc5a8316e47014a30c10f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

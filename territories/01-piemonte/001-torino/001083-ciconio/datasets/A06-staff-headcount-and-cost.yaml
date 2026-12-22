@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ciconio"
+landing_page: https://www.comune.ciconio.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ciconio.to.it/it-it/download/2025-conto-annuale-del-personale-501912-31-978-4aeb0bbf0f0fecd67be2deb20fc86567
+        declared_format: PDF
+      - url: https://www.comune.ciconio.to.it/it-it/download/costo-personale-tempo-indeterminato-anno-2025-pdf-503211-31-978-34b84b538e39851787c0a72245976bdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ciconio.to.it/it-it/download/2024-conto-annuale-del-personale-pdf-468182-31-978-cde3d6a6eb85fe60d6f00e9b16cf54f3
+        declared_format: PDF
+      - url: https://www.comune.ciconio.to.it/it-it/download/costo-personale-tempo-indeterminato-anno-2024-pdf-448346-31-978-603ef530237cc3ab5a666398fcbc026e
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ciconio.to.it/it-it/download/2023-conto-annuale-del-personale-pdf-448847-31-978-e0597bb650ec3dd3bdc123eb543d103a
+        declared_format: PDF
+      - url: https://www.comune.ciconio.to.it/it-it/download/costo-personale-tempo-indeterminato-anno-2023-pdf-448345-31-978-24e2518f77ed3b020089c8d4d4936467
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

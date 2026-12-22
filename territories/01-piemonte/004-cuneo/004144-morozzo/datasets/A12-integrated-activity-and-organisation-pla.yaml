@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Morozzo"
+landing_page: https://www.comune.morozzo.cn.it/servizi/amministrazione-trasparente-dett/1/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/interni_1
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.morozzo.cn.it/cgi-bin/trasparenza/0401202694751_Comune_di_Morozzo.pdf
+        declared_format: PDF
+      - url: https://www.comune.morozzo.cn.it/cgi-bin/trasparenza/0401202694835_Comune_di_Morozzo.pdf
+        declared_format: PDF
+      - url: https://www.comune.morozzo.cn.it/cgi-bin/trasparenza/0401202694855_Comune_di_Morozzo.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.morozzo.cn.it/cgi-bin/trasparenza/05212025111616_COMUNE_DI_MOROZZO.pdf
+        declared_format: PDF
+      - url: https://www.comune.morozzo.cn.it/cgi-bin/trasparenza/03132025123448_COMUNE_DI_MOROZZO.pdf
+        declared_format: PDF
+      - url: https://www.comune.morozzo.cn.it/cgi-bin/trasparenza/12112025144514_COMUNE_DI_MOROZZO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.morozzo.cn.it/cgi-bin/trasparenza/0131202411177_COMUNE_DI_MOROZZO.pdf
+        declared_format: PDF
+      - url: https://www.comune.morozzo.cn.it/cgi-bin/trasparenza/1124202395753_COMUNE_DI_MOROZZO.docx
+        declared_format: DOCX
+      - url: https://www.comune.morozzo.cn.it/cgi-bin/trasparenza/01312024111516_COMUNE_DI_MOROZZO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

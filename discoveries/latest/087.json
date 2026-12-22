@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -6714,9 +6714,6 @@
             "DOTAZIONE ORGANICA APPROVATO CON IL PIAO",
             "ORGANIGRAMMA DEL COMUNE",
             "DOTAZIONE ORGANICA AL 01.01.2023",
-            "CONCESSIONE ASPETTATIVA NON RETRIBUITA AL DIPENDENTE COMUNALE SIG. BAVIERA EZIO DAL 01.01.2023 AL 01.07.2024.",
-            "PRESA D\u2019ATTO DIMISSIONI VOLONTARIE DEL DIPENDENTE A TEMPO INDETERMINATO E PARZIALE DEL COMUNE DI BELPASSO CON LA QUALIFICA DI ISTRUTTORE DI VIGILANZA SIG.RA ERIKA COPPOLA.",
-            "PRESA D\u2019ATTO DIMISSIONI VOLONTARIE DEL DIPENDENTE A TEMPO INDETERMINATO E PARZIALE DEL COMUNE DI BELPASSO CON LA QUALIFICA DI ISTRUTTORE DI VIGILANZA SIG. CASTIELLO FRANCESCO.",
             "RIMODULAZIONE STRUTTURA ORGANIZZATIVA DELL\u0027ENTE APPROVATA CON DELIBERA DI G.M. n. 135 del 14.07.2022. ASSEGNAZIONE DI PERSONALE AI SETTORI DELL\u0027ENTE."
           ],
           "without_period_withheld": 0,
@@ -7321,7 +7318,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 19,
+              "item_count": 18,
               "files_not_loaded": 11,
               "items": [
                 {
@@ -7752,22 +7749,6 @@
                     {
                       "url": "https://belpasso.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25732250\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "SCANSIONE 1",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "PUBBLICAZIONE DELIBERAZIONE COMMISSARIALE N 1 DEL 02/03/2026 AVENTEV OGGETTO: VARIANTE PARZIALE AL P.R.G. PER \u00D2A RICLASSIFICAZIONE URBANISTICA DI UNAREA SITA IN BELPASSO IN VIA PIO LA TORRE NELLA FRAZIONE DI PIANO TAVOLA, INDIVIDUATA E DISTINTA IN CATASTO AL FOGLIO 76 PARTICELLA 104, IN ESECUZIONE DELLA SENTENZA DEL T.A.R. SEZIONE STACCATA DI CATANIA SEZ. I N. 2498/2022, EMESSA SUL RICORSO N. 448/2022, PROPOSTO DAL SIG. SCARAVILLI BASILIO CONTRO IL COMUNE DI BELPASSO. PRESA D\u0027ATTO ACCORDO DI PIANIFICAZIONE.",
-                  "published_on": "2026-03-06",
-                  "documents": [
-                    {
-                      "url": "https://belpasso.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25538109\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Variante PRG Ditta Scaravilli",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://belpasso.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25538110\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Relazione variante Urbanistica scaravilli",
                       "format": "PDF"
                     }
                   ]
@@ -11813,7 +11794,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 4,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -11901,17 +11882,6 @@
                     {
                       "url": "https://casteldiiudica.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10685518\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "AVVISO PUBBLICO",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "INCARICO AL DOTT. ING. MAURIZIO ERBICELLA PER LA REDAZIONE DEL PIANO URBANISTICO GENERALE (P.U.G.) DEL COMUNE DI CASTEL DI IUDICA AI SENSI DELLA L.R. N\u00B0 19/2020 E SS.MM.II, DEL REGOLAMENTO EDILIZIO COMUNALE E DELLO STUDIO DEMOGRAFICO E SOCIO-ECONOMICO PREVISTO DALL\u2019ART.26 C.1 DELLA L.R. N.19/2020.",
-                  "published_on": "2022-10-31",
-                  "documents": [
-                    {
-                      "url": "https://casteldiiudica.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5324310\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "DETERMINA INCARICO",
                       "format": "PDF"
                     }
                   ]
@@ -13517,7 +13487,7 @@
               "period": "2022",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -13530,49 +13500,12 @@
                       "format": "P7M"
                     }
                   ]
-                },
-                {
-                  "title": "IMPEGNO SPESA DI \u20AC 1.328,64 E INCARICO AL DOTT. ARCH. EMANUELA AUDITORE NATA A CATANIA IL 26/06/1973 E RESIDENTE IN GIARRE, VIA F.LLI CAIROLI N. 41, COD. FISC.: DTRMNL73H66C351T E P.IVA: 04525080877 PER L\u0027ESPLETAMENTO DELL\u0027INCARICO DI SUPPORTO AL RUP CON LA VALIDAZIONE DEL PROGETTO RIGUARDANTE GLI INTERVENTI DI MANUTENZIONE STRAORDINARIA DEL PALAZZO MUNICIPALE DI VIA CALLIPOLI 81, GIARRE, INERENTE LA PARTECIPAZIONE ALL\u0027AVVISO PUBBLICATO SULLA GURS N. 10 PARTE I DEL 04/03/2022 RIGUARDANTE I FINANZIAMENTI PER INTERVENTI DI MANUTENZIONE STRAORDINARIA, RESTAURO E RISANAMENTO CONSERVATIVO DEGLI IMMOBILI DI INTERESSE STORICO, ARTISTICO E MONUMENTALE DEGLI ENTI LOCALI. - SMART CIG: ZE735E9A91 -",
-                  "published_on": "2022-05-23",
-                  "documents": [
-                    {
-                      "url": "https://giarre.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4494587\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione AIII n. 00071/2022",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://giarre.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4494592\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "AVVISO GURS N 10 DEL 04 03 2022",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "period": "2021",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "DETERMINA A CONTRARRE MEDIANTE ACCORTO QUADRO ART. 54 DEL D.LGS. 50/16 NEL TESTO VIGENTE PER I \u201CLAVORI DI MANUTENZIONE ORDINARIA ED INTERVENTI DI MANUTENZIONE STRAORDINARIA NEGLI EDIFICI COMUNALI E DI COMPETENZA GESTIONALE DELL\u2019ENTE\u201D. REDATTO DAL TECNICO INTERNO DOTT. TROVATO SALVATORE. 1.APPROVAZIONE DEL PROGETTO; 2.APPROVAZIONE DEGLI ELABORATI DELL\u0027ACCORDO QUADRO; 3. IMPEGNO DELLA SPESA DI \u20AC. 18.666,67; 4.AFFIDAMENTO DEI LAVOR AI SENSI DELL\u0027ART. 36 CO. 2 LETT. A) DEL D.LGS 50/16 NEL TESTO VIGENTE ALLA DITTA MGT S.R.L., CON SEDE IN ACIREALE (CT) VIA NAZIONALE N. 200 P.I. 05412980871 CUP J87H21006970004 SMART CIG: Z133324368",
-                  "published_on": "2022-06-06",
-                  "documents": [
-                    {
-                      "url": "https://giarre.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4559220\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione AIII n. 00097/2021",
-                      "format": "P7M"
-                    }
-                  ]
                 }
               ]
             }
           ],
           "without_period": [
-            ": \u0022LAVORI DI MANUTENZIONE STRAORDINARIA DEL MANTO STRADALE DI TRATTI DI STRADE MAGGIORMENTE AMMOLORATE\u201D; CUP: J87H22001200001 - CIG: 9113876067 \u2013 NUMERO GARA: 8462402 1. OMOLOGAZIONE DEL VERBALE DI GARA; 2. AGGIUDICAZIONE DEFINITIVA ALLA DITTA SCA.CE.BIT. P. IVA 00292050879.",
-            "\u0022LAVORI DI MANUTENZIONE STRAORDINARIA DEL MANTO STRADALE DI TRATTI DI STRADE MAGGIORMENTE AMMOLORATE\u201D, REDATTO DAL PROGETTISTA INTERNO ALL\u2019U.T.C. GEOM. SCUDERI SALVATORE. 1.APPROVAZIONE DEL PROGETTO ESECUTIVO; 2.SCELTA METODO DI GARA AI SENSI DELL\u0027ART. 36 CO. 2 LETT. B) DEL D.LGS 50/16 NEL TESTO VIGENTE; CUP: J87H22001200001 - CIG: 9113876067 \u2013 NUMERO GARA: 8462402"
+            ": \u0022LAVORI DI MANUTENZIONE STRAORDINARIA DEL MANTO STRADALE DI TRATTI DI STRADE MAGGIORMENTE AMMOLORATE\u201D; CUP: J87H22001200001 - CIG: 9113876067 \u2013 NUMERO GARA: 8462402 1. OMOLOGAZIONE DEL VERBALE DI GARA; 2. AGGIUDICAZIONE DEFINITIVA ALLA DITTA SCA.CE.BIT. P. IVA 00292050879."
           ],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -31166,7 +31099,6 @@
             }
           ],
           "without_period": [
-            "NOMINA DOTT.SSA ALESSANDRA PATANE\u0027 SEGRETARIO GENERALE \u0022DATORE DI LAVORO\u0022 AI SENSI DELL\u0027ART. 2 COMMA 1 LETT. B) DEL D.LGS 81/08, CON L\u0027ATTRIBUZIONE DI TUTTE LE FUNZIONI DI CUI AL D.LGS 81/08 IN MATERIA DI SICUREZZA E SALUTE DEI LAVORATORI SUL LUOGO DI LAVORO.",
             "APPLICAZIONE DEL CCNL 16.11.2022 PER LA REVISIONE DELL\u0027ORDINAMENTO PROFESSIONALE",
             "APPLICAZIONE DEL CCNL 16.11.2022 PER LA REVISIONE DELL\u0027ORDINAMENTO PROFESSIONALE"
           ],

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arignano"
+landing_page: https://comune.arignano.to.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2026/01/Certificazione-Tempi-Pagamento-anno-2025.xls
+        declared_format: XLS
+  - period: "2024-Q4"
+    distributions:
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2025/01/CertificazioneTempiPagamentoDcpm_2024.xls
+        declared_format: XLS
+  - period: "2023-Q4"
+    distributions:
+      - url: https://comune.arignano.to.it/wp-content/uploads/sites/15/2024/01/Certificazione-Tempi-Pagamento-anno-2023.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

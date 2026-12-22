@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Magliano Alfieri"
+landing_page: https://www.comune.maglianoalfieri.cn.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/conto-annuale-rif-2025-509900-31-758-a0be80ce777d2fc7baa4414dac9912fc
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/deliberazione-g-c-piao-2024-2026-365724-31-758-d26c171cf8d0e7cc478a072908000d75
+        declared_format: PDF
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/piao-2024-2026-365723-31-758-3fb5d7b88d50f2b969cfaedb3bd49666
+        declared_format: PDF
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/magliano-alfieri-conto-ann-rif-2024-certificazione-pdf-457819-31-758-c349e1a4a07b8a0cec01b60525c329fd
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/conto-annuale-2023-406374-31-758-1e02a86df6e0323ca70225a3504510d9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fenestrelle"
+landing_page: https://www.comune.fenestrelle.to.it/servizi/amministrazione-trasparente-dett/73/Bilancio-preventivo-e-consuntivo/interni_13
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.fenestrelle.to.it/cgi-bin/trasparenza/01202025125127_COMUNE_DI_FENESTRELLE.PDF
+        declared_format: PDF
+      - url: https://www.comune.fenestrelle.to.it/cgi-bin/trasparenza/01202025125152_COMUNE_DI_FENESTRELLE.PDF
+        declared_format: PDF
+      - url: https://www.comune.fenestrelle.to.it/cgi-bin/trasparenza/01202025125225_COMUNE_DI_FENESTRELLE.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.fenestrelle.to.it/cgi-bin/trasparenza/05242023124344_COMUNE_DI_FENESTRELLE.pdf
+        declared_format: PDF
+      - url: https://www.comune.fenestrelle.to.it/cgi-bin/trasparenza/05242023131450_COMUNE_DI_FENESTRELLE.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.fenestrelle.to.it/cgi-bin/trasparenza/0528202217342_COMUNE_DI_FENESTRELLE.pdf
+        declared_format: PDF
+      - url: https://www.comune.fenestrelle.to.it/cgi-bin/trasparenza/12202021104618_COMUNE_DI_FENESTRELLE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Adapter note: 2 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

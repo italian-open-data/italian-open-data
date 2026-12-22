@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barone Canavese"
+landing_page: https://www.comune.barone.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.barone.to.it/it-it/download/beni-immobili-fabbricati-anno-2024-444525-31-918-64c4fcd2e61c6a9acf305d46d99d632d
+        declared_format: PDF
+      - url: https://www.comune.barone.to.it/it-it/download/beni-immobili-terreni-anno-2024-444528-31-918-94666c1fad8199ac68154813968443c3
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.barone.to.it/it-it/download/beni-immobili-fabbricati-anno-2023-444530-31-918-a237fa1750c279d5d67a8bdec5d20abb
+        declared_format: PDF
+      - url: https://www.comune.barone.to.it/it-it/download/beni-immobili-terreni-anno-2023-444526-31-918-d9fa898dddbcdb6684bc986210ec8ff9
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.barone.to.it/it-it/download/beni-immobili-fabbricati-anno-2022-387022-31-918-4c697d01f41eb6904880976be94cbb79
+        declared_format: PDF
+      - url: https://www.comune.barone.to.it/it-it/download/beni-immobili-terreni-anno-2022-387021-31-918-e2bea81baed3feb1b7231151b7dde1ac
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Patrimonio immobiliare · Beni immobili e gestione patrimoniale al 31.12.2020'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -827,7 +827,6 @@
             }
           ],
           "without_period": [
-            "APPROVAZIONE DEI VERBALI E DELLA GRADUATORIA PROVVISORIA RELATIVA ALL\u0027AVVISO PUBBLICO PER L\u0027AFFIDAMENTO IN CONCESSIONE A TITOLO GRATUITO DELL\u2019IMMOBILE CONFISCATO ALLA CRIMINALIT\u00C0 ORGANIZZATA SITO IN ALCAMO, IN VIA FEDERICO II NN. 4, 9, 11, 15, 15 BIS, 17.",
             "VERBALI - COMMISSIONE DI VALUTAZIONE DELLE PROPOSTE PRESENTATE DAI SOGGETTI PARTECIPANTI ALL\u2019ISTRUTTORIA PUBBLICA PER L\u2019AFFIDAMENTO DELL\u2019IMMOBILE CONFISCATO ALLA CRIMINALIT\u00C0 ORGANIZZATA SITO IN C.DA S. LEONARDO AL KM 326\u002B100 OGGI VIA VIVALDI.",
             "ASSEGNAZIONE IN CONCESSIONE A TITOLO GRATUITO PER ANNI 9, DELL\u2019IMMOBILE CONFISCATO ALLA CRIMINALIT\u00C0 ORGANIZZATA, UBICATO IN ALCAMO, IN VIA DEL CARROCCIO N. 15 E 17, SCALA B, INTERNO 4, PIANO 2, ALLA COOPERATIVA SOCIALE TRINACRIA ELIX",
             "INDIZIONE DI UN\u2019ISTRUTTORIA PUBBLICA FINALIZZATA ALL\u2019INDIVIDUAZIONE DI ENTI E ASSOCIAZIONI CUI ASSEGNARE IN CONCESSIONE, A TITOLO GRATUITO, AI SENSI DELL\u2019ART. 48, COMMA 3, LETT. C) DEL CODICE ANTIMAFIA, UN BENE IMMOBILE CONFISCATO, PER LA SUA DESTINAZIONE A FINALIT\u00C0 SOCIALI, SITO IN ALCAMO, IN C. DA SAN LEONARDO AL KM 326\u002B100 (OGGI VIA VIVALDI), CON RELATIVI ALLEGATI",
@@ -961,7 +960,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 16,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -1600,125 +1599,7 @@
                   ]
                 },
                 {
-                  "title": "ADOZIONE VARIANTE URBANISTICA DELLE AREE IDENTIFICATE IN CATASTO AL FOGLIO DI MAPPA 53 PART.LLE 943,1202 E 1203, DI PROPRIET\u00C0 DEL SIGNOR VENTURA PAOLO.",
-                  "published_on": "2025-05-20",
-                  "documents": [
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7456855\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlc 00058 08 07 2025",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296944\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlc Proposta 15 05 2025 14 02 23",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296945\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato 1 Relazione tecnica",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296946\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "allegato 2 parere Genio Civile",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296947\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "allegato 3 Decreto Vas",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296948\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "allegato 4 schema di convenzione",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "ADOZIONE VARIANTE URBANISTICA DELLE AREE IDENTIFICATE IN CATASTO AL FOGLIO 71 PARTICELLE 1250, 1251, 1529 E 1530, DI PROPRIET\u00C0 DELLA SIGNORA STELLINO MARIA E DELLA SIGNORA ANNA MARIA STELLINO",
-                  "published_on": "2025-05-20",
-                  "documents": [
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7456854\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlc 00057 08 07 2025",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296884\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlc Proposta 15 05 2025 13 54 41",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296885\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato 1 Relazione",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296886\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato 2 Genio Civile",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296887\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato 3 VAS",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296888\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato 4 Ispettorato Ripartimentale delle Foreste",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296889\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato 5 SCHEMA CONVENZIONE VARIANTE PER CONSIGLIO.stamped",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "ADOZIONE VARIANTE URBANISTICA DELLE AREE IDENTIFICATE IN CATASTO AL FOGLIO DI MAPPA 52 PART.LLE 1673, 1678, 1786, 1801, 2173, 2175, 2177 E 2179 DI PROPRIET\u00C0 DELLE SIGNORE RENDA VITALBA E REGINA MARGHERITA PATRIZIA\u201D",
-                  "published_on": "2025-05-20",
-                  "documents": [
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7456853\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlc 00056 08 07 2025",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296879\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlc Proposta 15 05 2025 11 37 04",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296880\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "allegato 1 relazione tecnica",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296881\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "allegato 2 parere Genio Civile",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296882\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "allegato 3 decreto VAS",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://alcamo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=7296883\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "allegato 4 schema di convenzione",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
                   "title": "PIANO PARTICOLAREGGIATO ATTUATIVO DI INIZIATIVA DI PRIVATI PER LA REALIZZAZIONE COMPLESSO INSEDIATIVO COMMERCIALE IN AMBITO CHIUSO (Z.T.O. D4) IN ALCAMO C.DA MOLINELLO PER CONTO DI SANTANGELO CASTRENZE E PUGLIESI SEBASTIANO\u201D.",
-                  "published_on": "2024-08-14",
-                  "documents": []
-                },
-                {
-                  "title": "PIANO PARTICOLAREGGIATO ATTUATIVO DI INIZIATIVA DI PRIVATI PER LA REALIZZAZIONE COMPLESSO INSEDIATIVO RESIDENZIALE (Z.T.O. C5) DENOMINATO \u201CACCARDO\u201DIN ALCAMO C/DA SAN GAETANO PER CONTO DEI SIGNORI ACCARDO DOMENICO E ACCARDO GIUSEPPE\u201D.",
                   "published_on": "2024-08-14",
                   "documents": []
                 },
@@ -3679,7 +3560,6 @@
             "AVVISO AI CREDITORI AI SENSI DELL\u0027ART. 16 DELL\u0027ALLEGATO II.14 AL D.LGS. 31 MARZO 2023, N. 36 LAVORI: \u201CINTERVENTI PER LA RISTRUTTURAZIONE, MESSA IN SICUREZZA E RIQUALIFICAZIONE DELLA SCUOLA PER L\u2019INFANZIA VIA PALERMO N. 32 \u2013 1\u00B0 STRALCIO FUNZIONALE\u201D CUP: J88G21000020001 CIG: B87CC1F447",
             "AVVISO PUBBLICO PER L\u2019APPROVAZIONE DELL\u0027ELENCO DI OPERATORE ECONOMICO DA SELEZIONARE PER AFFIDAMENTO DIRETTO E/O TRAMITE PROCEDURA NEGOZIATA, PER LAVORI SOTTOSOGLIA AI SENSI DELL\u2019ART 50 COMMA 1 LETT.A), C) E D) E DELL\u2019ALLEGATO II.I DEL D.LGS 36/2023.",
             "VERBALE DELLA COMMISSIONE GIUDICATRICE PER ESAMINARE LE ISTANZE DI PARTECIPAZIONEALL\u0027AVVISO PUBBLICOPER L\u0027AFFIDAMENTO DELL\u0027UTILIZZO E DELLA GESTIONE DELL\u0027IMPIANTO SPORTIVO COMUNALE PRIVO DI RILEVANZA ECONOMICA \u0022PALESTRA POLIVALENTE\u0022SITA IN BUSETOPALIZZOLO",
-            "5\u00B0 BANDO - INTEGRAZIONE \u2013 PER MODIFICA REGOLAMENTO PER LA FORMAZIONE DELLA GRADUATORIA RELATIVA ALL\u2019ASSEGNAZIONE DEI LOTTI NELL\u2019AREA ARTIGIANALE E INDUSTRIALE BANDO APERTO- CONTINUATIVO- FINO AD ESAURIMENTO DEI LOTTI DISPONIBILI",
             "PROGETTI DI INVESTIMENTO PUBBLICO."
           ],
           "without_period_withheld": 0,
@@ -3768,7 +3648,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -3827,17 +3707,6 @@
                       "url": "https://busetopalizzolo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9214892\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Ordinanza n. 00005/2025",
                       "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "ORDINANZA DI DISTRUZIONE MEDIANTE INFOSSAMENTO DI N. 1 CAPO EQUINO DI PROPRIET\u00C0 DEL SIG. CULCASI BALDASSARE",
-                  "published_on": "2025-05-30",
-                  "documents": [
-                    {
-                      "url": "https://busetopalizzolo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9214890\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "ord 00030 31 10 2023",
-                      "format": "PDF"
                     }
                   ]
                 },
@@ -8294,25 +8163,9 @@
               "period": "2026",
               "whole_year": true,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "1) \u201CPROGETTO PER LA RIQUALIFICAZIONE E L\u2019EFFICIENTAMENTO ENERGETICO DELLA PISCINA COMUNALE DI MARSALA\u201D \u2013 C.U.P.: B84J18000010006 2) \u201CPROGETTO PER LA RIQUALIFICAZIONE E L\u2019EFFICIENTAMENTO ENERGETICO DELLO STADIO COMUNALE COMUNALE DI MARSALA\u201D \u2013 C.U.P.: B84J18000000006 INCARICO PROFESSIONALE PER L\u2019AGGIORNAMENTO ED ADEGUAMENTO DEI DUE PROGETTI ESECUTIVI SOPRA CITATI AI SENSI DELL\u0027ART. 50 COMMA 1 LETT.B) DEL DLGS 36/23 ALL\u2019ING. ROCCO INGIANNI CON STUDIO A MARSALA NELLA VIA HONOR FROST N. 12/B P.IVA.: 02097160812 C.I.G .: B5BEB789EA LIQUIDAZIONE DELLA FATTURA N. 12 DEL 26/02/2026 PROT. N. 19923/2026 RELATIVA ALL\u2019ACCONTO PER L\u2019AGGIORNAMENTO ED ADEGUAMENTO DEI DUE PROGETTO SOPRACITATI. #B5BEB789EA",
-                  "published_on": "2026-03-26",
-                  "documents": [
-                    {
-                      "url": "https://marsala.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10614580\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Liquidazione LLPP n. 00055/2026 [...]",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://marsala.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10614581\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato Pubblicazione",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "LIQUIDAZIONE FATTURE N. 48 E N.49 DEL 06.10.2026 DELLA DITTA \u201CMARSALA SERVIZI SRLS UNIPERSONALE PER IL SERVIZIO DI POSTALIZZAZIONE DELL\u2019UFFICIO PROTOCOLLO GENERALE\u2013 CIG B992E7B1C8",
                   "published_on": "2026-11-23",
@@ -8336,17 +8189,6 @@
                       "url": "https://marsala.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11625517\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Liquidazione AGRU n. 00088/2026",
                       "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "LIQUIDAZIONE FATTURA NR. FPA 1/26 DEL 12/02/2026 A TITOLO DI 2\u00B0ACCONTO PER LA DIREZIONE OPERATIVA A FAVORE DELL\u2019ING. VINCENZO GENCO RELATIVA ALL\u0027INTERVENTO DI \u201CRIGENERAZIONE URBANA DEL PARCO DELLA SALINELLA E DELLE AREE LIMITROFE DEL QUARTIERE SAPPUSI COME PORTE DI ACCESSO ALLA CITT\u00C0 CON REALIZZAZIONE DI UN INTERVENTO DI SOCIAL HOUSING DELL\u0027EX SCUOLA ELEMENTARE LOMBARDO RADICE E RIQUALIFICAZIONE URBANA\u201D. FINANZIATO DA FONTI EUROPEI- NEXT GENERATION EU - PNRR: MISSIONE 5 COMPONENTE 2 INVESTIMENTO/SUB 2.1 INVESTIMENTI IN PROGETTI DI RIGENERAZIONE URBANA VOLTI A RIDURRE SITUAZIONI DI EMARGINAZIONE E DEGRADO SOCIALE. CUP: B81B21002080001 CIG B4D6E1658F #B4D6E1658F",
-                  "published_on": "2026-03-26",
-                  "documents": [
-                    {
-                      "url": "https://marsala.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10614714\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Liquidazione FUA n. 00008/2026 [...]",
-                      "format": "PDF"
                     }
                   ]
                 }
@@ -8393,12 +8235,7 @@
               ]
             }
           ],
-          "without_period": [
-            "LIQUIDAZIONE E PAGAMENTO FATTURA N\u00B0 FPA 3/25 DEL 03/02/2025 ALL\u2019ARCH. PIANIF. VITO ANGELO CON SEDE A MARSALA NELLA VIA F. GAMBINI N\u00B09 - P.IVA 02736960812 PER IL SERVIZIO DI \u201CSUPPORTO TECNICO ALLA REDAZIONE DEGLI ELABORATI GRAFICI E DOCUMENTALI RELATIVI AL PUG DEL COMUNE DI MARSALA\u201D, FASE 1, MEDIANTE AFFIDAMENTO DIRETTO. CIG: B2B1124D81 #B2B1124D81",
-            "LIQUIDAZIONE E PAGAMENTO FATTURA N\u00B0 FATTPA 4_25 DEL 28/01/2025 ALL\u2019ING. ANTONINO BILARDELLO CON SEDE A MARSALA VIA ISOLATO EGADI N\u00B012B - P.IVA 02136520810, PER L\u2019AFFIDAMENTO DELL\u2019INCARICO DI RESPONSABILE DEL SERVIZIO DI PREVENZIONE E PROTEZIONE DEI LUOGHI DI LAVORO DEL COMUNE DI MARSALA. CIG:Z233DC6E06 #Z233DC6E06",
-            "LIQUIDAZIONE E PAGAMENTO FATTURA N\u00B0 FATTPA 4_25 DEL 28/01/2025 ALL\u2019ING. ANTONINO BILARDELLO CON SEDE A MARSALA VIA ISOLATO EGADI N\u00B012B - P.IVA 02136520810, PER L\u2019AFFIDAMENTO DELL\u2019INCARICO DI RESPONSABILE DEL SERVIZIO DI PREVENZIONE E PROTEZIONE DEI LUOGHI DI LAVORO DEL COMUNE DI MARSALA. CIG:Z233DC6E06 #Z233DC6E06",
-            "LIQUIDAZIONE E PAGAMENTO FATTURA N\u00B0 FATTPA 4_25 DEL 28/01/2025 ALL\u2019ING. ANTONINO BILARDELLO CON SEDE A MARSALA VIA ISOLATO EGADI N\u00B012B - P.IVA 02136520810, PER L\u2019AFFIDAMENTO DELL\u2019INCARICO DI RESPONSABILE DEL SERVIZIO DI PREVENZIONE E PROTEZIONE DEI LUOGHI DI LAVORO DEL COMUNE DI MARSALA. CIG:Z233DC6E06 #Z233DC6E06"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
           "note": "first page of 6 read (newest publications)"
@@ -8714,7 +8551,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 5,
+              "item_count": 3,
               "files_not_loaded": 1,
               "items": [
                 {
@@ -8838,38 +8675,6 @@
                   "title": "PROGRAMMAZIONE TRIENNALE DEL FABBISOGNO DEL PERSONALE TRIENNIO 2025/2027",
                   "published_on": "2025-01-23",
                   "documents": []
-                },
-                {
-                  "title": "AUTORIZZAZIONE ALLO SVOLGIMENTO DELLA PRESTAZIONE LAVORATIVA IN MODALIT\u00C0 \u201CLAVORO AGILE\u201D DELLA DIPENDENTE ING. SERENA PULIZZI \u2013 AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - PROFILO PROFESSIONALE TECNICO, IN SERVIZIO PRESSO IL SETTORE LL.PP. - APPROVAZIONE SCHEMA \u201CACCORDO INDIVIDUALE PER LA PRESTAZIONE DELL\u2019ATTIVIT\u00C0 IN MODALIT\u00C0 \u201CAGILE\u201D AI SENSI DELLA LEGGE 22 MAGGIO 2017 N. 81\u201D.",
-                  "published_on": "2025-12-09",
-                  "documents": [
-                    {
-                      "url": "https://marsala.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10094007\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det LLPP 00326 02 12 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://marsala.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10094009\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione LLPP n. 00326/2025",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "AUTORIZZAZIONE ALLO SVOLGIMENTO DELLA PRESTAZIONE LAVORATIVA IN MODALIT\u00C0 \u201CLAVORO AGILE\u201D DELLA DIPENDENTE ING. SERENA PULIZZI \u2013 AREA DEI FUNZIONARI ED ELEVATA QUALIFICAZIONE - PROFILO PROFESSIONALE TECNICO, IN SERVIZIO PRESSO IL SETTORE LL.PP. - APPROVAZIONE SCHEMA \u201CACCORDO INDIVIDUALE PER LA PRESTAZIONE DELL\u2019ATTIVIT\u00C0 IN MODALIT\u00C0 \u201CAGILE\u201D AI SENSI DELLA LEGGE 22 MAGGIO 2017 N. 81\u201D.",
-                  "published_on": "2025-12-09",
-                  "documents": [
-                    {
-                      "url": "https://marsala.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10094001\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det LLPP 00326 02 12 2025.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://marsala.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10094003\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione LLPP n. 00326/2025",
-                      "format": "P7M"
-                    }
-                  ]
                 }
               ]
             },
@@ -8910,8 +8715,7 @@
           ],
           "without_period": [
             "DEFINIZIONE DELL\u0027ASSETTO MICRO ORGANIZZATIVO DEL SETTORE \u201CPIANIFICAZIONE E URBANISTICA\u201D CON ASSEGNAZIONE DEL PERSONALE NEGLI UFFICI E SERVIZI. RETTIFICA E INTEGRAZIONE PT 58 DEL 05/08/2024 REG. GEN. 841 DEL 05/08/2024.",
-            "DEFINIZIONE DELL\u0027ASSETTO MICRO ORGANIZZATIVO DEL SETTORE \u201CPIANIFICAZIONE E URBANISTICA\u201D CON ASSEGNAZIONE DEL PERSONALE NEGLI UFFICI E SERVIZI",
-            "AUTORIZZAZIONE ALL\u0027ASSUNZIONE A TEMPO PIENO E DETERMINATO, DI N.17 AGENTI DI POLIZIA LOCALE PER ESIGENZE TEMPORANEE E STAGIONALI, PER 3 MESI MEDIANTE UTILIZZO DELLA GRADUATORIA APPROVATA CON DETERMINAZIONE DEL SETTORE AA.GG. E R.U N. 131 DEL 04/08/2022. IMPEGNO DI SPESA"
+            "DEFINIZIONE DELL\u0027ASSETTO MICRO ORGANIZZATIVO DEL SETTORE \u201CPIANIFICAZIONE E URBANISTICA\u201D CON ASSEGNAZIONE DEL PERSONALE NEGLI UFFICI E SERVIZI"
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -11255,7 +11059,6 @@
           "without_period": [
             "AGGIORNAMENTO FUNZIONIGRAMMA VIGENTE A SEI SETTORI APPROVATO CON DELIBERAZIONE DI G.M. N. 157 DEL 19.11.2026, RETTIFICA ALLEGATO C) RELATIVAMENTE AL SERVIZIO RACCOLTA RIFIUTI.",
             "NUOVA MACROSTRUTTURA A SETTE SETTORI E RELATIVO FUNZIONIGRAMMA \u2013 AGGIORNAMENTO FUNZIONIGRAMMA VIGENTE A SEI SETTORI (APPROVATO CON DELIBERA G.M. N. 157 DEL 19/11/2026).",
-            "TRASMISSIONE ESTRATTO VERBALE N.3 E GRADUATORIA DEFINITIVA A SEGUITO DELLA COMMISSIONE ESAMINATRICE RELATIVO ALLA PROCEDURA ASSUNZIONE STAGIONALE A TEMPO PIENO E DETERMINATO NEL PROFILO PROFESSIONALE DI AGENTI DI POLIZIA MUNICIPALE. UTILIZZO GRADUATORIE: ART. 83 BIS C. 9 DEL R.O.U.S.",
             "FUNZIONIGRAMMA - APPROVATO CON DELIBERAZIONE DI G.M. N. 66 DEL 17/04/2026.",
             "COSTO COMPLESSIVO DEL PERSONALE A TEMPO INDETERMINATO IN SERVIZIO."
           ],
@@ -14316,7 +14119,6 @@
           ],
           "without_period": [
             "LIQUIDAZIONE FATTURA NR. 113 DEL 12.11.2026 EMESSA DAL TIRO A SEGNO NAZIONALE SEZIONE DI MAZARA DEL VALLO.",
-            "ATTO DI LIQUIDAZIONE FATTURA FPA 22/PA A SALDO ALL\u2019ING. ING GIUSEPPE CIARAVINO PER INCARICO PROFESSIONALE DI PROGETTAZIONE ESECUTIVA E DIREZIONE DEI LAVORI PER LA REALIZZAZIONE DI LOCULI CIMITERIALI LOTTO 15 - CIG: ZDE34ACB1E",
             "ATTO DI LIQUIDAZIONE FATTURA 103/PA IN FAVORE DI \u201CASMEL CONSORTILE ARL\u201D QUALE ATTIVIT\u00C0 DI GARA NELLA PROCEDURA AD EVIDENZA PUBBLICA PER L\u0027AFFIDAMENTO DEI LAVORI DI MESSA IN SICUREZZA PER DISSESTO IDROGEOLOGICO NEL TERRITORIO COMUNALE (TRATTO DI COSTONE ROCCIOSO LUNGO LA STRADA DI ACCESSO ALLA RISERVA DELLO ZINGARO E PRIMA CALETTA) CUP: B84H20002340001 CIG: 9365132F65",
             "ATTO DI LIQUIDAZIONE FATTURA N. FPA 2/26 DEL 06/11/2026 DITTA INDIVIDUALE FIORENZA PIANTE E FIORI DI VINCENZA DI GREGORIO PER FORNITURA E COLLOCAZIONE DI PIANTE PRESSO IL CIMITERO COMUNALE \u2013 CIG: BD90129CA7",
             "ATTO DI LIQUIDAZIONE FATTURA NR. 342 A ALLA DITTA POMA FRANCESCO PAOLO DI POMA ANDREA \u0026 POMA ROSARIO SRL PER SERVIZIO MANUTENZIONE DEL MEZZO COMUNALE NISSAN CABSTAR 3.0 TD PICK UP 2P 1998 \u2013 TARGATO: BN604HK IN DOTAZIONE AL COMUNE DI SAN VITO LO CAPO \u2013 CIG BD1CAF213A",
@@ -14467,7 +14269,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -14522,17 +14324,6 @@
                     {
                       "url": "https://sanvitolocapo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4258105\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Allegato 1 PIAO 2025 2027",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "PRESA IN SERVIZIO ED IMMISSIONE IN RUOLO DELLA DIPENDENTE DOTT.SSA GIUSEPPA GIUSTINIANI C.F. XXXXXXXXXXXXXXXX",
-                  "published_on": "2025-11-03",
-                  "documents": [
-                    {
-                      "url": "https://sanvitolocapo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4936225\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00928/2025 [...]",
                       "format": "PDF"
                     }
                   ]
@@ -14909,25 +14700,9 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "AFFIDAMENTO INCARICO PROFESSIONALE ALL\u0027ING. ARNONE EGIDIO LEONARDO PER IL PROGETTO DI ADEGUAMENTO, AL PREZZARIO UNICO REGIONALE 2024 E AL D. L.GS N. 36/2023, DEGLI INTERVENTI DI RECUPERO E REALIZZAZIONE DI SENTIERISTICA E CICLOPEDONALI, DI AREE ATTREZZATE PER LA RICREAZIONE ALL\u0027ARIA APERTA E PUNTI DI OSSERVAZIONE E CONTEMPLAZIONE, DI ATTREZZATURE DI MIGLIORAMENTO DEL PATRIMONIO AMBIENTALE E NATURALISTICO DEL COMUNE DI SAN VITO LO CAPO. - CIG: B72C3EF838",
-                  "published_on": "2025-07-17",
-                  "documents": [
-                    {
-                      "url": "https://sanvitolocapo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4555876\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00642/2025",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://sanvitolocapo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=4555877\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Visto Contabile di Impegno firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "ADOZIONE DEL PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2024-2026 E DELL\u2019ELENCO ANNUALE 2024.",
                   "published_on": "2024-04-10",
@@ -14961,7 +14736,6 @@
             "PROGETTO PER LA REALIZZAZIONE DI UN PARCO GIOCHI INCLUSIVO NELLA VILLETTA DI VIA FARO A SAN VITO LO CAPO CUP: B85I25000110002 - NOMINA RUP - .",
             "INTERVENTI PER IL RISANAMENTO DEI CENTRI URBANI MEDIANTE LA RIQUALIFICAZIONE E/O LA RIGENERAZIONE URBANA\u0022 - LAVORI PER LA REALIZZAZIONE DI UNA ROTATORIA AD INTERSEZIONE TRA LA S.P. 16 PROLUNGAMENTO VIA SAVOIA E VIA COZZO MONACO MONDELLO, SITA NEL TERRITORIO DI SAN VITO LO CAPO - NOMINA RUP - .",
             "AFFIANCAMENTO IMPRESA CONSORZIATA ESECUTRICE EDIL COMPANY SRL \u2013 LAVORI AFFIDATI MEDIANTE ORDINE DI ATTIVAZIONE NELL\u2019AMBITO DELL\u2019ACCORDO QUADRO PER L\u2019AFFIDAMENTO DI LAVORI (OG1 \u2013 OG11) O DI LAVORI IN APPALTO INTEGRATO PER LA COSTRUZIONE, RIQUALIFICAZIONE E MESSA IN SICUREZZA DI ASILI NIDO, SCUOLE E POLI DELL\u2019INFANZIA. LOTTO GEOGRAFICO [17 - SICILIA OVEST] SUB-LOTTO PRESTAZIONALE 2 \u2013 LAVORI IN APPALTO INTEGRATO CLUSTER ASSEGNATO [AQ1 - TRAPANI - D] DENOMINAZIONE INTERVENTO: [REALIZZAZIONE DI UN ASILO NIDO NEL COMUNE DI SAN VITO LO CAPO] C.I.G. [9644754EC5] CUP [B81B21001860001]",
-            "AFFIDAMENTO INCARICO PROFESSIONALE PER LA PROGETTAZIONE ESECUTIVA E COORDINAMENTO DELLA SICUREZZA IN FASE DI PROGETTAZIONE, RELATIVO AL \u0027PROGETTO DEGLI INTERVENTI DI RECUPERO E REALIZZAZIONE DI SENTIERISTICA E CICLOPEDONALI, DI AREE ATTREZZATE PER LA RICREAZIONE ALL\u0027ARIA APERTA E PUNTI DI OSSERVAZIONE E CONTEMPLAZIONE, DI ATTREZZATURE DI MIGLIORAMENTO DEL PATRIMONIO AMBIENTALE E NATURALISTICO\u0027 ALL\u0027ING. ARNONE EGIDIO LEONARDO. CUP: B83D20003980001 CIG:9270523597",
             "PROGETTO DI INTERVENTO DI RECUPERO, MANUTENZIONE STRAORDINARIA DELL\u0027IMMOBILE SITO A SAN VITO LO CAPO, IN VIA SAVOIA N. 192/ANGOLO VIA AMODEI DI PROPRIET\u00C0 DELLA CONGREGAZIONE SALESIANE OBLATE DEL SACRO CUORE\u0027. - COD. CUP : B8I15000970006 - SOSTITUZIONE E NOMINA NUOVO REO E SUPPORTO AL RUP",
             "AUTORIZZAZIONE CONCESSIONE PROROGA DEL TERMINE CONTRATTUALE PER LA CONSEGNA DEL PROGETTO ESECUTIVONE LL\u2019AMBITO DELL\u2019ESECUZIONE DEI\u0022LAVORI IN APPALTO INTEGRATO PER LA COSTRUZIONE, RIQUALIFICAZIONE E MESSA IN SICUREZZA DI ASILO NIDO\u201D. - CUP: B81B21001860001 \u2013 CIG:9644754EC5",
             "AFFIDAMENTO INCARICO PROFESSIONALE PER LA REDAZIONE DELLA RELAZIONE GEOLOGICA E RELATIVE INDAGINI STRUTTURALI DEI \u201CLAVORI DI ADEGUAMENTO SISMICO DELLA SCUOLA PRIMARIA J.H. PESTALOZZI.\u201D - CUP: B89E19000450002 - CIG: B02047EAAF.",
@@ -15167,7 +14941,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 10,
+              "item_count": 9,
               "files_not_loaded": 2,
               "items": [
                 {
@@ -15192,22 +14966,6 @@
                     },
                     {
                       "url": "https://sanvitolocapo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5188681\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Visto Contabile di Impegno firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "IMPEGNO DI SPESA PER L\u2019INCARICO DI REVISIONE E RIMODULAZIONE DELL\u2019ESISTENTE PIANO DI UTILIZZO DEL DEMANIO MARITTIMO (P.U.D.M.) DEL COMUNE DI SAN VITO LO CAPO ALL\u2019ARCH. VINCENZO PROVENZA CIG: B9CA5DED35",
-                  "published_on": "2025-12-30",
-                  "documents": [
-                    {
-                      "url": "https://sanvitolocapo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5188105\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 01291/2025",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://sanvitolocapo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=5188106\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Visto Contabile di Impegno firma digitale",
                       "format": "P7M"
                     }
@@ -16628,7 +16386,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 18,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -16687,17 +16445,6 @@
                   ]
                 },
                 {
-                  "title": "PERMESSO IN SANATORIA PER L\u2019INTERO FABBRICATO SITO IN VALDERICE NELLA VIA MOTISI, ADIBITO A CIVILE ABITAZIONE, COMPOSTO DA UN PIANO TERRA SUDDIVISO IN ANDRONE, VANO SCALA, INGRESSO, RIPOSTO, CORRIDOIO-DISIMPEGNO, PRANZO-SALOTTO, CUCINA, LETTINO, BAGNO E LETTO (FG. 16 PART.LLA 396 SUB. 4 DI PROPRIET\u00C0 DEL SIG. CANDELA RICCARDO) E DA UN PIANO PRIMO, AL QUALE SI ACCEDE TRAMITE IL VANO SCALA, SUDDIVISO IN CUCINA-SOGGIORNO, DISIMPEGNO, N. 2 CAMERE DA LETTO, N. 2 BAGNI, VANO ARMADI, PRANZO, BALCONE E TERRAZZO (FG. 16 PART.LLA 396 SUB. 5 DI PROPRIET\u00C0 DEL SIG. CANDELA LEONARDO), OLTRE UN GARAGE A PIANO TERRA (FG. 16 PART.LLA 396 SUB. 3 DI PROPRIET\u00C0 DEL SIG. CANDELA LEONARDO);",
-                  "published_on": "2026-10-15",
-                  "documents": [
-                    {
-                      "url": "https://valderice.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11448677\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Permesso in Sanatoria Candela Leonardo \u0026 Candela Riccardo",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
                   "title": "SCIA ALTERNATIVA AL PERMESSO DI COSTRUIRE - PER IL PROGETTO PER IL CAMBIO DELLA DESTINAZIONE D\u2019USO DA MAGAZZINO AD ATTIVIT\u00C0 COMMERCIALE DI UNA UNIT\u00C0 IMMOBILIARE SITA IN VALDERICE \u2013 VIA VESPRI N. 161 - IDENTIFICATO AL N.C.E.U. AL FOGLIO N. 32 PART.LLA N. 23 SUB. 1- ALLA DITTA : ANGELO FRANCESCA MARIA",
                   "published_on": "2026-07-24",
                   "documents": [
@@ -16737,11 +16484,6 @@
                 {
                   "title": "AVVIO DELLE CONSULTAZIONI PUBBLICHE SULLA BOZZA DEL PIANO DI CLASSIFICAZIONE ACUSTICA (P.C.A.) DEL COMUNE DI VALDERICE AI SENSI DELL\u0027ART. 6 DELLA LEGGE 447/95 E SS.MM.II. E LINEE GUIDA PER LA CLASSIFICAZIONE IN ZONE ACUSTICHE DEL TERRITORIO DEI COMUNI ALLEGATE AL D.A. REGIONE SICILIA N.196/2007",
                   "published_on": "2026-05-13",
-                  "documents": []
-                },
-                {
-                  "title": "SCIA ALTERNATIVA AL PERMESSO DI COSTRUIRE - PROGETTO DI RISTRUTTURAZIONE AI SENSI DELL\u0027ART.3 COMMA 1 LETT. D DEL D.P.R. 6 GIUGNO 2001 N. 380, COS\u00CC COME MODIFICATO DALL\u0027ART. 10 DELLA LEGGE 11 SETTEMBRE 2020, N.120, DI UN FABBRICATO DESTINATO A CIVILE ABITAZIONE A DUE ELEVAZIONI FUORI TERRA, SITO IN VALDERICE \u2013 C.DA CASALBIANCO NELLA VIA BAGLIO SIMONTE N. 75 ED IDENTIFICATO AL N.C.E.U. AL FOGLIO N. 41 PART.LLA N. 433 SUB. 1. SPETT.LE SIG. TORREBIANCA GIUSEPPE",
-                  "published_on": "2026-04-13",
                   "documents": []
                 },
                 {

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Magliano Alfieri"
+landing_page: https://www.comune.maglianoalfieri.cn.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/tassi-di-assenza-iii-trimestre-2026-518605-31-758-6a27023ddf0cfa0e159a2d1f5b67c0eb
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/tassi-di-assenza-ii-trimestre-2026-507367-31-758-2b7cc12446dbc48dadcc860847961c79
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.maglianoalfieri.cn.it/it-it/download/tassi-di-assenza-i-trimestre-2026-507366-31-758-a4715c2acb7a817cddebd3bf327cc6c1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

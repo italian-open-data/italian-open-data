@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vigone"
+landing_page: https://www.comune.vigone.to.it/servizi/amministrazione-trasparente-dett/94/Atti-di-programmazione-delle-opere-pubbliche/interni_18
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vigone.to.it/cgi-bin/trasparenza/01152026929_CITT%C3%80_DI_VIGONE.PDF
+        declared_format: PDF
+      - url: https://www.comune.vigone.to.it/cgi-bin/trasparenza/011520269426_CITT%C3%80_DI_VIGONE.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vigone.to.it/cgi-bin/trasparenza/11202024101056_CITT%C3%80_DI_VIGONE.pdf
+        declared_format: PDF
+      - url: https://www.comune.vigone.to.it/cgi-bin/trasparenza/1120202410128_CITT%C3%80_DI_VIGONE.pdf
+        declared_format: PDF
+      - url: https://www.comune.vigone.to.it/cgi-bin/trasparenza/05282025142954_CITT%C3%80_DI_VIGONE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vigone.to.it/cgi-bin/trasparenza/112020241085_CITT%C3%80_DI_VIGONE.pdf
+        declared_format: PDF
+      - url: https://www.comune.vigone.to.it/cgi-bin/trasparenza/1120202492032_CITT%C3%80_DI_VIGONE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

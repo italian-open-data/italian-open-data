@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Benigno Canavese"
+landing_page: https://comune.sanbenignocanavese.to.it/trasparenza/tassi-di-assenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/11/assenze-presenze-ottobre-2026.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/12/TrasparenzaPresenzeAssenze.pdf
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/09/Assenza-Presenze-del-personale-Luglio-2026.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/09/Assenze-Presenze-del-personale-Agosto-2026.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/10/09.2026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/07/Assenze-presenze-del-personale-Aprile-2026.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/07/Assenze-presenze-del-personale-Maggio-2026.pdf
+        declared_format: PDF
+      - url: https://comune.sanbenignocanavese.to.it/wp-content/uploads/sites/130/2026/07/06.assenze.presenze-del-personale-Giugno-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

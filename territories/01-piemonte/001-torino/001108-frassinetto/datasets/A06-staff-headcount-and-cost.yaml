@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frassinetto"
+landing_page: https://www.comune.frassinetto.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.frassinetto.to.it/it-it/download/conto-annuale-2025-certificato-518341-31-1003-8a24c0d29a36c97b94f8ed7894fd25cf
+        declared_format: null
+      - url: https://www.comune.frassinetto.to.it/it-it/download/frassinetto-relazione-allegata-al-conto-annuale-2025-502625-31-1003-0526535aad0b99bb3fe7df2829486fa3
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.frassinetto.to.it/it-it/download/frassinetto-conto-annuale-2024-458439-31-1003-586c13df6b081a179fa1ae55ab88db55
+        declared_format: null
+      - url: https://www.comune.frassinetto.to.it/it-it/download/frassinetto-conto-annuale-2024-1-458438-31-1003-c536f446b74c1d19f477389653396830
+        declared_format: null
+      - url: https://www.comune.frassinetto.to.it/it-it/download/frassinetto-relazione-allegata-2024-458440-31-1003-ea73a53eab6794c60f75473d7fd02252
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.frassinetto.to.it/it-it/download/delibera-gc-2022-00049-437497-31-1003-e309c742a398c4ed8c9b5c3aa60945ed
+        declared_format: PDF
+      - url: https://www.comune.frassinetto.to.it/it-it/download/delibera-gc-2022-00045-284336-31-1003-9cdbce6bf9621af6d8f0281c5b9160cf
+        declared_format: PDF
+      - url: https://www.comune.frassinetto.to.it/it-it/download/delibera-gc-2022-00022-437490-31-1003-64e1a1374d65c58cf9e2524e4807c006
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

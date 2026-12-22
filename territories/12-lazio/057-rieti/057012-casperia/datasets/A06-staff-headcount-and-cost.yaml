@@ -13,4 +13,4 @@ other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-18
-  notes: "Publications found, but their titles give no period (e.g. 'Mancini Alberto · Dichiarazione in base alla legge 190/2013 e al Dlgs 39/2013'): set the periods by hand. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."
+  notes: "Publications found (latest: 2023), but no file or page of theirs has an address a program can read. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."

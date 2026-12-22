@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Scalenghe"
+landing_page: https://www.comune.scalenghe.to.it/servizi/amministrazione-trasparente-dett/43/Tassi-di-assenza/interni_4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/09222026163852_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/0922202616391_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/0922202616388_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/09222026163830_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/09222026163840_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/09222026163741_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/09222026163751_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
+      - url: https://www.comune.scalenghe.to.it/cgi-bin/trasparenza/0922202616380_COMUNE_DI_SCALENGHE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Adapter note: 3 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

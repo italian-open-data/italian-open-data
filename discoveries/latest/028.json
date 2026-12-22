@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -42274,25 +42274,9 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "BANDO ERP 2024 \u2013 APPROVAZIONE GRADUATORIA DEFINITIVA",
-                  "published_on": "2025-05-27",
-                  "documents": [
-                    {
-                      "url": "https://vigonza.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23673723\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00546/2025",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://vigonza.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23673724\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "All. GRADUATORIA DEFINITIVA Bando ERP 2024",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "VERIFICA DEI BENI IMMOBILI DI PROPRIET\u00C0 DEL COMUNE DI CUI ALL\u0027ART. 172 D.LGS. 267/2000 ED INDIVIDUAZIONE DEI BENI IMMOBILI NON STRUMENTALI ALL\u0027ESERCIZIO DELLE FUNZIONI ISTITUZIONALI DELL\u0027ENTE TRIENNIO 2024/2026",
                   "published_on": "2024-03-18",
@@ -42871,7 +42855,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -43039,11 +43023,6 @@
                 },
                 {
                   "title": "[annullato] PIANO DI CLASSIFICAZIONE ACUSTICA COMUNALE",
-                  "published_on": "2025-06-16",
-                  "documents": []
-                },
-                {
-                  "title": "REALIZZAZIONE DI INTERVENTI DI BONIFICA DELL\u0027AMIANTO PRESENTE IN EDIFICI AD USO DI CIVILE ABITAZIONE: APPROVAZIONE GRADUATORIA PER L\u0027ASSEGNAZIONE DEL CONTRIBUTO ANNO 2024.",
                   "published_on": "2025-06-16",
                   "documents": []
                 },

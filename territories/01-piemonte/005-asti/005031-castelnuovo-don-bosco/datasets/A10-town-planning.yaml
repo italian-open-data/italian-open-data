@@ -11,8 +11,6 @@ documented: false
 editions:
   - period: "current"
     distributions:
-      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/DS-NOMINACOMMISSIONEEDILIZIA2019-00255.pdf
-        declared_format: PDF
       - url: https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/CRITERIRILASCIOAUTORIZZAZIONICOMMERCIOTAVOLA1.pdf
         declared_format: PDF
       - url: https://www.servizipubblicaamministrazione.it/cms/portals/10117/SiscomArchivio/8/CRITERIRILASCIOAUTORIZZAZIONICOMMERCIO_001.pdf

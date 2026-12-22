@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bruino"
+landing_page: https://comune.bruino.to.it/trasparenza/informazioni-ambientali/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: http://www.cittametropolitana.torino.it/cms/risorse/ambiente/dwd/qualita-aria/mezzo-mobile/MM_20110207_20110110_F_Bruino.pdf
+        declared_format: PDF
+      - url: https://comune.bruino.to.it/wp-content/uploads/sites/14/2024/08/VAR-9-VERIFICA-ASSOGGETTABILITA-A-VAS.pdf
+        declared_format: PDF
+      - url: https://comune.bruino.to.it/wp-content/uploads/sites/14/2024/05/relazioneIllustrativa.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

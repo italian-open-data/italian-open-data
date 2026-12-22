@@ -6,9 +6,9 @@ ISTAT 033002 · Province of Piacenza · Emilia-Romagna · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 69.9 | 100 % | 40 % | 54 / 54 |
+| 69.7 | 100 % | 40 % | 53 / 53 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -40,6 +40,11 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
+**A08 · Real estate and asset management** — score 60.3, medium priority
+- Also publish it in a machine-readable format (CSV or GEOJSON).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
 **A10 · Town planning** — score 61.5, medium priority
 - Also publish it in a machine-readable format (SHP or GEOJSON).
 - Declare an explicit open license (e.g. CC BY 4.0).
@@ -47,11 +52,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 
 **A11 · Environmental information** — score 61.5, medium priority
 - Also publish it in a machine-readable format (CSV).
-- Declare an explicit open license (e.g. CC BY 4.0).
-- Describe the content and the date of the last update on the landing page.
-
-**A08 · Real estate and asset management** — score 63.7, medium priority
-- Also publish it in a machine-readable format (CSV or GEOJSON).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
@@ -87,7 +87,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC �
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 71.7 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2026 | 2025 | PDF-TEXT | 9 / 9 | 71.7 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2026-Q2 | 2026-Q3 | PDF-TEXT | 3 / 3 | 58.7 |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | BINARY | 5 / 5 | 63.7 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | BINARY | 4 / 4 | 60.3 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2023 | 2026 | BINARY | 6 / 6 | 32 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 3 / 3 | 61.5 |

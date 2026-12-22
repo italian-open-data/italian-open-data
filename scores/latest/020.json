@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T14:56:34+00:00",
+  "generated_at": "2026-12-22T19:29:16+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T14:56:46+00:00",
+  "links_checked_at": "2026-12-22T19:29:24+00:00",
   "municipalities": [
     {
       "istat_code": "020001",
@@ -10244,8 +10244,8 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 56,
-      "links_working": 56,
+      "links_total": 54,
+      "links_working": 54,
       "datasets": [
         {
           "id": "A01",
@@ -10526,8 +10526,8 @@
           "expected_latest_due_date": "2026-07-01",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 9,
-          "links_working": 9,
+          "links_total": 7,
+          "links_working": 7,
           "available_anywhere": true,
           "record_file": "territories/03-lombardia/020-mantova/020020-commessaggio/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
@@ -11134,11 +11134,11 @@
       "region": "Lombardia",
       "size_class": "medium",
       "directory": "territories/03-lombardia/020-mantova/020021-curtatone",
-      "publication_index": 68.8,
+      "publication_index": 68.1,
       "coverage_index": 100,
       "census_progress": 40,
       "categories": {
-        "A": 68.8,
+        "A": 68.1,
         "B": null,
         "C": null
       },
@@ -11148,8 +11148,8 @@
       "not_applicable": 0,
       "to_verify": 18,
       "unreadable": 0,
-      "links_total": 66,
-      "links_working": 66,
+      "links_total": 65,
+      "links_working": 65,
       "datasets": [
         {
           "id": "A01",
@@ -11498,13 +11498,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 81.7,
+          "score": 71.7,
           "availability": {
             "points": 30,
             "max": 30
           },
           "format": {
-            "points": 18,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
@@ -11523,10 +11523,10 @@
           "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "best_format": "XLSX",
-          "format_class": "spreadsheet",
-          "links_total": 6,
-          "links_working": 6,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 5,
+          "links_working": 5,
           "available_anywhere": true,
           "record_file": "territories/03-lombardia/020-mantova/020021-curtatone/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
@@ -31452,9 +31452,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/020-mantova/020054-sabbioneta",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
@@ -31462,8 +31464,14 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 18,
+      "unreadable": 12,
+      "access": {
+        "scope": "transparency",
+        "reason": "unreachable",
+        "problem": "transparency page: no answer within 25 s",
+        "surveyed_at": "2026-12-22T16:51:03+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -31475,8 +31483,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -31484,7 +31493,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A02",
@@ -31494,8 +31505,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -31503,7 +31515,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A03",
@@ -31513,8 +31527,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -31522,7 +31537,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A04",
@@ -31532,8 +31549,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -31541,7 +31559,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A05",
@@ -31551,8 +31571,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -31560,7 +31581,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A06",
@@ -31570,8 +31593,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -31579,7 +31603,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A07",
@@ -31589,8 +31615,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -31598,7 +31625,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A08",
@@ -31608,8 +31637,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -31617,7 +31647,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A09",
@@ -31627,8 +31659,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -31636,7 +31669,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A10",
@@ -31646,14 +31681,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A11",
@@ -31663,14 +31701,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A12",
@@ -31680,8 +31721,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -31689,7 +31731,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/020-mantova/020054-sabbioneta/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B01",
@@ -35032,11 +35076,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/020-mantova/020059-san-martino-dall-argine",
-      "publication_index": 66.4,
+      "publication_index": 66.2,
       "coverage_index": 100,
       "census_progress": 36.7,
       "categories": {
-        "A": 66.4,
+        "A": 66.2,
         "B": null,
         "C": null
       },
@@ -35046,8 +35090,8 @@
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 45,
-      "links_working": 45,
+      "links_total": 43,
+      "links_working": 43,
       "datasets": [
         {
           "id": "A01",
@@ -35271,7 +35315,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 71.7,
+          "score": 68.3,
           "availability": {
             "points": 30,
             "max": 30
@@ -35285,7 +35329,7 @@
             "max": 25
           },
           "completeness": {
-            "points": 6.7,
+            "points": 3.3,
             "max": 10
           },
           "license": {
@@ -35298,8 +35342,8 @@
           "expected_latest_due_date": "2026-07-01",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 6,
-          "links_working": 6,
+          "links_total": 4,
+          "links_working": 4,
           "available_anywhere": true,
           "record_file": "territories/03-lombardia/020-mantova/020059-san-martino-dall-argine/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
@@ -42179,11 +42223,11 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/020-mantova/020072-borgo-mantovano",
-      "publication_index": 60,
+      "publication_index": 60.6,
       "coverage_index": 91.7,
       "census_progress": 40,
       "categories": {
-        "A": 60,
+        "A": 60.6,
         "B": null,
         "C": null
       },
@@ -42446,13 +42490,13 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 57,
+          "score": 65,
           "availability": {
             "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
@@ -42471,8 +42515,8 @@
           "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "best_format": "BINARY",
-          "format_class": "none",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
           "links_total": 3,
           "links_working": 3,
           "available_anywhere": true,

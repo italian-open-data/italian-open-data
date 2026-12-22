@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Chiaverano"
+landing_page: https://comune.chiaverano.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.chiaverano.to.it/it-it/download/gc-n-20-2026-484083-31-972-fdc7254b8160a1d863368da714842566
+        declared_format: null
+      - url: https://comune.chiaverano.to.it/it-it/download/parere-n-3-fabbisogno-piao-484085-31-972-63460f3bdc3b69035394adf7f6cdd1b2
+        declared_format: PDF
+      - url: https://comune.chiaverano.to.it/it-it/download/piao-2026-2028-484084-31-972-5cd257dcc47cf7845c59921748d14584
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.chiaverano.to.it/it-it/download/piao-2025-2027-pdf-514533-31-972-21041cc1241ec7799765adfd9439818d
+        declared_format: PDF
+      - url: https://comune.chiaverano.to.it/it-it/download/gc-2025-00058-pdf-516359-31-972-4ca2665f92c4c21d1e9a6b43d1df80a0
+        declared_format: PDF
+      - url: https://comune.chiaverano.to.it/it-it/download/ptpc-2025-2027-pdf-516360-31-972-fae24c316cac11a1229816431186ee5c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.chiaverano.to.it/it-it/download/gc-2024-00049-pdf-p7m-411094-31-972-e473c5da8051c5c580faeebcd1d5ae0d
+        declared_format: null
+      - url: https://comune.chiaverano.to.it/it-it/download/allegato-piao-pdf-411095-31-972-b7fff8e86283d2a69d01570235fb9a6c
+        declared_format: PDF
+      - url: https://comune.chiaverano.to.it/it-it/download/gc16-2024-approvazione-piao-2024-2026-pdf-371546-31-972-686f41a0a3586fd651dbf7027b1f6121
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -16222,7 +16222,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 6,
+              "item_count": 5,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -16287,42 +16287,6 @@
                     },
                     {
                       "url": "https://livinallongo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19552520\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Contabile",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "AUTORIZZAZIONE ALL\u0027ALPEGGIO SU TERRENI COMUNALI A USO CIVICO - SIG.RA I.R. - ANNO 2026.",
-                  "published_on": "2026-03-12",
-                  "documents": [
-                    {
-                      "url": "https://livinallongo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19861461\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "dlg Delibera 12 03 2026 11 06 17.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://livinallongo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19861462\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Attestazione di Pubblicazione [PDF/A]",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://livinallongo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19861463\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Planimetria",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://livinallongo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19861464\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "ALLEGATO A DGC IRSARA LETTERA ACCETTAZIONE 2026",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://livinallongo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19861465\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Parere Tecnico",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://livinallongo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19861466\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Parere Contabile",
                       "format": "PDF"
                     }
@@ -22581,7 +22545,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -22881,11 +22845,6 @@
                       "format": "PDF"
                     }
                   ]
-                },
-                {
-                  "title": "IMPEGNO DI SPESA PER IMPOSTE, TASSE DI REGISTRAZIONE, TRASCRIZIONE E ONERI CATASTALI RELATIVI ALL\u0027 ATTO DI RETTIFICA FORMALE DELL\u2019ATTO DI COMPRAVENDITA STIPULATO IN DATA 13 APRILE 1992, REPERTORIO N. 1.799 FRA IL COMUNE DI ROCCA PIETORE ED IL SIGNOR GABRIELI ALDO, PER MERO ERRORE MATERIALE NELL\u2019ATTO CITATO",
-                  "published_on": "2025-12-19",
-                  "documents": []
                 },
                 {
                   "title": "L.R. 22 LUGLIO 1994 N. 31. \u201CNORME IN MATERIA DI USI CIVICI\u201D. D.G.R.V. N.3582 DEL 10.12.2002.- SCLASSIFICA AREE URBANIZZATE LOCALITA\u2019 CAPOLUOGO IN COMUNE DI ROCCA PIETORE. DETERMINA A CONTRARRE INERENTE ALIENAZIONE MEDIANTE ATTO TRASLATIVO DI PORZIONE TERRENO FG. N.38 MAPPALE 628 CATASTO TERRENI. REGOLARIZZAZIONE DI OCCUPAZIONE DI COMPLESSIVI MQ. 158,00 SENZA TITOLO. DITTA: ZERBINATI SONIA",
@@ -35275,7 +35234,6 @@
             }
           ],
           "without_period": [
-            "NOMINA DEL RESPONSABILE DELL\u2019AREA AFFARI GENERALI.",
             "COSTO COMPLESSIVO DEL PERSONALE A TEMPO INDETERMINATO IN SERVIZIO, ARTICOLATO PER AREE PROFESSIONALI"
           ],
           "without_period_withheld": 0,

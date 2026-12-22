@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:51:39+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1995,7 +1995,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -2027,22 +2027,6 @@
                     {
                       "url": "https://casalbuono.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8772079\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "REGOLAMENTO VIDEOSORVEGLIANZA",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "REGOLAMENTO UFFICI E SERVIZI \u002B GRADUATORIE",
-                  "published_on": "2026-11-28",
-                  "documents": [
-                    {
-                      "url": "https://casalbuono.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8772077\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Regolamento ufficio e dei servizi.",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://casalbuono.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8772078\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Regolamento utilizzo graduatorie altri enti",
                       "format": "PDF"
                     }
                   ]
@@ -11624,7 +11608,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 15,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -11971,43 +11955,6 @@
                   ]
                 },
                 {
-                  "title": "AVVISO PUBBLICO N. 6 PER LA FORMAZIONE DI UNA GRADUATORIA VOLTA AD INDIVIDUARE N. 2 NUCLEI FAMILIARI PER LA VENDITA DI ALLOGGI ERS - ERRATA CORRIGE E SOSTITUZIONE PRECEDENTE AVVISO PROT. N. 2842/2026.",
-                  "published_on": "2026-02-27",
-                  "documents": [
-                    {
-                      "url": "https://montecorvinopugliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19416348\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Bivio Pratole Cedime 2026.02.23 avviso pubblico n. 6 ERS Bando Allegato 2",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://montecorvinopugliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19416349\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "body (8)",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://montecorvinopugliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19416350\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Bivio Pratole Cedime 2026.02.23 avviso pubblico n. 6 ERS Bando",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "AVVISO PUBBLICO N. 6 PER LA FORMAZIONE DI UNA GRADUATORIA VOLTA AD INDIVIDUARE N. 2 NUCLEI FAMILIARI PER LA VENDITA DI ALLOGGI ERS",
-                  "published_on": "2026-02-26",
-                  "documents": [
-                    {
-                      "url": "https://montecorvinopugliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19410110\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Bivio Pratole Cedime 2026.02.23 Comunicazione al Comune bando ERS (1)",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://montecorvinopugliano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19410111\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Bivio Pratole Cedime 2026.02.23 avviso pubblico n. 6 ERS Bando",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
                   "title": "BANDO DI ALIENAZIONE IMMOBILIARE PROPRIET\u00C0 COMUNALE \u201CCOMPARTO URBANO PAGLIARONE \u2013 PARCO VERDIANA\u201D 2\u00B0 ESPERIMENTO - TRATTATIVA PRIVATA MEDIANTE GARA UFFICIOSA",
                   "published_on": "2026-02-05",
                   "documents": [
@@ -12331,11 +12278,6 @@
                   "documents": []
                 },
                 {
-                  "title": "NOMINA COMMISSIONE LOCALE PER IL PAESAGGIO 2024-2027",
-                  "published_on": "2024-12-03",
-                  "documents": []
-                },
-                {
                   "title": "PIANI URBANISTICI ATTUATIVI (PUA) DI INIZIATIVA PRIVATA",
                   "published_on": "2024-05-31",
                   "documents": []
@@ -12347,16 +12289,6 @@
                 },
                 {
                   "title": "APPROVAZIONE NUOVO REGOLAMENTO EDILIZIO COMUNALE REC",
-                  "published_on": "2022-06-01",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA COMMISSIONE LOCALE PER IL PAESAGGIO",
-                  "published_on": "2022-06-01",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA COMPONENTI DELLA COMMISSIONE TECNICA COMUNALE, EX ART. 14 L. 219 DEL 14.05.1981.",
                   "published_on": "2022-06-01",
                   "documents": []
                 },
@@ -14710,7 +14642,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 19,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -15173,11 +15105,6 @@
                 },
                 {
                   "title": "PUBBLICAZIONE AVVISO DI DEPOSITO PUA IN DITTA ADRIANO FALCONE PUBBLICATO SUL BURC N. 59 DEL 07.08.2023",
-                  "published_on": "2023-08-07",
-                  "documents": []
-                },
-                {
-                  "title": "AVVISO \u2013 DELIBERA GIUNTA COMUNALE N\u00B0 87/2023 \u2013 ADOZIONE DEL PIANO URBANISTICO ATTUATIVO (PUA) AVENTE VALORE E PORTATA DI PIANO DI RECUPERO PRESENTATO DAL SIG. ADRIANO FALCONE ALLA VIA SABINI N.4 DELLA FRAZIONE SAN MARTINO DEL COMUNE DI MONTECORVINO ROVELLA",
                   "published_on": "2023-08-07",
                   "documents": []
                 },
@@ -15979,8 +15906,7 @@
             "INCREMENTO ORE LAVORATIVE PER N. 1 ISTRUTTORE DI VIGILANZA A TEMPO INDETERMINATO E PARZIALE - MATR. 320",
             "TRASFORMAZIONE RAPPORTO DI LAVORO DA PART TIME A FULL TIME ISTRUTTORE DI VIGILANZA - MATR. 319",
             "ASSUNZIONE PER MOBILITA\u2019 VOLONTARIA ESTERNA, AI SENSI DELL\u2019ART. 30, COMMA 1, DEL D.LGS. N. 165/2001, PER LA COPERTURA, A TEMPO PIENO ED INDETERMINATO, DI N. 1 POSTO DI ISTRUTTORE AMMINISTRATIVO.",
-            "CESSIONE CONTRATTO DI LAVORO DEL DIPENDENTE MATRICOLA 38 ALL\u0027ASL SALERNO PER MOBILIT\u00C0 VOLONTARIA EX ART. 30 DEL D. LGS. N. 165/2001",
-            "APPROVAZIONE REGOLAMENTO PER L\u0027UTILIZZO DI GRADUATORIE DI PUBBLICI CONCORSI APPROVATE DA ALTRI ENTI, FINALIZZATO ALL\u2019ASSUNZIONE DI PERSONALE DIPENDENTE"
+            "CESSIONE CONTRATTO DI LAVORO DEL DIPENDENTE MATRICOLA 38 ALL\u0027ASL SALERNO PER MOBILIT\u00C0 VOLONTARIA EX ART. 30 DEL D. LGS. N. 165/2001"
           ],
           "without_period_withheld": 0,
           "withheld_formats": [],
@@ -20828,7 +20754,7 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 7,
+              "item_count": 6,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -20962,17 +20888,6 @@
                     {
                       "url": "https://pollica.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26060338\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Attestato Pubblicazione Digitale firma digitale",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "TRASFERIMENTO A SEGUITO DI MOBILIT\u00C0 VOLONTARIA AI SENSI DELL\u0027ART.30 D.LGS. 165/2001 - SIG.RA MAZZIOTTI MARINA - ISTRUTTORE - AREA VIGILANZA -",
-                  "published_on": "2026-11-20",
-                  "documents": [
-                    {
-                      "url": "https://pollica.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27078474\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00919/2026",
                       "format": "P7M"
                     }
                   ]
@@ -25424,9 +25339,7 @@
               ]
             }
           ],
-          "without_period": [
-            "CONFERMA CONFERIMENTO INCARICO DI ELEVATA QUALIFICAZIONE DELL\u2019AREA TECNICA E VIGILANZA ALL\u2019ING. GIUSEPPE LEMBO - PROROGA."
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -26837,7 +26750,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 12,
+              "item_count": 11,
               "files_not_loaded": 4,
               "items": [
                 {
@@ -26956,11 +26869,6 @@
                 {
                   "title": "INTEGRAZIONE FIGURA PROFESSIONALE UFFICIO DI PIANO DEL REDIGENDO PUC DEL COMUNE DI SANT\u2019ARSENIO - ATTO DI INDIRIZZO",
                   "published_on": "2023-03-14",
-                  "documents": []
-                },
-                {
-                  "title": "NOMINA NUOVO R.U.P. PROCEDIMENTO DI REDAZIONE ED APPROVAZIONE DEL PUC E COORDINATORE DELL\u2019UFFICIO DI PIANO",
-                  "published_on": "2022-11-15",
                   "documents": []
                 },
                 {
@@ -27580,9 +27488,6 @@
             }
           ],
           "without_period": [
-            "Approvazione attivit\u00E0 extra officium del D.Lgs.165/2011 del dipendente dr. Sessa Costantino per lo svolgimento dell\u2019incarico di Revisori dei Conti presso il Comune di Pompei .",
-            "Segretario comunale Dott.ssa Maria Luisa Mandara- Decreto di Nomina- Dichiarazione insussistenza di cause ostative a ricoprire incarico \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
-            "Segretario comunale Dott.ssa Ida Smaldone- Decreto di Nomina- Dichiarazione insussistenza di cause ostative a ricoprire incarico_Cv \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
             "EELL \u00B7 Contrattazione Collettiva"
           ],
           "without_period_withheld": 0,
@@ -27695,9 +27600,6 @@
             }
           ],
           "without_period": [
-            "Approvazione attivit\u00E0 extra officium del D.Lgs.165/2011 del dipendente dr. Sessa Costantino per lo svolgimento dell\u2019incarico di Revisori dei Conti presso il Comune di Pompei .",
-            "Segretario comunale Dott.ssa Maria Luisa Mandara- Decreto di Nomina- Dichiarazione insussistenza di cause ostative a ricoprire incarico \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
-            "Segretario comunale Dott.ssa Ida Smaldone- Decreto di Nomina- Dichiarazione insussistenza di cause ostative a ricoprire incarico_Cv \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
             "EELL \u00B7 Contrattazione Collettiva"
           ],
           "without_period_withheld": 0,
@@ -28804,8 +28706,6 @@
             }
           ],
           "without_period": [
-            "AVVIO DELLA PROCEDURA DI ASSUNZIONE DI N. 1 ISTRUTTORE AMMINISTRATIVO ADDETTO AI SERVIZI DEMOGRAFICI, CAT. C., A TEMPO PIENO, MEDIANTE UTILIZZO DI GRADUATORIE DI ALTRI ENTI, AI SENSI DELL\u2019ART. 3, COMMA 61, DELLA LEGGE N. 350/2003.",
-            "ASSUNZIONE A TEMPO INDERTERMINATO E PARZIALE AL 41,67% (15 ORE SETTIMANALI) ARCH. CATALDO LAURA - SCORRIMENTO GRADUATORIA CONCORSUALE \u0022ISTRUTTORE TECNICO-GEOMETRA\u0022 CAT.C, POSIZIONE ECONOMICA C/1",
             "TRASFORMAZIONE DELL\u0027ORARIO DI LAVORO DA PART-TIME 33 ORE SETTIMANALI (91,66%) A TEMPO PIENO 36 ORE SETTIMANALI CON DECORRENZA 1/01/2022 AL DIPENDENTE PUGLIESE ANTONIO CAT. C. POS. ECON. C1.",
             "UTILIZZO FONDI PER PERSONALE COMUNALE DIPENDENTE GIUSTO PROGETTO APPROVATO CON DELIBERAZIONE DI G.C. N. 123 DEL 9/9/2021.",
             "TRASFORMAZIONE DELL\u0027ORARIO DI LAVORO DA PART-TIME 27 ORE SETTIMANALI (75%) A PART-TIME 33 ORE SETTIMANALI (91,66%) CON DECORRENZA 1/10/2021 AL DIPENDENTE PUGLIESE ANTONIO CAT C. POS. ECON C1.",
@@ -32402,20 +32302,9 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 6,
+              "item_count": 5,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "PROCEDURA COMPARATIVA VALUTATIVA PER LA PROGRESSIONE VERTICALE IN DEROGA TRA AREE DIVERSE RISERVATA AL PERSONALE DIPENDENTE CON RAPPORTO DI LAVORO A TEMPO INDETERMINATO PER LA COPERTURA DI N. 3 POSTI DI FUNZIONARIO AMMINISTRATIVO E N. 1 POSTO DI FUNZIONARIO DI VIGILANZA. APPROVAZIONE VERBALI COMMISSIONE ESAMINATRICE E GRADUATORIA FINALE.",
-                  "published_on": "2026-02-05",
-                  "documents": [
-                    {
-                      "url": "https://teggiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19318981\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "progressioni verticali approvazione verbali e graduatoria",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "TABELLA LAVORI PUBBLICI",
                   "published_on": "2025-11-28",

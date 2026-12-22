@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bellino"
+landing_page: https://www.comune.bellino.cn.it/servizi/amministrazione-trasparente-dett/96/Pianificazione-e-governo-del-territorio/interni_19
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/1807201618490_00%20Adozione%20indirizzi%20e%20criteri%20commercio.pdf
+        declared_format: PDF
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/18072016185232_Criteri%20piano%20commerciale_comm1_a.pdf
+        declared_format: PDF
+      - url: https://www.comune.bellino.cn.it/cgi-bin/trasparenza/1807201618578_TAV_Comm.1,%2025_05_2016.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

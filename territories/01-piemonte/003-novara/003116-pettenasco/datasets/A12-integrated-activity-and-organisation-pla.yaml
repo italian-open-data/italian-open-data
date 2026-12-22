@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pettenasco"
+landing_page: https://www.comune.pettenasco.no.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pettenasco.no.it/it-it/download/mappature-aree-e-processi-483438-31-64-fb457541c096ab7b1a01c8e1004b51f2
+        declared_format: XLSX
+      - url: https://www.comune.pettenasco.no.it/it-it/download/misure-generali-483439-31-64-cf0e6378e3a23c21b1cf29d663bbe74f
+        declared_format: XLSX
+      - url: https://www.comune.pettenasco.no.it/it-it/download/piao-483437-31-64-55435cdbda1e6b9e8dc1a650ecbaab5b
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pettenasco.no.it/it-it/download/allegato-a-piao-2025-2027-430297-31-64-e65b76fa4f35997191446414cffbe67e
+        declared_format: XLSX
+      - url: https://www.comune.pettenasco.no.it/it-it/download/allegato-b-piao-2025-2027-430299-31-64-3a3e9ff8d6ada27b53f5e4a544cf59e6
+        declared_format: XLSX
+      - url: https://www.comune.pettenasco.no.it/it-it/download/allegato-c-piao-2025-2027-430300-31-64-f270e15ceb0efadcf79ec1614b723d22
+        declared_format: XLS
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pettenasco.no.it/it-it/download/deliberazione-giunta-comunale-280155-31-64-c2c96355d47de2b6ad7699078bddf711
+        declared_format: PDF
+      - url: https://www.comune.pettenasco.no.it/it-it/download/allegato-a-piao-280156-31-64-596c3a78bdccb6ea05cecfbcca5deeba
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

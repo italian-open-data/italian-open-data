@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T17:25:59+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -274,35 +274,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE 2026/2028 \u2013 COPERTURA DI N. 1 POSTO A TEMPO INDETERMINATO E PARZIALE (11 ORE SETTIMANALI) DI FUNZIONARIO AMMINISTRATIVO-CONTABILE, AREA DEI FUNZIONARI E DELL\u2019ELEVATA QUALIFICAZIONE, MEDIANTE UTILIZZO DI GRADUATORIE CONCORSUALI DI ALTRI ENTI \u2013 APPROVAZIONE DELL\u2019AVVISO PUBBLICO DI MANIFESTAZIONE DI INTERESSE E DEI RELATIVI ALLEGATI.",
-                  "published_on": "2026-11-20",
-                  "documents": [
-                    {
-                      "url": "https://acate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14821294\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione n. 00558/2026",
-                      "format": "P7M"
-                    },
-                    {
-                      "url": "https://acate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14824249\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato A Avviso utilizzo graduatorie Acate",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://acate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14824250\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato B Modello manifestazione di interesse Acate",
-                      "format": "DOCX"
-                    },
-                    {
-                      "url": "https://acate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14824251\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Allegato C Schema accordo utilizzo graduatoria Acate",
-                      "format": "PDF"
-                    }
-                  ]
-                },
                 {
                   "title": "MOBILIT\u00C0 INTERNA DELLE DIPENDENTI S. M. C. E S. G., INQUADRATE NELL\u2019AREA DEGLI ISTRUTTORI A SEGUITO DELLE PROGRESSIONI VERTICALI IN DEROGA, CON ASSEGNAZIONE AL SETTORE I \u2013 AFFARI GENERALI.",
                   "published_on": "2026-11-27",
@@ -1320,7 +1294,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -1341,17 +1315,6 @@
                     {
                       "url": "https://ispica.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9401924\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "Delibera Commissario ad Acta n. 1 del 06.02.2024 signed",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "ESECUZIONE SENTENZA N. 01741/2024 DEL TRIBUNALE AMMINISTRATIVO REGIONALE PER LA SICILIA SEZIONE STACCATA DI CATANIA (SEZIONE SECONDA) SUL RICORSO NUMERO DI REGISTRO GENERALE 352 DEL 2024 PROPOSTO DALLA DITTA CIVITASNET S.A.S. DI GAETANO MARINO RAPPRESENTATA E DIFESA DALL\u0027AVV. SALVATORE RUSTICO PER L\u0027OTTEMPERANZA AL GIUDICATO DI CUI AL DECRETO INGIUNTIVO DEL GIUDICE DI PACE DI MODICA N. 311/2023 - RICONOSCIMENTO DEBITO FUORI BILANCIO E VARIAZIONE ALL\u0027ULTIMO BILANCIO DI PREVISIONE APPROVATO ANNUALIT\u00C0 2019/2021.",
-                  "published_on": "2024-08-08",
-                  "documents": [
-                    {
-                      "url": "https://ispica.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9401922\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "delibera commissario ad acta n. 03 del 07.08.2024 signed",
                       "format": "PDF"
                     }
                   ]
@@ -2378,26 +2341,6 @@
           ],
           "editions": [
             {
-              "period": "2026",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 1,
-              "files_not_loaded": 0,
-              "items": [
-                {
-                  "title": "CONFERIMENTO INCARICO DI ESPERTO DEL SINDACO AL SIG. CARMELO LA COGNATA AI SENSI DELL\u0027ART. 14 DELLA L.R. N. 7/1992 E SUCCESSIVE MODIFICHE ED INTEGRAZIONI.",
-                  "published_on": "2026-02-17",
-                  "documents": [
-                    {
-                      "url": "https://ragusa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=19363824\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det 00003 10 02 2026.pdf originale pdf",
-                      "format": "PDF"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "period": "2024",
               "whole_year": false,
               "withheld": false,
@@ -2595,25 +2538,9 @@
               "period": "2026",
               "whole_year": false,
               "withheld": false,
-              "item_count": 3,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
-                {
-                  "title": "ASSEGNAZIONE A TITOLO GRATUITO DI UN LOCALE \u2013 STANZA N. 6 - DELLA \u201CCASA DELLE ASSOCIAZIONI\u201D AD ENTI, ORGANIZZAZIONI, ASSOCIAZIONI DI VOLONTARIATO O DI PROMOZIONE SOCIALE SENZA SCOPO DI LUCRO \u2013 APPROVAZIONE VERBALE E GRADUATORIA PROVVISORIA",
-                  "published_on": "2026-12-15",
-                  "documents": [
-                    {
-                      "url": "https://ragusa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20865080\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "det SETT11 00228 14 12 2026.pdf originale pdf",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://ragusa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20865084\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione SETT11 n. 00228/2026",
-                      "format": "P7M"
-                    }
-                  ]
-                },
                 {
                   "title": "RETTIFICA PARZIALE DELLA DETERMINAZIONE DIRIGENZIALE N. 4285 DEL 23.07.2026 - CONCESSIONE DEL SERVIZIO DI BAR/RISTORO DA ESPLETARSI ALL\u2019INTERNO DEL PALAZZO DI GIUSTIZIA DI RAGUSA \u2013 ACCERTAMENTO CANONE CONCESSORIO",
                   "published_on": "2026-12-10",
@@ -2892,7 +2819,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 20,
+              "item_count": 14,
               "files_not_loaded": 12,
               "items": [
                 {
@@ -3037,28 +2964,6 @@
                   ]
                 },
                 {
-                  "title": "IMPEGNO SPESA E AFFIDAMENTO INCARICO PROFESSIONALE DI N. 3 PROFESSIONISTI, QUALE COMPONENTI DELLA COMMISSIONE TECNICA SPECIALISTICA PER LA VALUTAZIONE DI INCIDENZA AMBIENTALE (VINCA) RELATIVO AL PROGETTO DI RESTAURO E RISANAMENTO CONSERVATIVO DI UN CASEGGIATO RURALE SITO IN C/DA RANDELLO \u2013 PASSO MARINARO \u2013 FG.124 P.LLA 60 A RAGUSA. CIG:B927B52CAA ING. WALTER VENTURA CIG:B927B53D7D ARCH. SALVATORE GUARNIERI CIG:B927B54E50 ARCH. FEDERICO PICCITTO",
-                  "published_on": "2025-11-28",
-                  "documents": [
-                    {
-                      "url": "https://ragusa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=18896285\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione SETT03 n. 00057/2025 [...]",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "IMPEGNO SPESA E AFFIDAMENTO INCARICO PROFESSIONALE DI N. 3 PROFESSIONISTI, QUALE COMPONENTI DELLA COMMISSIONE TECNICA SPECIALISTICA PER LA VALUTAZIONE DI INCIDENZA AMBIENTALE (VINCA) RELATIVO AL PROGETTO DI RESTAURO E RISANAMENTO CONSERVATIVO DI UN CASEGGIATO RURALE SITO IN C/DA LUSIA \u2013 FG.394 P.LLA 204 SUB.2 A RAGUSA. CIG:B879B3679E ARCH. COSTANZA DIPASQUALE CIG:B879B38944 GEOL. DANIELA LUDOVICO CIG:B879B37871 ARCH. ROBERTO CINTOLO",
-                  "published_on": "2025-10-22",
-                  "documents": [
-                    {
-                      "url": "https://ragusa.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=18693241\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Determinazione SETT03 n. 00055/2025 [...]",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
                   "title": "DETERMINA DIRIGENZIALE PER LA RIMOZIONE DEI VINCOLI CONVENZIONALI RELATIVI ALLA DETERMINAZIONE DEL PREZZO MASSIMO DI CESSIONE NONCHE\u2019 DEL CANONE MASSIMO DI LOCAZIONE. DELIBERA DI CC N. 6 DEL 19.01.2021 - GXXXXXXXX GXXXXXXX",
                   "published_on": "2025-10-14",
                   "documents": []
@@ -3076,26 +2981,6 @@
                 {
                   "title": "VALUTAZIONE DI INCIDENZA- DIRETTIVA 92/43/CEE, D.P.R. 657/97 E S.M.I. - 036/GAB DEL 14 FEBBRAIO 2022 \u2013 ISTANZA DI SCREENING DI LIVELLO I. PROPONENTE: SXXXXXXXX AXXXXX (LEGALE RAPPRESENTANTE CASE VACANZE LAGO SANTA ROSALIA) - (ISTANZA PROT. N. 020496 DEL 18/02/2025)",
                   "published_on": "2025-06-18",
-                  "documents": []
-                },
-                {
-                  "title": "IMPEGNO SPESA E AFFIDAMENTO INCARICO PROFESSIONALE DI N. 3 PROFESSIONISTI, QUALE COMPONENTI DELLA COMMISSIONE TECNICA SPECIALISTICA PER LA VALUTAZIONE DI INCIDENZA AMBIENTALE (VINCA) RELATIVO AL PROGETTO DI RECINZIONE E PIANTUMAZIONE IN C/DA TREMOLAZZA A RAGUSA. CIG:B489C2B2AA ING. WALTER VENTURA CIG:B489C2D450 ARCH. BARTOLOMEO VACCARO CIG:B489C2C37D ING. VINCENZO VACCARO",
-                  "published_on": "2025-06-05",
-                  "documents": []
-                },
-                {
-                  "title": "LIQUIDAZIONE SALDO ALL\u2019ING. FXXXXXXX PXXXXXXX, QUALE COMPONENTE DELLA COMMISSIONE TECNICA SPECIALISTICA PER LA VALUTAZIONE DI INCIDENZA AMBIENTALE (VINCA) PER IL PROGETTO DI RI- FUNZIONALIT\u00C0 E CAMBIO DI DESTINAZIONE D\u2019USO DELLE COSTRUZIONI SITA IN C/DA MENTA ( F. 325 PART. 178, SUB 3-4-5-6-7-8-9) \u2013 DITTA SXXXXXXXX AXXXXX",
-                  "published_on": "2025-05-21",
-                  "documents": []
-                },
-                {
-                  "title": "LIQUIDAZIONE SALDO ALL\u2019ARCH. SXXXXXXXX GXXXXXXXX, QUALE COMPONENTE DELLA COMMISSIONE TECNICA SPECIALISTICA PER LA VALUTAZIONE DI INCIDENZA AMBIENTALE (VINCA) PER IL PROGETTO DI RI- FUNZIONALIT\u00C0 E CAMBIO DI DESTINAZIONE D\u2019USO DELLE COSTRUZIONI SITA IN C/DA MENTA ( F. 325 PART. 178, SUB 3-4-5-6-7-8-9) \u2013 DITTA SXXXXXXXX AXXXXX",
-                  "published_on": "2025-05-21",
-                  "documents": []
-                },
-                {
-                  "title": "LIQUIDAZIONE SALDO ALL\u2019ING. RXXXXXX CXXXXXX, QUALE COMPONENTE DELLA COMMISSIONE TECNICA SPECIALISTICA PER LA VALUTAZIONE DI INCIDENZA AMBIENTALE (VINCA) PER IL PROGETTO DI RI- FUNZIONALIT\u00C0 E CAMBIO DI DESTINAZIONE D\u2019USO DELLE COSTRUZIONI SITA IN C/DA MENTA ( F. 325 PART. 178, SUB 3-4-5-6-7-8-9) \u2013 DITTA SXXXXXXXX AXXXXX",
-                  "published_on": "2025-05-21",
                   "documents": []
                 },
                 {

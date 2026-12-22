@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pertusio"
+landing_page: https://www.comune.pertusio.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pertusio.to.it/it-it/download/p-i-a-o-2026-2028-483544-31-1082-8e0693713d502fa6aeec501dcdc3731d
+        declared_format: PDF
+      - url: https://www.comune.pertusio.to.it/it-it/download/p-i-a-o-2026-2028-e-allegati-deliberazione-483540-31-1082-62a4dc461c2ba9b4c3d0026d9d3fc263
+        declared_format: PDF
+      - url: https://www.comune.pertusio.to.it/it-it/download/p-i-a-o-2026-2028-e-allegati-piano-delle-azioni-positive-483542-31-1082-2378dc763bc980ce281119ae24abf207
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pertusio.to.it/it-it/download/piao-2025-2027-430824-31-1082-0ac51b8acd0fc73c3fdc3892fa725306
+        declared_format: ZIP
+      - url: https://www.comune.pertusio.to.it/it-it/download/piao-2025-2027-430822-31-1082-41dd5d51998cfba49ddaf354fa7cdbff
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pertusio.to.it/it-it/download/allegato-1-368242-31-1082-5876405e19a78bc84e1bb60e4c53c6a9
+        declared_format: PDF
+      - url: https://www.comune.pertusio.to.it/it-it/download/allegato-1-1-368243-31-1082-8c312ae44cadab2b6ab11d11a8ccb110
+        declared_format: PDF
+      - url: https://www.comune.pertusio.to.it/it-it/download/allegato-3-1-368244-31-1082-7e852bccfa89e683f4e699dc0efcc957
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
