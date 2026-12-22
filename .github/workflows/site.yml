@@ -35,7 +35,9 @@ jobs:
         id: binary
         uses: actions/cache@v6
         with:
-          path: out/iod
+          path: |
+            out/iod
+            out/libe_sqlite3.so
           key: iod-${{ runner.os }}-${{ hashFiles('src/**', 'global.json', 'Directory.Build.props') }}
 
       - if: steps.binary.outputs.cache-hit != 'true'

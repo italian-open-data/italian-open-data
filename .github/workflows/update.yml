@@ -39,6 +39,11 @@ on:
         description: "Runs started one after the other by the update itself because work was left (leave 0)."
         required: false
         default: "0"
+      allow_drops:
+        description: "Publish the database even if municipalities, or over 5% of the records, documents or links, went missing since the last version. Only after looking at why."
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   actions: write # to start the next run when work is left
@@ -80,7 +85,9 @@ jobs:
         id: binary
         uses: actions/cache@v6
         with:
-          path: out/iod
+          path: |
+            out/iod
+            out/libe_sqlite3.so
           key: iod-${{ runner.os }}-${{ hashFiles('src/**', 'global.json', 'Directory.Build.props') }}
 
       - if: steps.binary.outputs.cache-hit != 'true'
@@ -240,8 +247,47 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v5
 
-  report-failure:
+  # The same data as an SQLite database, on GitHub Releases (docs/STORAGE.md, step 2). A job of its own, after the
+  # commit: if it fails, what was collected is already saved and the site is published all the same.
+  database:
     needs: update
+    if: github.ref == 'refs/heads/main' && (needs.update.outputs.changed == 'true' || (github.event_name == 'workflow_dispatch' && inputs.chain == '0'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      # The latest commit of the branch: the one the update has just made.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Restore the iod binary
+        id: binary
+        uses: actions/cache@v6
+        with:
+          path: |
+            out/iod
+            out/libe_sqlite3.so
+          key: iod-${{ runner.os }}-${{ hashFiles('src/**', 'global.json', 'Directory.Build.props') }}
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+
+      - if: steps.binary.outputs.cache-hit != 'true'
+        name: Build the iod binary (Native AOT)
+        run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
+
+      - name: Build the database and publish it
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALLOW_DROPS: ${{ inputs.allow_drops }}
+        run: .github/scripts/publish-database.sh
+
+  report-failure:
+    needs: [update, database]
     if: failure()
     runs-on: ubuntu-latest
     steps:
@@ -250,13 +296,18 @@ jobs:
       - name: Open or update an issue
         env:
           GH_TOKEN: ${{ github.token }}
+          DATABASE: ${{ needs.database.result }}
         run: |
           title="Update failed"
+          what="The update failed"
+          if [ "$DATABASE" = failure ]; then
+            what="The data were collected and saved, but the database was not published"
+          fi
           link="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number,title \
             --jq "map(select(.title == \"$title\")) | .[0].number // empty")
           if [ -n "$number" ]; then
-            gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body "Failed again on $(date -u '+%F %H:%M') UTC: $link"
+            gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body "$what on $(date -u '+%F %H:%M') UTC: $link"
           else
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "The update failed on $(date -u '+%F %H:%M') UTC: $link"
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$what on $(date -u '+%F %H:%M') UTC: $link"
           fi

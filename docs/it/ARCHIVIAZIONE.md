@@ -11,7 +11,7 @@ Come l'indice conserva i suoi dati: traguardo 2 della [roadmap](ROADMAP.md).
 |---|---|---|
 | **Dati raccolti**: censimento, scoperte, schede, link, punteggi, storia | Un database **SQLite**, pubblicato su **GitHub Releases** | Solo l'aggiornamento (`update.yml`) |
 | **Codice, catalogo, correzioni** delle persone | File di testo in git | Le persone, con una pull request |
-| **Sito, file CSV, un JSON per comune** | Costruiti dal database a ogni aggiornamento | Nessuno a mano |
+| **Sito, un JSON per comune** | Costruiti dal database a ogni aggiornamento | Nessuno a mano |
 
 Tutti leggono gli stessi dati: la pagina GitHub, il portale, l'API REST, il gioco. Il database non viene mai salvato
 in git.
@@ -44,7 +44,7 @@ senza limiti di spazio totale o di traffico, e le versioni vecchie si possono ca
 3. Censisce, scopre, controlla i link: solo ciò che è scaduto, come oggi. Scrive solo le righe cambiate.
 4. Calcola i punteggi.
 5. Controlla il database (sotto), poi lo pubblica.
-6. Costruisce e pubblica il sito, i CSV e i JSON.
+6. Costruisce e pubblica il sito e i JSON.
 
 Due aggiornamenti non girano mai insieme: lo impedisce già il gruppo `concurrency` del workflow.
 
@@ -56,9 +56,9 @@ che si ferma perde solo il passo in cui era.
 Se uno fallisce, la pubblicazione si ferma, la versione precedente resta l'ultima e si apre una segnalazione:
 
 - `PRAGMA integrity_check` e `PRAGMA foreign_key_check` non trovano niente;
-- non manca nessun comune;
+- non manca nessun comune, e la versione dello schema è la stessa;
 - schede, documenti e link non sono calati di più del 5% rispetto alla versione precedente. Una persona può permettere
-  un calo maggiore, per un giro avviato a mano.
+  un calo maggiore, per un giro avviato a mano (*Actions → Update → Run workflow*, "allow_drops").
 
 Il 5% è un valore di partenza, da regolare durante la prova.
 
@@ -68,7 +68,7 @@ Il 5% è un valore di partenza, da regolare durante la prova.
   solo allora diventa l'ultima: nessuno scarica una versione a metà.
 - L'ultima versione ha sempre lo stesso indirizzo:
   `https://github.com/italian-open-data/italian-open-data/releases/latest/download/italian-open-data.sqlite.gz`
-- File: `italian-open-data.sqlite.gz`, `municipalities.csv.gz`, `scores.csv.gz`, `documents.csv.gz`, `SHA256SUMS`.
+- File: `italian-open-data.sqlite.gz` e `SHA256SUMS`. I CSV per i fogli di calcolo sono rimandati: si vedrà più avanti.
 - Si tengono: tutte le versioni degli ultimi 2 giorni, una al giorno per 30 giorni, una al mese per sempre. Le altre si
   cancellano insieme al loro tag.
 - Le release del codice, se ce ne saranno, non vanno segnate come ultime.
@@ -175,8 +175,6 @@ indirizzi. Registrare solo i cambiamenti tiene piccola la storia: gli 83.390 con
 righe di `change`, perché la maggior parte dei link è stata controllata una volta sola; 107.768 righe di storia dei
 punteggi diventano 33.898.
 
-I file CSV, compressi: `municipalities.csv` 0,3 MB, `scores.csv` 1,1 MB, `documents.csv` 8 MB.
-
 ## Chi legge che cosa
 
 - **Il sito** si costruisce dal database: statistiche, classifiche, una pagina per comune, un piccolo indice per la
@@ -184,7 +182,7 @@ I file CSV, compressi: `municipalities.csv` 0,3 MB, `scores.csv` 1,1 MB, `docume
 - **Il browser** non può leggere direttamente i file di una release (GitHub non lo permette agli altri siti), quindi
   ciò che serve alle pagine e al gioco si pubblica con il sito: `api/v1/comuni/071020.json`.
 - **L'API REST** scarica il database sul proprio server e lo apre in sola lettura.
-- **Le persone** aprono i CSV in un foglio di calcolo, o il database con qualsiasi programma per SQLite.
+- **Le persone** aprono il database con qualsiasi programma per SQLite.
 
 I siti GitHub Pages arrivano a 1 GB, e il 21 dicembre il sito era di 279 MB: i JSON vanno misurati prima di aggiungerli.
 
@@ -193,7 +191,7 @@ I siti GitHub Pages arrivano a 1 GB, e il 21 dicembre il sito era di 279 MB: i J
 | # | Passo | Fatto quando | Stato |
 |---|---|---|---|
 | 1 | Questo documento | È unito a `main` | fatto, 2026-12-22 |
-| 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | in corso: `iod database` lo costruisce, resta da pubblicarlo |
+| 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | in corso dal 2026-12-22 |
 | 3 | Confrontare il database con i file, a ogni aggiornamento | Una settimana senza differenze in conteggi, schede, link e punteggi | da fare |
 | 4 | Il passaggio: l'aggiornamento scrive nel database; sito e punteggi lo leggono; le correzioni si leggono da `corrections/` | Il sito è uguale prima e dopo | da fare |
 | 5 | Pulizia: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` e `survey/latest.json` escono da git | L'aggiornamento non salva più dati in git | da fare |

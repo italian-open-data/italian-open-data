@@ -42,7 +42,7 @@ public static class RepoPaths
     public const string ScoresHistoryDir = "scores/history";
     public const string SiteDir = "site";
 
-    /// <summary>The SQLite database and its CSV files: built, published on GitHub Releases, never committed.</summary>
+    /// <summary>The SQLite database: built, published on GitHub Releases, never committed.</summary>
     public const string DatabaseDir = "database";
     public const string MunicipalityFile = "municipality.yaml";
     public const string DatasetsDir = "datasets";

@@ -27,8 +27,10 @@ const string Usage = """
       report                 Write the README.md of every municipality and territories/README.md
       site                   Build the statistics site into site/
       run                    validate, check, score, report and site, in this order
-      database               Build the SQLite database of the index and its CSV files from the files of the
-                             repository, into database/ (never committed: docs/STORAGE.md)
+      database               Build the SQLite database of the index from the files of the repository, into
+                             database/ (never committed: docs/STORAGE.md)
+      expired                Of the release tags given on the standard input, one per line, print the versions
+                             of the database that are no longer to be kept
       survey                 Recognise the software platforms of municipalities (list from IndicePA);
                              writes survey/latest.json and survey/README.md; with no option, every
                              province already in the index
@@ -55,6 +57,9 @@ const string Usage = """
                          (discover and apply with neither: every surveyed municipality)
       --out <dir>        database: the folder to write (default: database/ in the repository)
       --commit <id>      database: the commit the files come from, to write in the database
+      --previous <file>  database: the last version published; fail if a municipality is missing, or if
+                         records, documents or links are over 5% fewer
+      --allow-drops yes  database: with --previous, only say what went missing
     """;
 
 if (args.Length == 0 || args[0] is "-h" or "--help" or "help")
@@ -83,7 +88,7 @@ for (var i = 1; i < args.Length; i++)
     }
 }
 
-string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit"];
+string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit", "previous", "allow-drops"];
 foreach (var key in options.Keys.Where(k => !known.Contains(k)))
 {
     return UsageError($"unknown option --{key}");
@@ -159,6 +164,17 @@ try
 
         case "database":
             return RunDatabase();
+
+        case "expired":
+            {
+                var tags = Console.In.ReadToEnd().Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+                foreach (var tag in Retention.Expired(tags, now))
+                {
+                    Console.WriteLine(tag);
+                }
+
+                return 0;
+            }
 
         case "survey":
             return await RunSurvey();
@@ -624,6 +640,18 @@ bool Report()
 
 int RunDatabase()
 {
+    var allowDrops = options.GetValueOrDefault("allow-drops");
+    if (allowDrops is not (null or "yes" or "no"))
+    {
+        return UsageError("--allow-drops takes yes or no");
+    }
+
+    var previous = options.GetValueOrDefault("previous");
+    if (previous is not null && !File.Exists(previous))
+    {
+        return UsageError($"--previous: there is no file {previous}");
+    }
+
     if (!Validate(out var repository))
     {
         return 1;
@@ -649,15 +677,25 @@ int RunDatabase()
         Console.WriteLine($"database: left out {left}");
     }
 
-    Console.WriteLine($"database: written {path} ({Megabytes(path)}), checked");
-    foreach (var (file, rows) in DatabaseExport.Write(path, folder))
+    var size = (new FileInfo(path).Length / 1e6).ToString("0.0", CultureInfo.InvariantCulture);
+    Console.WriteLine($"database: written {path} ({size} MB), checked");
+    if (previous is null)
     {
-        Console.WriteLine($"database: written {file}, {rows.ToString("N0", CultureInfo.InvariantCulture)} rows ({Megabytes(Path.Combine(folder, file))})");
+        return 0;
     }
 
-    return 0;
+    var drops = DatabaseComparison.Drops(previous, path);
+    foreach (var drop in drops)
+    {
+        Console.Error.WriteLine($"{(allowDrops == "yes" ? "warning" : "error")}: compared with the previous version, {drop}");
+    }
 
-    static string Megabytes(string file) => (new FileInfo(file).Length / 1e6).ToString("0.0", CultureInfo.InvariantCulture) + " MB";
+    if (drops.Count == 0)
+    {
+        Console.WriteLine("database: nothing went missing since the previous version");
+    }
+
+    return drops.Count == 0 || allowDrops == "yes" ? 0 : 3;
 }
 
 bool Site()
