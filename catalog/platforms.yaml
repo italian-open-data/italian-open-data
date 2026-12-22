@@ -122,8 +122,8 @@ platforms:
     kind: transparency
     # servizi.comune.<nome>.ba.it/openweb/trasparenza/ or <comune>.soluzionipa.it. Most are behind a firewall that answers
     # 403 ("The request is blocked") to automated clients, robots.txt included: closed. 38 of 211 answered GitHub's servers
-    # in December 2026 (see docs/OPEN-POINTS.md): no adapter yet.
-    adapter: none
+    # in December 2026 (see docs/OPEN-POINTS.md): the adapter reads those.
+    adapter: available
     match_host: ['(^|\.)soluzionipa\.it$']
     match_link: ['/openweb/trasparenza']
     match_dns: ['\.soluzionipa\.it$']

@@ -115,7 +115,12 @@ public class DiscovererTests
                 return item;
             }
 
-            return Task.FromResult(new SectionListing { Url = sectionUrl, Recognised = true, Items = [Item(sectionUrl.AbsoluteUri + "&own"), Item(Base + "shared.pdf"), Item(Base + "shared.pdf")] });
+            return Task.FromResult(new SectionListing { Url = sectionUrl, Recognised = true, Items =
+            [
+                Item(sectionUrl.AbsoluteUri + "&own"), Item(Base + "shared.pdf"), Item(Base + "shared.pdf"),
+                new() { Title = "Tassi di assenza II trimestre 2026", PublishedOn = new DateOnly(2026, 7, 1) }, // its files not loaded yet
+                new() { Title = "Tassi di assenza III trimestre 2026" },
+            ] });
         }
 
         public Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken) => Task.CompletedTask;
@@ -133,8 +138,8 @@ public class DiscovererTests
 
         var (result, _) = await Discover(pages: pages, adapter: new SharedFileAdapter(), sections: "\"Personale > Tassi di assenza\", \"Personale > Dotazione organica\"");
 
-        var edition = Assert.Single(Assert.Single(result.Datasets).Editions);
-        Assert.Equal(4, edition.ItemCount); // own and shared twice, then only the other section's own
+        // I: own and shared twice, then only the other section's own. II: same title and day, once. III: no day, nothing says it is the same.
+        Assert.Equal([("2026-Q3", 2), ("2026-Q2", 1), ("2026-Q1", 4)], Assert.Single(result.Datasets).Editions.Select(e => (e.Period, e.ItemCount)));
     }
 
     [Fact]

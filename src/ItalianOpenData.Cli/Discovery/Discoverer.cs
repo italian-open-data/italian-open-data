@@ -12,7 +12,7 @@ public sealed class DiscoveryOptions
     public int MaxPeriods { get; init; } = 3;
 
     /// <summary>Requests a municipality may cost for loading documents, on top of the section pages.</summary>
-    public int MaxDocumentRequests { get; init; } = 60;
+    public int MaxDocumentRequests { get; init; } = 80;
 
     /// <summary>Of those, how many one dataset may use, so a long list does not starve the next datasets.</summary>
     public int MaxDocumentRequestsPerDataset { get; init; } = 8;
@@ -257,8 +257,8 @@ public sealed partial class Discoverer
         var unperiodised = new List<(SectionListing Listing, Publication Item)>();
         foreach (var listing in listings)
         {
-            var accepted = listing.Items.Where(i => target.Accepts(i.Text) && (i.Documents.Count == 0 || !i.Documents.All(d => elsewhere.Contains(d.Url)))).ToList();
-            elsewhere.UnionWith(accepted.SelectMany(i => i.Documents).Select(d => d.Url));
+            var accepted = listing.Items.Where(i => target.Accepts(i.Text) && !(Keys(i) is { Count: > 0 } keys && keys.All(elsewhere.Contains))).ToList();
+            elsewhere.UnionWith(accepted.SelectMany(Keys));
             foreach (var item in accepted)
             {
                 var period = TitleParser.Period(item.Text, kind, out var coarser);
@@ -366,6 +366,12 @@ public sealed partial class Discoverer
         discovery.Outcome = EnumText.ToSnake(DiscoveryOutcome.Found);
         return discovery;
     }
+
+    /// <summary>What tells that two sections list the same publication: its files or, before they are loaded, title and date.</summary>
+    private static List<string> Keys(Publication item) =>
+        item.Documents.Count > 0 ? item.Documents.Select(d => d.Url).ToList()
+        : item.PublishedOn is { } date ? [$"{item.Title}|{date}"]
+        : [];
 
     /// <summary>The state of one municipality's discovery: pages already fetched, budget left.</summary>
     private sealed class Run(Discoverer owner, ITransparencyAdapter adapter)
