@@ -61,14 +61,15 @@ public sealed partial class Discoverer
     public bool HasAdapter(string? platform) => platform is not null && _adapters.ContainsKey(platform);
 
     /// <summary>
-    /// True when a discovery left sections unreadable, or recognised none of them, and the platform's adapter has learnt
-    /// to read more since.
+    /// True when a discovery left sections unreadable, or recognised none of them, or left a dataset the adapter now says
+    /// it may read better, and the platform's adapter has learnt to read more since.
     /// </summary>
     public bool ReaderImproved(MunicipalityDiscovery previous) =>
         _adapters.TryGetValue(previous.Platform, out var adapter)
         && previous.ReaderVersion < adapter.ReaderVersion
         && (previous.Datasets.Any(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable))
-            || previous.Problem?.Contains(NoneRecognised, StringComparison.Ordinal) == true);
+            || previous.Problem?.Contains(NoneRecognised, StringComparison.Ordinal) == true
+            || previous.Datasets.Any(adapter.ReadsMoreOf));
 
     private const string NoneRecognised = "none of the sections was recognised";
 

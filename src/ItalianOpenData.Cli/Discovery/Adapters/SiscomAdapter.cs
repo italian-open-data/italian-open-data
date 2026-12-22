@@ -31,6 +31,17 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
     /// </summary>
     public int ReaderVersion => 5;
 
+    /// <summary>
+    /// Version 5 reads the budget portal and SaturnWeb that sections link: budgets (A01, A02) found empty or without a
+    /// matching file, and grants (A05) found empty, are worth reading again at once.
+    /// </summary>
+    public bool ReadsMoreOf(DatasetDiscovery previous) => previous.Dataset switch
+    {
+        "A01" or "A02" => previous.Outcome is "section_empty" or "no_matching_items",
+        "A05" => previous.Outcome is "section_empty",
+        _ => false,
+    };
+
     /// <summary>Subsections read at most per section.</summary>
     public const int MaxSubsections = 12;
 

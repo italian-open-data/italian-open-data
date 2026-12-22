@@ -57,6 +57,12 @@ public interface ITransparencyAdapter
     /// </summary>
     int ReaderVersion => 1;
 
+    /// <summary>
+    /// Whether this version may find what an older one did not in a dataset it read: true makes the municipality due at
+    /// once, like an unreadable section does. For a change that reads sections found empty (a portal they link).
+    /// </summary>
+    bool ReadsMoreOf(DatasetDiscovery previous) => false;
+
     /// <summary>The page to start from, given the transparency address found by the survey.</summary>
     Uri Root(Uri transparencyUrl);
 
