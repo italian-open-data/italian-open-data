@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T02:23:18+00:00",
+  "updated_at": "2026-12-22T03:05:28+00:00",
   "urls": {
     "http://casalbore.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=103\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632": {
       "url": "http://casalbore.openacta.it/index.php?action=index\u0026p=295\u0026event=vediallegato\u0026id=103\u0026seq=fileupload\u0026allegato=fileupload\u0026bid=632",
@@ -2677,13 +2677,13 @@
     "https://amministrazionetrasparente.comune.cislago.va.it/Menu?IDDettaglio=321255": {
       "url": "https://amministrazionetrasparente.comune.cislago.va.it/Menu?IDDettaglio=321255",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T22:40:00+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 3,
+      "failures": 4,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://amministrazionetrasparente.comune.cislago.va.it/portals/20016/SiscomArchivio/8/CONTO%20ANNUALE%20CERTIFICATO%202026%20dati%20rilevati%20anno%202025.pdf": {
@@ -3693,6 +3693,34 @@
       "bytes": 138378,
       "sha256": "3942cc3cc54f29544461c337c90d6874b37ced0a0f60fb9b09d0a9a584da5af1",
       "last_changed_at": "2026-12-17T19:31:30+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12707543\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12707543\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 204487,
+      "sha256": "7509155e42e5e4f4c02700173a24868797905f7bf356834f00e9ee783e5bf666",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12707544\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12707544\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 47278,
+      "sha256": "1c1f62f5033ac1f7485c721ddf233813892789ec0c6afbabf57ae9e8e711a7d2",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -9887,6 +9915,20 @@
       "bytes": 111247,
       "sha256": "1c2615d9b798626e42af0e944407969af1f68ac6bd22e7d842a27757716cd6a8",
       "last_changed_at": "2026-12-20T04:48:53+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12767461\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12767461\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "detected_format": "ODS",
+      "bytes": 61173,
+      "sha256": "bb9bf8e41643ca321fb64ec3e8e82ced308bea758b534130605b482e6ef9e3a8",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -16287,6 +16329,20 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13496084\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13496084\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 24855,
+      "sha256": "acd893168274df5517240f627541ce22ac0e55a51099cc9a9ebae8099b277e01",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://misinto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8001731\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
       "url": "https://misinto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8001731\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
       "first_seen_at": "2026-12-21T04:00:55+00:00",
@@ -17317,6 +17373,20 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14507544\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14507544\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 59396,
+      "sha256": "464441261d069917255f9754ae00a2e9b710b96ae8fc4d1fefdd08eaacea2552",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://montirone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=21852637\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
       "url": "https://montirone.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=21852637\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
       "first_seen_at": "2026-12-21T22:40:00+00:00",
@@ -18043,11 +18113,11 @@
     "https://old.comune.cesano-maderno.mb.it/documenti/allegati_atti/Delibere_GC/Allegati_Delibera_GC_Solferino.pdf": {
       "url": "https://old.comune.cesano-maderno.mb.it/documenti/allegati_atti/Delibere_GC/Allegati_Delibera_GC_Solferino.pdf",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T22:40:00+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
       "outcome": "network_error",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 3,
+      "failures": 4,
       "detail": "The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch"
     },
     "https://olgiatemolgora.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25765711\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
@@ -23840,6 +23910,48 @@
       "bytes": 252262,
       "sha256": "e1ba23ec02b59e8ecc529e169a031879d5cece4e1b59b591c1c8d47682d326c2",
       "last_changed_at": "2026-12-18T10:56:40+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14639027\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14639027\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 92939,
+      "sha256": "1df3d2f3a02872309a9267b4aa70f852596f8eb618c8c6722d6575459f55b0c5",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14947785\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=14947785\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/vnd.ms-excel",
+      "detected_format": "XLS",
+      "bytes": 8192,
+      "sha256": "8a17894ec57176d90f81d4be55e0b51c36e349c51d2c94a6bbc9ffff2f5fc996",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6640746\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=6640746\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 87247,
+      "sha256": "da7ad0af6012c5cb3d3b19895b8c3b25825b580639dbc11c0dc1086e69a552c2",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
       "reason": "ok",
       "failures": 0
     },
@@ -38895,6 +39007,76 @@
       "reason": "ok",
       "failures": 0
     },
+    "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10737878\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=10737878\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "detected_format": "PDF-TEXT",
+      "bytes": 372164,
+      "sha256": "3c1a2c3db5cb62518b1a39f09c630938ba809c9060bffcfdded0e131cb6dc8ae",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12268642\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=12268642\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/vnd.oasis.opendocument.spreadsheet",
+      "detected_format": "ODS",
+      "bytes": 169717,
+      "sha256": "ee02b24dbcc65a4eb27ab2981b1b28b82e53b04854fdbd2e91c95b8e8282252f",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13455883\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13455883\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 128147,
+      "sha256": "76e36296569c21b7d8d04c2b33a9985237b6bf89199b1f4b9db6ac8b7fea417a",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8898421\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8898421\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 106633,
+      "sha256": "7dbbb3726e08c6fb397007d93e8c0646e3fb27e19882b790791d2c4c26c2f21e",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
+    "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9696656\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
+      "url": "https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9696656\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "ok",
+      "http_status": 200,
+      "content_type": "application/x-pkcs7-mime",
+      "detected_format": "BINARY",
+      "bytes": 120630,
+      "sha256": "5ce6f3bc75f353278ebbdbe01f07a7ef0a7fc73efc552081e6eda10f03284e56",
+      "last_changed_at": "2026-12-22T03:05:28+00:00",
+      "reason": "ok",
+      "failures": 0
+    },
     "https://vernate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8617773\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {
       "url": "https://vernate.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=8617773\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
       "first_seen_at": "2026-12-20T04:48:53+00:00",
@@ -40137,14 +40319,14 @@
     "https://www.comune.altomonte.cs.it/Menu.aspx?IDDettaglio=130916": {
       "url": "https://www.comune.altomonte.cs.it/Menu.aspx?IDDettaglio=130916",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T22:40:00+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "final_url": "https://www.comune.altomonte.cs.it/Menu?IDDettaglio=130916",
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 3,
+      "failures": 4,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.altomonte.cs.it/portals/1439/SiscomArchivio/8/TassidiAssenzepersonale3trimestre2021.pdf": {
@@ -40412,13 +40594,13 @@
     "https://www.comune.bagnasco.cn.it/Menu?IDDettaglio=349701": {
       "url": "https://www.comune.bagnasco.cn.it/Menu?IDDettaglio=349701",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T22:40:00+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 3,
+      "failures": 4,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.bagnasco.cn.it/portals/2295/SiscomArchivio/8/BagnascoTAVD1pdf.p7m": {
@@ -47362,13 +47544,13 @@
     "https://www.comune.piozzo.cn.it/Menu?IDDettaglio=270435": {
       "url": "https://www.comune.piozzo.cn.it/Menu?IDDettaglio=270435",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T22:40:00+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 3,
+      "failures": 4,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://www.comune.piozzo.cn.it/portals/2088/SiscomArchivio/8/PIAO%202025_2027.pdf": {
@@ -47981,6 +48163,16 @@
       "last_checked_at": "2026-12-20T01:14:09+00:00",
       "outcome": "blocked_by_robots",
       "failing_since": "2026-12-20T01:14:09+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
+    "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Scan_20240723_110735.pdf": {
+      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Scan_20240723_110735.pdf",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-22T03:05:28+00:00",
       "reason": "robots_txt",
       "failures": 1,
       "detail": "disallowed by robots.txt"
@@ -50704,6 +50896,16 @@
       "failures": 1,
       "detail": "disallowed by robots.txt"
     },
+    "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2025.xlsx": {
+      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2025.xlsx",
+      "first_seen_at": "2026-12-22T03:05:28+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
+      "outcome": "blocked_by_robots",
+      "failing_since": "2026-12-22T03:05:28+00:00",
+      "reason": "robots_txt",
+      "failures": 1,
+      "detail": "disallowed by robots.txt"
+    },
     "https://www.comune.vallebona.im.it/portals/1858/SiscomArchivio/8/Nota%20integrativa%20bilancio%20previsione%202025-2027.pdf": {
       "url": "https://www.comune.vallebona.im.it/portals/1858/SiscomArchivio/8/Nota%20integrativa%20bilancio%20previsione%202025-2027.pdf",
       "first_seen_at": "2026-12-20T01:14:09+00:00",
@@ -52024,13 +52226,13 @@
     "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222631\u0026Portale=10192": {
       "url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=222631\u0026Portale=10192",
       "first_seen_at": "2026-12-21T12:53:46+00:00",
-      "last_checked_at": "2026-12-21T22:40:00+00:00",
+      "last_checked_at": "2026-12-22T03:05:28+00:00",
       "outcome": "broken_link",
       "http_status": 302,
       "content_type": "text/html",
       "failing_since": "2026-12-21T12:53:46+00:00",
       "reason": "unreachable",
-      "failures": 3,
+      "failures": 4,
       "detail": "too many redirects or unsupported redirect"
     },
     "https://zafferana-etnea.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=13166089\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio": {

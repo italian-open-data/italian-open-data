@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vallanzengo"
+landing_page: https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102970
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempomedioritardopagamenti2026.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2026.xlsx
+        declared_format: XLSX
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempomedioritardopagamenti2025_001.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2025.xlsx
+        declared_format: XLSX
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempomedioritardopagamenti2024_003.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2024_001.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 2 more publications whose title gives no period, e.g. 'DEFINIZIONE DELLE MISURE ORGANIZZATIVE FINALIZZATE AL RISPETTO DELLA TEMPESTIVITA' DI PAGAMENTI Pubblicato il 03/01/2015(206,74 KB) · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-22 02:22 UTC · 1949 municipalities · sections map v0.1
+Updated 2026-12-22 02:57 UTC · 1960 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -1060,13 +1060,19 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Fiscaglia | **2026** CSV+PDF+ZIP | **2025** CSV+ZIP | **2026-Q3** CSV+PDF | **2026-Q3** PDF | **2027** | **2026** PDF | **2026-Q2** PDF | ∅ | **2026** P7M+PDF | ∅ | ∅ | **2026** PDF |
 | Cervia | – | – | **2026-Q2** ODS+PDF | **2026-Q2** PDF | **2027** | **2024** PDF | **2026-Q1** PDF | **2026** PDF+XLSX | **2027** PDF | – | **current** PDF | ≠ |
 | Ravenna | **2027** PDF | **2025** PDF+XLS | **2026*** XLS | **2026*** XLS | **2027** | **2026** PDF | **2026*** PDF | **2026** PDF | **2027** P7M+PDF | **current** ODT+P7M+PDF | **current** | **2026** PDF |
+| Bagno di Romagna | **2027** P7M+PDF | **2025** P7M+PDF+XLS | **2026-Q3** CSV | **2026-Q3** PDF | **2026** | **2025** PDF | **2026-Q3** PDF | **2025** P7M+PDF | **2026** PDF | **current** ODS+P7M+PDF+XLS | **current** DOCX+P7M+PDF | **2026** P7M+PDF |
 | Borghi | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ |
+| Cesena | **2027** P7M+PDF | **2025** CSV+P7M+PDF | **2025*** ODS | ≠ | **2027** | **2026** PDF | **2026*** PDF | **2026** P7M+PDF | **2027** PDF | **current** P7M+PDF | **current** PDF | **2026** PDF |
 | Cesenatico | ≠ | **2025** DOC+DOCX+P7M+PDF+XLSX | **2026-Q3** XLSX | **2026-Q3** PDF | **2027** | **2026** P7M+PDF | **2026-Q3** PDF | **2025** XLSX | **2027** P7M+PDF | **current** DOC+JPG+ODT+P7M+PDF+PNG | **current** DOC+P7M+PDF | **2026** P7M+PDF |
 | Gambettola | **2026** PDF+XLS | **2025** PDF+XLS | **2026-Q3** XLS | **2026-Q3** PDF | **2027** | **2026** | **2026*** PDF | (no period) | **2025** PDF | **current** P7M+PDF | **current** PDF+XLSX | **2025** PDF |
 | Gatteo | **2027** PDF | **2025** PDF | **2024*** XLS | **2026-Q3** PDF | **2026** | **2025** P7M+PDF | **2026*** PDF | **2026** PDF | **2027** PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** PDF |
 | Longiano | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ |
+| Mercato Saraceno | **2026** PDF+XLS | **2025** PDF+XLS | **2026*** CSV+XLS | **2026*** PDF | **2027** | **2025** PDF | **2026*** PDF | **2025** PDF | **2027** PDF | ∅ | ∅ | **2026** P7M+PDF |
+| Montiano | **2025** P7M+PDF | **2024** P7M+PDF | **2025-Q4** ODS | **2026*** PDF | **2025** | ∅ | ∅ | **2026** PDF | ∅ | **current** P7M+PDF | ∅ | **2023** PDF |
 | San Mauro Pascoli | **2026** CSV+ODT+P7M+PDF | **2025** CSV+ODT+P7M+PDF | **2026-Q3** CSV | **2026-Q3** P7M+PDF | **2027** | **2026** ODS+ODT+P7M+PDF | **2026-Q3** PDF | **2026** P7M+PDF | **2026** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** ODS+ODT+P7M+PDF |
+| Sarsina | **2026** P7M+PDF+XLS | **2025** XLS | **2026-Q3** CSV | **2026-Q3** PDF | **2027** | **2026** P7M+PDF | **2026-Q3** PDF | **2023** PDF | **2025** P7M | **current** PDF | **current** DOC+DOCX+P7M+PDF | **2026** P7M+PDF |
 | Savignano sul Rubicone | **2026** PDF | **2025** CSV+PDF | **2026-Q3** CSV | **2026-Q3** PDF | **2027** | **2026** PDF | **2026-Q3** PDF | **2025** PDF | **2026** PDF | **current** DOC+ODT+PDF | **current** P7M+PDF | **2026** PDF+ZIP |
+| Verghereto | **2027** P7M+PDF | **2025** P7M+PDF | **2025*** ODS | **2026-Q3** PDF | **2026** | **2026** PDF | **2026-Q2** PDF | **2026** P7M | **2025** P7M+PDF | **current** P7M+PDF+ZIP | **current** P7M+PDF | **2026** P7M+PDF |
 | Pesaro | transparency root: HTTP 404 | | | | | | | | | | | |
 | Vallefoglia | **2027** P7M+PDF | **2025** PDF+ZIP | **2026-Q3** PDF | **2026-Q3** PDF | **2026** | **2026** DOC+P7M+PDF | **2026*** PDF | **2026** P7M | **2027** PDF | **current** DOC+P7M+PDF | **current** PDF | **2026** DOC+P7M+PDF |
 | Ancona | transparency root: HTTP 404 | | | | | | | | | | | |
@@ -1179,6 +1185,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Riparbella | **2027** P7M | **2025** P7M+PDF | ≠ | **2026-Q3** PNG | **2027** | **2026** ODT+P7M+PDF | ∅ | ∅ | **2026** P7M | **current** P7M+PDF+ZIP | **current** P7M | **2026** P7M+PDF |
 | San Miniato | **2026** P7M+PDF+XLS | **2025** P7M+PDF+XLS | **2026*** | **2026-Q3** PDF | **2027** | **2026** P7M+PDF | **2026*** PDF | **2016** PDF | **2026** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** P7M+PDF |
 | Terricciola | **2026** PDF+XLSX | **2024** PDF+XLSX | (no period) | **2023*** P7M+PDF | **2026** | **2026** PDF | **2025*** PDF | ∅ | **2025** P7M | **current** ODT+P7M+PDF | ∅ | **2026** PDF |
+| Volterra | transparency root: HTTP 404 | | | | | | | | | | | |
 | Casciana Terme Lari | **2026** P7M+PDF+XLSX | **2025** P7M+PDF+XLSX | (no period) | **2026-Q3** PDF | **2026** | **2026** P7M+PDF | **2026-Q1** PDF | **2025** PDF | **2026** P7M+PDF | **current** 001+002+003+004+005+006+007+008+009+010+011+012+013+014+015+016+017+018+019+020+021+022+023+024+025+026+027+P7M+PDF+ZIP | **current** P7M+PDF | **2026** P7M+PDF |
 | Montevarchi | transparency root: HTTP 404 | | | | | | | | | | | |
 | Castelfranco Piandisco' | transparency root: HTTP 404 | | | | | | | | | | | |
@@ -1729,6 +1736,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Brusnengo | ≠ | **2021** PDF | **2026-Q3** XLSX | **2026-Q3** P7M+PDF | **2026** CSV+HTML | **2024** PDF | **2026*** PDF | **2025** PDF | **2026** PDF | **current** PDF | **current** PDF | **2026** PDF |
 | Callabiana | **2026** PDF | **2024** PDF | **2026*** CSV | **2026-Q3** CSV+PDF | ∅ | **2026** PDF | **2025-Q1** PDF | (no period) | (no period) | **current** PDF | **current** PDF | **2026** PDF |
 | Camandona | ? | ? | **2026-Q3** XLS | **2026-Q3** XLS | **2023** PDF | ∅ | **2014*** PDF | (no period) | ∅ | **current** PDF | ∅ | **2023** PDF |
+| Camburzano | ? | ? | ∅ | ∅ | ∅ | **2026** ZIP | ∅ | (no period) | **2023** PDF | ∅ | ∅ | **2026** ZIP |
 | Caprile | **2026** PDF | **2024** PDF | **2026*** CSV | **2026-Q3** CSV+PDF | **2020** PDF | **2024** PDF | **2026-Q2** PDF | **2022** PDF | **2024** PDF | ∅ | **current** PDF | **2026** PDF+XLS+XLSX |
 | Casapinta | ∅ | ∅ | **2025*** CSV+PDF | **2026*** XLS | **2021** PDF | **2026** PDF | **2025*** DOCX+PDF | **2024** PDF | ∅ | ∅ | ∅ | **2023** PDF |
 | Cerrione | ∅ | ∅ | **2026-Q3** XLSX | **2026-Q3** PDF | ∅ | **2026** PDF | **2026-Q1** PDF | **2022** PDF | **2023** PDF | **current** PDF | ∅ | **2026** PDF |
@@ -1736,6 +1744,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Cossato | – | – | **2026-Q3** PDF | **2026*** PDF | **2026** CSV+HTML | ∅ | ∅ | ∅ | **2027** ZIP | ∅ | ∅ | ∅ |
 | Curino | ∅ | ∅ | – | **2026-Q2** XLS | **2020** PDF | **2026** PDF | **2025*** XLS | **2019** PDF | **2022** PDF | **current** PDF | ∅ | **2026** PDF |
 | Gaglianico | ∅ | ∅ | **2026-Q3** CSV | **2026-Q3** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ≠ |
+| Gifflenga | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | (no period) | ∅ | (no period) | ∅ | ∅ | ≠ |
 | Graglia | **2027** PDF | **2017** PDF | **2025*** CSV+XLS+XLSB | **2026-Q3** PDF | **2025** PDF | **2025** PDF | **2026*** PDF | (no period) | **2026** PDF | **current** PDF+ZIP | **current** PDF | **2025** PDF |
 | Magnano | ∅ | ∅ | **2026-Q1** PDF | **2026-Q1** PDF | ∅ | **2023** PDF | **2025-Q3** PDF | **2022** PDF | **2023** PDF | **current** PDF | ∅ | ≠ |
 | Masserano | **2026** PDF | **2025** PDF | **2026-Q1** XLS | **2026-Q1** PDF+XLS | **2020** PDF+XLS | **2026** PDF | ∅ | (no period) | ∅ | **current** PDF | ∅ | **2024** PDF |
@@ -1763,6 +1772,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Tollegno | **2027** PDF | **2025** PDF | **2023*** CSV | ∅ | **2026** DOC+PDF | **2026** PDF | ∅ | **2016** PDF | **2018** PDF | ∅ | ∅ | **2026** PDF |
 | Torrazzo | ∅ | ∅ | **2026-Q1** CSV | **2026-Q3** PDF | ∅ | **2025** PDF | **2026*** PDF | (no period) | **2022** PDF | **current** PDF | **current** PDF | **2025** PDF |
 | Valdengo | – | – | **2025*** XLSX | **2026-Q3** PDF+XLSX | ∅ | **2026** PDF | **2026*** PDF | (no period) | ∅ | **current** P7M+PDF | ∅ | **2026** DOC+PDF |
+| Vallanzengo | ? | ? | **2025*** CSV | **2026*** XLSX | **2026** CSV+HTML | **2026** PDF | **2026*** PDF | (no period) | ∅ | ∅ | ∅ | **2026** PDF |
 | Valle San Nicolao | ∅ | ∅ | **2026-Q1** CSV | – | **2026** CSV+HTML | **2024** PDF | **2026*** PDF | **2022** PDF | ∅ | **current** PDF | ∅ | **2026** PDF |
 | Veglio | **2023** PDF | **2024** ZIP | **2022-Q4** XLSX | **2026-Q2** DOCX | (no period) | **2024** PDF | **2024*** PDF | **2024** PDF | **2024** PDF | **current** PDF | ∅ | **2026** DOC+PDF |
 | Villa del Bosco | ≠ | **2024** PDF | **2022*** CSV | **2025-Q4** PDF | **2022** PDF | **2024** PDF | ∅ | (no period) | **2022** PDF | **current** PDF | **current** PDF | ? |
@@ -1770,6 +1780,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Zubiena | ∅ | ∅ | **2026-Q2** CSV | **2026-Q3** PDF | **2025** PDF | **2025** PDF | **2026*** PDF | (no period) | (no period) | **current** PDF | **current** PDF | **2026** PDF |
 | Zumaglia | ∅ | ∅ | **2025*** CSV | **2026-Q1** PDF | ∅ | **2023** PDF | **2023*** PDF | **2026** PDF | ∅ | **current** PDF+ZIP | ∅ | **2025** ZIP |
 | Campiglia Cervo | ∅ | ∅ | **2025*** CSV | **2026-Q3** XLSX | **2026** CSV+HTML | **2023** PDF | **2025*** PDF | **2023** XLSX | **2024** PDF | **current** PDF | **current** PDF | **2026** PDF |
+| Quaregna Cerreto | **2027** ZIP | **2025** ZIP | **2026-Q2** PDF | **2026-Q2** XLS | ∅ | **2026** PDF+ZIP | **2026*** PDF | **2026** PDF | **2022** PDF | ∅ | ∅ | **2026** DOC+ZIP |
 | Valdilana | ∅ | ∅ | **2026-Q1** CSV | **2026-Q1** PDF | ∅ | **2026** PDF | **2026-Q3** PDF | **2024** PDF | **2026** PDF | **current** P7M+PDF | ∅ | **2026** PDF |
 | Abbadia Lariana | **2025** P7M+PDF | ≠ | **2024-Q4** | **2026-Q2** PDF | **2022** | **2026** P7M+PDF | ∅ | **2026** P7M | **2027** P7M | **current** P7M | **current** PDF | **2026** P7M+PDF |
 | Annone di Brianza | **2025** PDF | **2025** PDF | **2026-Q2** XLS | **2026-Q3** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | **current** PDF | **current** PDF | ∅ |
@@ -1960,7 +1971,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Giba | ∅ | ∅ | **2026-Q1** XLS | **2025-Q3** PDF | **2026** | **2024** PDF | **2026-Q3** PDF | ∅ | **2027** P7M+PDF | **current** PDF | ∅ | **2026** DOCX+PDF+XLSX |
 | Santadi | **2026** | **2025** | **2025*** | **2025*** | (no period) | **2026** 2028 | **2026-Q1** | (no period) | **2025** PDF | **current** | **current** | **2025** |
 
-Found: **16710** of 21588 dataset searches.
+Found: **16797** of 21708 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -40015,10 +40026,107 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://trasparenz
   - 2024: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2024-2026 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024-2026 - AGGIORNAMENTO E VERIFICA IN CORSO D'OPERA — 7 files (PDF); files of 1 publications not loaded (request budget)
   - note: first page of 2 read (newest publications)
 
+### Bagno di Romagna (040001)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24843&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24844))
+  - 2027: DOCUMENTO UNICO DI PROGRAMMAZIONE D.U.P. 2027/2029 (ART. 170 D. LGS. 267/2000). APPROVAZIONE — 5 files (P7M, PDF)
+  - 2026: BILANCIO DI PREVISIONE 2026-2028. APPROVAZIONE — 7 files (P7M, PDF)
+  - 2022: PREVISIONALE FORMATO APERTO 2022 — 1 files (XLSX)
+  - note: first page of 5 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24843&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24844))
+  - 2025: CONSUNTIVO FORMATO APERTO 2025 · APPROVAZIONE RENDICONTO DI GESTIONE DELL’ESERCIZIO 2025 · APPROVAZIONE RENDICONTO DI GESTIONE DELL'ESERCIZIO 2025 DELL'ISTITUZIONE CRA CAMILLA SPIGHI DI SAN PIERO IN BAGNO. — 11 files (XLS, P7M, PDF)
+  - 2021: CONSUNTIVO FORMATO APERTO 2021 — 1 files (XLSX)
+  - note: first page of 5 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24855&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24879))
+  - 2026-Q3: DATI RELATIVI AI PAGAMENTI - III TRIMESTRE 2026 — 1 files (CSV)
+  - 2026-Q2: DATI RELATIVI AI PAGAMENTI - II TRIMESTRE 2026 — 1 files (XLS)
+  - 2026-Q1: DATI RELATIVI AI PAGAMENTI - I TRIMESTRE 2026 — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24855&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24856))
+  - 2026-Q3: INDICE TEMPESTIVITA' DEI PAGAMENTI III TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: INDICE TEMPESTIVITA' DEI PAGAMENTI II TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: INDICE TEMPESTIVITA' DEI PAGAMENTI PRIMO TRIMESTRE 2026 — 1 files (PDF)
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24840&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24842))
+  - 2026: 12 publications (titles withheld: they name people)
+  - 2025: 8 publications (titles withheld: they name people)
+  - note: first page of 5 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24807&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24811))
+  - 2025: CONTO ANNUALE DEL PERSONALE 2025 · RELAZIONE ALLEGATA AL CONTO ANNUALE 2025 — 2 files (PDF)
+  - 2024: COSTO PERSONALE A TEMPO INDETERMINATO 2024 · CONTO ANNUALE DEL PERSONALE 2024 · RELAZIONE ALLEGATA AL CONTO ANNUALE 2024 — 5 files (PDF)
+  - 2023: COSTO PERSONALE A TEMPO INDETERMINATO 2023 · CONTO ANNUALE DEL PERSONALE 2023 · RELAZIONE ALLEGATA AL CONTO ANNUALE DEL PERSONALE 2023 — 1 files (PDF); files of 2 publications not loaded (request budget)
+- **A07** Tassi di assenza del personale ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24807&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24813))
+  - 2026-Q3: TASSI DI ASSENZA III TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: TASSI DI ASSENZA II TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: TASSI DI ASSENZA I TRIMESTRE 2026 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24846&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24847))
+  - 2025: DOCUMENTO UNICO DI PROGRAMMAZIONE 2025/2026/2027 – PIANO DELLE ALIENAZIONI – MODIFICA. · RICOGNIZIONE E VALORIZZAZIONE DEL PATRIMONIO IMMOBILIARE EX ART. 58 D.L. 112/2008 PER IL TRIENNIO 2025/2026/2027. · ASTA PUBBLICA PER L’ALIENAZIONE DI ALLOGGI DI E.R.P. SITI A BAGNO DI ROMAGNA IN VIA DEL FAGGIO N. 9 / LOTTI 2 E 3 – INDIVIDUAZIONE COMMISSIONE DI GARA. — 10 files (P7M, PDF)
+  - 2023: BENI IMMOBILI 2023 — 1 files (XLSX)
+  - without a period in the title: PUBBLICO INCANTO PER L’ALIENAZIONE, AI SENSI DELL'ART. 37 DELLA L.R. N. 24/2001, DI N. 2 ALLOGGI DI EDILIZIA RESIDENZIALE PUBBLICA UBICATI IN VIA DEL FAGGIO N. 9 A BAGNO DI ROMAGNA (LOTTI 1 E 2) – APPROVAZIONE VERBALE D'ASTA E AGGIUDICAZIONE. · ASTA PUBBLICA PER L’ALIENAZIONE DI ALLOGGI DI E.R.P. SITI A BAGNO DI ROMAGNA IN VIA DEL FAGGIO N. 9 – INDIVIDUAZIONE COMMISSIONE DI GARA. · ASTA PUBBLICA PER L’ALIENAZIONE, AI SENSI DELL'ART. 37 DELLA L.R. N. 24/2001, DI N. 4 ALLOGGI DI EDILIZIA RESIDENZIALE PUBBLICA UBICATI IN VIA DEL FAGGIO N. 9 A BAGNO DI ROMAGNA – SOSPENSIONE DELLA PROCEDURA PER I LOTTI 2 E 3. …
+- **A09** Opere pubbliche (programma triennale) ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24839&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=46103))
+  - 2026: PROGRAMMA TRIENNALE DEGLI ACQUISTI DI BENI E SERVIZI 2026/2028 CONTENUTO NEL DOCUMENTO UNICO DI PROGRAMMAZIONE 2026/2028 APPROVATO CON DCC N. 24 DEL 29/09/2025 · PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026/2028 CONTENUTO NEL DOCUMENTO UNICO DI PROGRAMMAZIONE 2026/2028 APPROVATO CON DCC N. 24 DEL 29/09/2025 — 4 files (PDF)
+  - 2025: INTEGRAZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025/2027 E DELL'ELENCO ANNUALE DEI LAVORI PER IL 2025 APPROVATO CON DCC N. 27 DEL 29/09/2025 · PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025/2027 APPROVATO CON DELIBERA DI C.C. N. 39 DEL 30/09/2024 — 3 files (PDF); files of 1 publications not loaded (request budget)
+  - without a period in the title: PROGETTI DI INVESTIMENTO PUBBLICO
+- **A10** Pianificazione e governo del territorio ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24859))
+  - current: APPROVAZIONE DEL REGOLAMENTO EDILIZIO (ART. 2 COMMA 4 E ART. 4 COMMA 1-SEXIES DPR 380/2001), A SEGUITO DELL'ENTRATA IN VIGORE DEL PIANO URBANISTICO GENERALE (PUG) APPROVATO CON DCC 41/2025. CONTESTUALE ABROGAZIONE DEL "REGOLAMENTO COMUNALE PER L'INSTALLAZIONE DI CHIOSCHI SU AREE PUBBLICHE" APPROVATO CON DCC 32/2009 E DEL "REGOLAMENTO ALLESTIMENTI TEMPORANEI SU SUOLO PUBBLICO" APPROVATO CON DCC 23/2022 E STRALCIO DELL'ART. 13 DAL "PIANO GENERALE DEGLI IMPIANTI PUBBLICITARI E DELLE PUBBLICHE AFFISSIONI" APPROVATO CON DCC 23/2022. · PIANO URBANISTICO GENERALE (PUG) INTERCOMUNALE – COMUNI DI BAGNO DI ROMAGNA - MERCATO SARACENO E VERGHERETO – APPROVAZIONE AI SENSI DELL’ART. 46 COMMA 6 DELLA L.R. 21/12/2017 N. 24 “DISCIPLINA REGIONALE SULLA TUTELA E L’USO DEL TERRITORIO” E CONTESTUALE ATTO RICOGNITIVO PER ACCERTARE QUALI PREVISIONI DEL PUG, RELATIVE AL MUTAMENTO DI DESTINAZIONE D’USO, CONTINUANO A TROVARE APPLICAZIONE ANCHE A SEGUITO DELL’ENTRATA IN VIGORE DEL D.L. 24 MAGGIO 2024 N. 69, CONVERTITO CON MODIFICAZIONI DALLA LEGGE 24 LUGLIO 2024 N. 105 (C.D. SALVA CASA). · VARIANTE NON SOSTANZIALE AL PIANO URBANISTICO ATTUATIVO 1/PUA/2020 – PIANO OPERATIVO COMUNALE COMPARTO PRODUTTIVO POC BDR 33 – LOTTO 2, CON VALORE DI PERMESSO DI COSTRUIRE PER LE OPERE DI URBANIZZAZIONE, IN LOCALITÀ PONTE DI LARCIANO – APPROVAZIONE LINEE DI INDIRIZZO PER LA VALORIZZAZIONE DEL VERDE ATTREZZATO A COMPENSAZIONE DELLA CESSIONE DI AREE DA DESTINARE A VERDE PUBBLICO. — 59 files (PDF, P7M, ODS, XLS); files of 9 publications not loaded (request budget)
+- **A11** Informazioni ambientali ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24860))
+  - current: PIANO INTERCOMUNALE DI PROTEZIONE CIVILE UNIONE DEI COMUNI VALLE DEL SAVIO E PIANO COMUNALE DI PROTEZIONE CIVILE - AGGIORNAMENTO PIANO COMUNALE DI BAGNO DI ROMAGNA. — 13 files (P7M, PDF, DOCX)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://bagnodiromagna.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24796&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24797))
+  - 2026: PIANO INTEGRATO ATTIVITA' E ORGANIZZAZIONE (PIAO) PER IL TRIENNIO 2026/2028 - APPROVAZIONE — 10 files (P7M, PDF)
+  - 2025: PIANO INTEGRATO ATTIVITA' E ORGANIZZAZIONE (PIAO) PER IL TRIENNIO 2025/2027 - APPROVAZIONE — 10 files (P7M, PDF)
+  - 2024: PIAO 2024 - 2026 · PIAO 2024/2026 - APPROVAZIONE MODIFICHE PIANO ESECUTIVO DI GESTIONE — 7 files (PDF, P7M, DOC)
+
 ### Borghi (040004)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
 
+
+### Cesena (040007)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25449&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25450))
+  - 2027: APPROVAZIONE PROPOSTA SCHEMA DI BILANCIO DI PREVISIONE 2027/2029. · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) 2027-2029 · APPROVAZIONE DELLE LINEE DI INDIRIZZO PER LA REDAZIONE DEL BILANCIO DI PREVISIONE 2027/2029 AI SENSI DEL D.M. MEF DEL 25 LUGLIO 2023. — 15 files (PDF, P7M)
+  - note: first page of 6 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25449&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25450))
+  - 2025: RENDICONTO ANNO 2025. APPROVAZIONE. · APPROVAZIONE SCHEMA DEL RENDICONTO 2025 E RELAZIONE DI GIUNTA AL RENDICONTO DELL'ESERCIZIO 2025. — 26 files (PDF, P7M, CSV)
+  - note: first page of 6 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25461&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25485))
+  - 2025 (whole year): DATI SUI PAGAMENTI 2025 — 4 files (ODS)
+  - 2024 (whole year): DATI SUI PAGAMENTI 2024 — 4 files (ODS)
+  - 2023 (whole year): DATI SUI PAGAMENTI 2023 — 4 files (PDF)
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2026 AL 30/06/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2026 AL 31/03/2026)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25446&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25448))
+  - 2027: 11 publications (titles withheld: they name people)
+  - 9 publications without a period in the title (titles withheld: they name people)
+  - note: first page of 250 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25413&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25417))
+  - 2026: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2026-2028 — 10 files (PDF)
+  - 2025: CONTO ANNUALE ANNO 2025 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2025-2027 · COMUNE DI CESENA - DOTAZIONE ORGANICA - DATI AGGIORNATI AL 31-12-2025 — 3 files (PDF)
+  - 2024: CONTO ANNUALE DEL PERSONALE ANNO 2024 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2024-2026 · COMUNE DI CESENA - DOTAZIONE ORGANICA - DATI AGGIORNATI AL 31-12-2024 — 4 files (PDF, DOC)
+  - without a period in the title: DOTAZIONE ORGANICA AL 31-12-2022
+- **A07** Tassi di assenza del personale ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25413&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25419))
+  - 2026 (whole year): TASSI DI ASSENZA 2026 — 4 files (PDF)
+  - 2025 (whole year): TASSI ASSENZA 2025 — 4 files (PDF)
+  - 2024 (whole year): TASSI DI ASSENZA 2024 — 6 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25452&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25453))
+  - 2026: ASTA PUBBLICA PER L’AFFITTO DI TERRENI SITI A CESENA, IN DUE DISTINTI LOTTI, TRAMITE PATTI IN DEROGA ALLA LEGGE 203/1982. AGGIUDICAZIONE DEFINITIVA. · ASTA PUBBLICA PER L’AFFITTO DI TERRENI SITI A CESENA, IN UNICO LOTTO, TRAMITE PATTI IN DEROGA ALLA LEGGE 203/1982. AGGIUDICAZIONE DEFINITIVA. · APPROVAZIONE SCHEMA DI CONTRATTO DI COMPRAVENDITA AREA IN LOCALITÀ FORMIGNANO, TERRENO AGRICOLO SITO A CESENA IN VIA VICINALE DELLA CROCE – LOC. FORMIGNANO. ACCERTAMENTO SOMMA PREZZO DI ACQUISTO. — 6 files (PDF, P7M)
+  - 2024: CONTRATTO DI CONCESSIONE DI PORZIONE DI TERRENO DI PROPRIETA’ COMUNALE PER L’INSTALLAZIONE DI APPARATI DI TELECOMUNICAZIONE – AREA PIAZZALE OLIVIERO RICCI PGN N. 154129/2024 DEL 28/10/2024. APPROVAZIONE SCHEMA APPENDICE AL CONTRATTO — 2 files (P7M)
+  - without a period in the title: APPROVAZIONE SCHEMA DI CONTRATTO DI COMPRAVENDITA FABBRICATO DENOMINATO “EX CIRCOLO RUFFIO”, SITO A CESENA STRADA PROV.LE 123 SALA N. 1041. ACCERTAMENTO SOMMA PREZZO DI ACQUISTO · ASTA PUBBLICA PER LA VENDITA IN LOTTI DISTINTI DI N. 6 TERRENI AGRICOLI E N.1 FABBRICATO SITI NEI COMUNI DI CESENA, CESENATICO E RONCOFREDDO. AGGIUDICAZIONI DEFINITIVE. · APPROVAZIONE BANDO D'ASTA PUBBLICA PER LA VENDITA, IN LOTTI DISTINTI, DI DUE TERRENI BOSCHIVI SITE NEL COMUNE DI RONCOFREDDO. …
+- **A09** Opere pubbliche (programma triennale) ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25445&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=41703))
+  - 2027: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2027-2029 - SCHEMA IN CONSULTAZIONE — 1 files (PDF)
+  - 2026: AFFIDAMENTO SERVIZIO DI PAGAMENTO DELLE TASSE DI PROPRIETÀ RELATIVE AGLI AUTOMEZZI COMUNALI - INTEGRAZIONE IMPEGNO DI SPESA ANNO 2026 · AFFIDAMENTO SERVIZI TELEPASS/VIACARD - INTEGRAZIONE IMPEGNO DI SPESA ANNO 2026 · PROGRAMMA TRIENNALE DEGLI ACQUISTI DI BENI E SERVIZI 2026/2028 — 17 files (PDF, P7M); files of 2 publications not loaded (request budget)
+  - 2025: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025-2027 ED ELENCO ANNUALE 2025 · PROGRAMMA TRIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI 2025-2027 · SCHEMA DI PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI PER GLI ANNI 2025-2026-2027 E DELL'ELENCO ANNUALE PER L'ANNO 2025, ADOTTATO CON DELIBERAZIONE DI GIUNTA COMUNALE N. 306 DEL 28/11/2024 — 0 files; files of 5 publications not loaded (request budget)
+  - without a period in the title: FORNITURA CARBURANTE PER VEICOLI A MOTORE GESTITI DALL’AUTOPARCO COMUNALE. IMPEGNI DI SPESA · OROGEL STADIUM “DINO MANUZZI” DI CESENA: INCARICO PER ASSISTENZA ALLA VARIANTE NELL’AMBITO DEI LAVORI PER L’ADEGUAMENTO AI CRITERI INFRASTRUTTURALI PREVISTI DALLA F.I.G.C. ADEGUAMENTO DEI SERVIZI IGIENICI. AFFIDAMENTO PROGETTO VARIANTE E DIREZIONE LAVORI AFFIDAMENTO E AUTORIZZARE A CONTRARRE. CUP D12H24000180004. CIG BD389F53F9 · ACQUISIZIONE ABBIGLIAMENTO PERSONALIZZATO PER USI DI PROTEZIONE CIVILE MEDIANTE AFFIDAMENTO DIRETTO - IMPEGNO DI SPESA. CIG BB37126A60
+- **A10** Pianificazione e governo del territorio ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25465))
+  - current: APPROVAZIONE DELL'ACCORDO OPERATIVO, AI SENSI DELL'ART. 38 DELLA L.R. N. 24/2017 E SS.MM.II., RELATIVO ALLA REALIZZAZIONE DI UN FABBRICATO AD USO COMMERCIALE E PUBBLICO ESERCIZIO IN VIA RAVENNATE, ANGOLO VIA CERCHIA DI SAN GIORGIO, NELL’AMBITO DI RIGENERAZIONE URBANA DENOMINATO "EX-APOFRUIT" · VALUTAZIONE DI CONGRUITÀ DELLA PROPOSTA DI ACCORDO OPERATIVO AREA EX APOFRUIT, NELLA “CITTÀ DA RIGENERARE TESSUTO DISMESSO E/O DEGRADATO" (TITOLO V, NORME PUG, ART. 4.13.1) - VIA RAVENNATE ANGOLO VIA CERCHIA DI SAN GIORGIO, REDATTO AI SENSI DELL'ART. 38 DELLA L.R. 24/2017 E AUTORIZZAZIONE AL DEPOSITO. · ADOZIONE DI VARIANTE SPECIFICA AL PIANO URBANISTICO GENERALE (PUG) INTERCOMUNALE DI CESENA E MONTIANO AI SENSI DELL'ART. 28, COMMA 2 BIS, DELLA L.R. N. 15/2013 E DELL'ART. 9, COMMA 2, DELLA L.R. N. 3/2019. — 47 files (P7M, PDF); files of 11 publications not loaded (request budget)
+- **A11** Informazioni ambientali ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25466))
+  - current: BILANCIO ARBOREO 2019-2024 — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://cesena.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=25402&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=25403))
+  - 2026: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2026-2028 — 20 files (PDF)
+  - 2025: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2025-2027 — 2 files (PDF)
+  - 2024: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2024-2026 — 4 files (PDF)
 
 ### Cesenatico (040008)
 
@@ -40187,6 +40295,81 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://gatteo.tra
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
 
 
+### Mercato Saraceno (040020)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14249&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14250))
+  - 2026: BILANCIO DI PREVISIONE 2026-2028 E ALLEGATI — 2 files (PDF, XLS)
+  - 2025: BILANCIO DI PREVISIONE 2025-2027 E ALLEGATI — 2 files (PDF, XLS)
+  - 2024: BILANCIO DI PREVISIONE 2024-2026 E ALLEGATI — 2 files (PDF, XLS)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14249&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14250))
+  - 2025: BILANCIO CONSUNTIVO 2025 — 4 files (PDF, XLS)
+  - 2024: BILANCIO CONSUNTIVO 2024 — 4 files (PDF, XLS)
+  - 2023: BILANCIO CONSUNTIVO 2023 — 4 files (PDF, XLS)
+- **A03** Dati sui pagamenti ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14261&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14285))
+  - 2026 (whole year): PAGAMENTI DELL'AMMINISTRAZIONE - ANNO 2026 — 3 files (XLS, CSV)
+  - 2025 (whole year): PAGAMENTI DELL'AMMINISTRAZIONE - ANNO 2025 — 4 files (XLSX, XLS)
+  - 2024 (whole year): PAGAMENTI DELL'AMMINISTRAZIONE - ANNO 2024 — 4 files (XLSX)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14261&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14262))
+  - 2026 (whole year): INDICATORE TRIMESTRALE E ANNUALE DI TEMPESTIVITA' DEI PAGAMENTI - ANNO 2026 — 3 files (PDF)
+  - 2025 (whole year): INDICATORE TRIMESTRALE E ANNUALE DI TEMPESTIVITA' DEI PAGAMENTI - ANNO 2025 — 5 files (PDF)
+  - 2024 (whole year): INDICATORE TRIMESTRALE E ANNUALE DI TEMPESTIVITA' DEI PAGAMENTI - ANNO 2024 — 5 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14246&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14248))
+  - 2027: 8 publications (titles withheld: they name people)
+  - 2026: 11 publications (titles withheld: they name people)
+  - 1 publications without a period in the title (titles withheld: they name people)
+  - note: first page of 11 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14213&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14217))
+  - 2025: COSTO PERSONALE TEMPO INDETERMINATO ANNO 2025 · CONTO ANNUALE DEL PERSONALE 2025 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2025-2027 — 5 files (PDF)
+  - 2024: COSTO PERSONALE TEMPO INDETERMINATO ANNO 2024 · CONTO ANNUALE DEL PERSONALE 2024 · COMUNE DI MERCATO SARACENO - DOTAZIONE ORGANICA AGGIORNATA AL 31-12-2024 — 4 files (PDF, DOC)
+  - 2023: COSTO PERSONALE TEMPO INDETERMINATO ANNO 2023 · CONTO ANNUALE 2023 — 1 files (PDF); files of 1 publications not loaded (request budget)
+- **A07** Tassi di assenza del personale ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14213&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14219))
+  - 2026 (whole year): TASSI DI ASSENZA 2026 — 3 files (PDF)
+  - 2025 (whole year): TASSI DI ASSENZA E PRESENZA ANNO 2025 — 12 files (PDF)
+  - 2024 (whole year): TASSI DI ASSENZA E PRESENZA ANNO 2024 — 12 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14252&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14253))
+  - 2025: REGISTRI PATRIMONIO IMMOBILIARE ANNO 2025 — 6 files (PDF)
+  - 2024: REGISTRI PATRIMONIO IMMOBILIARE ANNO 2024 — 6 files (PDF)
+  - 2023: REGISTRI PATRIMONIO IMMOBILIARE ANNO 2023 — 6 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=43602&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14288))
+  - 2027: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2027/2029_DELIBERA C.C. N. 36 DEL 17/09/2026: APPROVAZIONE DEL DUP (DOCUMENTO UNICO DI PROGRAMMAZIONE) 2027-2029 _ ART. 170 DEL TUEL — 1 files (PDF)
+  - 2026: DUP 2026-2028. PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2026 – 2028. TERZA VARIAZIONE. · DUP 2026-2028. PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2026 – 2028. SECONDA VARIAZIONE. · DUP 2026-2028. PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2026 – 2028. PRIMA VARIAZIONE. — 17 files (ODT, P7M, PDF)
+  - 2025: DUP 2025-2027. PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2025 – 2027. SECONDA VARIAZIONE. · DUP 2025-2027. PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2025 – 2027. PRIMA VARIAZIONE. · PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025/2027 DELL'AMMINISTRAZIONE COMUNE DI MERCATO SARACENO APPROVATO CON DELIBERA C.C. N. 44 DEL 26/9/2024 "APPROVAZIONE DEL DUP (DOCUMENTO UNICO DI PROGRAMMAZIONE) 2025-2027. ART. 170 DEL TUEL" — 10 files (ODT, P7M, PDF); files of 1 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://mercatosaraceno.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14202&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14203))
+  - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 - SEZIONE 2: VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE – SOTTOSEZIONE 2.2 PERFORMANCE - VERIFICA INTERMEDIA ED AGGIORNAMENTO SCHEDE OBIETTIVO · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 - SEZIONE 2: VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE – SOTTOSEZIONE 2.2 PERFORMANCE - INTEGRAZIONI · APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 AI SENSI DELL’ART. 6 DEL D.L. N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 23 files (PDF, P7M)
+
+### Montiano (040028)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=15442&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15443))
+  - 2025: BILANCIO DI PREVISIONE 2025/2027. APPROVAZIONE · NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE PER GLI ANNI 2025/2029. APPROVAZIONE — 15 files (PDF, P7M)
+  - 2024: BILANCIO DI PREVISIONE 2024-2026. APPROVAZIONE. · NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE PER GLI ANNI 2024-2026. APPROVAZIONE — 15 files (PDF, P7M)
+  - 2023: BILANCIO DI PREVISIONE 2023/2025. APPROVAZIONE. · PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE - ESERCIZIO 2023 - DEFINITIVO — 9 files (PDF, P7M, XLS)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=15442&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15443))
+  - 2024: RENDICONTO ANNO 2024. APPROVAZIONE — 11 files (PDF, P7M)
+  - 2022: BILANCIO CONSUNTIVO 2022 · RENDICONTO ANNO 2022. APPROVAZIONE. — 15 files (PDF, XLS, P7M)
+- **A03** Dati sui pagamenti ([section](https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=15454&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15478))
+  - 2025-Q4: DATI SUI PAGAMENTI 4° TRIMESTRE ANNO 2025. — 2 files (ODS)
+  - 2023 (whole year): DATI SUI PAGAMENTI ANNO 2023. — 1 files (XLS)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=15454&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15455))
+  - 2026 (whole year): INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI 2026 — 6 files (PDF)
+  - 2025 (whole year): INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI 2025 — 2 files (PDF)
+  - 2024 (whole year): INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI 2024. — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=15439&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15441))
+  - 2025: 4 publications (titles withheld: they name people)
+  - 2024: 8 publications (titles withheld: they name people)
+  - 2023: 6 publications (titles withheld: they name people)
+  - note: first page of 2 read (newest publications)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=15445&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15446))
+  - 2026: EDIFICI E TERRENI SETTEMBRE 2026 — 4 files (PDF)
+  - without a period in the title: EDIFICI E TERRENI · EDIFICI E TERRENI · EDIFICI E TERRENI …
+- **A10** Pianificazione e governo del territorio ([section](https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15458))
+  - current: REGOLAMENTO PER LA REALIZZAZIONE E VALUTAZIONE DELLE DOTAZIONI TERRITORIALI MULTIPRESTAZIONALI ED ECOLOGICO AMBIENTALI E DELLE COMPENSAZIONI AMBIENTALI (DEAM/CA) – APPROVAZIONE. — 9 files (P7M, PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://montiano.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=15395&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=15396))
+  - 2023: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2023-2025 APPROVATO CON DELIBERA DI G.C. N. 34 DEL 29/09/2023. — 1 files (PDF)
+
 ### San Mauro Pascoli (040041)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanmauropascoli.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -40244,6 +40427,64 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanmauropa
   - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 20256-2028 - APPROVAZIONE. — 13 files (ODT, PDF, ODS, P7M)
   - note: first page of 2 read (newest publications)
 
+### Sarsina (040044)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14837&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14838))
+  - 2026: PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE - ESERCIZIO 2026 - DEFINITIVO · APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2026-2028 — 9 files (XLS, P7M, PDF)
+  - 2025: ENTRATE E SPESE BILANCIO DI PREVISIONE 2025-2027 IN FORMA TABELLARE — 1 files (XLSX)
+  - 2024: BILANCIO DI PREVISIONE FINANZIARIO 2024/2026 AGGIORNAMENTO DEL RISULTATO PRESUNTO DI AMMINISTRAZIONE AL 31 DICEMBRE 2023 (ART. 187, COMMA 3, DEL D.LGS. N. 267/2000) — 6 files (P7M, PDF)
+  - note: first page of 4 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14837&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14838))
+  - 2025: PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO - ESERCIZIO 2025 - CHIUSO — 2 files (XLS)
+  - 2024: RENDICONTAZIONE CINQUE PER MILLE 2024 · RENDICONTO 2024 CON ALLEGATI · ENTRATE E SPESE RENDICONTO DI GESTIONE ANNO 2024 IN FORMATO TABELLARE — 4 files (PDF, XLSX)
+  - 2023: PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO - ESERCIZIO 2023 - CHIUSO · APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L'ESERCIZIO FINANZIARIO 2023 — 23 files (XLS, P7M, PDF)
+  - note: first page of 4 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14849&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14873))
+  - 2026-Q3: PAGAMENTI PER TIPOLOGIA DI SPESA 3 TRIMESTRE 2026 — 1 files (CSV)
+  - 2026 (whole year): PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2026 AL 31/03/2026) — 1 files (CSV)
+  - 2025-Q4: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/10/2025 AL 31/12/2025) — 1 files (?)
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2026 AL 30/06/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2025 AL 30/09/2025) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2025 AL 30/06/2025) …
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14849&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14850))
+  - 2026-Q3: INDICATORE DI TEMPESTIVITA’ DEI PAGAMENTI – 3^ TRIMESTRE 202 6 — 1 files (PDF)
+  - 2026-Q2: INDICATORE DI TEMPESTIVITA’ DEI PAGAMENTI – 2^ TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: INDICATORE DI TEMPESTIVITA’ DEI PAGAMENTI – 1^ TRIMESTRE 2026 — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14834&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14836))
+  - 2027: 3 publications (titles withheld: they name people)
+  - 2026: 4 publications (titles withheld: they name people)
+  - 2025: 4 publications (titles withheld: they name people)
+  - 3 publications without a period in the title (titles withheld: they name people)
+  - note: first page of 8 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14801&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14805))
+  - 2026: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 21 files (P7M, PDF)
+  - 2024: CONTO ANNUALE DEL PERSONALE ANNO 2024 · COSTO DEL PERSONALE A TEMPO INDETERMINATO - RENDICONTO 2024 · APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 9 files (PDF, P7M)
+  - 2023: CONTO ANNUALE DEL PERSONALE ANNO 2023 · RELAZIONE CONTO ANNUALE 2023 · RELAZIONE ILLUSTRATIVA DEL CONTRATTO COLLETTIVO DECENTRATO INTEGRATIVO DEL COMUNE DI SARSINA PER L’ANNUALITÀ 2023 — 5 files (PDF, P7M); files of 4 publications not loaded (request budget)
+  - without a period in the title: ASSUNZIONE ISTRUTTORE TECNICO · ASSUNZIONE ISTRUTTORE AMMINISTRATIVO CAT. C1 PRESSO SETTORE FINANZIARIO · ASSUNZIONE, CON RAPPORTO DI LAVORO SUBORDINATO A TEMPO INDETERMINATO E PIENO, DELLA SIG.RA SILVIA CAPACCI IN QUALITÀ DI "ISTRUTTORE TECNICO GEOMETRA", CAT. C1 - DETERMINAZIONI …
+  - note: first page of 2 read (newest publications)
+- **A07** Tassi di assenza del personale ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14801&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14807))
+  - 2026-Q3: TASSI DI ASSENZA PERSONALE DIPENDENTE 3° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: TASSI DI ASSENZA PERSONALE DIPENDENTE 2° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: TASSI DI ASSENZA PERSONALE DIPENDENTE 1° TRIMESTRE 2026 — 1 files (PDF)
+  - without a period in the title: TASSI DI ASSENZA PERSONALE DIPENDENTE - MESE DI AGOSTO · TASSI DI ASSENZA PERSONALE DIPENDENTE - MESE DI LUGLIO
+  - note: first page of 2 read (newest publications)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14840&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14841))
+  - 2023: BENI IMMOBILI E GESTIONE PATRIMONIO — 5 files (PDF)
+  - without a period in the title: PATRIMONIO IMMOBILIARE: ELENCO DEGLI IMMOBILI DI PROPRIETÀ DI TERZI POSSEDUTI O DETENUTI DAL COMUNE DI SARSINA
+- **A09** Opere pubbliche (programma triennale) ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=43612&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14876))
+  - 2025: INTERVENTO DI POTENZIAMENTO DEL RETICOLO FOGNARIO ACQUE METEORICHE- ADEGUAMENTO IDRAULICO DELLA FOGNATURA ESISTENTE. CENTRO ABIATATO DI RANCHIO ,COMUNE DI SARSINA CUP:C28B24000520006 NEXTGENERATION EU PNRR M2C4I2.1A PROGETTO DI FATTIBILITA’ TECNICA ED ECONOMICA: DETERMINAZIONE MOTIVATA DI CONCLUSIONE POSITIVA DELLA CONFERENZA DI SERVIZI IN FORMA SEMPLIFICATA ASINCRONA. — 1 files (P7M)
+  - 2023: NOTA DI AGGIORNAMENTO AL DUP 2023/2025 — 5 files (P7M, ODT)
+  - 2022: VARIAZIONE AL PIANO TRIENNALE DELLE OPERE PUBBLICHE 2022-2024 ED ELENCO ANNUALE 2022 — 4 files (P7M)
+- **A10** Pianificazione e governo del territorio ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14853))
+  - current: P.O.C. PIANO OPERATIVO COMUNALE · ZONIZZAZIONE ACUSTICA · AMBIENTE:CATASTO DELLE AREE PERCORSE DAL FUOCO — 34 files (PDF)
+- **A11** Informazioni ambientali ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14854))
+  - current: PROCEDURA SCREENING CAVA 10S · GESTIONE RIFIUTI - MODULI TARI — 44 files (P7M, PDF, DOC, DOCX)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://sarsina.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=14790&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=14791))
+  - 2026: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 42 files (P7M, PDF)
+  - 2025: MODIFICHE ED INTEGRAZIONI AL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025-2027, SOTTOSEZIONE 3.3. “PIANO TRIENNALE FABBISOGNO DEL PERSONALE" · APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 14 files (PDF, P7M, ZIP)
+  - 2024: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 14 files (P7M, PDF)
+
 ### Savignano sul Rubicone (040045)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://savignano-sul-rubicone.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -40298,6 +40539,57 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://savignano-
   - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026-2028- SEZIONE 2.3 RISCHI CORRUTTIVI E TRASPARENZA — 2 files (PDF, ZIP)
   - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025-2027- APPROVAZIONE · APPROVAZIONE SEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIAO 2025-2027. — 6 files (PDF, ZIP)
   - note: first page of 2 read (newest publications)
+
+### Verghereto (040050)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24937&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24938))
+  - 2027: NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE SUPER SEMPLIFICATO PER GLI ANNI 2027/2031. APPROVAZIONE SCHEMA · APPROVAZIONE PROPOSTA SCHEMA DI BILANCIO DI PREVISIONE 2027/2029. · DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (DUPS) 2027/2031. APPROVAZIONE. — 31 files (P7M, PDF)
+  - 2026: DOCUMENTO UNICO DI PROGRAMMAZIONE DUP 2026-2028 – MODIFICA — 7 files (P7M, PDF)
+  - note: first page of 7 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24937&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24938))
+  - 2025: RENDICONTO ANNO 2025. APPROVAZIONE · APPROVAZIONE SCHEMA DEL RENDICONTO 2025 E RELAZIONE DI GIUNTA AL RENDICONTO DELL’ESERCIZIO 2025 — 17 files (P7M, PDF)
+  - note: first page of 7 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24949&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24973))
+  - 2025 (whole year): DATI SUI PAGAMENTI ANNO 2025 - DIVISO IN TRIMESTRI — 6 files (ODS)
+  - 2024 (whole year): DATI SUI PAGAMENTI ANNO 2024 - DIVISO PER TRIMESTRI — 8 files (ODS)
+  - 2023 (whole year): DATI SUI PAGAMENTI 2023 - DIVISO IN TRIMESTRI — 8 files (ODS, ?)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24949&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24950))
+  - 2026-Q3: INDICATORE DI TEMPESTIVITÀ DEI PAGAMENTI - 3° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: INDICATORE TEMPESTIVITÀ PAGAMENTI 2^ TRIM. 2026 · AMMONTARE DEBITI E CREDITI 2^ TRIM. 2026 CON TEMPO MEDIO PONDERATO DI RITARDO — 2 files (PDF)
+  - 2026-Q1: AMMONTARE DEBITI E CREDITI 1^ TRIM. 2026 CON TEMPO MEDIO PONDERATO DI RITARDO · INDICATORI DI TEMPESTIVITA' PAGAMENTI 1° TRIM. 2026 — 2 files (PDF)
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24934&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24936))
+  - 2026: 5 publications (titles withheld: they name people)
+  - 2025: 5 publications (titles withheld: they name people)
+  - 2024: 5 publications (titles withheld: they name people)
+  - note: first page of 2 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24901&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24905))
+  - 2026: DOTAZIONE ORGANICA AL 15 OTTOBRE 2026 — 1 files (PDF)
+  - 2023: COSTO PERSONALE A TEMPO INDETERMINATO ANNO 2023 · CONTO ANNUALE 2023 — 4 files (PDF, P7M)
+- **A07** Tassi di assenza del personale ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24901&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24907))
+  - 2026-Q2: TASSI DI PRESENZE E ASSENZE DEL PERSONALE - PERIODO: SECONDO TRIMESTRE 2026 — 1 files (PDF)
+  - 2026 (whole year): TASSI DI PRESENZA E ASSENZZA DEL PERSONALE - III ° TRIMESTRE — 1 files (PDF)
+  - 2026-Q1: TASSI DI PRESENZE E ASSENZE DEL PERSONALE - PERIODO: PRIMO TRIMESTRE 2026 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24940&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24941))
+  - 2026: CONCESSIONE D'USO DEL BAR DI PROPRIETA' DELL'USO CIVICO IN PIAZZA S.MICHELE 28 - VERGHERETO · PUBBLICAZIONE DI AVVISO DI MANIFESTAZIONE DI INTERESSE FINALIZZATO ALLA CONCESSIONE IN USO DI PORZIONE DI TERRENO COMUNALE SITA NEL COMUNE DI VERGHERETO, CENSITA AL CATASTO TERRENI AL FOGLIO 64, PARTICELLA 22, DI CIRCA MQ 30, DESTINATA ALL’INSTALLAZIONE E ALL’ESERCIZIO DI INFRASTRUTTURE PER RETI DI COMUNICAZIONE ELETTRONICA. · CONCESSIONE IN COMODATO GRATUITO DI IMMOBILE COMUNALE SITO NELLA FRAZIONE DI VERGHERETO, IN PIAZZA SAN MICHELE N. 1, DA DESTINARE ESCLUSIVAMENTE AD ATTIVITÀ DI VENDITA DI FRUTTA E VERDURA, CON APPROVAZIONE DEL RELATIVO SCHEMA DI CONTRATTO — 3 files (P7M)
+  - 2024: RELAZIONI CANONI 2024 COMUNE DI VERGHERETO — 2 files (PDF)
+  - 2023: POSTA CERTIFICATA: TRASMISSIONE RELAZIONE ANNUALE 2023 SULL'UTILIZZO DEI PROVENTI DEI CANONI. · REGISTRO BENI IMMOBILI ANNO 2023 — 4 files (PDF, XLSX)
+  - without a period in the title: INDIVIDUAZIONE DI UN’AREA ALL’INTERNO DEL CIMITERO COMUNALE DELLA LOCALITÀ “BALZE” DA DESTINARE ALLA CONCESSIONE DI AREE PER SEPOLTURE PRIVATE AI SENSI DELL’ART. 90 DEL D.P.R. 10 SETTEMBRE 1990, N. 285 · MODIFICHE ALLO SCHEMA DI COMODATO APPROVATO CON DELIBERA DI G.M. N. 17/2010 RELATIVO ALLA STRUTTURA PER ANZIANI SITA IN RIOFREDDO · RICOGNIZIONE E CLASSIFICAZIONE DELLE STRADE COMUNALI E VICINALI DI USO PUBBLICO – APPROVAZIONE ELENCO; …
+- **A09** Opere pubbliche (programma triennale) ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=43745&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24976))
+  - 2025: DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) 2025-2027. MODIFICHE AL PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE · LAVORI DI MANUTENZIONE STRAORDINARIA STRADA VICINALE DI USO PUBBLICO “SELVA - MONTIONE” - CUP H87H25001200002 - APPROVAZIONE IN LINEA TECNICA DEL PROGETTO DI FATTIBILITA’ TECNICO ECONOMICA · II° STRALCIO DI REVISIONE GENERALE DELL’IMPIANTO DI RISALITA SPORTIVO INVERNALE “LS 44 MONTE FUMAIOLO” – CUP H87I23000040002 – APPROVAZIONE PROGETTO ESECUTIVO; — 9 files (P7M, PDF)
+  - 2023: PROGRAMMA DI SVILUPPO RURALE E PIANO STRATEGICO NAZIONALE DELLA PAC (P.S.P.) 2023-2027. REG. (UE) N. 2115/2021. INTERVENTI SRG05 "SUPPORTO PREPARATORIO LEADER - SOSTEGNO ALLA PREPARAZIONE DELLE STRATEGIE DI SVILUPPO RURALE" E SRG06 "LEADER - ATTUAZIONE STRATEGIE DI SVILUPPO LOCALE" - ANNO 2023. ATTO DI INDIRIZZO. — 3 files (P7M)
+  - 2017: PROCEDIMENTO DI APPROVAZIONE DEL PROGETTO DI FATTIBILITA’ TECNICO-ECONOMICA DI HERA S.P.A. “RISANAMENTO SCARICHI 7-33 LOCALITA’ ALFERO” IN COMUNE DI VERGHERETO (FC) – CUP H82E22000130001 – VARIANTE AGLI STRUMENTI DI PIANIFICAZIONE URBANISTICA PSC, RUE E AL PUG AI SENSI DELLA L.R. 24/2017; — 4 files (P7M)
+  - without a period in the title: CUP H88I21002320002 – RIGENERAZIONE URBANA DELLA STRUTTURA EX CONVITTO DI ALFERO DA DESTINARE A POLO RICREATIVO SOCIALE E SPORTIVO – APPROVAZIONE PROGETTO ESECUTIVO · CUP H87H21006460002 - ADEGUAMENTO ALLA REVISIONE GENERALE DELLA SCIOVIA LS44 MONTE FUMAIOLO IN OTTEMPERANZA DEL D.M. 203/15 DEL 01/12/2015 – APPROVAZIONE PROGETTO ESECUTIVO · OGGETTO: CUP H88E23000050002 – LAVORI DI RIQUALIFICAZIONE NELL’AMBITO DELLE SORGENTI DEL FIUME TEVERE – M. FUMAIOLO – APPROVAZIONE PROGETTO ESECUTIVO;
+- **A10** Pianificazione e governo del territorio ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24953))
+  - current: EFFICIENTAMENTO ENERGETICO DELL’IMPIANTO DI PUBBLICA ILLUMINAZIONE DEL COMUNE DI VERGHERETO II° STRALCIO – CUP H82E25000020009 – – APPROVAZIONE PROGETTO ESECUTIVO · SITUAZIONE EMERGENZIALE CONNESSA ALLE CONDIZIONI METEO A SEGUITO DELLE PRECIPITAZIONI DEL GIORNO 16/05/2023 E SUCCESSIVI - INTERVENTO DI MESSA IN SICUREZZA DELLA STRADA COMUNALE “ALFERO - MAZZI” – CUP H87H23001320001 – APPROVAZIONE PROGETTO ESECUTIVO; · PIANO URBANISTICO GENERALE (PUG) INTERCOMUNALE BAGNO DI ROMAGNA - MERCATO SARACENO E VERGHERETO – COMUNE DI BAGNO DI ROMAGNA - MERCATO SARACENO VERGHERETO ­ – APPROVAZIONE AI SENSI DELL’ART. 46 COMMA 6 DELLA L.R. 21/12/2017 N. 24. – “DISCIPLINA REGIONALE SULLA TUTELA E L’USO DEL TERRITORIO” E CONTESTUALE ATTO RICOGNITIVO PER ACCERTARE QUALI PREVISIONI DEL PUG, RELATIVE AL MUTAMENTO DI DESTINAZIONE D’USO, CONTINUANO A TROVARE APPLICAZIONE ANCHE A SEGUITO DELL’ENTRATA IN VIGORE DEL D.L. SALVA CASA. — 37 files (P7M, ZIP, PDF); files of 9 publications not loaded (request budget)
+- **A11** Informazioni ambientali ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24954))
+  - current: RICHIESTA DI NUOVA AUTORIZZAZIONE PER IL PROSEGUIMENTO TEMPORALE ESTRATTIVO DELLA CAVA DI ARENARIA DENOMINATA “MAZZI 10V” – COMUNE DI VERGHERETO – LOCALITÀ MAZZI - DITTA ESERCENTE “SENSI ARTIGIANA PIETRA S.N.C.”- APPROVAZIONE PROPOSTA DI CONVENZIONE ART. 12 L.R. 18/7/1991 N. 17 E S.M.I. — 9 files (P7M, PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://verghereto.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=24890&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=24891))
+  - 2026: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2026/2028. APPROVAZIONE — 13 files (P7M, PDF)
+  - 2025: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2025/2027. APPROVAZIONE — 10 files (P7M, PDF)
+  - 2024: MODIFICA AL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) - 2024/2026, SEZIONE 3.3 "PIANO TRIENNALE DEI FABBISOGNI DEL PERSONALE" · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2024/2026. APPROVAZIONE — 21 files (P7M, PDF)
 
 ### Vallefoglia (041068)
 
@@ -64595,6 +64887,25 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.camandona.
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.camandona.bi.it/Menu?IDDettaglio=275545))
   - 2023: DELIBERA APPROVAZIONE PIAO 2023-2025_001 · Piano prevenzione corruzione triennio 2023 - 2025 · DELIBERA APPROVAZIONE PIAO 2023-2025_002 · PIANO ANTICORRUZIONE 2023-2025 — 2 files (PDF)
 
+### Camburzano (096010)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.camburzano.bi.it/Home/Menu?IDVoceMenu=188835)
+
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188872))
+  - 2026: PIAO 2026 - 2028 Pubblicato il 31/03/2026(910,23 KB) — 1 files (ZIP)
+  - 2025: PIAO 2025 - 2027 Pubblicato il 21/03/2025(1,59 MB) — 1 files (ZIP)
+  - 2024: PIAO 2024 - 2026 Pubblicato il 21/05/2024(1,7 MB) — 1 files (ZIP)
+  - without a period in the title: Dotazione organica al 31/12/2016 Pubblicato il 01/01/2020(84,54 KB) · Dotazione organica al 31/12/2015 Pubblicato il 01/01/2020(161,75 KB) · Dotazione organica al 31/12/2014 Pubblicato il 01/01/2020(138,53 KB)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188899))
+  - without a period in the title: Inventario Pubblicato il 27/05/2024(36,78 KB) · Patrimonio Immobiliare Pubblicato il 01/01/2021(38,62 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188914))
+  - 2023: Documento Unico di Programmazione Semplificato 2023 - 2025 Pubblicato il 20/06/2023(177,29 KB) — 1 files (PDF)
+  - 2022: Documento Unico di Programmazione Semplificato 2022 – 2024 Pubblicato il 20/06/2023(152,55 KB) — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188858))
+  - 2026: PIAO 2026 - 2028 Pubblicato il 30/03/2026(910,23 KB) · PIAO 2026 - 2028 Pubblicato il 31/03/2026(910,23 KB) — 2 files (ZIP)
+  - 2025: PIAO 2025 - 2027 Pubblicato il 21/03/2025(1,59 MB) — 2 files (ZIP)
+  - 2024: PIAO 2024 - 2026 Pubblicato il 21/05/2024(1,7 MB) — 2 files (ZIP)
+
 ### Caprile (096013)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.caprile.bi.it/Menu?IDVoceMenu=216284)
@@ -64825,6 +65136,15 @@ Platform `siscom` · [Amministrazione trasparente](https://www.servizipubblicaam
   - 2026-Q3: Indicatore III trimestre 2026 — 1 files (PDF)
   - 2026-Q2: Indicatore II trimestre 2026 — 1 files (PDF)
   - 2026-Q1: Indicatore I trimestre 2026 — 1 files (PDF)
+
+### Gifflenga (096027)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.gifflenga.bi.it/Home/Menu?IDVoceMenu=154314)
+
+- **A07** Tassi di assenza del personale ([section](https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154353))
+  - without a period in the title: assenza personale Pubblicato il 01/02/2026(50,73 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154393))
+  - without a period in the title: Assegnazione contributo per interventi di messa insicurezza Pubblicato il 03/03/2020(369,19 KB)
 
 ### Graglia (096028)
 
@@ -65892,6 +66212,39 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.valdengo.b
   - 2024: PIAO 2024-2026 VALDENGO_001 · PIAO 2024-2026 VALDENGO_002 — 2 files (PDF)
   - note: only the 12 most recent of 19 subsections read
 
+### Vallanzengo (096072)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.vallanzengo.bi.it/Home/Menu?IDVoceMenu=102926)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=103037))
+  - 2025 (whole year): Pagamenti 2025 Pubblicato il 15/01/2026(18,98 KB) — 1 files (CSV)
+  - 2024 (whole year): Pagamenti 2024 Pubblicato il 28/01/2025(18,84 KB) — 1 files (CSV)
+  - 2023 (whole year): Pagamenti 2023 Pubblicato il 09/04/2024(48,34 KB) — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102970))
+  - 2026 (whole year): Tempo medio ritardo pagamenti 2026 Pubblicato il 30/10/2026(9,63 KB) · Indicatore di tempestività dei pagamenti · Tempestività dei pagamenti 2026 Pubblicato il 30/10/2026(9,61 KB) · Indicatore di tempestività dei pagamenti — 2 files (XLSX)
+  - 2025 (whole year): Tempo medio ritardo pagamenti 2025 Pubblicato il 15/01/2026(9,58 KB) · Indicatore di tempestività dei pagamenti · Tempestività dei pagamenti 2025 Pubblicato il 15/01/2026(9,65 KB) · Indicatore di tempestività dei pagamenti — 2 files (XLSX)
+  - 2024 (whole year): Tempo medio ritardo pagamenti 2024 Pubblicato il 24/01/2025(9,68 KB) · Indicatore di tempestività dei pagamenti · Tempestività dei pagamenti 2024 Pubblicato il 24/01/2025(9,64 KB) · Indicatore di tempestività dei pagamenti — 2 files (XLSX)
+  - without a period in the title: DEFINIZIONE DELLE MISURE ORGANIZZATIVE FINALIZZATE AL RISPETTO DELLA TEMPESTIVITA' DI PAGAMENTI Pubblicato il 03/01/2015(206,74 KB) · Indicatore di tempestività dei pagamenti · MISURE ORGANIZZATIVE Pubblicato il 03/01/2015(17,71 KB) · Indicatore di tempestività dei pagamenti
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102994))
+  - 2026: 4 publications (titles withheld: they name people)
+  - 2025: 3 publications (titles withheld: they name people)
+  - formats: CSV, HTML
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102978))
+  - 2026: Piano triennale dei fabbisogni di personale 2026-2027-2028 Pubblicato il 30/07/2025(95,07 KB) — 1 files (PDF)
+  - 2025: PIAO 2025-2027 Pubblicato il 30/07/2025(2,27 MB) · Conto annuale del personale 2025 Pubblicato il 30/10/2026(87,62 KB) · Piano triennale dei fabbisogni di personale 2025-2026-2027 Pubblicato il 30/07/2025(96,22 KB) — 3 files (PDF)
+  - 2024: PIAO 2024-2026 Pubblicato il 29/08/2025(4,08 MB) · Conto annuale del personale 2024 Pubblicato il 30/07/2025(83,52 KB) · Piano triennale dei fabbisogni di personale 2024-2025-2026 Pubblicato il 30/07/2025(91,62 KB) — 3 files (PDF)
+  - without a period in the title: Vigente dotazione organica Pubblicato il 29/01/2014(5,11 KB)
+- **A07** Tassi di assenza del personale ([section](https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102963))
+  - 2026 (whole year): TrasparenzaPresenzeAssenze2026 Pubblicato il 13/02/2026(46,46 KB) — 1 files (PDF)
+  - 2025 (whole year): Presenze - Assenze 2025 Pubblicato il 07/01/2026(48,9 KB) — 1 files (PDF)
+  - 2024 (whole year): Presenze - Assenze 2024 Pubblicato il 02/01/2025(65,55 KB) — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102997))
+  - without a period in the title: Beni Immobili Pubblicato il 12/03/2014(259,35 KB)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102955))
+  - 2026: PIAO 2026-2028 Pubblicato il 12/05/2026(3,13 MB) — 1 files (PDF)
+  - 2025: PIAO 2025-2027 Pubblicato il 30/07/2025(2,27 MB) — 1 files (PDF)
+  - 2024: PIAO 2024-2026 Pubblicato il 29/08/2025(4,08 MB) — 1 files (PDF)
+
 ### Valle San Nicolao (096074)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.vallesannicolao.bi.it/Menu?IDVoceMenu=124376)
@@ -66122,6 +66475,50 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.campigliac
   - 2026: PIAO 2026-2028 — 1 files (PDF)
   - 2025: PIAO 2025 - 2027 — 2 files (PDF)
   - 2024: GC 5-2024 APPR PIAO 2024-2026 · PIAO 2024-2026 — 3 files (PDF)
+
+### Quaregna Cerreto (096087)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDVoceMenu=107601)
+
+- **A01** Bilancio di previsione ([section](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107663))
+  - 2027: DUP PERIODO 2027-2029 Pubblicato il 20/07/2026(19,64 MB) · Approvazione schema di bilancio di previsione esercizio finanziario 2027 e triennale 2027-2029 Pubblicato il 07/10/2026(37,15 MB) · Approvazione nota di aggiornamento DUP anno 2027-2029 Pubblicato il 04/12/2026(955,23 KB) — 4 files (ZIP)
+  - 2026: Documento Unico di Programmazione DUP - Periodo 2026/2028 Pubblicato il 27/07/2026(4,11 MB) · Bilancio di previsione 2026-2028 Pubblicato il 06/10/2025(6,29 MB) · NOTA DI AGGIORNAMENTO DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2026-2028 Pubblicato il 06/10/2025(866,32 KB) — 5 files (ZIP)
+  - 2025: Documento Unico di Programmazione DUP - Periodo 2025/2027 - Approvazione Pubblicato il 23/07/2024(11,58 MB) · NOTA DI AGGIORNAMENTO DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2025-2027 Pubblicato il 18/10/2024(1,32 MB) · APPROVAZIONE SCHEMA DI BILANCIO DI PREVISIONE ESERCIZIO FINANZIARIO 2025 E TRIENNALE 2025/2027 Pubblicato il 18/10/2024(7,4 MB) — 5 files (PDF)
+  - without a period in the title: NOTA DI AGGIORNAMENTO DEL DUP Pubblicato il 23/11/2020(960,72 KB)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107663))
+  - 2025: RENDICONTO 2025 Pubblicato il 03/04/2026(12,95 MB) — 1 files (ZIP)
+  - 2024: RENDICONTO ANNO 2024 Pubblicato il 17/04/2025(11,29 MB) · Esame ed approvazione conto consuntivo anno 2024 Pubblicato il 17/04/2025(454,22 KB) — 2 files (PDF)
+  - 2023: Esame ed approvazione del Conto Consuntivo per l’esercizio finanziario 2023 Pubblicato il 01/05/2024(427,87 KB) · Conto consuntivo dell'esercizio finanziario 2023 Pubblicato il 01/05/2024(7,9 MB) — 2 files (PDF)
+- **A03** Dati sui pagamenti ([section](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107675))
+  - 2026-Q2: Pagamenti 2° trimestre 2026 Pubblicato il 22/07/2026(403,04 KB) — 1 files (PDF)
+  - 2026-Q1: Pagamenti 1° trimestre 2026 Pubblicato il 22/07/2026(515,94 KB) — 1 files (PDF)
+  - 2025-Q4: Pagamenti 4° trimestre 2025 Pubblicato il 02/01/2026(11,56 KB) — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107677))
+  - 2026-Q2: Tempestività dei pagamenti secondo trimestre 2026 Pubblicato il 30/06/2026(220 KB) — 1 files (XLS)
+  - 2026 (whole year): Tempestività dei pagamentiterzo trimestre 2026 Pubblicato il 30/09/2026(245,5 KB) — 1 files (XLS)
+  - 2026-Q1: Tempestività dei pagamenti primo trimestre 2026 — 1 files (XLS)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107638))
+  - 2026: Ricognizione annuale situazioni di soprannumero o di eccedenze di personale anno 2026 Pubblicato il 11/06/2026(251,54 KB) · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO - 2026/2028 Pubblicato il 11/06/2026(20,15 MB) — 2 files (PDF, ZIP)
+  - 2025: Ricognizione annuale situazioni di soprannumero o di eccedenze di Personale - Anno 2025 Pubblicato il 18/10/2024(251,37 KB) · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO - 2025/2027 Pubblicato il 19/02/2025(48,09 MB) — 2 files (PDF)
+  - 2024: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO - 2024/2026 Pubblicato il 29/01/2024(24,07 MB) — 1 files (PDF)
+  - without a period in the title: Vigente Dotazione Organica dell''estinto Comune di Cerreto Castello Pubblicato il 19/08/2019(128,78 KB) · Costituzione ed approvazione della dotazione organica del personale Pubblicato il 26/11/2019(203,79 KB) · Istituzione lavoro agile Pubblicato il 25/03/2020(251,64 KB) …
+- **A07** Tassi di assenza del personale ([section](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107640))
+  - 2026 (whole year): TrasparenzaPresenzeAssenze2026 Pubblicato il 10/12/2026(52,76 KB) — 1 files (PDF)
+  - 2025 (whole year): TrasparenzaPresenzeAssenze2025 Pubblicato il 12/01/2026(53,95 KB) — 1 files (PDF)
+  - 2024 (whole year): TrasparenzaPresenzeAssenze2024 Pubblicato il 09/01/2025(53,76 KB) — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107665))
+  - 2026: Aggiornamento D.U.P. anno 2026-2028 Pubblicato il 21/03/2026(1,28 MB) — 1 files (PDF)
+  - 2025: Aggiornamento D.U.P. anno 2025-2027 Pubblicato il 21/03/2026(1,39 MB) — 1 files (PDF)
+  - 2024: Aggiornamento D.U.P. anno 2024/2026 Pubblicato il 27/05/2024(754,92 KB) — 1 files (PDF)
+  - without a period in the title: Delibera di Giunta 112. Beni immobili comunali. Ricognizione ai fini della valorizzazione o dismissi Pubblicato il 23/11/2020(320,59 KB) · Delibera di Giunta n. 87 del 15.11.2021 BENI IMMOBILI COMUNALI Pubblicato il 23/11/2021(693,92 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107680))
+  - 2022: Programma lavori pubblici 2022-2024, elenco 2022 e programma beni e servizi 2022-2024 Pubblicato il 29/12/2021(311,83 KB) — 1 files (PDF)
+  - 2021: Programma lavori pubblici 2021-2023, elenco 2021 e programma beni e servizi 2021-2022 Pubblicato il 23/12/2020(461,92 KB) — 1 files (PDF)
+  - 2020: Programma lavori pubblici 2020-2022, elenco 2020, schema acquisti beni e servizi 2020-2021 Pubblicato il 05/08/2019(507,09 KB) · Programma lavori pubblici 2020-2022, elenco 2020 e programma beni e servizi 2020-2021 Pubblicato il 19/12/2019(495,24 KB) — 2 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107624))
+  - 2026: MODULO PRESENTAZIONE PROPOSTE PIAO 2026-2028 Pubblicato il 15/01/2026(36 KB) · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO - 2026/2028 Pubblicato il 14/04/2026(20,15 MB) · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO - 2026/2028 Pubblicato il 11/03/2026(19,8 MB) — 3 files (DOC, ZIP)
+  - 2025: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO - 2025/2027 Pubblicato il 17/02/2025(48,09 MB) · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO - 2025/2027 Pubblicato il 17/08/2026(48,36 MB) — 2 files (PDF)
+  - 2024: MODULO PER LA PRESENTAZIONE DI OSSERVAZIONI PIAO 2024-2026 Pubblicato il 24/10/2023(524,05 KB) · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO - 2024/2026 Pubblicato il 29/01/2024(24,07 MB) · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - PIAO - 2024/2026 Pubblicato il 17/08/2026(25,82 MB) — 3 files (PDF)
 
 ### Valdilana (096088)
 

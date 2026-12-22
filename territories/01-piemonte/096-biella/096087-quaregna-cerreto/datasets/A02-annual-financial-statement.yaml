@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quaregna Cerreto"
+landing_page: https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107663
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_8_del_12-03-2026.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/ContoConsuntivoanno2024_compressed.pdf
+        declared_format: PDF
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DeliberaCC-2025-00003.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC-2024-00003.pdf
+        declared_format: PDF
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/PRCC-2024-00003-A2.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

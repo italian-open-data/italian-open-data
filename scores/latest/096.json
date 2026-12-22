@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T02:23:11+00:00",
+  "generated_at": "2026-12-22T03:05:20+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T02:23:18+00:00",
+  "links_checked_at": "2026-12-22T03:05:28+00:00",
   "municipalities": [
     {
       "istat_code": "096001",
@@ -7225,25 +7225,19 @@
       "directory": "territories/01-piemonte/096-biella/096010-camburzano",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 30,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 3,
+      "missing": 6,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "refused",
-        "problem": "website: HTTP 401",
-        "surveyed_at": "2026-12-21T08:01:56+00:00"
-      },
-      "links_total": 0,
+      "to_verify": 21,
+      "unreadable": 0,
+      "links_total": 11,
       "links_working": 0,
       "datasets": [
         {
@@ -7254,9 +7248,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -7264,9 +7257,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -7276,9 +7267,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -7286,9 +7276,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -7298,7 +7286,7 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -7309,7 +7297,7 @@
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Payments data\u0022 as CSV."
           ]
         },
         {
@@ -7320,7 +7308,7 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -7331,7 +7319,7 @@
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
           ]
         },
         {
@@ -7342,7 +7330,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -7353,7 +7341,7 @@
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
           ]
         },
         {
@@ -7364,18 +7352,56 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2024-2026_001.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2025-2027_001.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2026-2028_002.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -7386,7 +7412,7 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -7397,7 +7423,7 @@
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Staff absence rates\u0022 as CSV."
           ]
         },
         {
@@ -7408,9 +7434,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -7418,9 +7443,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -7430,18 +7453,51 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/CC-2021-00027-A1_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/GC-2022-00053-A3_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -7452,7 +7508,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -7461,7 +7517,7 @@
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
           ]
         },
         {
@@ -7472,7 +7528,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -7481,7 +7537,7 @@
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Environmental information\u0022 as CSV."
           ]
         },
         {
@@ -7492,18 +7548,71 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2024-2026_003.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2024-2026_002.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2025-2027_003.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2025-2027_002.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2026-2028.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2026-2028_003.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -7514,17 +7623,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -7534,17 +7640,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -7554,9 +7657,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -7564,9 +7666,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -7576,17 +7676,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -7596,17 +7693,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -7616,17 +7710,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -7636,17 +7727,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -7656,17 +7744,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -7676,17 +7761,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096010-camburzano/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -17665,24 +17747,18 @@
       "directory": "territories/01-piemonte/096-biella/096027-gifflenga",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 30,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
-      "missing": 0,
+      "missing": 9,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "refused",
-        "problem": "website: HTTP 401",
-        "surveyed_at": "2026-12-21T08:01:57+00:00"
-      },
+      "to_verify": 21,
+      "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -17694,7 +17770,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026",
@@ -17705,7 +17781,7 @@
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
           ]
         },
         {
@@ -17716,7 +17792,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -17727,7 +17803,7 @@
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
           ]
         },
         {
@@ -17738,7 +17814,7 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -17749,7 +17825,7 @@
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Payments data\u0022 as CSV."
           ]
         },
         {
@@ -17760,7 +17836,7 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026-Q3",
@@ -17771,7 +17847,7 @@
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
           ]
         },
         {
@@ -17782,7 +17858,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -17793,7 +17869,7 @@
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
           ]
         },
         {
@@ -17804,7 +17880,7 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -17815,7 +17891,7 @@
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
           ]
         },
         {
@@ -17826,9 +17902,8 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -17836,9 +17911,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "A08",
@@ -17848,7 +17921,7 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -17859,7 +17932,7 @@
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
           ]
         },
         {
@@ -17870,9 +17943,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -17880,9 +17952,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "A10",
@@ -17892,7 +17962,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -17901,7 +17971,7 @@
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
           ]
         },
         {
@@ -17912,7 +17982,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -17921,7 +17991,7 @@
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Environmental information\u0022 as CSV."
           ]
         },
         {
@@ -17932,9 +18002,8 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -17942,9 +18011,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B01",
@@ -17954,17 +18021,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -17974,17 +18038,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -17994,9 +18055,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -18004,9 +18064,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -18016,17 +18074,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -18036,17 +18091,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -18056,17 +18108,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -18076,17 +18125,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -18096,17 +18142,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -18116,17 +18159,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096027-gifflenga/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -48435,25 +48475,19 @@
       "directory": "territories/01-piemonte/096-biella/096072-vallanzengo",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 30,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 6,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "refused",
-        "problem": "website: HTTP 401",
-        "surveyed_at": "2026-12-21T08:01:58+00:00"
-      },
-      "links_total": 0,
+      "to_verify": 21,
+      "unreadable": 0,
+      "links_total": 23,
       "links_working": 0,
       "datasets": [
         {
@@ -48464,9 +48498,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -48474,9 +48507,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -48486,9 +48517,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -48496,9 +48526,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -48508,18 +48536,56 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A03-payments-data.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pagamenti2023.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pagamenti2024_001.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pagamenti2025_001.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -48530,18 +48596,71 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempomedioritardopagamenti2024_003.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2024_001.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempomedioritardopagamenti2025_001.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2025.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempomedioritardopagamenti2026.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2026.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -48552,18 +48671,49 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102994",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -48574,18 +48724,76 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2024-2026_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Contoannualedelpersonale2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pianotriennaledeifabbisognidipersonale2024-2025-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2025-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Contoannualedelpersonale2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pianotriennaledeifabbisognidipersonale2025-2026-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pianotriennaledeifabbisognidipersonale2026-2027-2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -48596,18 +48804,56 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Presenze-Assenze2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Presenze-Assenze2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -48618,9 +48864,8 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -48628,9 +48873,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "A09",
@@ -48640,7 +48883,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2026",
@@ -48651,7 +48894,7 @@
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Public works programme\u0022 as CSV."
           ]
         },
         {
@@ -48662,7 +48905,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -48671,7 +48914,7 @@
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
           ]
         },
         {
@@ -48682,7 +48925,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -48691,7 +48934,7 @@
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Environmental information\u0022 as CSV."
           ]
         },
         {
@@ -48702,18 +48945,56 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2024-2026_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2025-2027_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2026-2028_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -48724,17 +49005,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -48744,17 +49022,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -48764,9 +49039,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -48774,9 +49048,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -48786,17 +49058,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -48806,17 +49075,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -48826,17 +49092,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -48846,17 +49109,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -48866,17 +49126,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -48886,17 +49143,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096072-vallanzengo/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "C01",
@@ -58096,25 +58350,19 @@
       "directory": "territories/01-piemonte/096-biella/096087-quaregna-cerreto",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 70,
+      "census_progress": 40,
       "categories": {
         "A": 0,
-        "B": 0,
+        "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 9,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 9,
-      "unreadable": 21,
-      "access": {
-        "scope": "website",
-        "reason": "refused",
-        "problem": "website: HTTP 401",
-        "surveyed_at": "2026-12-21T08:01:59+00:00"
-      },
-      "links_total": 0,
+      "to_verify": 18,
+      "unreadable": 0,
+      "links_total": 43,
       "links_working": 0,
       "datasets": [
         {
@@ -58125,18 +58373,86 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Scan_20240723_110735.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TestoDelibera1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DGC100_2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_15_del_27-06-2025.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_91_del_02-10-2025.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_90_del_02-10-2025.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_20_del_10-07-20261.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GCn89del02102026.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_33_del_30-11-2026.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -58147,18 +58463,66 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC-2024-00003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/PRCC-2024-00003-A2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/ContoConsuntivoanno2024_compressed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DeliberaCC-2025-00003.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_8_del_12-03-2026.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -58169,18 +58533,56 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A03-payments-data.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Pagamenti2025-ComunediQuaregnaCerreto4trim2025.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Pagamenti2026-ComunediQuaregnaCerreto1trimestre2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Pagamenti2026-ComunediQuaregnaCerreto2trimestre2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -58191,18 +58593,56 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1-2026_001.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2-2026.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim3-2026.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -58213,7 +58653,7 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "expected_latest_period": "2025",
@@ -58224,7 +58664,7 @@
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
           ]
         },
         {
@@ -58235,18 +58675,66 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/APPROVAZIONEPIANOINTEGRATODIATTIVITAEORGANIZZAZIONE-PIAO-20242026_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TestoDelibera.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TestoDelibera1_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TestoDelibera_003.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_22_del_26-02-2026_002.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -58257,18 +58745,56 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/_TrasparenzaPresenzeAssenze_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -58279,18 +58805,56 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/NoteaggiornamentoDUP2024-2026_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/NoteaggiornamentoDUP2025-2027_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/NoteaggiornamentoDUP2026-2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -58301,18 +58865,61 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DGCn8del29072019-ProgrammatriennaleOPEREPUBBLICHE_QC.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DCCN40DEL16122019_LAVORIPUBBLICI.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DCC39_2020.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DELCCN48DEL20122021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -58323,7 +58930,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -58332,7 +58939,7 @@
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
           ]
         },
         {
@@ -58343,7 +58950,7 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "missing",
           "counts_for_publication_index": true,
           "score": 0,
           "links_total": 0,
@@ -58352,7 +58959,7 @@
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Publish \u0022Environmental information\u0022 as CSV."
           ]
         },
         {
@@ -58363,18 +58970,81 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "published",
           "counts_for_publication_index": true,
           "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
+          "link_problems": [
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/MODULOPRESENTAZIONEOSSERVAZIONIEPROPOSTEPIAO2024-2026QUAREGNACERRETO.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/APPROVAZIONEPIANOINTEGRATODIATTIVITAEORGANIZZAZIONE-PIAO-20242026_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/APPROVAZIONEPIANOINTEGRATODIATTIVITAEORGANIZZAZIONE-PIAO-20242026_005.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/PIAO2025-2027.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/PIAO2025-2027_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/MODULOPRESENTAZIONEPROPOSTEPIAO2026-2028.doc",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_22_del_26-02-2026_001.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            },
+            {
+              "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/PIAO2026-2028.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T03:05:28+00:00"
+            }
+          ],
           "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
           ]
         },
         {
@@ -58385,17 +59055,14 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B02",
@@ -58405,17 +59072,14 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B03",
@@ -58425,9 +59089,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -58435,9 +59098,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B04",
@@ -58447,17 +59108,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B05",
@@ -58467,17 +59125,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B06",
@@ -58487,17 +59142,14 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B07",
@@ -58507,17 +59159,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B08",
@@ -58527,17 +59176,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "B09",
@@ -58547,17 +59193,14 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "unreadable",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/096-biella/096087-quaregna-cerreto/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": [
-            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
-          ]
+          "actions": []
         },
         {
           "id": "C01",

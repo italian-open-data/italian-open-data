@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T02:57:24+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -37630,6 +37630,18 @@
           "withheld_formats": []
         }
       ]
+    },
+    {
+      "istat_code": "050039",
+      "name": "Volterra",
+      "platform": "maggioli-jcitygov",
+      "transparency_url": "https://volterra.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
+      "discovered_at": "2026-12-22T03:01:00+00:00",
+      "problem": "transparency root: HTTP 404",
+      "reason": "not_found",
+      "failures": 1,
+      "reader_version": 2,
+      "datasets": []
     },
     {
       "istat_code": "050040",

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quaregna Cerreto"
+landing_page: https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107677
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim3-2026.xls
+        declared_format: XLS
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2-2026.xls
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1-2026_001.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

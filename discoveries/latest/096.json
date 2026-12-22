@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T02:57:24+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8364,6 +8364,347 @@
       ]
     },
     {
+      "istat_code": "096010",
+      "name": "Camburzano",
+      "platform": "siscom",
+      "transparency_url": "https://www.comune.camburzano.bi.it/Home/Menu?IDVoceMenu=188835",
+      "discovered_at": "2026-12-22T03:01:01+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188897"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188897"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188909"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188911"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188896"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-17)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188872"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026 - 2028 Pubblicato il 31/03/2026(910,23 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2026-2028_002.zip",
+                      "name": "PIAO 2026 - 2028 Pubblicato il 31/03/2026(910,23 KB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025 - 2027 Pubblicato il 21/03/2025(1,59 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2025-2027_001.zip",
+                      "name": "PIAO 2025 - 2027 Pubblicato il 21/03/2025(1,59 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024 - 2026 Pubblicato il 21/05/2024(1,7 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2024-2026_001.zip",
+                      "name": "PIAO 2024 - 2026 Pubblicato il 21/05/2024(1,7 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Dotazione organica al 31/12/2016 Pubblicato il 01/01/2020(84,54 KB)",
+            "Dotazione organica al 31/12/2015 Pubblicato il 01/01/2020(161,75 KB)",
+            "Dotazione organica al 31/12/2014 Pubblicato il 01/01/2020(138,53 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188874"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188899"
+          ],
+          "editions": [],
+          "without_period": [
+            "Inventario Pubblicato il 27/05/2024(36,78 KB)",
+            "Patrimonio Immobiliare Pubblicato il 01/01/2021(38,62 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188914"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Documento Unico di Programmazione Semplificato 2023 - 2025 Pubblicato il 20/06/2023(177,29 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/GC-2022-00053-A3_001.pdf",
+                      "name": "Documento Unico di Programmazione Semplificato 2023 - 2025 Pubblicato il 20/06/2023(177,29 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Documento Unico di Programmazione Semplificato 2022 \u2013 2024 Pubblicato il 20/06/2023(152,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/CC-2021-00027-A1_001.pdf",
+                      "name": "Documento Unico di Programmazione Semplificato 2022 \u2013 2024 Pubblicato il 20/06/2023(152,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188853"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188854"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188858",
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188920",
+            "https://www.comune.camburzano.bi.it/Home/Menu?IDDettaglio=188881"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026 - 2028 Pubblicato il 30/03/2026(910,23 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2026-2028.zip",
+                      "name": "PIAO 2026 - 2028 Pubblicato il 30/03/2026(910,23 KB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026 - 2028 Pubblicato il 31/03/2026(910,23 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2026-2028_003.zip",
+                      "name": "PIAO 2026 - 2028 Pubblicato il 31/03/2026(910,23 KB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025 - 2027 Pubblicato il 21/03/2025(1,59 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2025-2027_003.zip",
+                      "name": "PIAO 2025 - 2027 Pubblicato il 21/03/2025(1,59 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025 - 2027 Pubblicato il 21/03/2025(1,59 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2025-2027_002.zip",
+                      "name": "PIAO 2025 - 2027 Pubblicato il 21/03/2025(1,59 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024 - 2026 Pubblicato il 21/05/2024(1,7 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2024-2026_003.zip",
+                      "name": "PIAO 2024 - 2026 Pubblicato il 21/05/2024(1,7 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2024 - 2026 Pubblicato il 21/05/2024(1,7 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.camburzano.bi.it/portals/1717/SiscomArchivio/8/PIAO2024-2026_002.zip",
+                      "name": "PIAO 2024 - 2026 Pubblicato il 21/05/2024(1,7 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
       "istat_code": "096013",
       "name": "Caprile",
       "platform": "siscom",
@@ -13534,6 +13875,157 @@
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208312\u0026Portale=10186",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208374\u0026Portale=10186",
             "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=208335\u0026Portale=10186"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "096027",
+      "name": "Gifflenga",
+      "platform": "siscom",
+      "transparency_url": "https://www.comune.gifflenga.bi.it/Home/Menu?IDVoceMenu=154314",
+      "discovered_at": "2026-12-22T03:01:11+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154376"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154376"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154388"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154390"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154375"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no act of concession in 2012\u20132013 (data updated on 2026-12-18)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154351"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154353"
+          ],
+          "editions": [],
+          "without_period": [
+            "assenza personale Pubblicato il 01/02/2026(50,73 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154378"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154393"
+          ],
+          "editions": [],
+          "without_period": [
+            "Assegnazione contributo per interventi di messa insicurezza Pubblicato il 03/03/2020(369,19 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154332"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154333"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154337",
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154399",
+            "https://www.comune.gifflenga.bi.it/Home/Menu?IDDettaglio=154360"
           ],
           "editions": [],
           "without_period": [],
@@ -47774,6 +48266,541 @@
       ]
     },
     {
+      "istat_code": "096072",
+      "name": "Vallanzengo",
+      "platform": "siscom",
+      "transparency_url": "https://www.comune.vallanzengo.bi.it/Home/Menu?IDVoceMenu=102926",
+      "discovered_at": "2026-12-22T03:02:46+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102995"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102995"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=103037"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2025 Pubblicato il 15/01/2026(18,98 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pagamenti2025_001.CSV",
+                      "name": "Pagamenti 2025 Pubblicato il 15/01/2026(18,98 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2024 Pubblicato il 28/01/2025(18,84 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pagamenti2024_001.CSV",
+                      "name": "Pagamenti 2024 Pubblicato il 28/01/2025(18,84 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2023 Pubblicato il 09/04/2024(48,34 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pagamenti2023.CSV",
+                      "name": "Pagamenti 2023 Pubblicato il 09/04/2024(48,34 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102970"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempo medio ritardo pagamenti 2026 Pubblicato il 30/10/2026(9,63 KB) \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempomedioritardopagamenti2026.xlsx",
+                      "name": "Tempo medio ritardo pagamenti 2026 Pubblicato il 30/10/2026(9,63 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tempestivit\u00E0 dei pagamenti 2026 Pubblicato il 30/10/2026(9,61 KB) \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2026.xlsx",
+                      "name": "Tempestivit\u00E0 dei pagamenti 2026 Pubblicato il 30/10/2026(9,61 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempo medio ritardo pagamenti 2025 Pubblicato il 15/01/2026(9,58 KB) \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempomedioritardopagamenti2025_001.xlsx",
+                      "name": "Tempo medio ritardo pagamenti 2025 Pubblicato il 15/01/2026(9,58 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tempestivit\u00E0 dei pagamenti 2025 Pubblicato il 15/01/2026(9,65 KB) \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2025.xlsx",
+                      "name": "Tempestivit\u00E0 dei pagamenti 2025 Pubblicato il 15/01/2026(9,65 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempo medio ritardo pagamenti 2024 Pubblicato il 24/01/2025(9,68 KB) \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempomedioritardopagamenti2024_003.xlsx",
+                      "name": "Tempo medio ritardo pagamenti 2024 Pubblicato il 24/01/2025(9,68 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tempestivit\u00E0 dei pagamenti 2024 Pubblicato il 24/01/2025(9,64 KB) \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Tempestivitdeipagamenti2024_001.xlsx",
+                      "name": "Tempestivit\u00E0 dei pagamenti 2024 Pubblicato il 24/01/2025(9,64 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "DEFINIZIONE DELLE MISURE ORGANIZZATIVE FINALIZZATE AL RISPETTO DELLA TEMPESTIVITA\u0027 DI PAGAMENTI Pubblicato il 03/01/2015(206,74 KB) \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti",
+            "MISURE ORGANIZZATIVE Pubblicato il 03/01/2015(17,71 KB) \u00B7 Indicatore di tempestivit\u00E0 dei pagamenti"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102994"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102978"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano triennale dei fabbisogni di personale 2026-2027-2028 Pubblicato il 30/07/2025(95,07 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pianotriennaledeifabbisognidipersonale2026-2027-2028.pdf",
+                      "name": "Piano triennale dei fabbisogni di personale 2026-2027-2028 Pubblicato il 30/07/2025(95,07 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025-2027 Pubblicato il 30/07/2025(2,27 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2025-2027.pdf",
+                      "name": "PIAO 2025-2027 Pubblicato il 30/07/2025(2,27 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto annuale del personale 2025 Pubblicato il 30/10/2026(87,62 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Contoannualedelpersonale2025.pdf",
+                      "name": "Conto annuale del personale 2025 Pubblicato il 30/10/2026(87,62 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano triennale dei fabbisogni di personale 2025-2026-2027 Pubblicato il 30/07/2025(96,22 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pianotriennaledeifabbisognidipersonale2025-2026-2027.pdf",
+                      "name": "Piano triennale dei fabbisogni di personale 2025-2026-2027 Pubblicato il 30/07/2025(96,22 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024-2026 Pubblicato il 29/08/2025(4,08 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2024-2026_001.pdf",
+                      "name": "PIAO 2024-2026 Pubblicato il 29/08/2025(4,08 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto annuale del personale 2024 Pubblicato il 30/07/2025(83,52 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Contoannualedelpersonale2024.pdf",
+                      "name": "Conto annuale del personale 2024 Pubblicato il 30/07/2025(83,52 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano triennale dei fabbisogni di personale 2024-2025-2026 Pubblicato il 30/07/2025(91,62 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Pianotriennaledeifabbisognidipersonale2024-2025-2026.pdf",
+                      "name": "Piano triennale dei fabbisogni di personale 2024-2025-2026 Pubblicato il 30/07/2025(91,62 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Vigente dotazione organica Pubblicato il 29/01/2014(5,11 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102963"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2026 Pubblicato il 13/02/2026(46,46 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2026 Pubblicato il 13/02/2026(46,46 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Presenze - Assenze 2025 Pubblicato il 07/01/2026(48,9 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Presenze-Assenze2025.pdf",
+                      "name": "Presenze - Assenze 2025 Pubblicato il 07/01/2026(48,9 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Presenze - Assenze 2024 Pubblicato il 02/01/2025(65,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/Presenze-Assenze2024.pdf",
+                      "name": "Presenze - Assenze 2024 Pubblicato il 02/01/2025(65,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102997"
+          ],
+          "editions": [],
+          "without_period": [
+            "Beni Immobili Pubblicato il 12/03/2014(259,35 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=103009"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102947"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102948"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102955",
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=103021",
+            "https://www.comune.vallanzengo.bi.it/Home/Menu?IDDettaglio=102956"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026-2028 Pubblicato il 12/05/2026(3,13 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2026-2028_001.pdf",
+                      "name": "PIAO 2026-2028 Pubblicato il 12/05/2026(3,13 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025-2027 Pubblicato il 30/07/2025(2,27 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2025-2027_001.pdf",
+                      "name": "PIAO 2025-2027 Pubblicato il 30/07/2025(2,27 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024-2026 Pubblicato il 29/08/2025(4,08 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vallanzengo.bi.it/portals/1280/SiscomArchivio/8/PIAO2024-2026_002.pdf",
+                      "name": "PIAO 2024-2026 Pubblicato il 29/08/2025(4,08 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
       "istat_code": "096074",
       "name": "Valle San Nicolao",
       "platform": "siscom",
@@ -55023,6 +56050,895 @@
                     {
                       "url": "https://www.comune.campigliacervo.bi.it/portals/2221/SiscomArchivio/8/_GC-2024-00005-A1_002.pdf",
                       "name": "PIAO 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "096087",
+      "name": "Quaregna Cerreto",
+      "platform": "siscom",
+      "transparency_url": "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDVoceMenu=107601",
+      "discovered_at": "2026-12-22T03:03:11+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107663"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DUP PERIODO 2027-2029 Pubblicato il 20/07/2026(19,64 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_20_del_10-07-20261.zip",
+                      "name": "DUP PERIODO 2027-2029 Pubblicato il 20/07/2026(19,64 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione schema di bilancio di previsione esercizio finanziario 2027 e triennale 2027-2029 Pubblicato il 07/10/2026(37,15 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GCn89del02102026.zip",
+                      "name": "Approvazione schema di bilancio di previsione esercizio finanziario 2027 e triennale 2027-2029 Pubblicato il 07/10/2026(37,15 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione nota di aggiornamento DUP anno 2027-2029 Pubblicato il 04/12/2026(955,23 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_33_del_30-11-2026.zip",
+                      "name": "Approvazione nota di aggiornamento DUP anno 2027-2029 Pubblicato il 04/12/2026(955,23 KB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione bilancio di previsione per l\u0027esercizio finanziario 2027 e triennale 2027/2029 Pubblicato il 04/12/2026(24,59 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_34_del_30-11-2026.zip",
+                      "name": "Approvazione bilancio di previsione per l\u0027esercizio finanziario 2027 e triennale 2027/2029 Pubblicato il 04/12/2026(24,59 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Documento Unico di Programmazione DUP - Periodo 2026/2028 Pubblicato il 27/07/2026(4,11 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_15_del_27-06-2025.zip",
+                      "name": "Documento Unico di Programmazione DUP - Periodo 2026/2028 Pubblicato il 27/07/2026(4,11 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026-2028 Pubblicato il 06/10/2025(6,29 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_91_del_02-10-2025.zip",
+                      "name": "Bilancio di previsione 2026-2028 Pubblicato il 06/10/2025(6,29 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "NOTA DI AGGIORNAMENTO DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2026-2028 Pubblicato il 06/10/2025(866,32 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_90_del_02-10-2025.zip",
+                      "name": "NOTA DI AGGIORNAMENTO DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2026-2028 Pubblicato il 06/10/2025(866,32 KB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione nota di aggiornamento DUP anno 2026-2028 Pubblicato il 04/12/2025(1,17 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_30_del_27-11-2025.zip",
+                      "name": "Approvazione nota di aggiornamento DUP anno 2026-2028 Pubblicato il 04/12/2025(1,17 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione bilancio di previsione per l\u0027esercizio finanziario 2026 e triennale 2026/2028 Pubblicato il 04/12/2025(6,85 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_31_del_27-11-2025.zip",
+                      "name": "Approvazione bilancio di previsione per l\u0027esercizio finanziario 2026 e triennale 2026/2028 Pubblicato il 04/12/2025(6,85 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Documento Unico di Programmazione DUP - Periodo 2025/2027 - Approvazione Pubblicato il 23/07/2024(11,58 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Scan_20240723_110735.pdf",
+                      "name": "Documento Unico di Programmazione DUP - Periodo 2025/2027 - Approvazione Pubblicato il 23/07/2024(11,58 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NOTA DI AGGIORNAMENTO DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2025-2027 Pubblicato il 18/10/2024(1,32 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TestoDelibera1.pdf",
+                      "name": "NOTA DI AGGIORNAMENTO DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2025-2027 Pubblicato il 18/10/2024(1,32 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE SCHEMA DI BILANCIO DI PREVISIONE ESERCIZIO FINANZIARIO 2025 E TRIENNALE 2025/2027 Pubblicato il 18/10/2024(7,4 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DGC100_2024.pdf",
+                      "name": "APPROVAZIONE SCHEMA DI BILANCIO DI PREVISIONE ESERCIZIO FINANZIARIO 2025 E TRIENNALE 2025/2027 Pubblicato il 18/10/2024(7,4 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione nota di aggiornamento DUP anno 2025-2027 Pubblicato il 18/12/2024(2,42 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DCC34-2024.pdf",
+                      "name": "Approvazione nota di aggiornamento DUP anno 2025-2027 Pubblicato il 18/12/2024(2,42 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione bilancio di previsione per l\u0027esercizio finanziario 2025 e triennale 2025/2027 Pubblicato il 18/12/2024(8,09 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DCC35-2024.pdf",
+                      "name": "Approvazione bilancio di previsione per l\u0027esercizio finanziario 2025 e triennale 2025/2027 Pubblicato il 18/12/2024(8,09 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "NOTA DI AGGIORNAMENTO DEL DUP Pubblicato il 23/11/2020(960,72 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107663"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RENDICONTO 2025 Pubblicato il 03/04/2026(12,95 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_8_del_12-03-2026.zip",
+                      "name": "RENDICONTO 2025 Pubblicato il 03/04/2026(12,95 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RENDICONTO ANNO 2024 Pubblicato il 17/04/2025(11,29 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/ContoConsuntivoanno2024_compressed.pdf",
+                      "name": "RENDICONTO ANNO 2024 Pubblicato il 17/04/2025(11,29 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Esame ed approvazione conto consuntivo anno 2024 Pubblicato il 17/04/2025(454,22 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DeliberaCC-2025-00003.PDF",
+                      "name": "Esame ed approvazione conto consuntivo anno 2024 Pubblicato il 17/04/2025(454,22 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Esame ed approvazione del Conto Consuntivo per l\u2019esercizio finanziario 2023 Pubblicato il 01/05/2024(427,87 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC-2024-00003.pdf",
+                      "name": "Esame ed approvazione del Conto Consuntivo per l\u2019esercizio finanziario 2023 Pubblicato il 01/05/2024(427,87 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto consuntivo dell\u0027esercizio finanziario 2023 Pubblicato il 01/05/2024(7,9 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/PRCC-2024-00003-A2.pdf",
+                      "name": "Conto consuntivo dell\u0027esercizio finanziario 2023 Pubblicato il 01/05/2024(7,9 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107675"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2\u00B0 trimestre 2026 Pubblicato il 22/07/2026(403,04 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Pagamenti2026-ComunediQuaregnaCerreto2trimestre2026.pdf",
+                      "name": "Pagamenti 2\u00B0 trimestre 2026 Pubblicato il 22/07/2026(403,04 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 1\u00B0 trimestre 2026 Pubblicato il 22/07/2026(515,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Pagamenti2026-ComunediQuaregnaCerreto1trimestre2026.pdf",
+                      "name": "Pagamenti 1\u00B0 trimestre 2026 Pubblicato il 22/07/2026(515,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 4\u00B0 trimestre 2025 Pubblicato il 02/01/2026(11,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Pagamenti2025-ComunediQuaregnaCerreto4trim2025.CSV",
+                      "name": "Pagamenti 4\u00B0 trimestre 2025 Pubblicato il 02/01/2026(11,56 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107677"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempestivit\u00E0 dei pagamenti secondo trimestre 2026 Pubblicato il 30/06/2026(220 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2-2026.xls",
+                      "name": "Tempestivit\u00E0 dei pagamenti secondo trimestre 2026 Pubblicato il 30/06/2026(220 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempestivit\u00E0 dei pagamentiterzo trimestre 2026 Pubblicato il 30/09/2026(245,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim3-2026.xls",
+                      "name": "Tempestivit\u00E0 dei pagamentiterzo trimestre 2026 Pubblicato il 30/09/2026(245,5 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempestivit\u00E0 dei pagamenti primo trimestre 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim1-2026_001.xls",
+                      "name": "Tempestivit\u00E0 dei pagamenti primo trimestre 2026",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107662"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107638"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Ricognizione annuale situazioni di soprannumero o di eccedenze di personale anno 2026 Pubblicato il 11/06/2026(251,54 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TestoDelibera_003.PDF",
+                      "name": "Ricognizione annuale situazioni di soprannumero o di eccedenze di personale anno 2026 Pubblicato il 11/06/2026(251,54 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2026/2028 Pubblicato il 11/06/2026(20,15 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_22_del_26-02-2026_002.zip",
+                      "name": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2026/2028 Pubblicato il 11/06/2026(20,15 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Ricognizione annuale situazioni di soprannumero o di eccedenze di Personale - Anno 2025 Pubblicato il 18/10/2024(251,37 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TestoDelibera.PDF",
+                      "name": "Ricognizione annuale situazioni di soprannumero o di eccedenze di Personale - Anno 2025 Pubblicato il 18/10/2024(251,37 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2025/2027 Pubblicato il 19/02/2025(48,09 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TestoDelibera1_002.pdf",
+                      "name": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2025/2027 Pubblicato il 19/02/2025(48,09 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2024/2026 Pubblicato il 29/01/2024(24,07 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/APPROVAZIONEPIANOINTEGRATODIATTIVITAEORGANIZZAZIONE-PIAO-20242026_001.pdf",
+                      "name": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2024/2026 Pubblicato il 29/01/2024(24,07 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Vigente Dotazione Organica dell\u0027\u0027estinto Comune di Cerreto Castello Pubblicato il 19/08/2019(128,78 KB)",
+            "Costituzione ed approvazione della dotazione organica del personale Pubblicato il 26/11/2019(203,79 KB)",
+            "Istituzione lavoro agile Pubblicato il 25/03/2020(251,64 KB)",
+            "Delibera di Giunta 106 Piano triennale Fabbisogno personale Pubblicato il 23/11/2020(535,75 KB)",
+            "Verbale di deliberazione della Giunta Comunale n. 69 del 15.11.2022 Pubblicato il 12/12/2022(2,83 MB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107640"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2026 Pubblicato il 10/12/2026(52,76 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2026 Pubblicato il 10/12/2026(52,76 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2025 Pubblicato il 12/01/2026(53,95 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/_TrasparenzaPresenzeAssenze_003.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2025 Pubblicato il 12/01/2026(53,95 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2024 Pubblicato il 09/01/2025(53,76 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2024 Pubblicato il 09/01/2025(53,76 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107665"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Aggiornamento D.U.P. anno 2026-2028 Pubblicato il 21/03/2026(1,28 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/NoteaggiornamentoDUP2026-2028.pdf",
+                      "name": "Aggiornamento D.U.P. anno 2026-2028 Pubblicato il 21/03/2026(1,28 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Aggiornamento D.U.P. anno 2025-2027 Pubblicato il 21/03/2026(1,39 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/NoteaggiornamentoDUP2025-2027_001.pdf",
+                      "name": "Aggiornamento D.U.P. anno 2025-2027 Pubblicato il 21/03/2026(1,39 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Aggiornamento D.U.P. anno 2024/2026 Pubblicato il 27/05/2024(754,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/NoteaggiornamentoDUP2024-2026_001.pdf",
+                      "name": "Aggiornamento D.U.P. anno 2024/2026 Pubblicato il 27/05/2024(754,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Delibera di Giunta 112. Beni immobili comunali. Ricognizione ai fini della valorizzazione o dismissi Pubblicato il 23/11/2020(320,59 KB)",
+            "Delibera di Giunta n. 87 del 15.11.2021 BENI IMMOBILI COMUNALI Pubblicato il 23/11/2021(693,92 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107680"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma lavori pubblici 2022-2024, elenco 2022 e programma beni e servizi 2022-2024 Pubblicato il 29/12/2021(311,83 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DELCCN48DEL20122021.pdf",
+                      "name": "Programma lavori pubblici 2022-2024, elenco 2022 e programma beni e servizi 2022-2024 Pubblicato il 29/12/2021(311,83 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma lavori pubblici 2021-2023, elenco 2021 e programma beni e servizi 2021-2022 Pubblicato il 23/12/2020(461,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DCC39_2020.pdf",
+                      "name": "Programma lavori pubblici 2021-2023, elenco 2021 e programma beni e servizi 2021-2022 Pubblicato il 23/12/2020(461,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma lavori pubblici 2020-2022, elenco 2020, schema acquisti beni e servizi 2020-2021 Pubblicato il 05/08/2019(507,09 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DGCn8del29072019-ProgrammatriennaleOPEREPUBBLICHE_QC.pdf",
+                      "name": "Programma lavori pubblici 2020-2022, elenco 2020, schema acquisti beni e servizi 2020-2021 Pubblicato il 05/08/2019(507,09 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma lavori pubblici 2020-2022, elenco 2020 e programma beni e servizi 2020-2021 Pubblicato il 19/12/2019(495,24 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DCCN40DEL16122019_LAVORIPUBBLICI.pdf",
+                      "name": "Programma lavori pubblici 2020-2022, elenco 2020 e programma beni e servizi 2020-2021 Pubblicato il 19/12/2019(495,24 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107619"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107620"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107624",
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107686",
+            "https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107647"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MODULO PRESENTAZIONE PROPOSTE PIAO 2026-2028 Pubblicato il 15/01/2026(36 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/MODULOPRESENTAZIONEPROPOSTEPIAO2026-2028.doc",
+                      "name": "MODULO PRESENTAZIONE PROPOSTE PIAO 2026-2028 Pubblicato il 15/01/2026(36 KB)",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2026/2028 Pubblicato il 14/04/2026(20,15 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_22_del_26-02-2026_001.zip",
+                      "name": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2026/2028 Pubblicato il 14/04/2026(20,15 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2026/2028 Pubblicato il 11/03/2026(19,8 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/PIAO2026-2028.zip",
+                      "name": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2026/2028 Pubblicato il 11/03/2026(19,8 MB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2025/2027 Pubblicato il 17/02/2025(48,09 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/PIAO2025-2027.pdf",
+                      "name": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2025/2027 Pubblicato il 17/02/2025(48,09 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2025/2027 Pubblicato il 17/08/2026(48,36 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/PIAO2025-2027_002.pdf",
+                      "name": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2025/2027 Pubblicato il 17/08/2026(48,36 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MODULO PER LA PRESENTAZIONE DI OSSERVAZIONI PIAO 2024-2026 Pubblicato il 24/10/2023(524,05 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/MODULOPRESENTAZIONEOSSERVAZIONIEPROPOSTEPIAO2024-2026QUAREGNACERRETO.pdf",
+                      "name": "MODULO PER LA PRESENTAZIONE DI OSSERVAZIONI PIAO 2024-2026 Pubblicato il 24/10/2023(524,05 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2024/2026 Pubblicato il 29/01/2024(24,07 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/APPROVAZIONEPIANOINTEGRATODIATTIVITAEORGANIZZAZIONE-PIAO-20242026_003.pdf",
+                      "name": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2024/2026 Pubblicato il 29/01/2024(24,07 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2024/2026 Pubblicato il 17/08/2026(25,82 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/APPROVAZIONEPIANOINTEGRATODIATTIVITAEORGANIZZAZIONE-PIAO-20242026_005.pdf",
+                      "name": "APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE - PIAO - 2024/2026 Pubblicato il 17/08/2026(25,82 MB)",
                       "format": "PDF"
                     }
                   ]

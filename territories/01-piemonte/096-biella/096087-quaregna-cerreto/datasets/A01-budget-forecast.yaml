@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quaregna Cerreto"
+landing_page: https://www.comune.quaregnacerreto.bi.it/Home/Menu?IDDettaglio=107663
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_20_del_10-07-20261.zip
+        declared_format: ZIP
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GCn89del02102026.zip
+        declared_format: ZIP
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_33_del_30-11-2026.zip
+        declared_format: ZIP
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/CC_N_15_del_27-06-2025.zip
+        declared_format: ZIP
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_91_del_02-10-2025.zip
+        declared_format: ZIP
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/GC_N_90_del_02-10-2025.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/Scan_20240723_110735.pdf
+        declared_format: PDF
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/TestoDelibera1.pdf
+        declared_format: PDF
+      - url: https://www.comune.quaregnacerreto.bi.it/portals/1302/SiscomArchivio/8/DGC100_2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'NOTA DI AGGIORNAMENTO DEL DUP Pubblicato il 23/11/2020(960,72 KB)'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
