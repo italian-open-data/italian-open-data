@@ -4,8 +4,8 @@ using ItalianOpenData.Yaml;
 namespace ItalianOpenData.Discovery;
 
 /// <summary>
-/// Papers about one person (a curriculum, a self-declaration) that some municipalities file among the data of a section.
-/// Their titles name the person: they are no dataset, and the index keeps nothing of them.
+/// Papers about people (a curriculum, a self-declaration, the ranking list of a competition) that some municipalities file
+/// among the data of a section. They name them: they are no dataset, and the index keeps nothing of them.
 /// </summary>
 public static partial class PersonalPapers
 {
@@ -37,6 +37,6 @@ public static partial class PersonalPapers
         }
     }
 
-    [GeneratedRegex(@"\bcurricul(?:um|a)\b|dichiarazion[ei]\s+sostitutiv|atto\s+(?:di|d[ei]\s+la)\s+notoriet|inconferibilit|incompatibilit", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"\bcurricul(?:um|a)\b|dichiarazion[ei]\s+sostitutiv|atto\s+(?:di|d[ei]\s+la)\s+notoriet|inconferibilit|incompatibilit|\bgraduatori[ae]\b", RegexOptions.IgnoreCase)]
     private static partial Regex PaperRegex();
 }

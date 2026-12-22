@@ -9,6 +9,7 @@ public class PersonalPapersTests
     [InlineData("Dichiarazione sostitutiva dell'atto di notorietà Dip. ROSSI Mario", true)]
     [InlineData("Dichiarazione di insussistenza cause di incompatibilità", true)]
     [InlineData("Dichiarazione insussistenza debiti fuori bilancio 2024", false)]
+    [InlineData("Graduatoria istruttore contabile cat C1", true)]
     [InlineData("Piano di Governo del Territorio", false)]
     public void Recognises_papers_about_one_person(string title, bool expected) => Assert.Equal(expected, PersonalPapers.Is(title));
 

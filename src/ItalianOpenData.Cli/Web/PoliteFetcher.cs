@@ -11,8 +11,8 @@ public sealed class FetcherOptions
 
     public TimeSpan Timeout { get; init; } = TimeSpan.FromSeconds(25);
 
-    /// <summary>Pages larger than this are cut: a listing page never needs more.</summary>
-    public int MaxPageBytes { get; init; } = 3 * 1024 * 1024;
+    /// <summary>Pages larger than this are cut. MyCity writes the whole index in every page: 3.3 MB before the attachments.</summary>
+    public int MaxPageBytes { get; init; } = 6 * 1024 * 1024;
 
     public required string UserAgent { get; init; }
 }

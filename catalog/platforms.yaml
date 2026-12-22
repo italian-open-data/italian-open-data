@@ -20,7 +20,7 @@
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
 # Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
-version: "0.8"
+version: "0.9"
 platforms:
   # --- Amministrazione Trasparente ---
   - id: comweb
@@ -32,8 +32,8 @@ platforms:
     # The marker is the link to one of its sections, so a page that only points to another portal does not match.
     adapter: available
     match_html:
-      - '/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo'
-      - '/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo'
+      - '/it-it/amministrazione-trasparente/bilanci/'
+      - '/it-it/amministrazione/amministrazione-trasparente/bilanci/'
     seen_in: Lessolo, Campertogno, Nibbiola, Rocchetta Ligure, Ceretto Lomellina
 
   - id: halley
@@ -272,6 +272,74 @@ platforms:
     kind: transparency
     adapter: available
     match_html: ['wp-content/plugins/amministrazione-trasparente']
+
+  - id: mycity
+    name: MyCity
+    kind: transparency
+    # The municipality's own site, /amministrazione-trasparente/sezioni/<n>-<name>; the files are on MyCity's storage
+    # (mycity.s3.…ovh.net).
+    adapter: available
+    match_html: ['/amministrazione-trasparente/sezioni/']
+    seen_in: Azzate, Oncino, Albignasego, Mazzè, Pelago
+
+  - id: comune-facile
+    name: Comune Facile
+    kind: transparency
+    # The municipality's own site on OpenCms; /amministrazione-trasparente/<section>/<subsection>/.
+    adapter: available
+    match_html: ['it.comunefacile.', '/static/css/comunefacile']
+    seen_in: Castellanza, Camerata Cornello, Valnegra, Piazzolo
+
+  - id: cic
+    name: CIC (Piedmont)
+    kind: transparency
+    # The municipality's own site, /servizi/amministrazione-trasparente; the older ones are in ASP. Files at /cgi-bin/trasparenza/.
+    adapter: available
+    match_html: ['/servizi/amministrazione-trasparente-dett/', 'dettaglio_trasparenza_amministrativa.asp?id=']
+    seen_in: Trinità, Buriasco, Fontanetto Po, Scarnafigi, Vottignasco
+
+  - id: csc-ckube
+    name: Consorzio Servizi Comuni (CKube)
+    kind: transparency
+    # The municipality's own site, /Pages/amministrazione_trasparente_v3_0/?code=AT.40.80; files on csc.dati.ckube.it.
+    adapter: available
+    match_html: ['It.Csc.OrchardCorePA']
+    seen_in: Vezza d'Oglio, Predore, Esine
+
+  - id: gvcc
+    name: Consorzio dei Comuni della Provincia di Bolzano (GVCC)
+    kind: transparency
+    # The municipality's own site; robots.txt asks for 20 seconds between requests. Files on transparenz.gvcc.net.
+    adapter: available
+    match_html: ['/system/web/transparenz2014_sgv.aspx']
+    seen_in: Termeno sulla Strada del Vino, Nalles
+
+  - id: trasparenzapa
+    name: trasparenzaPA.it (A Software Factory)
+    kind: transparency
+    # www.trasparenzapa.it/ente/AmminTrasparente.aspx?comune=<codice catastale>: robots.txt allows the pages and forbids
+    # the files (/Allegati/), so titles and dates are read and the data count as closed.
+    adapter: available
+    match_host: ['^(www\.)?trasparenzapa\.it$']
+    seen_in: Moschiano, Durazzano
+
+  - id: mem-informatica
+    name: MEM Informatica
+    kind: transparency
+    # The municipality's own site, /it/amministrazione-trasparente/adempimenti/<section>, mostly in Sardinia. Lists of
+    # grants have a CSV of all their rows, from which only the years are read.
+    adapter: available
+    match_html: ['/it/amministrazione-trasparente/adempimenti/']
+    seen_in: Bortigiadas, Orosei, Lodine, Grottaferrata
+
+  - id: epal-l190
+    name: e-pal (L190)
+    kind: transparency
+    # <comune>.e-pal.it/L190/ or /L190/ on the municipality's own host. robots.txt forbids every address with sort=,
+    # activePage= or search=, and all the links of the menu carry them, even empty: closed to programs.
+    adapter: none
+    match_html: ['/L190/static/css/']
+    seen_in: Castenaso, Campo nell'Elba, Olbia
 
   # --- Institutional websites ---
   - id: halley

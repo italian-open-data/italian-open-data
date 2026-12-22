@@ -19,7 +19,8 @@ public static class HttpText
     public static Encoding EncodingOf(string? charset)
     {
         charset = charset?.Trim().Trim('"', '\'');
-        if (string.IsNullOrEmpty(charset))
+        // UTF-32 does not exist on the web (browsers ignore the label): a server that declares it sends UTF-8.
+        if (string.IsNullOrEmpty(charset) || charset.StartsWith("utf-32", StringComparison.OrdinalIgnoreCase))
         {
             return Encoding.UTF8;
         }

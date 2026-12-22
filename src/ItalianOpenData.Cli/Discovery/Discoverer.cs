@@ -367,10 +367,12 @@ public sealed partial class Discoverer
         return discovery;
     }
 
-    /// <summary>What tells that two sections list the same publication: its files or, before they are loaded, title and date.</summary>
+    /// <summary>What tells that two sections list the same publication: its files or, before they are loaded, title and date, or the end
+    /// of its page's address (MyCity gives a publication an address below each section that lists it).</summary>
     private static List<string> Keys(Publication item) =>
         item.Documents.Count > 0 ? item.Documents.Select(d => d.Url).ToList()
         : item.PublishedOn is { } date ? [$"{item.Title}|{date}"]
+        : item.DocumentsKey is { } page && Uri.TryCreate(page, UriKind.Absolute, out var url) && url.Scheme is "http" or "https" ? [string.Join('/', url.PathAndQuery.Split('/').TakeLast(2))]
         : [];
 
     /// <summary>The state of one municipality's discovery: pages already fetched, budget left.</summary>

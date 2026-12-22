@@ -24,7 +24,7 @@ commits what changed. Data with errors and gaps is fine, as long as every gap sa
 - **Done:** all of Italy (7,893 municipalities), workflow every 2 hours with self-dispatch, a reason for each item
   not updated, files split under GitHub's limits.
 - **Left:** adapters for the platforms not read yet (ComuneWeb, Municipium,
-  the unknown ones…) and the quality points in OPEN-POINTS.md (empty sections).
+  the last unknown ones) and the quality points in OPEN-POINTS.md (empty sections).
 - **Done when:** the workflow runs for a month without failures and every municipality has a reading, or a
   reason it has none.
 
