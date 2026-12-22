@@ -432,7 +432,7 @@ async Task<int> RunDiscover()
     });
     var discoverer = new Discoverer(
         web,
-        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new AsmenetAdapter(), new OpenCityAdapter(), new ComWebAdapter()],
+        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new AsmenetAdapter(), new OpenCityAdapter(), new ComWebAdapter(), new HalleyAdapter()],
         sections,
         repository.Catalog,
         new DiscoveryOptions(),

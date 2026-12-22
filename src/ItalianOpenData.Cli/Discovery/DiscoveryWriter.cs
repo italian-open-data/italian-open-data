@@ -21,6 +21,11 @@ public static class DiscoveryWriter
             return new DiscoveryFile();
         }
 
+        foreach (var municipality in parts.SelectMany(p => p.Municipalities))
+        {
+            PersonalPapers.RemoveFrom(municipality);
+        }
+
         var newest = parts.MaxBy(p => p.UpdatedAt)!;
         return new DiscoveryFile
         {

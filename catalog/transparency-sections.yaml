@@ -58,6 +58,7 @@ datasets:
 
   - dataset: A10
     sections: ["Pianificazione e governo del territorio"]
+    exclude: '^(?!.*(?:variant|convenzion|\bprg\b|\bpgt\b)).*(?:permess[oi]\s+(?:di|a)\s+costruire|concession[ei]\s+edilizi|titol[oi]\s+edilizi|autorizzazion[ei]\s+paesaggistic)'   # single permits, which may name people
 
   - dataset: A11
     sections: ["Informazioni ambientali"]

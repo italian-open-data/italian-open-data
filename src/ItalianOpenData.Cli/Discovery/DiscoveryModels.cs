@@ -69,6 +69,12 @@ public interface ITransparencyAdapter
     /// </summary>
     bool ReadsOffSite(Uri url) => false;
 
+    /// <summary>
+    /// The links a page gives to its sections, when the names of the menu do not lead where they say (null: every link of
+    /// the page, by its text).
+    /// </summary>
+    IReadOnlyList<(string Text, Uri Url)>? SectionLinks(string html, Uri url) => null;
+
     /// <summary>The page to start from, given the transparency address found by the survey.</summary>
     Uri Root(Uri transparencyUrl);
 

@@ -37,7 +37,8 @@ platforms:
   - id: halley
     name: Halley Informatica
     kind: transparency
-    adapter: planned
+    adapter: available   # only where robots.txt allows it and the server answers
+    # Open where robots.txt allows it and the server answers GitHub's (805 of 2,120 in December 2026); closed elsewhere.
     # halleyegov.it and hseweb.it are Halley too (same /zf/index.php/trasparenza paths, same Server header); so are
     # the farms of Halley Sud (portaleN.halleysud.it) and of its Sicilian partner Immedia (webN.immediaspa.com), and
     # the many copies served from the municipality's own server (www.comune.<nome>.it/<nome>/zf/index.php/trasparenza).

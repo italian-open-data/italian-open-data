@@ -326,11 +326,13 @@ public sealed partial class Discoverer
                 var needing = group.Select(g => g.Item).Where(i => i.DocumentsKey is not null && i.Documents.Count == 0).ToList();
                 var allowed = run.TakeDocumentBudget(Math.Min(needing.Count, datasetBudget));
                 datasetBudget -= allowed;
-                notLoaded += needing.Count - allowed;
                 if (allowed > 0)
                 {
                     await run.Adapter.LoadDocumentsAsync(_web, group.Key, needing.Take(allowed).ToList(), cancellationToken);
                 }
+
+                // One request may bring the files of other rows too (a page of the list).
+                notLoaded += needing.Skip(allowed).Count(i => i.Documents.Count == 0);
             }
 
             var edition = new DiscoveredEdition
@@ -441,7 +443,7 @@ public sealed partial class Discoverer
         }
 
         private List<(string Text, Uri Url)> Links(WebPage page) =>
-            HtmlLinks.Anchors(page.Html!, page.FinalUrl!)
+            (adapter.SectionLinks(page.Html!, page.FinalUrl!) ?? HtmlLinks.Anchors(page.Html!, page.FinalUrl!).Select(l => (l.Text, l.Url)))
                 .Where(l => string.Equals(l.Url.Host, page.FinalUrl!.Host, StringComparison.OrdinalIgnoreCase) || adapter.ReadsOffSite(l.Url))
                 .Select(l => (SectionNames.Normalize(l.Text), Clean(l.Url)))
                 .ToList();

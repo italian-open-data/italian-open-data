@@ -23,11 +23,14 @@ public sealed class SectionTarget
     /// <summary>Publications name people: keep counts, periods and formats only.</summary>
     public bool PersonalData { get; init; }
 
-    /// <summary>True if a publication (its title and content) belongs to this dataset. Underscores count as spaces.</summary>
+    /// <summary>
+    /// True if a publication (its title and content) belongs to this dataset: never a paper about one person. Underscores
+    /// count as spaces.
+    /// </summary>
     public bool Accepts(string text)
     {
         var clean = text.Replace('_', ' ');
-        return (Include is null || Include.IsMatch(clean)) && (Exclude is null || !Exclude.IsMatch(clean));
+        return !PersonalPapers.Is(clean) && (Include is null || Include.IsMatch(clean)) && (Exclude is null || !Exclude.IsMatch(clean));
     }
 }
 
