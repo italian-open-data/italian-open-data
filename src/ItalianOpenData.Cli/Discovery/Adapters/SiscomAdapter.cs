@@ -26,9 +26,10 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
 
     /// <summary>
     /// 2: the portal Siscom hosts on servizipubblicaamministrazione.it. 3: SaturnWeb, for grants (A05). 4: subsections
-    /// linked as "Menu.aspx?" or in the section's text.
+    /// linked as "Menu.aspx?" or in the section's text. 5: the budget portal ("Bilancio on line") and SaturnWeb when a
+    /// section links them.
     /// </summary>
-    public int ReaderVersion => 4;
+    public int ReaderVersion => 5;
 
     /// <summary>Subsections read at most per section.</summary>
     public const int MaxSubsections = 12;
@@ -41,6 +42,12 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
         if (SaturnWeb.Is(sectionUrl))
         {
             return await SaturnWeb.ReadAsync(web, sectionUrl, html, cancellationToken);
+        }
+
+        // "Bilancio preventivo e consuntivo" can lead straight to the budget portal.
+        if (SiscomBilanci.IsPortal(html))
+        {
+            return await SiscomBilanci.ReadAsync(web, sectionUrl, html, cancellationToken);
         }
 
         var listing = Read(sectionUrl, html);
@@ -56,6 +63,23 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
             listed = LinkedSubsections(html, sectionUrl).ToList();
         }
 
+        var alone = listed.Count == 0 && listing.Items.Count == 0;
+        var portal = await LinkedPortalAsync(web, html, sectionUrl, alone, cancellationToken);
+        if (alone && portal is not null)
+        {
+            return portal;
+        }
+
+        var notes = new List<string>();
+        if (portal is not null)
+        {
+            listing.Items.AddRange(portal.Items);
+            if (portal.Note is not null)
+            {
+                notes.Add(portal.Note);
+            }
+        }
+
         var subsections = listed.OrderByDescending(s => LatestYear(s.Name)).ToList();
         foreach (var (url, name) in subsections.Take(MaxSubsections))
         {
@@ -66,9 +90,44 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
             }
         }
 
-        return subsections.Count <= MaxSubsections
-            ? listing
-            : new SectionListing { Url = listing.Url, Recognised = true, Items = listing.Items, Note = $"only the {MaxSubsections} most recent of {subsections.Count} subsections read" };
+        if (subsections.Count > MaxSubsections)
+        {
+            notes.Add($"only the {MaxSubsections} most recent of {subsections.Count} subsections read");
+        }
+
+        return notes.Count == 0 ? listing : new SectionListing { Url = listing.Url, Recognised = true, Items = listing.Items, Note = string.Join("; ", notes) };
+    }
+
+    /// <summary>
+    /// The application a section links in its text, if it is one the adapter reads: the budget portal from a budget
+    /// section (whose own files are often only the older years), SaturnWeb from a grants section with nothing of its own
+    /// (where it would repeat the section's acts). The section's title must say so, as its text may link other sections'
+    /// applications too.
+    /// </summary>
+    private static async Task<SectionListing?> LinkedPortalAsync(PoliteFetcher web, string html, Uri sectionUrl, bool alone, CancellationToken cancellationToken)
+    {
+        var content = Content(html);
+        var title = SectionTitleRegex().Match(html) is { Success: true } t ? Normalize(Text(t.Groups[1].Value)) : null;
+        if (content is null || title is null)
+        {
+            return null;
+        }
+
+        if (title.Contains("bilanc", StringComparison.Ordinal) && SiscomBilanci.Link(content, sectionUrl) is { } budget)
+        {
+            return await SiscomBilanci.ReadAsync(web, budget, null, cancellationToken);
+        }
+
+        if (alone && GrantsTitleRegex().IsMatch(title) && SaturnWebLinkRegex().Match(content) is { Success: true } link
+            && Uri.TryCreate(sectionUrl, WebUtility.HtmlDecode(link.Groups[1].Value), out var grants))
+        {
+            var page = await web.GetAsync(grants, cancellationToken);
+            return page.Ok
+                ? await SaturnWeb.ReadAsync(web, page.FinalUrl ?? grants, page.Html!, cancellationToken)
+                : new SectionListing { Url = grants, Recognised = false, Note = $"the SaturnWeb page the section links did not answer: {page.Problem}" };
+        }
+
+        return null;
     }
 
     public Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken) =>
@@ -251,6 +310,12 @@ public sealed partial class SiscomAdapter : ITransparencyAdapter
 
     [GeneratedRegex(@"TitoloVociMenu[^>]*>(.*?)</span>", RegexOptions.Singleline)]
     private static partial Regex SectionTitleRegex();
+
+    [GeneratedRegex(@"concession|sovvenzion|contribut|vantagg")]
+    private static partial Regex GrantsTitleRegex();
+
+    [GeneratedRegex(@"href=""([^""]*/saturnwebaffid/[^""]*)""", RegexOptions.IgnoreCase)]
+    private static partial Regex SaturnWebLinkRegex();
 
     [GeneratedRegex(@"\p{L}+")]
     private static partial Regex WordRegex();
