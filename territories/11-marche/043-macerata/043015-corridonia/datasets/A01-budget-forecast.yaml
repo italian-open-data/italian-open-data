@@ -11,7 +11,7 @@ documented: false
 editions:
   - period: "2026"
     distributions:
-      - url: https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.70_del_17-12-2025.pdf?t=1797846616
+      - url: https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.70_del_17-12-2025.pdf?t=1797889575
         declared_format: PDF
       - url: https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/1-Bilancio_Previsione_2026.pdf
         declared_format: PDF
@@ -19,7 +19,7 @@ editions:
         declared_format: PDF
   - period: "2025"
     distributions:
-      - url: https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.108del_23-12-2024.pdf?t=1797846623
+      - url: https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.108del_23-12-2024.pdf?t=1797889578
         declared_format: PDF
       - url: https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Bilancio_Previsione_2025.pdf
         declared_format: PDF

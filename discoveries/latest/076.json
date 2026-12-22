@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -9692,10 +9692,10 @@
       "name": "Savoia di Lucania",
       "platform": "siscom",
       "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDPagina=172619\u0026Portale=1649",
-      "discovered_at": "2026-12-21T12:23:55+00:00",
+      "discovered_at": "2026-12-21T22:22:58+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",

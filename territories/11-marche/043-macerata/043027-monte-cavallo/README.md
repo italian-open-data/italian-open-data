@@ -8,7 +8,7 @@ ISTAT 043027 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 14 | 22.2 % | 30 % | 3 / 35 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -55,13 +55,13 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-43_2023.pdf?t=1797846977> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-43_2023.pdf?t=1797889955> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/ENTRATE-3.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/SPESE-1.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-38_2024.pdf?t=1797846974> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-38_2024.pdf?t=1797889951> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/ENTRATE-4.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/SPESE-2.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-37_2025-1.pdf?t=1797846971> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-37_2025-1.pdf?t=1797889948> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/ENTRATE-2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/SPESE-2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/Pagamenti-anno-2024.pdf> | blocked_by_robots | 2026-12-21 |

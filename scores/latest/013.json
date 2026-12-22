@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T14:31:43+00:00",
+  "generated_at": "2026-12-21T22:39:51+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T14:31:54+00:00",
+  "links_checked_at": "2026-12-21T22:40:00+00:00",
   "municipalities": [
     {
       "istat_code": "013003",
@@ -32628,8 +32628,8 @@
       "access": {
         "scope": "website",
         "reason": "unreachable",
-        "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T11:06:16+00:00"
+        "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+        "surveyed_at": "2026-12-21T20:09:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -45184,7 +45184,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T11:06:18+00:00"
+        "surveyed_at": "2026-12-21T20:09:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -52597,20 +52597,22 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/013-como/013136-lurago-d-erba",
-      "census_progress": 0,
+      "publication_index": 61.9,
+      "coverage_index": 100,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 61.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 56,
+      "links_working": 56,
       "datasets": [
         {
           "id": "A01",
@@ -52620,16 +52622,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 85,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLS",
+          "format_class": "spreadsheet",
+          "links_total": 8,
+          "links_working": 8,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -52639,16 +52670,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 85,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLS",
+          "format_class": "spreadsheet",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -52658,16 +52718,45 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 60.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 25,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q1",
+          "latest_available_period": "2026-Q1",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "CSV",
+          "format_class": "machine_readable",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -52677,16 +52766,46 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 50,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023-Q4",
+          "latest_available_period": "2023-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLS",
+          "format_class": "spreadsheet",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -52696,16 +52815,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -52715,16 +52863,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-07).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -52734,16 +52912,46 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q1",
+          "latest_available_period": "2025-Q1",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-12).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A08",
@@ -52753,16 +52961,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -52772,16 +53010,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 47.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "BINARY",
+          "format_class": "none",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -52791,14 +53059,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A11",
@@ -52808,14 +53097,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A12",
@@ -52825,16 +53135,45 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013136-lurago-d-erba/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -55250,20 +55589,22 @@
       "region": "Lombardia",
       "size_class": "medium",
       "directory": "territories/03-lombardia/013-como/013143-mariano-comense",
-      "census_progress": 0,
+      "publication_index": 68.1,
+      "coverage_index": 100,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 68.1,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 43,
+      "links_working": 43,
       "datasets": [
         {
           "id": "A01",
@@ -55273,16 +55614,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -55292,16 +55662,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 78.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLSX",
+          "format_class": "spreadsheet",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -55311,16 +55710,45 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 85,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLSX",
+          "format_class": "spreadsheet",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -55330,16 +55758,45 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -55349,16 +55806,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -55368,16 +55854,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-07).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -55387,16 +55903,45 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A08",
@@ -55406,16 +55951,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -55425,16 +56000,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 7,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -55444,14 +56048,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 49.2,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "BINARY",
+          "format_class": "none",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A11",
@@ -55461,14 +56086,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A12",
@@ -55478,16 +56124,45 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013143-mariano-comense/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -58930,20 +59605,22 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/013-como/013154-montano-lucino",
-      "census_progress": 0,
+      "publication_index": 69.7,
+      "coverage_index": 100,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 69.7,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
+      "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 55,
+      "links_working": 55,
       "datasets": [
         {
           "id": "A01",
@@ -58953,16 +59630,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -58972,16 +59678,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -58991,16 +59726,45 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 72.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 25,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q2",
+          "latest_available_period": "2026-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "CSV",
+          "format_class": "machine_readable",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -59010,16 +59774,45 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 85,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLS",
+          "format_class": "spreadsheet",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -59029,16 +59822,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -59048,16 +59870,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -59067,16 +59918,45 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A08",
@@ -59086,16 +59966,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 8,
+          "links_working": 8,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -59105,16 +60014,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -59124,14 +60062,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A11",
@@ -59158,16 +60117,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 8,
+          "links_working": 8,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013154-montano-lucino/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -76507,7 +77494,7 @@
         "scope": "transparency",
         "reason": "server_error",
         "problem": "transparency page: HTTP 503 (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T11:06:23+00:00"
+        "surveyed_at": "2026-12-21T20:09:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -87395,20 +88382,22 @@
       "region": "Lombardia",
       "size_class": "small",
       "directory": "territories/03-lombardia/013-como/013245-villa-guardia",
-      "census_progress": 0,
+      "publication_index": 59.1,
+      "coverage_index": 80,
+      "census_progress": 33.3,
       "categories": {
-        "A": null,
+        "A": 59.1,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 8,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 33,
+      "links_working": 33,
       "datasets": [
         {
           "id": "A01",
@@ -87418,16 +88407,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 78.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLS",
+          "format_class": "spreadsheet",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -87437,16 +88455,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 81.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 18,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "XLS",
+          "format_class": "spreadsheet",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -87475,16 +88522,44 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 88.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 25,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "CSV",
+          "format_class": "machine_readable",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -87494,16 +88569,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -87513,16 +88617,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 2,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-07).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -87532,8 +88666,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -87541,7 +88676,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -87551,16 +88688,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A09",
@@ -87570,8 +88736,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -87579,7 +88746,9 @@
           "available_anywhere": false,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -87589,14 +88758,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (SHP or GEOJSON).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A11",
@@ -87623,16 +88813,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 8,
+          "links_working": 8,
+          "available_anywhere": true,
           "record_file": "territories/03-lombardia/013-como/013245-villa-guardia/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",

@@ -11,11 +11,11 @@ documented: false
 editions:
   - period: "2025"
     distributions:
-      - url: https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.A-RENDICONTO2025-1.pdf?t=1797847252
+      - url: https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.A-RENDICONTO2025-1.pdf?t=1797890308
         declared_format: PDF
-      - url: https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.B-RELAZIONE-RENDICONTO-2025-1.pdf?t=1797847252
+      - url: https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.B-RELAZIONE-RENDICONTO-2025-1.pdf?t=1797890308
         declared_format: PDF
-      - url: https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.C-PARERE-REVISORE-VEERBALE-N.-2-RENDICONTO-1.pdf?t=1797847252
+      - url: https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.C-PARERE-REVISORE-VEERBALE-N.-2-RENDICONTO-1.pdf?t=1797890308
         declared_format: PDF
   - period: "2024"
     distributions:

@@ -8,7 +8,7 @@ ISTAT 043052 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 0 | 0 % | 30 % | 0 / 41 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -48,9 +48,9 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-A-_-BILANCIO-2024_2026-allegato-9-dlgs.pdf?t=1797848010> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-B-Nota-integrativa-bilancio_armonizzato-2024_2026.pdf?t=1797848010> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-C-_Equilibri_di_bilancio_2024.pdf?t=1797848010> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-A-_-BILANCIO-2024_2026-allegato-9-dlgs.pdf?t=1797891129> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-B-Nota-integrativa-bilancio_armonizzato-2024_2026.pdf?t=1797891129> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-C-_Equilibri_di_bilancio_2024.pdf?t=1797891129> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/A_-ALLEGATO-9.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/B_Nota-integrativa-bilancio_armonizzato.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/elenco-indirizzi-internet-societa-1.pdf> | blocked_by_robots | 2026-12-21 |

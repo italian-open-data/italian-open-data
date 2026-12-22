@@ -11,7 +11,7 @@ documented: false
 editions:
   - period: "2026"
     distributions:
-      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-63-2025.pdf?t=1797848215
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-63-2025.pdf?t=1797891272
         declared_format: PDF
       - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Bilancio_Previsione_2026.pdf
         declared_format: PDF
@@ -19,7 +19,7 @@ editions:
         declared_format: PDF
   - period: "2025"
     distributions:
-      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/D.C.C.-79-2024.pdf?t=1797848218
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/D.C.C.-79-2024.pdf?t=1797891275
         declared_format: PDF
       - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/A-bilancio-previsione-2025-2027.pdf
         declared_format: PDF
@@ -27,7 +27,7 @@ editions:
         declared_format: PDF
   - period: "2024"
     distributions:
-      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-69-2023.pdf?t=1797848221
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-69-2023.pdf?t=1797891279
         declared_format: PDF
       - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/bilancio-previsione-2024-2026.pdf
         declared_format: PDF

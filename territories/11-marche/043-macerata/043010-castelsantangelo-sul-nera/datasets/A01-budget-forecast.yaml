@@ -17,7 +17,7 @@ editions:
         declared_format: PDF
   - period: "2025"
     distributions:
-      - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B052-del-12-12-2024.pdf?t=1797846441
+      - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B052-del-12-12-2024.pdf?t=1797889454
         declared_format: PDF
       - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-Bilancio-di-Previsione-2025-2027.zip
         declared_format: ZIP
@@ -25,7 +25,7 @@ editions:
         declared_format: PDF
   - period: "2024"
     distributions:
-      - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/DELIBERA_Num_47_Delibera-copia-uso-amministrativo.pdf?t=1797846445
+      - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/DELIBERA_Num_47_Delibera-copia-uso-amministrativo.pdf?t=1797889457
         declared_format: PDF
       - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-bilancio-2024-2026.zip
         declared_format: ZIP

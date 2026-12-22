@@ -8,7 +8,7 @@ ISTAT 043033 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 9.4 | 10 % | 33.3 % | 1 / 49 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -68,9 +68,9 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A02 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALLEGATO-A-RENDICONTO-2024.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALLEGATO-B-RELAZIONE-AL-RENDICONTO-2024.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALLEGATO-C-PARERE-ORGANO-DI-REVISIONE.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.A-RENDICONTO2025-1.pdf?t=1797847252> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.B-RELAZIONE-RENDICONTO-2025-1.pdf?t=1797847252> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.C-PARERE-REVISORE-VEERBALE-N.-2-RENDICONTO-1.pdf?t=1797847252> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.A-RENDICONTO2025-1.pdf?t=1797890308> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.B-RELAZIONE-RENDICONTO-2025-1.pdf?t=1797890308> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.C-PARERE-REVISORE-VEERBALE-N.-2-RENDICONTO-1.pdf?t=1797890308> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/PAGAMENTI-III-TRIMESTRE-2025.pdf> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/PAGAMENTI-IV-TRIMESTRE-2025.pdf> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/INDICATORE-TEMPESTIVITA-PAGAMENTI-I-TRIMESTRE-2026.pdf> | blocked_by_robots | 2026-12-21 |

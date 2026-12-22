@@ -8,7 +8,7 @@ ISTAT 043043 · Province of Macerata · Marche · medium municipality
 |---|---|---|---|
 | 9 | 10 % | 33.3 % | 1 / 47 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -53,7 +53,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/BILANCIO-2025-2026-PER-PUBBLICAZIONE.zip?t=1797847740> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/BILANCIO-2025-2026-PER-PUBBLICAZIONE.zip?t=1797890817> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/0000000000082025C-1.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/P_0000000000022233_PARERE_2-1.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/bilancio-di-previsione-2026-2028.zip> | blocked_by_robots | 2026-12-21 |

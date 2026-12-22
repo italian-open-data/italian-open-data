@@ -8,7 +8,7 @@ ISTAT 043028 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 0 | 0 % | 36.7 % | 0 / 47 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -54,7 +54,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/copia-Delibera.pdf?t=1797846984> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/copia-Delibera.pdf?t=1797889964> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/01_Bilancio_entrate_2024.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/02_Bilancio_spese_2024.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/Riepilogo-entrate-per-titoli-e-tipologie.pdf> | blocked_by_robots | 2026-12-21 |

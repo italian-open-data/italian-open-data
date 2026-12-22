@@ -8,7 +8,7 @@ ISTAT 043034 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 8.9 | 10 % | 33.3 % | 1 / 44 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -62,7 +62,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A01 | <https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/Delibera-del-Commissario-Straordinario-con-i-poteri-di-Consiglio-n.-18-del-10.12.2025.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/01_Bilancio_entrate_2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/02_Bilancio_spese_2026.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/delibera-C.C.-n.-6-del-29.04.2024-1.pdf?t=1797847474> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/delibera-C.C.-n.-6-del-29.04.2024-1.pdf?t=1797890482> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/01_Conto_del_bilancio_entrate_2023-1.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/02_Conto_del_bilancio_entrate_riepilogo_titoli_2023-2.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/Delibera-C.C.-n.-9-del-22.04.2025.pdf> | blocked_by_robots | 2026-12-21 |

@@ -11,7 +11,7 @@ documented: false
 editions:
   - period: "2025"
     distributions:
-      - url: https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-5.pdf?t=1797847726
+      - url: https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-5.pdf?t=1797890742
         declared_format: PDF
       - url: https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Entrate-2025.csv
         declared_format: CSV
@@ -23,7 +23,7 @@ editions:
         declared_format: CSV
       - url: https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Uscite-2024.csv
         declared_format: CSV
-      - url: https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-4.pdf?t=1797847739
+      - url: https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-4.pdf?t=1797890757
         declared_format: PDF
   - period: "2023"
     distributions:

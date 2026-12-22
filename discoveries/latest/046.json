@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -10418,10 +10418,10 @@
       "name": "Massarosa",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://massarosa.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T20:29:17+00:00",
+      "discovered_at": "2026-12-21T22:18:19+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",

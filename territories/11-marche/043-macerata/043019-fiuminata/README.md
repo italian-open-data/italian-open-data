@@ -6,9 +6,9 @@ ISTAT 043019 · Province of Macerata · Marche · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 10.8 | 12.5 % | 26.7 % | 1 / 33 |
+| 10.8 | 12.5 % | 26.7 % | 1 / 34 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -67,13 +67,14 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A04 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/ASPQ617474.pdf> | blocked_by_robots | 2026-12-21 |
 | A06 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/CONTO-ANNUALE-2022.pdf> | blocked_by_robots | 2026-12-21 |
 | A06 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/CONTO-ANNUALE-2023.pdf> | blocked_by_robots | 2026-12-21 |
-| A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/MARZO-2026-TASSI-PRESENZE.pdf> | blocked_by_robots | 2026-12-21 |
-| A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/FEBBRAIO-2026-TASSI-PRESENZE.pdf> | blocked_by_robots | 2026-12-21 |
-| A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/GENNAIO-2026-TASSI-PRESENZE.pdf> | blocked_by_robots | 2026-12-21 |
 | A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/GIUGNO-2026-TASSI-PRESENZE.pdf> | blocked_by_robots | 2026-12-21 |
 | A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/MAGGIO-2026-TASSI-PRESENZE.pdf> | blocked_by_robots | 2026-12-21 |
 | A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/APRILE-2026-TASSI-PRESENZE.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/SETTEMBRE-2026-TASSI-PRESENZE.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/TASSI-AGOSTO-2026-TASSI-PRESENZE.pdf> | blocked_by_robots | 2026-12-21 |
 | A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/LUGLIO-2026-TASSI-PRESENZE.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/NOVEMBRE-2026-TASSI-PRESENZE-1.pdf> | blocked_by_robots | 2026-12-21 |
+| A07 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/OTTOBRE-2026-TASSI-PRESENZE-1.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/DC-OO.PP_.-2021-2023.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/all-2021-2023.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/DELIBERA-N%C2%B071-DEL-21.09.2023.pdf> | blocked_by_robots | 2026-12-21 |
@@ -91,7 +92,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 71.7 |
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 2 | 0 |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 8 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |

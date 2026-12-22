@@ -11,7 +11,7 @@ documented: false
 editions:
   - period: "2025"
     distributions:
-      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-22-2026.pdf?t=1797848225
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-22-2026.pdf?t=1797891282
         declared_format: PDF
       - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/rendiconto-2025.zip
         declared_format: ZIP
@@ -19,7 +19,7 @@ editions:
         declared_format: CSV
   - period: "2024"
     distributions:
-      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Delibera-85-del-10.04.2025.pdf?t=1797848228
+      - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Delibera-85-del-10.04.2025.pdf?t=1797891285
         declared_format: PDF
       - url: https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Rendiconto-2024.zip
         declared_format: ZIP

@@ -8,7 +8,7 @@ ISTAT 043010 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 8.9 | 10 % | 33.3 % | 1 / 46 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -53,18 +53,18 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/DELIBERA_Num_47_Delibera-copia-uso-amministrativo.pdf?t=1797846445> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/DELIBERA_Num_47_Delibera-copia-uso-amministrativo.pdf?t=1797889457> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-bilancio-2024-2026.zip> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Parere_Bilancio_Previsione_2024-2026-Catelsantangelo.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B052-del-12-12-2024.pdf?t=1797846441> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B052-del-12-12-2024.pdf?t=1797889454> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-Bilancio-di-Previsione-2025-2027.zip> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Parere-del-Revisiore-Unico-Bilancio-di-Previsione-2025-2027.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-al-Bilancio-di-Previsione-2026-2028.zip> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Parere-n.17_Bilancio_Previsione_2026-2028.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Deliberazione-del-Consiglio-Comunale-n%C2%B011-del-18-04-2024.pdf?t=1797846454> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Deliberazione-del-Consiglio-Comunale-n%C2%B011-del-18-04-2024.pdf?t=1797889467> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-al-Rendiconto-di-Gestione-2023.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Relazione-dellorgano-di-Revisione.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B018-del-24-04-2025.pdf?t=1797846451> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B018-del-24-04-2025.pdf?t=1797889464> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-1.zip> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Dati-sui-pagamenti-1%C2%B0-trimestre-2026.pdf> | blocked_by_robots | 2026-12-21 |

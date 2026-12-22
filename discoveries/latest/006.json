@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -21151,10 +21151,10 @@
       "name": "Castelletto Monferrato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castellettomonferrato.al.it/it/page/amministrazione-trasparente",
-      "discovered_at": "2026-12-21T12:13:51+00:00",
+      "discovered_at": "2026-12-21T20:53:02+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -24666,10 +24666,10 @@
       "name": "Cavatore",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cavatore.al.it/Menu?IDVoceMenu=212973",
-      "discovered_at": "2026-12-21T12:14:18+00:00",
+      "discovered_at": "2026-12-21T20:53:49+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -55061,10 +55061,10 @@
       "name": "Mombello Monferrato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.mombellomonferrato.al.it/Menu?IDVoceMenu=145994",
-      "discovered_at": "2026-12-21T12:16:20+00:00",
+      "discovered_at": "2026-12-21T20:53:49+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -69264,10 +69264,10 @@
       "name": "Ponzano Monferrato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.ponzanomonferrato.al.it/Menu?IDVoceMenu=146840",
-      "discovered_at": "2026-12-21T12:17:09+00:00",
+      "discovered_at": "2026-12-21T20:53:49+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",

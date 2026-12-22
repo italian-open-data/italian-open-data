@@ -11,7 +11,7 @@ documented: false
 editions:
   - period: "2025"
     distributions:
-      - url: https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Delibera-di-Giunta-n.-27-2026.pdf?t=1797847466
+      - url: https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Delibera-di-Giunta-n.-27-2026.pdf?t=1797890500
         declared_format: PDF
       - url: https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Stampe_bilancio_2025.zip
         declared_format: ZIP

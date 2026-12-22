@@ -8,7 +8,7 @@ ISTAT 043036 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 8.2 | 9.1 % | 36.7 % | 1 / 50 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -71,7 +71,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A02 | <https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Delibera-CC-n.-19_2025-copia-conforme.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/1.STAMPE-RENDICONTO-ALL.-10.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Comune-Petriolo-Verbale-n.-4-relazione-revisore-rendiconto_2024.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Delibera-di-Giunta-n.-27-2026.pdf?t=1797847466> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Delibera-di-Giunta-n.-27-2026.pdf?t=1797890500> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Stampe_bilancio_2025.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Relazione-rendiconto-2025_DEF.pdf> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Pagamenti-II-trimestre-2025.pdf> | blocked_by_robots | 2026-12-21 |

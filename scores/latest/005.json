@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T14:31:43+00:00",
+  "generated_at": "2026-12-21T22:39:51+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T14:31:54+00:00",
+  "links_checked_at": "2026-12-21T22:40:00+00:00",
   "municipalities": [
     {
       "istat_code": "005001",
@@ -6958,7 +6958,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T10:47:06+00:00"
+        "surveyed_at": "2026-12-21T19:50:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -15455,7 +15455,7 @@
         "scope": "website",
         "reason": "server_error",
         "problem": "website: HTTP 500",
-        "surveyed_at": "2026-12-21T10:47:06+00:00"
+        "surveyed_at": "2026-12-21T19:50:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -63481,7 +63481,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T10:47:08+00:00"
+        "surveyed_at": "2026-12-21T19:50:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -80970,7 +80970,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T10:47:09+00:00"
+        "surveyed_at": "2026-12-21T19:50:43+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -82527,7 +82527,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T10:47:09+00:00"
+        "surveyed_at": "2026-12-21T19:50:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -85831,7 +85831,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T10:47:10+00:00"
+        "surveyed_at": "2026-12-21T19:50:46+00:00"
       },
       "links_total": 0,
       "links_working": 0,

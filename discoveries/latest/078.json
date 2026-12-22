@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1265,10 +1265,10 @@
       "name": "Alessandria del Carretto",
       "platform": "siscom",
       "transparency_url": "https://www.comune.alessandriadelcarretto.cs.it/Menu?IDVoceMenu=299550",
-      "discovered_at": "2026-12-21T12:25:27+00:00",
+      "discovered_at": "2026-12-21T22:24:08+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -1762,10 +1762,10 @@
       "name": "Altomonte",
       "platform": "siscom",
       "transparency_url": "https://www.comune.altomonte.cs.it/Menu?IDVoceMenu=130850",
-      "discovered_at": "2026-12-21T12:25:40+00:00",
+      "discovered_at": "2026-12-21T22:24:30+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -21256,10 +21256,10 @@
       "name": "Civita",
       "platform": "siscom",
       "transparency_url": "https://www.comune.civita.cs.it/Menu?IDVoceMenu=268246",
-      "discovered_at": "2026-12-21T12:26:46+00:00",
+      "discovered_at": "2026-12-21T22:24:57+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -27160,10 +27160,10 @@
       "name": "Francavilla Marittima",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.francavillamarittima.cs.it/Menu?IDDettaglio=342923",
-      "discovered_at": "2026-12-21T12:27:00+00:00",
+      "discovered_at": "2026-12-21T22:25:00+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -45203,10 +45203,10 @@
       "name": "Rocca Imperiale",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roccaimperiale.cs.it/Menu?IDVoceMenu=265661",
-      "discovered_at": "2026-12-21T12:27:57+00:00",
+      "discovered_at": "2026-12-21T22:25:27+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -51544,10 +51544,10 @@
       "name": "San Lorenzo Bellizzi",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanlorenzobellizzi.cs.it/Menu?IDVoceMenu=289970",
-      "discovered_at": "2026-12-21T12:28:42+00:00",
+      "discovered_at": "2026-12-21T22:25:45+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -51994,10 +51994,10 @@
       "name": "San Lorenzo del Vallo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sanlorenzodelvallo.cs.it/Menu?IDVoceMenu=220528",
-      "discovered_at": "2026-12-21T12:28:52+00:00",
+      "discovered_at": "2026-12-21T22:25:50+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -62794,10 +62794,10 @@
       "name": "Terranova Da Sibari",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.terranova-da-sibari.cs.it/Menu?IDDettaglio=330207",
-      "discovered_at": "2026-12-21T12:29:10+00:00",
+      "discovered_at": "2026-12-21T22:25:51+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -66851,10 +66851,10 @@
       "name": "Trebisacce",
       "platform": "siscom",
       "transparency_url": "https://www.comune.trebisacce.cs.it/Menu?IDVoceMenu=287132",
-      "discovered_at": "2026-12-21T12:29:26+00:00",
+      "discovered_at": "2026-12-21T22:26:25+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",

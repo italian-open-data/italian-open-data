@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -5815,10 +5815,10 @@
       "name": "Brusnengo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.brusnengo.bi.it/Menu?IDVoceMenu=226820",
-      "discovered_at": "2026-12-21T12:32:56+00:00",
+      "discovered_at": "2026-12-21T22:36:12+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -6085,15 +6085,34 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.brusnengo.bi.it/Menu?IDDettaglio=226924"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
@@ -7887,10 +7906,10 @@
       "name": "Camandona",
       "platform": "siscom",
       "transparency_url": "https://www.comune.camandona.bi.it/Menu?IDVoceMenu=275494",
-      "discovered_at": "2026-12-21T12:33:37+00:00",
+      "discovered_at": "2026-12-21T22:36:30+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",

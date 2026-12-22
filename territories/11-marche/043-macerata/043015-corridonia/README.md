@@ -8,7 +8,7 @@ ISTAT 043015 · Province of Macerata · Marche · medium municipality
 |---|---|---|---|
 | 4.9 | 9.1 % | 36.7 % | 1 / 51 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -59,10 +59,10 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/DeliberadiCons.Com_.n.22del04.04.2024.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Bil.prev_.2024-2026-entrate-anno2024.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Bil.prev_.2024-2026-entrate-anno2025.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.108del_23-12-2024.pdf?t=1797846623> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.108del_23-12-2024.pdf?t=1797889578> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Bilancio_Previsione_2025.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/PARERE-05-DEL-04.12.2024-BILANCIO-PREVISIONE-25-26-27-definitiva.pdf.p7m> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.70_del_17-12-2025.pdf?t=1797846616> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.70_del_17-12-2025.pdf?t=1797889575> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/1-Bilancio_Previsione_2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/2-entrate-ed-uscite-per-piano-dei-conti.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Piano-degli-indicatori-di-bilancio-e-dei-risultati-attesi-rendiconto-di-gestione-anno-2023.zip> | blocked_by_robots | 2026-12-21 |

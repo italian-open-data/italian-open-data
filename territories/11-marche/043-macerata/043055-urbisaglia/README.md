@@ -8,7 +8,7 @@ ISTAT 043055 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 8.2 | 9.1 % | 36.7 % | 1 / 47 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -56,14 +56,14 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_21_Delibera-copia-uso-amministrativo-1.pdf?t=1797848242> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_21_Delibera-copia-uso-amministrativo-1.pdf?t=1797891328> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_21_Delibera-copia-uso-amministrativo.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Allegati-bilancio-24-26.zip> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Delibera-CC-n.-35_2024_Agg.-DUP-e-bilancio.zip> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Delibera-di-CC-n.-22-2025_Approvazione-BILANCIO-E-NOTA-AGG.-DUP.zip> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Delibera-CC-n.-15-del-26.11.2025_approvazione-DUP.zip?t=1797848236> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Delibera-CC-n.-15-del-26.11.2025_approvazione-DUP.zip?t=1797891321> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Delibera-CC-n.-15-del-26.11.2025_approvazione-DUP.zip> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Deliberazione-N%C2%BA-3-del-21-04-2023-1.pdf?t=1797848255> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Deliberazione-N%C2%BA-3-del-21-04-2023-1.pdf?t=1797891344> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Deliberazione-N%C2%BA-3-del-21-04-2023.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Allegati-RENDICONTO-2022.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/RENDICONTO-2023.zip> | blocked_by_robots | 2026-12-21 |

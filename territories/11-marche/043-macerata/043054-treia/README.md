@@ -8,7 +8,7 @@ ISTAT 043054 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 0 | 0 % | 33.3 % | 0 / 52 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -51,22 +51,22 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-69-2023.pdf?t=1797848221> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-69-2023.pdf?t=1797891279> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/bilancio-previsione-2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/dup-2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/D.C.C.-79-2024.pdf?t=1797848218> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/D.C.C.-79-2024.pdf?t=1797891275> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/A-bilancio-previsione-2025-2027.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/B-NOTA-INTEGRATIVA-2025-2027.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-63-2025.pdf?t=1797848215> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-63-2025.pdf?t=1797891272> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Bilancio_Previsione_2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/NOTA-INTEGRATIVA-2026-2028.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/rendiconto-2023.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/entrate_2023.csv> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/uscite_2023.csv> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Delibera-85-del-10.04.2025.pdf?t=1797848228> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Delibera-85-del-10.04.2025.pdf?t=1797891285> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Rendiconto-2024.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/rendiconto2024-entrate.csv> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-22-2026.pdf?t=1797848225> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-22-2026.pdf?t=1797891282> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/rendiconto-2025.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/entrate2025.csv> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/dati-pagamenti-3-trim2025.pdf> | blocked_by_robots | 2026-12-21 |
@@ -97,9 +97,9 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A08 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/BeniImmobili-Terreni_CF-00138790431_Anno-2024-1.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Modifica-n.1-7.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/D.C.C.-45-2025.pdf> | blocked_by_robots | 2026-12-21 |
-| A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DGC-264-2025.pdf> | blocked_by_robots | 2026-12-21 |
-| A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/PROGRAMMA-TRIENNALE-DEI-LAVORI-PUBBLICI-2026-2028.pdf> | blocked_by_robots | 2026-12-21 |
-| A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-62-2025.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/PROGRAMMA-TRIENNALE-DEI-LAVORI-PUBBLICI-2026-2028-MODIFICA-N.3.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-58-2026.pdf> | blocked_by_robots | 2026-12-21 |
+| A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/PROGRAMMA-TRIENNALE-DEI-LAVORI-PUBBLICI-2026-2028-MODIFICA-N.2.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DGC-258-2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/PROGRAMMA-TRIENNALE-DEI-LAVORI-PUBBLICI-2027-2029.pdf> | blocked_by_robots | 2026-12-21 |
 | A11 | <https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Informazioni-ambientali-per-sito-1.pdf> | blocked_by_robots | 2026-12-21 |

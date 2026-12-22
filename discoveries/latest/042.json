@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -4382,16 +4382,17 @@
       "name": "Jesi",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T12:51:28+00:00",
-      "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
-      "reason": "incomplete",
-      "failures": 4,
-      "reader_version": 1,
+      "discovered_at": "2026-12-21T21:41:23+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37518"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4399,8 +4400,10 @@
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37518"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4408,8 +4411,10 @@
         },
         {
           "dataset": "A03",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37439"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4417,8 +4422,10 @@
         },
         {
           "dataset": "A04",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37499"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4426,8 +4433,10 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/37515"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4435,8 +4444,10 @@
         },
         {
           "dataset": "A06",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37481"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4444,8 +4455,10 @@
         },
         {
           "dataset": "A07",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37506"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4453,8 +4466,10 @@
         },
         {
           "dataset": "A08",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37447"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4462,8 +4477,10 @@
         },
         {
           "dataset": "A09",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37503"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4471,8 +4488,10 @@
         },
         {
           "dataset": "A10",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37418"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4480,8 +4499,10 @@
         },
         {
           "dataset": "A11",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37420"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -4489,8 +4510,12 @@
         },
         {
           "dataset": "A12",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37491",
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37406",
+            "https://jesi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/37475"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,

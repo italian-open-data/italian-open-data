@@ -8,7 +8,7 @@ ISTAT 043038 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 0 | 0 % | 26.7 % | 0 / 33 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -57,7 +57,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/USCITE.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/USCITE-PER-MISSIONI-PROGRAMMI-E-MAGROAGGREGATI-SPESE-IN-C-CAPITALE-PAGAMENTI-IN-CONTO-RESIDUI.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/USCITE-PER-MISSIONI-PROGRAMMI-E-MAGROAGGREGATI-SPESE-IN-C-CAPITALE-PAGAMENTI-IN-CONTO-COMPETENZA.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Delibera-copia-uso-amministrativo-13-del-28_04_2025.pdf?t=1797847540> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Delibera-copia-uso-amministrativo-13-del-28_04_2025.pdf?t=1797890546> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/stampe_bilancio_2024-2.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Relazione-rendiconto-2024-8.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/01_Conto_del_bilancio_2025.pdf> | blocked_by_robots | 2026-12-21 |

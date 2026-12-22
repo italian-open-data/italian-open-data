@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,16 +8,17 @@
       "name": "Borghi",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T12:51:27+00:00",
-      "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
-      "reason": "incomplete",
-      "failures": 4,
-      "reader_version": 1,
+      "discovered_at": "2026-12-21T21:40:52+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41299"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -25,8 +26,10 @@
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41299"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -34,8 +37,10 @@
         },
         {
           "dataset": "A03",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41234"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -43,8 +48,10 @@
         },
         {
           "dataset": "A04",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41280"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -52,8 +59,10 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/41296"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -61,8 +70,10 @@
         },
         {
           "dataset": "A06",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41266"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -70,8 +81,10 @@
         },
         {
           "dataset": "A07",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41287"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -79,8 +92,10 @@
         },
         {
           "dataset": "A08",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41241"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -88,8 +103,10 @@
         },
         {
           "dataset": "A09",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41285"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -97,8 +114,10 @@
         },
         {
           "dataset": "A10",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41215"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -106,8 +125,10 @@
         },
         {
           "dataset": "A11",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41216"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -115,8 +136,12 @@
         },
         {
           "dataset": "A12",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41273",
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41206",
+            "https://borghi.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/41260"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5777,16 +5802,17 @@
       "name": "Longiano",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T12:51:28+00:00",
-      "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
-      "reason": "incomplete",
-      "failures": 4,
-      "reader_version": 1,
+      "discovered_at": "2026-12-21T21:41:14+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42314"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5794,8 +5820,10 @@
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42314"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5803,8 +5831,10 @@
         },
         {
           "dataset": "A03",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42239"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5812,8 +5842,10 @@
         },
         {
           "dataset": "A04",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42294"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5821,8 +5853,10 @@
         },
         {
           "dataset": "A05",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/42311"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5830,8 +5864,10 @@
         },
         {
           "dataset": "A06",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42277"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5839,8 +5875,10 @@
         },
         {
           "dataset": "A07",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42302"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5848,8 +5886,10 @@
         },
         {
           "dataset": "A08",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42247"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5857,8 +5897,10 @@
         },
         {
           "dataset": "A09",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42299"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5866,8 +5908,10 @@
         },
         {
           "dataset": "A10",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42218"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5875,8 +5919,10 @@
         },
         {
           "dataset": "A11",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42219"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5884,8 +5930,12 @@
         },
         {
           "dataset": "A12",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42285",
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42207",
+            "https://longiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/42271"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,

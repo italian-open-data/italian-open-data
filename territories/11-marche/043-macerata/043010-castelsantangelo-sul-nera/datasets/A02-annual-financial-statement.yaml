@@ -15,13 +15,13 @@ editions:
         declared_format: ZIP
   - period: "2024"
     distributions:
-      - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B018-del-24-04-2025.pdf?t=1797846451
+      - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B018-del-24-04-2025.pdf?t=1797889464
         declared_format: PDF
       - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati.zip
         declared_format: ZIP
   - period: "2023"
     distributions:
-      - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Deliberazione-del-Consiglio-Comunale-n%C2%B011-del-18-04-2024.pdf?t=1797846454
+      - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Deliberazione-del-Consiglio-Comunale-n%C2%B011-del-18-04-2024.pdf?t=1797889467
         declared_format: PDF
       - url: https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Allegati-al-Rendiconto-di-Gestione-2023.zip
         declared_format: ZIP

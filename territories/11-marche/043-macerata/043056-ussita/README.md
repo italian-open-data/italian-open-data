@@ -8,7 +8,7 @@ ISTAT 043056 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 8.2 | 9.1 % | 36.7 % | 1 / 39 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -58,14 +58,14 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 |---|---|---|---|
 | A01 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Delib.-C.C.-47-del-28.12.2023-Bilancio-Previsione-2024-2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Stampe_previsione_2024-2026-per-pubblicazione.zip> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Deliberazione-di-Consiglio-Comunale-n-34_2024-Bilancio-di-previsione-2025_2027.pdf?t=1797848250> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Deliberazione-di-Consiglio-Comunale-n-34_2024-Bilancio-di-previsione-2025_2027.pdf?t=1797891343> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Allegati-Bilancio-di-previsione-2025_2027.zip> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Del-CC-7_2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Bilancio-di-Previsione_2026-2028-n.-28-allegati.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Del.-C.C.-1-09.05.2024-Rendiconto-2023.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/ENTRATE_bilancio_2023-5-file.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/USCITE_bilancio_2023-16-file.zip> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Deliberazione-di-Consiglio-comunale-n16_2025-Rendiconto-della-gestione-2024.pdf?t=1797848259> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Deliberazione-di-Consiglio-comunale-n16_2025-Rendiconto-della-gestione-2024.pdf?t=1797891353> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Allegati-rendiconto-della-gestione-2024.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Del-CC-16_2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Rendiconto-2025_n.47_allegati.zip> | blocked_by_robots | 2026-12-21 |

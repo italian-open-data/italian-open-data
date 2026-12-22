@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -5359,34 +5359,139 @@
       "name": "Nissoria",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T02:54:03+00:00",
-      "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
-      "reason": "incomplete",
-      "failures": 5,
-      "reader_version": 1,
+      "discovered_at": "2026-12-21T22:34:00+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1222025"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE SCHEMA DI BILANCIO DI PREVISIONE 2027 E PLURIENNALE 2027/2029",
+                  "published_on": "2026-12-04",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27207175\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 04 12 2026 09 34 18.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27207176\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegati GM 2027 2029",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DUP 2027/2029",
+                  "published_on": "2026-12-04",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27206900\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 04 12 2026 09 19 57.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27206901\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "DUP 2027 2029",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "first page of 7 read (newest publications)"
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1222025"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RICOGNIZIONE DEI RESIDUI ATTIVI E PASSIVI AL 31/12/2025 DI COMPETENZA DEL SETTORE FINANZIARIO E AI FINI DELL\u0060APPROVAZIONE DEL RENDICONTO DI GESTIONE 2025.",
+                  "published_on": "2026-08-12",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26492312\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "det 00256 18 05 2026.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26492313\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "A) Residui Attivi Mantenuti Area Finanziaria Residui al 31 12 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26492314\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "A1) Residui Attivi Mantenuti Area Finanziaria Competenza al 31 12 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26492315\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "B) Residui Passivi Mantenuti Area Finanziaria Residui al 31 12 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26492316\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "B1) Residui Passivi Mantenuti Area Finanz Competenza al 31 12 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26492317\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "C) Residui Attivi Eliminati Area Finanziaria al 31 12 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26492318\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "D) Residui Passivi Eliminati Area Finanziaria al 31 12 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26492319\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Determinazione n. 00256/2026",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "first page of 7 read (newest publications)"
         },
         {
           "dataset": "A03",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1244829"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5394,35 +5499,233 @@
         },
         {
           "dataset": "A04",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1222008"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "SENTENZA T.A.R. SICILIA CATANIA N.3145/2023 SU RICORSO N.1949/2022 E AL GIUDICATO FORMATOSI CON DECRETO INGIUNTIVO N.87/2022 - PROPOSTO DA SICULA TRASPORTI S.P.A. C/COMUNE DI NISSORIA. RICONOSCIMENTO DEBITO FUORI BILANCIO",
+                  "published_on": "2024-10-09",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=21895796\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc Delibera 09 10 2024 11 37 48.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1222022"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A06",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1221989"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026/2028 E MODIFICA DELLA SEZIONE 3.3 \u201CPIANO TRIENNALE DEL FABBISOGNO DI PERSONALE\u201D",
+                  "published_on": "2026-08-11",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26482951\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 11 08 2026 09 52 56.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26482952\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PIAO NISSORIA 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE 2026/2028. MODIFICA ED INTEGRAZIONE DELIBERAZIONE N. 13 DEL 18/02/2026.",
+                  "published_on": "2026-07-28",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26394135\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 28 07 2026 09 32 22.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26394136\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegati Del GM Fabbisogno 2026 2028",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026/2028",
+                  "published_on": "2026-06-18",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26169229\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 18 06 2026 09 55 10.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26169230\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Comune di Nissoria PIAO 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE 2026/2028",
+                  "published_on": "2026-02-18",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25331480\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 18 02 2026 12 59 57.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25331481\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Allegati Prop 18 del 16.2.26",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "RICOGNIZIONE ANNUALE DELLE EVENTUALI ECCEDENZE DI PERSONALE - ANNO 2026 - ART.23 D. LGS 165/2001 E SS.MM.II..",
+                  "published_on": "2026-02-13",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25308848\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 13 02 2026 13 21 18.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "INCREMENTO TEMPORANEO DELL\u0027ORARIO DI LAVORO DA 24 A 34 ORE SETTIMANALI DEL DIPENDENTE ARCH. ANTONIO SPINNATO, ISTRUTTORE TECNICO, A SUPPORTO DEL SERVIZIO DI PROTOCOLLO FINO AL 31/12/2026, SALVA CESSAZIONE ANTICIPATA DELLE ESIGENZE ORGANIZZATIVE.",
+                  "published_on": "2026-11-14",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27028330\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 14 11 2026 09 11 41.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE SCHEMA DI ACCORDO TRA IL COMUNE DI NISSORIA ED IL COMUNE DI SAN GREGORIO DI CATANIA PER L\u0027 UTILIZZO DELLA GRADUATORIA CONCORSUALE PER L\u0027ASSUNZIONE DI DUE UNITA\u0027 DI PERSONALE DELL\u0027AREA DEGLI \u0022OPERATORI ESPERTI\u0022 (EX CAT. B) DI CUI ALLA DETERMINA DIRIGENZIALE N\u00B0 188 DEL 05/12/2024",
+                  "published_on": "2026-01-13",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25113619\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 13 01 2026 20 38 39.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE SCHEMA DI CONVNZIONE - EX ART. 23 DEL CCNL DEL 16/11/2022 DEL COMPARTO FUNZIONI LOCALI - DA STIPULARSI TRA IL COMUNE DI SANT\u0027ALFIO ED IL COMUNE DI NISSORIA PER L\u0027UTILIZZO CONGIUNTO DI RISORSE UMANE RELATIVE AL SERVIZIO FINANZIARIO. AUTORIZZAZIONE ALLA RELATIVA STIPULAZIONE",
+                  "published_on": "2025-12-19",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24951669\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "(All.1) Convenzione Sant\u0060Alfio Nissoria Dicembre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 2,
+              "items": [
+                {
+                  "title": "RICOGNIZIONE ANNUALE DELLE EVENTUALI ECCEDENZE DI PERSONALE - ANNO 2025 - ART. 23 D. LGS. 165/2001 E SS.MM.II..",
+                  "published_on": "2025-01-14",
+                  "documents": []
+                },
+                {
+                  "title": "PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE 2025/2027",
+                  "published_on": "2024-12-30",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE SCHEMA DI CONVNZIONE - EX ART. 23 DEL CCNL DEL 16/11/2022 DEL COMPARTO FUNZIONI LOCALI - DA STIPULARSI TRA IL COMUNE DI SANT\u0027ALFIO ED IL COMUNE DI NISSORIA PER L\u0027UTILIZZO CONGIUNTO DI RISORSE UMANE RELATIVE AL SERVIZIO FINANZIARIO. AUTORIZZAZIONE ALLA RELATIVA STIPULAZIONE",
+                  "published_on": "2025-12-19",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24951668\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 18 12 2025 20 58 14.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "CONVENZIONE PER UTILIZZO GRADUATORIA - APPROVAZIONE SCHEMA DI ACCORDO TRA IL COMUNE DI NISSORIA ED IL COMUNE DI VITTORIA PER L\u0027UTILIZZO DELLA GRADUATORIA CONCORSUALE DI \u0022ISTRUTTORE DEI SERVIZI TECNICI\u0022 AREA DEGLI ISTRUTTORI",
+            "PRESA D\u0027ATTO DELLA DELIBERA DI G.M. DEL COMUNE DI POLIZZI GENEROSA N\u00B0 84 DEL 29/05/2025 - APPROVAZIONE SCHEMA DI ACCORDO TRA IL COMUNE DI POLIZZI GENEROSA ED IL COMUNE DI NISSORIA PER L\u0027UTILIZZO DELLA GRADUATORIA DEL CONCORSO PUBBLICO PER L\u0027ASSUNZIONE, A TEMPO INDETERMINATO E PARZIALE, DI N\u00B0 02 ISTRUTTORI TECNICI - AUTORIZZAZIONE ALLA SOTTOSCRIZIONE.",
+            "PROCEDURA PER L\u0027ASSUNZIONE, CON CONTRATTO A TEMPO PIENO ED INDETERMINATO, PER LA COPERTURA DI UN POSTO CON PERSONALE DEL PROFILO DI \u0022FUNZIONARIO SOCIO ASSISTENZIALE - ASSISTENTE SOCIALE\u0022, EX CAT. \u0022D/1\u0022, AREA \u0022E.P.\u0022 - APPROVAZIONE SCHEMA DI CONVENZIONE PER L\u0027UTILIZZO DELLA GRADUATORIA IN CORSO DI VALIDITA\u0027 PRESSO IL COMUNE DI AGIRA",
+            "APPROVAZIONE SCHEMA DI CONVENZIONE - EX ART. 23 DEL CCNL DEL 16/11/2022 DEL COMPARTO FUNZIONI LOCALI - DA STIPULARSI TRA IL COMUNE DI CALASCIBETTA ED IL COMUNE DI NISSORIA PER L\u0027UTILIZZO CONGIUNTO DI RISORSE UMANE RELATIVE AL SERVIZIO DI POLIZIA LOCALE. AUTORIZZAZIONE ALLA RELATIVA STIPULAZIONE.",
+            "INDIZIONE SELEZIONE PUBBLICA ED APPROVAZIONE AVVISO DI MANIFESTAZIONE DI INTERESSE PER LA PROCEDURA PER L\u0027ASSUNZIONE - TRAMITE SCORRIMENTO DI VALIDA GRADUATORIA DI CONCORSO PUBBLICO ESPLETATO DA ALTRO ENTE DEL COMPARTO EE.LL. - DI N\u00B0 02 ISTRUTTORI TECNICI GEOMETRI EX CAT. C/1 (AREA ISTRUTTORI), CON CONTRATTO A TEMPO PARZIALE (24 ORE) ED INDETERMINATO",
+            "INDIZIONE SELEZIONE PUBBLICA ED APPROVAZIONE AVVISO DI MANIFESTAZIONE DI INTERESSE PER LA PROCEDURA PER L\u0027ASSUNZIONE - TRAMITE SCORRIMENTO DI VALIDE GRADUATORIE DI CONCORSO PUBBLICO ESPLETATO DA ALTRO ENTE DEL COMPARTO EE.LL. - DI N\u00B0 02 COLLABORATORI AMMINISTRATIVI, EX CAT. B/1, CON CONTRATTO A TEMPO PARZIALE (22 ORE) ED INDETERMINATO",
+            "PROCEDURA PER L\u0027ASSUNZIONE, CON CONTRATTO A TEMPO PIENO E INDETERMINATO, DI UN \u0022ISTRUTTORE CONTABILE\u0022 EX CAT.C/1, MEDIANTE UTILIZZO DI VALIDE GRADUATORIE ESISTENTI PRESSO ENTI DEL MEDESIMO COMPARTO - ART.22 BIS DEL REGOLAMENTO DI CUI ALLA DELIBERA DI G.M. N\u00B0 74 DEL 07/12/2022 - APPROVAZIONE SCHEMA DI CONVENZIONE PER L\u0027UTILIZZO DELLA GRADUATORIA IN CORSO DI VALIDITA\u0027 PRESSO IL COMUNE DI CALTANISSETTA",
+            "INDIZIONE SELEZIONE PUBBLICA PER N\u00B0 01 POSTO DI RESPONSABILE SETTORE SERVIZI SOCIALI /ASSISTENTE SOCIALE PROFESSIONALE",
+            "INDIZIONE SELEZIONE PUBBLICA ED APPROVAZIONE AVVISO DI MANIFESTAZIONE DI INTERESSE PER LA PROCEDURA PER L\u0027ASSUNZIONE - TRAMITE SCORRIMENTO DI VALIDA GRADUATORIA DI CONCORSO PUBBLICO ESPLETATO DA ALTRO ENTE DEL COMPARTO EE.LL. - DI UN POSTO DI FUNZIONARIO EX I.D. RESPONSABILE SETTORE SERVIZI SOCIALI/ASSISTENTE SOCIALE PROFESSIONALE (AREA DEI FUNZIONARI DI \u0022E.Q.\u0022), CAT. D, CON CONTRATTO A TEMPO PIENO ED INDETERMINATO",
+            "APPROVAZIONE BANDO DI MOBILITA\u0027 ESTERNA, AI SENSI DELL\u0027 ART. 30 D. LGS 165/2001 E SS.MM.II. PER LA COPERTURA, CON CONTRATTO A TEMPO INDETERMINATO E PARZIALE (24 ORE), DI UN POSTO DI \u0022ISTRUTTORE DI VIGILANZA\u0022 AREA DEGLI ISTRUTTORI (EX CAT.C)"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
         },
         {
           "dataset": "A07",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1222012"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -5430,45 +5733,743 @@
         },
         {
           "dataset": "A08",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1221949"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "STAGIONE TEATRALE 2026/2027 PRESSO L\u2019AUDITORIUM COMUNALE \u201CNINO BUTTAFUOCO\u201D, CONCESSIONE DEL PATROCINIO COMUNALE E DELL\u2019UTILIZZO GRATUITO DELLA STRUTTURA. APPROVAZIONE SCHEMA DI CONVENZIONE",
+                  "published_on": "2026-09-30",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26724196\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 30 09 2026 20 23 33.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26724197\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "SCHEMA CONVENZIONE PER LA REALIZZAZIONE DELLA STAGIONE TEATRALE",
+                      "format": "DOCX"
+                    }
+                  ]
+                },
+                {
+                  "title": "UTILIZZO TEMPORANEO E GRATUITO DEL PALAZZETTO DELLO SPORT COMUNALE DA PARTE DELL\u2019A.S.D. SPORTING CLUB FENICE. APPROVAZIONE SCHEMA DI CONVENZIONE.",
+                  "published_on": "2026-12-04",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27205745\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 04 12 2026 08 10 24.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONCESSIONE IN USO ALL\u2019ASSOCIAZIONE \u201CCASALE EMERGENZA ETS\u201D DI LOCALI COMUNALI SITI PRESSO IL CENTRO POLIFUNZIONALE COMUNALE DI VIA VENTIMIGLIA S.N.C. APPROVAZIONE SCHEMA DI CONVENZIONE",
+                  "published_on": "2026-09-17",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26648328\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 17 09 2026 08 36 54.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "VERIFICA, AI SENSI DELL\u2019ART. 14 DEL D.L. 55/1983, DELLA QUANTIT\u00C0 E QUALIT\u00C0 DI AREE E FABBRICATI DA DESTINARSI ALLA RESIDENZA, ALLE ATTIVIT\u00C0 PRODUTTIVE E TERZIARIE AI SENSI DELLE LEGGI: 18 APRILE 1962, N. 167, E SUCCESSIVE MODIFICAZIONI ED INTEGRAZIONI, 22 OTTOBRE 1971, N. 865, E 5 AGOSTO 1978, N. 457, E DETERMINAZIONE DEL PREZZO UNITARIO DI CESSIONE.",
+                  "published_on": "2026-04-24",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25828752\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc Delibera 23 04 2026 19 46 12.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE GRADUATORIA PROVVISORIA DEL BANDO DI CONCORSO - ANNO 2024 - PER L\u0027ASSEGNAZIONE DI ALLOGGI DI E.R.P. UBICATI NEL COMUNE DI NISSORIA.",
+                  "published_on": "2025-05-27",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23673293\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "det 00251 27 05 2025.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23673294\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Determinazione n. 00251/2025",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2011",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RIMODULAZIONE CONTRATTO D\u2019AFFITTO DEL 12 GIUGNO 2011 TRA L\u2019ASSOCIAZIONE SOCIO-CULTURALE \u201CNISSORIA CLUB\u201D E COMUNE DI NISSORIA",
+                  "published_on": "2024-01-18",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20453301\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 18 01 2024 19 49 41.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "APPROVAZIONE PIANO DI VALORIZZAZIONE E DISMISSIONE DE-GLI IMMOBILI DI PROPRIET\u00C0 COMUNALE, REDATTO AI SENSI DELL\u2019ART. 58 DEL D.L. N. 112/2008, CONVERTITO CON MODIFICA-ZIONI DALLA LEGGE N.133/2008.",
+            "APPROVAZIONE DELLA PERIZIA DI STIMA PER LA DETERMINAZIONE DEL CANONE DI CONCESSIONE/GESTIONE DELLA CASA PROTETTA PER ANZIANI SITA IN VIA DEL PARLAMENTO EUROPEO.",
+            "ANNULLAMENTO IN AUTOTUTELA AI SENSI DELL\u0027ART. 21 NONIES DELLA L. 241/90 DELLA DELIBERA DI G.M. N\u00B0 66 DEL 03/11/2025",
+            "PRESA D\u0027ATTO VERBALE DI AFFIDAMENTO CONGIUNTO DEI LAVORI STRAORDINARI DI RISTRUTTURAZIONE IMMOBILE UBICATO NEL COMUNE DI NISSORIA ALLA VIA DELL\u0027ORTO N.1",
+            "GESTIONE IMPIANTO SPORTIVO DI C.DA PIANO COMUNE RISOLUZIONE CONVENZIONE DEL 28/06/2024 PER LA GESTIONE DELL\u0027IMPIANTO SPORTIVO DI C.DA PIANO COMUNE PER GRAVI INADEMPIENZE CONTRATTUALI",
+            "APPROVAZIONE PIANO DI VALORIZZAZIONE E DISMISSIONE DE-GLI IMMOBILI DI PROPRIET\u00C0 COMUNALE, REDATTO AI SENSI DELL\u2019ART. 58 DEL D.L. N. 112/2008, CONVERTITO CON MODIFICA-ZIONI DALLA LEGGE N.133/2008.",
+            "VERIFICA, AI SENSI DELL\u2019ART. 14 DEL D.L. 55/1983, DELLA QUANTIT\u00C0 E QUALIT\u00C0 DI AREE E FABBRICATI DA DESTINARSI ALLA RESIDENZA, ALLE ATTIVIT\u00C0 PRODUTTIVE E TERZIARIE AI SENSI DELLE LEGGI: 18 APRILE 1962, N. 167, E SUCCESSIVE MODIFICAZIONI ED INTEGRAZIONI, 22 OTTOBRE 1971, N. 865, E 5 AGOSTO 1978, N. 457, E DETERMINAZIONE DEL PREZZO UNITARIO DI CESSIONE.",
+            "APPROVAZIONE PIANO DI VALORIZZAZIONE E DISMISSIONE DEGLI IMMOBILI DI PROPRIET\u00C0 COMUNALE, REDATTO AI SENSI DELL\u2019ART. 58 DEL D.L. N. 112/2008, CONVERTITO CON MODIFICAZIONI DALLA LEGGE N.133/2008.",
+            "GESTIONE IMPIANTI SPORTIVI DI CONTRADA PIANO COMUNE. APPROVAZIONE SCHEMA DI CONVENZIONE E SCHEMA \u0022AVVISO MANIFESTAZONE DI INTERESSE\u0022.",
+            "APPROVAZIONE PIANO DI VALORIZZAZIONE E DISMISSIONE DEGLI IMMOBILI DI PROPRIET\u00C0 COMUNALE, REDATTO AI SENSI DELL\u2019ART. 58 DEL D.L. N. 112/2008, CONVERTITO CON MODIFICAZIONI DALLA LEGGE N.133/2008.",
+            "VERIFICA, AI SENSI DELL\u2019ART. 14 DEL D.L. 55/1983, DELLA QUANTIT\u00C0 E QUALIT\u00C0 DI AREE E FABBRICATI DA DESTINARSI ALLA RESIDENZA, ALLE ATTIVIT\u00C0 PRODUTTIVE E TERZIARIE AI SENSI DELLE LEGGI: 18 APRILE 1962, N. 167, E SUCCESSIVE MODIFICAZIONI ED INTEGRAZIONI, 22 OTTOBRE 1971, N. 865, E 5 AGOSTO 1978, N. 457, E DETERMINAZIONE DEL PREZZO UNITARIO DI CESSIONE.",
+            "VENDITA IMMOBILIARE DEL PATRIMONIO DISPONIBILE DEL COMUNE DI NISSORIA \u2013 INCARICARE ED AUTORIZZARE IL RESPONSABILE DEL SETTORE TECNICO PER LA STIPULA DELL\u2019ATTO DI TRASFERIMENTO \u2013 \u201CCAPANNONI COMPLESSO INDUSTRIALE EX NISSOMETAL E RELATIVE AREE PERTINENZIALI\u201D",
+            "APPROVAZIONE PIANO DI VALORIZZAZIONE E DISMISSIONE DEGLI IMMOBILI DI PROPRIET\u00C0 COMUNALE, REDATTO AI SENSI DELL\u2019ART. 58 DEL D.L. N. 112/2008, CONVERTITO CON MODIFICAZIONI DALLA LEGGE N.133/2008.",
+            "CONCESSIONE TEMPORANEA IN COMODATO D\u0027USO GRATUITO DEI LOCALI DELLA BIBLIOTECA COMUNALE \u0022G.GERACI\u0022 ALL\u0027A.I.O.S. A.C. PRODUZIONI, TEATRO DELL\u0027ACCADEMIA DI CATANIA, PER LA REALIZZAZIONE DI UN LABORATORIO TEATRALE IN CO - MARKETING SOCIALE - MANIFESTAZIONE DI VOLONTA\u0027 ALLA CONCESSIONE E APPROVAZIONE SCHEMA DI CONVENZIONE."
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "first page of 2 read (newest publications)"
         },
         {
           "dataset": "A09",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1244832"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ADOZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2027/2029 E DELL\u2019ELENCO ANNUALE DEI LAVORI PER L\u2019ANNO 2027 E DEL PROGRAMMA TRIENNALE DI BENI E SERVIZI 2027/2029 (ART. 37, COMMI 1, 2, 3, DEL D.LGS. N. 36/2023).",
+                  "published_on": "2026-10-23",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26862578\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 23 10 2026 09 25 52.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26862579\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "LP000588808652027001",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26862580\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Relazione Piano Triennale OO PP 2027 2029 AGGIORNATA",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RIQUALIFICAZIONE URBANA DEL PARCO 11 SETTEMBRE. APPROVAZIONE DEL PROGETTO E CANDIDATURA ALL\u0027AVVISO PUBBLICO EX ART. 41 L.R. 33/2026 \u2013 FONDO PER GLI INVESTIMENTI TERRITORIALI \u2013 LINEA A. IMPORTO COMPLESSIVO \u20AC 60.000,00. CUP: H22F26000550002",
+                  "published_on": "2026-11-26",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=27127391\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 26 11 2026 19 24 36.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ADOZIONE DELL\u2019AGGIORNAMENTO IN CORSO D\u2019ANNO DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026\u20132028 E DELL\u2019ELENCO ANNUALE 2026.",
+                  "published_on": "2026-10-21",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26846900\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 21 10 2026 10 33 50.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26846901\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "LP000588808652026001",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26846902\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Relazione accompagnamento aggiornamento OOPP Nissoria 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026/2028 E DELL\u2019ELENCO ANNUALE DEI LAVORI PER L\u2019ANNO 2026 E DEL PROGRAMMA TRIENNALE DI BENI E SERVIZI 2026/2028 (ART. 37, COMMI 1, 2, 3, DEL D.LGS. N. 36/2023)",
+                  "published_on": "2026-04-24",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25828759\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc Delibera 23 04 2026 19 58 24.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25828760\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "LP000588808652026001",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25828761\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Relazione Piano Triennale OO PP 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ADOZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026/2028 E DELL\u2019ELENCO ANNUALE DEI LAVORI PER L\u2019ANNO 2026 E DEL PROGRAMMA TRIENNALE DI BENI E SERVIZI 2026/2028 (ART. 37, COMMI 1, 2, 3, DEL D.LGS. N. 36/2023)",
+                  "published_on": "2026-01-18",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25141192\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 18 01 2026 20 01 20.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25141193\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "LP000588808652026001",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25141194\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Relazione Piano Triennale OO PP 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL PROGETTO ESECUTIVO AI SENSI DELL\u2019ART. 42 DEL D.LGS. N. 36/2023 RELATIVO AI LAVORI DI \u201CRIATTIVAZIONE DI SORGENTI PER UNA POTENZIALIT\u00C0 DI 7 L/S\u201D NEL TERRITORIO COMUNALE DI NISSORIA \u2013 PIANO DEGLI INTERVENTI EX ART. 1 C. 3, LETTERE A) E B) DELL\u2019O.C.D.P.C. N. 1084/2024 ED EX ART. 1 C. 2 DELL\u2019O.C.D.P.C. N. 1132/2025 (ART. 25, COMMA 2, LETT. A) E B) DEL D.LGS. N. 1/2018) \u2013 INTERVENTO EN_33. IMPORTO COMPLESSIVO \u20AC 150.000,00. CUP: H28B26000170002",
+                  "published_on": "2026-09-06",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26588949\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 06 09 2026 06 59 50.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL PROGETTO ESECUTIVO DENOMINATO \u0022PROGETTO DI RIGENERAZIONE E RIQUALIFICAZIONE DI PIAZZA ELIO ROMANO E PIAZZA MATTEOTTI NEL CENTRO ABITATO DEL COMUNE DI NISSORIA PROVINCIA DI ENNA\u0022 E ADESIONE ALL\u0027INIZIATIVA \u0022PROGETTI DI VALORE: INVESTIMENTI PER LA CRESCITA SOSTENIBILE DEI COMUNI SICILIANI\u0022 - D.D.G. N. 2937 DEL 18/01/2025. CUP: H22F25000440002",
+                  "published_on": "2026-03-05",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25523571\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 05 03 2026 09 03 35.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL PROGETTO ESECUTIVO DENOMINATO \u0022PROGETTO DI RIGENERAZIONE E RIQUALIFICAZIONE DI PIAZZA ELIO ROMANO E PIAZZA MATTEOTTI NEL CENTRO ABITATO DEL COMUNE DI NISSORIA PROVINCIA DI ENNA\u0022 E ADESIONE ALL\u0027INIZIATIVA \u0022PROGETTI DI VALORE: INVESTIMENTI PER LA CRESCITA SOSTENIBILE DEI COMUNI SICILIANI\u0022 - D.D.G. N. 2937 DEL 18/01/2025. CUP: H22F25000440002",
+                  "published_on": "2026-03-05",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=25523569\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 05 03 2026 09 03 35.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "MINISTERO DELL\u2019AMBIENTE E DELLA SICUREZZA ENERGETICA DIREZIONE GENERALE PROGRAMMI E INCENTIVI FINANZIARI \u2013 REGISTRO DECRETI R. 172 DEL 4.06.2025 -AVVISO C.S.E. 2025 - COMUNI PER LA SOSTENIBILIT\u00C0 E L\u2019EFFICIENZA ENERGETICA AVVISO RELATIVO ALLA CONCESSIONE DI CONTRIBUTI A FONDO PERDUTO PER LA REALIZZAZIONE DI INTERVENTI DI EFFICIENTAMENTO ENERGETICO ANCHE TRAMITE INTERVENTI PER LA PRODUZIONE DI ENERGIA DA FONTI RINNOVABILI NEGLI EDIFICI DELLE AMMINISTRAZIONI COMUNALI, ATTRAVERSO L\u2019ACQUISTO E L\u2019APPROVVIGIONAMENTO DEI RELATIVI BENI E SERVIZI CON LE PROCEDURE TELEMATICHE DEL MERCATO ELETTRONICO DELLA PUBBLICA AMMINISTRAZIONE (MEPA). APPROVAZIONE VARIAZIONI AL BILANCIO DI PREVISIONE 2025-2027, AI SENSI DELL\u2019ART. 175, COMMA 4, DEL D.LGS. N. 267/2000",
+                  "published_on": "2025-07-02",
+                  "documents": []
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "PRELEVAMENTO FONDO DI RISERVA",
+            "MANUTENZIONE STRAORDINARIA PER IL MIGLIORAMENTO DELLE CONDIZIONI DI SICUREZZA DELLA PAVIMENTAZIONE STRADALE DI VIA GIARDINELLI, C.DA COZZO DELL\u2019ACQUA NEL COMUNE DI NISSORIA . - CUP: H27H24000390001 \u2013 APPROVAZIONE PROGETTO ESECUTIVO",
+            "APPROVAZIONE PROGETTO ESECUTIVO RELATIVO ALLA REALIZZAZIONE IMPIANTO DI VIDEOCONTROLLO URBANO CON ANALISI VIDEO E TECNOLOGIA LETTURA TARGHE",
+            "GESTIONE IN FORMA ASSOCIATA DELLE POLITICHE DI SVILUPPO DELL\u2019AREA \u201CDENOMINATA SMART LAND ENERGETICA \u201CVALLE DEL CRYSA\u201D DEI COMINI DI LEONFORTE, ASSORO E NISSORIA - APPROVAZIONE DELLO SCHEMA DI CONVENZIONE EX ART. 30 DEL D.LGS 267/2000",
+            "APPROVAZIONE DEL PROGETTO RELATIVO AI LAVORI DI MESSA IN SICUREZZA ED ADEGUAMENTO IMPIANTISTICO DELLA PALESTRA DELLA SCUOLA MEDIA \u0022L. STURZO\u0022 - CUP: H29I25000440007",
+            "APPROVAZIONE PROGETTO DEFINITIVO DEI LAVORI DI: \u201CREALIZZAZIONE IMPIANTO DI VIDEOCONTROLLO URBANO CON ANALISI VIDEO E TECNOLOGIA LETTURA TARGHE\u201D",
+            "APPROVAZIONE PIANO PROTEZIONE CIVILE DI EMERGENZA COMUNALE"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "first page of 4 read (newest publications)"
         },
         {
           "dataset": "A10",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1221926"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 13,
+              "files_not_loaded": 5,
+              "items": [
+                {
+                  "title": "CONFERIMENTO FUNZIONI ALL\u0027UNIONE DEI COMUNI AREA INTERNA DI TROINA",
+                  "published_on": "2025-11-17",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24677305\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 17 11 2025 19 44 49.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PROGETTO \u0022SENTIERI DELL\u0027OLIO - ITINERARI PAESAGGISTICI TRA FRANTOI ALLA SCOPERTA DELLA CIVILT\u00C0 CONTADINA\u0022 NELL\u0027AMBITO DELL\u0027AVVISO DI CUI AL D.D.G. N. 3634 DEL 28 OTTOBRE 2025, DELL\u0027ASSESSORATO AL TURISMO DELLA REGIONE SICILIA PER SELEZIONARE I PROGETTI ED I RELATIVI SOGGETTI ATTUATORI DA FINANZIARE PER LA REALIZZAZIONE DELLE ATTIVIT\u00C0 DI CUI ALLE PREMESSE A VALERE SUL FUNT 80% - PARTE CAPITALE -ANNO 2025 - CUP: H24H25000370003",
+                  "published_on": "2025-11-14",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24668527\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 14 11 2025 19 48 26.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROGETTO PER LA REALIZZAZIONE DI UN CENTRO PER LA MESSA IN SICUREZZA, LA DEMOLIZIONE, IL RECUPERO DEI MATERIALI E LA ROTTAMAZIONE DI VEICOLI A MOTORE E RIMORCHI FUORI USO NONCH\u00C9 DI STOCCAGGIO DI RIFIUTI NON PERICOLOSI IN C / DA PICINOSI TORRE - EX ART. 208 DEL D. LGS. N. 152/2006 E S.M.I. VALUTAZIONE DI COMPATIBILIT\u00C0 URBANISTICA DEL PROGETTO - EX DELIBERA DI CC N. 20 DEL 20/06/2016.",
+                  "published_on": "2025-08-04",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24092165\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc Delibera 04 08 2025 08 58 42.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24092166\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO CONSIGLIERE BUSCEMI 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIANO PROTEZIONE CIVILE DI EMERGENZA COMUNALE",
+                  "published_on": "2025-05-25",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23659216\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc Delibera 25 05 2025 00 22 40.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "LAVORI DI RIQUALIFICAZIONE VIARIA INTERPODERALE DELLE C/DE TORRE, FONTANA FREDDA E CIPOLLA IN AGRO DEL COMUNE DI NISSORIA - MODIFICA ED INTEGRAZIONE DELIBERA DI GC N. 79 DEL 04/12/2024",
+                  "published_on": "2025-02-28",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=23148974\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 28 02 2025 00 39 26.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REALIZZAZIONE DI UN IMPIANTO DESTINATO A SPORT MOTORISTICI, PROVE SU PISTA E GUIDA SICURA - C.DA PANUZZI (EX NISSOMETAL) NISSORIA. - ADOZIONE VARIANTE URBANISTICA PROCEDURA EX ART. 19 DEL DPR 327/2001 E SS.MM.II",
+                  "published_on": "2025-01-05",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22834022\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc Delibera 05 01 2025 19 33 26.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22834023\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PE AGGIORNATO RIMODULATO 2023",
+                      "format": "ZIP"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22834024\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "parere genio civile",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22834025\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Dichiarazione VAS",
+                      "format": "P7M"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22834026\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO 1 IST COLIANNI",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22834027\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO 2 IST BUSCEMI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TRASFERIMENTO ALL\u0027UNIONE DEI COMUNI DELLA \u0022AREA INTERNA DI TROINA\u0022 DELLE FUNZIONI DI CUI ALL\u0027ALLEGATO \u0022A\u0022 DEL RELATIVO STATUTO",
+                  "published_on": "2024-07-13",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=21446703\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 13 07 2024 21 27 27.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "\u0022APPROVAZIONE SCHEMA STATUTO E ATTO COSTITUTIVO DELL\u0027UNIONE DEI COMUNI \u0022AREA INTERNA DI TROINA\u0022.",
+                  "published_on": "2023-12-19",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20230356\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc Delibera 19 12 2023 10 35 57.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20230357\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "atto costitutivo unione dei comuni",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20230358\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "proposta di statuto ai troina versione 4 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "VARIAZIONE DESTINAZIONE URBANISTICA TERRENO SITO IN C.DA PANUZZI CON DESTINAZIONE ATTUALE \u0022VERDE AGRICOLO\u0022 A \u0022CENTRO DI RACCOLTA PER LA MESSA IN SICUREZZA, LA DEMOLIZIONE, IL RECUPERO DEI MATERIALI E LA ROTTAMAZIONE DEI VEICOLI A MOTORE, RIMORCHI, SIMILI E LORO PARTI\u0022, AI SENSI DELL\u0027ART. 208 DEL D.LGS 152/2006 E SS.MM.II.",
+                  "published_on": "2023-04-19",
+                  "documents": []
+                },
+                {
+                  "title": "VERIFICA, AI SENSI DELL\u2019ART. 14 DEL D.L. 55/1983, DELLA QUANTIT\u00C0 E QUALIT\u00C0 DI AREE E FABBRICATI DA DESTINARSI ALLA RESIDENZA, ALLE ATTIVIT\u00C0 PRODUTTIVE E TERZIARIE AI SENSI DELLE LEGGI: 18 APRILE 1962, N. 167, E SUCCESSIVE MODIFICAZIONI ED INTEGRAZIONI, 22 OTTOBRE 1971, N. 865, E 5 AGOSTO 1978, N. 457, E DETERMINAZIONE DEL PREZZO UNITARIO DI CESSIONE.",
+                  "published_on": "2022-12-25",
+                  "documents": []
+                },
+                {
+                  "title": "APPROVAZIONE PERIZIA LAVORI DI COMPLETAMENTO BONIFICA DELL\u0027AREA INDUSTRIALE EX NISSOMETAL",
+                  "published_on": "2022-12-02",
+                  "documents": []
+                },
+                {
+                  "title": "PRESA ATTO CAMBIO DESTINAZIONE D\u2019USO AREA PER LA \u201CREALIZZAZIONE DI UN IMPIANTO DESTINATO A SPORT MOTORISTICI, PROVE SU PISTA E GUIDA SICURA\u201D \u2013 C.DA PANUZZI (EX NISSOMETAL) NISSORIA.",
+                  "published_on": "2022-04-13",
+                  "documents": []
+                },
+                {
+                  "title": "RICHIESTA PER LA CONCESSIONE DI CONTRIBUTO PER LA FORMAZIONE DI STRUMENTI DI PIANIFICAZIONE TERRITORIALE E URBANISTICA A FAVORE DEI CONSORZI DI COMUNI, DELLE CITTA METROPOLITANE E DEI COMUNI DELLA REGIONE SICILIANA ( ARTICOLO 70 DELLA LEGGE REGIONALE 15 APRILE 2021, N. 9).",
+                  "published_on": "2021-10-04",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1221927"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE PROGETTO \u0022SENTIERI DELL\u0027OLIO - ITINERARI PAESAGGISTICI TRA FRANTOI ALLA SCOPERTA DELLA CIVILT\u00C0 CONTADINA\u0022 NELL\u0027AMBITO DELL\u0027AVVISO DI CUI AL D.D.G. N. 3634 DEL 28 OTTOBRE 2025, DELL\u0027ASSESSORATO AL TURISMO DELLA REGIONE SICILIA PER SELEZIONARE I PROGETTI ED I RELATIVI SOGGETTI ATTUATORI DA FINANZIARE PER LA REALIZZAZIONE DELLE ATTIVIT\u00C0 DI CUI ALLE PREMESSE A VALERE SUL FUNT 80% - PARTE CAPITALE -ANNO 2025 - CUP: H24H25000370003",
+                  "published_on": "2025-11-14",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24668526\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 14 11 2025 19 48 26.pdf originale pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROGETTO PER LA REALIZZAZIONE DI UN CENTRO PER LA MESSA IN SICUREZZA, LA DEMOLIZIONE, IL RECUPERO DEI MATERIALI E LA ROTTAMAZIONE DI VEICOLI A MOTORE E RIMORCHI FUORI USO NONCH\u00C9 DI STOCCAGGIO DI RIFIUTI NON PERICOLOSI IN C / DA PICINOSI TORRE - EX ART. 208 DEL D. LGS. N. 152/2006 E S.M.I. VALUTAZIONE DI COMPATIBILIT\u00C0 URBANISTICA DEL PROGETTO - EX DELIBERA DI CC N. 20 DEL 20/06/2016.",
+                  "published_on": "2025-08-04",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24092163\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlc Delibera 04 08 2025 08 58 42.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=24092164\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO CONSIGLIERE BUSCEMI 2",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1222003",
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1221916",
+            "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1221979"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026/2028 E MODIFICA DELLA SEZIONE 3.3 \u201CPIANO TRIENNALE DEL FABBISOGNO DI PERSONALE\u201D",
+                  "published_on": "2026-08-11",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26482953\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 11 08 2026 09 52 56.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26482954\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PIAO NISSORIA 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026/2028",
+                  "published_on": "2026-06-18",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26169233\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 18 06 2026 09 55 10.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26169234\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Comune di Nissoria PIAO 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGGIORNAMENTO DELLA SEZIONE 3.3 DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026/2028 \u201CPIANO TRIENNALE DEL FABBISOGNO DI PERSONALE\u201D",
+                  "published_on": "2026-11-06",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26961451\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 06 11 2026 08 59 36.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26961452\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PIAO NISSORIA 2026 2028 aggiornamento ottobre 2026",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26961453\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "RELAZIONE TECNICO CONTABILE (28.10.26) aggiornata signed",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026/2028 E MODIFICA DELLA SEZIONE 3.3 \u201CPIANO TRIENNALE DEL FABBISOGNO DI PERSONALE\u201D",
+                  "published_on": "2026-08-11",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26482948\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 11 08 2026 09 52 56.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26482949\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PIAO NISSORIA 2026 2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVIT\u00C0 E ORGANIZZAZIONE (PIAO) 2026/2028",
+                  "published_on": "2026-06-18",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26169231\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 18 06 2026 09 55 10.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=26169232\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "Comune di Nissoria PIAO 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE PIANO TRIENNALE DI PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA 2024 - 2026 - CONFERMA DELL\u0027ELABORATO DI CUI AL P.I.A.O. APPROVATO CON DELIBERA DI G.N. N\u00B0 85 DEL 22/12/2023",
+                  "published_on": "2024-01-27",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20499774\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 27 01 2024 19 27 22.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20499775\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO A PIAO NISSORIA 2023 2025 1",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20499776\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO 1 GESTIONE DEL RISCHIO E MAPPATURA DEI PROCESSI 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE 2024 - 2026 (PIAO) - ART. 6, D.L. N\u00B0 80/2021",
+                  "published_on": "2025-01-26",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22954774\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 26 01 2025 00 01 04.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22954775\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO 1 PIAO NISSORIA 2024 2026 1 (1)",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22954776\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO 2 PIANO OBIETTIVI 2024 2025",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=22954777\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO 3 GESTIONE DEL RISCHIO E MAPPATURA DEI PROCESSI",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE 2023 - 2025 (PIAO) - ART. 6, D.L. N\u00B0 80 /2021",
+                  "published_on": "2023-12-22",
+                  "documents": [
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20287630\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "dlg Delibera 22 12 2023 20 17 47.pdf originale pdf",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20287631\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO A PIAO NISSORIA 2023 2025 (1)",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20287632\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO 1 GESTIONE DEL RISCHIO E MAPPATURA DEI PROCESSI (1)",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20287633\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "ALLEGATO 2 PIANO OBIETTIVI 2023",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://nissoria.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=20287634\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
+                      "name": "PARERE NUCLEO VALUTAZIONE PIANO OBIETTIVI 2023 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA\u0027 ED ORGANIZZAZIONE 2023 - 2025 (PIAO) - ART. 6, D.L. N\u00B0 80 /2021",
+                  "published_on": "2023-12-22",
+                  "documents": []
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []

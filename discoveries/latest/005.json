@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -24779,10 +24779,10 @@
       "name": "Cisterna d\u0027Asti",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cisterna.at.it/Menu?IDVoceMenu=253721",
-      "discovered_at": "2026-12-21T12:09:54+00:00",
+      "discovered_at": "2026-12-21T20:51:26+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -30529,10 +30529,10 @@
       "name": "Cunico",
       "platform": "siscom",
       "transparency_url": "https://www.comune.cunico.at.it/Menu?IDVoceMenu=255741",
-      "discovered_at": "2026-12-21T12:09:59+00:00",
+      "discovered_at": "2026-12-21T20:51:42+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -31253,10 +31253,10 @@
       "name": "Ferrere",
       "platform": "siscom",
       "transparency_url": "https://amministrazionetrasparente.comune.ferrere.at.it/Menu?IDDettaglio=331242",
-      "discovered_at": "2026-12-21T12:10:28+00:00",
+      "discovered_at": "2026-12-21T20:52:28+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -39139,10 +39139,10 @@
       "name": "Moasca",
       "platform": "siscom",
       "transparency_url": "https://www.comune.moasca.at.it/Menu?IDVoceMenu=92939",
-      "discovered_at": "2026-12-21T12:11:20+00:00",
+      "discovered_at": "2026-12-21T20:52:47+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -39516,10 +39516,10 @@
       "name": "Mombaldone",
       "platform": "siscom",
       "transparency_url": "https://www.comune.mombaldone.at.it/Menu?IDVoceMenu=262151",
-      "discovered_at": "2026-12-21T12:11:21+00:00",
+      "discovered_at": "2026-12-21T20:52:58+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",

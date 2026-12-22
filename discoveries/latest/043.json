@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-21T20:36:38+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,10 +8,10 @@
       "name": "Appignano",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.appignano.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:43:33+00:00",
+      "discovered_at": "2026-12-21T21:41:31+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -134,7 +134,7 @@
                   "published_on": "2026-04-22",
                   "documents": [
                     {
-                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Rendiconto-2025-formato-aperto.xls?t=1797846243",
+                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Rendiconto-2025-formato-aperto.xls?t=1797889324",
                       "name": "Rendiconto 2025 formato aperto",
                       "format": "XLS"
                     }
@@ -145,12 +145,12 @@
                   "published_on": "2026-04-22",
                   "documents": [
                     {
-                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/STAMPE-UFFICIALI-DELIBERA-DI-CONSIGLIO.zip?t=1797846247",
+                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/STAMPE-UFFICIALI-DELIBERA-DI-CONSIGLIO.zip?t=1797889327",
                       "name": "STAMPE UFFICIALI DELIBERA DI CONSIGLIO",
                       "format": "ZIP"
                     },
                     {
-                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Parere-n.5.pdf?t=1797846247",
+                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Parere-n.5.pdf?t=1797889328",
                       "name": "Parere n.5",
                       "format": "PDF"
                     }
@@ -170,12 +170,12 @@
                   "published_on": "2025-05-15",
                   "documents": [
                     {
-                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/28-Rendiconto2024.zip?t=1797846250",
+                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/28-Rendiconto2024.zip?t=1797889331",
                       "name": "28 Rendiconto2024",
                       "format": "ZIP"
                     },
                     {
-                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Comune-di-Appignano-Verbale-n.7.pdf?t=1797846250",
+                      "url": "https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Comune-di-Appignano-Verbale-n.7.pdf?t=1797889331",
                       "name": "Comune di Appignano - Verbale n.7",
                       "format": "PDF"
                     }
@@ -949,10 +949,10 @@
       "name": "Bolognola",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.bolognola.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:44:59+00:00",
+      "discovered_at": "2026-12-21T21:41:46+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -1594,10 +1594,10 @@
       "name": "Camporotondo di Fiastrone",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.camporotondodifiastrone.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:45:21+00:00",
+      "discovered_at": "2026-12-21T21:41:53+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -3259,10 +3259,10 @@
       "name": "Castelraimondo",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.castelraimondo.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:45:57+00:00",
+      "discovered_at": "2026-12-21T21:42:19+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -4098,10 +4098,10 @@
       "name": "Castelsantangelo Sul Nera",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.castelsantangelosulnera.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:47:03+00:00",
+      "discovered_at": "2026-12-21T21:43:53+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -4147,7 +4147,7 @@
                   "published_on": "2024-12-17",
                   "documents": [
                     {
-                      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B052-del-12-12-2024.pdf?t=1797846441",
+                      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B052-del-12-12-2024.pdf?t=1797889454",
                       "name": "Delibera Consiglio Comunale n\u00B052 del 12-12-2024",
                       "format": "PDF"
                     },
@@ -4177,7 +4177,7 @@
                   "published_on": "2023-12-28",
                   "documents": [
                     {
-                      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/DELIBERA_Num_47_Delibera-copia-uso-amministrativo.pdf?t=1797846445",
+                      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/DELIBERA_Num_47_Delibera-copia-uso-amministrativo.pdf?t=1797889457",
                       "name": "DELIBERA Num 47 Delibera copia uso amministrativo",
                       "format": "PDF"
                     },
@@ -4249,7 +4249,7 @@
                   "published_on": "2025-05-05",
                   "documents": [
                     {
-                      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B018-del-24-04-2025.pdf?t=1797846451",
+                      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Delibera-Consiglio-Comunale-n%C2%B018-del-24-04-2025.pdf?t=1797889464",
                       "name": "Delibera Consiglio Comunale n\u00B018 del 24-04-2025",
                       "format": "PDF"
                     },
@@ -4274,7 +4274,7 @@
                   "published_on": "2024-04-22",
                   "documents": [
                     {
-                      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Deliberazione-del-Consiglio-Comunale-n%C2%B011-del-18-04-2024.pdf?t=1797846454",
+                      "url": "https://www.comune.castelsantangelosulnera.mc.it/wp-content/blogs.dir/28/files/Deliberazione-del-Consiglio-Comunale-n%C2%B011-del-18-04-2024.pdf?t=1797889467",
                       "name": "Deliberazione del Consiglio Comunale n\u00B011 del 18-04-2024",
                       "format": "PDF"
                     },
@@ -5186,10 +5186,10 @@
       "name": "Civitanova Marche",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.civitanova.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:47:35+00:00",
+      "discovered_at": "2026-12-21T21:45:33+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -7019,10 +7019,10 @@
       "name": "Corridonia",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.corridonia.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:49:07+00:00",
+      "discovered_at": "2026-12-21T21:45:52+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -7043,7 +7043,7 @@
                   "published_on": "2026-06-08",
                   "documents": [
                     {
-                      "url": "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.70_del_17-12-2025.pdf?t=1797846616",
+                      "url": "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.70_del_17-12-2025.pdf?t=1797889575",
                       "name": "Delibera Consiglio Comunale n.70 del 17-12-2025",
                       "format": "PDF"
                     },
@@ -7118,7 +7118,7 @@
                   "published_on": "2026-06-08",
                   "documents": [
                     {
-                      "url": "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.108del_23-12-2024.pdf?t=1797846623",
+                      "url": "https://www.comune.corridonia.mc.it/wp-content/blogs.dir/6/files/Delibera_Consiglio_Comunale_n.108del_23-12-2024.pdf?t=1797889578",
                       "name": "Delibera Consiglio Comunale n.108del 23-12-2024",
                       "format": "PDF"
                     },
@@ -8278,10 +8278,10 @@
       "name": "Fiastra",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.fiastra.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:50:08+00:00",
+      "discovered_at": "2026-12-21T21:46:12+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -8394,7 +8394,7 @@
                   "published_on": "2024-02-13",
                   "documents": [
                     {
-                      "url": "https://www.comune.fiastra.mc.it/wp-content/blogs.dir/33/files/delibera-CC-17-2023-1.pdf?t=1797846646",
+                      "url": "https://www.comune.fiastra.mc.it/wp-content/blogs.dir/33/files/delibera-CC-17-2023-1.pdf?t=1797889601",
                       "name": "delibera CC 17-2023",
                       "format": "PDF"
                     },
@@ -9236,10 +9236,10 @@
       "name": "Fiuminata",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.fiuminata.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:52:08+00:00",
+      "discovered_at": "2026-12-21T21:48:19+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -9789,9 +9789,53 @@
               "period": "2026",
               "whole_year": true,
               "withheld": false,
-              "item_count": 7,
-              "files_not_loaded": 0,
+              "item_count": 11,
+              "files_not_loaded": 3,
               "items": [
+                {
+                  "title": "Tassi presenze novembre 2026",
+                  "published_on": "2026-12-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/NOVEMBRE-2026-TASSI-PRESENZE-1.pdf",
+                      "name": "NOVEMBRE 2026 - TASSI PRESENZE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi presenze ottobre 2026",
+                  "published_on": "2026-12-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/OTTOBRE-2026-TASSI-PRESENZE-1.pdf",
+                      "name": "OTTOBRE 2026 - TASSI PRESENZE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi presenze settembre 2026",
+                  "published_on": "2026-12-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/SETTEMBRE-2026-TASSI-PRESENZE.pdf",
+                      "name": "SETTEMBRE 2026 - TASSI PRESENZE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi presenze agosto 2026",
+                  "published_on": "2026-12-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/TASSI-AGOSTO-2026-TASSI-PRESENZE.pdf",
+                      "name": "TASSI AGOSTO 2026 - TASSI PRESENZE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "Tassi presenze luglio 2026",
                   "published_on": "2026-08-12",
@@ -9839,35 +9883,17 @@
                 {
                   "title": "Tassi presenze marzo 2026",
                   "published_on": "2026-06-20",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/MARZO-2026-TASSI-PRESENZE.pdf",
-                      "name": "MARZO 2026 - TASSI PRESENZE",
-                      "format": "PDF"
-                    }
-                  ]
+                  "documents": []
                 },
                 {
                   "title": "Tassi presenze febbraio 2026",
                   "published_on": "2026-03-25",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/FEBBRAIO-2026-TASSI-PRESENZE.pdf",
-                      "name": "FEBBRAIO 2026 - TASSI PRESENZE",
-                      "format": "PDF"
-                    }
-                  ]
+                  "documents": []
                 },
                 {
                   "title": "Tassi presenze gennaio 2026",
                   "published_on": "2026-03-25",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/GENNAIO-2026-TASSI-PRESENZE.pdf",
-                      "name": "GENNAIO 2026 - TASSI PRESENZE",
-                      "format": "PDF"
-                    }
-                  ]
+                  "documents": []
                 }
               ]
             },
@@ -9876,18 +9902,12 @@
               "whole_year": true,
               "withheld": false,
               "item_count": 12,
-              "files_not_loaded": 11,
+              "files_not_loaded": 12,
               "items": [
                 {
                   "title": "Tassi presenze dicembre 2025",
                   "published_on": "2026-01-17",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/DICEMBRE-2025-TASSI-PRESENZE.pdf",
-                      "name": "DICEMBRE 2025 - TASSI PRESENZE",
-                      "format": "PDF"
-                    }
-                  ]
+                  "documents": []
                 },
                 {
                   "title": "Tassi presenze novembre 2025",
@@ -10205,10 +10225,10 @@
       "name": "Gagliole",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.gagliole.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:53:18+00:00",
+      "discovered_at": "2026-12-21T21:49:23+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -11022,10 +11042,10 @@
       "name": "Macerata",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.macerata.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:54:23+00:00",
+      "discovered_at": "2026-12-21T21:50:17+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -12039,10 +12059,10 @@
       "name": "Monte Cavallo",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.montecavallo.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:55:59+00:00",
+      "discovered_at": "2026-12-21T21:52:13+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -12063,7 +12083,7 @@
                   "published_on": "2026-01-26",
                   "documents": [
                     {
-                      "url": "https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-37_2025-1.pdf?t=1797846971",
+                      "url": "https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-37_2025-1.pdf?t=1797889948",
                       "name": "D.C.C. N. 37 2025",
                       "format": "PDF"
                     },
@@ -12108,7 +12128,7 @@
                   "published_on": "2025-05-27",
                   "documents": [
                     {
-                      "url": "https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-38_2024.pdf?t=1797846974",
+                      "url": "https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-38_2024.pdf?t=1797889951",
                       "name": "D.C.C. N. 38 2024",
                       "format": "PDF"
                     },
@@ -12153,7 +12173,7 @@
                   "published_on": "2025-05-27",
                   "documents": [
                     {
-                      "url": "https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-43_2023.pdf?t=1797846977",
+                      "url": "https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-43_2023.pdf?t=1797889955",
                       "name": "D.C.C. N. 43 2023",
                       "format": "PDF"
                     },
@@ -12866,10 +12886,10 @@
       "name": "Montecosaro",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.montecosaro.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:56:02+00:00",
+      "discovered_at": "2026-12-21T21:52:19+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -12970,7 +12990,7 @@
                   "published_on": "2024-03-06",
                   "documents": [
                     {
-                      "url": "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/copia-Delibera.pdf?t=1797846984",
+                      "url": "https://www.comune.montecosaro.mc.it/wp-content/blogs.dir/81/files/copia-Delibera.pdf?t=1797889964",
                       "name": "Deliberazione del Consiglio Comunale n. 8 del 26/02/2024",
                       "format": "PDF"
                     },
@@ -13870,10 +13890,10 @@
       "name": "Montefano",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.montefano.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:56:03+00:00",
+      "discovered_at": "2026-12-21T21:53:10+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -14836,10 +14856,10 @@
       "name": "Montelupone",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.montelupone.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:59:06+00:00",
+      "discovered_at": "2026-12-21T21:55:59+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -14952,7 +14972,7 @@
                   "published_on": "2025-05-05",
                   "documents": [
                     {
-                      "url": "https://www.comune.montelupone.mc.it/wp-content/blogs.dir/13/files/DCC-N.-02-DEL-28-04-2025.pdf?t=1797847172",
+                      "url": "https://www.comune.montelupone.mc.it/wp-content/blogs.dir/13/files/DCC-N.-02-DEL-28-04-2025.pdf?t=1797890189",
                       "name": "DCC N. 02 DEL 28-04-2025",
                       "format": "PDF"
                     },
@@ -15829,10 +15849,10 @@
       "name": "Monte San Giusto",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.montesangiusto.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:59:42+00:00",
+      "discovered_at": "2026-12-21T21:56:20+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -16510,7 +16530,7 @@
             }
           ],
           "without_period": [],
-          "without_period_withheld": 7,
+          "without_period_withheld": 8,
           "withheld_formats": [
             "PDF"
           ]
@@ -17191,10 +17211,10 @@
       "name": "Monte San Martino",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.montesanmartino.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:00:15+00:00",
+      "discovered_at": "2026-12-21T21:56:57+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -18514,10 +18534,10 @@
       "name": "Morrovalle",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.morrovalle.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:00:23+00:00",
+      "discovered_at": "2026-12-21T21:58:00+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -18720,22 +18740,22 @@
                   "published_on": "2026-11-27",
                   "documents": [
                     {
-                      "url": "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.A-RENDICONTO2025-1.pdf?t=1797847252",
+                      "url": "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.A-RENDICONTO2025-1.pdf?t=1797890308",
                       "name": "ALL.A) RENDICONTO2025",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.B-RELAZIONE-RENDICONTO-2025-1.pdf?t=1797847252",
+                      "url": "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.B-RELAZIONE-RENDICONTO-2025-1.pdf?t=1797890308",
                       "name": "ALL.B) RELAZIONE RENDICONTO 2025",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.C-PARERE-REVISORE-VEERBALE-N.-2-RENDICONTO-1.pdf?t=1797847252",
+                      "url": "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/ALL.C-PARERE-REVISORE-VEERBALE-N.-2-RENDICONTO-1.pdf?t=1797890308",
                       "name": "ALL.C) PARERE REVISORE VEERBALE N. 2 RENDICONTO",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/Delibera-copia-conforme-3.pdf?t=1797847252",
+                      "url": "https://www.comune.morrovalle.mc.it/wp-content/blogs.dir/44/files/Delibera-copia-conforme-3.pdf?t=1797890308",
                       "name": "Delibera copia conforme",
                       "format": "PDF"
                     }
@@ -19713,10 +19733,10 @@
       "name": "Muccia",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.muccia.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:03:31+00:00",
+      "discovered_at": "2026-12-21T22:00:06+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -20909,7 +20929,7 @@
                   "published_on": "2024-05-10",
                   "documents": [
                     {
-                      "url": "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/delibera-C.C.-n.-6-del-29.04.2024-1.pdf?t=1797847474",
+                      "url": "https://www.comune.muccia.mc.it/wp-content/blogs.dir/45/files/delibera-C.C.-n.-6-del-29.04.2024-1.pdf?t=1797890482",
                       "name": "delibera C.C. n. 6 del 29.04.2024",
                       "format": "PDF"
                     },
@@ -21736,10 +21756,10 @@
       "name": "Petriolo",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.petriolo.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:04:03+00:00",
+      "discovered_at": "2026-12-21T22:01:15+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -21897,7 +21917,7 @@
                   "published_on": "2026-06-29",
                   "documents": [
                     {
-                      "url": "https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Delibera-di-Giunta-n.-27-2026.pdf?t=1797847466",
+                      "url": "https://www.comune.petriolo.mc.it/wp-content/blogs.dir/47/files/Delibera-di-Giunta-n.-27-2026.pdf?t=1797890500",
                       "name": "Delibera di Giunta n. 27 - 2026",
                       "format": "PDF"
                     },
@@ -22842,10 +22862,10 @@
       "name": "Pieve Torina",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.pievetorina.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:05:05+00:00",
+      "discovered_at": "2026-12-21T22:01:48+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -22887,12 +22907,12 @@
                   "published_on": "2026-01-05",
                   "documents": [
                     {
-                      "url": "https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/DUPS-2026_2028-2.pdf?t=1797847526",
+                      "url": "https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/DUPS-2026_2028-2.pdf?t=1797890532",
                       "name": "DUPS 2026 2028",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/14.-VERBALE-DUPS.pdf?t=1797847526",
+                      "url": "https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/14.-VERBALE-DUPS.pdf?t=1797890532",
                       "name": "14. VERBALE DUPS",
                       "format": "PDF"
                     }
@@ -23174,7 +23194,7 @@
                   "published_on": "2025-05-05",
                   "documents": [
                     {
-                      "url": "https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Delibera-copia-uso-amministrativo-13-del-28_04_2025.pdf?t=1797847540",
+                      "url": "https://www.comune.pievetorina.mc.it/wp-content/blogs.dir/48/files/Delibera-copia-uso-amministrativo-13-del-28_04_2025.pdf?t=1797890546",
                       "name": "Delibera copia uso amministrativo 13 del 28 04 2025",
                       "format": "PDF"
                     },
@@ -23874,10 +23894,10 @@
       "name": "Pioraco",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.pioraco.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:05:07+00:00",
+      "discovered_at": "2026-12-21T22:02:50+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -24897,10 +24917,10 @@
       "name": "Pollenza",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.pollenza.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:07:48+00:00",
+      "discovered_at": "2026-12-21T22:04:47+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -26974,10 +26994,10 @@
       "name": "Porto Recanati",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.porto-recanati.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:07:53+00:00",
+      "discovered_at": "2026-12-21T22:04:47+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -27280,7 +27300,7 @@
                   "published_on": "2026-07-06",
                   "documents": [
                     {
-                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-5.pdf?t=1797847726",
+                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-5.pdf?t=1797890742",
                       "name": "Del 21 2026 Approvazione Rendiconto di gestione esercizio 2025",
                       "format": "PDF"
                     },
@@ -27301,7 +27321,7 @@
                   "published_on": "2026-07-06",
                   "documents": [
                     {
-                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-3.pdf?t=1797847729",
+                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-3.pdf?t=1797890746",
                       "name": "Del 21 2026 Approvazione Rendiconto di gestione esercizio 2025",
                       "format": "PDF"
                     },
@@ -27327,7 +27347,7 @@
                   "published_on": "2026-07-06",
                   "documents": [
                     {
-                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-1.pdf?t=1797847732",
+                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-1.pdf?t=1797890749",
                       "name": "Del 21 2026 Approvazione Rendiconto di gestione esercizio 2025",
                       "format": "PDF"
                     },
@@ -27443,7 +27463,7 @@
                   "published_on": "2025-06-26",
                   "documents": [
                     {
-                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-4.pdf?t=1797847739",
+                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-4.pdf?t=1797890757",
                       "name": "Del 21 2026 Approvazione Rendiconto di gestione esercizio 2025",
                       "format": "PDF"
                     },
@@ -27469,7 +27489,7 @@
                   "published_on": "2025-06-26",
                   "documents": [
                     {
-                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del.-25_2025_Approvazione-del-Rendiconto-di-gestione_esercizio-2024.pdf?t=1797847742",
+                      "url": "https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del.-25_2025_Approvazione-del-Rendiconto-di-gestione_esercizio-2024.pdf?t=1797890760",
                       "name": "Del. 25 2025 Approvazione del Rendiconto di gestione esercizio 2024",
                       "format": "PDF"
                     },
@@ -28617,10 +28637,10 @@
       "name": "Potenza Picena",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.potenza-picena.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:08:03+00:00",
+      "discovered_at": "2026-12-21T22:05:47+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -28835,7 +28855,7 @@
                   "published_on": "2025-06-19",
                   "documents": [
                     {
-                      "url": "https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/BILANCIO-2025-2026-PER-PUBBLICAZIONE.zip?t=1797847740",
+                      "url": "https://www.comune.potenza-picena.mc.it/wp-content/blogs.dir/15/files/BILANCIO-2025-2026-PER-PUBBLICAZIONE.zip?t=1797890817",
                       "name": "BILANCIO 2025-2026 PER PUBBLICAZIONE",
                       "format": "ZIP"
                     }
@@ -29542,8 +29562,8 @@
               "period": "2026",
               "whole_year": false,
               "withheld": true,
-              "item_count": 65,
-              "files_not_loaded": 57,
+              "item_count": 66,
+              "files_not_loaded": 58,
               "items": []
             },
             {
@@ -29564,7 +29584,7 @@
             }
           ],
           "without_period": [],
-          "without_period_withheld": 146,
+          "without_period_withheld": 144,
           "withheld_formats": [],
           "note": "the section has more pages of cards than the adapter reads (10): only the most recent were read"
         },
@@ -30311,6 +30331,20 @@
           ],
           "editions": [
             {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 1,
+              "items": [
+                {
+                  "title": "Proposte, integrazioni ed osservazioni per l\u2019aggiornamento del PIAO annualit\u00E0 2027/2029 Sottosezione 2.3) Piano Triennale di Prevenzione della Corruzione e Piano della Trasparenza del comune di Potenza Picena (MC)",
+                  "published_on": "2026-12-21",
+                  "documents": []
+                }
+              ]
+            },
+            {
               "period": "2026",
               "whole_year": false,
               "withheld": false,
@@ -30374,35 +30408,6 @@
                 {
                   "title": "Piano integrato di attivit\u00E0 e organizzazione 2025/2027- approvazione.",
                   "published_on": "2025-05-05",
-                  "documents": []
-                }
-              ]
-            },
-            {
-              "period": "2024",
-              "whole_year": false,
-              "withheld": false,
-              "item_count": 4,
-              "files_not_loaded": 4,
-              "items": [
-                {
-                  "title": "Piano integrato di attivita\u2019 e organizzazione 2024/2026- revisione",
-                  "published_on": "2024-08-30",
-                  "documents": []
-                },
-                {
-                  "title": "Aggiornamento del Piano Triennale di prevenzione della corruzione e Piano per la trasparenza \u2013 Sezione PIAO 2024/2026",
-                  "published_on": "2024-02-22",
-                  "documents": []
-                },
-                {
-                  "title": "Piano integrato di attivita\u2019 e organizzazione 2024/2026- revisione",
-                  "published_on": "2024-08-30",
-                  "documents": []
-                },
-                {
-                  "title": "Piano integrato di attivita\u2019 e organizzazione 2024/2026- approvazione.",
-                  "published_on": "2024-05-28",
                   "documents": []
                 }
               ]
@@ -33034,10 +33039,10 @@
       "name": "Ripe San Ginesio",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.ripesanginesio.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:09:16+00:00",
+      "discovered_at": "2026-12-21T22:07:16+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -34190,10 +34195,10 @@
       "name": "San Severino Marche",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.sanseverinomarche.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:12:18+00:00",
+      "discovered_at": "2026-12-21T22:09:41+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -35655,10 +35660,10 @@
       "name": "Sefro",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.sefro.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:12:55+00:00",
+      "discovered_at": "2026-12-21T22:10:16+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -35741,7 +35746,7 @@
                   "published_on": "2024-12-21",
                   "documents": [
                     {
-                      "url": "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-approvazione-bilancio.pdf?t=1797847998",
+                      "url": "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-approvazione-bilancio.pdf?t=1797891044",
                       "name": "Delibera approvazione bilancio",
                       "format": "PDF"
                     },
@@ -35844,7 +35849,7 @@
                   "published_on": "2025-04-10",
                   "documents": [
                     {
-                      "url": "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-22.pdf?t=1797848010",
+                      "url": "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-22.pdf?t=1797891060",
                       "name": "Delibera copia uso amministrativo",
                       "format": "PDF"
                     },
@@ -35860,7 +35865,7 @@
                   "published_on": "2025-04-10",
                   "documents": [
                     {
-                      "url": "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-21.pdf?t=1797848013",
+                      "url": "https://www.comune.sefro.mc.it/wp-content/blogs.dir/57/files/Delibera-copia-uso-amministrativo-21.pdf?t=1797891063",
                       "name": "Delibera copia uso amministrativo",
                       "format": "PDF"
                     },
@@ -36653,10 +36658,10 @@
       "name": "Serravalle di Chienti",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.serravalledichienti.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:13:07+00:00",
+      "discovered_at": "2026-12-21T22:11:45+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -36742,22 +36747,22 @@
                   "published_on": "2024-02-20",
                   "documents": [
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-A-_-BILANCIO-2024_2026-allegato-9-dlgs.pdf?t=1797848010",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-A-_-BILANCIO-2024_2026-allegato-9-dlgs.pdf?t=1797891129",
                       "name": "ALLEGATO A BILANCIO 2024 2026 allegato 9 dlgs",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-B-Nota-integrativa-bilancio_armonizzato-2024_2026.pdf?t=1797848010",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-B-Nota-integrativa-bilancio_armonizzato-2024_2026.pdf?t=1797891129",
                       "name": "ALLEGATO B Nota integrativa bilancio armonizzato 2024 2026",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-C-_Equilibri_di_bilancio_2024.pdf?t=1797848010",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/ALLEGATO-C-_Equilibri_di_bilancio_2024.pdf?t=1797891129",
                       "name": "ALLEGATO C Equilibri di bilancio 2024",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/relazione-revisore-1.pdf?t=1797848010",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/relazione-revisore-1.pdf?t=1797891129",
                       "name": "relazione revisore",
                       "format": "PDF"
                     },
@@ -36985,42 +36990,42 @@
                   "published_on": "2025-06-09",
                   "documents": [
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/allegato-10.pdf?t=1797848019",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/allegato-10.pdf?t=1797891139",
                       "name": "allegato 10",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/50_-Relazione-della-Giunta-sulla-gestione.pdf?t=1797848019",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/50_-Relazione-della-Giunta-sulla-gestione.pdf?t=1797891139",
                       "name": "50 Relazione della Giunta sulla gestione",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/38-Nota-integrativa-al-rendiconto-2024.pdf?t=1797848019",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/38-Nota-integrativa-al-rendiconto-2024.pdf?t=1797891139",
                       "name": "38-Nota integrativa al rendiconto 2024",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/relazione-revisore-su-cc2024.pdf?t=1797848019",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/relazione-revisore-su-cc2024.pdf?t=1797891139",
                       "name": "relazione revisore",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/30_indicatori-sintetici-di-bilancio.pdf?t=1797848019",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/30_indicatori-sintetici-di-bilancio.pdf?t=1797891139",
                       "name": "30 indicatori sintetici di bilancio",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/31_indicatori-entrate-e-capacita-riscossione.pdf?t=1797848020",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/31_indicatori-entrate-e-capacita-riscossione.pdf?t=1797891139",
                       "name": "31 indicatori entrate e capacita riscossione",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/32_indicatori-spese.pdf?t=1797848020",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/32_indicatori-spese.pdf?t=1797891140",
                       "name": "32 indicatori spese",
                       "format": "PDF"
                     },
                     {
-                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/33_indicatori-spese-e-capacita-pagamento.pdf?t=1797848020",
+                      "url": "https://www.comune.serravalledichienti.mc.it/wp-content/blogs.dir/59/files/33_indicatori-spese-e-capacita-pagamento.pdf?t=1797891140",
                       "name": "33 indicatori spese e capacita pagamento",
                       "format": "PDF"
                     },
@@ -37849,10 +37854,10 @@
       "name": "Tolentino",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.tolentino.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:15:08+00:00",
+      "discovered_at": "2026-12-21T22:13:25+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -39475,10 +39480,10 @@
       "name": "Treia",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.treia.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:16:41+00:00",
+      "discovered_at": "2026-12-21T22:14:17+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -39499,7 +39504,7 @@
                   "published_on": "2026-01-27",
                   "documents": [
                     {
-                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-63-2025.pdf?t=1797848215",
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-63-2025.pdf?t=1797891272",
                       "name": "DCC 63-2025",
                       "format": "PDF"
                     },
@@ -39549,7 +39554,7 @@
                   "published_on": "2025-01-24",
                   "documents": [
                     {
-                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/D.C.C.-79-2024.pdf?t=1797848218",
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/D.C.C.-79-2024.pdf?t=1797891275",
                       "name": "D.C.C. 79-2024",
                       "format": "PDF"
                     },
@@ -39599,7 +39604,7 @@
                   "published_on": "2024-01-09",
                   "documents": [
                     {
-                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-69-2023.pdf?t=1797848221",
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-69-2023.pdf?t=1797891279",
                       "name": "DCC 69-2023",
                       "format": "PDF"
                     },
@@ -39661,7 +39666,7 @@
                   "published_on": "2026-05-19",
                   "documents": [
                     {
-                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-22-2026.pdf?t=1797848225",
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-22-2026.pdf?t=1797891282",
                       "name": "DCC 22-2026",
                       "format": "PDF"
                     },
@@ -39696,7 +39701,7 @@
                   "published_on": "2025-05-29",
                   "documents": [
                     {
-                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Delibera-85-del-10.04.2025.pdf?t=1797848228",
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/Delibera-85-del-10.04.2025.pdf?t=1797891285",
                       "name": "Delibera 85 del 10.04.2025",
                       "format": "PDF"
                     },
@@ -40462,17 +40467,50 @@
                 {
                   "title": "Programma Triennale Lavori Pubblici 2026/2028 \u2013 Modifica n. 3",
                   "published_on": "2026-12-09",
-                  "documents": []
+                  "documents": [
+                    {
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/PROGRAMMA-TRIENNALE-DEI-LAVORI-PUBBLICI-2026-2028-MODIFICA-N.3.pdf",
+                      "name": "Modifica n. 3",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-58-2026.pdf",
+                      "name": "DCC 58-2026",
+                      "format": "PDF"
+                    }
+                  ]
                 },
                 {
                   "title": "Programma Triennale Lavori Pubblici 2026/2028 \u2013 Modifica n. 2",
                   "published_on": "2026-11-14",
-                  "documents": []
+                  "documents": [
+                    {
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/PROGRAMMA-TRIENNALE-DEI-LAVORI-PUBBLICI-2026-2028-MODIFICA-N.2.pdf",
+                      "name": "Modifica n. 2",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-46-2026.pdf",
+                      "name": "DCC 46-2026",
+                      "format": "PDF"
+                    }
+                  ]
                 },
                 {
                   "title": "Programma Triennale Lavori Pubblici 2026/2028 \u2013 Modifica n. 1",
                   "published_on": "2026-07-30",
-                  "documents": []
+                  "documents": [
+                    {
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/PROGRAMMA-TRIENNALE-DEI-LAVORI-PUBBLICI-2026-2028-MODIFICA-N.1.pdf",
+                      "name": "Modifica n. 1",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.comune.treia.mc.it/wp-content/blogs.dir/16/files/DCC-39-2026.pdf",
+                      "name": "DCC 39-2026",
+                      "format": "PDF"
+                    }
+                  ]
                 },
                 {
                   "title": "Adozione Programma Triennale Lavori Pubblici 2026/2028",
@@ -40669,10 +40707,10 @@
       "name": "Urbisaglia",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.urbisaglia.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:16:44+00:00",
+      "discovered_at": "2026-12-21T22:14:43+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -40704,7 +40742,7 @@
                   "published_on": "2026-01-12",
                   "documents": [
                     {
-                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Delibera-CC-n.-15-del-26.11.2025_approvazione-DUP.zip?t=1797848236",
+                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Delibera-CC-n.-15-del-26.11.2025_approvazione-DUP.zip?t=1797891321",
                       "name": "Delibera CC n. 15 del 26.11.2025 approvazione DUP",
                       "format": "ZIP"
                     },
@@ -40749,7 +40787,7 @@
                   "published_on": "2023-12-27",
                   "documents": [
                     {
-                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_21_Delibera-copia-uso-amministrativo-1.pdf?t=1797848242",
+                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_21_Delibera-copia-uso-amministrativo-1.pdf?t=1797891328",
                       "name": "DELIBERA Num 21 Delibera copia uso amministrativo",
                       "format": "PDF"
                     },
@@ -40775,7 +40813,7 @@
                   "published_on": "2023-08-10",
                   "documents": [
                     {
-                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_13_Delibera-copia-uso-amministrativo-2.pdf?t=1797848246",
+                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/DELIBERA_Num_13_Delibera-copia-uso-amministrativo-2.pdf?t=1797891332",
                       "name": "DELIBERA Num 13 Delibera copia uso amministrativo",
                       "format": "PDF"
                     },
@@ -40854,7 +40892,7 @@
                   "published_on": "2023-05-09",
                   "documents": [
                     {
-                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Deliberazione-N%C2%BA-3-del-21-04-2023-1.pdf?t=1797848255",
+                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Deliberazione-N%C2%BA-3-del-21-04-2023-1.pdf?t=1797891344",
                       "name": "Deliberazione N\u00BA 3 del 21-04-2023",
                       "format": "PDF"
                     },
@@ -40875,7 +40913,7 @@
                   "published_on": "2023-05-09",
                   "documents": [
                     {
-                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Deliberazione-N%C2%BA-3-del-21-04-2023-1.pdf?t=1797848259",
+                      "url": "https://www.comune.urbisaglia.mc.it/wp-content/blogs.dir/60/files/Deliberazione-N%C2%BA-3-del-21-04-2023-1.pdf?t=1797891347",
                       "name": "Deliberazione N\u00BA 3 del 21-04-2023",
                       "format": "PDF"
                     },
@@ -41865,10 +41903,10 @@
       "name": "Ussita",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.ussita.mc.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T10:17:12+00:00",
+      "discovered_at": "2026-12-21T22:15:25+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -41914,7 +41952,7 @@
                   "published_on": "2025-05-26",
                   "documents": [
                     {
-                      "url": "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Deliberazione-di-Consiglio-Comunale-n-34_2024-Bilancio-di-previsione-2025_2027.pdf?t=1797848250",
+                      "url": "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Deliberazione-di-Consiglio-Comunale-n-34_2024-Bilancio-di-previsione-2025_2027.pdf?t=1797891343",
                       "name": "Deliberazione di Consiglio Comunale n 34 2024 Bilancio di previsione 2025 2027",
                       "format": "PDF"
                     },
@@ -42001,7 +42039,7 @@
                   "published_on": "2025-05-26",
                   "documents": [
                     {
-                      "url": "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Deliberazione-di-Consiglio-comunale-n16_2025-Rendiconto-della-gestione-2024.pdf?t=1797848259",
+                      "url": "https://www.comune.ussita.mc.it/wp-content/blogs.dir/61/files/Deliberazione-di-Consiglio-comunale-n16_2025-Rendiconto-della-gestione-2024.pdf?t=1797891353",
                       "name": "Deliberazione di Consiglio comunale n16 2025 Rendiconto della gestione 2024",
                       "format": "PDF"
                     },

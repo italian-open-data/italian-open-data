@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T14:31:43+00:00",
+  "generated_at": "2026-12-21T22:39:51+00:00",
   "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T14:31:54+00:00",
+  "links_checked_at": "2026-12-21T22:40:00+00:00",
   "municipalities": [
     {
       "istat_code": "066001",
@@ -1162,7 +1162,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-21T08:03:48+00:00"
+        "surveyed_at": "2026-12-21T20:34:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7052,7 +7052,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T08:04:06+00:00"
+        "surveyed_at": "2026-12-21T20:34:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9360,7 +9360,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: UntrustedRoot)",
-        "surveyed_at": "2026-12-21T08:04:07+00:00"
+        "surveyed_at": "2026-12-21T20:34:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11173,7 +11173,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T08:04:07+00:00"
+        "surveyed_at": "2026-12-21T20:34:34+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11783,7 +11783,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T08:04:09+00:00"
+        "surveyed_at": "2026-12-21T20:34:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12419,8 +12419,8 @@
       "access": {
         "scope": "website",
         "reason": "unreachable",
-        "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T08:04:10+00:00"
+        "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
+        "surveyed_at": "2026-12-21T20:34:37+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19513,7 +19513,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T08:04:11+00:00"
+        "surveyed_at": "2026-12-21T20:34:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25420,7 +25420,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T08:04:16+00:00"
+        "surveyed_at": "2026-12-21T20:34:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27799,7 +27799,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-21T11:05:54+00:00"
+        "surveyed_at": "2026-12-21T20:09:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29568,7 +29568,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T08:04:16+00:00"
+        "surveyed_at": "2026-12-21T20:34:43+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -31310,7 +31310,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T08:04:18+00:00"
+        "surveyed_at": "2026-12-21T20:34:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,

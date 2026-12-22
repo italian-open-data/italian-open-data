@@ -8,7 +8,7 @@ ISTAT 043042 · Province of Macerata · Marche · medium municipality
 |---|---|---|---|
 | 0 | 0 % | 33.3 % | 0 / 53 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -65,8 +65,8 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A02 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/1-Indicatori-sintetici-2023.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Entrate-2024.csv> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Uscite-2024.csv> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-4.pdf?t=1797847739> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-5.pdf?t=1797847726> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-4.pdf?t=1797890757> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Del-21_2026-Approvazione-Rendiconto-di-gestione_esercizio-2025-5.pdf?t=1797890742> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Entrate-2025.csv> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/Uscite-2025.csv> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.porto-recanati.mc.it/wp-content/blogs.dir/53/files/I-Trimestre-2026.pdf> | blocked_by_robots | 2026-12-21 |

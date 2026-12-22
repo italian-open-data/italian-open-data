@@ -11,17 +11,17 @@ documented: false
 editions:
   - period: "2025"
     distributions:
-      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Rendiconto-2025-formato-aperto.xls?t=1797846243
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Rendiconto-2025-formato-aperto.xls?t=1797889324
         declared_format: XLS
-      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/STAMPE-UFFICIALI-DELIBERA-DI-CONSIGLIO.zip?t=1797846247
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/STAMPE-UFFICIALI-DELIBERA-DI-CONSIGLIO.zip?t=1797889327
         declared_format: ZIP
-      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Parere-n.5.pdf?t=1797846247
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Parere-n.5.pdf?t=1797889328
         declared_format: PDF
   - period: "2024"
     distributions:
-      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/28-Rendiconto2024.zip?t=1797846250
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/28-Rendiconto2024.zip?t=1797889331
         declared_format: ZIP
-      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Comune-di-Appignano-Verbale-n.7.pdf?t=1797846250
+      - url: https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Comune-di-Appignano-Verbale-n.7.pdf?t=1797889331
         declared_format: PDF
   - period: "2023"
     distributions:

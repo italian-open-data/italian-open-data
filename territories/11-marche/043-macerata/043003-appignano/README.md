@@ -8,7 +8,7 @@ ISTAT 043003 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 4.8 | 9.1 % | 36.7 % | 1 / 49 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -65,11 +65,11 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 | A01 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/STAMPE-PREVISIONE-2025.zip> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Parere-Revisore-Appignano.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/RENDICONTO-2023.zip> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/28-Rendiconto2024.zip?t=1797846250> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Comune-di-Appignano-Verbale-n.7.pdf?t=1797846250> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Rendiconto-2025-formato-aperto.xls?t=1797846243> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/STAMPE-UFFICIALI-DELIBERA-DI-CONSIGLIO.zip?t=1797846247> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Parere-n.5.pdf?t=1797846247> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/28-Rendiconto2024.zip?t=1797889331> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Comune-di-Appignano-Verbale-n.7.pdf?t=1797889331> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Rendiconto-2025-formato-aperto.xls?t=1797889324> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/STAMPE-UFFICIALI-DELIBERA-DI-CONSIGLIO.zip?t=1797889327> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Parere-n.5.pdf?t=1797889328> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Pagamenti-1_2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Dati-pagamenti-2-trim.-2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.comune.appignano.mc.it/wp-content/blogs.dir/4/files/Pagamenti-3_2026.pdf> | blocked_by_robots | 2026-12-21 |

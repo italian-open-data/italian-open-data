@@ -8,7 +8,7 @@ ISTAT 043017 · Province of Macerata · Marche · small municipality
 |---|---|---|---|
 | 5.6 | 10 % | 33.3 % | 2 / 37 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -53,7 +53,7 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 14:31 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.fiastra.mc.it/wp-content/blogs.dir/33/files/delibera-CC-17-2023-1.pdf?t=1797846646> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.fiastra.mc.it/wp-content/blogs.dir/33/files/delibera-CC-17-2023-1.pdf?t=1797889601> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.fiastra.mc.it/wp-content/blogs.dir/33/files/delibera-CC-17-2023.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.fiastra.mc.it/wp-content/blogs.dir/33/files/documenti-finanziari.zip> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.fiastra.mc.it/wp-content/blogs.dir/33/files/DELIBERA_Num_3_Delibera-copia-uso-amministrativo-1.pdf> | blocked_by_robots | 2026-12-21 |

@@ -9,8 +9,18 @@ landing_page: https://www.comune.fiuminata.mc.it/amministrazione-trasparente/doc
 license: null
 documented: false
 editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/NOVEMBRE-2026-TASSI-PRESENZE-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/OTTOBRE-2026-TASSI-PRESENZE-1.pdf
+        declared_format: PDF
   - period: "2026-Q3"
     distributions:
+      - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/SETTEMBRE-2026-TASSI-PRESENZE.pdf
+        declared_format: PDF
+      - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/TASSI-AGOSTO-2026-TASSI-PRESENZE.pdf
+        declared_format: PDF
       - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/LUGLIO-2026-TASSI-PRESENZE.pdf
         declared_format: PDF
   - period: "2026-Q2"
@@ -20,14 +30,6 @@ editions:
       - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/MAGGIO-2026-TASSI-PRESENZE.pdf
         declared_format: PDF
       - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/APRILE-2026-TASSI-PRESENZE.pdf
-        declared_format: PDF
-  - period: "2026-Q1"
-    distributions:
-      - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/MARZO-2026-TASSI-PRESENZE.pdf
-        declared_format: PDF
-      - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/FEBBRAIO-2026-TASSI-PRESENZE.pdf
-        declared_format: PDF
-      - url: https://www.comune.fiuminata.mc.it/wp-content/blogs.dir/35/files/GENNAIO-2026-TASSI-PRESENZE.pdf
         declared_format: PDF
 other_sources: []
 curation:

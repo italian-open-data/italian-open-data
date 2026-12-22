@@ -11,7 +11,7 @@ documented: false
 editions:
   - period: "2026"
     distributions:
-      - url: https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-37_2025-1.pdf?t=1797846971
+      - url: https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-37_2025-1.pdf?t=1797889948
         declared_format: PDF
       - url: https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/ENTRATE-2026.pdf
         declared_format: PDF
@@ -19,7 +19,7 @@ editions:
         declared_format: PDF
   - period: "2025"
     distributions:
-      - url: https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-38_2024.pdf?t=1797846974
+      - url: https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-38_2024.pdf?t=1797889951
         declared_format: PDF
       - url: https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/ENTRATE-4.pdf
         declared_format: PDF
@@ -27,7 +27,7 @@ editions:
         declared_format: PDF
   - period: "2024"
     distributions:
-      - url: https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-43_2023.pdf?t=1797846977
+      - url: https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/D.C.C.-N.-43_2023.pdf?t=1797889955
         declared_format: PDF
       - url: https://www.comune.montecavallo.mc.it/wp-content/blogs.dir/40/files/ENTRATE-3.pdf
         declared_format: PDF
