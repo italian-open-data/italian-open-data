@@ -141,17 +141,59 @@ public sealed class DatabaseTests : IDisposable
     }
 
     [Fact]
-    public void The_csv_files_quote_what_needs_it()
+    public void A_version_with_the_same_data_or_a_little_less_can_be_published()
     {
-        Build(Sources([], discoveries: [Discovery(Item("Bilancio, \"previsione\" 2026", Budget))]));
+        Assert.Empty(Drops(before: 100, after: 100));
+        Assert.Empty(Drops(before: 100, after: 95));
+    }
 
-        var rows = DatabaseExport.Write(DatabasePath, _folder);
+    [Fact]
+    public void A_version_that_lost_too_much_cannot()
+    {
+        var drop = Assert.Single(Drops(before: 100, after: 94));
 
-        Assert.Equal(1, rows["documents.csv"]);
-        Assert.Equal(1, rows["municipalities.csv"]);
-        var lines = File.ReadAllLines(Path.Combine(_folder, "documents.csv"));
-        Assert.StartsWith("istat_code,municipality,dataset_id,period,title", lines[0], StringComparison.Ordinal);
-        Assert.StartsWith("071020,Cerignola,A01,2026,\"Bilancio, \"\"previsione\"\" 2026\"", lines[1], StringComparison.Ordinal);
+        Assert.Equal("document fell from 100 rows to 94 (6.0% fewer; at most 5% is allowed)", drop);
+    }
+
+    [Fact]
+    public void A_missing_municipality_stops_the_publication()
+    {
+        Build(Sources([]));
+        var previous = Path.Combine(_folder, "previous.sqlite");
+        File.Copy(DatabasePath, previous);
+        using (var connection = DatabaseBuilder.Open(previous, SqliteOpenMode.ReadWrite))
+        using (var command = new SqliteCommand("INSERT INTO municipality (istat_code, province_code, name, size_class) VALUES ('071999', '071', 'X', 'small')", connection))
+        {
+            command.ExecuteNonQuery();
+        }
+
+        Assert.Equal(["1 municipalities are missing: 071999"], DatabaseComparison.Drops(previous, DatabasePath));
+        Assert.Empty(DatabaseComparison.Drops(DatabasePath, previous)); // a new one is no problem
+    }
+
+    [Fact]
+    public void Two_versions_of_the_schema_are_left_to_a_person()
+    {
+        Build(Sources([]));
+        var previous = Path.Combine(_folder, "previous.sqlite");
+        File.Copy(DatabasePath, previous);
+        using (var connection = DatabaseBuilder.Open(previous, SqliteOpenMode.ReadWrite))
+        using (var command = new SqliteCommand("DROP TABLE document; PRAGMA user_version = 99", connection))
+        {
+            command.ExecuteNonQuery();
+        }
+
+        Assert.StartsWith("the schema went from version 99 to 1", Assert.Single(DatabaseComparison.Drops(previous, DatabasePath)), StringComparison.Ordinal);
+    }
+
+    private IReadOnlyList<string> Drops(int before, int after)
+    {
+        var previous = Path.Combine(_folder, "previous.sqlite");
+        DatabaseBuilder.Build(Sources([], discoveries: [Discovery(Items(before))]), previous, Now);
+        Build(Sources([], discoveries: [Discovery(Items(after))]));
+        return DatabaseComparison.Drops(previous, DatabasePath);
+
+        static DiscoveredItem[] Items(int count) => Enumerable.Range(1, count).Select(i => Item($"Bilancio {i}", $"https://example.it/{i}.pdf")).ToArray();
     }
 
     private DatabaseResult Build(DatabaseSources sources) => DatabaseBuilder.Build(sources, DatabasePath, Now);

@@ -8005,7 +8005,7 @@ A single binary written in C# (.NET 10, Native AOT):
 | `iod check` | check every link politely (robots.txt, 2 s between requests to the same host) |
 | `iod score` · `iod report` · `iod site` | compute scores, write reports, build the statistics site |
 | `iod run` | all of the above |
-| `iod database` | build the SQLite database and its CSV files into `database/`, never committed ([how the data is stored](docs/STORAGE.md)) |
+| `iod database` | build the SQLite database into `database/`, never committed ([how the data is stored](docs/STORAGE.md)) |
 | `iod discover [--province <code>]` | for municipalities on a platform with an adapter, find the editions of each dataset in their *Amministrazione trasparente* ([results](discoveries/README.md)) |
 | `iod apply` | turn the discoveries into records marked `verified_by: iod-discover`, to be reviewed by a person; records a person has verified are never touched, and a reading that finds less than the record lists is held |
 | `iod survey [--province <code>]` | recognise the software platform of every municipality's website and *Amministrazione trasparente*, and whether a program may read them; with no option, every province already in the index ([results](survey/README.md)) |

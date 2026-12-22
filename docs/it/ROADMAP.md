@@ -37,7 +37,7 @@ Come tenere le raccolte perché sia facile prenderle ed esplorarle.
   provincia. La storia git cresce a ogni aggiornamento.
 - **Deciso il 2026-12-22:** un solo **database SQLite** è la fonte dei dati raccolti. L'aggiornamento lo scrive e lo
   pubblica su GitHub Releases, mai in git. Codice, catalogo e correzioni delle persone restano in git come testo. Il
-  sito, i CSV e un JSON per comune si costruiscono dal database. Il disegno, lo schema e i passi sono in
+  sito e un JSON per comune si costruiscono dal database. Il disegno, lo schema e i passi sono in
   [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md).
 - **Resta:** costruire il database accanto ai file di oggi, confrontare i due, passare al database, fare pulizia.
 - **Fatto quando:** l'aggiornamento non salva più dati in git, e sito, punteggi e download vengono dal database.

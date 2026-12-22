@@ -11,7 +11,7 @@ How the index keeps its data: milestone 2 of the [roadmap](ROADMAP.md).
 |---|---|---|
 | **Collected data**: survey, discoveries, records, links, scores, history | One **SQLite** database, published on **GitHub Releases** | The update (`update.yml`) only |
 | **Code, catalog, corrections** made by people | Text files in git | People, with a pull request |
-| **Site, CSV files, one JSON per municipality** | Built from the database at every update | Nobody by hand |
+| **Site, one JSON per municipality** | Built from the database at every update | Nobody by hand |
 
 Everyone reads the same data: the GitHub page, the portal, the REST API, the game. The database is never
 committed to git.
@@ -44,7 +44,7 @@ no limit on total size or traffic, and old versions can be deleted.
 3. Survey, discover, check the links: only what is due, as today. Only the rows that changed are written.
 4. Compute the scores.
 5. Check the database (below), then publish it.
-6. Build and publish the site, the CSV files and the JSON files.
+6. Build and publish the site and the JSON files.
 
 Two updates never run together: the workflow's `concurrency` group already prevents it.
 
@@ -56,9 +56,9 @@ that stops loses only the step it was in.
 Any failure stops the publication, leaves the previous version as the latest and opens an issue:
 
 - `PRAGMA integrity_check` and `PRAGMA foreign_key_check` find nothing;
-- no municipality is missing;
+- no municipality is missing, and the version of the schema is the same;
 - records, documents and links are not more than 5% fewer than in the previous version. A person can allow a larger
-  drop, for a run started by hand.
+  drop, for a run started by hand (*Actions → Update → Run workflow*, "allow_drops").
 
 The 5% is a starting value, to adjust during the trial.
 
@@ -68,7 +68,7 @@ The 5% is a starting value, to adjust during the trial.
   becomes the latest: nobody downloads half a version.
 - The latest version always has the same address:
   `https://github.com/italian-open-data/italian-open-data/releases/latest/download/italian-open-data.sqlite.gz`
-- Files: `italian-open-data.sqlite.gz`, `municipalities.csv.gz`, `scores.csv.gz`, `documents.csv.gz`, `SHA256SUMS`.
+- Files: `italian-open-data.sqlite.gz` and `SHA256SUMS`. CSV files for spreadsheets are put off: to look at later.
 - Kept: every version of the last 2 days, one a day for 30 days, one a month for ever. The others are deleted with
   their tag.
 - Releases of the code, if there will be any, must not be marked as the latest.
@@ -172,15 +172,13 @@ The projections assume that the next municipalities publish as much as the ones 
 weight is the addresses. Recording only the changes keeps the history small: 83,390 checks of the first week give 212
 rows of `change`, because most links were checked only once; 107,768 rows of score history become 33,898.
 
-The CSV files, compressed: `municipalities.csv` 0.3 MB, `scores.csv` 1.1 MB, `documents.csv` 8 MB.
-
 ## Who reads what
 
 - **The site** is built from the database: statistics, rankings, a page per municipality, a small index for the search.
 - **The browser** cannot read the files of a release directly (GitHub does not allow it to other sites), so what pages
   and the game need is published with the site: `api/v1/comuni/071020.json`.
 - **The REST API** downloads the database to its own server and opens it read-only.
-- **People** open the CSV files in a spreadsheet, or the database with any SQLite program.
+- **People** open the database with any SQLite program.
 
 GitHub Pages sites stop at 1 GB, and the site was 279 MB on 21 December: the JSON files must be measured before they
 are added.
@@ -190,7 +188,7 @@ are added.
 | # | Step | Done when | Status |
 |---|---|---|---|
 | 1 | This document | Merged | done, 2026-12-22 |
-| 2 | The update also builds the database from today's files and publishes it. Nothing else changes | A week of updates publishes it without failures | in progress: `iod database` builds it, publishing is to do |
+| 2 | The update also builds the database from today's files and publishes it. Nothing else changes | A week of updates publishes it without failures | in progress since 2026-12-22 |
 | 3 | Compare the database with the files, at every update | A week with no difference in counts, records, links and scores | to do |
 | 4 | The switch: the update writes to the database; site and scores read it; corrections are read from `corrections/` | The site is the same before and after | to do |
 | 5 | Clean up: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` and `survey/latest.json` leave git | The update commits no data | to do |
