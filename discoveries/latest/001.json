@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11948,10 +11948,10 @@
       "name": "Brandizzo",
       "platform": "traspare",
       "transparency_url": "https://brandizzo.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:54:10+00:00",
+      "discovered_at": "2026-12-22T01:01:50+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     },
@@ -33738,10 +33738,10 @@
       "name": "Cirie\u0027",
       "platform": "traspare",
       "transparency_url": "https://comunecirie.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:54:11+00:00",
+      "discovered_at": "2026-12-22T01:02:09+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     },
@@ -41155,10 +41155,10 @@
       "name": "Favria",
       "platform": "traspare",
       "transparency_url": "https://favria.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:54:11+00:00",
+      "discovered_at": "2026-12-22T01:02:09+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     },
@@ -56231,12 +56231,569 @@
       "name": "Mombello di Torino",
       "platform": "siscom",
       "transparency_url": "https://www.comune.mombelloditorino.to.it/Home/Menu?IDVoceMenu=85228",
-      "discovered_at": "2026-12-21T08:39:04+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T00:59:21+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85290"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85290"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85302"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI III TRIMESTRE 2026 Pubblicato il 26/11/2026(18,66 KB) \u00B7 PAGAMENTI ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Pagamenti2026-ComunediMombellodiTorino1.CSV",
+                      "name": "PAGAMENTI III TRIMESTRE 2026 Pubblicato il 26/11/2026(18,66 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI II TRIMESTRE 2026 Pubblicato il 26/11/2026(12,28 KB) \u00B7 PAGAMENTI ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Pagamenti2026-ComunediMombellodiTorino2.CSV",
+                      "name": "PAGAMENTI II TRIMESTRE 2026 Pubblicato il 26/11/2026(12,28 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI I TRIMSTRE ANNO 2026 Pubblicato il 26/11/2026(20,21 KB) \u00B7 PAGAMENTI ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Pagamenti2026-ComunediMombellodiTorino.CSV",
+                      "name": "PAGAMENTI I TRIMSTRE ANNO 2026 Pubblicato il 26/11/2026(20,21 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85304"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85289"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85265"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RELAZIONE AL CONTO ANNUALE Pubblicato il 03/06/2025(31,15 KB) \u00B7 DOTAZIONE ORGANICA - ANNO 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/manageModelliRelca6.pdf",
+                      "name": "RELAZIONE AL CONTO ANNUALE Pubblicato il 03/06/2025(31,15 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE DEL PERSONALE 2021 Pubblicato il 27/07/2022(70,28 KB) \u00B7 DOTAZIONE ORGANICA - ANNO 2021",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Contoannuale2021.pdf",
+                      "name": "CONTO ANNUALE DEL PERSONALE 2021 Pubblicato il 27/07/2022(70,28 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE DEL PERSONALE 2020 Pubblicato il 02/09/2021(1,16 MB) \u00B7 DOTAZIONE ORGANICA - ANNO 2020",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Contoannuale2020.pdf",
+                      "name": "CONTO ANNUALE DEL PERSONALE 2020 Pubblicato il 02/09/2021(1,16 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85267"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Percentuale Presenze - Assenze III Trimestre Anno 2026 Pubblicato il 05/10/2026(45,18 KB) \u00B7 TASSI DI ASSENZA - ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/_TrasparenzaPresenzeAssenze.pdf",
+                      "name": "Percentuale Presenze - Assenze III Trimestre Anno 2026 Pubblicato il 05/10/2026(45,18 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Percentuale Presenze-Assenze II Trimestre Anno 2026 Pubblicato il 03/09/2026(44,4 KB) \u00B7 TASSI DI ASSENZA - ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/_TrasparenzaPresenzeAssenze_II_trim_2026.pdf",
+                      "name": "Percentuale Presenze-Assenze II Trimestre Anno 2026 Pubblicato il 03/09/2026(44,4 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Percentuale Presenze-Assenze I Trimestre Anno 2026 Pubblicato il 03/09/2026(45,17 KB) \u00B7 TASSI DI ASSENZA - ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/_TrasparenzaPresenzeAssenze_I_trim_2026.pdf",
+                      "name": "Percentuale Presenze-Assenze I Trimestre Anno 2026 Pubblicato il 03/09/2026(45,17 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85292"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BENI IMMOBILI DI PROPRIETA\u0027 DEL COMUNE DI MOMBELLO DI TORINO Pubblicato il 09/07/2024(166,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PATRIMONIOIMMOBILIARE_2024.pdf",
+                      "name": "BENI IMMOBILI DI PROPRIETA\u0027 DEL COMUNE DI MOMBELLO DI TORINO Pubblicato il 09/07/2024(166,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "REDAZIONE DEL PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI - TRIENNIO 2016/2018 Pubblicato il 18/02/2016(113,2 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/WEB-0-MOMBELLO_TO-DELIBEREGIUNTA-ALBOPRETORIO-635913985338410694-472603822.PDF",
+                      "name": "REDAZIONE DEL PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI - TRIENNIO 2016/2018 Pubblicato il 18/02/2016(113,2 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2015",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "REDAZIONE DEL PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI 2015 Pubblicato il 01/07/2015(21,13 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/WEB-0-MOMBELLO_TO-DELIBEREGIUNTA-ALBOPRETORIO-635713752446214657--1349997867.PDF",
+                      "name": "REDAZIONE DEL PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI 2015 Pubblicato il 01/07/2015(21,13 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "BENI IMMOBILI DI PROPRIETA\u0027 DEL COMUNE DI MOMBELLO DI TORINO. Pubblicato il 25/03/2021(26,95 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85307"
+          ],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2021-2023 Pubblicato il 12/10/2020(50,16 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PROGRAMMATRIENNALE2021-2023.pdf",
+                      "name": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2021-2023 Pubblicato il 12/10/2020(50,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2020-2022 Pubblicato il 06/05/2020(72,54 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PROGRAMMATRIENNALE2020-2022_002.pdf",
+                      "name": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2020-2022 Pubblicato il 06/05/2020(72,54 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2019-2021 Pubblicato il 19/07/2018(100,39 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PROGRAMMATRIENNALE2019-2021_002.pdf",
+                      "name": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2019-2021 Pubblicato il 19/07/2018(100,39 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "COMUNICAZIONE CONTRIBUTO IN CONTO CAPITALE - ART.1, COMMI DA 107 A 114, LEGGE 145/2018 Pubblicato il 01/04/2019(15,08 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85246"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85247"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=232382",
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85313",
+            "https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85274"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera GC n. 15 del 27.03.2026 - APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE Pubblicato il 06/08/2026(183,43 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/TestoDelibera_002.PDF",
+                      "name": "Delibera GC n. 15 del 27.03.2026 - APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE Pubblicato il 06/08/2026(183,43 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 1 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza Pubblicato il 06/08/2026(720,16 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Allegato1-AllegatoI-PIAO2026-2028-Sez23Rischicorruttivietrasparenza.pdf",
+                      "name": "Allegato 1 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza Pubblicato il 06/08/2026(720,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 2 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza - Prima parte Pubblicato il 06/08/2026(159,98 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Allegato2-AllegatoI-PIAO2026-2028-Sez23Rischicorruttivietrasparenza-Primaparte.pdf",
+                      "name": "Allegato 2 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza - Prima parte Pubblicato il 06/08/2026(159,98 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 3 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza - Seconda parte Pubblicato il 06/08/2026(540,32 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Allegato3-AllegatoI-PIAO2026-2028-Sez23Rischicorruttivietrasparenza-Secondaparte.pdf",
+                      "name": "Allegato 3 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza - Seconda parte Pubblicato il 06/08/2026(540,32 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 4 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza - Obblighi pubb. Pubblicato il 06/08/2026(432,09 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Allegato4-AllegatoI-PIAO2026-2028-Sez23Rischicorruttivietrasparenza-Obblighidipu.PDF",
+                      "name": "Allegato 4 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza - Obblighi pubb. Pubblicato il 06/08/2026(432,09 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Allegato I_PIAO 2025-2027_Sez_ 2_3_Rischi corruttivi e trasparenza Pubblicato il 30/05/2025(641,4 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/ALLEGATOIIRISCHICORRUTTIVIETRASPARENZA_001.pdf",
+                      "name": "Allegato I_PIAO 2025-2027_Sez_ 2_3_Rischi corruttivi e trasparenza Pubblicato il 30/05/2025(641,4 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato I_PIAO 2025-2027_Sez_ 2_3_Rischi corruttivi e trasparenza_Allegato A_Seconda parte Pubblicato il 30/05/2025(514,08 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/ALLEGATOIISEZ23RISCHICRRUTTIVIETRASPARENZA-PARTEI_001.pdf",
+                      "name": "Allegato I_PIAO 2025-2027_Sez_ 2_3_Rischi corruttivi e trasparenza_Allegato A_Seconda parte Pubblicato il 30/05/2025(514,08 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato I_PIAO 2025-2027_Sez_ 2_3_Rischi corruttivi e trasparenza_Obblighi pubblicazione Pubblicato il 30/05/2025(432,09 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/ALLEGATOI-OBBLIGHIDIPUBBLICAZIONE_PDF_001.PDF",
+                      "name": "Allegato I_PIAO 2025-2027_Sez_ 2_3_Rischi corruttivi e trasparenza_Obblighi pubblicazione Pubblicato il 30/05/2025(432,09 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera GC n. 6 del 04.04.2024 - APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE Pubblicato il 13/08/2026(173,66 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/GC-2024-00006_PIAO_2024.PDF",
+                      "name": "Delibera GC n. 6 del 04.04.2024 - APPROVAZIONE PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE Pubblicato il 13/08/2026(173,66 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2024 - 2026 Pubblicato il 13/08/2026(348,73 KB) \u00B7 PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PIAO_2024_2026.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE (PIAO) 2024 - 2026 Pubblicato il 13/08/2026(348,73 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "001155",
@@ -58289,12 +58846,146 @@
       "name": "Moriondo Torinese",
       "platform": "siscom",
       "transparency_url": "https://www.comune.moriondo.to.it/Home/Menu?IDVoceMenu=138552",
-      "discovered_at": "2026-12-21T08:39:39+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T00:59:32+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138658"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138658"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138670"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138672"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138657"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138633"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138711"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138660"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138675"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138592"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138593"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138619",
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138681",
+            "https://www.comune.moriondo.to.it/Home/Menu?IDDettaglio=138642"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "001168",
@@ -68003,10 +68694,10 @@
       "name": "Pessinetto",
       "platform": "traspare",
       "transparency_url": "https://comunepessinetto.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:54:12+00:00",
+      "discovered_at": "2026-12-22T01:02:10+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     },

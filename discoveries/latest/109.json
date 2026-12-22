@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8,10 +8,10 @@
       "name": "Monsampietro Morico",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.monsampietromorico.fm.it/amministrazione/documenti-e-dati/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T12:45:01+00:00",
+      "discovered_at": "2026-12-22T00:57:33+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 2,
+      "reader_version": 3,
       "datasets": [
         {
           "dataset": "A01",
@@ -32,7 +32,7 @@
                   "published_on": "2026-03-22",
                   "documents": [
                     {
-                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797857112",
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797901064",
                       "name": "Approvazione bilancio di previsione 2026-2028",
                       "format": "PDF"
                     },
@@ -67,7 +67,7 @@
                   "published_on": "2025-05-29",
                   "documents": [
                     {
-                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797857115",
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797901067",
                       "name": "Delibera copia uso amministrativo",
                       "format": "PDF"
                     },
@@ -174,7 +174,7 @@
                   "published_on": "2026-05-17",
                   "documents": [
                     {
-                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797857121",
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797901073",
                       "name": "Deliberazione n.22 del 11/05/2026 - Approvazione del Rendiconto 2025",
                       "format": "PDF"
                     },
@@ -214,7 +214,7 @@
                   "published_on": "2026-05-12",
                   "documents": [
                     {
-                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797857124",
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797901077",
                       "name": "Approvazione rendiconto di gestione esercizio finanziario anno 2024 e relativi allegati",
                       "format": "PDF"
                     },
@@ -249,7 +249,7 @@
                   "published_on": "2026-05-13",
                   "documents": [
                     {
-                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797857127",
+                      "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797901080",
                       "name": "Approvazione rendiconto di gestione esercizio finanziario anno 2023 e relativi allegati",
                       "format": "PDF"
                     },

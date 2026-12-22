@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -26650,22 +26650,302 @@
       "name": "Ghislarengo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.ghislarengo.vc.it/Home/Menu?IDVoceMenu=140209",
-      "discovered_at": "2026-12-21T08:54:03+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:00:16+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140276"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140276"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140307"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140251"
+          ],
+          "editions": [
+            {
+              "period": "2024-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP_4TRIM2024 Pubblicato il 05/02/2025(45,19 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/ITP_2024.png",
+                      "name": "ITP_4TRIM2024 Pubblicato il 05/02/2025(45,19 KB)",
+                      "format": "PNG"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 3^ TRIM 2024 Pubblicato il 31/10/2024(45,77 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/ITP3TRIM2024.png",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 3^ TRIM 2024 Pubblicato il 31/10/2024(45,77 KB)",
+                      "format": "PNG"
+                    }
+                  ]
+                },
+                {
+                  "title": "STOCK DEBITO III TRIM 2024 Pubblicato il 31/10/2024(96,69 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/STOCKIIITRIM2024.png",
+                      "name": "STOCK DEBITO III TRIM 2024 Pubblicato il 31/10/2024(96,69 KB)",
+                      "format": "PNG"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP PCC 2 TRIM 2024 Pubblicato il 04/07/2024(144,9 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/ITP_2TRIM2024.png",
+                      "name": "ITP PCC 2 TRIM 2024 Pubblicato il 04/07/2024(144,9 KB)",
+                      "format": "PNG"
+                    }
+                  ]
+                },
+                {
+                  "title": "STOCK DEBITO II TRIM 2024 Pubblicato il 31/10/2024(94,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/STOCKIITRIM2024.png",
+                      "name": "STOCK DEBITO II TRIM 2024 Pubblicato il 31/10/2024(94,56 KB)",
+                      "format": "PNG"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140275"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "HTML"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140259"
+          ],
+          "editions": [
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MODIFICA PIANO TRIENNALE DEI FABBISOGNI DEL PERSONALE ANNI 2019-2021 Pubblicato il 12/06/2019(66,07 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/GC-2019-00025.pdf",
+                      "name": "MODIFICA PIANO TRIENNALE DEI FABBISOGNI DEL PERSONALE ANNI 2019-2021 Pubblicato il 12/06/2019(66,07 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2016 Pubblicato il 19/10/2017(70,45 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/modello_2016_C_3364_1_RALN.pdf",
+                      "name": "CONTO ANNUALE 2016 Pubblicato il 19/10/2017(70,45 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2015",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE 2015 Pubblicato il 19/10/2017(74,47 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/modello_2015_C_3364_1_RALN.pdf",
+                      "name": "CONTO ANNUALE 2015 Pubblicato il 19/10/2017(74,47 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140244"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140278"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140289"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140231"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140232"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140236",
+            "https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140299"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "002065",
       "name": "Greggio",
       "platform": "traspare",
       "transparency_url": "https://greggio.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:54:13+00:00",
+      "discovered_at": "2026-12-22T01:02:10+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     },
@@ -28011,12 +28291,779 @@
       "name": "Lignana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.lignana.vc.it/Home/Menu?IDVoceMenu=171979",
-      "discovered_at": "2026-12-21T08:54:07+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:00:41+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172049"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE 2026-2027-2028 Pubblicato il 19/05/2026(464,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CC-2026-00003-A4.pdf",
+                      "name": "BILANCIO DI PREVISIONE 2026-2027-2028 Pubblicato il 19/05/2026(464,5 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE 2025-2026-2027 Pubblicato il 20/05/2025(1,58 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/BILANCIO202520262027.PDF",
+                      "name": "BILANCIO DI PREVISIONE 2025-2026-2027 Pubblicato il 20/05/2025(1,58 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE 2024 2025 2026 Pubblicato il 23/10/2024(3,41 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/BILANCIO202420252026.pdf",
+                      "name": "BILANCIO DI PREVISIONE 2024 2025 2026 Pubblicato il 23/10/2024(3,41 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172049"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO CONSUNTIVO 2025 Pubblicato il 11/06/2026(190,06 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CONTOCONSUNTIVO2025.pdf",
+                      "name": "CONTO CONSUNTIVO 2025 Pubblicato il 11/06/2026(190,06 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO CONSUNTIVO ANNO 2024 Pubblicato il 19/05/2026(622,25 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/GC-2025-00014-A1.pdf",
+                      "name": "CONTO CONSUNTIVO ANNO 2024 Pubblicato il 19/05/2026(622,25 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO CONSUNTIVO 2023 Pubblicato il 23/10/2024(6,63 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CONTOCONSUNTIVO2023.pdf",
+                      "name": "CONTO CONSUNTIVO 2023 Pubblicato il 23/10/2024(6,63 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172070"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DATI SUI PAGAMENTI 2026 _1/2/3 TRIMESTRE Pubblicato il 06/11/2026(61,7 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Pagamenti2026-ComunediLignanaal30settembre2026.CSV",
+                      "name": "DATI SUI PAGAMENTI 2026 _1/2/3 TRIMESTRE Pubblicato il 06/11/2026(61,7 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DATI SUI PAGAMENTI 2025 Pubblicato il 06/11/2026(89,9 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Pagamenti2025-ComunediLignana.CSV",
+                      "name": "DATI SUI PAGAMENTI 2025 Pubblicato il 06/11/2026(89,9 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DATI SUI PAGAMENTI 2024 AL 23/10/2024 Pubblicato il 23/10/2024(41,18 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Pagamenti2024-ComunediLignanaal30092024.xlsx",
+                      "name": "DATI SUI PAGAMENTI 2024 AL 23/10/2024 Pubblicato il 23/10/2024(41,18 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "IMPORTO DEI PAGAMENTI RELATIVI A TRANSAZIONI COMMERCIALI EFFETTUATI DOPO LA SCADENZA AL 31122023 Pubblicato il 31/10/2024(182,71 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172057"
+          ],
+          "editions": [
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u2019 PAGAMENTI 3\u00B0 Trimestre 2025 Pubblicato il 23/10/2025(90,99 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/INDICATORETEMPESTIVITAPAGAMENTI3Trimestre2025.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u2019 PAGAMENTI 3\u00B0 Trimestre 2025 Pubblicato il 23/10/2025(90,99 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u2019 PAGAMENTI 2\u00B0 Trimestre 2025 Pubblicato il 23/10/2025(90,52 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/INDICATORETEMPESTIVITAPAGAMENTI2Trimestre2025.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u2019 PAGAMENTI 2\u00B0 Trimestre 2025 Pubblicato il 23/10/2025(90,52 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u2019 PAGAMENTI 1\u00B0 Trimestre 2025 Pubblicato il 23/10/2025(91,73 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/INDICATORETEMPESTIVITAPAGAMENTI1Trimestre2025.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u2019 PAGAMENTI 1\u00B0 Trimestre 2025 Pubblicato il 23/10/2025(91,73 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172048"
+          ],
+          "editions": [
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172025"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE DEL PERSONALE 2025 Pubblicato il 30/11/2026(84,59 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/modello_2025_C_3824_1_RALN.pdf",
+                      "name": "CONTO ANNUALE DEL PERSONALE 2025 Pubblicato il 30/11/2026(84,59 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE DEL PERSONALE 2023 Pubblicato il 28/10/2024(31,45 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CONTOANNUALEDELPERSONALE2023.pdf",
+                      "name": "CONTO ANNUALE DEL PERSONALE 2023 Pubblicato il 28/10/2024(31,45 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE DEL PERSONALE 2022 Pubblicato il 28/10/2024(56,51 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CONTOANNUALEDELPERSONALE2022.pdf",
+                      "name": "CONTO ANNUALE DEL PERSONALE 2022 Pubblicato il 28/10/2024(56,51 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172019"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi assenza personale Aprile 2026 Pubblicato il 19/05/2026(4,16 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Aprile%202026.pdf",
+                      "name": "Tassi assenza personale Aprile 2026 Pubblicato il 19/05/2026(4,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Marzo 2026 Pubblicato il 19/05/2026(4,15 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Marzo%202026.pdf",
+                      "name": "Tassi assenza personale Marzo 2026 Pubblicato il 19/05/2026(4,15 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Febbraio 2026 Pubblicato il 19/05/2026(4,18 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Febbraio%202026.pdf",
+                      "name": "Tassi assenza personale Febbraio 2026 Pubblicato il 19/05/2026(4,18 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Gennaio 2026 Pubblicato il 19/05/2026(4,16 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Gennaio%202026.pdf",
+                      "name": "Tassi assenza personale Gennaio 2026 Pubblicato il 19/05/2026(4,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi assenza personale Dicembre 2025 Pubblicato il 19/05/2026(4,18 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Dicembre%202025.pdf",
+                      "name": "Tassi assenza personale Dicembre 2025 Pubblicato il 19/05/2026(4,18 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Novembre 2025 Pubblicato il 19/05/2026(4,19 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Novembre%202025.pdf",
+                      "name": "Tassi assenza personale Novembre 2025 Pubblicato il 19/05/2026(4,19 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Ottobre 2025 Pubblicato il 19/05/2026(4,17 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Ottobre%202025.pdf",
+                      "name": "Tassi assenza personale Ottobre 2025 Pubblicato il 19/05/2026(4,17 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Settembre 2025 Pubblicato il 19/05/2026(4,19 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Settembre%202025.pdf",
+                      "name": "Tassi assenza personale Settembre 2025 Pubblicato il 19/05/2026(4,19 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Agosto 2025 Pubblicato il 19/05/2026(4,16 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Agosto%202025.pdf",
+                      "name": "Tassi assenza personale Agosto 2025 Pubblicato il 19/05/2026(4,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Luglio 2025 Pubblicato il 19/05/2026(4,17 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Luglio%202025.pdf",
+                      "name": "Tassi assenza personale Luglio 2025 Pubblicato il 19/05/2026(4,17 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Giugno 2025 Pubblicato il 19/05/2026(4,17 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Giugno%202025.pdf",
+                      "name": "Tassi assenza personale Giugno 2025 Pubblicato il 19/05/2026(4,17 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Maggio 2025 Pubblicato il 19/05/2026(4,16 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Maggio%202025.pdf",
+                      "name": "Tassi assenza personale Maggio 2025 Pubblicato il 19/05/2026(4,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale aprile 2025 Pubblicato il 30/05/2025(8,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleAprile2025.pdf",
+                      "name": "Tassi assenza personale aprile 2025 Pubblicato il 30/05/2025(8,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale marzo 2025 Pubblicato il 30/05/2025(8,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleMarzo2025.pdf",
+                      "name": "Tassi assenza personale marzo 2025 Pubblicato il 30/05/2025(8,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale febbraio 2025 Pubblicato il 30/05/2025(8,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleFebbraio2025.pdf",
+                      "name": "Tassi assenza personale febbraio 2025 Pubblicato il 30/05/2025(8,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale gennaio 2025 Pubblicato il 30/05/2025(8,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleGennaio2025.pdf",
+                      "name": "Tassi assenza personale gennaio 2025 Pubblicato il 30/05/2025(8,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi assenza personale dicembre 2024 Pubblicato il 30/05/2025(8,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleDicembre2024.pdf",
+                      "name": "Tassi assenza personale dicembre 2024 Pubblicato il 30/05/2025(8,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale novembre 2024 Pubblicato il 30/05/2025(8,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleNovembre2024.pdf",
+                      "name": "Tassi assenza personale novembre 2024 Pubblicato il 30/05/2025(8,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale ottobre 2024 Pubblicato il 30/05/2025(8,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleOttobre2024.pdf",
+                      "name": "Tassi assenza personale ottobre 2024 Pubblicato il 30/05/2025(8,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Settembre 2024 Pubblicato il 29/10/2024(8,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleSettembre2024.pdf",
+                      "name": "Tassi assenza personale Settembre 2024 Pubblicato il 29/10/2024(8,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Agosto 2024 Pubblicato il 29/10/2024(8,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleAgosto2024.pdf",
+                      "name": "Tassi assenza personale Agosto 2024 Pubblicato il 29/10/2024(8,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Luglio 2024 Pubblicato il 29/10/2024(8,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleLuglio2024.pdf",
+                      "name": "Tassi assenza personale Luglio 2024 Pubblicato il 29/10/2024(8,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Giugno 2024 Pubblicato il 29/10/2024(8,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleGiugno2024.pdf",
+                      "name": "Tassi assenza personale Giugno 2024 Pubblicato il 29/10/2024(8,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Maggio 2024 Pubblicato il 29/10/2024(8,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleMaggio2024.pdf",
+                      "name": "Tassi assenza personale Maggio 2024 Pubblicato il 29/10/2024(8,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Aprile 2024 Pubblicato il 29/10/2024(8,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleAprile2024.pdf",
+                      "name": "Tassi assenza personale Aprile 2024 Pubblicato il 29/10/2024(8,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Marzo 2024 Pubblicato il 29/10/2024(8,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleMarzo2024.pdf",
+                      "name": "Tassi assenza personale Marzo 2024 Pubblicato il 29/10/2024(8,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Febbraio 2024 Pubblicato il 29/10/2024(8,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleFebbraio2024.pdf",
+                      "name": "Tassi assenza personale Febbraio 2024 Pubblicato il 29/10/2024(8,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi assenza personale Gennaio 2024 Pubblicato il 29/10/2024(8,91 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/TassiassenzapersonaleGennaio2024.pdf",
+                      "name": "Tassi assenza personale Gennaio 2024 Pubblicato il 29/10/2024(8,91 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172051"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BENI IMMOBILI 2024 Pubblicato il 28/10/2024(49,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/BENIIMMOBILI2024.pdf",
+                      "name": "BENI IMMOBILI 2024 Pubblicato il 28/10/2024(49,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "BENI IMMOBILI Pubblicato il 23/06/2021(62,22 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172078"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=171999"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172000"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172005",
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172060",
+            "https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172029"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "002078",
@@ -29105,12 +30152,291 @@
       "name": "Moncrivello",
       "platform": "siscom",
       "transparency_url": "https://www.comune.moncrivello.vc.it/Home/Menu?IDVoceMenu=114870",
-      "discovered_at": "2026-12-21T08:54:10+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:01:51+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114952"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114952"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114988"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114925"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114951"
+          ],
+          "editions": [
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2012",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2011",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114934"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114919"
+          ],
+          "editions": [
+            {
+              "period": "2014",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Assenze Gennaio 2014 Pubblicato il 17/02/2014(6,95 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/Gennaio2014.pdf",
+                      "name": "Assenze Gennaio 2014 Pubblicato il 17/02/2014(6,95 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114954"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114966"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "D.U.P programmatico 2023/2025 Pubblicato il 28/06/2023(4,46 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/DUP2023-2025_001.pdf",
+                      "name": "D.U.P programmatico 2023/2025 Pubblicato il 28/06/2023(4,46 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "D.U.P programmatico 2022/2024 Pubblicato il 28/06/2023(5,27 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/DUP2022-2024_001.pdf",
+                      "name": "D.U.P programmatico 2022/2024 Pubblicato il 28/06/2023(5,27 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "D.U.P. programmatico 2021-2023 Pubblicato il 28/06/2023(4,77 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/DUP2021-2023_001.PDF",
+                      "name": "D.U.P. programmatico 2021-2023 Pubblicato il 28/06/2023(4,77 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114901"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114902"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Ordinanza Pubblicato il 22/03/2019(516,63 KB) \u00B7 Informazioni ambientali",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/ordinanzadivietodipascolo.pdf",
+                      "name": "Ordinanza Pubblicato il 22/03/2019(516,63 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CIMICE ASIATICA: COME POSSIAMO CONTRASTARNE LA DIFFUSIONE? Pubblicato il 22/03/2019(215,36 KB) \u00B7 Informazioni ambientali",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/Vademecum.pdf",
+                      "name": "CIMICE ASIATICA: COME POSSIAMO CONTRASTARNE LA DIFFUSIONE? Pubblicato il 22/03/2019(215,36 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Disposizione stato di massima pericolosit\u00E0 incendi boschivi Regione Piemonte Pubblicato il 28/03/2019(473,75 KB) \u00B7 Informazioni ambientali",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/Determinazionen742del12marzo2019-RegionePiemonte.pdf",
+                      "name": "Disposizione stato di massima pericolosit\u00E0 incendi boschivi Regione Piemonte Pubblicato il 28/03/2019(473,75 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114911",
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114977",
+            "https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114912"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "002088",
@@ -37111,12 +38437,303 @@
       "name": "Rimella",
       "platform": "siscom",
       "transparency_url": "https://www.comune.rimella.vc.it/Home/Menu?IDVoceMenu=163440",
-      "discovered_at": "2026-12-21T08:55:39+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:02:16+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163514"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163514"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163545"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163489"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tempestivit\u00E0 pagamenti anno 2023 Pubblicato il 05/02/2026(126,78 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/tempesticitpagamentianno2023.pdf",
+                      "name": "tempestivit\u00E0 pagamenti anno 2023 Pubblicato il 05/02/2026(126,78 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tempestivit\u00E0 pagamenti anno 2022 Pubblicato il 07/03/2023(24,24 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/tempestivitpagamentianno2022.pdf",
+                      "name": "tempestivit\u00E0 pagamenti anno 2022 Pubblicato il 07/03/2023(24,24 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tempestivit\u00E0 pagamenti anno 2021 Pubblicato il 14/10/2022(24,25 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/tempestivitpagamentianno2021_001.pdf",
+                      "name": "tempestivit\u00E0 pagamenti anno 2021 Pubblicato il 14/10/2022(24,25 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163513"
+          ],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163497"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163482"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163516"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163528"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163465"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Regolamento Edilizio Pubblicato il 14/10/2022(1,89 MB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/REGOLAMENTOEDILIZIO.pdf",
+                      "name": "Regolamento Edilizio Pubblicato il 14/10/2022(1,89 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO DEL DECORO URBANO Pubblicato il 14/10/2022(430,68 KB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/PIANODELDECOROURBANO.pdf",
+                      "name": "PIANO DEL DECORO URBANO Pubblicato il 14/10/2022(430,68 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "carta di Sintesi PRGC Rimella Pubblicato il 14/10/2022(44,77 MB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/cartadiSintesiPRGCRimella.pdf",
+                      "name": "carta di Sintesi PRGC Rimella Pubblicato il 14/10/2022(44,77 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elaborato A Pubblicato il 14/10/2022(35,07 MB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/ElaboratoA.pdf",
+                      "name": "Elaborato A Pubblicato il 14/10/2022(35,07 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elaborato B Pubblicato il 14/10/2022(799,63 KB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/ElaboratoB.pdf",
+                      "name": "Elaborato B Pubblicato il 14/10/2022(799,63 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163466"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163474",
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163538",
+            "https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163475"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE 2022-2024 Pubblicato il 11/11/2022(37,38 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/Allegato1.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE 2022-2024 Pubblicato il 11/11/2022(37,38 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "002116",
@@ -40830,24 +42447,793 @@
       "name": "Sali Vercellese",
       "platform": "siscom",
       "transparency_url": "https://www.comune.salivercellese.vc.it/Home/Menu?IDVoceMenu=163913",
-      "discovered_at": "2026-12-21T08:56:33+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:02:29+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163984"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163984"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=164008"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163992"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163983"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163960"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163954"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163986"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=164016"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163934"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163935"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163941",
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163995",
+            "https://www.comune.salivercellese.vc.it/Home/Menu?IDDettaglio=163964"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "002131",
       "name": "San Germano Vercellese",
       "platform": "siscom",
       "transparency_url": "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDVoceMenu=174805",
-      "discovered_at": "2026-12-21T08:56:35+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:03:45+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174875"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174875"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174907"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Importo pagamenti anno 2023 (D.L.66-2014) Pubblicato il 10/05/2024(216,13 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/Importopagamentiart41,c1,DL66-2014perlanno2023.pdf",
+                      "name": "Importo pagamenti anno 2023 (D.L.66-2014) Pubblicato il 10/05/2024(216,13 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174849"
+          ],
+          "editions": [
+            {
+              "period": "2024-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2trimestre 2024 Pubblicato il 25/09/2024(464,91 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/secondo_trimestre_2024_signed.pdf",
+                      "name": "2trimestre 2024 Pubblicato il 25/09/2024(464,91 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tempestivit\u00E0 1\u0027 trimestre 2024 Pubblicato il 25/09/2024(558,13 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/Tempestivita_primo_trimestre_2024_signed.pdf",
+                      "name": "tempestivit\u00E0 1\u0027 trimestre 2024 Pubblicato il 25/09/2024(558,13 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "tempestivit\u00E0 2\u0027 trimestre 2024 Pubblicato il 25/09/2024(558,95 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/Tempestivita_secondo_trimestre_2024_signed.pdf",
+                      "name": "tempestivit\u00E0 2\u0027 trimestre 2024 Pubblicato il 25/09/2024(558,95 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "1trimestre 2024 Pubblicato il 25/09/2024(533,73 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/primo_trimestre_2024_signed.pdf",
+                      "name": "1trimestre 2024 Pubblicato il 25/09/2024(533,73 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174874"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174857"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA PIAO 2026-2028 Pubblicato il 03/03/2026(149,49 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/DELIBERAPIAO_001.pdf",
+                      "name": "DELIBERA PIAO 2026-2028 Pubblicato il 03/03/2026(149,49 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026-2028 Pubblicato il 03/03/2026(518,16 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2026-2028_001.pdf",
+                      "name": "PIAO 2026-2028 Pubblicato il 03/03/2026(518,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA AGGIORNAMENTO PIAO 2026-2028 Pubblicato il 24/11/2026(134,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/deliberaaggiornamentoPIAO2026-2028_001.pdf",
+                      "name": "DELIBERA AGGIORNAMENTO PIAO 2026-2028 Pubblicato il 24/11/2026(134,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026-2028 aggiornato Pubblicato il 24/11/2026(3,01 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAOaggiornamento2026-2028_001.PDF",
+                      "name": "PIAO 2026-2028 aggiornato Pubblicato il 24/11/2026(3,01 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione PIAO 2025/2027 Pubblicato il 27/03/2025(156,51 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/ApprovazionePIAO2025_2027_001.pdf",
+                      "name": "Approvazione PIAO 2025/2027 Pubblicato il 27/03/2025(156,51 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO PIAO 2025-2027 Pubblicato il 27/03/2025(275,61 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2025-2027allegato_001.pdf",
+                      "name": "ALLEGATO PIAO 2025-2027 Pubblicato il 27/03/2025(275,61 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZ.AGGIORNAMENTO PIAO 2025/2027 Pubblicato il 30/04/2026(141,87 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/DELIBAPPROVaggiornamentoPIAO_001.pdf",
+                      "name": "APPROVAZ.AGGIORNAMENTO PIAO 2025/2027 Pubblicato il 30/04/2026(141,87 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025/2027 AGGIORNATO Pubblicato il 30/04/2026(283,46 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2025-2027Aggiornato_001.pdf",
+                      "name": "PIAO 2025/2027 AGGIORNATO Pubblicato il 30/04/2026(283,46 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE PIAO 2024-2026 Pubblicato il 08/02/2024(146,2 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2024-2026delibera_001.pdf",
+                      "name": "APPROVAZIONE PIAO 2024-2026 Pubblicato il 08/02/2024(146,2 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO PIAO 2024-2026 Pubblicato il 08/02/2024(402,67 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/07-A1_001.pdf",
+                      "name": "ALLEGATO PIAO 2024-2026 Pubblicato il 08/02/2024(402,67 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "NOMINA REFERENTE PORTALE PIAO Pubblicato il 08/11/2022(719,67 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174844"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174877"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ELENCO DELLE PROPRIETA\u0027 COMUNALI Pubblicato il 25/05/2024(205,21 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/2024-ELENCOFABBRICATIETERRENI2023.pdf",
+                      "name": "ELENCO DELLE PROPRIETA\u0027 COMUNALI Pubblicato il 25/05/2024(205,21 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174890"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DUPS 2023/2025 Pubblicato il 28/06/2023(590,9 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/06-ALLEGATOB.pdf",
+                      "name": "DUPS 2023/2025 Pubblicato il 28/06/2023(590,9 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale delle opere pubbliche 2022/2024 ed elenco annuale 2022 Pubblicato il 25/02/2022(167,27 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/programmatriennaleopereLLPP2022-2024.pdf",
+                      "name": "Programma triennale delle opere pubbliche 2022/2024 ed elenco annuale 2022 Pubblicato il 25/02/2022(167,27 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174829"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174830"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174900",
+            "https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174839"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA PIAO 2026-2028 Pubblicato il 03/03/2026(149,49 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/DELIBERAPIAO_002.pdf",
+                      "name": "DELIBERA PIAO 2026-2028 Pubblicato il 03/03/2026(149,49 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026-2028 Pubblicato il 03/03/2026(518,16 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2026-2028_002.pdf",
+                      "name": "PIAO 2026-2028 Pubblicato il 03/03/2026(518,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA AGGIORNAMENTO PIAO 2026-2028 Pubblicato il 24/11/2026(134,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/deliberaaggiornamentoPIAO2026-2028_002.pdf",
+                      "name": "DELIBERA AGGIORNAMENTO PIAO 2026-2028 Pubblicato il 24/11/2026(134,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026-2028 aggiornato Pubblicato il 24/11/2026(3,01 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAOaggiornamento2026-2028_002.PDF",
+                      "name": "PIAO 2026-2028 aggiornato Pubblicato il 24/11/2026(3,01 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "piao 2025-2027 Pubblicato il 27/03/2025(275,61 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2025-2027allegato_004.pdf",
+                      "name": "piao 2025-2027 Pubblicato il 27/03/2025(275,61 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione PIAO 2025/2027 Pubblicato il 27/03/2025(156,51 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/ApprovazionePIAO2025_2027_003.pdf",
+                      "name": "Approvazione PIAO 2025/2027 Pubblicato il 27/03/2025(156,51 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVA.AGGIORNAMENTO PIAO 2025/2027 Pubblicato il 30/04/2026(141,87 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/DELIBAPPROVaggiornamentoPIAO_002.pdf",
+                      "name": "APPROVA.AGGIORNAMENTO PIAO 2025/2027 Pubblicato il 30/04/2026(141,87 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025-2027 AGGIORNATO Pubblicato il 30/04/2026(283,46 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2025-2027Aggiornato_002.pdf",
+                      "name": "PIAO 2025-2027 AGGIORNATO Pubblicato il 30/04/2026(283,46 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO PIAO 2025-2027 Pubblicato il 27/03/2025(275,61 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2025-2027allegato_002.pdf",
+                      "name": "ALLEGATO PIAO 2025-2027 Pubblicato il 27/03/2025(275,61 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Approvazione PIAO 2025/2027 Pubblicato il 27/03/2025(156,51 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/ApprovazionePIAO2025_2027_002.pdf",
+                      "name": "Approvazione PIAO 2025/2027 Pubblicato il 27/03/2025(156,51 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "piao 2025-2027 Pubblicato il 27/03/2025(275,61 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2025-2027allegato_003.pdf",
+                      "name": "piao 2025-2027 Pubblicato il 27/03/2025(275,61 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BOZZA SEZIONE 2 - PIAO 2024/2026 Pubblicato il 08/01/2024(289,74 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/SEZIONE2SANGERMANOVERCELLESE2024-2026.pdf",
+                      "name": "BOZZA SEZIONE 2 - PIAO 2024/2026 Pubblicato il 08/01/2024(289,74 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SEZIONE 2 - PIAO 2024/2026 Pubblicato il 08/02/2024(164,65 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/Sezione2Piaodelibera2024.pdf",
+                      "name": "SEZIONE 2 - PIAO 2024/2026 Pubblicato il 08/02/2024(164,65 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO 1 SEZIONE 2 PIAO 2024-2026 Pubblicato il 08/02/2024(92,16 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/06-A1.pdf",
+                      "name": "ALLEGATO 1 SEZIONE 2 PIAO 2024-2026 Pubblicato il 08/02/2024(92,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALEGATO 2 SEZIONE 2 PIAO 2024-2026 Pubblicato il 08/02/2024(337,81 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/06-A2.pdf",
+                      "name": "ALEGATO 2 SEZIONE 2 PIAO 2024-2026 Pubblicato il 08/02/2024(337,81 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIAO 2024-2026 Pubblicato il 08/02/2024(146,2 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2024-2026delibera_004.pdf",
+                      "name": "APPROVAZIONE PIAO 2024-2026 Pubblicato il 08/02/2024(146,2 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO PIAO 2024-2026 Pubblicato il 08/02/2024(402,67 KB) ALLEGATO PIAO 2024-2026 Pubblicato il 08/02/2024(402,67 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/07-A1_003.pdf",
+                      "name": "ALLEGATO PIAO 2024-2026 Pubblicato il 08/02/2024(402,67 KB) ALLEGATO PIAO 2024-2026 Pubblicato il 08/02/2024(402,67 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE PIAO 2024-2026 Pubblicato il 08/02/2024(146,2 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2024-2026delibera_003.pdf",
+                      "name": "APPROVAZIONE PIAO 2024-2026 Pubblicato il 08/02/2024(146,2 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO PIAO 2024-2026 Pubblicato il 08/02/2024(402,67 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/07-A1_002.pdf",
+                      "name": "ALLEGATO PIAO 2024-2026 Pubblicato il 08/02/2024(402,67 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "NOMINA REFERENTE PORTALE PIAO Pubblicato il 08/11/2022(719,67 KB)",
+            "NOMINA REFERENTE PORTALE PIAO Pubblicato il 08/11/2022(719,67 KB)",
+            "PIAO 26/28 PIANO PERFORMANCE Pubblicato il 29/07/2026(518,24 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "002133",
@@ -50071,12 +52457,438 @@
       "name": "Stroppiana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.stroppiana.vc.it/Home/Menu?IDVoceMenu=168712",
-      "discovered_at": "2026-12-21T08:57:39+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:03:56+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168790"
+          ],
+          "editions": [
+            {
+              "period": "2012",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2012 Pubblicato il 28/04/2014(352,21 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/BilanciodiPrevisione2012.pdf",
+                      "name": "Bilancio di Previsione 2012 Pubblicato il 28/04/2014(352,21 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2011",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2011 Pubblicato il 28/04/2014(220,67 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/BilanciodiPrevisione2011.pdf",
+                      "name": "Bilancio di Previsione 2011 Pubblicato il 28/04/2014(220,67 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2010",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2010 Pubblicato il 28/04/2014(325,71 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/BilanciodiPrevisione2010.pdf",
+                      "name": "Bilancio di Previsione 2010 Pubblicato il 28/04/2014(325,71 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168790"
+          ],
+          "editions": [
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2013 Pubblicato il 28/04/2014(438,81 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-RENDICONTO2013.pdf",
+                      "name": "Rendiconto 2013 Pubblicato il 28/04/2014(438,81 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2012",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2012 Pubblicato il 28/04/2014(510,04 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/RENDICONTO2012.pdf",
+                      "name": "Rendiconto 2012 Pubblicato il 28/04/2014(510,04 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2011",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo 2011 Pubblicato il 28/04/2014(447,37 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/BilancioConsuntivo2011.pdf",
+                      "name": "Bilancio Consuntivo 2011 Pubblicato il 28/04/2014(447,37 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168811"
+          ],
+          "editions": [
+            {
+              "period": "2017",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI ANNO 2017 Pubblicato il 03/01/2018(77,34 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/Pagamenti2017-ComunediStroppiana.CSV",
+                      "name": "PAGAMENTI ANNO 2017 Pubblicato il 03/01/2018(77,34 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2016",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI ANNO 2016 Pubblicato il 11/01/2017(73,85 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/Pagamenti2016-ComunediStroppiana.CSV",
+                      "name": "PAGAMENTI ANNO 2016 Pubblicato il 11/01/2017(73,85 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168798"
+          ],
+          "editions": [
+            {
+              "period": "2021-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI - 4\u00B0 TRIMESTRE 2021 Pubblicato il 18/01/2022(85,1 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-TempestivitaPagamenti-4T.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI - 4\u00B0 TRIMESTRE 2021 Pubblicato il 18/01/2022(85,1 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI - 3\u00B0 TRIMESTRE 2021 Pubblicato il 08/10/2021(76,21 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-TempestivitaPagamenti-3T.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI - 3\u00B0 TRIMESTRE 2021 Pubblicato il 08/10/2021(76,21 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI - 2\u00B0 TRIMESTRE 2021 Pubblicato il 01/07/2021(76,24 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-TempestivitaPagamenti-2T.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI - 2\u00B0 TRIMESTRE 2021 Pubblicato il 01/07/2021(76,24 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168789"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 2,
+          "withheld_formats": [
+            "DOC",
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168766"
+          ],
+          "editions": [],
+          "without_period": [
+            "DOTAZIONE ORGANICA Pubblicato il 02/10/2025(37,33 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168792"
+          ],
+          "editions": [],
+          "without_period": [
+            "PATRIMONIO IMMOBILIARE FABBRICATI Pubblicato il 26/04/2017(475,67 KB)",
+            "PATRIMONIO IMMOBILIARE TERRENI Pubblicato il 26/04/2017(476,51 KB)",
+            "Deliberazione G.C. n. 19 del 12/03/2025 Pubblicato il 26/03/2025(1,11 MB)",
+            "Deliberazione G.C. n. 20 del 12/03/2025 Pubblicato il 26/03/2025(2,2 MB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168819"
+          ],
+          "editions": [
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Documento Unico di Programmazione Semplificato 2019-2021 Pubblicato il 10/04/2019(4,24 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-DUPS2019-2021.pdf",
+                      "name": "Documento Unico di Programmazione Semplificato 2019-2021 Pubblicato il 10/04/2019(4,24 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168735"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERAZIONE CONSIGLIO COMUNALE N. 5 2024 Pubblicato il 06/03/2024(730,03 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/deliberazionen52024.pdf",
+                      "name": "DELIBERAZIONE CONSIGLIO COMUNALE N. 5 2024 Pubblicato il 06/03/2024(730,03 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RELAZIONE. MODIFICAZIONE AL VIGENTE P.R.G.U. Pubblicato il 07/03/2024(3,16 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/modificaprgcRELAZIONE.doc",
+                      "name": "RELAZIONE. MODIFICAZIONE AL VIGENTE P.R.G.U. Pubblicato il 07/03/2024(3,16 MB)",
+                      "format": "DOC"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168736"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "002148",

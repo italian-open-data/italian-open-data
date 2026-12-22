@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T22:39:51+00:00",
-  "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T22:40:00+00:00",
+  "generated_at": "2026-12-22T01:21:21+00:00",
+  "reference_date": "2026-12-22",
+  "links_checked_at": "2026-12-22T01:21:28+00:00",
   "municipalities": [
     {
       "istat_code": "003001",
@@ -33833,19 +33833,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/003-novara/003103-nebbiuno",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 30,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 7,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 26,
       "links_working": 0,
       "datasets": [
         {
@@ -33894,16 +33896,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/003-novara/003103-nebbiuno/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/anno2021annualeCertificazioneTempiPagamentoDcpm22-9-14.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/Pagamenti2022-ComunediNebbiuno.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/Datipagamentoanno2022-ComunediNebbiuno.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -33913,16 +33956,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/003-novara/003103-nebbiuno/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/_2_trim_attestazione_tempestivita.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/3_trim_attestazione_tempestivita_pagamenti.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/2trimattestazionetempestivitapagamenti.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -33932,16 +34016,50 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/003-novara/003103-nebbiuno/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95571",
+              "outcome": "broken_link",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "None of the links works: fix or replace them.",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -33951,16 +34069,67 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/003-novara/003103-nebbiuno/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/modello_2023_C_4835_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/PIAO2024-2026_allegatoDeliberaGC36-2024_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/modello_2024_C_4835_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/GC-2024-00036.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/GC-2025-00035-A1.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -33970,16 +34139,77 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2017-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/003-novara/003103-nebbiuno/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/presenzemaggio2017.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/giugnoluglio2017.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e17090712490.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e17100412250.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/ottobre2017.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/novembre2017.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/dicembre2017.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -33989,16 +34219,62 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2015",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/003-novara/003103-nebbiuno/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/inventario2013.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/DG52-2014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/NEBBIUNO_2015_nota_CONTO_PATRIMONIO_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/REGISTRINVENTARIO2015.zip",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -34008,16 +34284,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2014",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/003-novara/003103-nebbiuno/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/PianoTriennale14-16SCHEDA2.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/PianoTriennale14-16SCHEDA1_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/PianoTriennale14-16SCHEDA3.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -34027,14 +34344,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/003-novara/003103-nebbiuno/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -34044,14 +34364,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/003-novara/003103-nebbiuno/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",

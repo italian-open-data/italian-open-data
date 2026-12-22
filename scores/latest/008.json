@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T22:39:51+00:00",
-  "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T22:40:00+00:00",
+  "generated_at": "2026-12-22T01:21:21+00:00",
+  "reference_date": "2026-12-22",
+  "links_checked_at": "2026-12-22T01:21:28+00:00",
   "municipalities": [
     {
       "istat_code": "008001",
@@ -21310,19 +21310,21 @@
       "region": "Liguria",
       "size_class": "small",
       "directory": "territories/07-liguria/008-imperia/008030-dolcedo",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 1,
+      "missing": 10,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 2,
       "links_working": 0,
       "datasets": [
         {
@@ -21333,8 +21335,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -21342,7 +21345,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -21352,8 +21357,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -21361,7 +21367,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -21371,8 +21379,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -21380,7 +21389,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -21390,8 +21401,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -21399,7 +21411,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -21409,8 +21423,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -21418,7 +21433,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -21428,8 +21445,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -21437,7 +21455,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -21447,8 +21467,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -21456,7 +21477,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -21466,16 +21489,52 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.dolcedo.im.it/portals/1563/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-00246190086_Anno-2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.dolcedo.im.it/portals/1563/SiscomArchivio/8/BeniImmobili-Terreni_CF-00246190086_Anno-2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -21504,14 +21563,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -21521,14 +21583,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -21538,8 +21603,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -21547,7 +21613,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/008-imperia/008030-dolcedo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Integrated activity and organisation plan (PIAO)\u0022 as PDF."
+          ]
         },
         {
           "id": "B01",

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T22:39:51+00:00",
-  "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T22:40:00+00:00",
+  "generated_at": "2026-12-22T01:21:21+00:00",
+  "reference_date": "2026-12-22",
+  "links_checked_at": "2026-12-22T01:21:28+00:00",
   "municipalities": [
     {
       "istat_code": "109001",
@@ -6595,9 +6595,9 @@
               "failing_since": "2026-12-21T12:53:46+00:00"
             },
             {
-              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797857115",
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797901067",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T12:53:46+00:00"
+              "failing_since": "2026-12-22T01:21:28+00:00"
             },
             {
               "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2025.pdf",
@@ -6610,9 +6610,9 @@
               "failing_since": "2026-12-21T12:53:46+00:00"
             },
             {
-              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797857112",
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797901064",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T12:53:46+00:00"
+              "failing_since": "2026-12-22T01:21:28+00:00"
             },
             {
               "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2026.pdf",
@@ -6670,9 +6670,9 @@
           "record_file": "territories/11-marche/109-fermo/109012-monsampietro-morico/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797857127",
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797901080",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T12:53:46+00:00"
+              "failing_since": "2026-12-22T01:21:28+00:00"
             },
             {
               "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/4.-Parere-su-Rendiconto-2023.pdf",
@@ -6685,9 +6685,9 @@
               "failing_since": "2026-12-21T12:53:46+00:00"
             },
             {
-              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797857124",
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797901077",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T12:53:46+00:00"
+              "failing_since": "2026-12-22T01:21:28+00:00"
             },
             {
               "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2024-1.pdf",
@@ -6700,9 +6700,9 @@
               "failing_since": "2026-12-21T12:53:46+00:00"
             },
             {
-              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797857121",
+              "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797901073",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-21T12:53:46+00:00"
+              "failing_since": "2026-12-22T01:21:28+00:00"
             },
             {
               "url": "https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2025.pdf",

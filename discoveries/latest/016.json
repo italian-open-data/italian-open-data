@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2880,10 +2880,10 @@
       "name": "Almenno San Salvatore",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsalmennosansal/portale/gente77/consultaanticorruzione.aspx?P=6300",
-      "discovered_at": "2026-12-21T12:49:41+00:00",
+      "discovered_at": "2026-12-22T01:19:15+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": [
         {

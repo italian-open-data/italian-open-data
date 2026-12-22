@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11802,10 +11802,10 @@
       "name": "Capriano del Colle",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscaprianodelcolle/portale/trasparenza/consultaanticorruzione.aspx?ANNO=2026",
-      "discovered_at": "2026-12-21T12:49:46+00:00",
+      "discovered_at": "2026-12-22T01:19:18+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": [
         {
@@ -46501,10 +46501,10 @@
       "name": "Padenghe sul Garda",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmspadenghesulgarda/portale/trasparenza/consultaanticorruzione.aspx",
-      "discovered_at": "2026-12-21T12:49:51+00:00",
+      "discovered_at": "2026-12-22T01:19:31+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": [
         {
@@ -59533,10 +59533,10 @@
       "name": "Rodengo Saiano",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsrodengosaiano/servizionline.aspx",
-      "discovered_at": "2026-12-21T12:49:57+00:00",
+      "discovered_at": "2026-12-22T01:19:33+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": [
         {
@@ -63018,10 +63018,10 @@
       "name": "Soiano del Lago",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmssoianodellago/portale/trasparenza/consultaanticorruzione.aspx?ANNO=2026",
-      "discovered_at": "2026-12-21T12:49:58+00:00",
+      "discovered_at": "2026-12-22T01:19:46+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": [
         {

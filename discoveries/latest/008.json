@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -12162,12 +12162,178 @@
       "name": "Dolcedo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.dolcedo.im.it/Home/Menu?IDVoceMenu=156095",
-      "discovered_at": "2026-12-21T09:33:43+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:11:56+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156157"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156157"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156169"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156171"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156156"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156132"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156134"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156159"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BeniImmobili-Fabbricati_CF-00246190086_Anno-2023 Pubblicato il 16/07/2024(2,37 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.dolcedo.im.it/portals/1563/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-00246190086_Anno-2023.pdf",
+                      "name": "BeniImmobili-Fabbricati_CF-00246190086_Anno-2023 Pubblicato il 16/07/2024(2,37 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BeniImmobili-Terreni_CF-00246190086_Anno-2023 Pubblicato il 16/07/2024(4,72 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.dolcedo.im.it/portals/1563/SiscomArchivio/8/BeniImmobili-Terreni_CF-00246190086_Anno-2023.pdf",
+                      "name": "BeniImmobili-Terreni_CF-00246190086_Anno-2023 Pubblicato il 16/07/2024(4,72 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156174"
+          ],
+          "editions": [],
+          "without_period": [
+            "COMUNICAZIONE FINANZIAMENTO EX ART. 1, C. 107, L. 145/2018 Pubblicato il 02/05/2019(146,83 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156113"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156114"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156118",
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156180",
+            "https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156141"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "008035",

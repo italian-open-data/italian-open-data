@@ -3,14 +3,14 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Graffignana"
+landing_page: https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1211649
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "The section exists in 'Amministrazione trasparente' (platform maggioli-jcitygov) but lists no publication. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

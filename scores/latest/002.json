@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T22:39:51+00:00",
-  "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T22:40:00+00:00",
+  "generated_at": "2026-12-22T01:21:21+00:00",
+  "reference_date": "2026-12-22",
+  "links_checked_at": "2026-12-22T01:21:28+00:00",
   "municipalities": [
     {
       "istat_code": "002002",
@@ -25493,20 +25493,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002062-ghislarengo",
-      "census_progress": 0,
+      "publication_index": 7.9,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 7.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 3,
+      "missing": 8,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 9,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -25516,8 +25518,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -25525,7 +25528,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -25535,8 +25540,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -25544,7 +25550,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -25554,8 +25562,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -25563,7 +25572,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -25573,16 +25584,67 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/ITP_2TRIM2024.png",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/STOCKIITRIM2024.png",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/ITP3TRIM2024.png",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/STOCKIIITRIM2024.png",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/ITP_2024.png",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -25592,16 +25654,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -25611,16 +25702,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2019",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/modello_2015_C_3364_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/modello_2016_C_3364_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.ghislarengo.vc.it/portals/1480/SiscomArchivio/8/GC-2019-00025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -25630,8 +25762,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -25639,7 +25772,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -25649,8 +25784,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -25658,7 +25794,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -25668,8 +25806,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -25677,7 +25816,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -25687,14 +25828,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -25704,14 +25848,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002062-ghislarengo/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -28489,20 +28636,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002070-lignana",
-      "census_progress": 0,
+      "publication_index": 4.4,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 4.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 8,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 24,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -28512,16 +28661,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/BILANCIO202420252026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/BILANCIO202520262027.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CC-2026-00003-A4.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -28531,16 +28721,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CONTOCONSUNTIVO2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/GC-2025-00014-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CONTOCONSUNTIVO2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -28550,16 +28781,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Pagamenti2024-ComunediLignanaal30092024.xlsx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Pagamenti2025-ComunediLignana.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Pagamenti2026-ComunediLignanaal30settembre2026.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -28569,16 +28841,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/INDICATORETEMPESTIVITAPAGAMENTI1Trimestre2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/INDICATORETEMPESTIVITAPAGAMENTI2Trimestre2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/INDICATORETEMPESTIVITAPAGAMENTI3Trimestre2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -28588,16 +28901,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2013",
+          "latest_available_period": "2013",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -28607,16 +28950,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CONTOANNUALEDELPERSONALE2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/CONTOANNUALEDELPERSONALE2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/modello_2025_C_3824_1_RALN.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -28626,16 +29010,77 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Dicembre%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Novembre%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Ottobre%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Marzo%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Febbraio%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Gennaio%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/Tassi%20assenza%20personale%20Aprile%202026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -28645,16 +29090,47 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.lignana.vc.it/portals/1648/SiscomArchivio/8/BENIIMMOBILI2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -28664,8 +29140,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -28673,7 +29150,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -28683,14 +29162,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -28700,14 +29182,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -28717,8 +29202,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -28726,7 +29212,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002070-lignana/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Integrated activity and organisation plan (PIAO)\u0022 as PDF."
+          ]
         },
         {
           "id": "B01",
@@ -31067,20 +31555,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002079-moncrivello",
-      "census_progress": 0,
+      "publication_index": 6,
+      "coverage_index": 11.1,
+      "census_progress": 30,
       "categories": {
-        "A": null,
+        "A": 6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 4,
+      "missing": 5,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 8,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -31128,8 +31618,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -31137,7 +31628,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002079-moncrivello/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -31147,8 +31640,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -31156,7 +31650,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002079-moncrivello/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -31166,16 +31662,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2013",
+          "latest_available_period": "2013",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002079-moncrivello/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -31185,8 +31711,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -31194,7 +31721,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002079-moncrivello/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -31204,16 +31733,47 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2014-Q1",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002079-moncrivello/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/Gennaio2014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -31223,8 +31783,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -31232,7 +31793,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002079-moncrivello/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -31242,16 +31805,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002079-moncrivello/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/DUP2021-2023_001.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/DUP2022-2024_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/DUP2023-2025_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -31261,14 +31865,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002079-moncrivello/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -31278,14 +31885,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002079-moncrivello/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/ordinanzadivietodipascolo.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/Vademecum.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.moncrivello.vc.it/portals/1354/SiscomArchivio/8/Determinazionen742del12marzo2019-RegionePiemonte.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",
@@ -41143,20 +41783,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002113-rimella",
-      "census_progress": 0,
+      "publication_index": 4.4,
+      "coverage_index": 8.3,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 4.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 4,
+      "missing": 8,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 8,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -41166,8 +41808,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -41175,7 +41818,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -41185,8 +41830,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -41194,7 +41840,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -41204,8 +41852,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -41213,7 +41862,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -41223,16 +41874,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/tempestivitpagamentianno2021_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/tempestivitpagamentianno2022.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/tempesticitpagamentianno2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -41242,16 +41934,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021",
+          "latest_available_period": "2021",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -41261,8 +41983,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -41270,7 +41993,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -41280,8 +42005,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -41289,7 +42015,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -41299,8 +42027,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -41308,7 +42037,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -41318,8 +42049,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -41327,7 +42059,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -41337,14 +42071,47 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/REGOLAMENTOEDILIZIO.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/PIANODELDECOROURBANO.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/cartadiSintesiPRGCRimella.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -41354,14 +42121,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -41371,16 +42141,47 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002113-rimella/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.rimella.vc.it/portals/1593/SiscomArchivio/8/Allegato1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -46611,17 +47412,19 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002127-sali-vercellese",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
-      "missing": 0,
+      "missing": 11,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
@@ -46634,8 +47437,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -46643,7 +47447,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -46653,8 +47459,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -46662,7 +47469,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -46672,8 +47481,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -46681,7 +47491,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -46691,8 +47503,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -46700,7 +47513,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -46710,8 +47525,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -46719,7 +47535,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -46729,8 +47547,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -46738,7 +47557,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -46748,8 +47569,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -46757,7 +47579,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -46767,8 +47591,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -46776,7 +47601,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -46786,8 +47613,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -46795,7 +47623,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -46805,14 +47635,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -46822,14 +47655,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002127-sali-vercellese/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -47743,19 +48579,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 33.3,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 6,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 25,
       "links_working": 0,
       "datasets": [
         {
@@ -47804,16 +48642,47 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/Importopagamentiart41,c1,DL66-2014perlanno2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -47823,16 +48692,62 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q2",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/Tempestivita_primo_trimestre_2024_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/primo_trimestre_2024_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/secondo_trimestre_2024_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/Tempestivita_secondo_trimestre_2024_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -47842,8 +48757,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -47851,7 +48767,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -47861,16 +48779,82 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2024-2026delibera_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/07-A1_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/ApprovazionePIAO2025_2027_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2025-2027allegato_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/DELIBAPPROVaggiornamentoPIAO_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/DELIBERAPIAO_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2026-2028_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/deliberaaggiornamentoPIAO2026-2028_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -47880,8 +48864,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -47889,7 +48874,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -47899,16 +48886,47 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/2024-ELENCOFABBRICATIETERRENI2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -47918,16 +48936,52 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/programmatriennaleopereLLPP2022-2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/06-ALLEGATOB.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -47937,14 +48991,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -47954,14 +49011,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -47971,16 +49031,87 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 9,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002131-san-germano-vercellese/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/SEZIONE2SANGERMANOVERCELLESE2024-2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/Sezione2Piaodelibera2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/06-A1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2025-2027allegato_004.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/ApprovazionePIAO2025_2027_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/DELIBAPPROVaggiornamentoPIAO_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/DELIBERAPIAO_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/PIAO2026-2028_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.sangermanovercellese.vc.it/portals/1658/SiscomArchivio/8/deliberaaggiornamentoPIAO2026-2028_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -52344,20 +53475,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/002-vercelli/002142-stroppiana",
-      "census_progress": 0,
+      "publication_index": 10.2,
+      "coverage_index": 12.5,
+      "census_progress": 26.7,
       "categories": {
-        "A": null,
+        "A": 10.2,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 7,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 15,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -52367,16 +53500,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2012",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002142-stroppiana/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/BilanciodiPrevisione2010.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/BilanciodiPrevisione2011.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/BilanciodiPrevisione2012.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -52386,16 +53560,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2013",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002142-stroppiana/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/BilancioConsuntivo2011.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/RENDICONTO2012.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-RENDICONTO2013.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -52405,16 +53620,52 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2017-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002142-stroppiana/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/Pagamenti2016-ComunediStroppiana.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/Pagamenti2017-ComunediStroppiana.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -52424,16 +53675,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002142-stroppiana/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-TempestivitaPagamenti-2T.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-TempestivitaPagamenti-3T.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-TempestivitaPagamenti-4T.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -52443,16 +53735,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/002-vercelli/002142-stroppiana/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -52519,16 +53840,47 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2019",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002142-stroppiana/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/STROPPIANA-DUPS2019-2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -52538,14 +53890,42 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002142-stroppiana/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/deliberazionen52024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.stroppiana.vc.it/portals/1628/SiscomArchivio/8/modificaprgcRELAZIONE.doc",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -52555,14 +53935,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/002-vercelli/002142-stroppiana/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",

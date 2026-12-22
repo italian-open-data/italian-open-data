@@ -2,7 +2,7 @@
 
 # Discoveries
 
-Updated 2026-12-21 20:36 UTC · 1949 municipalities · sections map v0.1
+Updated 2026-12-22 00:47 UTC · 1949 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in each municipality's *Amministrazione trasparente*. These are **proposals**: a person checks them before they become records.
 
@@ -50,10 +50,10 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Lombriasco | **2026** PDF | ≠ | ∅ | **2026-Q3** PDF | **2026** CSV+HTML | **2027** DOC+PDF | **2024*** PDF | **2026** PDF | **2025** PDF | **current** JPG+PDF+ZIP | **current** PDF | **2026** PDF+ZIP |
 | Marentino | ≠ | ≠ | **2026-Q3** CSV | **2026-Q1** PDF | – | **2026** PDF | **2026-Q3** PDF | **2021** PDF | **2026** PDF | **current** PDF | ∅ | **2024** PDF |
 | Mezzenile | ∅ | ∅ | **2025*** PDF | **2025-Q4** PDF | ∅ | **2024** PDF | **2025*** PDF | **2024** CSV | **2019** PDF | **current** JPG+PDF | ∅ | **2026** PDF |
-| Mombello di Torino | transparency root: HTTP 401 | | | | | | | | | | | |
+| Mombello di Torino | ∅ | ∅ | **2026-Q3** CSV | ∅ | ∅ | **2025** PDF | **2026-Q3** PDF | **2024** PDF | **2021** PDF | ∅ | ∅ | **2026** PDF |
 | Monastero di Lanzo | ∅ | ∅ | **2022*** CSV | **2026-Q3** PDF | (no period) | – | ∅ | (no period) | ? | **current** PDF | ∅ | ≠ |
 | Moncalieri | – | – | **2026-Q3** PDF | **2026*** PDF | **2027** | **2026** PDF | **2026*** PDF | **2025** XLSX | **2027** P7M+PDF | **current** ODS+PDF+ZIP | **current** DOC+P7M+PDF | **2026** PDF |
-| Moriondo Torinese | transparency root: HTTP 401 | | | | | | | | | | | |
+| Moriondo Torinese | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ≠ |
 | None | ∅ | ∅ | **2025*** CSV | **2026*** PDF | **2026** CSV+HTML | **2023** PDF | **2026*** PDF | (no period) | **2023** PDF | **current** PDF | ∅ | **2025** PDF |
 | Orbassano | **2026** PDF | **2025** PDF | **2026-Q3** PDF | **2026-Q3** PDF | **2027** | **2026** DOC+PDF+ZIP | **2026*** PDF | **2024** PDF | **2022** PDF | ∅ | **current** PDF | **2026** DOC+PDF+ZIP |
 | Osasio | ∅ | ∅ | **2026-Q3** CSV | ∅ | ∅ | **2024** PDF | ∅ | (no period) | ∅ | **current** JPG+PDF | **current** PDF | ≠ |
@@ -127,12 +127,12 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Fobello | **2015** PDF | **2014** PDF | ∅ | **2019*** P7M+PDF | ∅ | ∅ | ∅ | ∅ | **2022** PDF | **current** PDF | ∅ | ≠ |
 | Formigliana | **2024** PDF | **2015** PDF | **2018*** CSV | **2026-Q3** PDF | **2026** CSV+HTML | ∅ | **2011*** PDF | (no period) | (no period) | **current** DOC+PDF | ∅ | **2025** PDF |
 | Gattinara | **2024** PDF | **2021** PDF | **2025-Q3** PDF | **2026-Q3** PDF | **2026** PDF | **2024** PDF | **2026*** PDF | (no period) | **2025** PDF | **current** DOC+JPG+P7M+PDF | **current** PDF | **2025** PDF |
-| Ghislarengo | transparency root: HTTP 401 | | | | | | | | | | | |
+| Ghislarengo | ∅ | ∅ | ∅ | **2024-Q4** PNG | **2025** HTML | **2019** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | ≠ |
 | Greggio | transparency root: HTTP 403 | | | | | | | | | | | |
 | Lenta | **2023** PDF | ≠ | **2020*** XLS | **2023-Q3** PDF | ∅ | ∅ | ∅ | (no period) | ∅ | **current** PDF | ∅ | ∅ |
-| Lignana | transparency root: HTTP 401 | | | | | | | | | | | |
+| Lignana | **2026** PDF | **2025** PDF | **2026-Q3** CSV | **2025-Q3** PDF | **2013** PDF | **2025** PDF | **2026*** PDF | **2024** PDF | ∅ | ∅ | ∅ | ∅ |
 | Mollia | ∅ | ∅ | **2025*** CSV | ∅ | **2026** PDF | **2025** PDF | ∅ | **2017** PDF | **2020** PDF | **current** PDF | ∅ | **2024** PDF |
-| Moncrivello | transparency root: HTTP 401 | | | | | | | | | | | |
+| Moncrivello | ≠ | ≠ | ∅ | ∅ | **2013** PDF | ∅ | **2014*** PDF | ∅ | **2023** PDF | ∅ | **current** PDF | ≠ |
 | Olcenengo | ? | ? | **2022-Q2** PDF | **2023-Q4** DOC | ∅ | **2024** P7M+PDF | **2024*** PDF | (no period) | **2017** PDF | **current** PDF | ∅ | ≠ |
 | Palazzolo Vercellese | – | – | **2024-Q1** CSV | **2026-Q3** PDF | **2021** DOC+PDF | **2024** PDF | **2026*** PDF | **2025** PDF | **2023** XLS | **current** DOC+PDF+ZIP | ∅ | ≠ |
 | Pertengo | **2012** PDF | **2013** PDF | **2017*** CSV | **2023-Q1** PDF | **2026** CSV+HTML | **2025** PDF | **2018*** PDF | (no period) | **2019** PDF | **current** PDF | **current** PDF | **2026** PDF+XLS |
@@ -140,18 +140,18 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Prarolo | ≠ | **2015** PDF | **2023*** CSV | **2026*** XLS | ∅ | **2024** PDF | **2026-Q2** PDF | **2024** PDF | ∅ | **current** PDF | ∅ | **2026** PDF |
 | Quarona | **2025** PDF | **2015** PDF | **2026*** CSV | **2026*** XLS | (no period) | **2026** PDF | **2026*** PDF | **2024** PDF | **2019** PDF | **current** P7M+PDF+ZIP | ∅ | **2026** PDF |
 | Rassa | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
-| Rimella | transparency root: HTTP 401 | | | | | | | | | | | |
+| Rimella | ∅ | ∅ | ∅ | **2023*** PDF | **2021** PDF | ∅ | ∅ | ∅ | ∅ | **current** PDF | ∅ | **2022** PDF |
 | Roasio | **2023** PDF | **2016** PDF | **2026-Q3** XLSX | **2026-Q3** XLSX | **2026** CSV+HTML | **2024** PDF | **2025*** PDF | (no period) | **2025** PDF+XLSX | **current** PDF+XLS | **current** PDF | **2023** PDF |
 | Ronsecco | **2026** PDF+ZIP | **2025** PDF | **2026-Q3** PDF | **2026-Q3** PDF | **2026** PDF | **2023** PDF | **2025-Q1** DOC | **2024** PDF | **2023** PDF | **current** PDF | ∅ | **2026** PDF |
 | Rovasenda | ? | ? | **2026-Q1** XLS | **2024*** PNG | (no period) | **2025** PDF | **2024*** PDF | ∅ | ∅ | **current** PDF | ∅ | **2026** PDF |
 | Salasco | ∅ | ∅ | **2026-Q3** CSV | **2026-Q3** PDF | **2026** CSV+HTML | **2026** PDF | **2024*** PDF | (no period) | ∅ | **current** PDF | ∅ | **2024** PDF |
-| Sali Vercellese | transparency root: HTTP 401 | | | | | | | | | | | |
-| San Germano Vercellese | transparency root: HTTP 401 | | | | | | | | | | | |
+| Sali Vercellese | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ≠ |
+| San Germano Vercellese | ? | ? | **2023*** PDF | **2024-Q2** PDF | ∅ | **2026** PDF | ∅ | **2024** PDF | **2023** PDF | ∅ | ∅ | **2026** PDF |
 | Santhia' | **2026** PDF | **2025** PDF | **2024*** PDF | **2026-Q3** PDF | ∅ | **2024** PDF | **2026*** PDF+XLSX | **2023** XLS | **2026** PDF | **current** P7M+PDF+RAR+ZIP | **current** PDF | **2023** PDF |
 | Scopa | **2026** PDF | **2025** ZIP | ∅ | **2024*** PDF+XLS | ∅ | (no period) | ∅ | ∅ | **2026** P7M+PDF | **current** P7M+PDF | ∅ | **2026** P7M+PDF |
 | Scopello | ? | ? | **2026*** CSV | **2026-Q3** PDF | **2020** XLSX | **2020** PDF | **2025*** PDF | **2022** PDF+XLS | **2023** PDF | **current** P7M+PDF | **current** PDF | **2023** PDF |
 | Serravalle Sesia | **2014** ZIP | **2014** XLS | **2026-Q3** PDF | **2026*** XLSX | **2026** CSV+HTML | **2026** PDF | **2026*** PDF | **2024** PDF | **2026** PDF | **current** PDF | **current** PDF | **2026** PDF |
-| Stroppiana | transparency root: HTTP 401 | | | | | | | | | | | |
+| Stroppiana | **2012** PDF | **2013** PDF | **2017*** CSV | **2021-Q4** PDF | **2025** DOC+PDF | (no period) | – | (no period) | **2019** PDF | **current** DOC+PDF | ∅ | – |
 | Trino | **2026** PDF | **2019** PDF | **2026-Q2** PDF | **2026-Q2** DOCX | **2021** XLS | **2026** PDF | **2024*** PDF | **2025** PDF | **2025** PDF | **current** P7M+PDF+RAR | ∅ | **2026** PDF |
 | Tronzano Vercellese | ≠ | ≠ | **2025*** CSV | ∅ | **2025** PDF | **2025** PDF | **2026*** PDF | **2025** PDF | **2026** PDF | **current** PDF+ZIP | **current** DOC+PDF | ≠ |
 | Valduggia | **2026** PDF | **2026** PDF | **2026-Q1** PDF | **2026-Q1** PDF | **2024** PDF | **2026** PDF | **2020*** PDF | – | **2023** PDF | **current** PDF | ∅ | **2026** PDF |
@@ -169,7 +169,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Gozzano | **2025** PDF | **2024** PDF | **2023*** XLS | **2026*** PDF | ∅ | **2026** PDF | **2026-Q3** XLS | **2025** PDF | **2025** PDF | **current** PDF+XLS | **current** PDF | **2026** PDF |
 | Invorio | **2016** ODT | **2021** PDF | **2026*** PDF+XLSX | **2026-Q3** PDF | **2012** PDF | **2026** PDF | **2026-Q2** PDF | **2023** XLS | ∅ | ∅ | **current** PDF | **2026** PDF |
 | Miasino | ∅ | ∅ | **2025*** CSV | **2026-Q3** JPEG+PDF | ∅ | ∅ | **2019*** PDF | **2023** CSV+PDF | **2024** PDF | **current** PDF | ∅ | **2026** PDF |
-| Nebbiuno | transparency root: HTTP 401 | | | | | | | | | | | |
+| Nebbiuno | – | – | **2022*** PDF | **2026*** PDF | **2026** CSV+HTML | **2025** PDF | **2017*** PDF | **2015** PDF+ZIP | **2014** PDF | ∅ | ∅ | ≠ |
 | Novara | **2026** PDF | **2025** ODS+PDF | **2026*** ODS+PDF | **2026-Q3** PDF | **2027** | **2026** PDF | **2026*** PDF | **2026** PDF | **2026** PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** PDF |
 | Oleggio Castello | **2022** PDF | ≠ | **2025-Q4** PDF | **2026-Q3** PDF | ∅ | **2025** PDF | – | ∅ | **2026** PDF | **current** JPG+P7M+PDF | **current** PDF | **2025** PDF |
 | Orta San Giulio | **2022** PDF | **2020** PDF | **2014*** PDF | **2025-Q3** PDF | **2026** CSV+HTML | **2024** PDF | **2024*** PDF | (no period) | **2021** PDF | **current** P7M+PDF | **current** PDF | ≠ |
@@ -210,8 +210,8 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Castagnito | ∅ | ∅ | **2025-Q4** CSV | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ |
 | Casteldelfino | ∅ | ∅ | **2025*** CSV | **2026-Q3** PDF | **2021** PDF | **2026** PDF | ∅ | ∅ | **2020** PDF | **current** PDF | ∅ | ≠ |
 | Castellinaldo | ∅ | ∅ | **2016*** CSV | **2026-Q2** PDF | **2026** CSV+HTML | **2025** PDF | ∅ | **2021** PDF | **2023** PDF | **current** ZIP | ∅ | **2025** PDF |
-| Castellino Tanaro | transparency root: HTTP 401 | | | | | | | | | | | |
-| Castelmagno | transparency root: HTTP 401 | | | | | | | | | | | |
+| Castellino Tanaro | – | – | **2020-Q4** XLSX | **2026-Q2** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | **current** PDF | ∅ | ≠ |
+| Castelmagno | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ≠ |
 | Castelnuovo di Ceva | ≠ | **2014** PDF | **2024*** CSV | **2026*** XLS | ∅ | **2025** PDF | **2019*** PDF | **2023** PDF+XLSX | **2021** DOCX | **current** PDF | **current** PDF+TIF | ≠ |
 | Castiglione Falletto | **2022** PDF | **2021** PDF | **2024*** CSV | **2025-Q4** PDF | **2026** PDF | **2023** PDF | **2024*** PDF | **2026** PDF | **2027** PDF | **current** PDF | **current** PDF | ≠ |
 | Castino | ≠ | ≠ | ∅ | **2024-Q3** PDF | (no period) | **2024** PDF | ∅ | **2025** PDF | **2022** PDF | ∅ | **current** PDF | ≠ |
@@ -230,9 +230,9 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Cravanzana | **2026** PDF | **2025** PDF | **2025*** CSV | ≠ | **2023** PDF | **2027** DOCX+PDF | **2024*** PNG | **2021** PDF | **2027** PDF | **current** P7M+PDF | **current** PDF+XLSX | **2027** DOCX |
 | Demonte | ∅ | ∅ | **2026-Q3** CSV | **2026-Q3** PDF | **2021** PDF | **2024** PDF | **2026*** PDF | **2026** PDF | **2026** PDF | **current** P7M+PDF | **current** PDF | ≠ |
 | Elva | – | – | **2024*** CSV | **2026-Q2** PDF | ∅ | (no period) | ∅ | (no period) | **2023** PDF | **current** P7M+PDF | **current** PDF | ≠ |
-| Entracque | transparency root: HTTP 401 | | | | | | | | | | | |
+| Entracque | ∅ | ∅ | **2025*** CSV | **2025-Q4** XLS | **2025** PDF | **2017** PDF | **2026*** PDF | **2026** PDF | **2026** PDF | ∅ | ∅ | ≠ |
 | Envie | **2026** ZIP | **2025** ZIP | **2025*** CSV | **2026-Q3** PDF | **2026** PDF | **2025** PDF | ∅ | **2026** PDF | **2026** PDF | **current** P7M+PDF+ZIP | **current** PDF+XLSX | ≠ |
-| Farigliano | transparency root: HTTP 401 | | | | | | | | | | | |
+| Farigliano | – | – | **2026-Q3** CSV | **2026-Q3** PDF | **2025** PDF | **2025** PDF | ∅ | (no period) | **2023** PDF | ∅ | ∅ | **2026** PDF |
 | Faule | **2024** PDF | **2022** PDF+ZIP | **2026-Q3** CSV | **2026-Q3** PDF | **2025** PDF | **2025** PDF | ∅ | **2026** PDF | **2024** PDF | **current** PDF | **current** PDF | ≠ |
 | Feisoglio | **2026** ZIP | **2025** ZIP | **2026-Q3** CSV | **2025-Q3** P7M | **2026** PDF | **2024** PDF | **2025*** ZIP | **2022** PDF | **2027** PDF | **current** PDF | **current** PDF+XLSX+ZIP | ≠ |
 | Fossano | **2027** PDF | **2025** PDF | **2026-Q3** CSV | **2026-Q3** CSV | **2027** | **2024** PDF | **2026-Q3** PDF | (no period) | ∅ | **current** P7M+PDF | **current** PDF | ≠ |
@@ -247,7 +247,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Lesegno | ≠ | ≠ | ∅ | **2026-Q1** PDF | ∅ | **2025** PDF | **2025*** PDF | (no period) | **2026** PDF | **current** PDF | **current** PDF | ≠ |
 | Levice | **2022** PDF | **2021** PDF | **2026-Q3** CSV | **2026-Q3** PDF | ∅ | **2022** PDF | ∅ | **2026** PDF | ∅ | **current** DOC+PDF | **current** PDF+XLSX | ≠ |
 | Limone Piemonte | transparency root: HTTP 403 | | | | | | | | | | | |
-| Lisio | transparency root: HTTP 401 | | | | | | | | | | | |
+| Lisio | ∅ | ∅ | **2018*** CSV | **2026-Q3** PDF | ∅ | **2022** PDF | ∅ | ∅ | **2022** PDF | ∅ | ∅ | **2022** PDF |
 | Macra | ∅ | ∅ | ∅ | **2026-Q3** PDF | **2026** CSV+HTML | ∅ | ∅ | **2025** PDF | ∅ | **current** PDF | ∅ | **2024** PDF |
 | Magliano Alpi | ∅ | ∅ | **2021*** PDF | **2025-Q1** PDF | ∅ | **2025** PDF+ZIP | **2026*** PDF | **2023** PDF | **2023** PDF | ∅ | ∅ | **2025** ZIP |
 | Mango | ≠ | **2023** PDF | **2025*** CSV | **2025-Q4** PDF | **2025** PDF | **2025** PDF | ∅ | ∅ | **2024** XLS | **current** PDF | **current** PDF | ≠ |
@@ -261,18 +261,18 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Monesiglio | **2024** PDF | **2025** PDF | **2023*** CSV+ZIP | **2026-Q3** PDF | **2026** PDF | **2024** PDF | **2024*** PDF | **2026** PDF | **2026** PDF | **current** PDF | **current** PDF+XLSX | ≠ |
 | Monforte d'Alba | **2026** PDF | **2025** PDF | **2025*** CSV | **2026-Q3** PDF | **2026** PDF | **2025** PDF | **2021-Q4** XLSX | (no period) | **2027** PDF | **current** P7M+PDF | **current** PDF+XLSX | **2027** PDF |
 | Monta' | **2025** PDF+XLS | **2024** PDF+XLS | (no period) | **2025-Q2** XLS | **2027** | **2023** PDF | ∅ | ∅ | **2026** P7M+PDF+ZIP | **current** PDF | **current** P7M+PDF | ≠ |
-| Montaldo di Mondovi | transparency root: HTTP 401 | | | | | | | | | | | |
+| Montaldo di Mondovi | ∅ | ∅ | ∅ | **2026-Q3** PDF | ∅ | **2025** PDF | **2026-Q1** PDF | ∅ | ∅ | ∅ | ∅ | **2024** DOCX |
 | Montelupo Albese | **2025** PDF | **2026** PDF | **2026-Q3** CSV | **2026-Q3** PDF | **2026** PDF | **2023** PDF | ∅ | **2021** PDF | **2027** PDF | **current** PDF | **current** PDF+XLSX | **2024** PDF |
 | Montemale di Cuneo | **2026** PDF+ZIP | **2025** ZIP | **2026-Q3** XLS | ∅ | **2026** PDF | ∅ | ∅ | **2024** PDF | **2027** PDF | **current** PDF | **current** PDF+XLSX | ≠ |
 | Monterosso Grana | **2024** ZIP | **2023** ZIP | **2023*** CSV+ZIP | **2023-Q2** PDF | ∅ | **2022** PDF | ∅ | **2026** PDF | **2026** PDF | **current** PDF | **current** PDF+XLSX | ≠ |
-| Montezemolo | transparency root: HTTP 401 | | | | | | | | | | | |
-| Monticello D'Alba | transparency root: HTTP 401 | | | | | | | | | | | |
+| Montezemolo | ? | ? | ∅ | **2026-Q3** PDF | **2013** PDF | ∅ | **2026*** XLS | **2023** PDF | **2021** PDF | ∅ | ∅ | **2025** PDF |
+| Monticello D'Alba | ∅ | ∅ | **2023*** CSV | ∅ | ∅ | ∅ | **2026*** PDF | ∅ | ∅ | ∅ | ∅ | ≠ |
 | Narzole | ∅ | ∅ | **2026-Q3** CSV | ≠ | **2014** PDF | **2024** PDF | **2026-Q3** PDF | **2014** PDF | **2026** PDF | **current** P7M+PDF+ZIP | ∅ | **2027** DOCX |
 | Neviglie | ≠ | **2025** PDF | ∅ | **2026-Q3** PDF | ∅ | (no period) | (no period) | ∅ | ∅ | ∅ | ∅ | **2026** PDF |
 | Niella Belbo | ∅ | ∅ | **2025*** PDF | ∅ | ∅ | ∅ | ∅ | (no period) | ∅ | ∅ | ∅ | ≠ |
 | Niella Tanaro | **2017** PDF | ≠ | **2025*** CSV | **2026-Q2** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | **current** PDF+ZIP | ∅ | ≠ |
 | Novello | **2022** PDF | **2021** PDF | **2025*** CSV | ∅ | **2026** PDF | **2023** PDF | ∅ | **2026** PDF | **2026** PDF | **current** PDF+ZIP | **current** PDF | ≠ |
-| Pamparato | transparency root: HTTP 401 | | | | | | | | | | | |
+| Pamparato | ∅ | ∅ | ∅ | (no period) | **2025** HTML | ∅ | ∅ | ∅ | **2023** PDF | ∅ | ∅ | ≠ |
 | Paroldo | – | – | **2024*** XLSX | – | **2026** CSV+HTML | **2025** PDF | **2026*** PDF | ∅ | ∅ | **current** PDF | ∅ | ≠ |
 | Perletto | **2024** ZIP | **2022** ZIP | **2023*** CSV | **2026-Q2** PDF | ∅ | **2019** PDF | ∅ | (no period) | ∅ | **current** PDF | ∅ | ≠ |
 | Peveragno | **2026** PDF | **2025** CSV+PDF | **2026-Q3** CSV | **2026-Q3** CSV | ∅ | ∅ | ∅ | **2026** P7M | ∅ | **current** DOC+P7M | ∅ | ∅ |
@@ -283,7 +283,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Piozzo | ∅ | ∅ | **2023*** CSV | **2025-Q3** XLS | **2025** HTML | **2026** PDF | ∅ | **2022** PDF | **2026** PDF | **current** P7M+PDF | ∅ | **2027** DOCX |
 | Pocapaglia | ? | ? | – | **2026-Q1** PDF | **2026** CSV+HTML | **2018** PDF | **2020-Q4** PDF | **2019** PDF | ∅ | **current** P7M+PDF | ∅ | **2026** PDF+XLSX |
 | Polonghera | **2026** PDF | **2025** PDF | **2026-Q3** PDF | – | **2026** PDF | **2025** PDF | **2026-Q3** PDF | **2026** XLSX | **2027** PDF | **current** JPG+PDF | **current** PDF | **2024** PDF |
-| Pradleves | transparency root: HTTP 401 | | | | | | | | | | | |
+| Pradleves | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ |
 | Prazzo | ∅ | ∅ | **2026-Q3** CSV | **2026-Q3** PDF | ∅ | ∅ | **2026-Q3** PDF | **2022** PDF | **2025** PDF | **current** P7M+PDF | **current** PDF | **2026** PDF+XLSX |
 | Priero | **2023** PDF+XLS | **2022** PDF | **2024*** CSV | **2024-Q3** XLS | (no period) | **2025** PDF | **2024*** PDF | (no period) | **2019** PDF | ∅ | ∅ | **2024** PDF |
 | Priola | – | – | ∅ | – | ∅ | **2025** PDF | ∅ | **2025** XLSX | **2024** PDF | **current** PDF | **current** PDF | ≠ |
@@ -292,7 +292,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Roaschia | ? | ? | **2026-Q3** CSV | **2026-Q3** PDF | ∅ | **2026** PDF | **2025*** PDF | **2025** PDF | **2024** PDF | **current** PDF | ∅ | ≠ |
 | Roascio | ≠ | **2023** PDF | ∅ | **2024-Q4** PDF | ∅ | ∅ | ∅ | ∅ | **2023** PDF | ∅ | **current** DOC+PDF | ≠ |
 | Robilante | ≠ | **2014** PDF | **2025*** CSV | **2026*** PDF | **2025** DOC+PDF | **2025** PDF | **2025*** PDF | **2023** PDF | ∅ | **current** PDF+ZIP | **current** PDF | **2024** PDF |
-| Roburent | transparency root: HTTP 401 | | | | | | | | | | | |
+| Roburent | ∅ | ∅ | ∅ | **2025-Q1** PDF | ∅ | ∅ | ∅ | ∅ | **2021** PDF | ∅ | ∅ | **2025** DOCX+PDF+XLSX |
 | Rocca De Baldi | **2024** PDF | ≠ | **2025-Q1** CSV | **2026*** CSV | ∅ | **2022** PDF | **2025*** PDF | **2024** XLS | ∅ | **current** PDF | ∅ | **2025** PDF |
 | Roccasparvera | **2026** PDF | **2025** PDF | **2025*** CSV | **2026-Q3** PDF | **2026** PDF | **2026** PDF | ∅ | **2026** PDF | **2027** PDF | **current** P7M+PDF | **current** PDF+XLSX | **2026** PDF |
 | Rocchetta Belbo | **2024** PDF | **2022** PDF | **2024*** CSV | **2022-Q3** PDF | **2022** PDF | **2023** PDF | ∅ | (no period) | **2022** PDF | **current** PDF | **current** PDF | **2024** PDF |
@@ -315,9 +315,9 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Torre Mondovi | **2026** PDF | **2013** PDF | **2026-Q2** CSV | **2026-Q2** PDF | **2026** CSV+HTML | **2026** PDF | **2026-Q2** PDF | **2025** PDF | **2022** PDF | **current** PDF | **current** PDF | **2026** PDF |
 | Torresina | **2021** PDF | ≠ | **2026-Q3** CSV+PDF | **2026-Q3** XLSX | (no period) | **2020** PDF | **2014*** PDF | (no period) | ∅ | **current** PDF | **current** PDF | ≠ |
 | Valdieri | ∅ | ∅ | **2025*** CSV | **2026-Q3** PDF | (no period) | **2025** PDF | **2026*** PDF | (no period) | **2023** PDF | **current** P7M+PDF | ∅ | ≠ |
-| Valgrana | transparency root: HTTP 401 | | | | | | | | | | | |
+| Valgrana | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | – | ∅ | ∅ | ∅ | ∅ | ∅ |
 | Valloriate | **2026** PDF | **2025** PDF | ∅ | **2026-Q3** PDF | **2025** P7M+PDF | **2025** JPG | **2025-Q2** PDF | ∅ | **2027** PDF | **current** PDF | ∅ | **2025** PDF |
-| Verduno | transparency root: HTTP 401 | | | | | | | | | | | |
+| Verduno | **2014** PDF | **2013** PDF | **2023*** CSV+PDF | **2023-Q4** PDF | ∅ | (no period) | ∅ | **2016** PDF | ∅ | ∅ | ∅ | ∅ |
 | Vernante | ∅ | ∅ | **2025*** CSV+XLS | **2026-Q3** PDF | ∅ | **2026** PDF | **2024*** PDF | **2024** PDF | **2022** PDF | **current** PDF | ∅ | ≠ |
 | Vignolo | – | – | **2025-Q4** CSV | **2025-Q4** PDF | **2019** PDF | **2026** PDF | **2022-Q4** PDF | **2026** PDF | **2026** PDF | **current** PDF | **current** PDF | **2026** PDF |
 | Villanova Solaro | **2025** ZIP | **2024** PDF | **2023*** CSV | ∅ | **2025** PDF | **2023** PDF | ∅ | **2026** PDF | **2026** PDF | **current** PDF | **current** PDF | ≠ |
@@ -325,7 +325,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Vinadio | **2026** ZIP | **2025** ZIP | **2023*** CSV+ZIP | **2026-Q3** PDF | **2024** PDF | **2025** PDF | **2025*** PDF | **2023** PDF | **2026** PDF | ∅ | **current** PDF | ≠ |
 | Aramengo | **2024** ZIP | **2024** ZIP | **2026-Q2** CSV | **2024-Q4** PDF | **2025** PDF | **2024** PDF | ∅ | ∅ | **2022** PDF | **current** PDF+RAR+ZIP | **current** PDF | ≠ |
 | Azzano D'Asti | **2023** PDF+ZIP | **2022** PDF+ZIP | **2026*** CSV | **2022*** PDF | **2025** PDF | **2023** PDF | ∅ | **2024** PDF | **2021** PDF | **current** PDF | **current** PDF+XLSX | ≠ |
-| Belveglio | transparency root: HTTP 401 | | | | | | | | | | | |
+| Belveglio | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | **current** PDF | ∅ | ∅ |
 | Berzano di San Pietro | **2023** PDF+ZIP | **2021** PDF | **2026-Q3** CSV | ∅ | ∅ | **2024** PDF | ∅ | **2023** PDF | **2027** PDF | ∅ | **current** PDF+XLSX | ≠ |
 | Bruno | ∅ | ∅ | **2026-Q3** CSV | ∅ | (no period) | (no period) | ∅ | (no period) | ∅ | ∅ | ∅ | ≠ |
 | Buttigliera D'Asti | **2025** PDF | **2024** PDF | **2025*** CSV | ∅ | **2026** PDF | **2023** PDF | **2026*** PDF | **2024** PDF | **2026** PDF | **current** PDF | **current** PDF+XLSX | ≠ |
@@ -399,7 +399,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | San Marzano Oliveto | ∅ | ∅ | **2023*** CSV+ZIP | ≠ | (no period) | **2022** PDF | ∅ | **2022** PDF | **2022** PDF | ∅ | ∅ | ≠ |
 | San Paolo Solbrito | **2019** PDF | ≠ | **2026*** CSV | **2026-Q3** PDF | **2026** CSV+HTML | **2023** PDF | **2019*** PDF | (no period) | **2021** PDF | ∅ | ∅ | ≠ |
 | Serole | **2026** ZIP | **2026** PDF | **2025-Q4** CSV | ∅ | **2025** PDF | **2025** PDF | ∅ | **2025** PDF | **2026** PDF | **current** PDF | **current** PDF | ≠ |
-| Settime | transparency root: HTTP 401 | | | | | | | | | | | |
+| Settime | ∅ | ∅ | ∅ | **2025*** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ≠ |
 | Soglio | **2025** ZIP | **2024** ZIP | **2024*** CSV | ∅ | **2026** PDF | **2027** DOCX+PDF | ∅ | **2022** PDF | **2021** PDF | **current** PDF | **current** PDF | **2026** PDF+XLS |
 | Valfenera | ≠ | ≠ | **2026-Q3** CSV | **2025*** PDF | (no period) | **2027** DOCX+PDF | **2026-Q3** PDF | ∅ | **2026** PDF | ∅ | **current** PDF | **2026** PDF |
 | Vesime | **2026** PDF | **2025** PDF | ∅ | (no period) | **2026** PDF | **2025** PDF | (no period) | **2023** PDF | (no period) | **current** PDF | **current** PDF | ≠ |
@@ -410,7 +410,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | MORANSENGO-TONENGO | **2025** PDF+ZIP | **2024** PDF | **2025-Q3** CSV | **2023*** PDF | **2024** PDF | **2024** PDF | ∅ | (no period) | **2024** PDF | ∅ | **current** PDF | ≠ |
 | Acqui Terme | **2027** PDF | **2025** PDF | **2026-Q2** PDF | **2026-Q3** PDF | **2020** PDF+XLS | **2025** PDF | **2025-Q4** PDF | **2026** XLSX | **2026** PDF | **current** P7M+PDF | **current** PDF | **2026** DOC+PDF |
 | Alessandria | **2026** | **2025** | **2026*** | **2026*** | (no period) | **2026** | **2025*** | **2024** | **2027** | **current** 000+2014+2022 | **current** | **2026** |
-| Alfiano Natta | transparency root: HTTP 401 | | | | | | | | | | | |
+| Alfiano Natta | ≠ | ≠ | **2021*** CSV+PDF | **2025*** PDF | **2025** PDF | **2025** PDF | **2026-Q2** PDF | (no period) | **2017** PDF | ∅ | **current** PDF | **2025** PDF |
 | Altavilla Monferrato | **2022** PDF | **2025** PDF | **2026-Q1** CSV | **2026-Q1** PDF | **2025** PDF | **2026** PDF | ∅ | ∅ | ∅ | **current** PDF | ∅ | **2026** PDF |
 | Bassignana | **2026** ZIP | **2025** ZIP | **2026-Q1** PDF | **2026-Q3** PDF | (no period) | **2026** PDF | **2026-Q3** PDF | ∅ | **2025** PDF | ∅ | **current** PDF | **2026** PDF |
 | Belforte Monferrato | **2021** PDF | ≠ | **2017*** CSV | **2026-Q2** XLS | ∅ | **2026** PDF | ∅ | ∅ | ∅ | **current** P7M | ∅ | **2026** PDF |
@@ -518,7 +518,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Civezza | **2026** PDF | **2025** PDF | **2025-Q4** CSV | **2020-Q4** PDF | **2019** PDF | **2025** PDF | **2023-Q4** PDF | **2025** PDF | **2025** PDF | **current** PDF | **current** PDF | ≠ |
 | Cosio D'Arroscia | ∅ | ∅ | **2021*** PDF | ∅ | ∅ | ∅ | (no period) | ∅ | ∅ | ∅ | ∅ | ∅ |
 | Costarainera | ∅ | ∅ | ∅ | ∅ | **2024** PDF | ∅ | **2022*** PDF | **2024** PDF | **2025** PDF | ∅ | ∅ | ≠ |
-| Dolcedo | transparency root: HTTP 401 | | | | | | | | | | | |
+| Dolcedo | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | **2023** PDF | (no period) | ∅ | ∅ | ∅ |
 | Molini di Triora | **2026** PDF | **2024** ZIP | **2024-Q1** CSV | **2022-Q4** PDF | **2021** CSV | **2023** PDF | **2023-Q4** PDF | **2021** XLS | **2025** PDF | **current** PDF | **current** PDF | ≠ |
 | Olivetta San Michele | **2026** PDF | **2025** PDF | **2025-Q3** CSV | **2023-Q4** PDF | (no period) | **2022** PDF | **2023-Q3** PDF | **2025** PDF | **2025** PDF | **current** PDF | **current** PDF+XLSM+XLSX | ≠ |
 | Perinaldo | **2025** PDF | ≠ | **2025-Q4** CSV | – | (no period) | **2023** PDF | **2022*** PDF | **2025** PDF | **2020** PDF | **current** PDF | **current** PDF | **2026** PDF |
@@ -541,7 +541,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Villa Faraldi | **2025** PDF | **2023** PDF | **2025-Q3** CSV | ∅ | ∅ | ∅ | ∅ | **2024** PDF | ∅ | **current** PDF | **current** PDF | ≠ |
 | Montalto Carpasio | **2026** PDF | **2025** ZIP | **2026-Q3** XLSX | **2022-Q4** PDF | **2023** PDF | **2025** PDF | **2025*** PDF | **2025** PDF | **2026** PDF | **current** PDF | **current** PDF | ≠ |
 | Albenga | **2027** PDF | **2025** PDF | **2026-Q3** CSV+PDF | **2026-Q3** PDF | **2026** | **2026** PDF | **2025*** PDF | **2020** PDF | **2026** PDF | ∅ | **current** | **2023** PDF |
-| Altare | transparency root: HTTP 401 | | | | | | | | | | | |
+| Altare | **2019** PDF | **2016** PDF | **2023*** CSV | **2026-Q3** PDF | **2023** PDF | **2026** PDF | **2020*** PDF | **2016** PDF | **2023** PDF | ∅ | ∅ | ≠ |
 | Arnasco | ∅ | ∅ | **2026-Q3** PDF | **2026-Q3** PDF | ∅ | **2025** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ |
 | Balestrino | – | – | **2018*** ZIP | **2022-Q3** PDF | **2019** PDF | **2024** PDF | **2025*** XLSX | ∅ | **2022** PDF | **current** PDF | ∅ | **2026** P7M+PDF |
 | Bormida | **2026** PDF | **2025** PDF | **2024*** XLSX | **2025-Q3** JPG | **2025** PDF | **2024** PDF | **2024*** XLSX | **2024** PDF | **2025** PDF | **current** PDF | **current** PDF | **2025** PDF |
@@ -549,11 +549,11 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Calice Ligure | **2013** PDF | **2012** PDF | **2025*** CSV | **2026*** PDF | **2026** CSV+HTML | **2024** PDF | **2026*** PDF | **2020** PDF | **2019** EXE | **current** PDF | **current** P7M+PDF | **2026** PDF |
 | Casanova Lerrone | – | – | ∅ | **2026-Q1** XLS | ∅ | **2024** P7M | **2025*** XLSX | ∅ | ∅ | ∅ | ∅ | **2026** PDF |
 | Cosseria | **2025** PDF | **2024** PDF | ∅ | **2026-Q2** PDF | ∅ | **2024** PDF | **2025*** CSV+PDF | ∅ | ∅ | ∅ | **current** PDF | ≠ |
-| Erli | transparency root: HTTP 401 | | | | | | | | | | | |
+| Erli | ∅ | ∅ | **2025-Q3** CSV | **2026-Q3** PDF | (no period) | **2025** PDF | **2024*** PDF | **2026** PDF | **2022** PDF | **current** XLS | **current** PDF | ≠ |
 | Mallare | **2026** PDF | **2025** PDF | **2025-Q4** PDF | **2025-Q4** PDF | **2026** PDF | **2024** PDF | **2025*** PDF | **2025** CSV | **2024** PDF | **current** JPG+PDF | **current** PDF | **2026** PDF+ZIP |
 | Massimino | ≠ | ≠ | **2016*** XLS | – | **2026** PDF | **2025** PDF | ∅ | **2015** PDF | ∅ | **current** PDF+ZIP | ∅ | ≠ |
 | Onzo | **2026** PDF | **2025** PDF | **2024*** CSV | **2022*** PDF | ∅ | **2023** PDF | ∅ | (no period) | (no period) | **current** PDF | ∅ | ≠ |
-| Osiglia | transparency root: HTTP 401 | | | | | | | | | | | |
+| Osiglia | ∅ | ∅ | ∅ | ∅ | ∅ | ∅ | **2023*** PDF | ∅ | ∅ | ∅ | **current** PDF | **2022** PDF |
 | Plodio | ≠ | ≠ | ∅ | **2026*** PDF | ∅ | **2026** PDF | ∅ | **2015** PDF | **2018** PDF | **current** PDF+ZIP | ∅ | **2022** PDF |
 | Pontinvrea | – | – | **2018*** XLS | **2025-Q3** PDF | (no period) | (no period) | ∅ | **2025** PDF | ∅ | ∅ | ∅ | ≠ |
 | Roccavignale | ∅ | ∅ | ∅ | (no period) | ∅ | **2014** PDF | **2021*** XLS | **2026** PDF | ∅ | ∅ | ∅ | ≠ |
@@ -685,7 +685,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | San Zenone al Lambro | **2026** P7M+PDF+XLS+XLSX | **2025** P7M+PDF+XLSX | **2026-Q1** XLSX | **2024-Q1** PDF | **2026** | **2024** PDF | **2026*** PDF | (no period) | **2023** PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** DOC+DOCX+P7M+PDF+XLSX |
 | Senago | **2026** P7M+PDF | **2025** P7M+PDF | **2026-Q3** ODS | **2026-Q3** PDF | **2026** | **2026** PDF+XLSX | **2026*** PDF | **2026** ODS+P7M+PDF | **2025** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** PDF+XLSX |
 | Trezzano Rosa | **2026** P7M+PDF | **2025** P7M+PDF | **2026-Q3** XLS | **2026-Q2** PDF | **2026** | **2026** P7M+PDF | **2026-Q2** PDF | **2026** P7M+PDF | **2027** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** P7M+PDF |
-| Turbigo | transparency root: HTTP 401 | | | | | | | | | | | |
+| Turbigo | ≠ | ≠ | **2026-Q2** PDF | **2026-Q3** PDF | ∅ | **2022** PDF | ∅ | **2023** PDF | **2026** XLS | **current** XLS | **current** PDF | (no period) |
 | Vernate | **2026** P7M+PDF+XLS | **2025** P7M+PDF+XLS | **2022*** XLSX | **2026-Q3** CSV | **2027** | **2026** P7M+PDF | **2026-Q3** XLS | **2023** PDF | **2025** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** P7M+PDF |
 | Vignate | – | – | **2026-Q3** CSV | – | **2026** | **2025** PDF | **2026*** PDF | **2025** P7M+PDF | **2026** P7M | – | **current** P7M+PDF | **2025** P7M+PDF |
 | Vizzolo Predabissi | **2026** CSV+ZIP | **2025** CSV+P7M+ZIP | **2026-Q3** PDF | **2026-Q3** PDF | **2026** | **2026** ZIP | **2026*** PDF | **2025** PDF | **2027** P7M | **current** P7M+PDF+ZIP | **current** PDF | **2026** P7M+PDF+ZIP |
@@ -1244,7 +1244,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Allumiere | **2023** PDF | **2024** 2025 | **2025*** | **2024*** | **2025** PDF | **2025** | **2026*** | **2023** PDF | (no period) | **current** PDF | **current** | **2025** |
 | Ariccia | **2026** PDF | **2025** PDF | **2026*** CSV | **2026*** PDF | **2026** | **2025** P7M+PDF | **2026-Q1** PDF | **2025** P7M | **2025** PDF | **current** P7M+PDF | **current** PDF | **2026** PDF |
 | Carpineto Romano | **2026** DOCX+PDF+XLS | **2024** DOC+PDF | ∅ | **2021*** PDF | **2023** | **2026** DOC+PDF | **2026*** PDF | ∅ | **2023** XLS | **current** PDF | **current** PDF | **2026** DOC+PDF |
-| Castel Gandolfo | transparency root: no answer within 25 s | | | | | | | | | | | |
+| Castel Gandolfo | – | – | (no period) | **2026-Q3** PNG | **2026** | **2026** P7M+PDF | **2026-Q3** PDF | **2025** P7M+PDF | **2026** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** P7M+PDF |
 | Colonna | **2026** XLS+ZIP | **2025** XLS+ZIP | **2026-Q1** XLS | **2026-Q1** JPG | **2026** | **2025** PDF | **2026*** PDF | (no period) | ∅ | ∅ | **current** PDF | **2026** PDF+XLSX |
 | Formello | ≠ | ≠ | (no period) | **2025*** | (no period) | **2024** 2024 | **2025*** | **2023** ZIP | **2026** | **current** P7M+PDF+WAV | **current** | **2026** |
 | Genzano di Roma | ≠ | ≠ | **2026-Q3** PDF | **2026-Q3** PDF | **2026** | **2024** PDF | **2026*** PDF | **2026** P7M+PDF | **2025** P7M+PDF | **current** P7M+PDF+ZIP | **current** PDF | **2026** PDF |
@@ -1281,7 +1281,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | San Vittore del Lazio | ≠ | **2025** | **2023*** | **2025*** | **2026** | **2023** | **2022*** | **2024** | **2026** | ∅ | **current** | ≠ |
 | Settefrati | **2027** P7M+PDF | **2025** | **2026-Q2** | **2021*** | **2022** | **2025** | **2026*** | ∅ | **2021** | **current** | **current** P7M+PDF | ≠ |
 | Sora | **2026** P7M | **2025** P7M | **2026*** | **2026*** | **2026** | **2025** P7M | **2026-Q2** | **2026** | **2026** | **current** P7M+PDF | **current** | **2026** 2026+2028 |
-| Strangolagalli | transparency root: no answer within 25 s | | | | | | | | | | | |
+| Strangolagalli | **2025** PDF+ZIP | **2024** ZIP | **2025*** PDF | **2025-Q1** PDF | **2025** | **2027** DOC+DOCX+PDF | **2025-Q1** XLS | **2025** DOC+PDF | **2025** P7M+PDF | **current** PDF | **current** PDF | **2026** DOC+DOCX+PDF |
 | Trivigliano | – | – | **2025-Q3** | **2026-Q3** | – | **2026** 2028 | **2009*** | ∅ | ∅ | ∅ | ∅ | **2026** 2028 |
 | Vicalvi | **2027** P7M+PDF | **2025** P7M+PDF | **2026-Q2** | **2027*** | **2024** | **2025** | **2025*** | (no period) | **2026** | ∅ | **current** P7M+PDF | **2026** |
 | Villa Santa Lucia | **2026** 2025 | ≠ | **2026*** | **2025*** | **2026** 2026 | **2025** | **2025*** | **2025** | **2026** 114+2025 | **current** 2021+PDF | **current** 2026 | **2026** 2026 |
@@ -1365,7 +1365,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Silvi | **2027** PDF | ≠ | **2025*** PDF | **2026-Q1** PDF | **2027** | **2026** PDF | **2026-Q3** | **2023** CSV | **2027** PDF | **current** PDF | **current** PDF | **2026** PDF |
 | Collecorvino | **2025** PDF | **2024** PDF | (no period) | (no period) | (no period) | **2025** PDF | (no period) | (no period) | **2025** PDF | **current** PDF | **current** | **2025** PDF |
 | Moscufo | **2026** | **2025** | **2026*** | **2026*** | ∅ | **2024** | **2026*** | **2024** | **2023** | **current** PDF | **current** PDF | ≠ |
-| Pescara | transparency root: no answer within 25 s | | | | | | | | | | | |
+| Pescara | **2027** P7M+PDF+ZIP | **2025** P7M+PDF+ZIP | **2026-Q3** CSV | **2026-Q3** PDF | **2027** | **2026** P7M+PDF | **2026-Q3** PDF | **2026** PDF | **2027** PDF | **current** P7M+PDF | **current** PDF | **2026** P7M+PDF |
 | Carpineto Sinello | ≠ | ≠ | **2023*** | **2025*** | **2026** 2025+2026 | **2026** 3 | **2025*** | **2025** | **2025** | **current** | **current** | **2026** 3 |
 | Casalbordino | ≠ | ≠ | **2024*** | **2024*** | **2026** | **2025** | **2026-Q1** | **2026** | **2027** | **current** 1+P7M+PDF | **current** PDF | **2026** |
 | Celenza sul Trigno | **2024** | **2023** PDF | **2025*** | **2025*** PDF | **2026** 2025 | **2026** | **2025*** | (no period) | (no period) | **current** | **current** 2024 | **2025** |
@@ -1472,10 +1472,10 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Savoia di Lucania | ? | ? | **2024*** CSV | **2025-Q3** PDF | **2026** CSV+HTML | **2022** PDF | **2017*** PDF | (no period) | ∅ | ∅ | ∅ | **2022** PDF |
 | Acquaformosa | ∅ | ∅ | ∅ | **2026-Q3** PDF | ∅ | **2025** PDF | ∅ | ∅ | **2023** PDF | ∅ | ∅ | **2026** PDF |
 | Acquappesa | **2026** | **2026** P7M | ∅ | ∅ | ∅ | **2024** P7M+PDF | **2026-Q3** PDF | ∅ | ∅ | **current** | ∅ | **2024** PDF |
-| Albidona | transparency root: HTTP 401 | | | | | | | | | | | |
+| Albidona | ? | ? | **2025*** CSV | ∅ | **2025** HTML | **2026** PDF | ∅ | ∅ | ∅ | ∅ | ∅ | **2026** PDF |
 | Alessandria del Carretto | ? | ? | **2025*** CSV | **2016*** PDF | **2026** CSV+HTML | **2026** PDF | **2016*** PDF | (no period) | **2023** PDF | **current** PDF | ∅ | **2026** PDF |
 | Altomonte | ? | ? | **2025*** CSV | **2026-Q3** PDF | **2026** CSV+HTML | ∅ | **2022*** PDF | **2016** PDF | **2021** PDF | **current** PDF | **current** PDF | **2026** PDF |
-| Amendolara | transparency root: HTTP 401 | | | | | | | | | | | |
+| Amendolara | **2024** PDF | **2023** PDF | ∅ | **2022-Q3** PDF | **2026** CSV+HTML | **2026** PDF | ∅ | ∅ | **2022** PDF | **current** PDF+QLR | ∅ | **2024** PDF |
 | Aprigliano | **2025** PDF | **2024** PDF | ∅ | **2025-Q3** PDF | **2000** | **2025** PDF | ∅ | ∅ | **2025** PDF | ? | ∅ | **2025** PDF |
 | Belvedere Marittimo | – | – | **2026*** P7M | **2025-Q4** PDF | **2024** | **2026** P7M+PDF | **2026*** PDF | **2026** P7M | **2026** P7M+PDF | **current** P7M+PDF | ∅ | **2026** P7M+PDF |
 | Bisignano | **2026** PDF | **2025** PDF+ZIP | **2026-Q2** PDF | **2026-Q3** PDF | ∅ | **2026** P7M | **2026-Q2** PDF | ∅ | **2023** PDF | **current** PDF | ∅ | **2026** PDF |
@@ -1516,10 +1516,10 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Marzi | **2025** PDF | **2024** PDF | ∅ | **2021-Q4** PDF | ∅ | **2025** PDF | **2011*** PDF | **2024** PDF | – | **current** PDF | ∅ | – |
 | Mongrassano | **2026** P7M+PDF | **2025** P7M+PDF | **2026-Q3** PDF | **2026-Q3** PDF | ∅ | **2026** P7M+PDF | ∅ | **2025** P7M | **2026** P7M | **current** PDF | **current** PDF | **2026** P7M+PDF |
 | Montalto Uffugo | – | – | **2026-Q2** ODS+PDF | **2026*** | **2026** | **2026** ODT+P7M+PDF | **2026-Q3** PDF | **2026** P7M | **2027** ODT+P7M+PDF | **current** ODS+P7M+PDF | **current** P7M+PDF | **2026** ODT+P7M+PDF |
-| Morano Calabro | transparency root: HTTP 401 | | | | | | | | | | | |
+| Morano Calabro | ∅ | ∅ | ∅ | ∅ | **2026** CSV+HTML | ∅ | ∅ | **2022** CSV | **2025** PDF | ∅ | ∅ | ∅ |
 | Mottafollone | **2025** PDF | **2023** PDF | **2023*** PDF | **2025-Q1** PDF | **2025** HTML | **2026** PDF | **2025-Q1** PDF | (no period) | **2024** PDF | **current** PDF+RAR | **current** PDF | **2026** PDF |
-| Nocara | transparency root: HTTP 401 | | | | | | | | | | | |
-| Oriolo | transparency root: HTTP 401 | | | | | | | | | | | |
+| Nocara | **2026** PDF | **2025** PDF | ∅ | **2022-Q3** PDF | ∅ | (no period) | ∅ | ∅ | **2023** PDF | ∅ | ∅ | ≠ |
+| Oriolo | ? | ? | ∅ | **2026*** PDF | – | **2025** PDF | ∅ | ∅ | **2023** PDF | **current** PDF | **current** PDF | **2025** PDF |
 | Papasidero | **2027** P7M | **2025** P7M+PDF | **2025-Q3** XLS | (no period) | **2024** | **2027** P7M | **2022*** XLSX | **2026** P7M | **2027** P7M+PDF | **current** P7M+PDF | **current** DOC+PDF | **2025** P7M+PDF |
 | Plataci | **2026** PDF | **2025** PDF | ∅ | **2025*** PDF | ∅ | **2013** PDF | **2016*** PDF | **2023** PDF | **2014** PDF | ∅ | ∅ | ≠ |
 | Rocca Imperiale | ? | ? | **2025*** CSV | ∅ | **2017** PDF+XLS | (no period) | ∅ | (no period) | (no period) | ∅ | ∅ | ≠ |
@@ -1777,7 +1777,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Casatenovo | **2026** | **2025** 2026 | **2026-Q3** | **2026-Q3** | **2026** 2026+P7M+PDF | **2026** 2026 | **2026*** 2026 | **2023** | **2027** | **current** 2024+2025+P7M+PDF | **current** | **2026** |
 | Dervio | **2027** P7M+PDF | ≠ | **2026-Q3** PDF | **2026-Q3** PDF | **2027** | **2026** P7M+PDF | **2026-Q3** PDF | **2022** PDF | **2026** P7M+PDF | **current** P7M+PDF | **current** DOCX+PDF | **2026** P7M+PDF |
 | Galbiate | **2026** | **2025** | **2026*** | **2026*** | (no period) | **2025** | **2026*** | **2023** | **2026** | **current** | **current** PDF | **2026** |
-| Lomagna | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Lomagna | **2026** ZIP | **2025** PDF+ZIP | **2026*** XLS | **2026-Q3** XLS | **2027** | **2026** P7M+PDF | **2026*** PDF | **2025** PDF | **2027** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF+XLSX | **2027** |
 | Malgrate | **2026** P7M+PDF+ZIP | **2025** CSV+P7M+PDF | **2026-Q3** PDF | **2026-Q3** PDF | **2027** | **2026** P7M+PDF | **2026-Q3** PDF | **2026** DOCX+ODT+P7M+PDF+ZIP | **2027** PDF | **current** DOC+P7M+PDF+ZIP | **current** PDF | **2026** P7M+PDF |
 | Monticello Brianza | transparency root: HTTP 404 | | | | | | | | | | | |
 | Olgiate Molgora | **2026** P7M+PDF | **2025** P7M+PDF | **2026-Q3** XLS | **2026-Q3** PDF | **2026** | **2025** P7M+PDF | ∅ | **2022** P7M+PDF+ZIP | **2027** PDF | **current** P7M+PDF+ZIP | **current** P7M+PDF+ZIP | **2026** PDF |
@@ -1789,26 +1789,26 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Brembio | **2027** P7M+PDF | **2025** P7M+PDF | **2023*** PDF | **2026-Q3** P7M | **2027** | **2026** P7M+PDF | **2025*** PDF | **2023** PDF | **2024** PDF | **current** P7M+PDF | **current** P7M+PDF+XLSX | **2024** P7M+PDF |
 | Casalmaiocco | **2027** P7M+PDF | ≠ | **2026-Q3** PDF | **2026-Q3** P7M | **2026** | **2026** P7M+PDF | **2025-Q4** PDF | **2025** PDF | **2023** P7M+PDF | **current** P7M+PDF+PNG+ZIP | **current** P7M+PDF | **2026** P7M+PDF |
 | Casalpusterlengo | **2027** | **2025** | **2026-Q3** | **2026-Q3** | **2025** | **2025** | **2026*** | **2021** PDF | ∅ | **current** P7M+PDF+ZIP | **current** | **2016** |
-| Castiraga Vidardo | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
-| Cavenago D'Adda | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Castiraga Vidardo | **2027** P7M+PDF | **2025** P7M+PDF | **2026-Q3** | **2026*** PDF | ∅ | **2026** DOC+DOCX+ODT+P7M+PDF | **2026-Q2** PDF | **2026** P7M+PDF | **2026** P7M+PDF | **current** P7M+PDF+ZIP | **current** P7M+PDF | **2026** DOC |
+| Cavenago D'Adda | **2025** P7M+PDF | **2025** CSV+P7M+PDF+XLSX+ZIP | **2022-Q3** XLSX | **2026-Q3** DOCX | **2025** | **2026** P7M+PDF | **2026-Q2** XLSX | ∅ | ∅ | ∅ | **current** PDF | **2026** P7M+PDF |
 | Cervignano d'Adda | **2027** P7M+PDF | **2026** P7M+PDF | **2025*** PDF | **2026-Q3** P7M | **2026** | **2026** P7M+PDF | **2026*** PDF | **2025** P7M+PDF | **2025** P7M+PDF | **current** P7M+PDF+XML+ZIP | **current** P7M+PDF+XLSX+XML | **2026** P7M+PDF |
 | Corno Giovine | transparency root: HTTP 404 | | | | | | | | | | | |
-| Fombio | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
-| Galgagnano | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
-| Graffignana | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Fombio | **2027** PDF | **2025** PDF+XLS | **2026-Q2** PDF | **2026-Q3** PDF | **2025** | **2026** PDF | **2026-Q2** PDF | **2025** PDF | **2027** PDF | **current** PDF | **current** P7M+PDF | **2026** |
+| Galgagnano | **2027** P7M+PDF | **2025** P7M+PDF | **2026-Q1** CSV | **2026-Q3** PDF | **2026** | **2026** P7M+PDF | ∅ | **2024** P7M | **2022** P7M+PDF | **current** P7M | ∅ | **2026** P7M+PDF |
+| Graffignana | **2026** PDF | **2023** P7M+PDF | **2023-Q2** XLS | **2026-Q3** PDF | ∅ | **2026** PDF | **2023-Q2** XLS | **2021** PDF | ∅ | ∅ | ∅ | **2026** PDF |
 | Guardamiglio | **2027** P7M+PDF | **2025** JPG+P7M+PDF+ZIP | **2026-Q3** XLS | **2026-Q3** JPG+XLSX | **2024** | **2026** DOCX+P7M+PDF | ∅ | **2025** P7M+PDF | **2026** P7M | **current** P7M+PDF | **current** P7M+PDF+XLSX | **2026** DOCX+P7M+PDF |
-| Maleo | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Maleo | **2025** P7M+PDF | ≠ | ∅ | **2026-Q1** PDF | ∅ | **2023** PDF | ∅ | (no period) | **2026** P7M+PDF | **current** P7M+PDF | ∅ | **2025** P7M+PDF |
 | Marudo | transparency root: HTTP 404 | | | | | | | | | | | |
 | Montanaso Lombardo | **2027** P7M+PDF+XLS | **2025** P7M+PDF+XLS | **2026*** CSV | **2026-Q3** PDF | **2026** | **2026** P7M+PDF | **2026-Q3** PDF | (no period) | **2026** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** P7M+PDF |
 | Mulazzano | **2026** P7M+PDF | **2025** P7M+PDF+ZIP | **2026*** | **2026*** | **2026** | **2026** PDF+XLSX | **2026*** | **2026** | **2026** PDF | **current** | **current** | **2026** |
 | Orio Litta | – | – | – | – | ? | – | – | – | – | ∅ | ∅ | – |
-| Ospedaletto Lodigiano | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Ospedaletto Lodigiano | **2026** P7M+PDF+XLSX | **2025** XLSX | **2023-Q4** XLS | **2025-Q3** PDF | **2027** | **2026** P7M+PDF | **2026-Q3** PDF | (no period) | **2024** P7M+PDF | **current** P7M+PDF | **current** DOC+PDF | **2026** P7M+PDF |
 | Ossago Lodigiano | **2026** P7M+PDF | **2025** P7M+PDF+XLS | **2024-Q4** XLS | **2026-Q2** PDF | **2026** | **2026** DOCX+P7M+PDF+XLSX | **2026-Q3** XLS | **2027** P7M+PDF | **2026** P7M+PDF | **current** DOCX+P7M+PDF | **current** DOC+DOCX+P7M+PDF+XLSX | **2026** DOCX+P7M+PDF+XLSX |
 | Salerano Sul Lambro | **2027** P7M+PDF | **2025** XLS | **2026-Q2** XLSX | **2026-Q3** PDF | **2026** | **2026** PDF | **2026-Q3** PDF | **2024** P7M+PDF | **2026** P7M | **current** P7M+PDF | **current** PDF | **2026** PDF |
 | San Martino In Strada | **2026** XLS | **2025** XLS | (no period) | **2026-Q3** PDF | **2026** | **2026** DOCX+P7M+PDF+ZIP | **2025*** XLS | **2024** DOC+P7M+PDF | **2024** P7M | **current** P7M+PDF+ZIP | **current** DOCX | **2026** DOCX+P7M+PDF+ZIP |
-| San Rocco al Porto | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| San Rocco al Porto | **2027** P7M+PDF | **2025** P7M+PDF+XLS | **2023-Q3** XLS | **2026-Q3** XLS | **2026** | **2026** P7M+PDF | **2025-Q3** XLSX | **2024** P7M+PDF | **2027** P7M | **current** DOCX+ODS+P7M+PDF+XLS | – | **2026** P7M+PDF |
 | Sant'Angelo Lodigiano | **2027** PDF | **2025** | **2026*** | **2026*** | **2025** | **2026** | **2026*** | **2023** PDF | **2027** | **current** DOC+PDF+PNG | **current** | (no period) |
-| Senna Lodigiana | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Senna Lodigiana | **2027** P7M+PDF+XLS | **2026** P7M | (no period) | **2026-Q3** P7M+XLS | **2027** | **2026** P7M+PDF | **2024*** PDF | **2026** P7M+PDF | **2023** PDF | **current** DOC+P7M+PDF+ZIP | ∅ | **2026** P7M+PDF |
 | Somaglia | ≠ | ≠ | **2025*** | **2026*** | **2021** | **2025** | **2025*** | (no period) | (no period) | **current** | ∅ | ≠ |
 | Terranova Dei Passerini | **2026** ZIP | **2019** ZIP | **2024*** PDF | **2026-Q3** PDF | **2026** CSV+HTML | **2026** ZIP | **2020-Q2** PDF | **2025** ZIP | **2023** PDF | **current** PDF+ZIP | ∅ | **2026** ZIP |
 | Valera Fratta | **2026** P7M+PDF | **2026** XLS | **2026-Q3** PDF | **2026-Q3** JPG+PDF | **2026** | **2026** P7M+PDF | **2026-Q3** PDF | **2025** PDF | **2026** P7M | **current** PDF | **current** PDF | **2026** P7M+PDF |
@@ -1868,10 +1868,10 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Trontano | ∅ | ∅ | **2025*** CSV | **2025-Q4** XLS | **2025** PDF | **2026** PDF | **2026*** PDF | **2022** CSV | **2026** PDF | **current** P7M+PDF | **current** PDF | **2026** PDF |
 | Borgomezzavalle | transparency root: HTTP 403 | | | | | | | | | | | |
 | Albiate | **2026** P7M+PDF | **2025** P7M+PDF+PNG | **2026*** CSV+PDF | **2026-Q3** PDF | **2026** | **2026** P7M+PDF | **2026*** PDF | (no period) | **2025** P7M+PDF | **current** P7M+PDF | **current** PDF | ≠ |
-| Arcore | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Arcore | **2027** PDF | **2025** PDF+XLS | **2026*** CSV | **2026-Q3** PDF | **2027** | **2026** P7M+PDF | **2026*** PDF | **2026** P7M+PDF | **2022** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** |
 | Barlassina | transparency root: HTTP 404 | | | | | | | | | | | |
 | Bellusco | **2027** P7M+PDF | **2025** P7M+PDF+XLS | **2026-Q2** CSV+PDF | **2026-Q2** PDF+PNG | **2026** | **2026** PDF | **2026-Q3** PDF | ∅ | **2027** P7M+PDF | **current** PDF | ∅ | **2026** PDF |
-| Bernareggio | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Bernareggio | **2026** P7M+PDF+XLS | **2026** XLS | **2026-Q3** PDF | **2026-Q3** PDF | **2027** | **2024** PDF | **2025*** PDF | **2023** PDF | **2025** | **current** P7M+PDF | ∅ | **2025** PDF |
 | Besana in Brianza | **2027** PDF | **2025** P7M+PDF | **2026-Q3** P7M | **2026-Q3** P7M | **2027** | **2024** PDF | **2026-Q2** PDF | **2023** PDF | **2026** P7M | **current** P7M+PDF | **current** PDF | **2023** P7M+PDF |
 | Bovisio Masciago | **2026** P7M+PDF | **2025** P7M+PDF | **2026-Q1** PDF | **2026-Q3** PDF | **2026** | **2026** P7M+PDF | **2025-Q2** | **2023** PDF | **2026** PDF | **current** PDF | ∅ | **2026** P7M+PDF |
 | Brugherio | **2026** PDF+XLSX | **2025** P7M+PDF+XLSX | **2026-Q3** PDF | **2026-Q3** PDF | **2027** | **2026** PDF+XLS | **2025-Q3** XLS | **2025** XLSX | **2027** PDF | **current** P7M+PDF+ZIP | **current** P7M+PDF+XLSX | **2026** |
@@ -1883,7 +1883,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Giussano | **2026** PDF+XLSX | **2025** P7M+PDF | **2026*** PDF+XLS+XLSX | **2026*** PDF+XLSX | **2027** | **2025** PDF | **2026*** PDF | **2024** PDF | **2027** P7M+PDF | **current** P7M+PDF | **current** PDF | **2026** PDF |
 | Macherio | **2027** P7M+PDF | **2025** DOC+DOCX+P7M+PDF | **2026-Q3** XLS | **2026-Q3** DOC | **2027** | **2026** P7M+PDF | **2026-Q2** PDF | **2026** PDF | **2027** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2027** P7M+PDF |
 | Misinto | **2026** PDF | **2025** PDF | (no period) | **2026-Q3** XLS | **2027** | **2026** PDF | **2026-Q3** PDF | **2022** PDF | **2024** P7M | **current** P7M+PDF | **current** DOCX+P7M+PDF | **2026** PDF |
-| Muggio' | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Muggio' | – | – | **2026-Q3** XLSX | **2026-Q3** PDF | **2027** | **2025** PDF | **2026*** PDF | **2025** XLSX | **2023** PDF | **current** P7M+PDF | **current** PDF | **2026** PDF |
 | Nova Milanese | **2026** CSV+DOC+P7M+PDF | **2025** CSV+P7M+PDF | **2026-Q2** XLS | **2026*** PDF | **2026** | **2026** P7M+PDF | ∅ | **2027** P7M | **2027** P7M | **current** P7M+PDF | **current** PDF | **2026** P7M+PDF |
 | Ornago | **2026** P7M+PDF+XLS | **2025** P7M+PDF+PNG+XLS | **2026-Q2** XLS | **2026-Q2** PDF | **2027** | **2026** DOC+DOCX+P7M+PDF+XLS+XLSX | **2025-Q1** PDF | **2023** XLS | **2024** DOC+P7M+PDF | **current** P7M+PDF | **current** PDF | **2026** DOC+DOCX+P7M+PDF+XLS+XLSX |
 | Renate | **2027** P7M+PDF | **2025** P7M+PDF | **2026-Q3** XLSX | **2026-Q3** PDF+XLSX | **2025** | **2026** P7M+PDF | **2026-Q3** PDF | **2026** P7M+PDF | **2026** P7M+PDF | **current** P7M+PDF+ZIP | **current** PDF | **2026** P7M+PDF |
@@ -1894,7 +1894,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Verano Brianza | **2025** PDF+XLS | **2025** PDF | **2026*** CSV | **2026-Q3** XLS | **2027** | **2024** PDF | **2026-Q3** PDF | **2024** P7M+PDF+XLSX | **2024** P7M+PDF | **current** P7M+PDF | **current** P7M+PDF | **2026** PDF |
 | Villasanta | **2026** | **2025** | **2026*** | **2026*** | **2025** | **2024** | **2026*** | **2024** | **2026** | **current** 01+05+10+2018+2023+2026 | **current** | ≠ |
 | Vimercate | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
-| Busnago | transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later | | | | | | | | | | | |
+| Busnago | – | – | **2026-Q2** PDF | **2026-Q2** PDF | **2026** | **2026** PDF | **2026-Q3** PDF | – | **2027** P7M+PDF | **current** P7M+PDF | **current** PDF | **2026** P7M+PDF |
 | Caponago | **2026** P7M+PDF+XLS | **2025** P7M+PDF+XLS | **2026-Q2** XLSX | **2026-Q3** XLSX | **2027** | **2025** PDF | **2026*** PDF | **2025** PDF | **2027** PDF | **current** DOC+P7M+PDF+ZIP | **current** PDF | **2025** PDF |
 | Cornate D'Adda | **2026** PDF+XLS | **2025** PDF+XLS | **2026-Q3** PDF | **2026-Q3** PDF | **2027** | **2024** PDF | **2026*** PDF | **2025** CSV+PDF | **2027** P7M+PDF | **current** P7M+PDF | **current** PDF | ≠ |
 | Monsampietro Morico | **2026** PDF+ZIP | **2025** PDF+ZIP | **2022-Q4** XLSX | **2026-Q2** PDF | ? | **2025** PDF | ? | (no period) | **2027** PDF | ? | **current** PDF | **2025** PDF |
@@ -1960,7 +1960,7 @@ Each cell shows the latest period found and the formats of its files. `∅` the 
 | Giba | ∅ | ∅ | **2026-Q1** XLS | **2025-Q3** PDF | **2026** | **2024** PDF | **2026-Q3** PDF | ∅ | **2027** P7M+PDF | **current** PDF | ∅ | **2026** DOCX+PDF+XLSX |
 | Santadi | **2026** | **2025** | **2025*** | **2025*** | (no period) | **2026** 2028 | **2026-Q1** | (no period) | **2025** PDF | **current** | **current** | **2025** |
 
-Found: **16370** of 20952 dataset searches.
+Found: **16710** of 21588 dataset searches.
 
 Datasets: A01 Bilancio di previsione · A02 Rendiconto di gestione (bilancio consuntivo) · A03 Dati sui pagamenti · A04 Indicatore di tempestività dei pagamenti · A05 Sovvenzioni, contributi, sussidi e vantaggi economici · A06 Dotazione organica e costo del personale · A07 Tassi di assenza del personale · A08 Beni immobili e gestione del patrimonio · A09 Opere pubbliche (programma triennale) · A10 Pianificazione e governo del territorio · A11 Informazioni ambientali · A12 Piano integrato di attività e organizzazione (PIAO)
 
@@ -3355,6 +3355,37 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.mezzenile.
   - 2025: PIAO 2025 — 1 files (PDF)
   - 2024: _GC-2024-00006_DELIBERA_PIAO_001 · _GC-2024-00006-A1_PIAO — 2 files (PDF)
 
+### Mombello di Torino (001153)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.mombelloditorino.to.it/Home/Menu?IDVoceMenu=85228)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85302))
+  - 2026-Q3: PAGAMENTI III TRIMESTRE 2026 Pubblicato il 26/11/2026(18,66 KB) · PAGAMENTI ANNO 2026 — 1 files (CSV)
+  - 2026-Q2: PAGAMENTI II TRIMESTRE 2026 Pubblicato il 26/11/2026(12,28 KB) · PAGAMENTI ANNO 2026 — 1 files (CSV)
+  - 2026 (whole year): PAGAMENTI I TRIMSTRE ANNO 2026 Pubblicato il 26/11/2026(20,21 KB) · PAGAMENTI ANNO 2026 — 1 files (CSV)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85265))
+  - 2025: RELAZIONE AL CONTO ANNUALE Pubblicato il 03/06/2025(31,15 KB) · DOTAZIONE ORGANICA - ANNO 2025 — 1 files (PDF)
+  - 2021: CONTO ANNUALE DEL PERSONALE 2021 Pubblicato il 27/07/2022(70,28 KB) · DOTAZIONE ORGANICA - ANNO 2021 — 1 files (PDF)
+  - 2020: CONTO ANNUALE DEL PERSONALE 2020 Pubblicato il 02/09/2021(1,16 MB) · DOTAZIONE ORGANICA - ANNO 2020 — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85267))
+  - 2026-Q3: Percentuale Presenze - Assenze III Trimestre Anno 2026 Pubblicato il 05/10/2026(45,18 KB) · TASSI DI ASSENZA - ANNO 2026 — 1 files (PDF)
+  - 2026-Q2: Percentuale Presenze-Assenze II Trimestre Anno 2026 Pubblicato il 03/09/2026(44,4 KB) · TASSI DI ASSENZA - ANNO 2026 — 1 files (PDF)
+  - 2026-Q1: Percentuale Presenze-Assenze I Trimestre Anno 2026 Pubblicato il 03/09/2026(45,17 KB) · TASSI DI ASSENZA - ANNO 2026 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85292))
+  - 2024: BENI IMMOBILI DI PROPRIETA' DEL COMUNE DI MOMBELLO DI TORINO Pubblicato il 09/07/2024(166,55 KB) — 1 files (PDF)
+  - 2016: REDAZIONE DEL PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI - TRIENNIO 2016/2018 Pubblicato il 18/02/2016(113,2 KB) — 1 files (PDF)
+  - 2015: REDAZIONE DEL PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI 2015 Pubblicato il 01/07/2015(21,13 KB) — 1 files (PDF)
+  - without a period in the title: BENI IMMOBILI DI PROPRIETA' DEL COMUNE DI MOMBELLO DI TORINO. Pubblicato il 25/03/2021(26,95 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=85307))
+  - 2021: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2021-2023 Pubblicato il 12/10/2020(50,16 KB) — 1 files (PDF)
+  - 2020: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2020-2022 Pubblicato il 06/05/2020(72,54 KB) — 1 files (PDF)
+  - 2019: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2019-2021 Pubblicato il 19/07/2018(100,39 KB) — 1 files (PDF)
+  - without a period in the title: COMUNICAZIONE CONTRIBUTO IN CONTO CAPITALE - ART.1, COMMI DA 107 A 114, LEGGE 145/2018 Pubblicato il 01/04/2019(15,08 KB)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.mombelloditorino.to.it/Home/Menu?IDDettaglio=232382))
+  - 2026: Delibera GC n. 15 del 27.03.2026 - APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE Pubblicato il 06/08/2026(183,43 KB) · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2026 · Allegato 1 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza Pubblicato il 06/08/2026(720,16 KB) · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2026 · Allegato 2 - Allegato I - PIAO 2026-2028 - Sez. 2.3 Rischi corruttivi e trasparenza - Prima parte Pubblicato il 06/08/2026(159,98 KB) · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2026 — 5 files (PDF)
+  - 2025: Allegato I_PIAO 2025-2027_Sez_ 2_3_Rischi corruttivi e trasparenza Pubblicato il 30/05/2025(641,4 KB) · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2025 · Allegato I_PIAO 2025-2027_Sez_ 2_3_Rischi corruttivi e trasparenza_Allegato A_Seconda parte Pubblicato il 30/05/2025(514,08 KB) · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2025 · Allegato I_PIAO 2025-2027_Sez_ 2_3_Rischi corruttivi e trasparenza_Obblighi pubblicazione Pubblicato il 30/05/2025(432,09 KB) · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2025 — 3 files (PDF)
+  - 2024: Delibera GC n. 6 del 04.04.2024 - APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE Pubblicato il 13/08/2026(173,66 KB) · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2024 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2024 - 2026 Pubblicato il 13/08/2026(348,73 KB) · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA - ANNO 2024 — 2 files (PDF)
+
 ### Monastero di Lanzo (001155)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.monasterodilanzo.to.it/Menu?IDVoceMenu=87803)
@@ -3418,6 +3449,11 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://servizi.co
   - 2025: PIAO - PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 · STRALCIO DEL PIAO 2025/2027 SEZIONE 2- VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE — 27 files (PDF)
   - 2024: PIAO - PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2024-2026 — 24 files (P7M, PDF)
   - note: first page of 2 read (newest publications)
+
+### Moriondo Torinese (001163)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.moriondo.to.it/Home/Menu?IDVoceMenu=138552)
+
 
 ### None (001168)
 
@@ -6051,6 +6087,22 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.gattinara.
   - 2025: Delibera PIAO 2025-2027 · PIAO 2025-2027 — 2 files (PDF)
   - 2023: PIAO 2023-2025 · Anno 2023 — 1 files (PDF)
 
+### Ghislarengo (002062)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.ghislarengo.vc.it/Home/Menu?IDVoceMenu=140209)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140251))
+  - 2024-Q4: ITP_4TRIM2024 Pubblicato il 05/02/2025(45,19 KB) — 1 files (PNG)
+  - 2024-Q3: INDICATORE TEMPESTIVITA' PAGAMENTI 3^ TRIM 2024 Pubblicato il 31/10/2024(45,77 KB) · STOCK DEBITO III TRIM 2024 Pubblicato il 31/10/2024(96,69 KB) — 2 files (PNG)
+  - 2024-Q2: ITP PCC 2 TRIM 2024 Pubblicato il 04/07/2024(144,9 KB) · STOCK DEBITO II TRIM 2024 Pubblicato il 31/10/2024(94,56 KB) — 2 files (PNG)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140275))
+  - 2025: 1 publications (titles withheld: they name people)
+  - formats: HTML
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.ghislarengo.vc.it/Home/Menu?IDDettaglio=140259))
+  - 2019: MODIFICA PIANO TRIENNALE DEI FABBISOGNI DEL PERSONALE ANNI 2019-2021 Pubblicato il 12/06/2019(66,07 KB) — 1 files (PDF)
+  - 2016: CONTO ANNUALE 2016 Pubblicato il 19/10/2017(70,45 KB) — 1 files (PDF)
+  - 2015: CONTO ANNUALE 2015 Pubblicato il 19/10/2017(74,47 KB) — 1 files (PDF)
+
 ### Lenta (002068)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.lenta.vc.it/Menu?IDVoceMenu=251097)
@@ -6069,6 +6121,42 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.lenta.vc.i
   - without a period in the title: patrimonio immobiliare
 - **A10** Pianificazione e governo del territorio ([section](https://www.comune.lenta.vc.it/Menu?IDDettaglio=251115))
   - current: ALL 13 - SCHEDE DESCRIZIONE AMBIENTALE · Pianificazione e governo del territorio · ALL 14 - SINTESI NON TECNICA · Pianificazione e governo del territorio · ALL 15 - VALUTAZIONE DI INCIDENZA · Pianificazione e governo del territorio — 94 files (PDF)
+
+### Lignana (002070)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.lignana.vc.it/Home/Menu?IDVoceMenu=171979)
+
+- **A01** Bilancio di previsione ([section](https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172049))
+  - 2026: BILANCIO DI PREVISIONE 2026-2027-2028 Pubblicato il 19/05/2026(464,5 KB) — 1 files (PDF)
+  - 2025: BILANCIO DI PREVISIONE 2025-2026-2027 Pubblicato il 20/05/2025(1,58 MB) — 1 files (PDF)
+  - 2024: BILANCIO DI PREVISIONE 2024 2025 2026 Pubblicato il 23/10/2024(3,41 MB) — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172049))
+  - 2025: CONTO CONSUNTIVO 2025 Pubblicato il 11/06/2026(190,06 KB) — 1 files (PDF)
+  - 2024: CONTO CONSUNTIVO ANNO 2024 Pubblicato il 19/05/2026(622,25 KB) — 1 files (PDF)
+  - 2023: CONTO CONSUNTIVO 2023 Pubblicato il 23/10/2024(6,63 MB) — 1 files (PDF)
+- **A03** Dati sui pagamenti ([section](https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172070))
+  - 2026-Q3: DATI SUI PAGAMENTI 2026 _1/2/3 TRIMESTRE Pubblicato il 06/11/2026(61,7 KB) — 1 files (CSV)
+  - 2025 (whole year): DATI SUI PAGAMENTI 2025 Pubblicato il 06/11/2026(89,9 KB) — 1 files (CSV)
+  - 2024 (whole year): DATI SUI PAGAMENTI 2024 AL 23/10/2024 Pubblicato il 23/10/2024(41,18 KB) — 1 files (XLSX)
+  - without a period in the title: IMPORTO DEI PAGAMENTI RELATIVI A TRANSAZIONI COMMERCIALI EFFETTUATI DOPO LA SCADENZA AL 31122023 Pubblicato il 31/10/2024(182,71 KB)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172057))
+  - 2025-Q3: INDICATORE TEMPESTIVITA’ PAGAMENTI 3° Trimestre 2025 Pubblicato il 23/10/2025(90,99 KB) — 1 files (PDF)
+  - 2025-Q2: INDICATORE TEMPESTIVITA’ PAGAMENTI 2° Trimestre 2025 Pubblicato il 23/10/2025(90,52 KB) — 1 files (PDF)
+  - 2025-Q1: INDICATORE TEMPESTIVITA’ PAGAMENTI 1° Trimestre 2025 Pubblicato il 23/10/2025(91,73 KB) — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172048))
+  - 2013: 1 publications (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172025))
+  - 2025: CONTO ANNUALE DEL PERSONALE 2025 Pubblicato il 30/11/2026(84,59 KB) — 1 files (PDF)
+  - 2023: CONTO ANNUALE DEL PERSONALE 2023 Pubblicato il 28/10/2024(31,45 KB) — 1 files (PDF)
+  - 2022: CONTO ANNUALE DEL PERSONALE 2022 Pubblicato il 28/10/2024(56,51 KB) — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172019))
+  - 2026 (whole year): Tassi assenza personale Aprile 2026 Pubblicato il 19/05/2026(4,16 KB) · Tassi assenza personale Marzo 2026 Pubblicato il 19/05/2026(4,15 KB) · Tassi assenza personale Febbraio 2026 Pubblicato il 19/05/2026(4,18 KB) — 4 files (PDF)
+  - 2025 (whole year): Tassi assenza personale Dicembre 2025 Pubblicato il 19/05/2026(4,18 KB) · Tassi assenza personale Novembre 2025 Pubblicato il 19/05/2026(4,19 KB) · Tassi assenza personale Ottobre 2025 Pubblicato il 19/05/2026(4,17 KB) — 12 files (PDF)
+  - 2024 (whole year): Tassi assenza personale dicembre 2024 Pubblicato il 30/05/2025(8,93 KB) · Tassi assenza personale novembre 2024 Pubblicato il 30/05/2025(8,94 KB) · Tassi assenza personale ottobre 2024 Pubblicato il 30/05/2025(8,93 KB) — 12 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.lignana.vc.it/Home/Menu?IDDettaglio=172051))
+  - 2024: BENI IMMOBILI 2024 Pubblicato il 28/10/2024(49,55 KB) — 1 files (PDF)
+  - without a period in the title: BENI IMMOBILI Pubblicato il 23/06/2021(62,22 KB)
 
 ### Mollia (002078)
 
@@ -6098,6 +6186,24 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.mollia.vc.
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.mollia.vc.it/Menu?IDDettaglio=256016))
   - 2024: Delibera di approvazione Piano Integrato di Attività e Organizzazione 2024-2026 · Piano Integrato di Attività e Organizzazione 2024-2026 — 2 files (PDF)
   - 2023: Piano Integrato di Attività e Organizzazione 2023-2025 · Delibera approvazione Piano Integrato di Attività e Organizzazione 2023-2025 · Delibera di approvazione Piano Integrato di Attività e Organizzazione 2023-2025 — 4 files (PDF)
+
+### Moncrivello (002079)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.moncrivello.vc.it/Home/Menu?IDVoceMenu=114870)
+
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114951))
+  - 2013: 1 publications (titles withheld: they name people)
+  - 2012: 1 publications (titles withheld: they name people)
+  - 2011: 1 publications (titles withheld: they name people)
+  - formats: PDF
+- **A07** Tassi di assenza del personale ([section](https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114919))
+  - 2014 (whole year): Assenze Gennaio 2014 Pubblicato il 17/02/2014(6,95 KB) — 1 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114966))
+  - 2023: D.U.P programmatico 2023/2025 Pubblicato il 28/06/2023(4,46 MB) — 1 files (PDF)
+  - 2022: D.U.P programmatico 2022/2024 Pubblicato il 28/06/2023(5,27 MB) — 1 files (PDF)
+  - 2021: D.U.P. programmatico 2021-2023 Pubblicato il 28/06/2023(4,77 MB) — 1 files (PDF)
+- **A11** Informazioni ambientali ([section](https://www.comune.moncrivello.vc.it/Home/Menu?IDDettaglio=114902))
+  - current: Ordinanza Pubblicato il 22/03/2019(516,63 KB) · Informazioni ambientali · CIMICE ASIATICA: COME POSSIAMO CONTRASTARNE LA DIFFUSIONE? Pubblicato il 22/03/2019(215,36 KB) · Informazioni ambientali · Disposizione stato di massima pericolosità incendi boschivi Regione Piemonte Pubblicato il 28/03/2019(473,75 KB) · Informazioni ambientali — 3 files (PDF)
 
 ### Olcenengo (002088)
 
@@ -6337,6 +6443,23 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.quarona.vc
   - 2025: PIAO 2025-2027 — 1 files (PDF)
   - 2024: P.I.A.O. 2024-2026 — 1 files (PDF)
 
+### Rimella (002113)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.rimella.vc.it/Home/Menu?IDVoceMenu=163440)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163489))
+  - 2023 (whole year): tempestività pagamenti anno 2023 Pubblicato il 05/02/2026(126,78 KB) — 1 files (PDF)
+  - 2022 (whole year): tempestività pagamenti anno 2022 Pubblicato il 07/03/2023(24,24 KB) — 1 files (PDF)
+  - 2021 (whole year): tempestività pagamenti anno 2021 Pubblicato il 14/10/2022(24,25 KB) — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163513))
+  - 2021: 2 publications (titles withheld: they name people)
+  - 2020: 1 publications (titles withheld: they name people)
+  - formats: PDF
+- **A10** Pianificazione e governo del territorio ([section](https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163465))
+  - current: Regolamento Edilizio Pubblicato il 14/10/2022(1,89 MB) · Pianificazione e governo del territorio · PIANO DEL DECORO URBANO Pubblicato il 14/10/2022(430,68 KB) · Pianificazione e governo del territorio · carta di Sintesi PRGC Rimella Pubblicato il 14/10/2022(44,77 MB) · Pianificazione e governo del territorio — 5 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.rimella.vc.it/Home/Menu?IDDettaglio=163474))
+  - 2022: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2022-2024 Pubblicato il 11/11/2022(37,38 KB) — 1 files (PDF)
+
 ### Roasio (002116)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.roasio.vc.it/Menu?IDVoceMenu=240846)
@@ -6490,6 +6613,37 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.salasco.vc
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.salasco.vc.it/Menu?IDDettaglio=236233))
   - 2024: PIAO 2024-2026 - Salasco — 1 files (PDF)
   - 2023: PIAO 2023-2025 — 1 files (PDF)
+
+### Sali Vercellese (002127)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.salivercellese.vc.it/Home/Menu?IDVoceMenu=163913)
+
+
+### San Germano Vercellese (002131)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDVoceMenu=174805)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174907))
+  - 2023 (whole year): Importo pagamenti anno 2023 (D.L.66-2014) Pubblicato il 10/05/2024(216,13 KB) — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174849))
+  - 2024-Q2: 2trimestre 2024 Pubblicato il 25/09/2024(464,91 KB) — 1 files (PDF)
+  - 2024 (whole year): tempestività 1' trimestre 2024 Pubblicato il 25/09/2024(558,13 KB) · tempestività 2' trimestre 2024 Pubblicato il 25/09/2024(558,95 KB) — 2 files (PDF)
+  - 2024-Q1: 1trimestre 2024 Pubblicato il 25/09/2024(533,73 KB) — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174857))
+  - 2026: DELIBERA PIAO 2026-2028 Pubblicato il 03/03/2026(149,49 KB) · PIAO 2026-2028 Pubblicato il 03/03/2026(518,16 KB) · DELIBERA AGGIORNAMENTO PIAO 2026-2028 Pubblicato il 24/11/2026(134,93 KB) — 4 files (PDF)
+  - 2025: Approvazione PIAO 2025/2027 Pubblicato il 27/03/2025(156,51 KB) · ALLEGATO PIAO 2025-2027 Pubblicato il 27/03/2025(275,61 KB) · APPROVAZ.AGGIORNAMENTO PIAO 2025/2027 Pubblicato il 30/04/2026(141,87 KB) — 4 files (PDF)
+  - 2024: APPROVAZIONE PIAO 2024-2026 Pubblicato il 08/02/2024(146,2 KB) · ALLEGATO PIAO 2024-2026 Pubblicato il 08/02/2024(402,67 KB) — 2 files (PDF)
+  - without a period in the title: NOMINA REFERENTE PORTALE PIAO Pubblicato il 08/11/2022(719,67 KB)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174877))
+  - 2024: ELENCO DELLE PROPRIETA' COMUNALI Pubblicato il 25/05/2024(205,21 KB) — 1 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174890))
+  - 2023: DUPS 2023/2025 Pubblicato il 28/06/2023(590,9 KB) — 1 files (PDF)
+  - 2022: Programma triennale delle opere pubbliche 2022/2024 ed elenco annuale 2022 Pubblicato il 25/02/2022(167,27 KB) — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.sangermanovercellese.vc.it/Home/Menu?IDDettaglio=174900))
+  - 2026: DELIBERA PIAO 2026-2028 Pubblicato il 03/03/2026(149,49 KB) · PIAO 2026-2028 Pubblicato il 03/03/2026(518,16 KB) · DELIBERA AGGIORNAMENTO PIAO 2026-2028 Pubblicato il 24/11/2026(134,93 KB) — 4 files (PDF)
+  - 2025: piao 2025-2027 Pubblicato il 27/03/2025(275,61 KB) · Approvazione PIAO 2025/2027 Pubblicato il 27/03/2025(156,51 KB) · APPROVA.AGGIORNAMENTO PIAO 2025/2027 Pubblicato il 30/04/2026(141,87 KB) — 7 files (PDF)
+  - 2024: BOZZA SEZIONE 2 - PIAO 2024/2026 Pubblicato il 08/01/2024(289,74 KB) · SEZIONE 2 - PIAO 2024/2026 Pubblicato il 08/02/2024(164,65 KB) · ALLEGATO 1 SEZIONE 2 PIAO 2024-2026 Pubblicato il 08/02/2024(92,16 KB) — 8 files (PDF)
+  - without a period in the title: NOMINA REFERENTE PORTALE PIAO Pubblicato il 08/11/2022(719,67 KB) · NOMINA REFERENTE PORTALE PIAO Pubblicato il 08/11/2022(719,67 KB) · PIAO 26/28 PIANO PERFORMANCE Pubblicato il 29/07/2026(518,24 KB)
 
 ### Santhia' (002133)
 
@@ -6658,6 +6812,40 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.serravalle
   - 2025: PIAO 2025 · Delibera GC 29_2025 PIAO · Delibera Gc n 29 PIAO — 3 files (PDF)
   - 2024: PIAO COMPLETO_2024 · DELIBERA GC N_43_2024 APPROVAZIONE PIAO_002 · DELIBERA GC N_43_2024 APPROVAZIONE PIAO — 3 files (PDF)
   - without a period in the title: Delibera Giunta Comunale n_25_PIAO · DEL. GC 112 AGGIORNAMENTO PIAO
+
+### Stroppiana (002142)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.stroppiana.vc.it/Home/Menu?IDVoceMenu=168712)
+
+- **A01** Bilancio di previsione ([section](https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168790))
+  - 2012: Bilancio di Previsione 2012 Pubblicato il 28/04/2014(352,21 KB) — 1 files (PDF)
+  - 2011: Bilancio di Previsione 2011 Pubblicato il 28/04/2014(220,67 KB) — 1 files (PDF)
+  - 2010: Bilancio di Previsione 2010 Pubblicato il 28/04/2014(325,71 KB) — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168790))
+  - 2013: Rendiconto 2013 Pubblicato il 28/04/2014(438,81 KB) — 1 files (PDF)
+  - 2012: Rendiconto 2012 Pubblicato il 28/04/2014(510,04 KB) — 1 files (PDF)
+  - 2011: Bilancio Consuntivo 2011 Pubblicato il 28/04/2014(447,37 KB) — 1 files (PDF)
+- **A03** Dati sui pagamenti ([section](https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168811))
+  - 2017 (whole year): PAGAMENTI ANNO 2017 Pubblicato il 03/01/2018(77,34 KB) — 1 files (CSV)
+  - 2016 (whole year): PAGAMENTI ANNO 2016 Pubblicato il 11/01/2017(73,85 KB) — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168798))
+  - 2021-Q4: INDICATORE TEMPESTIVITA' PAGAMENTI - 4° TRIMESTRE 2021 Pubblicato il 18/01/2022(85,1 KB) — 1 files (PDF)
+  - 2021-Q3: INDICATORE TEMPESTIVITA' PAGAMENTI - 3° TRIMESTRE 2021 Pubblicato il 08/10/2021(76,21 KB) — 1 files (PDF)
+  - 2021-Q2: INDICATORE TEMPESTIVITA' PAGAMENTI - 2° TRIMESTRE 2021 Pubblicato il 01/07/2021(76,24 KB) — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168789))
+  - 2025: 2 publications (titles withheld: they name people)
+  - 2023: 1 publications (titles withheld: they name people)
+  - 2020: 2 publications (titles withheld: they name people)
+  - 2 publications without a period in the title (titles withheld: they name people)
+  - formats: DOC, PDF
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168766))
+  - without a period in the title: DOTAZIONE ORGANICA Pubblicato il 02/10/2025(37,33 KB)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168792))
+  - without a period in the title: PATRIMONIO IMMOBILIARE FABBRICATI Pubblicato il 26/04/2017(475,67 KB) · PATRIMONIO IMMOBILIARE TERRENI Pubblicato il 26/04/2017(476,51 KB) · Deliberazione G.C. n. 19 del 12/03/2025 Pubblicato il 26/03/2025(1,11 MB) …
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168819))
+  - 2019: Documento Unico di Programmazione Semplificato 2019-2021 Pubblicato il 10/04/2019(4,24 MB) — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://www.comune.stroppiana.vc.it/Home/Menu?IDDettaglio=168735))
+  - current: DELIBERAZIONE CONSIGLIO COMUNALE N. 5 2024 Pubblicato il 06/03/2024(730,03 KB) · RELAZIONE. MODIFICAZIONE AL VIGENTE P.R.G.U. Pubblicato il 07/03/2024(3,16 MB) — 2 files (PDF, DOC)
 
 ### Trino (002148)
 
@@ -7261,6 +7449,40 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.miasino.no
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.miasino.no.it/Menu?IDDettaglio=238763))
   - 2026: PIAO 2026/2028 · Anno 2026 — 1 files (PDF)
   - 2023: PIAO · Anno 2023 — 1 files (PDF)
+
+### Nebbiuno (003103)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.nebbiuno.no.it/Home/Menu?IDVoceMenu=95492)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95607))
+  - 2022 (whole year): Pagamenti anno 2022 - Comune di Nebbiuno Pubblicato il 31/01/2023(408,42 KB) — 1 files (PDF)
+  - 2022-Q1: Pagamenti 1° trimestre 2022 Pubblicato il 06/05/2022(70,75 KB) — 1 files (PDF)
+  - 2021 (whole year): Pagamenti 2021 - Comune di Nebbiuno Pubblicato il 31/01/2022(670 KB) — 1 files (XLS)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95542))
+  - 2026 (whole year): 2trimestreattestazionetempestivitapagamenti2026 Pubblicato il 03/08/2026(524,47 KB) — 1 files (PDF)
+  - 2025-Q3: III trimestre 2025 Pubblicato il 03/10/2025(524,88 KB) — 1 files (PDF)
+  - 2025-Q2: II TRIM 2025 TEMPESTIVITA PAGAMENTI Pubblicato il 03/07/2025(523,14 KB) — 1 files (PDF)
+  - without a period in the title: 3 trim.attestazione tempestivita' pagamenti. Pubblicato il 09/10/2026(524,1 KB) · 1 trim.attestazione tempestivita' pagamenti Pubblicato il 22/04/2026(568,14 KB)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95571))
+  - 2026: 88 publications (titles withheld: they name people)
+  - 2025: 23 publications (titles withheld: they name people)
+  - formats: CSV, HTML
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95556))
+  - 2025: PIAO 2025-27 Pubblicato il 27/11/2025(1,25 MB) — 1 files (PDF)
+  - 2024: PIAO 2024-2026 Pubblicato il 13/11/2024(80,67 KB) · modello_2024_C_4835_1_RALN.pdf Pubblicato il 27/11/2025(92,16 KB) · Delibera GC n. 36/2024 Pubblicato il 13/11/2024(333,06 KB) — 3 files (PDF)
+  - 2023: modello_2023_C_4835_1_RALN.pdf Pubblicato il 27/11/2025(91,13 KB) — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95535))
+  - 2017 (whole year): febbraio e marzo 2017 Pubblicato il 08/04/2017(42,4 KB) · mese i gennaio 2017 Pubblicato il 12/04/2017(25,8 KB) · mese di maggio 2017 Pubblicato il 20/06/2017(23,83 KB) — 9 files (PDF)
+  - 2016 (whole year): tassi di assenza febbraio 2016 Pubblicato il 04/03/2016(29,17 KB) · assenza periodo marzo-luglio2016 Pubblicato il 22/08/2016(120,93 KB) · presenze aprile giugno luglio 2016 Pubblicato il 03/12/2016(59,83 KB) — 5 files (PDF)
+  - 2015 (whole year): trasmisisone assenze febbraio 2015 Pubblicato il 19/03/2015(27,32 KB) · assenze gennaio 2015 Pubblicato il 19/03/2015(26,84 KB) · presenze mese di aprile 2015 Pubblicato il 11/05/2015(24,2 KB) — 11 files (PDF)
+  - without a period in the title: presenze Pubblicato il 03/08/2015(26,96 KB) · dettaglio presenze agosto, settembre, ottobre Pubblicato il 07/11/2016(65,05 KB)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95574))
+  - 2015: Aggiornamento inventario beni comunali anno 2015 Pubblicato il 31/03/2017(65,97 KB) · registro inventario beni anno 2015 Pubblicato il 31/03/2017(632,68 KB) — 2 files (PDF, ZIP)
+  - 2014: Delibera n. 52/2014 Pubblicato il 19/05/2014(100,33 KB) — 1 files (PDF)
+  - 2013: inventario al 31/12/2013 Pubblicato il 04/07/2014(625,5 KB) — 1 files (ZIP)
+  - without a period in the title: inventario Pubblicato il 25/01/2014(630,87 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95583))
+  - 2014: PIANO TRIENNALE DEI LAVORI PUBBLICI 2014-2016 SCHEDA N. 2 Pubblicato il 29/01/2014(14,75 KB) · PIANO TRIENNALE DEI LAVORI PUBBLICI 2014-2016 SCHEDA N. 1 Pubblicato il 29/01/2014(20,84 KB) · PIANO TRIENNALE DEI LAVORI PUBBLICI 2014-2016 SCHEDA N. 3 Pubblicato il 29/01/2014(24,18 KB) — 3 files (PDF)
 
 ### Novara (003106)
 
@@ -8708,6 +8930,26 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.castellina
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.castellinaldo.cn.it/Menu?IDDettaglio=206011))
   - 2025: PIAO 2025-2027 — 1 files (PDF)
 
+### Castellino Tanaro (004052)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.castellinotanaro.cn.it/Home/Menu?IDVoceMenu=121139)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121249))
+  - 2020-Q4: pagamenti IV° trim. 2020 Pubblicato il 29/01/2021(17,87 KB) — 1 files (XLSX)
+  - 2020-Q3: pagamenti III° trim. 2020 Pubblicato il 05/11/2020(14,99 KB) — 1 files (XLSX)
+  - 2020-Q2: pagamenti II° trim. 2020 Pubblicato il 05/11/2020(15,7 KB) — 1 files (XLSX)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121182))
+  - 2026-Q2: indicatore tempestività pagamenti - II° trimestre 2026 Pubblicato il 03/08/2026(14,83 KB) — 1 files (PDF)
+  - 2026-Q1: indicatore tempestività pagamenti - I° trimestre 2026 Pubblicato il 17/04/2026(175,07 KB) — 1 files (PDF)
+  - 2025-Q3: indicatore tempestività pagamenti - III° trimestre 2025 Pubblicato il 23/10/2025(186,55 KB) — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121160))
+  - current: avviso variante n. 6 preliminare Pubblicato il 14/02/2017(114,24 KB) · Pianificazione e governo del territorio · Variante n. 6 - relazione e rapporto preliminare Pubblicato il 14/02/2017(5,89 MB) · Pianificazione e governo del territorio · variente n. 6 - NTA e tabelle di zona Pubblicato il 14/02/2017(1,18 MB) · Pianificazione e governo del territorio — 8 files (PDF)
+
+### Castelmagno (004053)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.castelmagno.cn.it/Home/Menu?IDVoceMenu=162370)
+
+
 ### Castelnuovo di Ceva (004054)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.castelnuovodiceva.cn.it/Menu?IDVoceMenu=337948)
@@ -9329,6 +9571,40 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.elva.cn.it
 - **A11** Informazioni ambientali ([section](https://www.comune.elva.cn.it/Menu?IDDettaglio=272372))
   - current: Piano classificazione acustica - adozione · Inquinamento acustico — 1 files (PDF)
 
+### Entracque (004084)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.entracque.cn.it/Home/Menu?IDVoceMenu=126586)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126696))
+  - 2025 (whole year): Anno 2025 Pubblicato il 22/07/2026(108,53 KB) — 1 files (CSV)
+  - 2023 (whole year): Dati sui pagamenti - ANNO 2023 Pubblicato il 09/04/2024(315,57 KB) — 1 files (CSV)
+  - 2022 (whole year): Dati sui pagamenti - ANNO 2022 Pubblicato il 31/05/2022(327,67 KB) — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126619))
+  - 2025-Q4: Indicatore di tempestività dei pagamento IV trimestre 2025 Pubblicato il 06/03/2026(346 KB) — 1 files (XLS)
+  - 2025-Q3: Indicatore di tempestività dei pagamento III trimestre 2025 Pubblicato il 06/03/2026(336 KB) — 1 files (XLS)
+  - 2025-Q2: Indicatore di tempestività dei pagamento II trimestre 2025 Pubblicato il 06/03/2026(330 KB) — 1 files (XLS)
+  - without a period in the title: Tempestività dei pagamenti - misure organizzative Pubblicato il 20/07/2010(41,78 KB)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126659))
+  - 2025: 1 publications (titles withheld: they name people)
+  - 2024: 1 publications (titles withheld: they name people)
+  - 2023: 1 publications (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126645))
+  - 2017: Dotazione Organica 2017 Pubblicato il 28/01/2015(74,76 KB) — 1 files (PDF)
+  - 2015: Conto annuale del personale anno 2015 Pubblicato il 21/04/2017(11,4 KB) · Relazione al conto annuale del personale anno 2015 Pubblicato il 21/04/2017(11,19 KB) — 2 files (PDF)
+  - 2014: Conto annuale del personale anno 2014 Pubblicato il 21/04/2017(7,45 KB) · Relazione al conto annuale del personale anno 2014 Pubblicato il 21/04/2017(10,32 KB) · Collocamento a riposo dipendente Pubblicato il 20/06/2014(247,98 KB) — 3 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126629))
+  - 2026 (whole year): TrasparenzaPresenzeAssenze2026 Pubblicato il 03/12/2026(59,09 KB) — 1 files (PDF)
+  - 2025 (whole year): TrasparenzaPresenzeAssenze2025 Pubblicato il 21/01/2026(60,29 KB) — 1 files (PDF)
+  - 2024 (whole year): TrasparenzaPresenzeAssenze2024 Pubblicato il 21/01/2026(60,12 KB) — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126662))
+  - 2026: Approvazione piano delle alienazioni e valorizzazioni immobiliari 2026-2028 Pubblicato il 22/07/2026(345,07 KB) · Piano delle alienazioni e valorizzazioni immobiliari 2026-2028 Pubblicato il 22/07/2026(4,73 MB) — 2 files (PDF)
+  - 2021: Approvazione del piano delle alienazioni e valorizzazioni immobiliari. 2021-2023 Pubblicato il 27/04/2021(299,03 KB) · Piano delle alienazioni e valorizzazioni immobiliari. 2021-2023 Pubblicato il 27/04/2021(4,8 MB) — 2 files (PDF)
+  - 2020: Approvazione del piano delle alienazioni e valorizzazioni immobiliari. 2020-2022 Pubblicato il 27/04/2021(303,72 KB) · Piano delle alienazioni e valorizzazioni immobiliari. 2020-2022 Pubblicato il 27/04/2021(4,85 MB) — 2 files (PDF)
+  - without a period in the title: Piano delle alienazioni e valorizzazioni immobiliari. Determinazioni. Pubblicato il 25/02/2014(68,96 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126674))
+  - 2026: Piano triennale opere pubbliche 2026-2028 Pubblicato il 22/07/2026(36,27 KB) — 1 files (PDF)
+
 ### Envie (004085)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.envie.cn.it/Menu?IDVoceMenu=346124)
@@ -9374,6 +9650,36 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.envie.cn.i
   - current: AVVISO PUBBLICAZIONE_002 · Pianificazione e governo del territorio · CC-2023-00031_002 · Pianificazione e governo del territorio · CC-2023-00031.PDF_001.P7M · Pianificazione e governo del territorio — 206 files (PDF, P7M, ZIP)
 - **A11** Informazioni ambientali ([section](https://www.comune.envie.cn.it/Menu?IDDettaglio=346153))
   - current: DCC 8/2026 - Approvazione PEF 2026/2029 - Allegato · Fattori inquinanti · DCC 8/2026 - Approvazione PEF 2026/2029 · Fattori inquinanti · PEF 2024 · Fattori inquinanti — 17 files (PDF, XLSX)
+
+### Farigliano (004086)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.farigliano.cn.it/Home/Menu?IDVoceMenu=136437)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136511))
+  - 2026-Q3: Dati sui pagamenti 2026 - 3° trimestre Pubblicato il 08/10/2026(29,45 KB) — 1 files (CSV)
+  - 2026-Q2: Dati sui pagamenti 2026 - 2° trimestre Pubblicato il 17/07/2026(27,9 KB) — 1 files (CSV)
+  - 2026-Q1: Dati sui pagamenti 2026 - 1° trimestre Pubblicato il 06/05/2026(30,74 KB) — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136513))
+  - 2026-Q3: Indicatore tempestività pagamenti 3° trimestre 2026 Pubblicato il 08/10/2026(89,82 KB) — 1 files (PDF)
+  - 2026-Q2: Indicatore tempestività pagamenti 2° trimestre 2026 Pubblicato il 17/07/2026(99,76 KB) — 1 files (PDF)
+  - 2026-Q1: Indicatore tempestività pagamenti 1° trimestre 2026 Pubblicato il 21/04/2026(101,78 KB) — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136498))
+  - 2025: 1 publications (titles withheld: they name people)
+  - 3 publications without a period in the title (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136474))
+  - 2025: Conto del personale 2025 Pubblicato il 28/09/2026(99,59 KB) — 1 files (PDF)
+  - 2024: Conto del personale 2024 Pubblicato il 28/09/2026(102,71 KB) — 1 files (PDF)
+  - 2023: Conto del personale 2023 Pubblicato il 28/09/2026(92,41 KB) — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136501))
+  - without a period in the title: Elenco immobili proprietà comunale Pubblicato il 31/05/2024(183,1 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136516))
+  - 2023: Programma opere pubbliche 2023/2025 contenuto nella nota di aggiornamento al DUPS Pubblicato il 18/08/2023(350,66 KB) · Programma opere pubbliche 2023/2025 aggiornato con Delibera C.C. n. 20 del 28-07-2023 Pubblicato il 18/08/2023(136 KB) — 2 files (PDF)
+  - 2022: Programma triennale delle opere pubbliche 2022/2024 Pubblicato il 05/10/2021(349,21 KB) · Programma biennale degli acquisti di forniture e servizi 2022/2023 Pubblicato il 05/10/2021(74,46 KB) — 2 files (PDF)
+  - 2021: Programma delle opere pubbliche 2021 Pubblicato il 05/10/2021(68,07 KB) — 1 files (PDF)
+  - without a period in the title: Schede allegate al programma Pubblicato il 02/09/2019(230,98 KB)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136460))
+  - 2026: P.I.A.O. 26-28 Pubblicato il 24/09/2026(676,87 KB) — 1 files (PDF)
 
 ### Faule (004087)
 
@@ -9860,6 +10166,29 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.levice.cn.
 - **A11** Informazioni ambientali ([section](https://www.comune.levice.cn.it/Menu?IDDettaglio=156470))
   - current: DCC 4/2024 - PEF 2024 - Approvazione · Fattori inquinanti · DCC 4/2026 - PEF 2026/2029 - Approvazione · Fattori inquinanti · DCC 4/2026 - PEF 2026/2029 · Fattori inquinanti — 11 files (PDF, XLSX)
 
+### Lisio (004111)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.lisio.cn.it/Home/Menu?IDVoceMenu=144815)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144913))
+  - 2018 (whole year): Dati sui pagamenti 2018 Pubblicato il 02/01/2019(56,06 KB) — 1 files (CSV)
+  - 2017 (whole year): Dati sui pagamenti 2017 Pubblicato il 03/01/2018(59,32 KB) — 1 files (CSV)
+  - 2016 (whole year): Dati sui pagamenti 2016 Pubblicato il 26/01/2017(87,09 KB) — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144857))
+  - 2026-Q3: Imprese creditrici e debito complessivo III trimestre 2026 Pubblicato il 07/10/2026(33,35 KB) · Indicatore tempestività di pagamenti III trimestre 2026 Pubblicato il 07/10/2026(33,45 KB) — 2 files (PDF)
+  - 2026 (whole year): Indicatore tempestività pagamenti II sem. 2026 Pubblicato il 13/08/2026(32,88 KB) · Imprese creditrici e credito complessivo II sem. 2026 Pubblicato il 13/08/2026(32,29 KB) — 2 files (PDF)
+  - 2026-Q1: Indicatore tempestività pagamenti 1^ trimestre 2026 Pubblicato il 30/04/2026(17,48 KB) · Imprese creditrici e debito complessivo I Trimestre 2026 Pubblicato il 30/04/2026(20,6 KB) — 2 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144865))
+  - 2022: PIAO 2022-2024 Pubblicato il 18/01/2023(48,56 KB) · DELIBERA G.C. 69/2022 PIAO 2022-2024 Pubblicato il 18/01/2023(58,56 KB) — 2 files (PDF)
+  - 2019: Conto annuale 2019 Pubblicato il 16/09/2020(73,34 KB) — 1 files (PDF)
+  - 2018: Conto annuale 2018 Pubblicato il 09/12/2019(71,89 KB) — 1 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144895))
+  - 2022: APPROVAZIONE DUP 2022/2024 IN SEDE DI AGGIORNAMENTO E BILANCIO DI PREVISIONE 2022/2024; Pubblicato il 28/04/2022(25,74 KB) · PROGRAMMA TRIENNALE 2022/2024 APPROVATO CC 8/2022 Pubblicato il 07/07/2022(27,47 KB) — 2 files (PDF)
+  - 2021: Approvazione dup 2021/2023 in sede di aggiornamento e approvazione bilancio previsione 2021/2023 Pubblicato il 23/06/2021(882,42 KB) — 1 files (PDF)
+  - 2018: Delibera C.c. n. 16 /2018 Piano triennale Opere Pubbliche 2018-2020: aggiornamento Pubblicato il 03/09/2019(391,07 KB) · Piano triennale opere pubbliche 2018/2020 Aggiornamento Pubblicato il 03/09/2019(60,15 KB) · Delibera G.C. n. 70/2017 Programma triennale opere pubbliche 2018/2020 Pubblicato il 03/09/2019(330,03 KB) — 4 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144842))
+  - 2022: DELIBERA G.C. 69/2022 PIAO 2022-2024 Pubblicato il 18/01/2023(58,56 KB) · PIAO 2022-2024 Pubblicato il 18/01/2023(48,56 KB) · DELIBERA N. 69/2022 PIAO 2022-2024 Pubblicato il 18/01/2023(58,56 KB) — 4 files (PDF)
+
 ### Macra (004112)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.macra.cn.it/Menu?IDVoceMenu=256836)
@@ -10340,6 +10669,24 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://montadalba
 - **A11** Informazioni ambientali ([section](https://montadalba.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=42502))
   - current: TRIBUTI. PIANO ECONOMICO FINANZIARIO (PEF) DEL SERVIZIO INTEGRATO DI GESTIONE DEI RIFIUTI 2026-2029.PRESA ATTO - ANNO 2026. · TRIBUTI. PIANO ECONOMICO FINANZIARIO (PEF) DEL SERVIZIO INTEGRATO DI GESTIONE DEI RIFIUTI 2024-2025.PRESA ATTO - ANNO 2025 · PIANO ECONOMICO FINANZIARIO (PEF) DEL SERVIZIO INTEGRATO DI GESTIONE DEI RIFIUTI 2024-2025. PRESA ATTO - ANNO 2024 — 12 files (PDF, P7M)
 
+### Montaldo di Mondovi (004134)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDVoceMenu=165273)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165354))
+  - 2026-Q3: INDICATORE TEMPESTIVITA' PAGAMENTI 3° TRIM. 2026 Pubblicato il 26/10/2026(36,35 KB) — 1 files (PDF)
+  - 2026-Q2: INDICATORE TEMPESTIVITA' PAGAMENTI 2° TRIM. 2026 Pubblicato il 03/08/2026(39,19 KB) — 1 files (PDF)
+  - 2026-Q1: INDICATORE TEMPESTIVITA' PAGAMENTI 1° TRIM. 2026 Pubblicato il 21/04/2026(196,8 KB) — 1 files (PDF)
+  - without a period in the title: INDICATORE II TRIM Pubblicato il 20/02/2021(127,84 KB) · IV TRIM Pubblicato il 20/02/2021(131,17 KB) · III TRIM Pubblicato il 20/02/2021(128,88 KB)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165322))
+  - 2025: Conto annuale del personale 2025 Pubblicato il 27/11/2026(99,93 KB) — 1 files (PDF)
+  - 2024: Conto annuale del personale 2024 Pubblicato il 03/08/2026(114,83 KB) — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165316))
+  - 2026-Q1: TASSI DI ASSENZA DEL PERSONALE DIPENDENTE 2026- 1 TRIMESTRE Pubblicato il 10/06/2026(134,11 KB) — 1 files (PDF)
+  - 2025 (whole year): TASSI DI ASSENZA DEL PERSONALE DIPENDENTE 2025 Pubblicato il 10/06/2026(160,47 KB) — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165302))
+  - 2024: Modulo osservazioni e proposte P.I.A.O. 2024 - 2026 " Rischi corruttivi e trasparenza " Pubblicato il 20/02/2024(25,4 KB) — 1 files (DOCX)
+
 ### Montelupo Albese (004137)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.montelupoalbese.cn.it/Menu?IDVoceMenu=348367)
@@ -10456,6 +10803,44 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.monterosso
   - current: GC 26/2019 · Pianificazione e governo del territorio · Tav 2 - Geomorfologica · Pianificazione e governo del territorio · Tav 3 - Valanghe · Pianificazione e governo del territorio — 22 files (PDF)
 - **A11** Informazioni ambientali ([section](https://www.comune.monterossograna.cn.it/Menu?IDDettaglio=256669))
   - current: Nomina Ispettori Ambientali · Informazioni ambientali · Approvazione PEF 2022/2025 · Fattori inquinanti · PEF 2022/2025 · Fattori inquinanti — 16 files (PDF, XLSX)
+
+### Montezemolo (004141)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.montezemolo.cn.it/Home/Menu?IDVoceMenu=162799)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162845))
+  - 2026-Q3: MONTEZEMOLO - ITP III TRIMESTRE 2026 Pubblicato il 27/10/2026(207,58 KB) — 1 files (PDF)
+  - 2026-Q1: ITP I TRIMESTRE 2026 Pubblicato il 06/05/2026(210,52 KB) — 1 files (P7M)
+  - 2025-Q4: ITP 4 TRIMESTRE 2025 Pubblicato il 06/02/2026(208,2 KB) — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162870))
+  - 2013: 1 publications (titles withheld: they name people)
+  - formats: PDF
+- **A07** Tassi di assenza del personale ([section](https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162838))
+  - 2026 (whole year): Assenze 2026 Pubblicato il 30/10/2026(27,5 KB) — 1 files (XLS)
+  - 2025 (whole year): ASSENZE 2025 Pubblicato il 30/10/2026(27,5 KB) — 1 files (XLS)
+  - 2024 (whole year): ASSENZE 2024 Pubblicato il 30/10/2026(27,5 KB) — 1 files (XLS)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162873))
+  - 2023: FABBRICATI Pubblicato il 15/02/2024(4,92 KB) · TERRENI Pubblicato il 15/02/2024(2,53 KB) — 2 files (PDF)
+  - without a period in the title: BENI IMMOBILI Pubblicato il 25/05/2021(30,27 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162883))
+  - 2021: SCHEDA PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2021/2023 Pubblicato il 30/03/2021(21,52 KB) — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162830))
+  - 2025: PIAO_2025_2027 Pubblicato il 30/10/2026(454,85 KB) · Piano triennale per la prevenzione della corruzione e della trasparenza — 1 files (PDF)
+  - 2024: PIAO_2024-2026 Pubblicato il 30/10/2026(51,88 KB) · Piano triennale per la prevenzione della corruzione e della trasparenza — 1 files (PDF)
+  - 2023: PIAO_2023-2025 Pubblicato il 30/10/2026(1,72 MB) · Piano triennale per la prevenzione della corruzione e della trasparenza — 1 files (PDF)
+
+### Monticello D'Alba (004142)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.monticellodalba.cn.it/Home/Menu?IDVoceMenu=140911)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=141027))
+  - 2023 (whole year): Dati sui pagamenti 2023 Pubblicato il 03/06/2024(201,38 KB) — 1 files (CSV)
+  - 2022 (whole year): Dati sui pagamenti 2022 Pubblicato il 03/06/2024(193,61 KB) — 1 files (CSV)
+  - 2021 (whole year): Dati sui pagamenti 2021 Pubblicato il 03/06/2024(192,74 KB) — 1 files (CSV)
+- **A07** Tassi di assenza del personale ([section](https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140959))
+  - 2026 (whole year): TrasparenzaPresenzeAssenze2026 Pubblicato il 18/02/2026(50,5 KB) — 1 files (PDF)
+  - 2025 (whole year): TrasparenzaPresenzeAssenze2025 Pubblicato il 12/02/2025(68,58 KB) — 1 files (PDF)
+  - 2024 (whole year): TrasparenzaPresenzeAssenze2024 Pubblicato il 08/02/2024(26,45 KB) — 1 files (PDF)
 
 ### Narzole (004147)
 
@@ -10578,6 +10963,18 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.novello.cn
   - current: tavola 1-geomorfologica · Piano regolatore · tavola 2-sintesi · Piano regolatore · Tav. 1.1 parte Nord del territorio comunale · Piano regolatore — 30 files (PDF, ZIP)
 - **A11** Informazioni ambientali ([section](https://www.comune.novello.cn.it/Menu?IDDettaglio=271081))
   - current: DCC 5/2024 - PEF 2024/2025 - Allegato · Fattori inquinanti · PEF 2024 · Fattori inquinanti · DCC 17/2026 - PEF 2026/2029 - Approvazione · Fattori inquinanti — 12 files (PDF)
+
+### Pamparato (004159)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.pamparato.cn.it/Home/Menu?IDVoceMenu=125598)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125674))
+  - without a period in the title: STOCK DEL DEBITO E TEMPI PAGAMENTO AL 31.12.23 Pubblicato il 31/01/2024(253,19 KB)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125659))
+  - 2025: 1 publications (titles withheld: they name people)
+  - formats: HTML
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125677))
+  - 2023: triennale_2023_annuale Pubblicato il 31/05/2023(10,35 KB) · triennale_2023_elenco Pubblicato il 31/05/2023(13,92 KB) · programmazionetriennale2023-2025 Pubblicato il 31/05/2023(59,87 KB) — 4 files (PDF)
 
 ### Paroldo (004160)
 
@@ -10877,6 +11274,11 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.polonghera
   - 2023: P.I.A.O 2023-2025 · P.I.A.O 2023-2025 Aggiornamento — 2 files (PDF)
   - 2022: P.I.A.O 2022-2024 — 1 files (DOCX)
 
+### Pradleves (004173)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.pradleves.cn.it/Home/Menu?IDVoceMenu=128023)
+
+
 ### Prazzo (004174)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.prazzo.cn.it/Menu?IDVoceMenu=226047)
@@ -11128,6 +11530,22 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.robilante.
   - 2024: PIAO 2024-2026 · PIAO 2024-2026_001 · PIAO 2024-2026_002 — 4 files (PDF)
   - 2023: PIAO 2023-2025 · PIAO 2023-2025_001 · PIAO 2023-2025_002 — 3 files (PDF)
   - 2022: PIAO 2022-2024 — 1 files (PDF)
+
+### Roburent (004186)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.roburent.cn.it/Home/Menu?IDVoceMenu=144412)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144491))
+  - 2025-Q1: ITP 1° trimestre 2025 Pubblicato il 30/04/2025(214,83 KB) — 1 files (PDF)
+  - 2024-Q4: ITP 4 trim 2024 Pubblicato il 06/03/2025(214,81 KB) — 1 files (PDF)
+  - 2024-Q3: ITP 3 trim 2024 Pubblicato il 06/03/2025(212,98 KB) — 1 files (PDF)
+  - without a period in the title: ITP debito e imprese al 31.12.2024 Pubblicato il 06/03/2025(200,42 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144513))
+  - 2021: Deliberazione Giunta Comunale n° 81-2021 Pubblicato il 20/05/2022(349,59 KB) — 1 files (PDF)
+  - without a period in the title: Allegato I Scheda A Pubblicato il 20/05/2022(23,2 KB) · Allegato I Scheda B Pubblicato il 20/05/2022(23,61 KB) · Allegato I Scheda C Pubblicato il 20/05/2022(23,7 KB) …
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144440))
+  - 2025: MODULO OSSERVAZIONI E PROPOSTE SEZIONE ANTICORRUZIONE TRASPARENZA PIAO 2025 - 2027 Pubblicato il 09/04/2025(26,19 KB) · P.I.A.O. 2025 - 2027 Pubblicato il 23/07/2025(806,88 KB) · ALLEGATO 1 P.I.A.O. 2025 - 2027 - SEZIONE ANTICORRUZIONE FOGLIO DI CALCOLO Pubblicato il 23/07/2025(498,25 KB) — 6 files (DOCX, PDF, XLSX)
+  - 2023: PIAO 2023 - 2025 Sottosezione Piano Anticorruzione e Trasparenza Modulo presentazione proposte ed os Pubblicato il 12/07/2023(23,82 KB) — 2 files (DOCX)
 
 ### Rocca De Baldi (004189)
 
@@ -11902,6 +12320,11 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.valdieri.c
 - **A10** Pianificazione e governo del territorio ([section](https://www.comune.valdieri.cn.it/Menu?IDDettaglio=126847))
   - current: Tav. 5: Planimetria di progetto Capoluogo · Tav. 4.0: Cartografia vincoli - progetto PRGC · Tav. 0 : Legenda — 34 files (P7M, PDF)
 
+### Valgrana (004234)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.valgrana.cn.it/Home/Menu?IDVoceMenu=120055)
+
+
 ### Valloriate (004235)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.valloriate.cn.it/Menu?IDVoceMenu=137034)
@@ -11937,6 +12360,28 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.valloriate
   - 2025: VALLORIATE PIAO 2025_2027 · Anno 2025 — 1 files (PDF)
   - 2024: VALLORIATE PIAO 2024-2026 · Anno 2024 — 1 files (PDF)
   - 2023: P.I.A.O. ANNI 2023-2025 · P.I.A.O · Anno 2023 — 2 files (PDF)
+
+### Verduno (004238)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.verduno.cn.it/Home/Menu?IDVoceMenu=116557)
+
+- **A01** Bilancio di previsione ([section](https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116628))
+  - 2014: Bilancio di previsione 2014 Pubblicato il 24/10/2014(152,5 KB) · Relazione previsionale programmatica 2014 Pubblicato il 24/10/2014(382,37 KB) — 2 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116628))
+  - 2013: Conto del bilancio 2013 - Entrata Pubblicato il 24/10/2014(60,42 KB) · Conto del bilancio 2013 - Spesa Pubblicato il 24/10/2014(109,5 KB) — 2 files (PDF)
+- **A03** Dati sui pagamenti ([section](https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116654))
+  - 2023 (whole year): Pagamenti 2023 - Comune di Verduno Pubblicato il 06/05/2024(98,82 KB) · ANNO 2023 Pubblicato il 06/05/2024(867,74 KB) · 2023 Pubblicato il 06/05/2024(901,55 KB) — 3 files (CSV, PDF)
+  - 2022-Q3: pagamenti 2022 - 3 trimestre Pubblicato il 11/10/2022(55,84 KB) — 1 files (CSV)
+  - 2022-Q2: pagamenti 2022 - 2 trimestre Pubblicato il 11/10/2022(39,53 KB) — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116635))
+  - 2023-Q4: INDICE DI TEMPESTIVITA' DEI PAGAMENTI-Quarto trimestre 2023 Pubblicato il 06/05/2024(953,09 KB) — 1 files (PDF)
+  - 2023-Q3: INDICE DI TEMPESTIVITA' DEI PAGAMENTI-Terzo trimestre 2023 Pubblicato il 06/05/2024(952,33 KB) — 1 files (PDF)
+  - 2023-Q2: INDICE DI TEMPESTIVITA' DEI PAGAMENTI-Secondo trimestre 2023 Pubblicato il 06/05/2024(952,24 KB) — 1 files (PDF)
+  - without a period in the title: certificazione stock del debito al 31/12/2021 Pubblicato il 11/10/2022(13,63 KB)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116607))
+  - without a period in the title: pianta organica del Comune di Verduno Pubblicato il 01/06/2017(33,5 KB)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116630))
+  - 2016: Elenco beni immobili di proprietà comunale Pubblicato il 03/04/2018(11,14 KB) — 1 files (PDF)
 
 ### Vernante (004239)
 
@@ -12198,6 +12643,13 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.azzanodast
   - current: Piano Regolatore Generale Intercomunale - Avviso di pubblicazione e pubblica consultazione del progetto preliminare adottato · Nuovo Piano Regolatore Generale Intercomunale — 2 files (PDF)
 - **A11** Informazioni ambientali ([section](https://www.comune.azzanodasti.at.it/Menu?IDDettaglio=281233))
   - current: Approvazione PEF 2022/2025 · Fattori inquinanti · PEF 2022/2025 · Fattori inquinanti · PEF 2024/2025 · Fattori inquinanti — 16 files (PDF, XLSX)
+
+### Belveglio (005008)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.belveglio.at.it/Home/Menu?IDVoceMenu=83273)
+
+- **A10** Pianificazione e governo del territorio ([section](https://www.comune.belveglio.at.it/Home/Menu?IDDettaglio=83291))
+  - current: Regolamento edilizio · Pianificazione e governo del territorio — 1 files (PDF)
 
 ### Berzano di San Pietro (005009)
 
@@ -14613,6 +15065,15 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.serole.at.
 - **A11** Informazioni ambientali ([section](https://www.comune.serole.at.it/Menu?IDDettaglio=262803))
   - current: DCC 9/2026 - Presa d'atto PEF 2026/2029 e approvazione tariffe TARI 2026 · Fattori inquinanti · DCC 17/2024 - Presa d'atto PEF 2024 · Fattori inquinanti · Revoca stato massima pericolosità incendi boschivi dal 18/08/2022 · Stato di massima pericolosità incendi boschivi — 6 files (PDF)
 
+### Settime (005106)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.settime.at.it/Home/Menu?IDVoceMenu=159663)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.settime.at.it/Home/Menu?IDDettaglio=159785))
+  - 2025 (whole year): Indicatore tempestività dei pagamenti 2025 Pubblicato il 10/02/2026(183,84 KB) · Indicatore di tempestività dei pagamenti — 1 files (PDF)
+  - 2024 (whole year): Indicatore tempestività dei pagamenti 2024 Pubblicato il 19/02/2026(41,53 KB) · Indicatore di tempestività dei pagamenti — 1 files (PDF)
+  - 2023 (whole year): Indicatore tempestività dei pagamenti 2023 Pubblicato il 01/02/2024(31,31 KB) · Indicatore di tempestività dei pagamenti — 1 files (PDF)
+
 ### Soglio (005107)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.soglio.at.it/Menu?IDVoceMenu=274133)
@@ -15023,6 +15484,43 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.comune.alessandria.it/cmsalessandria/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
   - 2026: Sottosezione 2.3 PIAO 2026-2028 Rischi corruttivi e Trasparenza · Anno 2026 · Piano triennale per la prevenzione della corruzione e della trasparenza — 2 files (?)
   - 2025: Sottosezione 2.3 del PIAO 2025-2027 "Rischi corruttivi e trasparenza" · Anno 2025 · Piano triennale per la prevenzione della corruzione e della trasparenza — 1 files (?)
+
+### Alfiano Natta (006004)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.alfianonatta.al.it/Home/Menu?IDVoceMenu=110461)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110535))
+  - 2021 (whole year): PAGAMENTI 2021 - SECONDO SEMESTRE Pubblicato il 15/03/2022(61,24 KB) · dati sui pagamenti primo semestre 2021 Pubblicato il 28/07/2021(35,31 KB) — 2 files (PDF, CSV)
+  - 2020 (whole year): dati pagamenti 2020 Pubblicato il 09/06/2021(84,17 KB) — 1 files (CSV)
+  - 2018 (whole year): pagamenti transazioni commerciali 2018 Pubblicato il 03/05/2019(236,5 KB) · DATI PAGAMENTI 2018 Pubblicato il 01/04/2019(60,43 KB) — 2 files (XLS, CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110537))
+  - 2025 (whole year): ITP 4_2025 Pubblicato il 28/01/2026(160,06 KB) · ITP 3_2025 Pubblicato il 30/10/2025(170,05 KB) · ITP 2_2025 Pubblicato il 30/10/2025(169,57 KB) — 3 files (PDF)
+  - 2024-Q1: ITP 1° trim 2024 Pubblicato il 30/04/2024(79,55 KB) — 1 files (PDF)
+  - 2023 (whole year): INDICATORE TEMP. PAGAMENTI 2023 Pubblicato il 31/01/2024(147,13 KB) · ITP 2023 - MEF Pubblicato il 31/01/2024(166,25 KB) — 2 files (PDF, PNG)
+  - without a period in the title: ITP 1_25 Pubblicato il 30/04/2025(192,4 KB) · ITP 4_24 Pubblicato il 07/04/2025(192,21 KB) · ITP 3_24 Pubblicato il 07/04/2025(192,34 KB) …
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110522))
+  - 2025: 1 publications (titles withheld: they name people)
+  - 3 publications without a period in the title (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110498))
+  - 2025: P.I.A.O. 2025-2027 - DELIBERA DI APPROVAZIONE Pubblicato il 07/04/2025(276,22 KB) · P.I.A.O. 2025-2027 Pubblicato il 07/04/2025(277 KB) · conto annuale 2025 Pubblicato il 17/11/2026(97,15 KB) — 3 files (PDF)
+  - 2024: P.I.A.O. 2024-2026 Pubblicato il 06/05/2024(274,53 KB) · P.I.A.O. 2024-2026 -ALL A Pubblicato il 06/05/2024(213,94 KB) · P.I.A.O. 2024-2026 - ALL B Pubblicato il 06/05/2024(514,02 KB) — 4 files (PDF)
+  - 2023: P.I.A.O. 2023-2025 Pubblicato il 06/09/2023(312,06 KB) · ALLEGATO DELIBERA 29/2023 Pubblicato il 06/09/2023(935,62 KB) — 2 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110500))
+  - 2026-Q2: SECONDO TRIM 2026 Pubblicato il 22/10/2026(39,08 KB) — 1 files (PDF)
+  - 2026-Q1: PRIMO TRIM 2026 Pubblicato il 22/10/2026(38,85 KB) — 1 files (PDF)
+  - 2025 (whole year): 2025 ANNUALE Pubblicato il 22/10/2026(35,24 KB) — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110525))
+  - without a period in the title: elenco beni patrimoniali Pubblicato il 09/06/2021(63,74 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110540))
+  - 2017: PROGRAMMA TRIENNALE 2017/2019 OO.PP. Pubblicato il 03/01/2019(614,36 KB) — 1 files (PDF)
+  - without a period in the title: opere pubbliche BDAP Pubblicato il 03/01/2019(10,85 KB)
+- **A11** Informazioni ambientali ([section](https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110480))
+  - current: RELAZIONE FINE LAVORI LOTTA ZANZARE ANNO 2018 Pubblicato il 03/01/2019(1,8 MB) · Informazioni ambientali — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110484))
+  - 2025: P.I.A.O. 2025-2027 Pubblicato il 07/04/2025(277 KB) · P.I.A.O. 2025-2027 - ALL A Pubblicato il 07/04/2025(199,68 KB) · P.I.A.O. 2025-2027 - DELIBERA DI APPROVAZIONE Pubblicato il 07/04/2025(276,22 KB) — 3 files (PDF)
+  - 2024: P.I.A.O. 2024-2026 Pubblicato il 06/05/2024(274,53 KB) · P.I.A.O. 2024-2026 - ALL A Pubblicato il 06/05/2024(213,94 KB) · P.I.A.O. 2024-2026 - ALL B Pubblicato il 06/05/2024(514,02 KB) — 3 files (PDF)
+  - 2023: P.I.A.O. 2023-2025 Pubblicato il 06/09/2023(312,06 KB) — 1 files (PDF)
 
 ### Altavilla Monferrato (006007)
 
@@ -18432,6 +18930,15 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.costaraine
   - 2024: Programma triennale dei lavori pubblici 2024/2026 · Pubblicato il 28/12/2023(339,37 KB) · Pubblicato il 23/02/2025(343,24 KB) — 3 files (PDF)
   - 2023: Programma triennale delle opere pubbliche 2023/2025 · Pubblicato il 30/05/2023(341,63 KB) — 2 files (PDF)
 
+### Dolcedo (008030)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.dolcedo.im.it/Home/Menu?IDVoceMenu=156095)
+
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156159))
+  - 2023: BeniImmobili-Fabbricati_CF-00246190086_Anno-2023 Pubblicato il 16/07/2024(2,37 KB) · BeniImmobili-Terreni_CF-00246190086_Anno-2023 Pubblicato il 16/07/2024(4,72 KB) — 2 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.dolcedo.im.it/Home/Menu?IDDettaglio=156174))
+  - without a period in the title: COMUNICAZIONE FINANZIAMENTO EX ART. 1, C. 107, L. 145/2018 Pubblicato il 02/05/2019(146,83 KB)
+
 ### Molini di Triora (008035)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.moliniditriora.im.it/Menu?IDVoceMenu=241692)
@@ -19294,6 +19801,48 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://albenga.tr
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://albenga.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=64283&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=64362))
   - 2023: PIANO TRIENNALE DI PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA (PTPCT) TRIENNIO 2023-2025 - APPROVAZIONE DELLA PERTINENTE SEZIONE DEL PIAO 2023-2025. — 2 files (PDF)
 
+### Altare (009005)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.altare.sv.it/Home/Menu?IDVoceMenu=160275)
+
+- **A01** Bilancio di previsione ([section](https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160382))
+  - 2019: DUP SEMPLIFICATO 2019.2021 Pubblicato il 06/08/2018(19,84 MB) — 1 files (PDF)
+  - 2018: APPROVAZIONE DUP ANNI 2018-2019 E 2020 Pubblicato il 16/10/2017(3,86 MB) — 1 files (PDF)
+  - 2017: DUP AGGIORNATO A SEGUITO VARIZ 1 BP 2017_2019 Pubblicato il 21/06/2017(16,14 MB) · BILANCIO DI PREVISIONE 2017_2019 AGGIORNATO A SEGUITO DEL CC 23_2017 Pubblicato il 21/06/2017(13,42 MB) · DUP 2017_2019 (NOTA INTEGRATIVA) Pubblicato il 07/04/2017(5,05 MB) — 5 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160382))
+  - 2016: RENDICONTO 2016 E OGNI SUO ALLEGATO Pubblicato il 07/04/2017(9,86 MB) — 1 files (PDF)
+  - 2015: CONSUNTIVO 2015 Pubblicato il 16/12/2016(167,94 KB) — 1 files (PDF)
+  - 2014: CONSUNTIVO 2014 Pubblicato il 21/03/2017(168,56 KB) — 1 files (PDF)
+- **A03** Dati sui pagamenti ([section](https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160420))
+  - 2023 (whole year): pagamenti 2023 Pubblicato il 20/05/2024(237,14 KB) — 1 files (CSV)
+  - 2022 (whole year): pagamenti 2022 Pubblicato il 20/05/2024(215,23 KB) — 1 files (CSV)
+  - 2021 (whole year): PAGAMENTI 2021 Pubblicato il 30/05/2022(199,71 KB) — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160390))
+  - 2026-Q3: ITP 3° TRIMESTRE 2026 Pubblicato il 09/10/2026(439,93 KB) — 1 files (PDF)
+  - 2026-Q2: ITP 2 TRIMESTRE 2026 Pubblicato il 14/07/2026(257,2 KB) — 1 files (PDF)
+  - 2026-Q1: ITP I TRIMESTRE 2026 Pubblicato il 13/04/2026(227,54 KB) — 1 files (PDF)
+  - without a period in the title: STOK DEBITO AL 31122022 E TEMPI MEDI RIT PAGAMENTI Pubblicato il 22/02/2023(93,33 KB) · tempestivita pagamenti dal 01/01/2020 al 28/10/2020 Pubblicato il 28/10/2020(146,48 KB) · Tempestività pagamenti Pubblicato il 14/12/2016(122,98 KB)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160381))
+  - 2023: 1 publications (titles withheld: they name people)
+  - formats: PDF
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160358))
+  - 2026: PIAO 26_28 Pubblicato il 19/06/2026(528,32 KB) · ALLEGATO PIAO26_28 Pubblicato il 19/06/2026(111,05 KB) · ALLEGATO PIAO_26_28 Pubblicato il 19/06/2026(127,34 KB) — 4 files (PDF)
+  - 2025: MODIFICA PIAO 2025-2027 Pubblicato il 14/07/2025(1,54 MB) · PIAO 25_27 Pubblicato il 04/03/2025(5,51 MB) — 2 files (PDF)
+  - 2024: DGC_27_15032024_PIAO_2024_2026 Pubblicato il 11/04/2025(2,64 MB) — 1 files (PDF)
+  - without a period in the title: DELIBERA APPROVAZIONE VARIAZIONE PIANTA ORGANICA Pubblicato il 14/12/2016(526,92 KB) · Approvazione variazione pianta organica personale comunale Pubblicato il 14/12/2016(506,24 KB) · PIANO DEI FABBISGNI PERSONALE 23_25 Pubblicato il 04/01/2023(842,5 KB) …
+- **A07** Tassi di assenza del personale ([section](https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160352))
+  - 2020 (whole year): RILEVAZIONE PRESENZE MESE DI GENNAIO 2020 Pubblicato il 27/03/2020(33,59 KB) · RILEVAZIONI ASSENZE PERIODO GENNAIO_SETTEMBRE 2020 Pubblicato il 26/10/2020(1,48 MB) · ASSENZE MSE DI OTTOBRE 2020 Pubblicato il 09/11/2020(193,58 KB) — 4 files (PDF)
+  - 2019 (whole year): ASSENZE MESE DI GENNAIO 2019 Pubblicato il 14/02/2019(216,83 KB) · RILEVAZIONE ASSENZE MESE DI FEBBRAIO 2019 Pubblicato il 05/03/2019(207,68 KB) · RILEVAZIONE ASSENZE MESE DI MARZO 2019 Pubblicato il 05/04/2019(228,8 KB) — 12 files (PDF)
+  - 2018 (whole year): assenze gennaio 2018 Pubblicato il 05/02/2018(284,73 KB) · assenze febbraio 2018 Pubblicato il 01/03/2018(350,92 KB) · rilevazione assenze marzo 2018 Pubblicato il 11/04/2018(234,15 KB) — 12 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160384))
+  - 2016: conto patrimonio 2016 Pubblicato il 15/03/2017(57,75 KB) · inventario 2016 Pubblicato il 15/03/2017(207,39 KB) — 2 files (PDF)
+  - 2015: conto patrimoniale 2015 Pubblicato il 15/03/2017(58,05 KB) · inventario 2015 Pubblicato il 15/03/2017(208,19 KB) — 2 files (PDF)
+  - 2014: conto del patrimonio 2014 Pubblicato il 21/03/2017(59,53 KB) · inventario 2014 Pubblicato il 21/03/2017(208,64 KB) — 2 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160428))
+  - 2023: PROGRAMMA TRIENNALE OOPP 2023/2025 Pubblicato il 26/06/2023(335,99 KB) · MODIFICA PROGRAMMA TRIENNALE OOPP 2023/2025 Pubblicato il 26/06/2023(760,56 KB) — 2 files (PDF)
+  - 2019: PROGRAMMA TRIENNALE OOPP 2019/2021 Pubblicato il 01/04/2019(911,89 KB) — 1 files (PDF)
+  - 2018: PROGRAMMA TRIENNALE OOPP 2018/2020 Pubblicato il 01/04/2019(461,94 KB) — 1 files (PDF)
+
 ### Arnasco (009007)
 
 Platform `siscom` · [Amministrazione trasparente](https://amministrazionetrasparente.comune.arnasco.sv.it/Menu?IDDettaglio=338632)
@@ -19538,6 +20087,36 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.cosseria.s
 - **A11** Informazioni ambientali ([section](https://www.comune.cosseria.sv.it/Menu?IDDettaglio=295766))
   - current: PIANO ECONOMICO FINANZIARIO 2022-2025 — 1 files (PDF)
 
+### Erli (009028)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.erli.sv.it/Home/Menu?IDVoceMenu=110022)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110096))
+  - 2025-Q3: Dati sui pagamenti - 3° trimestre 2025 Pubblicato il 29/10/2025(3,3 KB) — 1 files (CSV)
+  - 2025-Q2: Dati sui pagamenti - 2° trimestre 2025 Pubblicato il 29/10/2025(3,74 KB) — 1 files (CSV)
+  - 2025-Q1: Dati sui pagamenti - 1° trimestre 2025 Pubblicato il 06/05/2025(4,91 KB) — 1 files (CSV)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110098))
+  - 2026-Q3: INDICATORE TEMPESTIVITA' DEI PAGAMENTI - PRIMO/SECONDO/TERZO TRIMESTRE 2026 Pubblicato il 11/12/2026(10,18 KB) — 1 files (PDF)
+  - 2019 (whole year): INDICATORE TEMPESTIVITA'' PAGAMENTI ANNO 2019 Pubblicato il 06/07/2020(94,5 KB) — 1 files (DOC)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110083))
+  - 3 publications without a period in the title (titles withheld: they name people)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110059))
+  - 2025: DGC APPROVAZIONE PIAO 2025-2027 Pubblicato il 13/03/2025(35,4 KB) · PIAO 2025-2027 Pubblicato il 13/03/2025(35,4 KB) — 2 files (PDF)
+  - 2024: DOTAZIONE ORGANICA ANNO 2024 Pubblicato il 17/08/2026(3,67 KB) · CONTO ANNUALE DEL PERSONALE 2024 Pubblicato il 17/08/2026(82,25 KB) · COSTO DEL PERSONALE A TEMPO INDETERMINATO ANNO 2024 Pubblicato il 17/08/2026(3,88 KB) — 3 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110061))
+  - 2024 (whole year): TASSI DI ASSENZA ANNO 2024 Pubblicato il 17/08/2026(7,35 KB) — 1 files (PDF)
+  - 2017 (whole year): tassi assenze personale anno 2017 Pubblicato il 27/12/2018(29,97 KB) — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110086))
+  - 2026: Ricognizione delle proprietà immobiliari per il triennio 2026-2028 Pubblicato il 28/11/2025(368,04 KB) — 1 files (PDF)
+  - 2022: Dati beni immobili al 31/12/2022 Pubblicato il 28/11/2025(51,49 KB) — 1 files (CSV)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110101))
+  - 2022: CONFERENZA DI SERVIZI DECISORIA - DETERMINAZIONE DI CONCLUSIONE POSITIVA Ex art. 14, co. 2, legge n. Pubblicato il 28/06/2022(67,87 KB) — 1 files (PDF)
+  - 2021: Programma triennale dei lavori pubblici 2021/2023 ed elenco annuale dei lavori per l'anno 2021 (art. Pubblicato il 26/10/2020(49,72 KB) — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110040))
+  - current: atti di governo del territorio Pubblicato il 27/12/2018(28,5 KB) · Pianificazione e governo del territorio — 1 files (XLS)
+- **A11** Informazioni ambientali ([section](https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110041))
+  - current: Delibera di Consiglio Comunale N° 9 del 28/07/26 Pubblicato il 11/08/2026(2,76 MB) · Informazioni ambientali — 1 files (PDF)
+
 ### Mallare (009036)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.mallare.sv.it/Menu?IDVoceMenu=314775)
@@ -19639,6 +20218,18 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.onzo.sv.it
   - without a period in the title: Allegati protocollo · CME · CME incidenza manodopera …
 - **A10** Pianificazione e governo del territorio ([section](https://www.comune.onzo.sv.it/Menu?IDDettaglio=276428))
   - current: Piano urbanistico comunale · Piano Urbanistico Comunale (PUC) · Carta urbanistica del territorio su base catastale · Piano Urbanistico Comunale (PUC) — 2 files (PDF)
+
+### Osiglia (009046)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comuneosiglia.it/Home/Menu?IDVoceMenu=156191)
+
+- **A07** Tassi di assenza del personale ([section](https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156230))
+  - 2023 (whole year): Assenze 2023 Pubblicato il 08/07/2025(7,52 KB) — 1 files (PDF)
+  - 2022 (whole year): Assenze 2022 Pubblicato il 08/07/2025(7,67 KB) — 1 files (PDF)
+- **A11** Informazioni ambientali ([section](https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156210))
+  - current: Delibera di Consiglio Comunale N° 19 del 28/07/26 Pubblicato il 11/08/2026(3,19 MB) — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156214))
+  - 2022: P.I.A.O. 2022/2024 Pubblicato il 31/01/2023(58,97 KB) — 2 files (PDF)
 
 ### Plodio (009050)
 
@@ -24665,6 +25256,35 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://trezzanoro
   - 2025: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025-2027 AI SENSI DELL'ART. 6 DEL D.L. N. 80/2021, CONVERTITO CON MODIFICAZIONI IN L. N. 113/2021 · AGGIORNAMENTO E MONITORAGGIO DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2025-2027 — 42 files (PDF, P7M)
   - 2024: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024-2026 AI SENSI DELL'ART. 6 DEL D.L. N. 80/2021, CONVERTITO CON MODIFICAZIONI IN L. N. 113/2021 — 54 files (PDF, P7M, XLSX)
   - note: first page of 2 read (newest publications)
+
+### Turbigo (015226)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.turbigo.mi.it/Home/Menu?IDVoceMenu=142170)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142370))
+  - 2026-Q2: PAGAMENTI ANNO 2026 - 2° TRIMESTRE Pubblicato il 15/07/2026(97,41 KB) — 1 files (PDF)
+  - 2026-Q1: PAGAMENTI ANNO 2026 - 1° TRIMESTRE Pubblicato il 29/04/2026(22,66 KB) — 1 files (XLSX)
+  - 2025-Q4: PAGAMENTI ANNO 2025 - 4° TRIMESTRE Pubblicato il 19/01/2026(181,34 KB) — 1 files (CSV)
+  - without a period in the title: art4-bis-20260701-20260930 Pubblicato il 22/10/2026(46,34 KB)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142272))
+  - 2026-Q3: INDICATORE TEMPESTIVITA' PAGAMENTI 3° TRIMESTRE 2026 Pubblicato il 22/10/2026(247,67 KB) — 1 files (PDF)
+  - 2026-Q2: INDICATORE TEMPESTIVITA' PAGAMENTI 2° TRIMESTRE 2026 Pubblicato il 15/07/2026(246,68 KB) — 1 files (PDF)
+  - 2026-Q1: INDICATORE TEMPESTIVITA' PAGAMENTI 1° TRIMESTRE 2026 Pubblicato il 29/04/2026(250,87 KB) — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142240))
+  - 2022: Dotazione organica 2022 Pubblicato il 07/09/2022(52,27 KB) — 1 files (PDF)
+  - without a period in the title: Accordo collettivo per le progressioni orizzontali Pubblicato il 31/10/2017(2,33 MB) · Delibera 129 - Adozione del PIAO Pubblicato il 06/10/2022(289,42 KB) · Delibera 129 - Allegato 1 - Adozione del PIAO Pubblicato il 06/10/2022(613,34 KB) …
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142266))
+  - 2023: Elenco beni immobili al 31-12-2023 Pubblicato il 14/05/2024(522,52 KB) — 1 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142381))
+  - 2026: Modifica programma triennale lavori pubblici 2026-2028 ed elenco annuale 2026 Pubblicato il 16/04/2026(22,5 KB) — 1 files (XLS)
+  - 2025: Programma triennale lavori pubblici 2025-2027 ed elenco annuale 2025 Pubblicato il 08/07/2025(179,55 KB) · Modifica programma triennale lavori pubblici 2025-2027 ed elenco annuale 2025 Pubblicato il 08/07/2025(180,71 KB) — 2 files (PDF)
+  - 2023: Programma triennale opere pubbliche 2023-2025 Pubblicato il 29/06/2023(70,89 KB) — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142196))
+  - current: Cronostoria da completare Pubblicato il 23/02/2023(38 KB) · Cronologia storica pianificazione urbanistica — 1 files (XLS)
+- **A11** Informazioni ambientali ([section](https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142197))
+  - current: CONDIZIONI DI SALUTE IN LOMBARDIA - ANNO 2013 Pubblicato il 28/06/2020(179,86 KB) — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142221))
+  - without a period in the title: Delibera 129 - Adozione del PIAO Pubblicato il 06/10/2022(289,42 KB) · Delibera 129 - Allegato 1 - Adozione del PIAO Pubblicato il 06/10/2022(613,34 KB) · PIAO - Delibera 85 del 19.06.2023 Pubblicato il 26/06/2023(275,91 KB) …
 
 ### Vernate (015236)
 
@@ -46962,6 +47582,55 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://carpinetor
   - 2025: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 (PIAO). — 13 files (DOC, XLSX, DOCX, ODS, PDF)
   - 2024: PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA 2024-2026- AGGIORNAMENTO SEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIANO INTEGRATO DI ATTIVITA’ E DI ORGANIZZAZIONE. · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024 /2026 - ART. 6, D.L. N. 80/2021 – AGGIORNAMENTO DELLA SEZIONE “SEZIONE 3 ORGANIZZAZIONE E CAPITALE UMANO”- PIANO TRIENNALE DEL FABBISOGNO DI PERSONALE 2024/2026 — 20 files (PDF, XLSX, DOC)
 
+### Castel Gandolfo (058022)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A03** Dati sui pagamenti ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1245500))
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2026 AL 30/09/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2026 AL 30/06/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/10/2022 AL 31/12/2022) …
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1239539))
+  - 2026-Q3: INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI - III° TRIMESTRE 2026 — 1 files (PNG)
+  - 2026-Q2: INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI II TRIMESTRE 2026 — 1 files (PNG)
+  - 2026-Q1: INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI - I° TRIMESTRE 2026 — 1 files (PNG)
+  - without a period in the title: DICHIARAZIONE COMPLETEZZA DEI DATI
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1239554))
+  - 2026: 20 publications (titles withheld: they name people)
+  - note: first page of 38 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1239525))
+  - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026-2028 – APPROVAZIONE · UFFICIO ALLE DIRETTE DIPENDENZE DEL SINDACO, DELLA GIUNTA E DEGLI ASSESSORI. PROROGA — 13 files (PDF, P7M)
+  - 2025: PERSONALE - DOTAZIONE ORGANICA: COSTO DEL PERSONALE NON A TEMPO INDETERMINATO ANNO 2025 · CONTO ANNUALE 2025 · COSTITUZIONE DI UFFICIO ALLE DIRETTE DIPENDENZE DEL SINDACO, DELLA GIUNTA E DEGLI ASSESSORI. — 3 files (PDF)
+  - 2024: PERSONALE - DOTAZIONE ORGANICA: COSTO DEL PERSONALE A TEMPO INDETERMINATO ANNO 2024 — 1 files (PDF)
+  - note: first page of 3 read (newest publications)
+- **A07** Tassi di assenza del personale ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1239543))
+  - 2026-Q3: TASSI DI ASSENZA — 1 files (PDF)
+  - 2026-Q1: TASSI ASSENZA — 1 files (PDF)
+  - 2025-Q4: TASSI ASSENZA — 1 files (PDF)
+  - without a period in the title: TASSI DI ASSENZA · TASSI DI ASSENZA · TASSI ASSENZE …
+  - note: first page of 2 read (newest publications)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1239485))
+  - 2025: BENI CONFISCATI ALLA MAFIA E ASSEGNATI AL COMUNE DI CASTEL GANDOLFO -AGGIORNATO AL 2025 · APPROVAZIONE DELL’AVVISO PUBBLICO E MODELLO DI DOMANDA AVVISO PUBBLICO PER LA CONCESSIONE IN USO DI IMMOBILE DI PROPRIETÀ COMUNALE AD USO COMMERCIALE, SITO IN VIA BRUNO BUOZZI – CASTEL GANDOLFO, AI SENSI DELL’ART. 176 E SS. DEL D.LGS. 36/2023 · AFFRANCAZIONE CANONE ENFITEUTICO TERRACINA F 209 P.LLE 213 E 214 ( EX F 124 P.LLA 381 P ) — 7 files (PDF, P7M)
+  - 2024: AUTORIZZAZIONE PER LA RACCOLTA DELLE OLIVE SU TERRITORIO COMUNALE ANNO 2024 · BENI CONFISCATI ALLA MAFIA E ASSEGNATI AL COMUNE DI CASTEL GANDOLFO - AGGIORNATO AL 2024 · PIANO DELLE ALIENAZIONI 2024-2026 — 4 files (DOC, P7M, PDF)
+  - 2023: BENI CONFISCATI ALLA MAFIA E ASSEGNATI AL COMUNE DI CASTEL GANDOLFO - AGGIORNATO AL 2023 · PIANO DELLE ALIENAZIONI 2023 — 1 files (XLSX); files of 1 publications not loaded (request budget)
+  - without a period in the title: DICHIARAZIONE COMPLETEZZA DEI DATI · PRESA D'ATTO GRADUATORIA ALLOGGI E.R.P. AGGIORNATA AL 31.12.2023 · TRASFORMAZIONE DIRITTO DI SUPERFICIE IN DIRITTO DI PROPRIETA', AFFRANCAZIONE DEL PREZZO MASSIMO DI CESSIONE E RELATIVO ACCERTAMENTO DI ENTRATA. L.B.- LM- B.F. …
+  - note: first page of 2 read (newest publications)
+- **A09** Opere pubbliche (programma triennale) ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1245503))
+  - 2026: PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026/2028 E DELL’ELENCO ANNUALE DEI LAVORI 2026 – COMUNE DI CASTEL GANDOLFO – ADOZIONE ED APPROVAZIONE · APPROVAZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026/2028 E DELL’ELENCO ANNUALE DEI LAVORI 2026 – COMUNE DI CASTEL GANDOLFO · ADOZIONE DEL PIANO TRIENNALE DEI LAVORI PUBBLICI 2026/2028 E DELL'ELENCO ANNUALE DEI LAVORI PER L'ANNO 2026 E (ART.37, COMMI 1,2,3 DEL D.LGS 36/2023) — 20 files (P7M, PDF)
+  - 2025: PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2025 – 2027 ED ELENCO ANNUALE 2025 – ADOZIONE ED APPROVAZIONE — 7 files (P7M, PDF)
+  - 2024: PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2024 – 2026 ED ELENCO ANNUALE 2024 – APPROVAZIONE · PROGRAMMA TRIENNALE LAVORI PUBBLICI 2024/2026 ED ELENCO ANNUALE 2024. ADOZIONE. — 8 files (PDF, P7M); files of 1 publications not loaded (request budget)
+  - without a period in the title: N.A. : NON APPLICABILE L’OBBLIGO ALLE AMMINISTRAZIONE COMUNALI
+- **A10** Pianificazione e governo del territorio ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1239454))
+  - current: PIANO REGOLATORE GENRALE DEL COMUNE DI CASTEL GANDOLFO · DICHIARAZIONE DI NOTEVOLE INTERESSE PUBBLICO DENOMINATA “LA CAMPAGNA ROMANA TRA LA VIA NETTUNENSE E L’AGRO ROMANO (TENUTA STORICA DI PALAVERTA, QUARTI DI S. FUMIA, CASETTE, S. MARIA IN FORNAROLO E LAGHETTO)” - VINCOLO MIBACT · PIANO DI ZONA DI EDILIZIA ECONOMICA E POPOLARE IN LOCALITÀ LE MOLE - PEEP LE MOLE — 46 files (PDF, P7M); files of 12 publications not loaded (request budget)
+  - note: first page of 3 read (newest publications)
+- **A11** Informazioni ambientali ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1239455))
+  - current: ORDINANZA CONTINGIBILE E URGENTE PER L'ABBATTIMENTO DI N. 4 ESEMPLARI ARBOREI DI GENERE PINUS PINEA PER MOTIVI DI PUBBLICA INCOLUMITÀ E SICUREZZA STRADALE, SITI IN VIA MASSIMO D'AZEGLIO (LATO SINISTRO SALENDO VERSO PIAZZA DELLA LIBERTÀ), NELL'AMBITO DELL'INTERVENTO DI RIQUALIFICAZIONE E VALORIZZAZIONE DELLE BOTTEGHE STORICHE. · AFFIDAMENTO REDAZIONE RAPPORTO E RILIEVO TECNICO RELATIVAMENTE ALL’ AGGIORNAMENTO E MONITORAGGIO DEL PUNTO DI BATTIGIA DEL LAGO ALBANO DI CASTEL GANDOLFO – AREA PUA .M PRESA D' ATTO · CONCESSIONE DELL’USO ESCLUSIVO DEI BENI DEL DEMANIO IDRICO DELLO STATO, COMUNE DI CASTEL GANDOLFO, PROCEDIMENTO COMUNALE CG 04/2025 – VIA SPIAGGIA DEL LAGO, AREA FUORI DAL PUA, DISTINTA IN CATASTO AL FOGLIO 3 PARTICELLA 1/P E AL FOGLIO 1 PARTICELLA 461/P, PER ANNI 6. — 18 files (P7M, PDF); files of 12 publications not loaded (request budget)
+  - note: first page of 6 read (newest publications)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://castelgandolfo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1239533))
+  - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026-2028 – APPROVAZIONE — 27 files (PDF, P7M)
+  - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025-2027 – APPROVAZIONE — 21 files (PDF)
+  - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024-2026 – APPROVAZIONE — 33 files (PDF, P7M, XLSX, XLS)
+
 ### Colonna (058035)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://colonna.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -48253,6 +48922,58 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmssora/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
   - 2026: PIANO INTEGRATO ATTIVITA’ E ORGANIZZAZIONE 2026/2028 https://servizionline.hspromilaprod.hypersicapp.net/cmssora/portale/trasparenza/trasparenzaamministrativadettaglio.aspx?R=1&CP=144&CDOC=5048 · Piano triennale per la prevenzione della corruzione e della trasparenza (PTPCT) · DELIBERAZIONE DI GIUNTA COMUNALE N. 58 DEL 27/04/2026: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2026-2028. · Piano triennale per la prevenzione della corruzione e della trasparenza · 2.3 Sottosezione Anticorruzione e Trasparenza - Aggiornamento del PTPCT (Piao 2026/2028). · Piano triennale per la prevenzione della corruzione e della trasparenza — 3 files (2028, 2026, ?); files of 4 publications not loaded (request budget)
   - 2025: PIANO INTEGRATO ATTIVITA’ E ORGANIZZAZIONE 2025/2027 https://servizionline.hspromilaprod.hypersicapp.net/cmssora/portale/trasparenza/trasparenzaamministrativadettaglio.aspx?R=1&CP=144&CDOC=1500 · Piano triennale per la prevenzione della corruzione e della trasparenza (PTPCT) · DELIBERA DI GIUNTA COMUNALE N. 69 DEL 07.04.2025: PIANO INTEGRATO ATTIVITA’ E ORGANIZZAZIONE 2025/2027 · Piano triennale per la prevenzione della corruzione e della trasparenza · 2.3 Sottosezione Anticorruzione e Trasparenza - Aggiornamento del PTPCT (Piao 2025/2027). · Piano triennale per la prevenzione della corruzione e della trasparenza — 0 files; files of 4 publications not loaded (request budget)
+
+### Strangolagalli (060075)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1201788))
+  - 2025: PARERE_BILANCIO_PREVISIONE_2025-2027 · BILANCIO DI PREVISIONE 2025/2027 — 2 files (PDF, ZIP)
+  - 2024: BILANCIO DI PREVISIONE FINANZIARIO 2024/2026 — 27 files (PDF)
+  - 2023: ESAME ED APPROVAZIONE BILANCIO DI PREVISIONE 2023/2025 — 27 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1201788))
+  - 2024: RENDICONTO 2024 — 1 files (ZIP)
+  - 2023: RENDICONTO DI GESTIONE 2023 — 15 files (PDF)
+  - 2022: APPROVAZIONE RENDICONTO DI GESTIONE ESERCIZIO FINANZIARIO 2022. — 33 files (PDF)
+- **A03** Dati sui pagamenti ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224475))
+  - 2025 (whole year): PIANO FLUSSI STRANGOLAGALLI 2025 — 1 files (PDF)
+  - 2024 (whole year): DATI PCC — 1 files (XLSX)
+  - without a period in the title: NUMERO IMPRESE CREDITRICI
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1201770))
+  - 2025-Q1: INDICATORE PCC I TRIMESTRE 2025 — 1 files (PDF)
+  - 2024-Q3: INDICATORE PCC III TRIMESTRE 2024 — 1 files (PDF)
+  - 2024-Q2: INDICATORE PCC II TRIMESTRE 2024 — 1 files (PDF)
+  - without a period in the title: ATTESTAZIONE · APPROVAZIONE DI MODIFICHE AL REGOLAMENTO COMUNALE PER L'APPLICAZIONE DELL'IMPOSTA MUNICIPALE PROPRIA (IMU) DISCIPLINATA DALLA LEGGE 27.12.2019 N. 160
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1201784))
+  - 2025: 1 publications (titles withheld: they name people)
+  - 2024: 12 publications (titles withheld: they name people)
+  - 2023: 3 publications (titles withheld: they name people)
+  - note: first page of 2 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1201734))
+  - 2027: APPROVAZIONE DEL PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE 2027-2029. — 4 files (PDF, DOC, DOCX)
+  - 2026: AGGIORNAMENTO PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 - SEZIONE 3 ORGANIZZAZIONE E CAPITALE UMANO · APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 · TRATTENIMENTO IN SERVIZIO DEL DIPENDENTE R. M. ART. 1 COMMA 165 DELLA LEGGE 30 DICEMBRE 2024, N. 207 — 17 files (PDF, DOC, DOCX)
+  - 2025: PIAO 2025-2027 · PARERE DELL’ORGANO DI REVISIONE PIANO DEL FABBISOGNO DEL PERSONALE SEZIONE 3 – SOTTOSEZIONE 3.3 PIAO 2025 – 2027 · PARERE NDV SU PIANO PEEFORMANCE 2025 2027 — 3 files (PDF); files of 1 publications not loaded (request budget)
+  - without a period in the title: AVVISO DI SELEZIONE RISERVATA PER LA PROGRESSIONE TRA LE AREE FINALIZZATA ALLA COPERTURA DI N. 1 POSTO DI ISTRUTTORE - AREA CONTRATTUALE ISTRUTTORI · REGOLAMENTO UFFICI E SERVIZI E ALLEGATI COMUNE DI STRANGOLAGALLI · DECRETO SINDACALE N. 17 DEL 27/09/2024 …
+- **A07** Tassi di assenza del personale ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1201774))
+  - 2025-Q1: INDICATORE ASSENZA PERSONALE PRIMO TRIMESTRE 2025 — 1 files (XLS)
+  - 2024 (whole year): INDICATORE ASSENZA PERSONALE ANNO 2024 — 1 files (XLS)
+  - without a period in the title: TASSI DI ASSENZA E PRESENZA
+- **A08** Beni immobili e gestione del patrimonio ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1201789))
+  - 2025: ELENCO BENI SUSCETTIBILI DI ALIENAZIONE O VALORIZZAZIONE TRIENNIO 2025/2027, AI SENSI DELL'ART. 58 DEL D.L. N. 112/2008 CONV. IN LEGGE N. 133/2008 — 2 files (PDF, DOC)
+- **A09** Opere pubbliche (programma triennale) ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224478))
+  - 2025: 1° VARIAZIONE PIANO TRIENNALE OPERE PUBBLICHE 2025/2027 · PROGRAMMA TRIENNALE BENI E SERVIZI 2025/2027 · PROGRAMMA TRIENNALE OPERE PUBBLICHE 2025/2027 — 4 files (PDF, P7M)
+  - 2024: PIANO TRIENNALE OPERE PUBBLICHE 2024/2026 · PIANO OPERE PUBBLICHE 2024/2026 — 2 files (PDF)
+  - 2023: CONVENZIONE SUA PROVINCIA DI FROSINONE 2023 · PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2023/2025 — 2 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1201745))
+  - current: MODULISTICA URBANISTICA AGGIORNATA 2025 REGIONE LAZIO — 1 files (PDF)
+- **A11** Informazioni ambientali ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1201746))
+  - current: PEF 2022-2025 · PEF 2021 · PEF 2020 — 10 files (PDF); files of 3 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://strangolagalli.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1201752))
+  - 2026: AGGIORNAMENTO PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 - SEZIONE 3 ORGANIZZAZIONE E CAPITALE UMANO · APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 — 16 files (PDF, DOC, DOCX)
+  - 2025: PIAO 2025/2027 · SEZIONE 2 VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE, SOTTOSEZIONI 2.3 RISCHI CORRUTTIVI E TRASPARENZA DEL REDIGENDO PIAO 2025/2027 · PIAO 2025-2027 — 10 files (PDF, XLS)
+  - 2024: PIAO 2024/2026 SEZIONE ANTICORRUZIONE · PIAO 2024/2026 — 0 files; files of 2 publications not loaded (request budget)
+  - without a period in the title: APPROVAZIONE PIAO · APPROVAZIONE PIAO - PIANO INTEGRATIVO ATTIVITÀ E ORGANIZZAZIONE · APPROVAZIONE PIAO …
+  - note: first page of 3 read (newest publications)
 
 ### Trivigliano (060081)
 
@@ -51191,6 +51912,63 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
   - current: Piano Regolatore Generale — 19 files (PDF, ?)
 - **A11** Informazioni ambientali ([section](https://servizionline.hspromilaprod.hypersicapp.net/cmsmoscufo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=142))
   - current: Informazioni ambientali — 3 files (PDF)
+
+### Pescara (068028)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5345))
+  - 2027: APPROVAZIONE DELLO SCHEMA DEL BILANCIO DI PREVISIONE 2027-2029 E DEI DOCUMENTI ALLEGATI. · ATTO DI INDIRIZZO PER LA PREDISPOSIZIONE DELLE PREVISIONI DI BILANCIO DEGLI ANNI 2027-2029 — 16 files (P7M, ZIP, PDF)
+  - 2026: BILANCIO DI PREVISIONE 2026-2028 PRELEVAMENTO DAL FONDO DI RISERVA PER L'ESERCIZIO 2026 E ADEGUAMENTO DEL PEG 2026-2028 · APPROVAZIONE SCHEMA DEL BILANCIO DI PREVISIONE 2026-2028 E DOCUMENTI ALLEGATI — 39 files (P7M, PDF)
+  - note: first page of 16 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5345))
+  - 2025: RENDICONTO DELLA GESTIONE 2025 E SUOI ALLEGATI · RENDICONTO DELLA GESTIONE DELL’ESERCIZIO 2025. APPROVAZIONE PROPOSTA DA SOTTOPORRE AL CONSIGLIO COMUNALE — 36 files (P7M, ZIP, PDF)
+  - note: first page of 16 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5269))
+  - 2026-Q3: ANNO 2026 - PAGAMENTI III TRIMESTRE — 1 files (CSV)
+  - 2026-Q2: ANNO 2026 - PAGAMENTI II TRIMESTRE — 1 files (CSV)
+  - 2026-Q1: ANNO 2026 - PAGAMENTI I TRIMESTRE — 1 files (CSV)
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5326))
+  - 2026-Q3: INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI - III TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI - II TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI - I TRIMESTRE 2026 — 1 files (PDF)
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/5342))
+  - 2027: 5 publications (titles withheld: they name people)
+  - 2026: 15 publications (titles withheld: they name people)
+  - note: first page of 96 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5312))
+  - 2026: PIAO 2026-2028. AGGIORNAMENTO SEZIONE 3: ORGANIZZAZIONE E CAPITALE UMANO · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE - PIAO 2026-2028 — 17 files (P7M, PDF)
+  - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE - PIAO 2025/2027 — 12 files (P7M, PDF)
+  - 2024: CONTO ANNUALE DEL PERSONALE ANNO 2024 · COSTO DEL PERSONALE NON A TEMPO INDETERMINATO - IV° TRIMESTRE 2024 · COSTO DEL PERSONALE NON A TEMPO INDETERMINATO - III° TRIMESTRE 2024 — 3 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5333))
+  - 2026-Q3: TASSI PRESENZA_ASSENZA III TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: TASSI PRESENZA_ASSENZA II TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: TASSI PRESENZA-ASSENZA I TRIMESTRE 2026 — 1 files (PDF)
+  - note: first page of 2 read (newest publications)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5286))
+  - 2026: INCARICO DELLA REDAZIONE DELL’ATTO NOTARILE DI RICOGNIZIONE DELLA PRELAZIONE STORICO ARTISTICA AI SENSI DEL D.L. N. 42/2004 NONCHÉ REGISTRAZIONE, TRASCRIZIONE, VOLTURA E ALTRE ATTIVITÀ CONSEQUENZIALI, OLTRE AD ACCERTAMENTO PREVENTIVO DI ASSENZA DI SERVITÙ O ALTRE TRASCRIZIONI EVENTUALMENTE PREGIUDIZIEVOLI RELATIVI ALL'IMMOBILE SITO A PESCARA IN VIA ORAZIO 137-139 - CIG BD0D7282DD LIQUIDAZIONE · PRELAZIONE STORICO ARTISTICA AI SENSI DEL D.L. N. 42/2004 RELATIVAMENTE ALL'IMMOBILE SITO A PESCARA IN VIA ORAZIO 137-139, PALAZZO DENOMINATO “GRAND HOTEL” — 2 files (PDF)
+  - 2025: 2025_04_30 ELENCO IMMOBILI CONFISCATI ALLA CRIMINALITA' ORGANIZZATA · AVVISO PUBBLICO PER L’AFFIDAMENTO DELLA CONCESSIONE IN USO DI IMMOBILI COMUNALI PER ATTIVITA’ SOCIALI, CULTURALI, RELIGIOSE, AMBIENTALI, DI SOLIDARIETA’ ED AGGREGATIVE - MODIFICA/INTEGRAZIONE ASSEGNAZIONE DEFINITIVA DEI LOTTI — 2 files (PDF)
+  - 2024: 2024_12_31 IMMOBILI CONFISCATI ALLA CRIMINALITA' ORGANIZZATA · BENI CONFISCATI ALLA CRIMINALITA' ORGANIZZATA - I SEMESTRE 2024 — 2 files (PDF)
+  - without a period in the title: ELENCO BENI CONFISCATI ALLA CRIMINALOTA' ORGANIZZATA · INFORMAZIONI SUI BENI IMMOBILI DETENUTI E POSSEDUTI · INFORMAZIONI SUGLI IMMOBILI DETENUTI E POSSEDUTI …
+  - note: first page of 2 read (newest publications)
+- **A09** Opere pubbliche (programma triennale) ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5330))
+  - 2027: PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2027/2029 — 1 files (PDF)
+  - 2026: PROGRAMMA TRIENNALE DELLE OO.PP. 2026/2028 — 1 files (PDF)
+  - 2025: PROGRAMMA TRIENNALE OO.PP. 2025/2027 — 1 files (PDF)
+  - without a period in the title: DISPOSIZIONE DIRETTORIALE N. 40 - CONFERMA NOMINA REFERENTI PER LA REDAZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E DEL PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI
+- **A10** Pianificazione e governo del territorio ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5248))
+  - current: IMPIANTO SPORTIVO COMUNALE DENOMINATO “CIRCOLO TENNIS PESCARA” SITO IN “VIALE G. MARCONI”- VARIANTE AL PRG AI SENSI DELL’ART. 19 DEL D.P.R. N. 327 DEL 08 GIUGNO 2001. PROCEDURA EX ART.12 DEL DECRETO LEGISLATIVO 3 APRILE 2006 N. 152 E SS. MM. E II. DI VERIFICA DI ASSOGGETTABILITÀ A VALUTAZIONE AMBIENTALE STRATEGICA. ADOZIONE DELLA DETERMINAZIONE MOTIVATA DI CONCLUSIONE POSITIVA DEI LAVORI DELLA CONFERENZA DEI SERVIZI · COMUNE DI PESCARA - D.C.C. N. 106 DEL 15.09.2026 VARIANTE ALLE VIGENTI NORME TECNICHE D'ATTUAZIONE DEL P.R.G. ARTICOLI 4, 8, 27, 32 BIS ART. 10 LR 18/1983 - ADOZIONE - CONFERENZA DI SERVIZI AI SENSI DELLA L.241/90 PER L'ESAME CONTESTUALE DEGLI INTERESSI PUBBLICI COINVOLTI NEL PROCEDIMENTO DI APPROVAZIONE DELLA VARIANTE ALLE N.T.A. VIGENTI. · “PIANO PARTICOLAREGGIATO N° 7 (PP7) - SOTTOZONA B7 DI PRG"- SUB AMBITI A E B PROCEDURA EX ART.12 DEL DECRETO LEGISLATIVO 3 APRILE 2006 N. 152 E SS. MM. E II. DI VERIFICA DI ASSOGGETTABILITÀ A VALUTAZIONE AMBIENTALE STRATEGICA. ADOZIONE DELLA DETERMINAZIONE MOTIVATA DI CONCLUSIONE POSITIVA DEI LAVORI DELLA CONFERENZA DEI SERVIZI #Piano Particolareggiato n.7 Subambiti A) e B) — 15 files (P7M, PDF); files of 12 publications not loaded (request budget)
+  - note: first page of 10 read (newest publications)
+- **A11** Informazioni ambientali ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5250))
+  - current: SEGNALAZIONE CERTIFICATA DI INIZIO ATTIVITÀ, EX ART. 45 DEL D.LGS. N. 259/2003 E SS.MM.II., PER L’ADEGUAMENTO DI UNA STAZIONE RADIO BASE FASTWEB S.P.A. ESISTENTE SU INFRASTRUTTURA INWIT S.P.A., PER IL SERVIZIO PUBBLICO DI TELEFONIA MOBILE CELLULARE, DENOMINATA 3OF04060_PESCARA CENTRO, UBICATA NEL COMUNE DI PESCARA, VIA TRENTO N. 138. #stazioniradiobase · ISTANZA DI AUTORIZZAZIONE, EX ART. 44 DEL D.LGS. N. 259/2003 E SS.MM.II., PRESENTATA DA CELLNEX ITALIA S.P.A., PER LA REALIZZAZIONE DI UN SISTEMA DISTRIBUTED ANTENNA SYSTEM (DAS) PER RETI DI COMUNICAZIONE ELETTRONICA (CODICE IMPIANTO IT-PE-027323_LUNGOMARE PESCARA), MEDIANTE L’UTILIZZO E LA CONDIVISIONE DI INFRASTRUTTURE FISICHE ESISTENTI, IN COERENZA CON I PRINCIPI E LE FINALITÀ DEL D.LGS. 15 FEBBRAIO 2016, N. 33, ATTUATIVO DELLA DIRETTIVA 2014/61/UE, NEL COMUNE DI PESCARA PRESSO LUNGOMARE MATTEOTTI, VIA RAGAZZI DEL ’99, VIALE DELLA RIVIERA, LUNGOMARE GIOVANNI XXIII, VIALE LUISA D’ANNUNZIO, VIALE PRIMO VERE. #stazioniradiobase · SEGNALAZIONE CERTIFICATA DI INIZIO ATTIVITÀ, EX ART. 45 DEL D.LGS. N. 259/2003 E SS.MM.II., PER L’ADEGUAMENTO DI UNA STAZIONE RADIO BASE FASTWEB ESISTENTE SU INFRASTRUTTURA INWIT, PER IL SERVIZIO PUBBLICO DI TELEFONIA MOBILE CELLULARE, DENOMINATA 3RM05615_PESCARA S. ANDREA, UBICATA SULLA COPERTURA DI UN FABBRICATO SITO IN PESCARA, VIA VENEZIA N. 96. #stazioniradiobase — 8 files (PDF); files of 12 publications not loaded (request budget)
+  - note: first page of 24 read (newest publications)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://pescara.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/5319))
+  - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE - PIAO 2026-2028 · PIANO PERFORMANCE 2026 (RIF. PIAO 2026-2028 DI CUI ALLA DELIBERA DI G.C. 337 DEL 30/04/2026) – AGGIORNAMENTO 2026 — 27 files (P7M, PDF)
+  - 2025: PIAO 2025-2027 APPROVATO CON DELIBERA DI G.C. N. 239 DEL 04/04/2025 E S.M.I. (ALL. A PIAO 2025-2027, ALL. 1 PIANO DELLA PERFORMANCE, ALL. 2 RISCHI CORRUTTIVI E TRASPARENZA) _ AGGIORNAMENTO · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE - PIAO 2025/2027 · PIANO DELLA PERFORMANCE 2025 (RIF. PIAO 2025-2027 DI CUI ALLA DELIBERA DI G.C. 239 DEL 04/04/2025) – AGGIORNAMENTO 2025 — 47 files (P7M, PDF)
+  - 2024: AGGIORNAMENTO PIAO 2024-2026 APPROVATO CON DELIBERA DI G.C. N. 170 DEL 29/02/2024 E S.M.I. (ALL. A PIAO 2024-2026, ALL. 1 PIANO DELLA PERFORMANCE, ALL. 2 RISCHI CORRUTTIVI E TRASPARENZA) · APPROVAZIONE PIAO - PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE, TRIENNIO 2024-2026 · AGGIORNAMENTO PIAO 2024-2026 DI CUI ALLA DELIBERA DI G.C. N. 170 DEL 29/02/2024 - ALL. 1 PIANO DELLA PERFORMANCE — 0 files; files of 5 publications not loaded (request budget)
+  - note: first page of 2 read (newest publications)
 
 ### Carpineto Sinello (069011)
 
@@ -55383,6 +56161,20 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://acquappesa
   - 2023: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2023/2025 — 2 files (PDF)
   - 2022: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2022/2024 — 20 files (PDF)
 
+### Albidona (078006)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.albidona.cs.it/Home/Menu?IDVoceMenu=153283)
+
+- **A03** Dati sui pagamenti ([section](https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153403))
+  - 2025 (whole year): Pagamenti2025 - Comune di Albidona Pubblicato il 30/01/2026(60,32 KB) — 1 files (CSV)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153367))
+  - 2025: 1 publications (titles withheld: they name people)
+  - formats: HTML
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153351))
+  - 2026: PIAO 2026-2028 Pubblicato il 10/07/2026(280,65 KB) — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153328))
+  - 2026: PIAO 2026-2028 Pubblicato il 10/07/2026(280,65 KB) — 1 files (PDF)
+
 ### Alessandria del Carretto (078007)
 
 Platform `siscom` · [Amministrazione trasparente](https://www.comune.alessandriadelcarretto.cs.it/Menu?IDVoceMenu=299550)
@@ -55446,6 +56238,39 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.altomonte.
   - current: Relazione sullo stato dell'ambiente del Ministero dell'Ambiente e della tutela del territorio Pubblicato il 15/06/2020(211,42 KB) · Relazione sullo stato dell'ambiente 2020 - MATTM Pubblicato il 31/03/2021(12,3 MB) · Relazione Edison Qualità dell'Aria 2020 Pubblicato il 31/05/2021(723,21 KB) — 3 files (PDF)
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.altomonte.cs.it/Menu.aspx?IDDettaglio=130893))
   - 2026: NOMINA REFERENTI DEL PIAO-RISCHI CORRUTTIVI E TRASPARENZA 2026 Pubblicato il 15/05/2026(682,38 KB) — 1 files (PDF)
+
+### Amendolara (078011)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.amendolara.cs.it/Home/Menu?IDVoceMenu=175810)
+
+- **A01** Bilancio di previsione ([section](https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175931))
+  - 2024: CC_N_ 19_del_30-09-2024_Bilancio_di_Previsione_2024-2026 Amendolara Pubblicato il 06/11/2024(6,75 MB) — 1 files (PDF)
+  - 2023: CC_N_ 4_del_09-04-2024_Bilancio_di_Previsione_2023-2025 Amendolara Pubblicato il 06/11/2024(5,75 MB) — 1 files (PDF)
+  - 2022: CC_N_ 27_del_27-12-2023_Bilancio_di_Previsione_2022-2024 Amendolara Pubblicato il 06/11/2024(12,63 MB) — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175931))
+  - 2023: CC_N_ 12_del_20-08-2024_Consuntivo 2023 Amendolara Pubblicato il 06/11/2024(12,5 MB) — 1 files (PDF)
+  - 2022: CC_N_ 3_del_09-04-2024_Consuntivo 2022 Amendolara Pubblicato il 06/11/2024(10,41 MB) — 1 files (PDF)
+  - 2020: Conto Consuntivo esercizio finanziario 2020 Pubblicato il 01/09/2021(3,02 MB) Conto Consuntivo esercizio finanziario 2020 Pubblicato il 01/09/2021(3,02 MB) — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175939))
+  - 2022-Q3: Certificazione Tempi Pagamento AMENDOLARA Dcpm 22-9-14 Trim 3 Anno 2022 Pubblicato il 29/10/2022(410,51 KB) — 1 files (PDF)
+  - 2022-Q2: Certificazione Tempi Pagamento Amendolara Dcpm 22-9-14 Trim 2 Anno 2022 Pubblicato il 29/10/2022(311,63 KB) — 1 files (PDF)
+  - 2022-Q1: Certificazione Tempi Pagamento AMENDOLARA Dcpm 22-9-14 Trim 1 Anno 2022 Pubblicato il 29/10/2022(441,48 KB) — 1 files (PDF)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175930))
+  - 2026: 4 publications (titles withheld: they name people)
+  - 2025: 23 publications (titles withheld: they name people)
+  - formats: CSV, HTML
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175907))
+  - 2026: Ricognizione delle eccedenze di personale – anno 2026 – art. 33 del D. Lgs. 165/2001 Pubblicato il 11/03/2026(260,37 KB) · PIAO 2026-2028 Pubblicato il 11/12/2026(1,59 MB) — 2 files (PDF)
+  - 2016: Pianta Organica Personale Dipendente al 29 febbraio 2016 Pubblicato il 14/09/2016(196,96 KB) — 1 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175963))
+  - 2022: Approvazione PT OOPP 2022-2024 e servizi 2022-2023 Pubblicato il 24/02/2023(613,53 KB) · Riadozione PT OOPP 2022-2024 e PB Servizi 2022-2023 Pubblicato il 23/02/2023(608,98 KB) · Progetto definitivo Consolidamento Centro Storico Pubblicato il 19/09/2022(310,65 KB) — 3 files (PDF)
+  - 2021: Programma opere pubbliche 2021-2023 Pubblicato il 01/09/2021(679,25 KB) — 1 files (PDF)
+  - 2020: Programmazione oopp 2020-2022 e Acquisti e Servizi 2020-2021 Pubblicato il 20/04/2020(377,07 KB) — 1 files (PDF)
+  - without a period in the title: Avviso finanziamento Pubblicato il 09/04/2019(127,65 KB)
+- **A10** Pianificazione e governo del territorio ([section](https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175859))
+  - current: PRG Pubblicato il 07/06/2020(74,47 KB) · Decreto Dirigenziale Regione Calabria N_3554 del 14-03-2023 Gravame usi civici Pubblicato il 20/03/2023(3,28 MB) — 2 files (QLR, PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175888))
+  - 2024: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2024 – 2026 Pubblicato il 11/02/2025(5,37 MB) — 1 files (PDF)
 
 ### Aprigliano (078012)
 
@@ -56805,6 +57630,22 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://montaltouf
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://montaltouffugo.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=1901&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=1902))
   - 2026: AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026-2028 – MODIFICA DELLA SEZIONE 3 “ORGANIZZAZIONE E CAPITALE UMANO” E RECEPIMENTO DEL PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE 2026-2028. · APPROVAZIONE PIANO INTEGRATO DI ATTIVITA E ORGANIZZAZIONE (PIAO) TRIENNIO 2026-2028 — 12 files (P7M, ODT, PDF)
 
+### Morano Calabro (078083)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.moranocalabro.cs.it/Home/Menu?IDVoceMenu=111951)
+
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112012))
+  - 2026: 6 publications (titles withheld: they name people)
+  - 2025: 17 publications (titles withheld: they name people)
+  - formats: CSV, HTML
+- **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112015))
+  - 2022: Informazioni identificative degli immobili posseduti e detenuti al 31.12.2022 Pubblicato il 31/05/2024(44,2 KB) — 1 files (CSV)
+  - without a period in the title: Patrimonio immobiliare, come indicato all''art. 30 del d.lgs. 33/2013 Pubblicato il 04/02/2020(46,22 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112030))
+  - 2025: Programma triennale delle opere pubbliche 2025/2027 Pubblicato il 25/09/2026(5,53 MB) — 1 files (PDF)
+  - 2024: Programma triennale delle opere pubbliche 2024/2026 Pubblicato il 25/09/2026(2,87 MB) — 1 files (PDF)
+  - 2023: Programma Triennale delle Opere Pubbliche 2023/2025 Pubblicato il 29/06/2023(2,02 MB) · Programma Biennale degli acquisti di forniture e servizi 2023/2024 Pubblicato il 29/06/2023(951,84 KB) — 2 files (PDF)
+
 ### Mottafollone (078085)
 
 Platform `siscom` · [Amministrazione trasparente](https://comune.mottafollone.cs.it/Menu?IDVoceMenu=286910)
@@ -56851,6 +57692,51 @@ Platform `siscom` · [Amministrazione trasparente](https://comune.mottafollone.c
   - 2026: delibera 90 del 14-09-2026 approv PIAO 2026-2028_003 · PIAO 2026-2028_003 · delibera 90 del 14-09-2026 approv PIAO 2026-2028_002 — 4 files (PDF)
   - 2025: PIAO 2025 - 2027 — 2 files (PDF)
   - 2023: PIAO 2023-2025 · APPROVAZIONE PIAO 2023-2025 · Modifica P.I.A.O. 2023/2025 — 4 files (PDF)
+
+### Nocara (078086)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.nocara.cs.it/Home/Menu?IDVoceMenu=182054)
+
+- **A01** Bilancio di previsione ([section](https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182140))
+  - 2026: bilancio di previsione 2026 2028 Pubblicato il 09/04/2026(1,32 MB) · bilancio di previsione 2026 2028 completo per missioni Pubblicato il 09/04/2026(51,92 MB) — 2 files (PDF)
+  - 2024: Bilancio di previsione 2024-2026 Comune di Nocara Pubblicato il 06/11/2024(8,83 MB) — 1 files (PDF)
+  - 2023: Bilancio di previsione 2023-2025 Pubblicato il 13/10/2023(2,02 MB) — 1 files (PDF)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182140))
+  - 2025: rendiconto 2025 Pubblicato il 02/09/2026(446,12 KB) · parerer revisore rendiconto 2025 Pubblicato il 02/09/2026(1,04 MB) · relazione giunta rendiconto 2025 Pubblicato il 02/09/2026(1,38 MB) — 3 files (PDF)
+  - 2023: Consuntivo 2023 Comune di Nocara Pubblicato il 06/11/2024(7,05 MB) — 1 files (PDF)
+  - 2022: Conto Consuntivo 2022 Pubblicato il 06/10/2023(1,83 MB) — 1 files (PDF)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182148))
+  - 2022-Q3: Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 3 Anno 2022 Pubblicato il 29/10/2022(247,92 KB) Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 3 Anno 2022 Pubblicato il 29/10/2022(247,92 KB) — 1 files (PDF)
+  - 2022-Q2: Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 2 Anno 2022 Pubblicato il 29/10/2022(233,94 KB) Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 2 Anno 2022 Pubblicato il 29/10/2022(233,94 KB) — 1 files (PDF)
+  - 2022-Q1: Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 1 Anno 2022 Pubblicato il 29/10/2022(329,79 KB) Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 1 Anno 2022 Pubblicato il 29/10/2022(329,79 KB) — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182116))
+  - without a period in the title: Pianta Organica Personale Dipendente Pubblicato il 04/05/2016(9,49 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182171))
+  - 2023: Avviso Finanziamento Manutenzione Straordinaria Viabilità Centro Storico Pubblicato il 31/07/2023(92,79 KB) — 1 files (PDF)
+  - 2021: Programma opere pubbliche 2021-2023 Pubblicato il 01/09/2021(302,59 KB) · Avviso di finanziamento ex DPCM 17 luglio 2020. Pubblicato il 23/08/2021(83,37 KB) Avviso di finanziamento ex DPCM 17 luglio 2020. Pubblicato il 23/08/2021(83,37 KB) · Avviso di finanziamento ex DPCM 17 luglio 2020-. Pubblicato il 23/08/2021(83,13 KB) — 3 files (PDF)
+  - 2019: Avviso di finanziamento ex art 30, comma 14-bis, decreto legge N.34-2019. Pubblicato il 23/08/2021(72,24 KB) Avviso di finanziamento ex art 30, comma 14-bis, decreto legge N.34-2019. Pubblicato il 23/08/2021(72,24 KB) — 1 files (PDF)
+  - without a period in the title: Avviso di finanziamento Pubblicato il 09/04/2019(78,92 KB) · AVVSO DI FINANZIAMENTO. Decreto legge 30 aprile 2019, n. 34 Pubblicato il 20/11/2019(432,68 KB) · Pubblicità finanziamento Messa in sicurezza spazi pubblici Pubblicato il 13/05/2020(256,17 KB) …
+
+### Oriolo (078087)
+
+Platform `siscom` · [Amministrazione trasparente](https://www.comune.oriolo.cs.it/Home/Menu?IDVoceMenu=185709)
+
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185804))
+  - 2026 (whole year): Anno di Riferimento 2026 Pubblicato il 24/09/2026(201,73 KB) — 1 files (PDF)
+  - 2025 (whole year): Anno di Riferimento 2025 Pubblicato il 24/09/2026(203,99 KB) — 1 files (PDF)
+  - 2024 (whole year): Anno di Riferimento 2024 Pubblicato il 24/09/2026(203,65 KB) — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185842))
+  - 2025: PIAO 2025/2027 Pubblicato il 02/04/2025(709,88 KB) — 1 files (PDF)
+  - without a period in the title: ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE(PIAO)-ART.6,D.L.n.80/2021-23-25 Pubblicato il 13/09/2023(1,07 MB) · DECRETO SINDACALE N.3/2023 Pubblicato il 03/04/2023(43,77 KB) · DECRETO Pubblicato il 24/02/2022(44,85 KB)
+- **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185836))
+  - 2023: PT OOPP 2023-2025 - FORNITURE E SERVIZI 2023-2024 Pubblicato il 17/03/2023(535,51 KB) — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185735))
+  - current: Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB) Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB) — 1 files (PDF)
+- **A11** Informazioni ambientali ([section](https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185736))
+  - current: Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB) Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB) — 1 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185755))
+  - 2025: CONFERMA PIAO 2025/2027 - ANNO 2026 Pubblicato il 02/02/2026(141,25 KB) · PIAO 2025/2027 Pubblicato il 02/04/2025(709,88 KB) — 2 files (PDF)
+  - without a period in the title: ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE(PIAO)-ART.6,D.L.n.80/2021-23-25 Pubblicato il 13/09/2023(1,07 MB) · ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE(PIAO)-ART.6,D.L.n.80/2021-23-25 Pubblicato il 13/09/2023(1,07 MB)
 
 ### Papasidero (078092)
 
@@ -64398,9 +65284,9 @@ Platform `siscom` · [Amministrazione trasparente](https://www.comune.piedicaval
 - **A08** Beni immobili e gestione del patrimonio ([section](https://www.comune.piedicavallo.bi.it/Menu?IDDettaglio=258918))
   - without a period in the title: Visura CT - 1 · Informazioni identificative degli immobili posseduti, censiti al Catasto Terreni · Visura CT - 2 · Informazioni identificative degli immobili posseduti, censiti al Catasto Terreni · Fabbricati · Informazioni identificative degli immobili posseduti, censiti al Catasto Fabbricati …
 - **A09** Opere pubbliche (programma triennale) ([section](https://www.comune.piedicavallo.bi.it/Menu?IDDettaglio=258984))
-  - 2024: ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2024/2026 — 1 files (PDF)
-  - 2023: ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2023/2025 — 1 files (PDF)
-  - 2022: ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2022/2024 — 1 files (PDF)
+  - 2024: ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2024/2026 · PROGRAMMAZIONE OPERE PUBBLICHE · ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2024/2026 — 2 files (PDF)
+  - 2023: ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2023/2025 · PROGRAMMAZIONE OPERE PUBBLICHE · ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2023/2025 — 2 files (PDF)
+  - 2022: ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2022/2024 · PROGRAMMAZIONE OPERE PUBBLICHE · ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2022/2024 — 2 files (PDF)
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://www.comune.piedicavallo.bi.it/Menu?IDDettaglio=258876))
   - 2026: PIAO 2026-2028 ALL_003 · PIAO 2026-2028 Performance_003 · PAG 45-49 PIAO 2026-2028 MODIFICA 08062026_004 — 8 files (PDF, XLSX)
   - without a period in the title: CONFERMA SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIAO · APPROVAZIONE PIAO · GC 112026 approvne PIAO_003 …
@@ -65544,6 +66430,64 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
   - 2025: SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIAO - ANNUALITA' 2025 · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA — 0 files; files of 1 publications not loaded (request budget)
   - 2024: SOTTOSEZIONE PIAO 2024/2026 - RISCHI CORRUTTIVI E TRASPARENZA · PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA — 0 files; files of 1 publications not loaded (request budget)
 
+### Lomagna (097044)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2242))
+  - 2026: BILANCIO DI PREVISIONE 2026/2028 — 1 files (ZIP)
+  - 2025: BILANCIO DI PREVISIONE 2025/2027 — 1 files (ZIP)
+  - 2024: BILANCIO DI PREVISIONE 2024/2026 — 1 files (ZIP)
+  - note: first page of 2 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2242))
+  - 2025: RENDICONTO DELLA GESTIONE - ANNO 2025 · RENDICONTAZIONE PROVENTI VIOLAZIONI CODICE DELLA STRADA - ANNO 2025 — 2 files (ZIP, PDF)
+  - 2024: RENDICONTO DELLA GESTIONE - ANNO 2024 · RENDICONTAZIONE PROVENTI VIOLAZIONI CODICE DELLA STRADA - ANNO 2024 — 2 files (ZIP, PDF)
+  - 2023: RENDICONTO DELLA GESTIONE - ANNO 2023 · RENDICONTAZIONE PROVENTI VIOLAZIONI CODICE DELLA STRADA - ANNO 2023 — 2 files (ZIP, PDF)
+  - note: first page of 2 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2258))
+  - 2026 (whole year): PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2026 AL 30/09/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2026 AL 30/06/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2026 AL 31/03/2026) — 3 files (XLS)
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/10/2025 AL 31/12/2025) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2025 AL 30/09/2025) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2025 AL 30/06/2025) …
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2300))
+  - 2026-Q3: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI - 3° TRIMESTRE 2026 — 1 files (XLS)
+  - 2026-Q2: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI - 2° TRIMESTRE 2026 — 1 files (XLS)
+  - 2026-Q1: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI - 1° TRIMESTRE 2026 — 1 files (XLS)
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/2307))
+  - 2027: 5 publications (titles withheld: they name people)
+  - 2026: 14 publications (titles withheld: they name people)
+  - 1 publications without a period in the title (titles withheld: they name people)
+  - note: first page of 156 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2193))
+  - 2026: MODIFICA SOTTO SEZIONE FABBISOGNO DEL PERSONALE DEL P.I.AO. - PIANO INTEGRATO DI ATTIVITÀ E DI ORGANIZZAZIONE 2026/2027/2028 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE - ANNI 2026 - 2027 - 2028 E NUOVO REGOLAMENTO DEL LAVORO AGILE — 5 files (PDF, P7M)
+  - 2025: COSTO DEL PERSONALE IN SERVIZIO - ANNO 2025 · CONTO ANNUALE DEL PERSONALE - ANNO 2025 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025 – 2027 — 4 files (PDF, P7M)
+  - 2024: COSTO DEL PERSONALE IN SERVIZIO - ANNO 2024 · CONTO ANNUALE DEL PERSONALE - ANNO 2024 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024 – 2026 — 4 files (PDF, ZIP)
+- **A07** Tassi di assenza del personale ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2220))
+  - 2026 (whole year): RILEVAZIONE PRESENZE MESE DI NOVEMBRE 2026 · RILEVAZIONE PRESENZE MESE DI OTTOBRE 2026 · RILEVAZIONE PRESENZE MESE DI SETTEMBRE 2026 — 8 files (PDF); files of 3 publications not loaded (request budget)
+  - 2025 (whole year): RILEVAZIONE PRESENZE MESE DI DICEMBRE 2025 · RILEVAZIONE PRESENZE MESE DI NOVEMBRE 2025 · RILEVAZIONE PRESENZE MESE DI OTTOBRE 2025 — 0 files; files of 9 publications not loaded (request budget)
+  - note: first page of 2 read (newest publications)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2155))
+  - 2025: INVENTARIO COMUNALE - ANNO 2025 — 1 files (PDF)
+  - 2024: INVENTARIO COMUNALE - ANNO 2024 — 1 files (PDF)
+  - 2023: INVENTARIO COMUNALE - ANNO 2023 — 1 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2305))
+  - 2027: SCHEMA DI PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE E DEGLI ACQUISTI DELLE FORNITURE E DEI SERVIZI 2027/2029. ADOZIONE AI SENSI DELL'ART. 37, COMMA 6, DEL D.LGS. N. 36/2023 E DELL’ART 5 DELL’ALLEGATO I.5. DEL CODICE — 4 files (PDF, P7M)
+  - 2026: APPROVAZIONE PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE E DEGLI ACQUISTI DELLE FORNITURE E DEI SERVIZI 2026-2028 · SCHEMA DI PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE E DEGLI ACQUISTI DELLE FORNITURE E DEI SERVIZI 2026-2028 ADOZIONE AI SENSI DELL'ART. 37, COMMA 6, DEL D.LGS. N. 36/2023 E DELL’ART 5 DELL’ALLEGATO I.5. DEL CODICE — 24 files (PDF, P7M)
+  - 2025: PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE E DEGLI ACQUISTI DELLE FORNITURE E DEI SERVIZI 2025 - 2027 - AGGIORNAMENTO N. 1 · APPROVAZIONE PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE E DEGLI ACQUISTI DELLE FORNITURE E DEI SERVIZI 2025-2027 — 20 files (P7M, PDF)
+  - without a period in the title: LAVORI DI ADEGUAMENTO BARRIERE ARCHITETTONICHE E SOSTITUZIONE INFISSI BIBLIOTECA COMUNALE
+  - note: first page of 2 read (newest publications)
+- **A10** Pianificazione e governo del territorio ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2123))
+  - current: DECRETO N. 71/2026 - AUTORITÀ DI BACINO DISTRETTULE DEL FIUME PO · APPROVAZIONE AGGIORNAMENTO PIANO REGOLATORE CIMITERIALE · PUBBLICAZIONE AVVISO DI ADOZIONE DEL NUOVO REGOLAMENTO EDILIZIO COMUNALE DEPOSITO DEGLI ATTI E PRESENTAZIONE DELLE OSSERVAZIONI — 37 files (P7M, PDF); files of 12 publications not loaded (request budget)
+  - note: first page of 2 read (newest publications)
+- **A11** Informazioni ambientali ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2124))
+  - current: INFORMAZIONI AMBIENTALI CHE LE AMMINISTRAZIONI DETENGONO AI FINI DELLE PROPRIE ATTIVITÀ ISTITUZIONALI · MISURE INCIDENTI SULL'AMBIENTE E RELATIVE ANALISI DI IMPATTO · MISURE A PROTEZIONE DELL'AMBIENTE E RELATIVE ANALISI DI IMPATTO — 38 files (PDF, XLSX, P7M); files of 6 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2290))
+  - 2027: AVVIO DEL PROCEDIMENTO DI ELABORAZIONE DELLA SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIANO INTEGRATO DI AZIONE E ORGANIZZAZIONE (PIAO) 2027/2028/2029 — 0 files; files of 2 publications not loaded (request budget)
+  - 2026: APPROVAZIONE DELLA SOTTO SEZIONE “RISCHI CORRUTTIVI E TRASPARENZA” DEL PIANO INTEGRATO DI ATTIVITÀ E DI ORGANIZZAZIONE 2026 – 2028 · ADOZIONE DELLA SOTTOSEZIONE “RISCHI CORRUTTIVI E TRASPARENZA” DEL PIANO INTEGRATO DI ATTIVITÀ E DI ORGANIZZAZIONE 2026 – 2028 · AVVIO DEL PROCEDIMENTO DI ELABORAZIONE DELLA SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIANO INTEGRATO DI AZIONE E ORGANIZZAZIONE 2026–2028 — 0 files; files of 15 publications not loaded (request budget)
+  - 2025: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 AI SENSI DELL'ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 (PIAO) – VERIFICA MANTENIMENTO FACOLTA’ ASSUNZIONALE 2025-2027 — 0 files; files of 2 publications not loaded (request budget)
+  - without a period in the title: INTEGRAZIONE DELLA SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIANO INTEGRATO DI AZIONE E ORGANIZZAZIONE · CONFERMA DELLA SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIANO INTEGRATO DI AZIONE E ORGANIZZAZIONE · INTEGRAZIONE SEZIONE FORMAZIONE DEL P.I.A.O. …
+  - note: first page of 3 read (newest publications)
+
 ### Malgrate (097045)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://malgrate.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -66016,6 +66960,92 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://servizionline.comune.casalpusterlengo.lo.it/cmscasalpusterlengo/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
   - 2016: PIANI OBIETTIVI INIZIALE Dall'anno 2016 al 2021 il Piano Obiettivi Iniziale è confluito nel Piano Esecutivo di Gestione PEG pubblicato in Amministrazione Trasparente, Piano della Performance alla cui sezione si rimanda PIANI OBIETTIVI INIZIALE Dall'anno 2022 il Piano Obiettivi Iniziale è confluito nel Piano Integrato delle Attività e Organizzazione (PIAO 2025-2027, Sez. Organizzazione e Capitale Umano), pubblicato in Amministrazione Trasparente, Disposizioni Generali, alla cui sezione si rimanda · Piano degli obiettivi iniziale — 0 files
 
+### Castiraga Vidardo (098015)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178638))
+  - 2027: BILANCIO DI PREVISIONE 2027-2029. APPROVAZIONE SCHEMA (ART. 11 DEL D.LGS. 118/2011) · SCHEMA DI BILANCIO DI PREVISIONE 2027/2029 · APPROVAZIONE DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO DUPS 2027-2029 — 19 files (PDF, P7M)
+  - note: first page of 3 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178638))
+  - 2025: RENDICONTAZIONE DEI PROVENTI DELLE SANZIONI PER VIOLAZIONI AMMINISTRATIVE AL CODICE DELLA STRADA PER L’ANNO 2025 (DM 30/12/2019). APPROVAZIONE. — 12 files (PDF, P7M)
+  - note: first page of 3 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178655))
+  - 2026-Q3: PAGAMENTI 3° TRIMESTRE 2026 — 1 files (?)
+  - 2026-Q2: PAGAMENTI 2° TRIMESTRE 2026 — 2 files (?)
+  - 2026-Q1: PAGAMENTI PER TIPOLOGIA DI SPESA — 1 files (PDF)
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA · PAGAMENTI PER TIPOLOGIA DI SPESA · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2022 AL 31/12/2022) …
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178692))
+  - 2026 (whole year): INDICATORE TRIMESTRALE TEMPESTIVITA' PAGAMENTI 2026 — 2 files (PDF)
+  - 2026-Q1: TEMPESTIVITA' DEI PAGAMENTI 1° TRIMESTRE 2026 — 3 files (PNG, PDF)
+  - 2025-Q2: INDICATORE TEMPESTIVITA' PAGAMENTI E STOCK DEL DEBITO 2° TRIMESTRE 2025 — 2 files (PDF)
+  - without a period in the title: STOCK DEL DEBITO AL 31.12.2025 · STOCK DEL DEBITO AL 31.12.2021 · ITP 3° TRIMESTRE20241
+  - note: first page of 2 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178607))
+  - 2026: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE (PIAO) TRIENNIO 2026/2028 · APPROVAZIONE PIANO DEGLI OBIETTIVI PER L'ANNO 2026 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE PIAO 2026 -2028 — 28 files (DOC, P7M, PDF, DOCX, ODT); files of 8 publications not loaded (request budget)
+  - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) PER IL TRIENNIO 2025-2027. APPROVAZIONE · RIACCERTAMENTO ORDINARIO DEI RESIDUI PER L’ESERCIZIO FINANZIARIO 2025 AI SENSI DELL’ART. 228, COMMA 3, D. LGS N. 267/2000 CONTESTUALE VARIAZIONE AL BILANCIO 2025-2027 E AL BILANCIO 2026-2028 — 0 files; files of 2 publications not loaded (request budget)
+  - 2016: ADOZIONE DEL REGOLAMENTO COMUNALE DI ATTUAZIONE DEL REGOLAMENTO UE 2016/679 RELATIVO ALLA PROTEZIONE DELLE PERSONE FISICHE CON RIGUARDO AL TRATTAMENTO DEI DATI PERSONALI — 0 files; files of 1 publications not loaded (request budget)
+  - note: first page of 15 read (newest publications)
+- **A07** Tassi di assenza del personale ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178627))
+  - 2026-Q2: TASSI DI ASSENZA DEL PERSONALE DIPENDENTE 2° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: TASSI DI ASSENZA DEL PERSONALE DIPENDENTE 1° TRIMESTRE 2026 — 1 files (PDF)
+  - 2025-Q4: TASSI DI ASSENZA DEL PERSONALE DIPENDENTE 4° TRIMESTRE 2025 — 2 files (PDF)
+  - note: first page of 2 read (newest publications)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178576))
+  - 2026: APPROVAZIONE DELLO SCHEMA DI CONVENZIONE TRA IL COMUNE E L'ISTITUTO SCOLASTICO MORZENTI DI SANT'ANGELO LODIGIANO, PER LA CONCESSIONE IN USO DELLA PALESTRA DEL PLESSO DI CASTIRAGA VIDARDO, PER L'ATTUAZIONE DI CORSI COMUNALI DI GINNASTICA DOLCE PER ANZIANI - STAGIONE 2026/27. · DETERMINAZIONE TARIFFA DI CONCESSIONE PER N. 4 CELLETTE OSSARIO RESIDUE UBICATE NELLA PARTE VECCHIA DEL CIMITERO COMUNALE. · APPROVAZIONE ATTI DI GARA PER L'AFFIDAMENTO IN CONCESSIONE D'USO DI N. 2 LOCALI COMUNALI FACENTI PARTE DELL'IMMOBILE SITO IN VIALE ROMA 48/A, APPARTENENTE AL PATRIMONIO INDISPONIBILE DELL'ENTE, DA DESTINARE AD ATTIVITÀ E SERVIZI PER LA PREVENZIONE E IL BENESSERE PSICOFISICO DELLA CITTADINANZA. — 12 files (PDF, P7M)
+  - without a period in the title: APPROVAZIONE DELLO SCHEMA DI CONVENZIONE TRA IL COMUNE E L'ISTITUTO SCOLASTICO MORZENTI DI SANT'ANGELO LODIGIANO, PER LA CONCESSIONE IN USO DI LOCALI SCOLASTICI DEL PLESSO DI CASTIRAGA VIDARDO, PER L'ATTUAZIONE DEL CAMPUS ESTIVO DAL 31 AGOSTO AL 11 SETTEMBRE. · PROROGA AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI GESTIONE DEL CAMPO SPORTIVO DI PROPRIETÀ COMUNALE. ATTO DI INDIRIZZO · ATTO DI INDIRIZZO PER L'AFFIDAMENTO IN CONCESSIONE D'USO DI IMMOBILE COMUNALE APPARTENENTE AL PATRIMONIO INDISPONIBILE SITO IN VIALE ROMA N. 48/ A. …
+- **A09** Opere pubbliche (programma triennale) ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178696))
+  - 2026: APPROVAZIONE DOCUMENTO UNICO DI PROGRAMMAZIONE DUP 2026-2028 · APPROVAZIONE DELL'INTERVENTO SOSTITUTIVO D'UFFICIO SU AREA PRIVATA DENOMINATA "LOTTIZZAZIONE BALDUCHE" A TUTELA DELLA PUBBLICA INCOLUMITÀ E DELLA SICUREZZA URBANA. AUTORIZZAZIONE ALLA SPESA E SUCCESSIVO RECUPERO E RIVALSA DEI COSTI A CARICO DELLA PROPRIETÀ INADEMPIENTE. · AFFIDAMENTO INCARICO DI PROGETTAZIONE DEFINITIVA – ESECUTIVA, DIREZIONE LAVORI, CONTABILITÀ E CERTIFICAZIONE DI REGOLARE ESECUZIONE INTERVENTO DI MESSA IN SICUREZZA ED EFFICIENTAMENTO IMMOBILI COMUNALI: TRIBUNA E SPOGLIATOI CENTRO SPORTIVO - CIG. BD0A892138 — 11 files (PDF, P7M)
+- **A10** Pianificazione e governo del territorio ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178519))
+  - current: ATTI RELATIVI AL PIANO DI GOVERNO DEL TERRITORIO VIGENTE ADOTTATO IN VIA DEFINITIVA CON DELIBERAZIONE CONSILIARE N. 19 DEL 22/06/2010 - TAVOLE - · ATTI RELATIVI AL PIANO DI GOVERNO DEL TERRITORIO VIGENTE ADOTTATO IN VIA DEFINITIVA CON DELIBERAZIONE CONSILIARE N. 19 DEL 22/06/2010 - PIANO DEI SERVIZI- · ATTI RELATIVI AL PIANO DI GOVERNO DEL TERRITORIO VIGENTE ADOTTATO IN VIA DEFINITIVA CON DELIBERAZIONE CONSILIARE N. 19 DEL 22/06/2010 - PIANO DELLE REGOLE - — 46 files (PDF, ZIP, P7M); files of 1 publications not loaded (request budget)
+- **A11** Informazioni ambientali ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178522))
+  - current: ATTO DI INDIRIZZO PER L’AFFIDAMENTO DEL SERVIZIO DI SUPPORTO GIURIDICO IN MATERIA URBANISTICO-EDILIZIA PRATICA ECOWATT · INFORMAZIONI AMBIENTALI — 4 files (PDF, P7M)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://castiragavidardo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1489178684))
+  - 2026: RISCHI CORRUTTIVI E TRASPARENZA - ALL.1 PIAO 2026/2028 — 1 files (DOC)
+  - 2024: PIAO 2024 2026 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) PER IL TRIENNIO 2024-2026 — 9 files (PDF, ZIP)
+  - 2022: DELIBERA GIUNTA COMUNALE N 79 AD OGGETTO:APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2022-2024 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 4 files (PDF)
+
+### Cavenago D'Adda (098017)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1155086))
+  - 2025: APPROVAZIONE DEL BILANCIO DI PREVISIONE 2025-2027 — 12 files (PDF, P7M)
+  - 2024: APPROVAZIONE DEL BILANCIO DI PREVISIONE 2024/2026 · DOCUMENTO UNICO DI PROGRAMMAZIONE 2024-2026 — 16 files (PDF, P7M)
+  - 2023: APPROVAZIONE DEL BILANCIO DI PREVISIONE 2023/2025 · APPROVAZIONE DEL DOCUMENTO UNICO DI PROGRAMMAZIONE 2023/2025 PER LA PRESENTAZIONE AL CONSIGLIO COMUNALE E ADOZIONE DEL PIANO TRIENNALE DELLE OPERE PUBBLICHE 2023/2025 E DEL PIANO BIENNALE DI ACQUISIZIONE DI BENI E SERVIZI 2023/2024 — 24 files (PDF, P7M, XLSX)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1155086))
+  - 2025: APPROVAZIONE DEL RENDICONTO 2025 — 34 files (PDF, P7M, ZIP, XLSX, CSV)
+  - 2024: APPROVAZIONE DEL RENDICONTO DELL'ESERCIZIO 2024 — 30 files (P7M, PDF, ZIP, XLSX, CSV)
+  - 2023: APPROVAZIONE DEL RENDICONTO DELL'ESERCIZIO 2023 — 29 files (PDF, P7M, ZIP, ?)
+- **A03** Dati sui pagamenti ([section](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1243942))
+  - 2022-Q3: ELENCO TRIMESTRALE DEI PAGAMENTI CON IMPORTO, FORNITORE E TIPOLOGIA DI SPESA 3°TRIMESTRE 2022 — 1 files (XLSX)
+  - 2022-Q2: ELENCO TRIMESTRALE DEI PAGAMENTI CON IMPORTO, FORNITORE E TIPOLOGIA DI SPESA 2°TRIMESTRE 2022 — 1 files (XLSX)
+  - 2022-Q1: ELENCO TRIMESTRALE DEI PAGAMENTI CON IMPORTO, FORNITORE E TIPOLOGIA DI SPESA 1°TRIMESTRE 2022 — 1 files (XLSX)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1155067))
+  - 2026-Q3: INDICE TEMPESTIVITA' DEI PAGAMENTI 3° TRIMESTRE ANNO 2026 — 1 files (DOCX)
+  - 2026-Q2: INDICE TEMPESTIVITA' DEI PAGAMENTI 2° TRIMESTRE ANNO 2026 — 1 files (DOCX)
+  - 2026-Q1: INDICE TEMPESTIVITA' DEI PAGAMENTI 1° TRIMESTRE ANNO 2026 — 2 files (PDF, DOCX)
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1155082))
+  - 2025: 1 publications (titles withheld: they name people)
+  - 2024: 4 publications (titles withheld: they name people)
+  - 2023: 5 publications (titles withheld: they name people)
+  - note: first page of 5 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1155029))
+  - 2026: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (P.I.A.O.) 2026-2028 E ALLEGATI AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 · VERIFICA DELLA COERENZA DELL'ASSUNZIONE DI PERSONALE IN CORSO RISPETTO ALLE PREVISIONI DEL PIANO DEL FABBISOGNO DEL PERSONALE 2026-2028 E DEL RISPETTO DEI VINCOLI DI LEGGE E DELL'EQUILIBRIO PLURIENNALE DI BILANCIO 2026-2028 — 11 files (PDF, P7M)
+  - 2025: CONTO ANNUALE DEL PERSONALE - CONTO ANNUALE DEL PERSONALE E RELATIVE SPESE SOSTENUTE, NELL'AMBITO DEL QUALE SONO RAPPRESENTATI I DATI RELATIVI ALLA DOTAZIONE ORGANICA E AL PERSONALE EFFETTIVAMENTE IN SERVIZIO E AL RELATIVO COSTO, CON L'INDICAZIONE DELLA DISTRIBUZIONE TRA LE DIVERSE QUALIFICHE E AREE PROFESSIONALI, CON PARTICOLARE RIGUARDO AL PERSONALE ASSEGNATO AGLI UFFICI DI DIRETTA COLLABORAZIONE CON GLI ORGANI DI INDIRIZZO POLITICO - 2025 · APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (P.I.A.O.) 2025-2027 E ALLEGATI – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 21 files (PDF, P7M)
+  - 2024: CONTO ANNUALE DEL PERSONALE - CONTO ANNUALE DEL PERSONALE E RELATIVE SPESE SOSTENUTE, NELL'AMBITO DEL QUALE SONO RAPPRESENTATI I DATI RELATIVI ALLA DOTAZIONE ORGANICA E AL PERSONALE EFFETTIVAMENTE IN SERVIZIO E AL RELATIVO COSTO, CON L'INDICAZIONE DELLA DISTRIBUZIONE TRA LE DIVERSE QUALIFICHE E AREE PROFESSIONALI, CON PARTICOLARE RIGUARDO AL PERSONALE ASSEGNATO AGLI UFFICI DI DIRETTA COLLABORAZIONE CON GLI ORGANI DI INDIRIZZO POLITICO - 2024 · APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (P.I.A.O.) 2024-2026 E ALLEGATI – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 23 files (PDF, P7M)
+- **A07** Tassi di assenza del personale ([section](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1155070))
+  - 2026-Q2: TASSI DI ASSENZA DEL PERSONALE DISTINTI PER UFFICI DI LIVELLO DIRIGENZIALE - 2026 2° TRIMESTRE — 1 files (XLSX)
+  - 2026-Q1: TASSI DI ASSENZA DEL PERSONALE DISTINTI PER UFFICI DI LIVELLO DIRIGENZIALE - 2026 1° TRIMESTRE — 1 files (XLSX)
+  - 2025-Q4: TASSI DI ASSENZA DEL PERSONALE DISTINTI PER UFFICI DI LIVELLO DIRIGENZIALE - 2025 4° TRIMESTRE — 1 files (XLSX)
+- **A11** Informazioni ambientali ([section](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1155041))
+  - current: 4) MISURE O ATTIVITÀ FINALIZZATE A PROTEGGERE I SUDDETTI ELEMENTI ED ANALISI COSTI-BENEFÌCI ED ALTRE ANALISI ED IPOTESI ECONOMICHE USATE NELL'ÀMBITO DELLE STESSE · 5) RELAZIONI SULL'ATTUAZIONE DELLA LEGISLAZIONE AMBIENTALE · 6) STATO DELLA SALUTE E DELLA SICUREZZA UMANA, COMPRESA LA CONTAMINAZIONE DELLA CATENA ALIMENTARE, LE CONDIZIONI DELLA VITA UMANA, IL PAESAGGIO, I SITI E GLI EDIFICI D'INTERESSE CULTURALE, PER QUANTO INFLUENZABILI DALLO STATO DEGLI ELEMENTI DELL'AMBIENTE, ATTRAVERSO TALI ELEMENTI, DA QUALSIASI FATTORE — 22 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://cavenagodadda.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1155047))
+  - 2026: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (P.I.A.O.) 2026-2028 E ALLEGATI AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 12 files (PDF, P7M)
+  - 2025: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (P.I.A.O.) 2025-2027 E ALLEGATI – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 40 files (PDF, P7M)
+  - 2024: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (P.I.A.O.) 2024-2026 E ALLEGATI – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 44 files (PDF, P7M)
+
 ### Cervignano d'Adda (098018)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://cervignanodadda.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -66069,6 +67099,152 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://cervignano
   - 2024: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024–2026 IN FORMA SEMPLIFICATA, AI SENSI DELL’ART. 6 D.L. 9 GIUGNO 2021, N. 80, CONVERTITO DALLA L. 6 AGOSTO 2021, N. 113, DEL D.P.R. 24 GIUGNO 2022, N. 81 E DEL D.M. 30 GIUGNO 2022, N. 132 — 13 files (PDF)
   - note: first page of 2 read (newest publications)
 
+### Fombio (098026)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1192188))
+  - 2027: DELIBERAZIONE GIUNTA COMUNALE NR.101 DEL 14.10.2026: PREVISIONI DI ENTRATA E DI SPESA DEL BILANCIO DI PREVISIONE 2027-2029 DEFINITE DALL’ORGANO ESECUTIVO AI SENSI DEL DM 25 LUGLIO 2023. · DELIBERAZIONE GIUNTA COMUNALE NR.82 DEL 02.09.2026: ATTO DI INDIRIZZO PER LA PREDISPOSIZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2027/2029 - IL PROCESSO DI BILANCIO – APPROVAZIONE · DELIBERAZIONE CONSIGLIO COMUNALE NR.20 DEL 22.07.2026: PRESENTAZIONE ED APPROVAZIONE DOCUMENTO UNICO DI PROGRAMMAZIONE DUP 2027/2029 — 7 files (PDF)
+  - note: first page of 7 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1192188))
+  - 2025: DELIBERAZIONE CONSIGLIO COMUNALE NR.2 DEL 29.04.2026: APPROVAZIONE DEL RENDICONTO DELLA GESTIONE DELL’ESERCIZIO 2025 (ART. 227, COMMA 2, TUEL). · DELIBERAZIONE GIUNTA COMUNALE NR.42 DEL 01.04.2026: RELAZIONE ILLUSTRATIVA SULLA GESTIONE E DELLO SCHEMA DI RENDICONTO DELL’ESERCIZIO FINANZIARIO 2025. · DELIBERAZIONE GIUNTA COMUNALE NR.39 DEL 25.03.2026: RENDICONTO DEI PROVENTI DELLE SANZIONI PER VIOLAZIONI AMMINISTRATIVE AL CODICE DELLA STRADA PER L’ANNO 2025 (DECRETO MINISTERO INFRASTRUTTURE E TRASPORTI DEL 30.12.2019 — 12 files (PDF, XLS)
+  - note: first page of 7 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224211))
+  - 2026-Q2: DATI SUI PAGAMENTI PER TIPOLOGIA DI SPESA - 2° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: DATI SUI PAGAMENTI PER TIPOLOGIA DI SPESA -1° TRIMESTRE 2026 — 1 files (PDF)
+  - 2024-Q2: PAGAMENTI PER TIPOLOGIA DI SPESA 2°TRIM.2024 — 1 files (PDF)
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2023 AL 30/06/2023) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2023 AL 31/03/2023)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1192170))
+  - 2026-Q3: INDICE DI TEMPESTIVITÀ DEI PAGAMENTI - III TRIMESTRE ANNO 2026 — 1 files (PDF)
+  - 2026-Q2: INDICE TEMPESTIVITA' DEI PAGAMENTI - 2 TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: NDICE TEMPESTIVITA' DEI PAGAMENTI - 1 TRIMESTRE 2026 — 1 files (PDF)
+  - without a period in the title: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI · INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI · INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI …
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1192184))
+  - 2025: 2 publications (titles withheld: they name people)
+  - 2021: 18 publications (titles withheld: they name people)
+  - note: first page of 3 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1192134))
+  - 2026: ERRATA CORRIGE - DETERMINAZIONE AREA TECNICA N. 79 DEL 13/05/2026 - CIG N. BA103F1735 - ADEMPIMENTI IN MATERIA DI SICUREZZA E SALUTE DEI LAVORATORI SUL LUOGO DI LAVORO (D.LGS. 81/08) E PER CORSI DI FORMAZIONE OBBLIGATORIA NEL TRIENNIO 2026-2028 – ISCRIZIONE CORSO PER ADDETTI AL PRIMO SOCCORSO · DETERMINAZIONE AREA TECNICA N. 79 DEL 13/05/2026 - CIG N. BA103F1735 - ADEMPIMENTI IN MATERIA DI SICUREZZA E SALUTE DEI LAVORATORI SUL LUOGO DI LAVORO (D.LGS. 81/08) E PER CORSI DI FORMAZIONE OBBLIGATORIA NEL TRIENNIO 2026-2028 – ISCRIZIONE CORSO PER ADDETTI AL PRIMO SOCCORSO · DELIBERAZIONE GIUNTA COMUNALE NR.48 DEL 29.04.2026: MODIFICA ALLA DELIBERA N. 33 DEL 11.03.2026 AD OGGETTO “APPROVAZIONE PIAO 2026-2027-2028 PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 13 files (PDF); files of 1 publications not loaded (request budget)
+  - 2025: CIG N. B4E9EF2980 – PROPOSTA DI LIQUIDAZIONE PER SERVIZIO DI MANUTENZIONE BENI COMUNALI PER L’ANNUALITA’ 2025 · DELIBERAZIONE GIUNTA COMUNALE NR.31 DEL 26.03.2025: PIAO-PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-20276 APPROVAZIONE AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. · DELIBERAZIONE GIUNTA COMUNALE NR.86 DEL 13.11.2024: PROGRAMMAZIONE FABBISOGNO PERSONALE TRIENNIO 2025-2027 AI SENSI DELL’ART.33 DL.30/04/2019 NR.34 E RICOGNIZIONE ESUBERO DI PERSONALE. — 1 files (PDF); files of 3 publications not loaded (request budget)
+  - 2024: DELIBERAZIONE GIUNTA COMUNALE NR.33 DEL27.03.2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) PER IL TRIENNIO 2024-2026 – · DELIBERAZIONE GIUNTA COMUNALE NR.109 DEL 15.11.2023: PROGRAMMAZIONE FABBISOGNO PERSONALE TRIENNIO 2024/2026 E RICOGNIZIONE ESUBERO DI PERSONALE. · CIG N. ZC83A543B4 – PROPOSTA DI LIQUIDAZIONE PER ADEMPIMENTI IN MATERIA DI SICUREZZA E SALUTE DEI LAVORATORI SUL LUOGO DI LAVORO (D.LGS. 81/08) — 1 files (PDF); files of 3 publications not loaded (request budget)
+  - without a period in the title: DELIBERAZIONE GIUNTA COMUNALE NR.71 DEL 28.06.2023: AGGIORNAMENTO DEL CODICE DEL COMPORTAMENTO DEI DIPENDENTI DEL COMUNE DI FOMBIO ADOTTATO AI SENSI DEL DPR N.62/2013 SECONDO QUANTO DISPOSTO DAL COMMA 1 BIS DELL’ART. 54 DEL DLGS 165/2021, COME MODIFICATO DALL’ART 4 DEL DL 30/04/2022 N. 36. · COMUNICAZIONE DIPENDENTI NUOVA CLASSIFICAZIONE PROFESSIONALE DEL 01.04.2023
+  - note: first page of 2 read (newest publications)
+- **A07** Tassi di assenza del personale ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1192174))
+  - 2026-Q2: TASSI ASSENZA 2 TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: TASSI ASSENZA 1 TRIMESTRE 2026 — 1 files (PDF)
+  - 2025-Q4: TASSI ASSENZA 4 TRIMESTRE 2025 — 1 files (PDF)
+  - note: first page of 2 read (newest publications)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1192189))
+  - 2025: DELIBERAZIONE GIUNTA COMUNALE NR.41 DEL 25.03.2026: APPROVAZIONE DELLO STATO PATRIMONIALE E AGGIORNAMENTO INVENTARIO BENI MOBILI ED IMMOBILI ANNO 2025. · DETERMINAZIONE DEL RESPONSABILE DEL SERVIZIO N. 12:APPROVAZIONE GRADUATORIA DEFINITIVA DEL BANDO PER L’ASSEGNAZIONE IN LOCAZIONE DI ALLOGGI SOCIALI COMUNALI DESTINATI AGLI ANZIANI · DETERMINAZIONE AREA TECNICA N. 165 DEL 31/12/2025 - CUP N. C51B24000320004 - INDENNITA’ DI ESPROPRIAZIONE BENI IMMOBILI INTERESSATI DA ESECUZIONE LAVORI DI NUOVA COSTRUZIONE AREA PARCHEGGIO NEL CENTRO ABITATO IN S.P. N. 20 AL KM 1+180 — 4 files (PDF)
+  - 2024: DELIBERAZIONE GIUNTA COMUNALE NR.26 DEL 26.03.2025: APPROVAZIONE DELLO STATO PATRIMONIALE E AGGIORNAMENTO INVENTARIO BENI MOBILI ED IMMOBILI ANNO 2024 — 3 files (PDF)
+  - 2023: DELIBERAZIONE GIUNTA COMUNALE NR.24 DEL 27.03.2024: APPROVAZIONE DELLO STATO PATRIMONIALE E AGGIORNAMENTO INVENTARIO BENI MOBILI ED IMMOBILI ANNO 2023. — 1 files (PDF)
+  - without a period in the title: DETERMINAZIONE DEL RESPONSABILE DEL SERVIZIO N. 17 DEL 09.02.206: APPROVAZIONE GRADUATORIA DEFINITIVA DEGLI ASPIRANTI ALL’ASSEGNAZIONE IN LOCAZIONE DEGLI ALLOGGI SOCIALI DI PROPRIETÀ COMUNALE DESTINATI AI NUCLEI FAMILIARI DEBOLI. · DELIBERAZIONE GIUNTA COMUNALE NR.88 DEL 12.11.2025: RICOGNIZIONE DEGLI IMMOBILI DI PROPRIETÀ COMUNALE SUSCETTIBILI DI ALIENAZIONE VALORIZZAZIONE, AI SENSI DELL’ART. 58 DEL DL NR. 112/2008 CONVERTITO CON MODIFICAZIONI DALLA LEGGE N. 133/2008. · DELIBERAZIONE CONSIGLIO COMUNALE NR.4 DEL 16.04.2025: SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE A MEZZO DI RETE URBANA NEL TERRITORIO COMUNALE DI FOMBIO – APPROVAZIONE MODIFICA CONTRATTUALE A NORMA DELL’ART. 189 DEL D.LGS. N. 36/2023. …
+  - note: first page of 3 read (newest publications)
+- **A09** Opere pubbliche (programma triennale) ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224214))
+  - 2027: DELIBERAZIONE CONSIGLIO COMUNALE NR.24 DEL 25.11.2026: APPROVAZIONE DEFINITIVA DEL PROGRAMMA TRIENNALE OPERE PUBBLICHE 2027/2029 · AVVISO PUBBLICO DI ADOZIONE DEL PROGRAMMA TRIENNALE OPERE PUBBLICHE 2027-2029 · DELIBERAZIONE GIUNTA COMUNALE NR.98 DEL 14.10.2026: ADOZIONE PROGRAMMA TRIENNALE OPERE PUBBLICHE 2027//2029. — 8 files (PDF)
+  - 2026: DELIBERAZIONE GIUNTA COMUNALE NR.108 DEL 28.10.2026:CANDIDATURA PROPOSTA PROGETTUALE “DOUGLAS – IL CASTELLO DELLE NUOVE ECONOMIE CULTURALI” ALLA MANIFESTAZIONE DI INTERESSE PROMOSSA DA A.N.C.I. CON AVVISO PUBBLICO DEL 29 LUGLIO 2026. · DELIBERAZIONE CONSIGLIO COMUNALE NR.15 DEL 24.06.2026: APPROVAZIONE DEFINITIVA MODIFICA ED AGGIORNAMENTO DEL PROGRAMMA TRIENNALE OPERE PUBBLICHE 2026/2028 E DEL CORRELATO ELENCO ANNUALE 2026 · DELIBERAZIONE CONSIGLIO COMUNALE NR.7 DEL 29.04.2026: PROGRAMMA TRIENNALE OPERE PUBBLICHE 2026/2028 AI SENSI DELL’ART. 5 COMMA 5 DELL’ALLEGATO I.5 AL D.LGS. N. 36/2023 E DEL CORRELATO ELENCO ANNUALE 2026 - APPROVAZIONE DEFINITIVA-. — 30 files (PDF, DOC, DOCX, P7M, XLSX, JPG); files of 1 publications not loaded (request budget)
+  - 2025: DELIBERAZIONE GIUNTA COMUNALE NR.107 DEL 28.10.2026: CUP N. C51G22000000006 –RIQUALIFICAZIONE DELL’AREA DI SOSTA VEICOLARE PER MEZZI PESANTI A SERVIZIO DEL COMPARTO INDUSTRIALE DI VIA ALESSANDRO VOLTA E PROPOSTA DI AMMISSIONE A VALERE SUL FONDO REGIONALE CUI D.G.R. N. XII/4960/2025: APPROVAZIONE PROGETTO DI FATTIBILITÀ TECNICO ECONOMICA. — 0 files; files of 1 publications not loaded (request budget)
+  - without a period in the title: DELIBERAZIONE GIUNTA COMUNALE NR.104 DEL 21.10.2026: CUP N. C54E26000080006 – NUOVA COSTRUZIONE DI IMPIANTO PER LA PUBBLICA ILLUMINAZIONE E CONTESTUALE IMPLEMENTAZIONE DELLA SICUREZZA DEL TRACCIATO CICLABILE ESISTENTE IN VIA EMILIA – APPROVAZIONE PROGETTO ESECUTIVO E VERBALE DI VALIDAZIONE · DELIBERAZIONE GIUNTA COMUNALE NR.92 DEL 30.09.2026:AMPLIAMENTO DELLE SEDI SEPOLCRALI PRESSO IL CIMITERO COMUNALE VIA EMILIA – APPROVAZIONE PROGETTO ESECUTIVO SECONDO LOTTO E VERBALE DI VALIDAZIONE CUP N. C58C25000000004 · DELIBERAZIONE GIUNTA COMUNALE NR.81 DEL 02.09.2026: MESSA IN SICUREZZA URGENTE, CONSOLIDAMENTO STRUTTURALE E RISANAMENTO CONSERVATIVO DI PORZIONE DEL PIANO DI COPERTURA DEL CASTELLO DOUGLAS SCOTTI IN VIA ROMA N.2/4 –: APPROVAZIONE PROGETTO ESECUTIVO SECONDO LOTTO (LATO NORD) E VERBALE DI VERIFICA PREVENTIVA. …
+  - note: first page of 8 read (newest publications)
+- **A10** Pianificazione e governo del territorio ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1192145))
+  - current: DELIBERAZIONE GIUNTA COMUNALE NR.105 DEL 21.10.2026:AGGIORNAMENTO/REVISIONE DELLO STRUMENTO DI PIANIFICAZIONE E GESTIONE DEL TERRITORIO COMUNALE (P.G.T.) – ISTITUZIONE DELL’UFFICIO DI PIANO · DETERMINAZIONE AREA TECNICA N. 169 DEL 21/10/2026 - CIG N. BD7409924D - AGGIORNAMENTO/REVISIONE DEL P.G.T. – AFFIDAMENTO DIRETTO DEGLI INCARICHI PROFESSIONALI CONNESSI ALLA STESURA DEL PIANO ELIMINAZIONE BARRIERE ARCHITETTONICHE (P.E.B.A.) · DETERMINAZIONE AREA TECNICA N. 168 DEL 19/10/2026 - CIG N. BD6C91B6A1 - AGGIORNAMENTO/REVISIONE DEL P.G.T. - AFFIDAMENTO DIRETTO DEGLI INCARICHI PROFESSIONALI CONNESSI ALLA CLASSIFICAZIONE E ZONIZZAZIONE ACUSTICA DEL TERRITORIO COMUNALE — 8 files (PDF); files of 12 publications not loaded (request budget)
+  - note: first page of 4 read (newest publications)
+- **A11** Informazioni ambientali ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1192146))
+  - current: PR ED 31/2023 - DECRETO DI ESCLUSIONE DELLA PROCEDURA DI VAS DELLA PROPOSTA DI PIANO ATTUATIVO PER AMPLIAMENTO COMPARTO INDUSTRIALE A FOMBIO (LO) - PROPONENTE MTA SPA · PR ED 31/2023 - AVVISO MESSA A DISPOSIZIONE RAPPORTO AMBIENTALE PRELIMINARE E CONVOCAZIONE CONFERENZA DI VALUTAZIONE PER LA VERIFICA DI ASSOGGETTABILITA' A VAS DELLA PROPOSTA DI PIANO ATTUATIVO PER AMPLIAMENTO COMPARTO INDUSTRIALE A FOMBIO (LO) - PROPONENTE MTA SPA · PR ED 31/2023 - AVVISO PUBBLICO DI AVVIO DEL PROCEDIMENTO DI VERIFICA DI ASSOGGETTABILITA' A VAS DEL PIANO ATTUATIVO DI INIZIATIVA PRIVATA MTA SPA — 8 files (PDF, P7M); files of 2 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://fombio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1192152))
+  - 2026: SCHEDA PER LA PREDISPOSIZIONE ENTRO IL 31 GENNAIO 2026 DELLA RELAZIONE ANNUALE DEL RESPONSABILE DELLA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA LA PRESENTE SCHEDA È COMPILATA DAL RPCT DELLE PUBBLICHE AMMINISTRAZIONI/ENTI TENUTI ALL'ADOZIONE DELLA SOTTOSEZIONE " RISCHI CORRUTTIVI E TRASPARENZA" DEL PIAO 2025 O DEL PTPCT 2025 E PUBBLICATA SUL SITO ISTITUZIONALE DELL'AMMINISTRAZIONE. LE SOCIETÀ E GLI ALTRI ENTI DI DIRITTO PRIVATO IN CONTROLLO PUBBLICO NONCHÉ GLI ENTI PUBBLICI ECONOMICI UTILIZZANO, PER QUANTO COMPATIBILE, LA PRESENTE SCHEDA CON RIFERIMENTO ALLE MISURE ANTICORRUZIONE ADOTTATE IN BASE AL PNA 2022 (DELIBERA ANAC N. 7/2023). · DELIBERAZIONE GIUNTA COMUNALE NR.48 DEL 29.04.2026: MODIFICA ALLA DELIBERA N. 33 DEL 11.03.2026 AD OGGETTO “APPROVAZIONE PIAO 2026-2027-2028 PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. · DELIBERAZIONE GIUNTA COMUNALE NR.33 DEL 11.03.2026: APPROVAZIONE PIAO 2026-2027-2028 PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 0 files; files of 5 publications not loaded (request budget)
+  - 2025: SCHEDA PER LA PREDISPOSIZIONE ENTRO IL 31 GENNAIO 2025 DELLA RELAZIONE ANNUALE DEL RESPONSABILE DELLA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA LA PRESENTE SCHEDA È COMPILATA DAL RPCT DELLE PUBBLICHE AMMINISTRAZIONI/ENTI TENUTI ALL'ADOZIONE DELLA SEZIONE ANTICORRUZIONE E TRASPARENZA DEL PIAO 2024 O DEL PTPCT 2024 E PUBBLICATA SUL SITO ISTITUZIONALE DELL'AMMINISTRAZIONE. LE SOCIETÀ E GLI ALTRI ENTI DI DIRITTO PRIVATO IN CONTROLLO PUBBLICO NONCHÉ GLI ENTI PUBBLICI ECONOMICI UTILIZZANO, PER QUANTO COMPATIBILE, LA PRESENTE SCHEDA CON RIFERIMENTO ALLE MISURE ANTICORRUZIONE ADOTTATE IN BASE AL PNA 2022 (DELIBERA ANAC N. 7/2023). · SCHEDA PER LA PREDISPOSIZIONE ENTRO IL 31 GENNAIO 2025 DELLA RELAZIONE ANNUALE DEL RESPONSABILE DELLA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA LA PRESENTE SCHEDA È COMPILATA DAL RPCT DELLE PUBBLICHE AMMINISTRAZIONI/ENTI TENUTI ALL'ADOZIONE DELLA SEZIONE ANTICORRUZIONE E TRASPARENZA DEL PIAO 2023 O DEL PTPCT 2023 E PUBBLICATA SUL SITO ISTITUZIONALE DELL'AMMINISTRAZIONE. LE SOCIETÀ E GLI ALTRI ENTI DI DIRITTO PRIVATO IN CONTROLLO PUBBLICO NONCHÉ GLI ENTI PUBBLICI ECONOMICI UTILIZZANO, PER QUANTO COMPATIBILE, LA PRESENTE SCHEDA CON RIFERIMENTO ALLE MISURE ANTICORRUZIONE ADOTTATE IN BASE AL PNA 2022 (DELIBERA ANAC N. 7/2023). · DELIBERAZIONE GIUNTA COMUNALE NR.31 DEL 26.03.2025: PIAO-PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-20276 APPROVAZIONE AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021. — 0 files; files of 4 publications not loaded (request budget)
+  - 2024: SCHEDA PER LA PREDISPOSIZIONE ENTRO IL 31 GENNAIO 2024 DELLA RELAZIONE ANNUALE DEL RESPONSABILE DELLA PREVENZIONE DELLA CORRUZIONE E DELLA TRASPARENZA LA PRESENTE SCHEDA È COMPILATA DAL RPCT DELLE PUBBLICHE AMMINISTRAZIONI/ENTI TENUTI ALL'ADOZIONE DELLA SEZIONE ANTICORRUZIONE E TRASPARENZA DEL PIAO 2023 O DEL PTPCT 2023 E PUBBLICATA SUL SITO ISTITUZIONALE DELL'AMMINISTRAZIONE. LE SOCIETÀ E GLI ALTRI ENTI DI DIRITTO PRIVATO IN CONTROLLO PUBBLICO NONCHÉ GLI ENTI PUBBLICI ECONOMICI UTILIZZANO, PER QUANTO COMPATIBILE, LA PRESENTE SCHEDA CON RIFERIMENTO ALLE MISURE ANTICORRUZIONE ADOTTATE IN BASE AL PNA 2022 (DELIBERA ANAC N. 7/2023). · DELIBERAZIONE GIUNTA COMUNALE NR.33 DEL27.03.2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) PER IL TRIENNIO 2024-2026 – — 0 files; files of 3 publications not loaded (request budget)
+
+### Galgagnano (098027)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1160865))
+  - 2027: NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) - PERIODO 2027/2029 (ART. 170, COMMA 1, DEL D.LGS. N. 267/2000) · ARTT. 151 E 170 DEL D.LGS. 18 AGOSTO 2000 N. 267 – APPROVAZIONE DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) 2027/2029 · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP). PERIODO 2027/2029 (ART. 170, COMMA 1, D.LGS. N. 267/2000 — 16 files (P7M, PDF)
+  - note: first page of 11 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1160865))
+  - 2025: ESAME ED APPROVAZIONE DEL RENDICONTO ESERCIZIO FINANZIARIO 2025 · RETTIFICA ALLEGATI SCHEMA DI RENDICONTO DELLA GESTIONE DELL'ESERCIZIO 2025 — 21 files (P7M, PDF)
+  - note: first page of 11 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1244052))
+  - 2026-Q1: DATI SUI PAGAMENTI - 1° TRIMESTRE 2026 — 1 files (CSV)
+  - 2025-Q4: DATI SUI PAGAMENTI - 4° TRIMESTRE 2025 — 1 files (CSV)
+  - 2025-Q3: DATI SUI PAGAMENTI - 3° TRIMESTRE 2025 — 1 files (CSV)
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1160849))
+  - 2026-Q3: TEMPI MEDI PAGAMENTO - 3° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: TEMPI MEDI PAGAMENTO - 2° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: TEMPI MEDI PAGAMENTO - 1° TRIMESTRE 2026 — 1 files (PDF)
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1160861))
+  - 2026: 5 publications (titles withheld: they name people)
+  - 2025: 2 publications (titles withheld: they name people)
+  - 2024: 3 publications (titles withheld: they name people)
+  - note: first page of 2 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1160812))
+  - 2026: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 – AI SENSI DELL’ART. 6, D.L. N. 80/2021 E ART. 6 D.M. 132/2022 — 10 files (P7M, PDF)
+  - 2025: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 10 files (P7M, PDF, XLS, XLSX)
+  - 2024: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 10 files (P7M, XLS, XLSX, PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1160866))
+  - 2024: AFFIDAMENTO INTERVENTI DI INTERVENTI DI RIQUALIFICAZIONE ENERGETICA ILLUMINAZIONE INTERNA PALAZZO MUNICIPALE – PIAZZA DEL PALAZZO N. 2. CODICE CUP: D64J22000940006 – CODICE CIG: B2F68F095D · IMPEGNO DI SPESA PER LA MANUTENZIONI VARIE IMMOBILI COMUNALI. DITTA BOZZATO MARIO – CIG. B2C80A1051 · IMPEGNO DI SPESA PER MANUTENZIONE IMPIANTI TERMICI IMMOBILI COMUNALI. DITTA GORLA ALESSANDRO S.R.L. – CIG. B299DF2B92 — 3 files (P7M)
+  - 2017: IMPEGNO DI SPESA TRAMITE PROCEDURA SINTEL DI REGIONE LOMBARDIA RELATIVO ALLA VERIFICA E MANUTENZIONE DEGLI IMPIANTI ANTINCENDIO E DEGLI ESTINTORI DEGLI IMMOBILI COMUNALI PER IL TRIENNIO 2017/2018/2019. CIG. ZAB1D0FDBD. — 3 files (P7M)
+  - 2008: PIANO DELLE ALIENAZIONI E DELLE VALORIZZAZIONI IMMOBILIARI AI SENSI DELL'ART. 58 DELLA LEGGE N. 133 DEL 2008 E S.M.I. — 5 files (P7M, PDF)
+  - without a period in the title: IMPEGNO DI SPESA PER MANUTENZIONE IMPIANTI IDRAULICI IMMOBILI COMUNALI. DITTA GORLA ALESSANDRO S.R.L. – CIG. B299FA1F3D · APPROVAZIONE DELLE TARIFFE PER L'EROGAZIONE DI ACQUA POTABILE DALL'IMPIANTO DELLA CASA DELL'ACQUA COMUNALE. · BANDO DI ASTA PUBBLICA PER LA LOCAZIONE DELL'IMMOBILE COMUNALE AD USO DIVERSO DA QUELLO DI ABITAZIONE UBICATO IN GALGAGNANO NELL'IMMOBILE DEL MUNICIPIO DENOMINATO "EX DISPENSARIO FARMACEUTICO" . PRESA D'ATTO DI GARA DESERTA ED ASSEGNAZIONE". …
+- **A09** Opere pubbliche (programma triennale) ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1244055))
+  - 2022: ADOZIONE PROGRAMMA TRIENNALE DELLE OO.PP. 2022-2024 ED ELENCO ANNUALE 2022 E PROGRAMMA BIENNALE DEGLI ACQUISTI DI BENI E SERVIZI. · APPROVAZIONE IN LINEA TECNICA DEL PROGETTO DEFINITIVO-ESECUTIVO DELL'INTERVENTO PER LA RIQUALIFICAZIONE E RIFUNZIONALIZZAZIONE PAESAGGISTICA DEL PARCO DI VIA MARTIRI DELLA CAGNOLA CON OPERE DI ABBATTIMENTO DELLE BARRIERE ARCHITETTONICHE COMPRESO IL RECUPERO DEGLI EDIFICI OGGETTO DELL'AMBITO ARR2 IN GALGAGNANO (LO). CUP. D63D21006540004. · APPROVAZIONE REGOLAMENTO PER L'ALIENAZIONI DEI BENI IMMOBILI COMUNALI. — 12 files (P7M, PDF)
+  - 2021: ADOZIONE PROGRAMMA TRIENNALE DELLE OO.PP. 2021-2023 ED ELENCO ANNUALE 2021 E PROGRAMMA BIENNALE DEGLI ACQUISTI DI BENI E SERVIZI. · DETERMINAZIONE VALORE VENALE AREE EDIFICABILI AI FINI IMU ANNO 2021. — 25 files (P7M, PDF)
+  - 2019: DECRETO MINISTERO AFFARI INTERNI 10 GENNAIO 2019 ARTICOLO 1,COMMA 107 LEGGE 145/2018. "INTERVENTI DI MESSA IN SICUREZZA E ADEGUAMENTO INFRASTRUTTURE COMUNALI", CUP D69G20000360001 CIG.84371761E5. APPROVAZIONE CERTIFICATO DI ULTIMAZIONE LAVORI E DEL CERTIFICATO DI REGOLARE ESECUZIONE. — 4 files (P7M, PDF)
+  - without a period in the title: OPERE PER LA MESSA IN SICUREZZA DELLA VIABILITA' MINORE PRESSO VIA FANFULLA E VIA MARTIRI DELLA CAGNOLA IN GALGAGNANO (LO) - RIQUALIFICAZIONE FONTANA. CUP. D63D21002930003 - CIG. 8876730D51. APPROVAZIONE DEL CERTIFICATO DI REGOLARE ESECUZIONE. · ATTO DI INDIRIZZO PER LA REDAZIONE DI UN PROGETTO DI FATTIBILITA' TECNICA ED ECONOMICA PER L'INTERVENTO PER LA RIQUALIFICAZIONE E RIFUNZIONALIZZAZIONE PAESAGGISTICA DEL PARCO DI VIA MARTIRI DELLA CAGNOLA CON OPERE DI ABBATTIMENTO DELLE BARRIERE ARCHITETTONICHE COMPRESO IL RECUPERO DEGLI EDIFICI OGGETTO DELL'AMBITO ARR2 IN GALGAGNANO. (LO) · PRESA D'ATTO DELLA CONVENZIONE AMBIENTALE RELATIVA AL PROGETTO DI SOSTITUZIONE DELL'UNITA' 8 DELLA CENTRALE DI TAVAZZANO CON VILLAVESCO E MONTANASO LOMBARDO, CON UN NUOVO MODULO A CICLO COMBINATO TRA EP PRODUZIONE S.P.A., REGIONE LOMBARDIA, I COMUNI DI MONTANASO LOMBARDO,TAVAZZANO CON VILLAVESCO, CASALMAIOCCO, MULAZZANO, GALGAGNANO, BOFFALORA D'ADDA, LODI, LODIVECCHIO, SAN ZENONE AL LAMBRO, SORDIO E LA PROVINCIA DI LODI. …
+  - note: first page of 2 read (newest publications)
+- **A10** Pianificazione e governo del territorio ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1160825))
+  - current: ISTITUZIONE DELL'UFFICIO PER LE ESPROPRIAZIONI AI SENSI DELL'ART. 6 DEI D.P.R. N. 327/2001 "TESTO UNICO DELLE DISPOSIZIONI LEGISLATIVE E REGOLAMENTARI IN MATERIA DI ESPROPRIAZIONE PER PUBBLICA UTILITA'" ED INDIVIDUAZIONE DELLE RELATIVE COMPETENZE PER LA REALIZZAZIONE DELLE OPERE PER INTERVENTO PER LA MESSA IN SICUREZZA DELLA PISTA CICLABILE - TRATTO DALLA SP 16 AL PERCORSO CICLABILE ADDA SUD IN GALGAGNANO . CUP D63D20002380001. · RICOGNIZIONE STATO P.I.P. 1 (PIANI DEGLI INSEDIAMENTI PRODUTTIVI). APPROVATI E P.I.P. 2: VERIFICA SUSSISTENZA VINCOLI. · IMPEGNO DI SPESA PER AFFIDAMENTO INCARICO DI ATTIVITA' PROFESSIONALI PER VARIANTE PUNTUALE AL PIANO DI GOVERNO DEL TERRITORIO (PGT), UNITAMENTE ALLA VERIFICA DI ASSOGGETTABILITA' ALLA VALUTAZIONE AMBIENTALE STRATEGICA (VAS) ED ALLA REDAZIONE DEL NUOVO REGOLAMENTO EDILIZIO COMUNALE. CIG. Z02310BCB4. — 8 files (P7M)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://galgagnano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1160833))
+  - 2026: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026-2028 – AI SENSI DELL’ART. 6, D.L. N. 80/2021 E ART. 6 D.M. 132/2022 — 20 files (P7M, PDF)
+  - 2025: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 20 files (P7M, PDF, XLS, XLSX)
+  - 2024: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 20 files (P7M, XLS, XLSX, PDF)
+
+### Graffignana (098028)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1211693))
+  - 2026: BILANCIO DI PREVISIONE 2026/2028 — 5 files (PDF)
+  - 2025: BILANCIO DI PREVISIONE 2025/2027 — 4 files (PDF)
+  - 2024: BILANCIO DI PREVISIONE 2024/2026 — 3 files (PDF, P7M)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1211693))
+  - 2023: RENDICONTO 2023 — 4 files (PDF, P7M)
+  - 2022: RENDICONTO 2022 — 42 files (PDF, P7M)
+  - 2021: RENDICONTO 2021 — 36 files (PDF, P7M)
+- **A03** Dati sui pagamenti ([section](https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224442))
+  - 2023-Q2: PAGAMENTI PER TIPOLOGIA DI SPESA II TRIMESTRE 2023 — 1 files (XLS)
+  - 2023-Q1: PAGAMENTI PER TIPOLOGIA DI SPESA I TRIMESTRE 2023 — 1 files (XLS)
+  - 2022-Q4: PAGAMENTI PER TIPOLOGIA DI SPESA IV TRIMESTRE 2022 — 1 files (XLS)
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2023 AL 30/06/2023)
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1211675))
+  - 2026-Q3: NDICATORE TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI - III TRIMESTRE 2026 — 1 files (PDF)
+  - 2026 (whole year): INDICE TEMPESTIVITA' DEI PAGAMENTI 2° TRIMENSTRE 2026 — 1 files (PDF)
+  - 2026-Q1: INDICATORE TRIMESTRALE DI TEMPESTIVITA' DEI PAGAMENTI - I TRIMESTRE 2026 — 2 files (PDF)
+  - note: first page of 3 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1211636))
+  - 2026: MODIFICA ALLA SEZIONE 3.3 DEL PIANO INTEGRATO DI ATTIVITA' ED ORGANIZZAZIONE 2026-2028 - COME APPROVATO CN DELIBERA DI GIUNTA COMUNALE N.77 DEL 21.09.2026 · MODIFICA ALLA SEZIONE 3.3 DEL PIANO INTEGRATO DI ATTIVITA' ED ORGANIZZAZIONE 2026-2028 - COME APPROVATO CN DELIBERA DI GIUNTA COMUNALE N.86 DEL 19.10.2026 · PIANO INTEGRATO DI ATTIVITA' ED ORGANIZZAZIONE 2026-2028 E RELATIVI ALLEGATI — 7 files (PDF)
+  - 2025: PIAO ( PIANO INTEGRATO DI ATTIVITA' ED ORGANIZZAZIONE ) 2025-2027 — 0 files
+  - 2024: CONTO ANNUALE DEL PERSONALE RELATIVO ALL'ESERCIZIO 2024 — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1211679))
+  - 2023-Q2: TASSI DI ASSENZA II TRIMESTRE 2023 — 1 files (XLS)
+  - 2023-Q1: TASSI DI ASSENZA I TRIMESTRE 2023 — 1 files (XLS)
+  - 2022-Q4: TASSI DI ASSENZA IV TRIMESTRE 2022 — 1 files (XLS)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1211694))
+  - 2021: PATRIMONIO IMMOBILIARE AL 31/12/2021 — 1 files (PDF)
+  - 2019: PATRIMONIO IMMOBILIARE AL 31/12/2019 — 1 files (PDF)
+  - 2018: PATRIMONIO IMMOBILIARE AL 31/12/2018 — 1 files (PDF)
+  - without a period in the title: PATRIMONIO IMMOBILIARE AL 31/12/2020
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://graffignana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1211657))
+  - 2026: PIANO INTEGRATO DI ATTIVITA' ED ORGANIZZAZIONE 2026-2028 E RELATIVI ALLEGATI — 14 files (PDF)
+  - 2025: PIAO ( PIANO INTEGRATO DI ATTIVITA' ED ORGANIZZAZIONE ) 2025-2027 — 0 files
+  - 2023: APPROVAZIONE PIANO INTEGRATO DI ATTIVITA' ED ORGANIZZAZIONE (P.I.A.O.) 2023/2025 — 8 files (PDF)
+
 ### Guardamiglio (098029)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://guardamiglio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -66117,6 +67293,32 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://guardamigl
   - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 APPROVATO CON DELIBERA G.C. NR. 31 DEL 27.03.2025 –AGGIORNAMENTO · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025-2027 – APPROVAZIONE — 26 files (P7M, PDF)
   - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 APPROVATO CON DELIBERA G.C. NR. 6 DEL 31.01.2024 –AGGIORNAMENTO · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 – APPROVAZIONE — 28 files (PDF, P7M, DOCX)
   - note: first page of 2 read (newest publications)
+
+### Maleo (098035)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://maleo.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://maleo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1191888))
+  - 2025: BILANCIO DI PREVISIONE FINANZIARIO 2025-2027 - APPROVAZIONE AI SENSI DELL'ART. 151 DEL D.LGS N. 267/2000 E DELL'ART. 10 DEL D.LGS N. 118/2011 E SS.MM — 8 files (PDF, P7M)
+  - 2024: BILANCIO DI PREVISIONE FINANZIARIO 2024-2026 - APPROVAZIONE AI SENSI DELL'ART. 151 DEL D.LGS N. 267/2000 E DELL'ART. 10 DEL D.LGS N. 118/2011 E SS.MM — 9 files (PDF, P7M)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://maleo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1191870))
+  - 2026-Q1: INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI 1^ TRIMESTRE 2026 — 1 files (PDF)
+  - 2025 (whole year): INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI ANNUALITA' 2025 — 1 files (PDF)
+  - 2024 (whole year): INDICATORE DI TEMPESTIVITA' DEI PAGAMENTI ANNUALITA' 2024 — 1 files (PDF)
+- **A06** Dotazione organica e costo del personale ([section](https://maleo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1191834))
+  - 2023: CONTO ANNUALE DEL PERSONALE ANNO 2023 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://maleo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1191889))
+  - without a period in the title: RICEVIMENTO ISTANZE DI AUTORIZZAZIONE PER L’INSTALLAZIONE DI STAZIONI DI RICARICA DI VEICOLI ELETTRICI - AVVISO
+- **A09** Opere pubbliche (programma triennale) ([section](https://maleo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224203))
+  - 2026: APPROVAZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2026-2028 E DELL’ELENCO ANNUALE 2026 AI SENSI DELL’ART. 37, DEL D.LGS. N. 36/2023 — 7 files (PDF, P7M)
+  - 2025: ADOZIONE DELLO SCHEMA DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025-2027 E DELL’ELENCO ANNUALE 2024 AI SENSI DELL’ART. 37, DEL D.LGS. N. 36/2023 · APPROVAZIONE DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025-2027 E DELL’ELENCO ANNUALE 2025 AI SENSI DELL’ART. 37, DEL D.LGS. N. 36/2023 — 14 files (PDF, P7M)
+  - 2024: ADOZIONE DELLO SCHEMA DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2024-2026 E DELL’ELENCO ANNUALE 2024 AI SENSI DELL’ART. 37, DEL D.LGS. N. 36/2023 — 6 files (PDF, P7M)
+- **A10** Pianificazione e governo del territorio ([section](https://maleo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1191845))
+  - current: CLASSIFICAZIONE ACUSTICA DEL COMUNE DI MALEO · AVVISO DI AVVIO DEL PROCEDIMENTO PER LA REDAZIONE DEL PIANO DI GOVERNO DEL TERRITORIO (PGT) AI SENSI DELL’ART. 13, COMMA 2, DELLA L.R. 11 MARZO 2005 N. 12 E S.M.I. · AUTORIZZAZIONE ALLA CONCESSIONE DELLA DEROGA ALLE PREVISIONI DEL P.G.T. AI SENSI DELL’ART. 40 DELLA L.R. 12/2005 E DELL’ART. 14 DEL D.P.R. 380/2001 RELATIVAMENTE ALL’INTERVENTO DI REALIZZAZIONE DI NUOVO ASILO IN VIA ISEO FINANZIATO DALL’UNIONE EUROPEA – NEXT GENERATION EU NELL’AMBITO DEL PNRR — 27 files (PDF, P7M)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://maleo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1191852))
+  - 2025: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025/2027 — 16 files (PDF, P7M)
+  - 2024: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024/2026 — 16 files (PDF, P7M)
+  - 2023: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2023/2025 - RISCHI CORRUTTIVI E TRASPARENZA — 5 files (PDF, P7M)
 
 ### Montanaso Lombardo (098040)
 
@@ -66224,6 +67426,64 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
 
 Platform `wordpress-agid` · [Amministrazione trasparente](https://www.comune.oriolitta.lo.it/amministrazione-trasparente-archive/)
 
+
+### Ospedaletto Lodigiano (098043)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47298))
+  - 2026: APPROVAZIONE SCHEMA DEL BILANCIO DI PREVISIONE FINANZIARIO 2026/2028 E NOTA INTEGRATIVA (BILANCIO ARMONIZZATO DI CUI ALL'ALLEGATO 9 DEL D. LGS.VO N. 118/2011) · APPROVAZIONE DEL BILANCIO DI PREVISIONE PER GLI ANNI 2026/2028 · BILANCIO DI PREVISIONE 2026 — 15 files (PDF, P7M, XLSX)
+  - 2025: APPROVAZIONE SCHEMA DEL BILANCIO DI PREVISIONE FINANZIARIO 2025/2027 E NOTA INTEGRATIVA -(BILANCIO ARMONIZZATO DI CUI ALL'ALLEGATO 9 DEL D. LGS.VO 118/2011 · APPROVAZIONE DEL BILANCIO DI PREVISIONE PER GLI ANNI 2025-2027 — 13 files (PDF, P7M)
+  - 2024: APPROVAZIONE DEL BILANCIO DI PREVISIONE PER GLI ANNI 2024/2026 — 2 files (PDF)
+  - note: first page of 3 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47298))
+  - 2025: RENDICONTO 2025- USCITE · RENDICONTO 2025- ENTRATE — 2 files (XLSX)
+  - 2024: RENDICONTO 2024- USCITE · RENDICONTO 2024- ENTRATE — 2 files (XLS)
+  - 2023: RENDICONTO 2023- ENTRATE — 1 files (XLS)
+  - note: first page of 3 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47233))
+  - 2023-Q4: DATI SUI PAGAMENTI- IV TRIMESTRE 2023 — 1 files (XLS)
+  - 2023-Q3: DATI SUI PAGAMENTI- III TRIMESTRE 2023 — 1 files (XLS)
+  - 2023-Q2: DATI SUI PAGAMENTI- II TRIMESTRE 2023 — 1 files (XLS)
+  - without a period in the title: LINK AL PORTALE SOLDI PUBBLICI
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47279))
+  - 2025-Q3: STOCK DEL DEBITO- III TRIMESTRE 2025 — 1 files (PDF)
+  - 2025-Q2: STOCK DEL DEBITO- II TRIMESTRE 2025 — 1 files (PDF)
+  - 2025 (whole year): INDICATORE TEMPESTIVITA' DEI PAGAMENTI - ANNO 2025 · STOCK DEL DEBITO- ANNO 2025 — 2 files (PDF)
+  - note: first page of 3 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/47295))
+  - 2027: 1 publications (titles withheld: they name people)
+  - 2026: 2 publications (titles withheld: they name people)
+  - 2025: 8 publications (titles withheld: they name people)
+  - note: first page of 2 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47265))
+  - 2026: AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) NELLA PARTE RELATIVA ALLA SEZIONE 3 "ORGANIZZAZIONE E CAPITALE UMANO" SOTTOSEZIONE DI PROGRAMMAZIONE PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE ANNI 2026/2028 ED ANNUALE 2026 IN BASE AL D.M. 17 MARZO 2020 - MODIFICA · OGGETTO: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026/2028. APPROVAZIONE — 46 files (PDF, P7M)
+  - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025/2027. APPROVAZIONE — 34 files (PDF, P7M)
+  - 2024: COSTO PERSONALE TEMPO INDETERMINATO- ANNO 2024 · CONTO ANNUALE DEL PERSONALE- ANNO 2024 · PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE 2024/2026 — 19 files (PDF, ?, P7M)
+  - note: first page of 2 read (newest publications)
+- **A07** Tassi di assenza del personale ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47286))
+  - 2026-Q3: TASSI DI ASSENZA DEL PERSONALE DIPENDENTE - TERZO TRIMESTRE 2026 — 1 files (PDF)
+  - 2026 (whole year): TABELLA ASSENZE PERSONALE SECONTO TRIMESTRE 2026 · TASSI DI ASSENZA DEL PERSONALE DIPENDENTE - MESE DI MARZO 2026 · TASSI DI ASSENZA DEL PERSONALE DIPENDENTE - MESE DI FEBBRAIO 2026 — 4 files (PDF)
+  - 2025 (whole year): TASSI DI ASSENZA DEL PERSONALE DIPENDENTE - MESE DI DICEMBRE 2025 · TASSI DI ASSENZA DEL PERSONALE DIPENDENTE - MESE DI OTTOBRE 2025 · TASSI DI ASSENZA DEL PERSONALE DIPENDENTE - MESE DI SETTEMBRE 2025 — 3 files (PDF); files of 8 publications not loaded (request budget)
+  - note: first page of 4 read (newest publications)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47240))
+  - without a period in the title: BENI IMMOBILI
+- **A09** Opere pubbliche (programma triennale) ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47283))
+  - 2024: ADOZIONE DELLO SCHEMA DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2024 -2026 E DELL’ELENCO ANNUALE 2024 AI SENSI DELL’ART. 37, DEL D.LGS. N. 36/2023 — 5 files (PDF, P7M)
+  - 2023: ADOZIONE DELLO SCHEMA DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2023/2025 E DELL'ELENCO ANNUALE 2023 AI SENSI DELL'ART. 21 DEL D.LGS.VO N. 50/2016 — 2 files (PDF)
+  - 2022: SCHEMA DEL PROGRAMMA TRIENNALE LAVORI PUBBLICI 2022-2024 E ELENCO ANNUALE 2022- AGGIORNAMENTO · AGGIORNAMENTO DELLO SCHEMA DEL PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2022/2024 E DELL'ELENCO ANNUALE 2022 AI SENSI DELL'ART. 21 DEL D.LGS.VO N. 50/2016 · DELIBERA DI GIUNTA COMUNALE N. 1 DEL 26.01.2021- "AGGIORNAMENTO DELLO SCHEMA PROGRAMMA TRIENNALE LAVORI PUBBLICI 2022/2024 E ELENCO ANNUALE 2022 AI SENSI DELL'ART. 21 D.LGS.VO 50/2016- ANNULLAMENTO IN AUTOTUTELA — 7 files (PDF)
+  - without a period in the title: LINK ALLA SOTTO SEZIONE “BANDI DI GARA E CONTRATTI”
+- **A10** Pianificazione e governo del territorio ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47215))
+  - current: AVVISO DI DEPOSITO ATTI DI ADOZIONE VARIANTE AL PGT EX AREA GOI - L.R. 12/2005 · PIANO PER IL GOVERNO DEL TERRITORIO- VARIANTE 2024- DELIBERA C.C. N. 15-2024: APPROVAZIONE DEFINITIVA VARIANTE AL PIANO DI LOTTIZZAZIONE APPROVATO CON DELIBERAZIONE DI GIUNTA COMUNALE N.30/2020 · PIANO PER IL GOVERNO DEL TERRITORIO- VARIANTE 2024- VALUTAZIONE AMBIENTALE STRATEGICA — 33 files (PDF, P7M); files of 9 publications not loaded (request budget)
+- **A11** Informazioni ambientali ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47216))
+  - current: ORDINANZA N. 7/2022- RISPARMIO IDRICO E LIMITAZIONI ACQUA POTABILE · ORDINANZA N. 8/2022- RISPARMIO IDRICO E LIMITAZIONI ACQUA POTABILE (MODIFICA ORDINANZA N. 7/2022) · ORDINANZA N. 9/2022- RISPARMIO IDRICO E LIMITAZIONI ACQUA POTABILE (REVOCADELL'ORDINANZA N. 8/2022) — 6 files (PDF, DOC)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://ospedalettolodigiano.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/47272))
+  - 2026: AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) NELLA PARTE RELATIVA ALLA SEZIONE 3 "ORGANIZZAZIONE E CAPITALE UMANO" SOTTOSEZIONE DI PROGRAMMAZIONE PIANO TRIENNALE DEL FABBISOGNO DEL PERSONALE ANNI 2026/2028 ED ANNUALE 2026 IN BASE AL D.M. 17 MARZO 2020 - MODIFICA · OGGETTO: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026/2028. APPROVAZIONE — 6 files (PDF, P7M); files of 3 publications not loaded (request budget)
+  - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025/2027. APPROVAZIONE — 0 files; files of 2 publications not loaded (request budget)
+  - 2024: PIANO TRIENNALE PER LA PREVENZIONE DELLA CORRUZIONE E PER LA TRASPARENZA, GIA’ SEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIAO 2024-2026.CONFERMA DEL PTPCT 2024 -2026 PER L’ANNO 2025. · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 (ART. 6, COMMI DA 1 A 4, DEL DECRETO LEGGE 9 GIUGNO 2021, N. 80, CONVERTITO, CON MODIFICAZIONI, IN LEGGE 6 AGOSTO 2021, N. 113) — 0 files; files of 3 publications not loaded (request budget)
+  - without a period in the title: LINK ALLA SEZIONE PIAO
+  - note: first page of 2 read (newest publications)
 
 ### Ossago Lodigiano (098044)
 
@@ -66393,6 +67653,58 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanmartino
   - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025/2027. APPROVAZIONE — 11 files (PDF, P7M, ZIP)
   - 2024: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2024/2026 - ANNUALITA' 2025 - MODIFICA ALLEGATO 4 · AGGIORNAMENTO DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2024/2026 - ALLEGATO 4 - MODIFICA. · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE 2024-2026 (ART. 6, COMMI DA 1 A 4, DEL DECRETO LEGGE 9 GIUGNO 2021 N. 80, CONVERTITO, CON MODIFICAZIONI, IN LEGGE 6 AGOSTO 2021 N. 113) — 25 files (PDF, P7M, ZIP)
 
+### San Rocco al Porto (098049)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1210093))
+  - 2027: ATTO DI INDIRIZZO PER LA PREDISPOSIZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2027/2029. # · APPROVAZIONE DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO PER IL TRIENNIO 2027/2029. # · ADOZIONE DELLA PROPOSTA DI DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO PER IL TRIENNIO 2027/2029 PER LA PRESENTAZIONE AL CONSIGLIO COMUNALE. # — 17 files (P7M, PDF)
+  - 2026: AGGIORNAMENTO DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (D.U.P.) 2026-2028 MEDIANTE MODIFICA DEL PROGRAMMA TRIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI 2026-2028 # · BILANCIO DI PREVISIONE 2026/2028 - AGGIORNAMENTO DEL RISULTATO PRESUNTO DI AMMINISTRAZIONE AL 31 DICEMBRE 2025 (ART. 187, COMMA 3-QUATER, DEL D.LGS. N. 267/2000) # · PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE - ESERCIZIO 2026 - DEFINITIVO — 15 files (P7M, PDF, XLS)
+  - note: first page of 8 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1210093))
+  - 2025: PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO - ESERCIZIO 2025 - CHIUSO · APPROVAZIONE DEL RENDICONTO DELLA GESTIONE PER L'ESERCIZIO 2025 AI SENSI DELL'ART. 227 DEL D.LGS. N. 267/2000 # · APPROVAZIONE RELAZIONE SULLA GESTIONE (ART. 151, COMMA 6 E ART. 231, COMMA 1, D.LGS. N. 267/2000 E ART. 11, COMMA. 6, D.LGS. N. 118/2011) E SCHEMA DI RENDICONTO DELL'ESERCIZIO 2025. # — 40 files (XLS, P7M, PDF)
+  - note: first page of 8 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224893))
+  - 2023-Q3: DATI SUI PAGAMENTI TERZO TRIMESTRE 2023 — 1 files (XLS)
+  - 2023-Q2: DATI SUI PAGAMENTI SECONDO TRIMESTRE 2023 — 1 files (XLS)
+  - 2023-Q1: DATI SUI PAGAMENTI PRIMO TRIMESTRE 2023 — 1 files (XLS)
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2026 AL 30/09/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2026 AL 30/06/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2026 AL 31/03/2026) …
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1210060))
+  - 2026-Q3: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI - TERZO TRIMESTRE 2026 — 1 files (XLS)
+  - 2026-Q2: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI - SECONDO TRIMESTRE 2026 — 1 files (XLS)
+  - 2026-Q1: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI - PRIMO TRIMESTRE 2026 — 1 files (XLS)
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1210080))
+  - 2026: 3 publications (titles withheld: they name people)
+  - 2025: 4 publications (titles withheld: they name people)
+  - 2024: 13 publications (titles withheld: they name people)
+  - note: first page of 8 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1210021))
+  - 2026: COSTITUZIONE UFFICIO COMUNALE DI CENSIMENTO (UCC) PER IL CENSIMENTO PERMANENTE DELLA POPOLAZIONE E DELLE ABITAZIONI.2026. # · PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2026-2028 - APPROVAZIONE # · COPERTURA DI 1 POSTO DI ISTRUTTORE AMMINISTRATIVO- AREA ISTRUTTORI A TEMPO PIENO E INDETERMINATO MEDIANTE UTILIZZO DELLA GRADUATORIA DEL COMUNE DI ROTTOFRENO (PC) # — 11 files (P7M, PDF)
+  - 2025: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2025-2027 - APPROVAZIONE # — 9 files (P7M, PDF)
+  - 2024: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2024-2026 - APPROVAZIONE # — 9 files (P7M, PDF)
+- **A07** Tassi di assenza del personale ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1210065))
+  - 2025-Q3: TASSI ASSENZA 3 TRIMESTRE 2025 — 1 files (XLSX)
+  - 2025-Q2: TASSI ASSENZA 2 TRIMESTRE 2025 — 1 files (XLSX)
+  - 2025-Q1: TASSI ASSENZA 1 TRIMESTRE 2025 — 1 files (XLSX)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1209979))
+  - 2024: PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI - ANNO 2024 # — 6 files (P7M, PDF)
+  - 2023: PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI - ANNO 2023 # · PATRIMONIO IMMOBILIARE TERRENI E FABBRICATI — 8 files (P7M, PDF, XLSX)
+  - 2022: PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI - ANNO 2022 # — 6 files (P7M, PDF)
+  - without a period in the title: PATRIMONIO IMMOBILIARE
+- **A09** Opere pubbliche (programma triennale) ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224896))
+  - 2027: ADOZIONE SCHEMI DEL PROGRAMMA TRIENNALE DEI LL.PP. 2027/2029 E DELL’ELENCO ANNUALE ANNO 2027 E DEL PROGRAMMA TRIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI 2027/2029. # — 7 files (P7M)
+  - 2026: AGGIORNAMENTO DEL DOCUMENTO UNICO DI PROGRAMMAZIONE (D.U.P.) 2026-2028 MEDIANTE MODIFICA DEL PROGRAMMA TRIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI 2026-2028 # · APPROVAZIONE PROGRAMMA TRIENNALE DEI LL.PP. 2026/2028 E DELL’ELENCO ANNUALE ANNO 2026 E DEL PROGRAMMA TRIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI 2026/2028 # · ADOZIONE SCHEMI DEL PROGRAMMA TRIENNALE DEI LL.PP. 2026/2028 E DELL’ELENCO ANNUALE ANNO 2026 E DEL PROGRAMMA TRIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI 2026/2028 # — 21 files (P7M, PDF)
+  - 2025: ADOZIONE SCHEMI DEL PROGRAMMA TRIENNALE DEI LL.PP. 2025/2027 E DELL’ELENCO ANNUALE ANNO 2025 E DEL PROGRAMMA TRIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI 2025/2027 # — 6 files (P7M, PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1209936))
+  - current: PIANIFICAZIONE E GOVERNO DEL TERRITORIO AGGIORNAMETNO 2026 · VARIANTE DEGLI ATTI COSTITUENTI IL PGT IN ADEGUAMENTO ALLA L.R. 31/2014 NUOVO DOCUMENTO DI PIANO, VARIANTE AL PIANO DELLE REGOLE E AL PIANO DEI SERVIZI - E DEL RELATIVO PROCEDIMENTO DI VALUTAZIONE AMBIENTALE STRATEGICA NONCHE’ DEL NUOVO REGOLAMENTO EDILIZIO IN ADEGUAMENTO ALLA DGR N. 695 DEL 24/10/2018 – APPROVAZIONE DOCUMENTO STRATEGICO # · AVVIO DEL PROCEDIMENTO DI VARIANTE DEGLI ATTI COSTITUENTI IL PGT IN ADEGUAMENTO ALLA L.R. 31/2014 NUOVO DOCUMENTO DI PIANO, VARIANTE AL PIANO DELLE REGOLE E AL PIANO DEI SERVIZI - E DEL RELATIVO PROCEDIMENTO DI VALUTAZIONE AMBIENTALE STRATEGICA NONCHE’ DEL NUOVO REGOLAMENTO EDILIZIO IN ADEGUAMENTO ALLA DGR N. 695 DEL 24/10/2018 # — 34 files (ODS, P7M, PDF, DOCX, XLS); files of 1 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://sanroccoalporto.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1210051))
+  - 2026: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2026-2028 - APPROVAZIONE # · AVVIO DEL PROCEDIMENTO DI ELABORAZIONE DELLA SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026–2028 # — 21 files (P7M, PDF)
+  - 2025: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2025-2027 - APPROVAZIONE # — 18 files (P7M, PDF)
+  - 2024: PIANO INTEGRATO DI ATTIVITA’ E ORGANIZZAZIONE 2024-2026 - APPROVAZIONE # — 18 files (P7M, PDF)
+  - note: first page of 2 read (newest publications)
+
 ### Sant'Angelo Lodigiano (098050)
 
 Platform `apkappa-hypersic` · [Amministrazione trasparente](https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/trasparenza/trasparenzaamministrativa.aspx)
@@ -66440,6 +67752,59 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://web.comune.
   - current: Relazione sullo stato dell'ambiente del Ministero dell'Ambiente e della tutela del territorio · 09 STATO DELL'AMBIENTE ITALIANO · Relazione sullo stato dell'ambiente in Lombardia · 08 STATO DELL'AMBIENTE LOMBARDO — 0 files
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://web.comune.santangelolodigiano.lo.it/cmssangelodigiano/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=2))
   - without a period in the title: Collegamento ad altra sezione · Piano Integrato di Attività e Organizzazione (PIAO) · PIAO - PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE · Piano Integrato di Attività e Organizzazione (PIAO) · Colegamento ad altra sezione · Piano Integrato di Attività e Organizzazione (PIAO)
+
+### Senna Lodigiana (098053)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1824))
+  - 2027: APPROVAZIONE DELLO SCHEMA DI BILANCIO DI PREVISIONE 2027-2029 · NOTA DI AGGIORNAMENTO DOCUMENTO UNICO DI PROGRAMMAZIONE – DUP SEMPLIFICATO, PER IL PERIODO 2027/2029 – APPROVAZIONE — 37 files (P7M, PDF, XLS)
+  - 2026: PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE 2026/2028 - ESERCIZIO 2028 - DEFINITIVO · PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE 2026/2028 - ESERCIZIO 2027 - DEFINITIVO · PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE 2026/2028 - ESERCIZIO 2026 - DEFINITIVO — 40 files (XLS, P7M, PDF)
+  - note: first page of 4 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1824))
+  - 2026: APPROVAZIONE PRECONSUNTIVO PER UTILIZZO DI QUOTE VINCOLATE DEL RISULTATO DI AMMINISTRAZIONE PRESUNTO AL 31/12/2025 AI SENSI DELL'ART. 187 C.3-QUATER DEL D.LGS. N. 267/2000 — 1 files (P7M)
+  - 2025: APPROVAZIONE RENDICONTO DELLA GESTIONE DELL'ESERCIZIO FINANZIARIO 2025 · APPROVAZIONE DELLO SCHEMA DI RENDICONTO DELLA GESTIONE E APPROVAZIONE CONTO DEL BILANCIO, STATO PATRIMONIALE E CONTO ECONOMICO PER L’ESERCIZIO FINANZIARIO 2025 — 111 files (P7M, PDF)
+  - 2024: APPROVAZIONE RENDICONTO DELLA GESTIONE DELL'ESERCIZIO FINANZIARIO 2024 — 55 files (P7M, PDF)
+  - note: first page of 4 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1756))
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2024 AL 30/09/2024)
+  - note: first page of 4 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1805))
+  - 2026-Q3: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI III TRIMESTRE 2026 — 2 files (XLS, P7M)
+  - 2026-Q2: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI II TRIMESTRE 2026 — 2 files (XLS, P7M)
+  - 2026-Q1: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI — 2 files (XLS, P7M)
+  - without a period in the title: ELENCO DEI DEBITI E DEI RELATIVI SOGGETTI CREDITORI AL 03/10/2025 · ELENCO DEI DEBITI E DEI RELATIVI SOGGETTI CREDITORI AL 17/07/2025
+  - note: first page of 3 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1821))
+  - 2027: 2 publications (titles withheld: they name people)
+  - 2026: 4 publications (titles withheld: they name people)
+  - 2025: 6 publications (titles withheld: they name people)
+  - note: first page of 4 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1791))
+  - 2026: ORGANIGRAMMA 2026/2028 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (P.I.A.O) 2026-2028. APPROVAZIONE PRIMA MODIFICA ALLA SOTTOSEZIONE 3.3 PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE – PIAO- 2026-2028 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 - APPROVAZIONE — 26 files (PDF, P7M)
+  - 2025: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (P.I.A.O) 2025-2027. APPROVAZIONE QUINTA MODIFICA ALLA SOTTOSEZIONE 3.3 PIANO TRIENNALE DEI FABBISOGNI DI PERSONALE · PRESA D'ATTO DELLE DIMISSIONI VOLONTARIE DI UN DIPENDENTE COMUNALE A TEMPO INDETERMINATO E PIENO, CON DECORRENZA DAL 14/09/2025, E CONTESTUALE MODIFICA DEL PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (P.I.A.O) 2025-2027 - SOTTOSEZIONE 3.3 · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (P.I.A.O) 2025-2027. APPROVAZIONE SECONDA MODIFICA ALLA SOTTOSEZIONE 3. — 14 files (P7M, PDF); files of 2 publications not loaded (request budget)
+  - 2024: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (P.I.A.O) 2024-2026. APPROVAZIONE PRIMA MODIFICA ALLA SOTTOSEZIONE 3.3. · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE – PIAO- 2024-2026 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 - APPROVAZIONE — 0 files; files of 2 publications not loaded (request budget)
+  - without a period in the title: REINQUADRAMENTO DEL PERSONALE DIPENDENTE SULLA BASE DELLE PREVISIONI DETTATE DAL CCNL 16/11/2022
+- **A07** Tassi di assenza del personale ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1812))
+  - 2024 (whole year): RILEVAZIONE MENSILE ASSENZE ANNO 2024 — 1 files (PDF)
+  - 2023 (whole year): RILEVAZIONE MENSILE ASSENZE ANNO 2023 — 1 files (PDF)
+  - 2022 (whole year): RILEVAZIONE MENSILE ASSENZE ANNO 2022 — 1 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1763))
+  - 2026: VARIAZIONE AL DUP 2026/2028 LIMITATAMENTE AL PIANO DELLE ALIENAZIONI E DELLE VALORIZZAZIONI DEI BENI PATRIMONIALI — 5 files (P7M, PDF)
+  - 2025: VARIAZIONE AL DUP 2025/2027 LIMITATAMENTE AL PIANO DELLE ALIENAZIONI E DELLE VALORIZZAZIONI DEI BENI PATRIMONIALI — 6 files (P7M, PDF)
+  - 2023: BENI IMMOBILI DI USO PUBBLICO PER DESTINAZIONE — 1 files (PDF)
+  - without a period in the title: BENI IMMOBILI DI USO PUBBLICO PER NATURA · BENI IMMOBILI DI USO PUBBLICO PER NATURA · BENI IMMOBILI DI USO PUBBLICO PER NATURA …
+- **A09** Opere pubbliche (programma triennale) ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1809))
+  - 2023: PROGRAMMA TRIENNALE LAVORI PUBBLICI 2023 2025 E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI 2023/2024 — 2 files (PDF)
+  - 2021: PROGRAMMA TRIENNALE LL.PP. 2021/2023 · C.C. N. 41 DEL 30.11.2020_APPROVAZIONE DUPS 2021-2023 · PROGRAMMA TRIENNALE LAVORI 2021-2023 E PROGRAMMA SERVIZI 2021-2022 — 4 files (PDF, P7M)
+  - 2020: PROGRAMMA TRIENNALE LL.PP. 2020/2022 — 1 files (PDF)
+- **A10** Pianificazione e governo del territorio ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1736))
+  - current: ADOZIONE PIANO ELIMINAZIONE BARRIERE ARCHITETTONICHE (P.E.B.A.). · P.G.T. - PIANO DI GOVERNO DEL TERRITORIO - PIANO DELLE REGOLE · P.G.T. - PIANO DI GOVERNO DEL TERRITORIO - PIANO DEI SERVIZI — 41 files (P7M, ZIP, PDF, DOC); files of 2 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://sennalodigiana.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1798))
+  - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE – PIAO- 2026-2028 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 - APPROVAZIONE — 38 files (P7M, PDF)
+  - 2025: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (P.I.A.O) 2025-2027. APPROVAZIONE PRIMA MODIFICA ALLA SOTTOSEZIONE 3.3. · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE – PIAO- 2025-2027 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 - APPROVAZIONE · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (P.I.A.O) 2025-2027. APPROVAZIONE PRIMA MODIFICA ALLA SOTTOSEZIONE 2.2.1 PIANO DELLA PERFORMANCE — 48 files (P7M, PDF, DOC)
+  - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE – PIAO- 2024-2026 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 - APPROVAZIONE · CONFERMA DELLA SOTTOSEZIONE “RISCHI CORRUTTIVI E TRASPARENZA” DEL PIANO INTEGRATO DI AZIONE E ORGANIZZAZIONE 2024-2026 — 23 files (P7M, PDF); files of 2 publications not loaded (request budget)
+  - note: first page of 2 read (newest publications)
 
 ### Somaglia (098054)
 
@@ -67917,6 +69282,61 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://albiate.tr
 - **A11** Informazioni ambientali ([section](https://albiate.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=0&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=11882))
   - current: RELAZIONE SULLO STATO DELL'AMBIENTE DEL MINISTERO DELL'AMBIENTE E DELLA TUTELA DEL TERRITORIO #RELAZIONE SULLO STATO DELL'AMBIENTE DEL MINISTERO · STATO DELLA SALUTE E DELLA SICUREZZA UMANA #STATO DELLA SALUTE E DELLA SICUREZZA UMANA · RELAZIONI SULL'ATTUAZIONE DELLA LEGISLAZIONE #RELAZIONI SULL'ATTUAZIONE DELLA LEGISLAZIONE — 13 files (PDF); files of 4 publications not loaded (request budget)
 
+### Arcore (108004)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1203688))
+  - 2027: APPROVAZIONE DOCUMENTO UNICO DI PROGRAMMAZIONE 2027-2029 AI SENSI ARTT. 151 E 170 DEL D.LGS.VO N. 267/2000 — 3 files (PDF)
+  - 2026: PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE (D.LGS 118/2011) SU PIANO FINANZIARIO - ESERCIZIO 2026 - DEFINITIVO · PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE (D.LGS 118/2011) SU CLASSIFICAZIONE - ESERCIZIO 2026 - DEFINITIVO · APPROVAZIONE NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) 2026_2028 — 16 files (XLS, PDF, P7M)
+  - 2025: APPROVAZIONE DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP) 2025_2027 · PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE - ESERCIZIO 2025 - · BILANCIO DI PREVISIONE FINANZIARIO 2025_2027 — 7 files (PDF, XLS); files of 1 publications not loaded (request budget)
+  - note: first page of 3 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1203688))
+  - 2025: PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO (D.LGS 118/2011) SU PIANO FINANZIARIO - ESERCIZIO 2025 · PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO (D.LGS 118/2011) SU CLASSIFICAZIONE - ESERCIZIO 2025 · RENDICONTO DELLA GESTIONE DELL’ESERCIZIO FINANZIARIO 2025 E DEI RELATIVI ALLEGATI — 11 files (XLS, PDF)
+  - 2024: PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO (D.LGS 118/2011) SU CLASSIFICAZIONE - ESERCIZIO 2024 - CHIUSO · PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO (D.LGS 118/2011) SU PIANO FINANZIARIO - ESERCIZIO 2024 - CHIUSO · RENDICONTO DELLA GESTIONE DELL’ESERCIZIO FINANZIARIO 2024 E DEI RELATIVI ALLEGATI — 10 files (XLS, PDF)
+  - note: first page of 3 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224563))
+  - 2026 (whole year): PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/01/2026 AL 31/003/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA - PERIODO DAL 01/04/2026 AL 30/06/2026 — 2 files (CSV)
+  - 2025-Q4: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/10/2025 AL 31/12/2025) — 1 files (XLS)
+  - 2023-Q2: PAGAMENTI PER TIPOLOGIA 2 TRIMESTRE 2023 — 1 files (XLS)
+  - without a period in the title: PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2026 AL 30/09/2026) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/07/2025 AL 30/09/2025) · PAGAMENTI PER TIPOLOGIA DI SPESA (PERIODO DAL 01/04/2025 AL 30/06/2025) …
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1203670))
+  - 2026-Q3: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI 3 TRIMESTRE 2026 — 2 files (PDF)
+  - 2026-Q2: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI 2 TRIMESTRE 2026 — 3 files (XLS, PDF)
+  - 2026-Q1: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI 1 TRIMESTRE 2026 — 3 files (XLS, PDF, PNG)
+  - without a period in the title: INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI · INDICE DELLA TEMPESTIVITA' DEI PAGAMENTI
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1203684))
+  - 2027: 18 publications (titles withheld: they name people)
+  - 2026: 2 publications (titles withheld: they name people)
+  - note: first page of 64 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1203634))
+  - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026-2028 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 6 files (PDF, P7M)
+  - 2025: ANNO 2025 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025-2027 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 7 files (P7M, PDF)
+  - 2024: ANNO 2024 · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024-2026 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 11 files (PDF, ZIP, P7M)
+- **A07** Tassi di assenza del personale ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1203674))
+  - 2026 (whole year): ANNO 2026 — 3 files (PDF)
+  - 2025 (whole year): ANNO 2025 — 4 files (PDF)
+  - 2024 (whole year): ANNO 2024 — 4 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1203689))
+  - 2026: ASSUNZIONE IMPEGNO DI SPESA PER SPESE CONDOMINIALI PER IMMOBILE DI PROPRIETA’ COMUNALE DENOMINATO “CONDOMINIO CORTE VELA” – GESTIONE ORDINARIA ANNO 2026 E CONGUAGLIO ANNO 2025 — 3 files (PDF, P7M)
+  - 2025: ASSUNZIONE IMPEGNO DI SPESA PER PAGAMENTO SPESE CONDOMINIALI DELL'IMMOBILE DI PROPRIETA' COMUNALE DENOMINATO "CONDOMINIO I PORTICI" DI VIA ISONZO N. 10 - GESTIONE ORDINARIA 2025-2026 E CONGUAGLIO 2024-2025 · ASSUNZIONE IMPEGNO DI SPESA PER PAGAMENTO SPESE CONDOMINIALI PER IMMOBILE DI PROPRIETA’ COMUNALE DENOMINATO “CONDOMINIO TORRE DEL LEONE” – GESTIONE ORDINARIA ANNO 2025 E CONGUAGLIO ANNO 2024 · ASSUNZIONE IMPEGNO DI SPESA PER PAGAMENTO SPESE CONDOMINIALI PER IMMOBILE DI PROPRIETA’ COMUNALE DENOMINATO “CONDOMINIO TORRE DELLA TIGRE” GESTIONE ORDINARIA ANNO 2025 E CONGUAGLIO ANNO 2024 — 26 files (PDF, P7M, ZIP)
+  - 2024: ASSUNZIONE IMPEGNO DI SPESA PER PAGAMENTO SPESE CONDOMINIALI PER IMMOBILE DI PROPRIETA’ COMUNALE DENOMINATO “CONDOMINIO I PORTICI” DI VIA GALILEO GALILEI – GESTIONE ANNO 2024/2025 E CONGUAGLIO ANNO 2023/2024 · ASSUNZIONE IMPEGNO DI SPESA PER PAGAMENTO SPESE CONDOMINIALI DELL'IMMOBILE DI PROPRIETA' COMUNALE DENOMINATO "CONDOMINIO I PORTICI" DI VIA ISONZO N. 10 - GESTIONE ORDINARIA 2024-2025 E CONGUAGLIO 2023-2024 — 0 files; files of 2 publications not loaded (request budget)
+  - without a period in the title: ELENCO DEI BENI CONFISCATI TRASFERITI AL PATRIMONIO INDISPONIBILE DEL COMUNE DI ARCORE
+- **A09** Opere pubbliche (programma triennale) ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1224566))
+  - 2022: APPROVAZIONE “PROGRAMMA TRIENNALE” DEI LAVORI PUBBLICI PER IL TRIENNIO 2022-2024 ED “ELENCO DEI LAVORI DA REALIZZARE NELL’ANNO 2022” — 8 files (PDF, P7M)
+  - 2021: MODIFICA PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI TRIENNIO 2021 – 2023 ED ELENCO DEI LAVORI DA REALIZZARE NELL’ANNO 2021 · APPROVAZIONE “PROGRAMMA TRIENNALE” DEI LAVORI PUBBLICI PER IL TRIENNIO 2021-2023 ED “ELENCO DEI LAVORI DA REALIZZARE NELL’ANNO 2021” — 16 files (PDF, P7M)
+- **A10** Pianificazione e governo del territorio ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1203645))
+  - current: DETERMINAZIONE DI CONCLUSIONE NEGATIVA DELLA CONFERENZA DEI SERVIZI PER L’ESAME DEL PROGETTO RELATIVO AL PERMESSO DI COSTRUIRE CONVENZIONATO N. 31/2025 DA PARTE DELLA SOCIETÀ ROVAGNATI SPA PER LA REALIZZAZIONE DI MEDIA STRUTTURA DI VENDITA PRESSO L’AREA SITA IN VIALE MONTE ROSA 127 · POSTA CERTIFICATA: PROT.N.0086222/2026 - PROTOCOLLO OPERATIVO PER LA GESTIONE DEL RUMORE AMBIENTALE DELL’AUTODROMO NAZIONALE DI MONZA. · AMBITO DI RECUPERO AR 6 FONTANA – ESAME OSSERVAZIONI ED APPROVAZIONE AI SENSI DELL’ART. 14 DELLA L.R. 12/2005 — 144 files (PDF, P7M); files of 12 publications not loaded (request budget)
+  - note: first page of 4 read (newest publications)
+- **A11** Informazioni ambientali ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1203646))
+  - current: POSTA CERTIFICATA: PROT.N.0086222/2026 - PROTOCOLLO OPERATIVO PER LA GESTIONE DEL RUMORE AMBIENTALE DELL’AUTODROMO NAZIONALE DI MONZA. · ORDINANZA PER LA MESSA IN SICUREZZA E/O PER ABBATTIMENTO DI ALBERI PERICOLANTI E COMUNQUE INCOMBENTI SULLA PUBBLICA VIA O INTERFERENTI CON LA SEDE FERROVIARIA, COMPORTANTI POTENZIALE PERICOLO PER L’INCOLUMITA’ PUBBLICA E/O PRIVATA · PREVENZIONE DALLE ALLERGOPATIE DA AMBROSIA - ANNO 2023 — 15 files (P7M, PDF); files of 5 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://arcore.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1203652))
+  - 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2026-2028 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 0 files; files of 2 publications not loaded (request budget)
+  - 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025-2027 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 0 files; files of 2 publications not loaded (request budget)
+  - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024-2026 – AI SENSI DELL’ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 0 files; files of 2 publications not loaded (request budget)
+
 ### Bellusco (108006)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://bellusco.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -67953,6 +69373,56 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://bellusco.t
   - current: PIANIFICAZIONE E GOVERNO DEL TERRITORIO - COMPOSIZIONE PGT · PIANO DI GOVERNO DEL TERRITORIO VIGENTE — 2 files (PDF)
 - **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://bellusco.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=4102&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=4103))
   - 2026: ESTRATTO PIAO 2026-2028 - SEZIONE RISCHI CORRUTTIVI E TRASPARENZA — 2 files (PDF)
+
+### Bernareggio (108007)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A01** Bilancio di previsione ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/337))
+  - 2026: PUBBLICAZIONE BILANCI IN FORMATO APERTO: PREVISIONE - ESERCIZIO 2026 - ENTRATE/USCITE · APPROVAZIONE DEL BILANCIO DI PREVISIONE FINANZIARIO 2026-2028 (ART. 151 DEL D.LGS. N. 267/2000 E ART. 10, D.LGS. N. 118/2011) — 15 files (XLS, PDF, P7M)
+  - note: first page of 5 read (newest publications)
+- **A02** Rendiconto di gestione (bilancio consuntivo) ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/337))
+  - 2026: PUBBLICAZIONE BILANCI IN FORMATO APERTO: CONSUNTIVO - ESERCIZIO 2026 - DEFINITIVO — 2 files (XLS)
+  - 2025: APPROVAZIONE RENDICONTO DELLA GESTIONE ESERCIZIO 2025 E RELAZIONE ILLUSTRATIVA — 19 files (PDF, P7M)
+  - note: first page of 5 read (newest publications)
+- **A03** Dati sui pagamenti ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1243250))
+  - 2026-Q3: PAGAMENTI PER TIPOLOGIA DI SPESA 3° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: PAGAMENTI PER TIPOLOGIA DI SPESA 2° TRIMESTRE 2026 — 1 files (?)
+  - 2026-Q1: PAGAMENTI PER TIPOLOGIA DI SPESA 1° TRIMESTRE 2026 — 1 files (PDF)
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/359))
+  - 2026-Q3: INDICATORE DI TEMPESTIVITÀ DEI PAGAMENTI 3^ TRIM. 2026 — 1 files (PDF)
+  - 2026-Q2: INDICATORE DI TEMPESTIVITÀ DEI PAGAMENTI 2^ TRIM. 2026 — 1 files (PDF)
+  - 2026-Q1: INDICATORE DI TEMPESTIVITÀ DEI PAGAMENTI 1^ TRIM. 2026 — 1 files (PDF)
+  - note: first page of 3 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/379))
+  - 2027: 15 publications (titles withheld: they name people)
+  - 5 publications without a period in the title (titles withheld: they name people)
+  - note: first page of 121 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/333))
+  - 2024: CONTO ANNUALE 2024 — 1 files (PDF)
+  - 2023: CONTO ANNUALE DEL PERSONALE ANNO 2023 — 1 files (PDF)
+  - 2022: CONTO ANNUALE DEL PERSONALE ANNO 2022 — 1 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/364))
+  - 2025 (whole year): TASSI ASSENZA PERSONALE ANNO 2025 — 1 files (PDF)
+  - 2024 (whole year): TASSI ASSENZA DEL PERSONALE ANNO 2024 — 4 files (PDF)
+  - 2023 (whole year): TASSI ASSENZA PERSONALE ANNO 2023 — 4 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/315))
+  - 2023: ELENCO IMMOBILI AL 31/12/2023 — 1 files (PDF)
+  - 2022: ELENCO IMMOBILI AL 31/12/2022 — 1 files (PDF)
+  - 2015: ELENCO IMMOBILI AL 31-12-2021 — 1 files (PDF)
+  - without a period in the title: ELENCO DEI BENI IMMOBILI AL 31-12-2020
+- **A09** Opere pubbliche (programma triennale) ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1243253))
+  - 2025: ADOZIONE PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025/2027 ED ELENCO ANNUALE 2025 E PROGRAMMA TRIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI 2025/2027 - ART. 37, COMMI 1, 2, 3, DEL D.LGS. N. 36/2023 — 0 files
+  - 2024: ADOZIONE SCHEMA DI “PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2024-2026 ED ELENCO ANNUALE 2024” - D.LGS. 36/2023, ART. 37 — 7 files (PDF, P7M)
+  - 2023: ADOZIONE SCHEMA DI “PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2023-2025 ED ELENCO ANNUALE 2023” - D.LGS. 50/2016, ART. 21 E D.M. INFRASTRUTTURE E TRASPORTI N. 14 DEL 16.01.2018 — 6 files (PDF, P7M)
+- **A10** Pianificazione e governo del territorio ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/299))
+  - current: VARIANTE AL PROGRAMMA INTEGRATO DI INTERVENTO (PII) DENOMINATO “ACERO ROSSO” IN CORSO DI ATTUAZIONE (CONVENZIONE 21/10/2008 E CONVENZIONE 01/12/2022) – ADOZIONE #Programma integrato di intervento Acero Rosso · PIANO COMUNALE DI PROTEZIONE CIVILE 2025 · PARTE V -COMPONENTE GEOLOGICA - ALLEGATI ALLA DELIBERA C.C. N° 13 DEL 12/03/2024 VARIANTE AL PIANO DI GOVERNO DEL TERRITORIO (P.G.T.) – ESAME OSSERVAZIONI, CONTRODEDUZIONI E APPROVAZIONE DEFINITIVA #PGT VARIANTE-APPROVAZIONE DEFINITIVA — 86 files (PDF, P7M); files of 11 publications not loaded (request budget)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://bernareggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/298))
+  - 2025: PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 2025-2027 — 1 files (PDF)
+  - 2024: PIAO 2024 2026 — 27 files (P7M)
+  - 2023: PIAO - PIANO INTEGRATO DI ATTIVITÀ ED ORGANIZZAZIONE 2023 - 2025 · PIAO - SEZIONE PIANO DELLA PERFORMANCE — 20 files (P7M)
+  - note: first page of 2 read (newest publications)
 
 ### Besana in Brianza (108008)
 
@@ -68486,6 +69956,53 @@ Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://misinto.tr
   - 2025: PIAO 2025-2027 - AGGIORNAMENTO SOTTOSEZIONE 2.3 - RISCHI CORRUTTIVI E TRASPARENZA - ADEGUAMENTO ALLA NORMATIVA VIGENTE IN MATERIA DI "WHISTLEBLOWING" — 1 files (PDF)
   - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024-2026 — 1 files (PDF)
 
+### Muggio' (108034)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A03** Dati sui pagamenti ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1245346))
+  - 2026-Q3: DATI SUI PAGAMENTI DELL'ENTE - 3° TRIMESTRE ANNO 2026 #pagamenti — 1 files (XLSX)
+  - 2026-Q2: DATI SUI PAGAMENTI DELL'ENTE - 2° TRIMESTRE ANNO 2026 #pagamenti — 1 files (XLSX)
+  - 2026-Q1: DATI SUI PAGAMENTI DELL'ENTE - 1° TRIMESTRE ANNO 2026 #pagamenti — 1 files (XLSX)
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1232984))
+  - 2026-Q3: INDICATORE TEMPESTIVITA' PAGAMENTI 3° TRIMESTRE 2026 #pagamenti — 1 files (PDF)
+  - 2026-Q2: INDICATORE TEMPESTIVITA' PAGAMENTI 2° TRIMESTRE 2026 #pagamenti — 1 files (PDF)
+  - 2026-Q1: INDICATORE TEMPESTIVITA' PAGAMENTI 1° TRIMESTRE 2026 #pagamenti — 1 files (PDF)
+  - note: first page of 3 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1232998))
+  - 2027: 7 publications (titles withheld: they name people)
+  - 2026: 13 publications (titles withheld: they name people)
+  - note: first page of 43 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1232948))
+  - 2025: ANNO 2025 - CONTO ANNUALE DEL PERSONALE/COSTO DEL PERSONALE A TEMPO INDETERMINATO #conto annuale # personale — 2 files (PDF)
+  - 2024: ANNO 2024 - CONTO ANNUALE DEL PERSONALE/COSTO DEL PERSONALE A TEMPO INDETERMINATO #conto annuale # personale — 2 files (PDF)
+  - 2023: ANNO 2023 - CONTO ANNUALE DEL PERSONALE/COSTO DEL PERSONALE A TEMPO INDETERMINATO #conto annuale # personale — 2 files (PDF)
+- **A07** Tassi di assenza del personale ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1232988))
+  - 2026 (whole year): ANNO 2026 - TASSI DI ASSENZA PERSONALE DIPENDENTE #personale — 3 files (PDF)
+  - 2025 (whole year): ANNO 2025 - TASSI DI ASSENZA PERSONALE DIPENDENTE #personale — 5 files (PDF)
+  - 2024 (whole year): ANNO 2024 - TASSI DI ASSENZA PERSONALE DIPENDENTE #personale — 5 files (PDF)
+- **A08** Beni immobili e gestione del patrimonio ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1233003))
+  - 2025: INFORMAZIONI IDENTIFICATIVE DEL PATRIMONIO IMMOBILIARE - INVENTARIO GENERALE DEI BENI IMMOBILI. AGGIORNAMENTO AL 31/12/2025 — 2 files (XLSX)
+  - 2024: ARTICOLO 172 COMMA 1 LETTERA B) DEL D.LGS. 18/08/2000, N.267. VERIFICA DELLA QUANTITÀ E QUALITÀ DI AREE E FABBRICATI DA DESTINARSI ALLA RESIDENZA, ALLE ATTIVITÀ PRODUTTIVE E TERZIARIE CHE POTRANNO ESSERE CEDUTI IN PROPRIETÀ O IN DIRITTO DI SUPERFICIE E DETERMINAZIONE DEL PREZZO DI CESSIONE PER L’ANNO 2024 · APPROVAZIONE ELENCO BENI IMMOBILI DA INSERIRE NEL PIANO DELLE ALIENAZIONI E VALORIZZAZIONI IMMOBILIARI PER L’ANNO 2024 · INFORMAZIONI IDENTIFICATIVE DEL PATRIMONIO IMMOBILIARE - INVENTARIO GENERALE DEI BENI IMMOBILI. AGGIORNAMENTO AL 31/12/2024 — 13 files (PDF, P7M, XLSX)
+  - 2023: IMPEGNO DI SPESA PER LIQUIDAZIONE CANONI IDRICI REGIONE LOMBARDIA ANNO 2023. · CANONI PER CONCESSIONI AREE EST TICINO VILLORESI - ASSUNZIONE IMPEGNO DI SPESA ANNO 2023. CODICE UFFICIO RB66OR. · PORZIONI DI IMMOBILI DI PROPRIETÀ COMUNALE INSERITI IN STABILI PRIVATI E GESTITI DA AMMINISTRATORI CONDOMINIALI. IMPEGNO DI SPESA PER PAGAMENTO SPESE CONDOMINIALI PER LA GESTIONE ANNO 2023 — 8 files (P7M, XLSX); files of 1 publications not loaded (request budget)
+  - without a period in the title: INFORMAZIONI IDENTIFICATIVE DEL PATRIMONIO IMMOBILIARE - INVENTARIO GENERALE DEI BENI IMMOBILI. AGGIORNAMENTO AL 31/12/2022 · PRESA ATTO DEL DECRETO DELLA REGIONE LOMBARDIA N. 10871 DEL 25.07.2022. ASSEGNAZIONE FINANZIAMENTO A FONDO PERDUTO. ACCERTAMENTO IN ENTRATA · CONCESSIONE DEL SERVIZIO DI GESTIONE DEL SISTEMA CIMITERIALE DEL COMUNE DI MUGGIO’, CON LAVORI DI ADEGUAMENTO, RIQUALIFICAZIONE E MANUTENZIONE NONCHÉ INTERVENTI PER LA REALIZZAZIONE DI NUOVE SEPOLTURE, CON DIRITTO DI PRELAZIONE A FAVORE DEL PROMOTORE - APPROVAZIONE PROGETTO DEFINITIVO/ESECUTIVO PER IL RIFACIMENTO DELL’IMPERMEABILIZZAZIONE PIANO PRIMO E COPERTURA DEL CORPO COLOMBARI A/B E PER LA REALIZZAZIONE DEL GIARDINO DELLE RIMEMBRANZE E DEL CINERARIO COMUNE …
+- **A09** Opere pubbliche (programma triennale) ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1245349))
+  - 2023: ANNO 2023: PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2023-2025 (APPROVATO ALL'INTERNO DELLA NOTA DI AGGIORNAMENTO AL DUP) #opere pubbliche # dup — 1 files (PDF)
+  - 2022: ANNO 2022: PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2022-2024 (APPROVATO ALL'INTERNO DELLA NOTA DI AGGIORNAMENTO AL DUP) #opere pubbliche # dup — 2 files (PDF)
+  - 2021: ANNO 2021: PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2021-2023 (APPROVATO ALL'INTERNO DELLA NOTA DI AGGIORNAMENTO AL DUP) #opere pubbliche # dup — 2 files (PDF)
+  - without a period in the title: ATTI DI PROGRAMMAZIONE OPERE PUBBLICHE - LINK PAGINA BANDI DI GARA E CONTRATTI #opere pubbliche
+- **A10** Pianificazione e governo del territorio ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1232959))
+  - current: PROCEDIMENTO VALUTAZIONE AMBIENTALE STRATEGICA (VAS) DELLA VARIANTE GENERALE AL PIANO DI GOVERNO DEL TERRITORIO (PGT) INDIVIDUAZIONE DEI SOGGETTI INTERESSATI E DEFINIZIONE MODALITÀ DI INFORMAZIONE E COMUNICAZIONE · APPROVAZIONE CERTIFICATO DI COLLAUDO TECNICO AMMINISTRATIVO DELLE OPERE DI URBANIZZAZIONE PREVISTE NELL’ATTO DI ADDENDUM ALLA CONVENZIONE URBANISTICA REP. 16685/12343 DEL 09/02/2022 · APPROVAZIONE LINEE DI INDIRIZZO PER LA VARIANTE GENERALE AL PIANO DI GOVERNO DEL TERRITORIO AVVIATA CON DELIBERA DI GIUNTA COMUNALE N. 115 DEL 15/11/2022 — 85 files (P7M, PDF); files of 12 publications not loaded (request budget)
+  - note: first page of 2 read (newest publications)
+- **A11** Informazioni ambientali ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1232960))
+  - current: PREVENZIONE E CONTROLLO DELLE MALATTIE TRASMESSE DA INSETTI VETTORI #ambiente # salute e sicurezza umana · ANNO 2025: ADESIONE AL PROTOCOLLO DI INTESA PER L'ESERCIZIO DELLE ATTIVITA’ DELLA RETE DI SALVAGUARDIA AMBIENTALE #ambiente # · INFORMAZIONI AMBIENTALI DEL COMUNE DI MUGGIO' #ambiente # acqua # inquinamento — 6 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://muggio.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1232966))
+  - 2026: DOCUMENTO ALLEGATO AL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026/2028 – SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA (APPROVATO CON DELIBERAZIONE GC 11/12.02.2026) #anticorruzione # piao · ANNO 2026: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2026/2028 #piao # performance # — 32 files (PDF)
+  - 2025: DOCUMENTO ALLEGATO AL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025/2027 – SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA (APPROVATO CON DELIBERAZIONE GC 36/26.03.2025) #anticorruzione # piao · PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025/2027 (LINK A DOCUMENTO APPROVATO CON DELIBERAZIONE GC 36/2025) #anticorruzione # piao · ANNO 2025: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2025/2027 #piao # performance # — 32 files (PDF)
+  - 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024/2026 (LINK A DOCUMENTO APPROVATO CON DELIBERAZIONE GC 17/30.01.2024) #anticorruzione # piao · DOCUMENTO ALLEGATO AL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024/2026 – SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA (APPROVATO CON DELIBERAZIONE GC 17/30.01.2024 #anticorruzione # piao · ANNO 2024: PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE 2024/2026 - SEZIONE 2.2 DEDICATA ALLA PERFORMANCE - AGGIORNAMENTO #piao # performance # — 0 files; files of 6 publications not loaded (request budget)
+  - note: first page of 2 read (newest publications)
+
 ### Nova Milanese (108035)
 
 Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://novamilanese.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
@@ -68953,6 +70470,47 @@ Platform `apkappa-hypersic` · [Amministrazione trasparente](https://servizionli
   - current: VARIANTE DEL PIANO DELLE REGOLE E DEL PIANO DEI SERVIZI DEL PGT UNITAMENTE ALLA VERIFICA DI ASSOGGETTABILITA' A VAS · ATTI DI GOVERNO DEL TERRITORIO E LORO VARIANTI (PGT E VARIANTI IN CORSO) · PGT 2024 vigente adeguato alla L.R. 31/2014 · ATTI DI GOVERNO DEL TERRITORIO E LORO VARIANTI (PGT E VARIANTI IN CORSO) · Ambito AT3 - PGT 2019 · Atti di governo del territorio e loro varianti (PIANI ATTUATIVI_PdC CONVENZIONATI) — 90 files (?, 2026, 10, 05, 01, 2023, 2018); files of 24 publications not loaded (request budget)
 - **A11** Informazioni ambientali ([section](https://servizionline.comune.villasanta.mb.it/cmsvillasanta/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=139))
   - current: PAES - 2° Report di monitoraggio - maggio 2019 · Misure incidenti sull'ambiente e relative analisi d'impatto · Piano di zonizzazione acustica comunale · Misure incidenti sull'ambiente e relative analisi d'impatto · Piano Economico Finanziario del servizio gestione rifiuti anno 2021 · Misure incidenti sull'ambiente e relative analisi d'impatto — 4 files (?)
+
+### Busnago (108051)
+
+Platform `maggioli-jcitygov` · [Amministrazione trasparente](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza)
+
+- **A03** Dati sui pagamenti ([section](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1244400))
+  - 2026-Q2: ADEMPIMENTI IN MATERIA DI TRASPARENZA II^ TRIMESTRE 2026 — 2 files (PDF)
+  - 2026-Q1: ADEMPIMENTI IN MATERIA DI TRASPARENZA I^ TRIMESTRE 2026 — 2 files (PDF)
+  - 2025-Q4: ADEMPIMENTI IN MATERIA DI TRASPARENZA IV^ TRIMESTRE 2025 — 2 files (PDF, XLSX)
+  - note: first page of 2 read (newest publications)
+- **A04** Indicatore di tempestività dei pagamenti ([section](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1183885))
+  - 2026-Q2: INDICATORE TEMPESTIVITA' DEI PAGAMENTI - II^ TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: INDICATORE TEMPESTIVITA' DEI PAGAMENTI - I^ TRIMESTRE 2026 — 1 files (PDF)
+  - 2025-Q4: INDICATORE TEMPESTIVITA' DEI PAGAMENTI - IV^ TRIMESTRE 2025 — 1 files (PDF)
+  - note: first page of 2 read (newest publications)
+- **A05** Sovvenzioni, contributi, sussidi e vantaggi economici ([section](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/pab-s/-/pab/igrid/1183903))
+  - 2026: 3 publications (titles withheld: they name people)
+  - 2025: 4 publications (titles withheld: they name people)
+  - 2024: 6 publications (titles withheld: they name people)
+  - note: first page of 2 read (newest publications)
+- **A06** Dotazione organica e costo del personale ([section](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1183856))
+  - 2026: DELIBERA G.C. N. 41 DEL 28-03-2026-- SEZIONE 3.3 FABBISOGNI DI PERSONALE 2026-2028 — 2 files (PDF)
+  - 2025: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025 - 2027. — 8 files (P7M, PDF, ZIP)
+  - 2024: COSTO ANNUALE DEL PERSONALE TEMPO INDETERMINATO 2024 · AGGIORNAMENTO SEZIONE 3 “ORGANIZZAZIONE E CAPITALE UMANO” DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024-2026 · APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024 - 2026. — 32 files (PDF, P7M)
+- **A07** Tassi di assenza del personale ([section](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1183892))
+  - 2026-Q3: RILEVAZIONE ANNUALE TASSI DI ASSENZA DEL PERSONALE- 3° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q2: RILEVAZIONE ANNUALE TASSI DI ASSENZA DEL PERSONALE- 2° TRIMESTRE 2026 — 1 files (PDF)
+  - 2026-Q1: RILEVAZIONE ANNUALE TASSI DI ASSENZA DEL PERSONALE- 1° TRIMESTRE 2026 — 2 files (PDF)
+- **A09** Opere pubbliche (programma triennale) ([section](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1244403))
+  - 2027: ADOZIONE SCHEMA PROGRAMMA LAVORI PUBBLICI TRIENNIO 2027 - 2029 ED ELENCO ANNUALE 2027. — 6 files (PDF, P7M)
+  - 2026: APPROVAZIONE PROGRAMMA LAVORI PUBBLICI TRIENNIO 2026 - 2028 ED ELENCO ANNUALE 2026. · APPROVAZIONE PROGRAMMA LAVORI PUBBLICI TRIENNIO 2026 - 2028 ED ELENCO ANNUALE 2026 · ADOZIONE SCHEMA PROGRAMMA LAVORI PUBBLICI TRIENNIO 2026-2028 ED ELENCO ANNUALE 2026. — 14 files (PDF, P7M)
+  - 2025: AGGIORNAMENTO PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2025-2027 ED ELENCO ANNUALE 2025 AI SENSI DELL'ART. 37 ED ALLEGATO I.5 DEL D.LGS. 36/2023. · APPROVAZIONE PROGRAMMA LAVORI PUBBLICI TRIENNIO 2025 - 2027 ED ELENCO ANNUALE 2025. · ADOZIONE SCHEMA PROGRAMMA LAVORI PUBBLICI TRIENNIO 2025 - 2027 ED ELENCO ANNUALE 2025. — 13 files (PDF, P7M); files of 1 publications not loaded (request budget)
+  - note: first page of 2 read (newest publications)
+- **A10** Pianificazione e governo del territorio ([section](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1183772))
+  - current: PRESA D'ATTO DELLE RETTIFICHE AGLI ELABORATI DI VARIANTE GENERALE AL PIANO DI GOVERNO DEL TERRITORIO COSÌ COME MODIFICATI A SEGUITO DELIBERAZIONE DEL CONSIGLIO COMUNALE N. 20 DEL 22.04.2024 · CONTRODEDUZIONE ALLE OSSERVAZIONI PRESENTATE, VALUTAZIONE DEI PARERI PERVENUTI ED APPROVAZIONE DELLA VARIANTE GENERALE DEL PIANO DI GOVERNO DEL TERRITORIO (P.G.T.) VIGENTE · AMBITI DI INTERESSE PROVINCIALE (ART. 34 DELLE NORME DEL PTCP) – AZIONI DI COORDINAMENTO DEFINITE DALLA PROVINCIA D’INTESA CON IL COMUNE DI BUSNAGO – PROTOCOLLO D’INTESA ISTITUZIONALE E RELATIVI ALLEGATI SOTTOSCRITTI — 167 files (P7M, PDF); files of 2 publications not loaded (request budget)
+- **A11** Informazioni ambientali ([section](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1183774))
+  - current: RELAZIONE SULLO STATO DELL'AMBIENTE DEL MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA · L'ENTE NON HA DOCUMENTI RELATIVI AL DETTAGLIO DELL'OBBLIGO · DISPOSIZIONI CONTRO LA DIFFUSIONE DELLA PIANTA "AMBROSIA" NEL TERRITORIO COMUNALE E ALLERGOPATIE CORRELATE — 3 files (PDF)
+- **A12** Piano integrato di attività e organizzazione (PIAO) ([section](https://busnago.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/1183871))
+  - 2026: APPROVAZIONE DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) RELATIVO AL TRIENNIO 2026-2028, AI SENSI DELL'ART. 6 DEL DL N. 80/2021, CONVERTITO CON MODIFICAZIONI IN LEGGE N. 113/2021 — 42 files (P7M, PDF)
+  - 2025: APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2025 - 2027. — 8 files (P7M, PDF, ZIP)
+  - 2024: AGGIORNAMENTO SEZIONE 3 “ORGANIZZAZIONE E CAPITALE UMANO” DEL PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024-2026 · APPROVAZIONE PIANO INTEGRATO DI ATTIVITÀ E ORGANIZZAZIONE (PIAO) 2024 - 2026. — 22 files (P7M, PDF)
 
 ### Caponago (108052)
 

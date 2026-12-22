@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -11147,11 +11147,11 @@
       "name": "Jesolo",
       "platform": "wordpress-agid",
       "transparency_url": "https://www.comune.jesolo.ve.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-21T09:40:18+00:00",
+      "discovered_at": "2026-12-22T01:14:39+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
+      "failures": 2,
+      "reader_version": 3,
       "datasets": []
     },
     {
@@ -11159,11 +11159,11 @@
       "name": "Mirano",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://mirano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-20T18:48:04+00:00",
+      "discovered_at": "2026-12-22T01:18:39+00:00",
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
-      "failures": 1,
-      "reader_version": 1,
+      "failures": 2,
+      "reader_version": 2,
       "datasets": []
     },
     {

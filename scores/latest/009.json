@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T22:39:51+00:00",
-  "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T22:40:00+00:00",
+  "generated_at": "2026-12-22T01:21:21+00:00",
+  "reference_date": "2026-12-22",
+  "links_checked_at": "2026-12-22T01:21:28+00:00",
   "municipalities": [
     {
       "istat_code": "009001",
@@ -2637,20 +2637,22 @@
       "region": "Liguria",
       "size_class": "small",
       "directory": "territories/07-liguria/009-savona/009005-altare",
-      "census_progress": 0,
+      "publication_index": 5,
+      "coverage_index": 9.1,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 9,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 38,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -2660,16 +2662,67 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2019",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A01-budget-forecast.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DUPAGGIORNATODOPOVAR1_ALLEGATOALLADELCC24_2017.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DELIBERACC23_2017_VAR1BP.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/CC_15_2017_NOTAINTEGRATIVADUP2017_2019.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/CC45_17APPROVAZIONEDUP2018_2019_2020.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DUPSEMPLIFICATO20192021ALTARE.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A02",
@@ -2679,16 +2732,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2016",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A02-annual-financial-statement.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/consuntivo2014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/CONSUNTIVO2015.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RENDICONTO2016.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A03",
@@ -2698,16 +2792,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Pagamenti2021-ComunediAltare.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Pagamenti2022-ComunediAltare.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Pagamenti2023-ComunediAltare.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -2717,16 +2852,57 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ITP_Itrimestre_2026_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/II_trimestre-signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ITP_III_trimestre_2026_signed.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -2736,16 +2912,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-03).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -2755,16 +2961,72 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIAO_2024_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DGC_78_11072025_MODIFICA_PIAO_25_27.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DGC_15_31012025_PIAO_2025-2027_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIAOAltare2026_2028_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/AllegatoAPIAOPianodelleAzioniPositive2026_2028_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/AllegatoBPianodellaFormazione2026_2028_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -2774,16 +3036,77 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2020-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEOTTOBRE2019.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PRESENZEMESEDINOVEMBRE2019.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PRESENZEDICEMBRE2019.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PERLAPA-Rilevazioneassenze.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASENZEPERIODOGENNAIO_SETTEMBRE2020.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEOTTOBRE2020.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/rilevazioneassenze.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -2793,16 +3116,72 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2016",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 6,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Patrimonio2014.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/inve2014.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Patrimonio2015.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/inve_generale_2015.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Patrimonio2016.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/inve_generale_2016.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -2812,16 +3191,62 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 4,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIANOTRIENNALEOOPP2018-2020.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIANOTRIENNALEOOPP2019-2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIANOTRIENNALEOOPP2023-2025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIANOTRIENNALEOOPP2023-2025MODIFICA.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -2831,14 +3256,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -2848,14 +3276,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009005-altare/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -18554,19 +18985,21 @@
       "region": "Liguria",
       "size_class": "small",
       "directory": "territories/07-liguria/009-savona/009028-erli",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 33.3,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 8,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 18,
       "links_working": 0,
       "datasets": [
         {
@@ -18577,8 +19010,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -18586,7 +19020,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -18596,8 +19032,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -18605,7 +19042,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -18615,16 +19054,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Pagamenti2025_1-Comune%20di%20Erli.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Pagamenti2025_2-ComunediErli.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Pagamenti2025_3-ComunediErli.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -18634,16 +19114,52 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A04-payment-timeliness-indicator.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/indicatorepagamentianno2019-.doc",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/pagamenti2026-11122026090924.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A05",
@@ -18672,16 +19188,67 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2024_C_2891_1_RALN_T1.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/modello_2024_C_2891_1_RALN1_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2024_C_2891_1_RALN_T12.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/GC-2025-00013_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/GC-2025-00013_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -18691,16 +19258,52 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/assenze_2017_-_tabella_annuale.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2024_C_2891_1_RALN_T11.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -18710,16 +19313,52 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Imm_Amministrazioni_Comunali_LIGURIA_2022_Erli.csv",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/_2025-000299-1Ricognizionedelleproprietimmobiliari.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -18729,16 +19368,52 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/GC-2020-00038.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/DT-2022-00012.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -18748,14 +19423,37 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A10-town-planning.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/pianificazione_e_governo_del_territorio_x1x.xls",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A11",
@@ -18765,14 +19463,37 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009028-erli/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2026-000196-1pef.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",
@@ -30054,19 +30775,21 @@
       "region": "Liguria",
       "size_class": "small",
       "directory": "territories/07-liguria/009-savona/009046-osiglia",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 3,
+      "missing": 9,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 5,
       "links_working": 0,
       "datasets": [
         {
@@ -30077,8 +30800,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -30086,7 +30810,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -30096,8 +30822,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -30105,7 +30832,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -30115,8 +30844,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -30124,7 +30854,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -30134,8 +30866,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -30143,7 +30876,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -30153,8 +30888,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -30162,7 +30898,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -30172,8 +30910,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -30181,7 +30920,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -30191,16 +30932,52 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/modello_2022_C_5071_1_RALN%20ass.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/modello_2023_C_5071_1_RALN%20ass.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -30210,8 +30987,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -30219,7 +30997,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -30229,8 +31009,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -30238,7 +31019,9 @@
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -30248,14 +31031,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -30265,14 +31051,37 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "format_class": "none",
+          "links_total": 1,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A11-environmental-information.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/2026-000165-1pef.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A12",
@@ -30282,16 +31091,52 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 2,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/07-liguria/009-savona/009046-osiglia/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/PIAO2022_2024_003.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/PIAO2022_2024_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",

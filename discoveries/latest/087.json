@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -10948,11 +10948,11 @@
       "name": "Calatabiano",
       "platform": "maggioli-jcitygov",
       "transparency_url": "https://calatabiano.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza",
-      "discovered_at": "2026-12-21T02:54:05+00:00",
+      "discovered_at": "2026-12-22T01:18:45+00:00",
       "problem": "transparency root: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 5,
-      "reader_version": 1,
+      "failures": 6,
+      "reader_version": 2,
       "datasets": []
     },
     {

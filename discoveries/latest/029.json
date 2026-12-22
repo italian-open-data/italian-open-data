@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -7255,10 +7255,10 @@
       "name": "Porto Viro",
       "platform": "traspare",
       "transparency_url": "https://portoviro.traspare.com/transparency",
-      "discovered_at": "2026-12-21T03:53:12+00:00",
+      "discovered_at": "2026-12-22T01:15:46+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     }

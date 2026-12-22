@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -32294,10 +32294,10 @@
       "name": "Inzago",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsinzago/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-21T12:49:37+00:00",
+      "discovered_at": "2026-12-22T01:19:15+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": [
         {
@@ -79548,12 +79548,433 @@
       "name": "Turbigo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.turbigo.mi.it/Home/Menu?IDVoceMenu=142170",
-      "discovered_at": "2026-12-21T09:36:31+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:13:26+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142264"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142264"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142370"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI ANNO 2026 - 2\u00B0 TRIMESTRE Pubblicato il 15/07/2026(97,41 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/Pagamenti2026-2TRIMESTRE.pdf",
+                      "name": "PAGAMENTI ANNO 2026 - 2\u00B0 TRIMESTRE Pubblicato il 15/07/2026(97,41 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI ANNO 2026 - 1\u00B0 TRIMESTRE Pubblicato il 29/04/2026(22,66 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/Pagamenti2026-TRIMESTRE.xlsx",
+                      "name": "PAGAMENTI ANNO 2026 - 1\u00B0 TRIMESTRE Pubblicato il 29/04/2026(22,66 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI ANNO 2025 - 4\u00B0 TRIMESTRE Pubblicato il 19/01/2026(181,34 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/Pagamenti2025-ComunediTurbigoANNO2025DELIBERAANAC2025.CSV",
+                      "name": "PAGAMENTI ANNO 2025 - 4\u00B0 TRIMESTRE Pubblicato il 19/01/2026(181,34 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "art4-bis-20260701-20260930 Pubblicato il 22/10/2026(46,34 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142272"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 3\u00B0 TRIMESTRE 2026 Pubblicato il 22/10/2026(247,67 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/IndicatoreTempestivita3Trimestre2026.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 3\u00B0 TRIMESTRE 2026 Pubblicato il 22/10/2026(247,67 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 2\u00B0 TRIMESTRE 2026 Pubblicato il 15/07/2026(246,68 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/IndicatoreTempestivita2Trimestre2026.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 2\u00B0 TRIMESTRE 2026 Pubblicato il 15/07/2026(246,68 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 1\u00B0 TRIMESTRE 2026 Pubblicato il 29/04/2026(250,87 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/IndicatoreTempestivita1Trimestre2026.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 1\u00B0 TRIMESTRE 2026 Pubblicato il 29/04/2026(250,87 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142263"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142240"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione organica 2022 Pubblicato il 07/09/2022(52,27 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/Dotazioneorganica.pdf",
+                      "name": "Dotazione organica 2022 Pubblicato il 07/09/2022(52,27 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Accordo collettivo per le progressioni orizzontali Pubblicato il 31/10/2017(2,33 MB)",
+            "Delibera 129 - Adozione del PIAO Pubblicato il 06/10/2022(289,42 KB)",
+            "Delibera 129 - Allegato 1 - Adozione del PIAO Pubblicato il 06/10/2022(613,34 KB)",
+            "PIAO - Delibera 85 del 19.06.2023 Pubblicato il 26/06/2023(275,91 KB)",
+            "PIAO - Allegato 1 Pubblicato il 26/06/2023(1,31 MB)",
+            "PIAO - Allegato 2 - Performance e obbiettivi Pubblicato il 26/06/2023(1,1 MB)",
+            "PIAO - Allegato 3 - PTPCT Pubblicato il 26/06/2023(524,13 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142234"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142266"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Elenco beni immobili al 31-12-2023 Pubblicato il 14/05/2024(522,52 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/ELENCOBENIIMMOBILITURBIGOAL31-12-2023.pdf",
+                      "name": "Elenco beni immobili al 31-12-2023 Pubblicato il 14/05/2024(522,52 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142381"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Modifica programma triennale lavori pubblici 2026-2028 ed elenco annuale 2026 Pubblicato il 16/04/2026(22,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/report-file-938154034023134049.xls",
+                      "name": "Modifica programma triennale lavori pubblici 2026-2028 ed elenco annuale 2026 Pubblicato il 16/04/2026(22,5 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale lavori pubblici 2025-2027 ed elenco annuale 2025 Pubblicato il 08/07/2025(179,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/PROGRAMMATRIENNALELAVORIPUBBLICI2025-2027EDELENCOANNUALE2025.pdf",
+                      "name": "Programma triennale lavori pubblici 2025-2027 ed elenco annuale 2025 Pubblicato il 08/07/2025(179,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Modifica programma triennale lavori pubblici 2025-2027 ed elenco annuale 2025 Pubblicato il 08/07/2025(180,71 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/MODIFICAPROGRAMMATRIENNALELAVORIPUBBLICI2025-2027EDELENCOANNUALE2025.pdf",
+                      "name": "Modifica programma triennale lavori pubblici 2025-2027 ed elenco annuale 2025 Pubblicato il 08/07/2025(180,71 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale opere pubbliche 2023-2025 Pubblicato il 29/06/2023(70,89 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/PRGC-2023-00036-A1_002.pdf",
+                      "name": "Programma triennale opere pubbliche 2023-2025 Pubblicato il 29/06/2023(70,89 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142196"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Cronostoria da completare Pubblicato il 23/02/2023(38 KB) \u00B7 Cronologia storica pianificazione urbanistica",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/cronostoriadacompletare.xls",
+                      "name": "Cronostoria da completare Pubblicato il 23/02/2023(38 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142197"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONDIZIONI DI SALUTE IN LOMBARDIA - ANNO 2013 Pubblicato il 28/06/2020(179,86 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.turbigo.mi.it/portals/1493/SiscomArchivio/8/condizionidisalute2013Lombardia_pdf.pdf",
+                      "name": "CONDIZIONI DI SALUTE IN LOMBARDIA - ANNO 2013 Pubblicato il 28/06/2020(179,86 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142221",
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142275",
+            "https://www.comune.turbigo.mi.it/Home/Menu?IDDettaglio=142465"
+          ],
+          "editions": [],
+          "without_period": [
+            "Delibera 129 - Adozione del PIAO Pubblicato il 06/10/2022(289,42 KB)",
+            "Delibera 129 - Allegato 1 - Adozione del PIAO Pubblicato il 06/10/2022(613,34 KB)",
+            "PIAO - Delibera 85 del 19.06.2023 Pubblicato il 26/06/2023(275,91 KB)",
+            "PIAO - Allegato 1 Pubblicato il 26/06/2023(1,31 MB)",
+            "PIAO - Allegato 2 - Performance e obbiettivi Pubblicato il 26/06/2023(1,1 MB)",
+            "PIAO - Allegato 3 - PTPCT Pubblicato il 26/06/2023(524,13 KB)",
+            "Delibera 129 - Adozione del PIAO Pubblicato il 06/10/2022(289,42 KB)",
+            "Delibera 129 - Allegato 1 - Adozione del PIAO Pubblicato il 06/10/2022(613,34 KB)",
+            "PIAO - Delibera 85 del 19.06.2023 Pubblicato il 26/06/2023(275,91 KB)",
+            "PIAO - Allegato 1 Pubblicato il 26/06/2023(1,31 MB)",
+            "PIAO - Allegato 2 - Performance e obbiettivi Pubblicato il 26/06/2023(1,1 MB)",
+            "PIAO - Allegato 3 - PTPCT Pubblicato il 26/06/2023(524,13 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "015236",

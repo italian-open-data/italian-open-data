@@ -6,9 +6,9 @@ ISTAT 009028 · Province of Savona · Liguria · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 33.3 % | 0 / 18 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 01:21 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,23 +16,76 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Publish "Budget forecast" as CSV or XLSX.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Publish "Annual financial statement" as CSV or XLSX.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A03 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Pagamenti2025_1-Comune%20di%20Erli.CSV> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Pagamenti2025_2-ComunediErli.CSV> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Pagamenti2025_3-ComunediErli.CSV> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/indicatorepagamentianno2019-.doc> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/pagamenti2026-11122026090924.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2024_C_2891_1_RALN_T1.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/modello_2024_C_2891_1_RALN1_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2024_C_2891_1_RALN_T12.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/GC-2025-00013_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/GC-2025-00013_002.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/assenze_2017_-_tabella_annuale.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2024_C_2891_1_RALN_T11.pdf> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Imm_Amministrazioni_Comunali_LIGURIA_2022_Erli.csv> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/_2025-000299-1Ricognizionedelleproprietimmobiliari.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/GC-2020-00038.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/DT-2022-00012.pdf> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/pianificazione_e_governo_del_territorio_x1x.xls> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2026-000196-1pef.PDF> | blocked_by_robots | 2026-12-22 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 2 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 1 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 1 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +108,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A05, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

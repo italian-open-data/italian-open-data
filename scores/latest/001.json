@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-21T22:39:51+00:00",
-  "reference_date": "2026-12-21",
-  "links_checked_at": "2026-12-21T22:40:00+00:00",
+  "generated_at": "2026-12-22T01:21:21+00:00",
+  "reference_date": "2026-12-22",
+  "links_checked_at": "2026-12-22T01:21:28+00:00",
   "municipalities": [
     {
       "istat_code": "001001",
@@ -97823,19 +97823,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/001-torino/001153-mombello-di-torino",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 6,
+      "missing": 6,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
+      "links_total": 23,
       "links_working": 0,
       "datasets": [
         {
@@ -97846,8 +97848,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -97855,7 +97858,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -97865,8 +97870,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -97874,7 +97880,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -97884,16 +97892,57 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A03-payments-data.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Pagamenti2026-ComunediMombellodiTorino2.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Pagamenti2026-ComunediMombellodiTorino1.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Pagamenti2026-ComunediMombellodiTorino.CSV",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A04",
@@ -97903,8 +97952,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -97912,7 +97962,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -97922,8 +97974,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -97931,7 +97984,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -97941,16 +97996,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A06-staff-headcount-and-cost.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Contoannuale2020.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Contoannuale2021.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/manageModelliRelca6.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A07",
@@ -97960,16 +98056,57 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A07-staff-absence-rates.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/_TrasparenzaPresenzeAssenze_I_trim_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/_TrasparenzaPresenzeAssenze_II_trim_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/_TrasparenzaPresenzeAssenze.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A08",
@@ -97979,16 +98116,57 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A08-real-estate-and-asset-management.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/WEB-0-MOMBELLO_TO-DELIBEREGIUNTA-ALBOPRETORIO-635713752446214657--1349997867.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/WEB-0-MOMBELLO_TO-DELIBEREGIUNTA-ALBOPRETORIO-635913985338410694-472603822.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PATRIMONIOIMMOBILIARE_2024.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A09",
@@ -97998,16 +98176,57 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2021",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 3,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A09-public-works-programme.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PROGRAMMATRIENNALE2019-2021_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PROGRAMMATRIENNALE2020-2022_002.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PROGRAMMATRIENNALE2021-2023.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "A10",
@@ -98017,14 +98236,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -98034,14 +98256,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -98051,16 +98276,82 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001153-mombello-di-torino/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/GC-2024-00006_PIAO_2024.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/PIAO_2024_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/ALLEGATOIIRISCHICORRUTTIVIETRASPARENZA_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/ALLEGATOIISEZ23RISCHICRRUTTIVIETRASPARENZA-PARTEI_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/ALLEGATOI-OBBLIGHIDIPUBBLICAZIONE_PDF_001.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/TestoDelibera_002.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Allegato1-AllegatoI-PIAO2026-2028-Sez23Rischicorruttivietrasparenza.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            },
+            {
+              "url": "https://www.comune.mombelloditorino.to.it/portals/1208/SiscomArchivio/8/Allegato2-AllegatoI-PIAO2026-2028-Sez23Rischicorruttivietrasparenza-Primaparte.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T01:21:28+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -103879,17 +104170,19 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/001-torino/001163-moriondo-torinese",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
-      "missing": 0,
+      "missing": 11,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
       "links_total": 0,
       "links_working": 0,
@@ -103902,8 +104195,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -103911,7 +104205,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -103921,8 +104217,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -103930,7 +104227,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -103940,8 +104239,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -103949,7 +104249,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -103959,8 +104261,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -103968,7 +104271,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payment timeliness indicator\u0022 as CSV."
+          ]
         },
         {
           "id": "A05",
@@ -103978,8 +104283,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -103987,7 +104293,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -103997,8 +104305,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -104006,7 +104315,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -104016,8 +104327,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -104025,7 +104337,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -104035,8 +104349,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -104044,7 +104359,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -104054,8 +104371,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -104063,7 +104381,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -104073,14 +104393,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -104090,14 +104413,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/001-torino/001163-moriondo-torinese/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",

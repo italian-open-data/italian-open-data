@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -18547,10 +18547,10 @@
       "name": "Miagliano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.miagliano.bi.it/Menu?IDVoceMenu=306553",
-      "discovered_at": "2026-12-21T12:35:48+00:00",
+      "discovered_at": "2026-12-22T00:47:26+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -26780,10 +26780,10 @@
       "name": "Piedicavallo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.piedicavallo.bi.it/Menu?IDVoceMenu=258839",
-      "discovered_at": "2026-12-21T12:36:25+00:00",
+      "discovered_at": "2026-12-22T00:47:26+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",
@@ -26974,7 +26974,7 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-16)"
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
         },
         {
           "dataset": "A06",
@@ -27164,9 +27164,20 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 1,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2024/2026 \u00B7 PROGRAMMAZIONE OPERE PUBBLICHE",
+                  "published_on": "2023-11-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.piedicavallo.bi.it/portals/2031/SiscomArchivio/8/LP003905700262024001.pdf",
+                      "name": "ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2024/2026",
                   "published_on": "2023-11-14",
@@ -27184,9 +27195,20 @@
               "period": "2023",
               "whole_year": false,
               "withheld": false,
-              "item_count": 1,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2023/2025 \u00B7 PROGRAMMAZIONE OPERE PUBBLICHE",
+                  "published_on": "2023-11-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.piedicavallo.bi.it/portals/2031/SiscomArchivio/8/LP003905700262023001.pdf",
+                      "name": "ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2023/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2023/2025",
                   "published_on": "2023-11-14",
@@ -27204,9 +27226,20 @@
               "period": "2022",
               "whole_year": false,
               "withheld": false,
-              "item_count": 1,
+              "item_count": 2,
               "files_not_loaded": 0,
               "items": [
+                {
+                  "title": "ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2022/2024 \u00B7 PROGRAMMAZIONE OPERE PUBBLICHE",
+                  "published_on": "2022-09-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.piedicavallo.bi.it/portals/2031/SiscomArchivio/8/allegato_070220221601.pdf",
+                      "name": "ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2022/2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
                 {
                   "title": "ALLEGATO PROGRAMMA TRIENNALE OO.PP. 2022/2024",
                   "published_on": "2022-09-29",
@@ -50217,10 +50250,10 @@
       "name": "Villa del Bosco",
       "platform": "siscom",
       "transparency_url": "https://www.comune.villadelbosco.bi.it/Menu?IDVoceMenu=170820",
-      "discovered_at": "2026-12-21T12:39:55+00:00",
+      "discovered_at": "2026-12-22T00:47:26+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 3,
+      "reader_version": 4,
       "datasets": [
         {
           "dataset": "A01",

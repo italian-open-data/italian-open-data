@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -37750,24 +37750,495 @@
       "name": "Castellino Tanaro",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDVoceMenu=121139",
-      "discovered_at": "2026-12-21T09:05:13+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:04:11+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121249"
+          ],
+          "editions": [
+            {
+              "period": "2020-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti IV\u00B0 trim. 2020 Pubblicato il 29/01/2021(17,87 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/PagamentiIVtrim2020.xlsx",
+                      "name": "pagamenti IV\u00B0 trim. 2020 Pubblicato il 29/01/2021(17,87 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti III\u00B0 trim. 2020 Pubblicato il 05/11/2020(14,99 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/PagamentiIIItrim2020.xlsx",
+                      "name": "pagamenti III\u00B0 trim. 2020 Pubblicato il 05/11/2020(14,99 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti II\u00B0 trim. 2020 Pubblicato il 05/11/2020(15,7 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/PagamentiIItrim2020.xlsx",
+                      "name": "pagamenti II\u00B0 trim. 2020 Pubblicato il 05/11/2020(15,7 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121182"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "indicatore tempestivit\u00E0 pagamenti - II\u00B0 trimestre 2026 Pubblicato il 03/08/2026(14,83 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/DOC280726-28072026093346.pdf",
+                      "name": "indicatore tempestivit\u00E0 pagamenti - II\u00B0 trimestre 2026 Pubblicato il 03/08/2026(14,83 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "indicatore tempestivit\u00E0 pagamenti - I\u00B0 trimestre 2026 Pubblicato il 17/04/2026(175,07 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/pdf10233.pdf",
+                      "name": "indicatore tempestivit\u00E0 pagamenti - I\u00B0 trimestre 2026 Pubblicato il 17/04/2026(175,07 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "indicatore tempestivit\u00E0 pagamenti - III\u00B0 trimestre 2025 Pubblicato il 23/10/2025(186,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/DOC231025-23102025091243.pdf",
+                      "name": "indicatore tempestivit\u00E0 pagamenti - III\u00B0 trimestre 2025 Pubblicato il 23/10/2025(186,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121206"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-21)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121190"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121175"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121209"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121219"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121160"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "avviso variante n. 6 preliminare Pubblicato il 14/02/2017(114,24 KB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/Avvisopubblicazione.pdf",
+                      "name": "avviso variante n. 6 preliminare Pubblicato il 14/02/2017(114,24 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Variante n. 6 - relazione e rapporto preliminare Pubblicato il 14/02/2017(5,89 MB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/Relazioneerapportopreliminare.pdf",
+                      "name": "Variante n. 6 - relazione e rapporto preliminare Pubblicato il 14/02/2017(5,89 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "variente n. 6 - NTA e tabelle di zona Pubblicato il 14/02/2017(1,18 MB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/NTAetabelledizona.pdf",
+                      "name": "variente n. 6 - NTA e tabelle di zona Pubblicato il 14/02/2017(1,18 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "variante n. 6 - tav. 0 Pubblicato il 14/02/2017(115,21 KB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/TAV_0.pdf",
+                      "name": "variante n. 6 - tav. 0 Pubblicato il 14/02/2017(115,21 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "variante n. 6 - tav. 1 Pubblicato il 14/02/2017(635,83 KB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/TAV_1.pdf",
+                      "name": "variante n. 6 - tav. 1 Pubblicato il 14/02/2017(635,83 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "variante n. 6 - tav. 2 Pubblicato il 14/02/2017(646,96 KB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/TAV_2.pdf",
+                      "name": "variante n. 6 - tav. 2 Pubblicato il 14/02/2017(646,96 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "variante n. 6 - tav. 3 Pubblicato il 14/02/2017(350,73 KB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/TAV_3.pdf",
+                      "name": "variante n. 6 - tav. 3 Pubblicato il 14/02/2017(350,73 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "variante n. 6 - tav. 4 Pubblicato il 14/02/2017(129,29 KB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.castellinotanaro.cn.it/portals/1377/SiscomArchivio/8/TAV_4.pdf",
+                      "name": "variante n. 6 - tav. 4 Pubblicato il 14/02/2017(129,29 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121161"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121167",
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121237",
+            "https://www.comune.castellinotanaro.cn.it/Home/Menu?IDDettaglio=121168"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004053",
       "name": "Castelmagno",
       "platform": "siscom",
       "transparency_url": "https://www.comune.castelmagno.cn.it/Home/Menu?IDVoceMenu=162370",
-      "discovered_at": "2026-12-21T09:05:16+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:05:14+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162445"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162445"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162466"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162452"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162444"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162421"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162415"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162447"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162474"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162393"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162394"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162401",
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162455",
+            "https://www.comune.castelmagno.cn.it/Home/Menu?IDDettaglio=162425"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004054",
@@ -60021,12 +60492,546 @@
       "name": "Entracque",
       "platform": "siscom",
       "transparency_url": "https://www.comune.entracque.cn.it/Home/Menu?IDVoceMenu=126586",
-      "discovered_at": "2026-12-21T09:06:02+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:05:19+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126660"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126660"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126696"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2025 Pubblicato il 22/07/2026(108,53 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/Pagamenti2025-ComunediEntracque.CSV",
+                      "name": "Anno 2025 Pubblicato il 22/07/2026(108,53 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti - ANNO 2023 Pubblicato il 09/04/2024(315,57 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/Pagamenti2023-ComunediEntracque.CSV",
+                      "name": "Dati sui pagamenti - ANNO 2023 Pubblicato il 09/04/2024(315,57 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti - ANNO 2022 Pubblicato il 31/05/2022(327,67 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/Pagamenti2022-ComunediEntracque_001.CSV",
+                      "name": "Dati sui pagamenti - ANNO 2022 Pubblicato il 31/05/2022(327,67 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126619"
+          ],
+          "editions": [
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamento IV trimestre 2025 Pubblicato il 06/03/2026(346 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim4_003.xls",
+                      "name": "Indicatore di tempestivit\u00E0 dei pagamento IV trimestre 2025 Pubblicato il 06/03/2026(346 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamento III trimestre 2025 Pubblicato il 06/03/2026(336 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim3_003.xls",
+                      "name": "Indicatore di tempestivit\u00E0 dei pagamento III trimestre 2025 Pubblicato il 06/03/2026(336 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 dei pagamento II trimestre 2025 Pubblicato il 06/03/2026(330 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/CertificazioneTempiPagamentoDcpm22-9-14Trim2_004.xls",
+                      "name": "Indicatore di tempestivit\u00E0 dei pagamento II trimestre 2025 Pubblicato il 06/03/2026(330 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Tempestivit\u00E0 dei pagamenti - misure organizzative Pubblicato il 20/07/2010(41,78 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126659"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126645"
+          ],
+          "editions": [
+            {
+              "period": "2017",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dotazione Organica 2017 Pubblicato il 28/01/2015(74,76 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/Dotazioneorganica.pdf",
+                      "name": "Dotazione Organica 2017 Pubblicato il 28/01/2015(74,76 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2015",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale anno 2015 Pubblicato il 21/04/2017(11,4 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/ContoAnnuale2015.pdf",
+                      "name": "Conto annuale del personale anno 2015 Pubblicato il 21/04/2017(11,4 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione al conto annuale del personale anno 2015 Pubblicato il 21/04/2017(11,19 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/Relazione2015.pdf",
+                      "name": "Relazione al conto annuale del personale anno 2015 Pubblicato il 21/04/2017(11,19 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2014",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale anno 2014 Pubblicato il 21/04/2017(7,45 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/ContoAnnuale2014.pdf",
+                      "name": "Conto annuale del personale anno 2014 Pubblicato il 21/04/2017(7,45 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione al conto annuale del personale anno 2014 Pubblicato il 21/04/2017(10,32 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/Relazione2014.pdf",
+                      "name": "Relazione al conto annuale del personale anno 2014 Pubblicato il 21/04/2017(10,32 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Collocamento a riposo dipendente Pubblicato il 20/06/2014(247,98 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/2014-000539-1.pdf",
+                      "name": "Collocamento a riposo dipendente Pubblicato il 20/06/2014(247,98 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126629"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2026 Pubblicato il 03/12/2026(59,09 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2026 Pubblicato il 03/12/2026(59,09 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2025 Pubblicato il 21/01/2026(60,29 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2025 Pubblicato il 21/01/2026(60,29 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2024 Pubblicato il 21/01/2026(60,12 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2024 Pubblicato il 21/01/2026(60,12 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126662"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione piano delle alienazioni e valorizzazioni immobiliari 2026-2028 Pubblicato il 22/07/2026(345,07 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/CC-2025-00019.PDF",
+                      "name": "Approvazione piano delle alienazioni e valorizzazioni immobiliari 2026-2028 Pubblicato il 22/07/2026(345,07 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni immobiliari 2026-2028 Pubblicato il 22/07/2026(4,73 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/PRCC-2025-00145-A1.pdf",
+                      "name": "Piano delle alienazioni e valorizzazioni immobiliari 2026-2028 Pubblicato il 22/07/2026(4,73 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione del piano delle alienazioni e valorizzazioni immobiliari. 2021-2023 Pubblicato il 27/04/2021(299,03 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/2021-CC-2020-00037.pdf",
+                      "name": "Approvazione del piano delle alienazioni e valorizzazioni immobiliari. 2021-2023 Pubblicato il 27/04/2021(299,03 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni immobiliari. 2021-2023 Pubblicato il 27/04/2021(4,8 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/2021.pdf",
+                      "name": "Piano delle alienazioni e valorizzazioni immobiliari. 2021-2023 Pubblicato il 27/04/2021(4,8 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione del piano delle alienazioni e valorizzazioni immobiliari. 2020-2022 Pubblicato il 27/04/2021(303,72 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/2020-CC-2019-00047.pdf",
+                      "name": "Approvazione del piano delle alienazioni e valorizzazioni immobiliari. 2020-2022 Pubblicato il 27/04/2021(303,72 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano delle alienazioni e valorizzazioni immobiliari. 2020-2022 Pubblicato il 27/04/2021(4,85 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/2020_001.pdf",
+                      "name": "Piano delle alienazioni e valorizzazioni immobiliari. 2020-2022 Pubblicato il 27/04/2021(4,85 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Piano delle alienazioni e valorizzazioni immobiliari. Determinazioni. Pubblicato il 25/02/2014(68,96 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126674"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano triennale opere pubbliche 2026-2028 Pubblicato il 22/07/2026(36,27 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.entracque.cn.it/portals/1400/SiscomArchivio/8/PRCC-2025-00148-A1.pdf",
+                      "name": "Piano triennale opere pubbliche 2026-2028 Pubblicato il 22/07/2026(36,27 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126611"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126612"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126685",
+            "https://www.comune.entracque.cn.it/Home/Menu?IDDettaglio=126623"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004085",
@@ -63204,12 +64209,429 @@
       "name": "Farigliano",
       "platform": "siscom",
       "transparency_url": "https://www.comune.farigliano.cn.it/Home/Menu?IDVoceMenu=136437",
-      "discovered_at": "2026-12-21T09:06:04+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:06:00+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136511"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2026 - 3\u00B0 trimestre Pubblicato il 08/10/2026(29,45 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/Pagamenti_3_trim_2026.csv",
+                      "name": "Dati sui pagamenti 2026 - 3\u00B0 trimestre Pubblicato il 08/10/2026(29,45 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2026 - 2\u00B0 trimestre Pubblicato il 17/07/2026(27,9 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/Pagamenti_2_trim_2026.CSV",
+                      "name": "Dati sui pagamenti 2026 - 2\u00B0 trimestre Pubblicato il 17/07/2026(27,9 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2026 - 1\u00B0 trimestre Pubblicato il 06/05/2026(30,74 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/Pagamenti_1_trim_2026.CSV",
+                      "name": "Dati sui pagamenti 2026 - 1\u00B0 trimestre Pubblicato il 06/05/2026(30,74 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136513"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti 3\u00B0 trimestre 2026 Pubblicato il 08/10/2026(89,82 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/STOCKDLDEBITO3TRIMESTRE2026.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti 3\u00B0 trimestre 2026 Pubblicato il 08/10/2026(89,82 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti 2\u00B0 trimestre 2026 Pubblicato il 17/07/2026(99,76 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/STOCKDLDEBITO2TRIMESTRE2026.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti 2\u00B0 trimestre 2026 Pubblicato il 17/07/2026(99,76 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti 1\u00B0 trimestre 2026 Pubblicato il 21/04/2026(101,78 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/STOCKDLDEBITO1TRIMESTRE2026.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti 1\u00B0 trimestre 2026 Pubblicato il 21/04/2026(101,78 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136498"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 3,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136474"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto del personale 2025 Pubblicato il 28/09/2026(99,59 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/2025.pdf",
+                      "name": "Conto del personale 2025 Pubblicato il 28/09/2026(99,59 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto del personale 2024 Pubblicato il 28/09/2026(102,71 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/2024.pdf",
+                      "name": "Conto del personale 2024 Pubblicato il 28/09/2026(102,71 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto del personale 2023 Pubblicato il 28/09/2026(92,41 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/2023.pdf",
+                      "name": "Conto del personale 2023 Pubblicato il 28/09/2026(92,41 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136476"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136501"
+          ],
+          "editions": [],
+          "without_period": [
+            "Elenco immobili propriet\u00E0 comunale Pubblicato il 31/05/2024(183,1 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136516"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma opere pubbliche 2023/2025 contenuto nella nota di aggiornamento al DUPS Pubblicato il 18/08/2023(350,66 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/progr_triennale_opere_pubbliche.pdf",
+                      "name": "Programma opere pubbliche 2023/2025 contenuto nella nota di aggiornamento al DUPS Pubblicato il 18/08/2023(350,66 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma opere pubbliche 2023/2025 aggiornato con Delibera C.C. n. 20 del 28-07-2023 Pubblicato il 18/08/2023(136 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/PianoTriennaleOperePubbliche_aggiornam_28072023.pdf",
+                      "name": "Programma opere pubbliche 2023/2025 aggiornato con Delibera C.C. n. 20 del 28-07-2023 Pubblicato il 18/08/2023(136 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale delle opere pubbliche 2022/2024 Pubblicato il 05/10/2021(349,21 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/SchedeallegateDUPS.pdf",
+                      "name": "Programma triennale delle opere pubbliche 2022/2024 Pubblicato il 05/10/2021(349,21 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma biennale degli acquisti di forniture e servizi 2022/2023 Pubblicato il 05/10/2021(74,46 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/2022-2023_progrbiennale_002.pdf",
+                      "name": "Programma biennale degli acquisti di forniture e servizi 2022/2023 Pubblicato il 05/10/2021(74,46 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma delle opere pubbliche 2021 Pubblicato il 05/10/2021(68,07 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/D-INTERVENTIDELPROGRAMMA.pdf",
+                      "name": "Programma delle opere pubbliche 2021 Pubblicato il 05/10/2021(68,07 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Schede allegate al programma Pubblicato il 02/09/2019(230,98 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136455"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136456"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136460",
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136522",
+            "https://www.comune.farigliano.cn.it/Home/Menu?IDDettaglio=136483"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 26-28 Pubblicato il 24/09/2026(676,87 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.farigliano.cn.it/portals/1461/SiscomArchivio/8/PIAO2026-2028_001.pdf",
+                      "name": "P.I.A.O. 26-28 Pubblicato il 24/09/2026(676,87 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004087",
@@ -77176,10 +78598,10 @@
       "name": "Limone Piemonte",
       "platform": "traspare",
       "transparency_url": "https://cuclimonepiemonte.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:54:18+00:00",
+      "discovered_at": "2026-12-22T01:02:16+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     },
@@ -77188,12 +78610,508 @@
       "name": "Lisio",
       "platform": "siscom",
       "transparency_url": "https://www.comune.lisio.cn.it/Home/Menu?IDVoceMenu=144815",
-      "discovered_at": "2026-12-21T09:07:28+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:06:00+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144882"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144882"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144913"
+          ],
+          "editions": [
+            {
+              "period": "2018",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2018 Pubblicato il 02/01/2019(56,06 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Pagamenti2018-ComunediLisio_001.CSV",
+                      "name": "Dati sui pagamenti 2018 Pubblicato il 02/01/2019(56,06 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2017",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2017 Pubblicato il 03/01/2018(59,32 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Pagamenti2017-ComunediLisio.CSV",
+                      "name": "Dati sui pagamenti 2017 Pubblicato il 03/01/2018(59,32 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2016",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2016 Pubblicato il 26/01/2017(87,09 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Pagamenti2016-ComunediLisio.CSV",
+                      "name": "Dati sui pagamenti 2016 Pubblicato il 26/01/2017(87,09 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144857"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Imprese creditrici e debito complessivo III trimestre 2026 Pubblicato il 07/10/2026(33,35 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Lisio_modelloimpresecreditriedebitocomplessivo_002.pdf",
+                      "name": "Imprese creditrici e debito complessivo III trimestre 2026 Pubblicato il 07/10/2026(33,35 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatore tempestivit\u00E0 di pagamenti III trimestre 2026 Pubblicato il 07/10/2026(33,45 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Lisio_ITP_III_Trimestre.pdf",
+                      "name": "Indicatore tempestivit\u00E0 di pagamenti III trimestre 2026 Pubblicato il 07/10/2026(33,45 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti II sem. 2026 Pubblicato il 13/08/2026(32,88 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Lisio_ITP_II_Trimestre.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti II sem. 2026 Pubblicato il 13/08/2026(32,88 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Imprese creditrici e credito complessivo II sem. 2026 Pubblicato il 13/08/2026(32,29 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Lisio_modelloimpresecreditriedebitocomplessivo_001.pdf",
+                      "name": "Imprese creditrici e credito complessivo II sem. 2026 Pubblicato il 13/08/2026(32,29 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti 1^ trimestre 2026 Pubblicato il 30/04/2026(17,48 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Lisio_ITP_ITrimestre.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti 1^ trimestre 2026 Pubblicato il 30/04/2026(17,48 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Imprese creditrici e debito complessivo I Trimestre 2026 Pubblicato il 30/04/2026(20,6 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Lisio_modelloimpresecreditriedebitocomplessivo.pdf",
+                      "name": "Imprese creditrici e debito complessivo I Trimestre 2026 Pubblicato il 30/04/2026(20,6 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144881"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144865"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2022-2024 Pubblicato il 18/01/2023(48,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/PIAO2022-2024.pdf",
+                      "name": "PIAO 2022-2024 Pubblicato il 18/01/2023(48,56 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA G.C. 69/2022 PIAO 2022-2024 Pubblicato il 18/01/2023(58,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/GC-2022-00069_001.pdf",
+                      "name": "DELIBERA G.C. 69/2022 PIAO 2022-2024 Pubblicato il 18/01/2023(58,56 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2019 Pubblicato il 16/09/2020(73,34 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/Lisio_contoannrif2019_certificato_modello_2019_C_3849_1_RALN.pdf",
+                      "name": "Conto annuale 2019 Pubblicato il 16/09/2020(73,34 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2018",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale 2018 Pubblicato il 09/12/2019(71,89 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/LISIO_contoann_modello_2018.pdf",
+                      "name": "Conto annuale 2018 Pubblicato il 09/12/2019(71,89 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144850"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144884"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144895"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE DUP 2022/2024 IN SEDE DI AGGIORNAMENTO E BILANCIO DI PREVISIONE 2022/2024; Pubblicato il 28/04/2022(25,74 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/DUP20222024.pdf",
+                      "name": "APPROVAZIONE DUP 2022/2024 IN SEDE DI AGGIORNAMENTO E BILANCIO DI PREVISIONE 2022/2024; Pubblicato il 28/04/2022(25,74 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PROGRAMMA TRIENNALE 2022/2024 APPROVATO CC 8/2022 Pubblicato il 07/07/2022(27,47 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/progrannatriennale20222024approvatocc82022.pdf",
+                      "name": "PROGRAMMA TRIENNALE 2022/2024 APPROVATO CC 8/2022 Pubblicato il 07/07/2022(27,47 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione dup 2021/2023 in sede di aggiornamento e approvazione bilancio previsione 2021/2023 Pubblicato il 23/06/2021(882,42 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/CC-2021-00003-A3.pdf",
+                      "name": "Approvazione dup 2021/2023 in sede di aggiornamento e approvazione bilancio previsione 2021/2023 Pubblicato il 23/06/2021(882,42 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2018",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera C.c. n. 16 /2018 Piano triennale Opere Pubbliche 2018-2020: aggiornamento Pubblicato il 03/09/2019(391,07 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/CC-2018-00016.PDF",
+                      "name": "Delibera C.c. n. 16 /2018 Piano triennale Opere Pubbliche 2018-2020: aggiornamento Pubblicato il 03/09/2019(391,07 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano triennale opere pubbliche 2018/2020 Aggiornamento Pubblicato il 03/09/2019(60,15 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/PRCC-2018-00051-A1.pdf",
+                      "name": "Piano triennale opere pubbliche 2018/2020 Aggiornamento Pubblicato il 03/09/2019(60,15 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera G.C. n. 70/2017 Programma triennale opere pubbliche 2018/2020 Pubblicato il 03/09/2019(330,03 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/GC-2017-00070.PDF",
+                      "name": "Delibera G.C. n. 70/2017 Programma triennale opere pubbliche 2018/2020 Pubblicato il 03/09/2019(330,03 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale opere pubbliche 2018/2020 Pubblicato il 03/09/2019(14,27 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/PRGC-2017-00082-A1.pdf",
+                      "name": "Programma triennale opere pubbliche 2018/2020 Pubblicato il 03/09/2019(14,27 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144836"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144837"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144842",
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144905",
+            "https://www.comune.lisio.cn.it/Home/Menu?IDDettaglio=144843"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA G.C. 69/2022 PIAO 2022-2024 Pubblicato il 18/01/2023(58,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/GC-2022-00069_003.pdf",
+                      "name": "DELIBERA G.C. 69/2022 PIAO 2022-2024 Pubblicato il 18/01/2023(58,56 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2022-2024 Pubblicato il 18/01/2023(48,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/PIAO2022-2024_002.pdf",
+                      "name": "PIAO 2022-2024 Pubblicato il 18/01/2023(48,56 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2022-2024 Pubblicato il 18/01/2023(48,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/PIAO2022-2024_001.pdf",
+                      "name": "PIAO 2022-2024 Pubblicato il 18/01/2023(48,56 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA N. 69/2022 PIAO 2022-2024 Pubblicato il 18/01/2023(58,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.lisio.cn.it/portals/1503/SiscomArchivio/8/GC-2022-00069_002.pdf",
+                      "name": "DELIBERA N. 69/2022 PIAO 2022-2024 Pubblicato il 18/01/2023(58,56 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004112",
@@ -90874,12 +92792,306 @@
       "name": "Montaldo di Mondovi",
       "platform": "siscom",
       "transparency_url": "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDVoceMenu=165273",
-      "discovered_at": "2026-12-21T09:08:42+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:06:51+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165346"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165346"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165370"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165354"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 3\u00B0 TRIM. 2026 Pubblicato il 26/10/2026(36,35 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montaldodimondovi.cn.it/portals/1602/SiscomArchivio/8/3TRIM2026.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 3\u00B0 TRIM. 2026 Pubblicato il 26/10/2026(36,35 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 2\u00B0 TRIM. 2026 Pubblicato il 03/08/2026(39,19 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montaldodimondovi.cn.it/portals/1602/SiscomArchivio/8/2TRIM2026.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 2\u00B0 TRIM. 2026 Pubblicato il 03/08/2026(39,19 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 1\u00B0 TRIM. 2026 Pubblicato il 21/04/2026(196,8 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montaldodimondovi.cn.it/portals/1602/SiscomArchivio/8/Itrimestre.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 PAGAMENTI 1\u00B0 TRIM. 2026 Pubblicato il 21/04/2026(196,8 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "INDICATORE II TRIM Pubblicato il 20/02/2021(127,84 KB)",
+            "IV TRIM Pubblicato il 20/02/2021(131,17 KB)",
+            "III TRIM Pubblicato il 20/02/2021(128,88 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165345"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165322"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale 2025 Pubblicato il 27/11/2026(99,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montaldodimondovi.cn.it/portals/1602/SiscomArchivio/8/Contodelpersonale2025.pdf",
+                      "name": "Conto annuale del personale 2025 Pubblicato il 27/11/2026(99,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale 2024 Pubblicato il 03/08/2026(114,83 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montaldodimondovi.cn.it/portals/1602/SiscomArchivio/8/contoannuale_modello_2024_C_4420_1_RALN.pdf",
+                      "name": "Conto annuale del personale 2024 Pubblicato il 03/08/2026(114,83 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165316"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA DEL PERSONALE DIPENDENTE 2026- 1 TRIMESTRE Pubblicato il 10/06/2026(134,11 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montaldodimondovi.cn.it/portals/1602/SiscomArchivio/8/TASSIDIASSENZADELPERSONALEDIPENDENTE1TRIMESTRE2026.pdf",
+                      "name": "TASSI DI ASSENZA DEL PERSONALE DIPENDENTE 2026- 1 TRIMESTRE Pubblicato il 10/06/2026(134,11 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA DEL PERSONALE DIPENDENTE 2025 Pubblicato il 10/06/2026(160,47 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montaldodimondovi.cn.it/portals/1602/SiscomArchivio/8/TASSIDIASSENZADELPERSONALEDIPENDENTE2025.pdf",
+                      "name": "TASSI DI ASSENZA DEL PERSONALE DIPENDENTE 2025 Pubblicato il 10/06/2026(160,47 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165348"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165378"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165295"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165296"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165302",
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165357",
+            "https://www.comune.montaldodimondovi.cn.it/Home/Menu?IDDettaglio=165326"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Modulo osservazioni e proposte P.I.A.O. 2024 - 2026 \u0022 Rischi corruttivi e trasparenza \u0022 Pubblicato il 20/02/2024(25,4 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montaldodimondovi.cn.it/portals/1602/SiscomArchivio/8/MODULOPRESENTAZIONEOSSERVAZIONIEPROPOSTE_004.docx",
+                      "name": "Modulo osservazioni e proposte P.I.A.O. 2024 - 2026 \u0022 Rischi corruttivi e trasparenza \u0022 Pubblicato il 20/02/2024(25,4 KB)",
+                      "format": "DOCX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004137",
@@ -95471,24 +97683,647 @@
       "name": "Montezemolo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.montezemolo.cn.it/Home/Menu?IDVoceMenu=162799",
-      "discovered_at": "2026-12-21T09:08:45+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:07:32+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162871"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162871"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162902"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162845"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MONTEZEMOLO - ITP III TRIMESTRE 2026 Pubblicato il 27/10/2026(207,58 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/doc03618320261027132230_001.pdf",
+                      "name": "MONTEZEMOLO - ITP III TRIMESTRE 2026 Pubblicato il 27/10/2026(207,58 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP I TRIMESTRE 2026 Pubblicato il 06/05/2026(210,52 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/doc03226520260505135024.pdf.p7m",
+                      "name": "ITP I TRIMESTRE 2026 Pubblicato il 06/05/2026(210,52 KB)",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 4 TRIMESTRE 2025 Pubblicato il 06/02/2026(208,2 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/doc03019120260206184044_001.pdf",
+                      "name": "ITP 4 TRIMESTRE 2025 Pubblicato il 06/02/2026(208,2 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162870"
+          ],
+          "editions": [
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162854"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162838"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Assenze 2026 Pubblicato il 30/10/2026(27,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/MONTEZEMOLO_005.xls",
+                      "name": "Assenze 2026 Pubblicato il 30/10/2026(27,5 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ASSENZE 2025 Pubblicato il 30/10/2026(27,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/MONTEZEMOLO_004.xls",
+                      "name": "ASSENZE 2025 Pubblicato il 30/10/2026(27,5 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ASSENZE 2024 Pubblicato il 30/10/2026(27,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/MONTEZEMOLO_003.xls",
+                      "name": "ASSENZE 2024 Pubblicato il 30/10/2026(27,5 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162873"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "FABBRICATI Pubblicato il 15/02/2024(4,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-00474720042_Anno-2023.pdf",
+                      "name": "FABBRICATI Pubblicato il 15/02/2024(4,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TERRENI Pubblicato il 15/02/2024(2,53 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/BeniImmobili-Terreni_CF-00474720042_Anno-2023.pdf",
+                      "name": "TERRENI Pubblicato il 15/02/2024(2,53 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "BENI IMMOBILI Pubblicato il 25/05/2021(30,27 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162883"
+          ],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "SCHEDA PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2021/2023 Pubblicato il 30/03/2021(21,52 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/SCHEDA.pdf",
+                      "name": "SCHEDA PROGRAMMA TRIENNALE DELLE OPERE PUBBLICHE 2021/2023 Pubblicato il 30/03/2021(21,52 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162823"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162824"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162830",
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162847",
+            "https://www.comune.montezemolo.cn.it/Home/Menu?IDDettaglio=162831"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO_2025_2027 Pubblicato il 30/10/2026(454,85 KB) \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/PIAO_2025_2027_001.pdf",
+                      "name": "PIAO_2025_2027 Pubblicato il 30/10/2026(454,85 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO_2024-2026 Pubblicato il 30/10/2026(51,88 KB) \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/PIAO_2024-2026.pdf",
+                      "name": "PIAO_2024-2026 Pubblicato il 30/10/2026(51,88 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO_2023-2025 Pubblicato il 30/10/2026(1,72 MB) \u00B7 Piano triennale per la prevenzione della corruzione e della trasparenza",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.montezemolo.cn.it/portals/1594/SiscomArchivio/8/PIAO_2023-2025.pdf",
+                      "name": "PIAO_2023-2025 Pubblicato il 30/10/2026(1,72 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004142",
       "name": "Monticello D\u0027Alba",
       "platform": "siscom",
       "transparency_url": "https://www.comune.monticellodalba.cn.it/Home/Menu?IDVoceMenu=140911",
-      "discovered_at": "2026-12-21T09:08:47+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:07:51+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140986"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140986"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=141027"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2023 Pubblicato il 03/06/2024(201,38 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monticellodalba.cn.it/portals/1425/SiscomArchivio/8/Pagamenti2023-ComunediMonticellodAlba.CSV",
+                      "name": "Dati sui pagamenti 2023 Pubblicato il 03/06/2024(201,38 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2022 Pubblicato il 03/06/2024(193,61 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monticellodalba.cn.it/portals/1425/SiscomArchivio/8/Pagamenti2022-ComunediMonticellodAlba.CSV",
+                      "name": "Dati sui pagamenti 2022 Pubblicato il 03/06/2024(193,61 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti 2021 Pubblicato il 03/06/2024(192,74 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monticellodalba.cn.it/portals/1425/SiscomArchivio/8/Pagamenti2021-ComunediMonticellodAlba.CSV",
+                      "name": "Dati sui pagamenti 2021 Pubblicato il 03/06/2024(192,74 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140993"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140985"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140965"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140959"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2026 Pubblicato il 18/02/2026(50,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monticellodalba.cn.it/portals/1425/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2026 Pubblicato il 18/02/2026(50,5 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2025 Pubblicato il 12/02/2025(68,58 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monticellodalba.cn.it/portals/1425/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2025 Pubblicato il 12/02/2025(68,58 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze2024 Pubblicato il 08/02/2024(26,45 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.monticellodalba.cn.it/portals/1425/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf",
+                      "name": "TrasparenzaPresenzeAssenze2024 Pubblicato il 08/02/2024(26,45 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140988"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=141035"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140937"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140938"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140948",
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140996",
+            "https://www.comune.monticellodalba.cn.it/Home/Menu?IDDettaglio=140969"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004147",
@@ -98632,12 +101467,209 @@
       "name": "Pamparato",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pamparato.cn.it/Home/Menu?IDVoceMenu=125598",
-      "discovered_at": "2026-12-21T09:09:11+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:07:58+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125660"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125660"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125672"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125674"
+          ],
+          "editions": [],
+          "without_period": [
+            "STOCK DEL DEBITO E TEMPI PAGAMENTO AL 31.12.23 Pubblicato il 31/01/2024(253,19 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125659"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "HTML"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125635"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125637"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125662"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125677"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "triennale_2023_annuale Pubblicato il 31/05/2023(10,35 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pamparato.cn.it/portals/1407/SiscomArchivio/8/triennale_2023_annuale.pdf",
+                      "name": "triennale_2023_annuale Pubblicato il 31/05/2023(10,35 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "triennale_2023_elenco Pubblicato il 31/05/2023(13,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pamparato.cn.it/portals/1407/SiscomArchivio/8/triennale_2023_elenco.pdf",
+                      "name": "triennale_2023_elenco Pubblicato il 31/05/2023(13,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "programmazionetriennale2023-2025 Pubblicato il 31/05/2023(59,87 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pamparato.cn.it/portals/1407/SiscomArchivio/8/programmazionetriennale2023-2025.pdf",
+                      "name": "programmazionetriennale2023-2025 Pubblicato il 31/05/2023(59,87 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "triennale_2023_scheda d Pubblicato il 31/05/2023(11,05 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.pamparato.cn.it/portals/1407/SiscomArchivio/8/triennale_2023_scheda%20d.pdf",
+                      "name": "triennale_2023_scheda d Pubblicato il 31/05/2023(11,05 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125616"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125617"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125621",
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125683",
+            "https://www.comune.pamparato.cn.it/Home/Menu?IDDettaglio=125644"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004160",
@@ -113042,12 +116074,146 @@
       "name": "Pradleves",
       "platform": "siscom",
       "transparency_url": "https://www.comune.pradleves.cn.it/Home/Menu?IDVoceMenu=128023",
-      "discovered_at": "2026-12-21T09:10:11+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:08:46+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128085"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128085"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128097"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128099"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128084"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128060"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128062"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128087"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128102"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128041"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128042"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128046",
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128108",
+            "https://www.comune.pradleves.cn.it/Home/Menu?IDDettaglio=128069"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004174",
@@ -120039,12 +123205,332 @@
       "name": "Roburent",
       "platform": "siscom",
       "transparency_url": "https://www.comune.roburent.cn.it/Home/Menu?IDVoceMenu=144412",
-      "discovered_at": "2026-12-21T09:11:03+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:09:32+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144483"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144483"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144505"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144491"
+          ],
+          "editions": [
+            {
+              "period": "2025-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 1\u00B0 trimestre 2025 Pubblicato il 30/04/2025(214,83 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/ITP1trim2025.pdf",
+                      "name": "ITP 1\u00B0 trimestre 2025 Pubblicato il 30/04/2025(214,83 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 4 trim 2024 Pubblicato il 06/03/2025(214,81 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/ITP4trim2024.pdf",
+                      "name": "ITP 4 trim 2024 Pubblicato il 06/03/2025(214,81 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 3 trim 2024 Pubblicato il 06/03/2025(212,98 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/ITP3trim2024.pdf",
+                      "name": "ITP 3 trim 2024 Pubblicato il 06/03/2025(212,98 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "ITP debito e imprese al 31.12.2024 Pubblicato il 06/03/2025(200,42 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144482"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144459"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144453"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144485"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144513"
+          ],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Deliberazione Giunta Comunale n\u00B0 81-2021 Pubblicato il 20/05/2022(349,59 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/DGC2021-000128-1.pdf",
+                      "name": "Deliberazione Giunta Comunale n\u00B0 81-2021 Pubblicato il 20/05/2022(349,59 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Allegato I Scheda A Pubblicato il 20/05/2022(23,2 KB)",
+            "Allegato I Scheda B Pubblicato il 20/05/2022(23,61 KB)",
+            "Allegato I Scheda C Pubblicato il 20/05/2022(23,7 KB)",
+            "Allegato I Scheda D Pubblicato il 20/05/2022(42,95 KB)",
+            "Allegato I Scheda E Pubblicato il 20/05/2022(41,1 KB)",
+            "Allegato I Scheda F Pubblicato il 20/05/2022(22,47 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144433"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144434"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144440",
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144494",
+            "https://www.comune.roburent.cn.it/Home/Menu?IDDettaglio=144463"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MODULO OSSERVAZIONI E PROPOSTE SEZIONE ANTICORRUZIONE TRASPARENZA PIAO 2025 - 2027 Pubblicato il 09/04/2025(26,19 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/MODULOOSSERVAZIONIEPROPOSTE.docx",
+                      "name": "MODULO OSSERVAZIONI E PROPOSTE SEZIONE ANTICORRUZIONE TRASPARENZA PIAO 2025 - 2027 Pubblicato il 09/04/2025(26,19 KB)",
+                      "format": "DOCX"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2025 - 2027 Pubblicato il 23/07/2025(806,88 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/PIAO2025-2027.pdf",
+                      "name": "P.I.A.O. 2025 - 2027 Pubblicato il 23/07/2025(806,88 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO 1 P.I.A.O. 2025 - 2027 - SEZIONE ANTICORRUZIONE FOGLIO DI CALCOLO Pubblicato il 23/07/2025(498,25 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/ALLEGATO1PIAO2025-2027-SEZIONEANTICORRUZIONEFOGLIODICALCOLO.xlsx",
+                      "name": "ALLEGATO 1 P.I.A.O. 2025 - 2027 - SEZIONE ANTICORRUZIONE FOGLIO DI CALCOLO Pubblicato il 23/07/2025(498,25 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "MODULO OSSERVAZIONI E PROPOSTE SEZIONE ANTICORRUZIONE TRASPARENZA PIAO 2025 - 2027 Pubblicato il 09/04/2025(26,19 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/MODULOOSSERVAZIONIEPROPOSTE_001.docx",
+                      "name": "MODULO OSSERVAZIONI E PROPOSTE SEZIONE ANTICORRUZIONE TRASPARENZA PIAO 2025 - 2027 Pubblicato il 09/04/2025(26,19 KB)",
+                      "format": "DOCX"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2025 - 2027 Pubblicato il 23/07/2025(806,88 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/PIAO2025-2027_002.pdf",
+                      "name": "P.I.A.O. 2025 - 2027 Pubblicato il 23/07/2025(806,88 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO 1 P.I.A.O. 2025 - 2027 - SEZIONE ANTICORRUZIONE FOGLIO DI CALCOLO Pubblicato il 23/07/2025(498,25 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/ALLEGATO1PIAO2025-2027-SEZIONEANTICORRUZIONEFOGLIODICALCOLO_002.xlsx",
+                      "name": "ALLEGATO 1 P.I.A.O. 2025 - 2027 - SEZIONE ANTICORRUZIONE FOGLIO DI CALCOLO Pubblicato il 23/07/2025(498,25 KB)",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2023 - 2025 Sottosezione Piano Anticorruzione e Trasparenza Modulo presentazione proposte ed os Pubblicato il 12/07/2023(23,82 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/PIAO2023-2025SottosezionePrevenzioneCorruzioneeTrasparenzaMODULOPRESENTAZIONEPROPOSTEEDOSSERVAZIONI.docx",
+                      "name": "PIAO 2023 - 2025 Sottosezione Piano Anticorruzione e Trasparenza Modulo presentazione proposte ed os Pubblicato il 12/07/2023(23,82 KB)",
+                      "format": "DOCX"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2023 - 2025 Sottosezione Piano Anticorruzione e Trasparenza Modulo presentazione proposte ed os Pubblicato il 12/07/2023(23,82 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.roburent.cn.it/portals/1500/SiscomArchivio/8/PIAO2023-2025SottosezionePrevenzioneCorruzioneeTrasparenzaMODULOPRESENTAZIONEPROPOSTEEDOSSERVAZIONI_002.docx",
+                      "name": "PIAO 2023 - 2025 Sottosezione Piano Anticorruzione e Trasparenza Modulo presentazione proposte ed os Pubblicato il 12/07/2023(23,82 KB)",
+                      "format": "DOCX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004189",
@@ -144940,12 +148426,144 @@
       "name": "Valgrana",
       "platform": "siscom",
       "transparency_url": "https://www.comune.valgrana.cn.it/Home/Menu?IDVoceMenu=120055",
-      "discovered_at": "2026-12-21T09:14:28+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:09:49+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120127"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120127"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120166"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120102"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120126"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120110"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120129"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120139"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120079"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120080"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120087",
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120152",
+            "https://www.comune.valgrana.cn.it/Home/Menu?IDDettaglio=120088"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004235",
@@ -145928,12 +149546,366 @@
       "name": "Verduno",
       "platform": "siscom",
       "transparency_url": "https://www.comune.verduno.cn.it/Home/Menu?IDVoceMenu=116557",
-      "discovered_at": "2026-12-21T09:14:30+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:09:58+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116628"
+          ],
+          "editions": [
+            {
+              "period": "2014",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2014 Pubblicato il 24/10/2014(152,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/BILANCIO2014.pdf",
+                      "name": "Bilancio di previsione 2014 Pubblicato il 24/10/2014(152,5 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione previsionale programmatica 2014 Pubblicato il 24/10/2014(382,37 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/RelazionePrevisionaleProgrammatica2014.pdf",
+                      "name": "Relazione previsionale programmatica 2014 Pubblicato il 24/10/2014(382,37 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116628"
+          ],
+          "editions": [
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto del bilancio 2013 - Entrata Pubblicato il 24/10/2014(60,42 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Contoconsuntivo-ENTRATA.pdf",
+                      "name": "Conto del bilancio 2013 - Entrata Pubblicato il 24/10/2014(60,42 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto del bilancio 2013 - Spesa Pubblicato il 24/10/2014(109,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Contoconsuntivo-SPESA.pdf",
+                      "name": "Conto del bilancio 2013 - Spesa Pubblicato il 24/10/2014(109,5 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116654"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2023 - Comune di Verduno Pubblicato il 06/05/2024(98,82 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Pagamenti2023-ComunediVerduno.CSV",
+                      "name": "Pagamenti 2023 - Comune di Verduno Pubblicato il 06/05/2024(98,82 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                },
+                {
+                  "title": "ANNO 2023 Pubblicato il 06/05/2024(867,74 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Impresecreditrici_2023.pdf",
+                      "name": "ANNO 2023 Pubblicato il 06/05/2024(867,74 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "2023 Pubblicato il 06/05/2024(901,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Transazionidoposcadenza_2023.pdf",
+                      "name": "2023 Pubblicato il 06/05/2024(901,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti 2022 - 3 trimestre Pubblicato il 11/10/2022(55,84 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Pagamenti20223trimestre-ComunediVerduno.CSV",
+                      "name": "pagamenti 2022 - 3 trimestre Pubblicato il 11/10/2022(55,84 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti 2022 - 2 trimestre Pubblicato il 11/10/2022(39,53 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Pagamenti20222trimestre-ComunediVerduno.CSV",
+                      "name": "pagamenti 2022 - 2 trimestre Pubblicato il 11/10/2022(39,53 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116635"
+          ],
+          "editions": [
+            {
+              "period": "2023-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICE DI TEMPESTIVITA\u0027 DEI PAGAMENTI-Quarto trimestre 2023 Pubblicato il 06/05/2024(953,09 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Quartotrimestre2023.pdf",
+                      "name": "INDICE DI TEMPESTIVITA\u0027 DEI PAGAMENTI-Quarto trimestre 2023 Pubblicato il 06/05/2024(953,09 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICE DI TEMPESTIVITA\u0027 DEI PAGAMENTI-Terzo trimestre 2023 Pubblicato il 06/05/2024(952,33 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Terzotrimestre2023.pdf",
+                      "name": "INDICE DI TEMPESTIVITA\u0027 DEI PAGAMENTI-Terzo trimestre 2023 Pubblicato il 06/05/2024(952,33 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICE DI TEMPESTIVITA\u0027 DEI PAGAMENTI-Secondo trimestre 2023 Pubblicato il 06/05/2024(952,24 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/Secondotrimestre2023.pdf",
+                      "name": "INDICE DI TEMPESTIVITA\u0027 DEI PAGAMENTI-Secondo trimestre 2023 Pubblicato il 06/05/2024(952,24 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "certificazione stock del debito al 31/12/2021 Pubblicato il 11/10/2022(13,63 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116627"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116607"
+          ],
+          "editions": [],
+          "without_period": [
+            "pianta organica del Comune di Verduno Pubblicato il 01/06/2017(33,5 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116601"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116630"
+          ],
+          "editions": [
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Elenco beni immobili di propriet\u00E0 comunale Pubblicato il 03/04/2018(11,14 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.verduno.cn.it/portals/1351/SiscomArchivio/8/risultatiImmobili2016.pdf",
+                      "name": "Elenco beni immobili di propriet\u00E0 comunale Pubblicato il 03/04/2018(11,14 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116662"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116580"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116581"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116589",
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116644",
+            "https://www.comune.verduno.cn.it/Home/Menu?IDDettaglio=116611"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "004239",

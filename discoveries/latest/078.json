@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -1253,12 +1253,219 @@
       "name": "Albidona",
       "platform": "siscom",
       "transparency_url": "https://www.comune.albidona.cs.it/Home/Menu?IDVoceMenu=153283",
-      "discovered_at": "2026-12-21T10:26:23+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:15:47+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153368"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153368"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153403"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti2025 - Comune di Albidona Pubblicato il 30/01/2026(60,32 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.albidona.cs.it/portals/1546/SiscomArchivio/8/Pagamenti2025-ComunediAlbidona.CSV",
+                      "name": "Pagamenti2025 - Comune di Albidona Pubblicato il 30/01/2026(60,32 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153343"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153367"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "HTML"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153351"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026-2028 Pubblicato il 10/07/2026(280,65 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.albidona.cs.it/portals/1546/SiscomArchivio/8/GC-2026-00036-A1_001.pdf",
+                      "name": "PIAO 2026-2028 Pubblicato il 10/07/2026(280,65 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153336"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153370"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153380"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153313"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153314"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153328",
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153391",
+            "https://www.comune.albidona.cs.it/Home/Menu?IDDettaglio=153329"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026-2028 Pubblicato il 10/07/2026(280,65 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.albidona.cs.it/portals/1546/SiscomArchivio/8/GC-2026-00036-A1_002.pdf",
+                      "name": "PIAO 2026-2028 Pubblicato il 10/07/2026(280,65 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "078007",
@@ -2488,12 +2695,519 @@
       "name": "Amendolara",
       "platform": "siscom",
       "transparency_url": "https://www.comune.amendolara.cs.it/Home/Menu?IDVoceMenu=175810",
-      "discovered_at": "2026-12-21T10:27:50+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:17:08+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175931"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CC_N_ 19_del_30-09-2024_Bilancio_di_Previsione_2024-2026 Amendolara Pubblicato il 06/11/2024(6,75 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC_N_19_del_30-09-2024_Bilancio_di_Previsione_2024-2026Amendolara.PDF",
+                      "name": "CC_N_ 19_del_30-09-2024_Bilancio_di_Previsione_2024-2026 Amendolara Pubblicato il 06/11/2024(6,75 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CC_N_ 4_del_09-04-2024_Bilancio_di_Previsione_2023-2025 Amendolara Pubblicato il 06/11/2024(5,75 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC_N_4_del_09-04-2024_Bilancio_di_Previsione_2023-2025Amendolara.PDF",
+                      "name": "CC_N_ 4_del_09-04-2024_Bilancio_di_Previsione_2023-2025 Amendolara Pubblicato il 06/11/2024(5,75 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CC_N_ 27_del_27-12-2023_Bilancio_di_Previsione_2022-2024 Amendolara Pubblicato il 06/11/2024(12,63 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC_N_27_del_27-12-2023_Bilancio_di_Previsione_2022-2024Amendolara_001.PDF",
+                      "name": "CC_N_ 27_del_27-12-2023_Bilancio_di_Previsione_2022-2024 Amendolara Pubblicato il 06/11/2024(12,63 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175931"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CC_N_ 12_del_20-08-2024_Consuntivo 2023 Amendolara Pubblicato il 06/11/2024(12,5 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC_N_12_del_20-08-2024_Consuntivo2023Amendolara.PDF",
+                      "name": "CC_N_ 12_del_20-08-2024_Consuntivo 2023 Amendolara Pubblicato il 06/11/2024(12,5 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CC_N_ 3_del_09-04-2024_Consuntivo 2022 Amendolara Pubblicato il 06/11/2024(10,41 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC_N_3_del_09-04-2024_Consuntivo2022Amendolara.PDF",
+                      "name": "CC_N_ 3_del_09-04-2024_Consuntivo 2022 Amendolara Pubblicato il 06/11/2024(10,41 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto Consuntivo esercizio finanziario 2020 Pubblicato il 01/09/2021(3,02 MB) Conto Consuntivo esercizio finanziario 2020 Pubblicato il 01/09/2021(3,02 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC-2021-00008edAllegati.pdf",
+                      "name": "Conto Consuntivo esercizio finanziario 2020 Pubblicato il 01/09/2021(3,02 MB) Conto Consuntivo esercizio finanziario 2020 Pubblicato il 01/09/2021(3,02 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175970"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175939"
+          ],
+          "editions": [
+            {
+              "period": "2022-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Certificazione Tempi Pagamento AMENDOLARA Dcpm 22-9-14 Trim 3 Anno 2022 Pubblicato il 29/10/2022(410,51 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CertificazioneTempiPagamentoAMENDOLARADcpm22-9-14Trim3Anno2022.pdf",
+                      "name": "Certificazione Tempi Pagamento AMENDOLARA Dcpm 22-9-14 Trim 3 Anno 2022 Pubblicato il 29/10/2022(410,51 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Certificazione Tempi Pagamento Amendolara Dcpm 22-9-14 Trim 2 Anno 2022 Pubblicato il 29/10/2022(311,63 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CertificazioneTempiPagamentoAmendolaraDcpm22-9-14Trim2Anno2022.pdf",
+                      "name": "Certificazione Tempi Pagamento Amendolara Dcpm 22-9-14 Trim 2 Anno 2022 Pubblicato il 29/10/2022(311,63 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Certificazione Tempi Pagamento AMENDOLARA Dcpm 22-9-14 Trim 1 Anno 2022 Pubblicato il 29/10/2022(441,48 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CertificazioneTempiPagamentoAMENDOLARADcpm22-9-14Trim1Anno2022.pdf",
+                      "name": "Certificazione Tempi Pagamento AMENDOLARA Dcpm 22-9-14 Trim 1 Anno 2022 Pubblicato il 29/10/2022(441,48 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175930"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 23,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175907"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Ricognizione delle eccedenze di personale \u2013 anno 2026 \u2013 art. 33 del D. Lgs. 165/2001 Pubblicato il 11/03/2026(260,37 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/_2026-000161-1.PDF",
+                      "name": "Ricognizione delle eccedenze di personale \u2013 anno 2026 \u2013 art. 33 del D. Lgs. 165/2001 Pubblicato il 11/03/2026(260,37 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026-2028 Pubblicato il 11/12/2026(1,59 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/PIAO2026-2028.PDF",
+                      "name": "PIAO 2026-2028 Pubblicato il 11/12/2026(1,59 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pianta Organica Personale Dipendente al 29 febbraio 2016 Pubblicato il 14/09/2016(196,96 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/PiantaOrganicaComunediAmendolara29febbraio2016.pdf",
+                      "name": "Pianta Organica Personale Dipendente al 29 febbraio 2016 Pubblicato il 14/09/2016(196,96 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175901"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175933"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175963"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione PT OOPP 2022-2024 e servizi 2022-2023 Pubblicato il 24/02/2023(613,53 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC-2023-00003ApprovazionePTOOPP2022-2024Allegati.pdf",
+                      "name": "Approvazione PT OOPP 2022-2024 e servizi 2022-2023 Pubblicato il 24/02/2023(613,53 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Riadozione PT OOPP 2022-2024 e PB Servizi 2022-2023 Pubblicato il 23/02/2023(608,98 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/GC-2023-00001RiadozionePTOOPP2022-2024Allegati.pdf",
+                      "name": "Riadozione PT OOPP 2022-2024 e PB Servizi 2022-2023 Pubblicato il 23/02/2023(608,98 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Progetto definitivo Consolidamento Centro Storico Pubblicato il 19/09/2022(310,65 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/Deli_GC-2022-00108ProgettodefinitivoConsolidamentoCentroStorico.pdf",
+                      "name": "Progetto definitivo Consolidamento Centro Storico Pubblicato il 19/09/2022(310,65 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma opere pubbliche 2021-2023 Pubblicato il 01/09/2021(679,25 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC-2021-00010edAllegati.pdf",
+                      "name": "Programma opere pubbliche 2021-2023 Pubblicato il 01/09/2021(679,25 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programmazione oopp 2020-2022 e Acquisti e Servizi 2020-2021 Pubblicato il 20/04/2020(377,07 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/Programmazione2020-2022Lavorie2020-2021AcquisitiieServizi.pdf",
+                      "name": "Programmazione oopp 2020-2022 e Acquisti e Servizi 2020-2021 Pubblicato il 20/04/2020(377,07 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Avviso finanziamento Pubblicato il 09/04/2019(127,65 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175859"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PRG Pubblicato il 07/06/2020(74,47 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/PRGAMENDOLARA.qlr",
+                      "name": "PRG Pubblicato il 07/06/2020(74,47 KB)",
+                      "format": "QLR"
+                    }
+                  ]
+                },
+                {
+                  "title": "Decreto Dirigenziale Regione Calabria N_3554 del 14-03-2023 Gravame usi civici Pubblicato il 20/03/2023(3,28 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/DecretoDirigenzialeRegioneCalabriaN_3554del14-03-2023Gravameusicivici.pdf",
+                      "name": "Decreto Dirigenziale Regione Calabria N_3554 del 14-03-2023 Gravame usi civici Pubblicato il 20/03/2023(3,28 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175860"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175888",
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175942",
+            "https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175911"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024 \u2013 2026 Pubblicato il 11/02/2025(5,37 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/Allegato1-PIAO2024-2026Amendolara.pdf",
+                      "name": "PIANO INTEGRATO DI ATTIVITA\u2019 E ORGANIZZAZIONE 2024 \u2013 2026 Pubblicato il 11/02/2025(5,37 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "078012",
@@ -41106,12 +41820,256 @@
       "name": "Morano Calabro",
       "platform": "siscom",
       "transparency_url": "https://www.comune.moranocalabro.cs.it/Home/Menu?IDVoceMenu=111951",
-      "discovered_at": "2026-12-21T10:29:16+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:17:25+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112013"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112013"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112025"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112027"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112012"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 17,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111988"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111990"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112015"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Informazioni identificative degli immobili posseduti e detenuti al 31.12.2022 Pubblicato il 31/05/2024(44,2 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moranocalabro.cs.it/portals/1332/SiscomArchivio/8/Immobili_CF-83000670782_Anno-2022.csv",
+                      "name": "Informazioni identificative degli immobili posseduti e detenuti al 31.12.2022 Pubblicato il 31/05/2024(44,2 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Patrimonio immobiliare, come indicato all\u0027\u0027art. 30 del d.lgs. 33/2013 Pubblicato il 04/02/2020(46,22 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112030"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale delle opere pubbliche 2025/2027 Pubblicato il 25/09/2026(5,53 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moranocalabro.cs.it/portals/1332/SiscomArchivio/8/PIANOTRIENNALEOPEREPUBBLICHE2025-2027.pdf",
+                      "name": "Programma triennale delle opere pubbliche 2025/2027 Pubblicato il 25/09/2026(5,53 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale delle opere pubbliche 2024/2026 Pubblicato il 25/09/2026(2,87 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moranocalabro.cs.it/portals/1332/SiscomArchivio/8/PIANOTRIENNALEOPEREPUBBLICHE2024-2026_001.pdf",
+                      "name": "Programma triennale delle opere pubbliche 2024/2026 Pubblicato il 25/09/2026(2,87 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma Triennale delle Opere Pubbliche 2023/2025 Pubblicato il 29/06/2023(2,02 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moranocalabro.cs.it/portals/1332/SiscomArchivio/8/ProgrammaTriennaledelleOOPP2023_2025.pdf",
+                      "name": "Programma Triennale delle Opere Pubbliche 2023/2025 Pubblicato il 29/06/2023(2,02 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma Biennale degli acquisti di forniture e servizi 2023/2024 Pubblicato il 29/06/2023(951,84 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.moranocalabro.cs.it/portals/1332/SiscomArchivio/8/ProgrammaBiennaledegliAcquisti2023-2024.pdf",
+                      "name": "Programma Biennale degli acquisti di forniture e servizi 2023/2024 Pubblicato il 29/06/2023(951,84 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111969"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111970"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111974",
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=112036",
+            "https://www.comune.moranocalabro.cs.it/Home/Menu?IDDettaglio=111997"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "078085",
@@ -43514,24 +44472,759 @@
       "name": "Nocara",
       "platform": "siscom",
       "transparency_url": "https://www.comune.nocara.cs.it/Home/Menu?IDVoceMenu=182054",
-      "discovered_at": "2026-12-21T10:29:23+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:17:25+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182140"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "bilancio di previsione 2026 2028 Pubblicato il 09/04/2026(1,32 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/CC-2026-00005.PDF",
+                      "name": "bilancio di previsione 2026 2028 Pubblicato il 09/04/2026(1,32 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "bilancio di previsione 2026 2028 completo per missioni Pubblicato il 09/04/2026(51,92 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/-BILANCIODIPREVISIONE2026-2028.pdf",
+                      "name": "bilancio di previsione 2026 2028 completo per missioni Pubblicato il 09/04/2026(51,92 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024-2026 Comune di Nocara Pubblicato il 06/11/2024(8,83 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/Bilanciodiprevisione2024-2026ComunediNocara.pdf",
+                      "name": "Bilancio di previsione 2024-2026 Comune di Nocara Pubblicato il 06/11/2024(8,83 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2023-2025 Pubblicato il 13/10/2023(2,02 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/Bilanciodiprevisione2023-2025Nocara.pdf",
+                      "name": "Bilancio di previsione 2023-2025 Pubblicato il 13/10/2023(2,02 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182140"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "rendiconto 2025 Pubblicato il 02/09/2026(446,12 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/rendiconto2025_001.PDF",
+                      "name": "rendiconto 2025 Pubblicato il 02/09/2026(446,12 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "parerer revisore rendiconto 2025 Pubblicato il 02/09/2026(1,04 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/relazionerevisorerendiconto2025.pdf",
+                      "name": "parerer revisore rendiconto 2025 Pubblicato il 02/09/2026(1,04 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "relazione giunta rendiconto 2025 Pubblicato il 02/09/2026(1,38 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/relazionegiuntarendiconto2025.pdf",
+                      "name": "relazione giunta rendiconto 2025 Pubblicato il 02/09/2026(1,38 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Consuntivo 2023 Comune di Nocara Pubblicato il 06/11/2024(7,05 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/Consuntivo2023ComunediNocara.pdf",
+                      "name": "Consuntivo 2023 Comune di Nocara Pubblicato il 06/11/2024(7,05 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto Consuntivo 2022 Pubblicato il 06/10/2023(1,83 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/ContoConsuntivo2022Nocara.pdf",
+                      "name": "Conto Consuntivo 2022 Pubblicato il 06/10/2023(1,83 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182163"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182148"
+          ],
+          "editions": [
+            {
+              "period": "2022-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 3 Anno 2022 Pubblicato il 29/10/2022(247,92 KB) Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 3 Anno 2022 Pubblicato il 29/10/2022(247,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/CertificazioneTempiPagamentoNOCARADcpm22-9-14Trim3Anno2022.pdf",
+                      "name": "Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 3 Anno 2022 Pubblicato il 29/10/2022(247,92 KB) Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 3 Anno 2022 Pubblicato il 29/10/2022(247,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 2 Anno 2022 Pubblicato il 29/10/2022(233,94 KB) Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 2 Anno 2022 Pubblicato il 29/10/2022(233,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/CertificazioneTempiPagamentoNOCARADcpm22-9-14Trim2Anno2022.pdf",
+                      "name": "Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 2 Anno 2022 Pubblicato il 29/10/2022(233,94 KB) Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 2 Anno 2022 Pubblicato il 29/10/2022(233,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 1 Anno 2022 Pubblicato il 29/10/2022(329,79 KB) Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 1 Anno 2022 Pubblicato il 29/10/2022(329,79 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/CertificazioneTempiPagamentoNOCARADcpm22-9-14Trim1Anno2022.pdf",
+                      "name": "Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 1 Anno 2022 Pubblicato il 29/10/2022(329,79 KB) Certificazione Tempi Pagamento NOCARA Dcpm 22-9-14 Trim 1 Anno 2022 Pubblicato il 29/10/2022(329,79 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182139"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no act of concession in 2025\u20132026 (data updated on 2026-12-18)"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182116"
+          ],
+          "editions": [],
+          "without_period": [
+            "Pianta Organica Personale Dipendente Pubblicato il 04/05/2016(9,49 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182110"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182142"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182171"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Avviso Finanziamento Manutenzione Straordinaria Viabilit\u00E0 Centro Storico Pubblicato il 31/07/2023(92,79 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/AvvisoContributo_5000-RifAnnualit2023.pdf",
+                      "name": "Avviso Finanziamento Manutenzione Straordinaria Viabilit\u00E0 Centro Storico Pubblicato il 31/07/2023(92,79 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma opere pubbliche 2021-2023 Pubblicato il 01/09/2021(302,59 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/CC-2021-00007edAllegato.pdf",
+                      "name": "Programma opere pubbliche 2021-2023 Pubblicato il 01/09/2021(302,59 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Avviso di finanziamento ex DPCM 17 luglio 2020. Pubblicato il 23/08/2021(83,37 KB) Avviso di finanziamento ex DPCM 17 luglio 2020. Pubblicato il 23/08/2021(83,37 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/Prot_N_686-2021AvvisoContributo_8000-RifAnnualit2020.pdf",
+                      "name": "Avviso di finanziamento ex DPCM 17 luglio 2020. Pubblicato il 23/08/2021(83,37 KB) Avviso di finanziamento ex DPCM 17 luglio 2020. Pubblicato il 23/08/2021(83,37 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Avviso di finanziamento ex DPCM 17 luglio 2020-. Pubblicato il 23/08/2021(83,13 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/Prot_N_687-2021AvvisoContributo_8000-RifAnnualit2021.pdf",
+                      "name": "Avviso di finanziamento ex DPCM 17 luglio 2020-. Pubblicato il 23/08/2021(83,13 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Avviso di finanziamento ex art 30, comma 14-bis, decreto legge N.34-2019. Pubblicato il 23/08/2021(72,24 KB) Avviso di finanziamento ex art 30, comma 14-bis, decreto legge N.34-2019. Pubblicato il 23/08/2021(72,24 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nocara.cs.it/portals/1685/SiscomArchivio/8/Prot_N_685-2021AvvisoContributo_InterventiMessainsicurezza.pdf",
+                      "name": "Avviso di finanziamento ex art 30, comma 14-bis, decreto legge N.34-2019. Pubblicato il 23/08/2021(72,24 KB) Avviso di finanziamento ex art 30, comma 14-bis, decreto legge N.34-2019. Pubblicato il 23/08/2021(72,24 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Avviso di finanziamento Pubblicato il 09/04/2019(78,92 KB)",
+            "AVVSO DI FINANZIAMENTO. Decreto legge 30 aprile 2019, n. 34 Pubblicato il 20/11/2019(432,68 KB)",
+            "Pubblicit\u00E0 finanziamento Messa in sicurezza spazi pubblici Pubblicato il 13/05/2020(256,17 KB)",
+            "Avviso di finanziamento opera pubblica Pubblicato il 16/09/2020(83,92 KB)",
+            "Avviso di finanziamento opera pubblica - Pubblicato il 17/02/2021(78,34 KB)",
+            "Avviso Contributo Interventi Messa in Sicurezza Patrimonio Comunale Pubblicato il 10/07/2023(71,71 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182077"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182078"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182096",
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182151",
+            "https://www.comune.nocara.cs.it/Home/Menu?IDDettaglio=182120"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "078087",
       "name": "Oriolo",
       "platform": "siscom",
       "transparency_url": "https://www.comune.oriolo.cs.it/Home/Menu?IDVoceMenu=185709",
-      "discovered_at": "2026-12-21T10:29:25+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:17:35+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185796"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185796"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section page is not a listing the adapter knows"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185827"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185804"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno di Riferimento 2026 Pubblicato il 24/09/2026(201,73 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.oriolo.cs.it/portals/1704/SiscomArchivio/8/Anno%20di%20Riferimento%202026.pdf",
+                      "name": "Anno di Riferimento 2026 Pubblicato il 24/09/2026(201,73 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno di Riferimento 2025 Pubblicato il 24/09/2026(203,99 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.oriolo.cs.it/portals/1704/SiscomArchivio/8/Anno%20di%20Riferimento%202025.pdf",
+                      "name": "Anno di Riferimento 2025 Pubblicato il 24/09/2026(203,99 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno di Riferimento 2024 Pubblicato il 24/09/2026(203,65 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.oriolo.cs.it/portals/1704/SiscomArchivio/8/Anno%20di%20Riferimento%202024.pdf",
+                      "name": "Anno di Riferimento 2024 Pubblicato il 24/09/2026(203,65 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185842"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025/2027 Pubblicato il 02/04/2025(709,88 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.oriolo.cs.it/portals/1704/SiscomArchivio/8/PIAO_009.pdf",
+                      "name": "PIAO 2025/2027 Pubblicato il 02/04/2025(709,88 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE(PIAO)-ART.6,D.L.n.80/2021-23-25 Pubblicato il 13/09/2023(1,07 MB)",
+            "DECRETO SINDACALE N.3/2023 Pubblicato il 03/04/2023(43,77 KB)",
+            "DECRETO Pubblicato il 24/02/2022(44,85 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185768"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185798"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185836"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PT OOPP 2023-2025 - FORNITURE E SERVIZI 2023-2024 Pubblicato il 17/03/2023(535,51 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.oriolo.cs.it/portals/1704/SiscomArchivio/8/PTOOPP2023-2025-SERVIZIEFORNITURE2023-2024.pdf",
+                      "name": "PT OOPP 2023-2025 - FORNITURE E SERVIZI 2023-2024 Pubblicato il 17/03/2023(535,51 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185735"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB) Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.oriolo.cs.it/portals/1704/SiscomArchivio/8/dichiarazionesostitutiva_015.pdf",
+                      "name": "Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB) Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185736"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB) Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.oriolo.cs.it/portals/1704/SiscomArchivio/8/dichiarazionesostitutiva_016.pdf",
+                      "name": "Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB) Dichiarazione Responsabile Amministrazione Trasparente Pubblicato il 27/12/2023(17,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185755",
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185807",
+            "https://www.comune.oriolo.cs.it/Home/Menu?IDDettaglio=185777"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONFERMA PIAO 2025/2027 - ANNO 2026 Pubblicato il 02/02/2026(141,25 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.oriolo.cs.it/portals/1704/SiscomArchivio/8/Delibera27.pdf",
+                      "name": "CONFERMA PIAO 2025/2027 - ANNO 2026 Pubblicato il 02/02/2026(141,25 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025/2027 Pubblicato il 02/04/2025(709,88 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.oriolo.cs.it/portals/1704/SiscomArchivio/8/PIAO_010.pdf",
+                      "name": "PIAO 2025/2027 Pubblicato il 02/04/2025(709,88 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE(PIAO)-ART.6,D.L.n.80/2021-23-25 Pubblicato il 13/09/2023(1,07 MB)",
+            "ADOZIONE DEL PIANO INTEGRATO DI ATTIVITA\u0027 E ORGANIZZAZIONE(PIAO)-ART.6,D.L.n.80/2021-23-25 Pubblicato il 13/09/2023(1,07 MB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "078092",

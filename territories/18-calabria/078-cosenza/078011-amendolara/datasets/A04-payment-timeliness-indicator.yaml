@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Amendolara"
 landing_page: https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175939
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022-Q3"
+    distributions:
+      - url: https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CertificazioneTempiPagamentoAMENDOLARADcpm22-9-14Trim3Anno2022.pdf
+        declared_format: PDF
+  - period: "2022-Q2"
+    distributions:
+      - url: https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CertificazioneTempiPagamentoAmendolaraDcpm22-9-14Trim2Anno2022.pdf
+        declared_format: PDF
+  - period: "2022-Q1"
+    distributions:
+      - url: https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CertificazioneTempiPagamentoAMENDOLARADcpm22-9-14Trim1Anno2022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-18
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

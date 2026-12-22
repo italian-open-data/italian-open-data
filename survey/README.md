@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-21 19:50 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-22 00:01 UTC · 7893 municipalities · platforms catalog v0.4 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,18 +10,18 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 3613 | 46 % |
+| Known transparency platform | 3615 | 46 % |
 | Unknown platform: to study | 1519 | 19 % |
-| No 'Amministrazione trasparente' link found | 327 | 4 % |
+| No 'Amministrazione trasparente' link found | 328 | 4 % |
 | robots.txt forbids automated access | 1370 | 17 % |
-| Website unreachable | 1064 | 13 % |
+| Website unreachable | 1061 | 13 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3086 | – |
-| Halley Informatica (`halley`) | 2118 | planned |
+| *not recognised* | 3084 | – |
+| Halley Informatica (`halley`) | 2120 | planned |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 709 | available |
 | Siscom (`siscom`) | 677 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 343 | available |
@@ -50,15 +50,15 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 4024 | – |
-| Halley Informatica (hosted website) (`halley`) | 1061 | planned |
+| *not recognised* | 4022 | – |
+| Halley Informatica (hosted website) (`halley`) | 1062 | planned |
 | Municipium (Maggioli) (`municipium`) | 1018 | planned |
 | WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 748 | planned |
 | WordPress (other theme) (`wordpress`) | 398 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 361 | none |
 | Drupal (`drupal`) | 151 | none |
 | Siscom (`siscom`) | 82 | planned |
-| Joomla (`joomla`) | 47 | none |
+| Joomla (`joomla`) | 48 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 
 ## To study (unknown platform or problems)
@@ -3221,7 +3221,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 067031 | Nereto | robots blocked | [nereto.halleyegov.it](https://nereto.halleyegov.it/amministrazione/trasparenza/trasparenza.html) | platform: halley | transparency page: robots.txt forbids automated access |
 | 067032 | Notaresco | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
 | 067033 | Penna Sant'Andrea | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 067036 | Rocca Santa Maria | website unreachable | – | server: aruba-proxy | website: HTTP 301 |
+| 067036 | Rocca Santa Maria | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
 | 067037 | Roseto Degli Abruzzi | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
 | 067038 | Sant' Egidio alla Vibrata | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
 | 067042 | Torano Nuovo | no transparency link | – | server: nginx | the home page is built by JavaScript: it has no link a program can follow |
@@ -3290,7 +3290,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 069077 | Roio del Sangro | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 069078 | Rosello | website unreachable | – | – | website: the address does not exist (DNS) |
 | 069081 | San Giovanni Teatino | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
-| 069085 | Sant'Eusanio del Sangro | website unreachable | – | server: Microsoft-IIS/10.0 | website: HTTP 302 |
 | 069089 | Taranta Peligna | unknown platform | [amministrazione-trasparente.comune.tarantapeligna.ch.it](https://amministrazione-trasparente.comune.tarantapeligna.ch.it/) | WordPress 7.2 | – |
 | 069092 | Tornareccio | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
 | 069093 | Torrebruna | robots blocked | – | platform: halley | website: robots.txt forbids automated access (platform recognised from robots.txt and the Server header) |
@@ -4279,7 +4278,6 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 117006 | Gesturi | website unreachable | – | – | website: no answer within 25 s |
 | 117008 | Guspini | unknown platform | [www.comune.guspini.su.it](https://www.comune.guspini.su.it/it/menu/amministrazione-trasparente-375741) | www.comune.guspini.su.it | – |
 | 117011 | Pabillonis | unknown platform | [nziweb.comune.it](https://nziweb.comune.it/Pabillonis/AmministrazioneTrasparente/AmministrazioneTrasparente) | nziweb.comune.it | – |
-| 117012 | Pauli Arbarei | website unreachable | – | – | website: HTTP 301 |
 | 117013 | Samassi | website unreachable | – | – | website: no answer within 25 s |
 | 117014 | San Gavino Monreale | website unreachable | – | – | website: no answer within 25 s |
 | 117016 | Sardara | website unreachable | – | – | website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid) |
@@ -9914,7 +9912,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 067033 | Penna Sant'Andrea | [www.comune.pennasantandrea.te.it](https://www.comune.pennasantandrea.te.it/) | halley | halley | planned |
 | 067034 | Pietracamela | [www.comune.pietracamela.te.it](https://www.comune.pietracamela.te.it/) | – | halley | planned |
 | 067035 | Pineto | [www.comune.pineto.te.it](https://www.comune.pineto.te.it/) | opencity | halley | planned |
-| 067036 | Rocca Santa Maria | [www.comune.roccasantamaria.te.it](https://www.comune.roccasantamaria.te.it/) | – | – | – |
+| 067036 | Rocca Santa Maria | [www.roccasm.it](https://www.roccasm.it/) | – | – | – |
 | 067037 | Roseto Degli Abruzzi | [www.comune.roseto.te.it](https://www.comune.roseto.te.it/) | – | – | – |
 | 067038 | Sant' Egidio alla Vibrata | [www.comune.santegidioallavibrata.te.it](https://www.comune.santegidioallavibrata.te.it/) | – | – | – |
 | 067039 | Sant'Omero | [comune.santomero.te.it](https://comune.santomero.te.it/) | wordpress | halley | planned |
@@ -10056,7 +10054,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 069082 | San Martino sulla Marrucina | [www.sanmartinosm.it](https://www.sanmartinosm.it/hh/index.php) | – | halley | planned |
 | 069083 | San Salvo | [comune.sansalvo.ch.it](https://comune.sansalvo.ch.it/) | – | apkappa-hypersic | available |
 | 069084 | Santa Maria Imbaro | [comune.santamariaimbaro.ch.it](https://comune.santamariaimbaro.ch.it/) | – | halley | planned |
-| 069085 | Sant'Eusanio del Sangro | [www.comune.santeusaniodelsangro.chieti.it](https://www.comune.santeusaniodelsangro.chieti.it/) | – | – | – |
+| 069085 | Sant'Eusanio del Sangro | [halleyweb.com](http://halleyweb.com/c069085/hh/index.php) | halley | halley | planned |
 | 069086 | San Vito Chietino | [www.comune.sanvitochietino.ch.it](https://www.comune.sanvitochietino.ch.it/it/) | municipium | apkappa-hypersic | available |
 | 069087 | Scerni | [www.comunediscerni.com](https://www.comunediscerni.com/c069087/po/il-comune-informa.php?x=) | – | halley | planned |
 | 069088 | Schiavi Di Abruzzo | [www.comune.schiavidiabruzzo.ch.it](https://www.comune.schiavidiabruzzo.ch.it/it) | municipium | apkappa-hypersic | available |
@@ -12132,7 +12130,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | 117009 | Las Plassas | [www.comune.lasplassas.su.it](https://www.comune.lasplassas.su.it/) | – | siscom | available |
 | 117010 | Lunamatrona | [www.comune.lunamatrona.ca.it](https://www.comune.lunamatrona.ca.it/) | – | siscom | available |
 | 117011 | Pabillonis | [www.comune.pabillonis.vs.it](https://www.comune.pabillonis.vs.it/) | wordpress-agid | – | – |
-| 117012 | Pauli Arbarei | [www.comune.pauliarbarei.su.it](https://www.comune.pauliarbarei.su.it/) | – | – | – |
+| 117012 | Pauli Arbarei | [www.comune.pauliarbarei.su.it](https://www.comune.pauliarbarei.su.it/it/) | joomla | halley | planned |
 | 117013 | Samassi | [www.comune.samassi.ca.it](https://www.comune.samassi.ca.it/) | – | – | – |
 | 117014 | San Gavino Monreale | [www.comune.sangavinomonreale.su.it](https://www.comune.sangavinomonreale.su.it/) | – | – | – |
 | 117015 | Sanluri | [www.comune.sanluri.su.it](https://www.comune.sanluri.su.it/) | wordpress-agid | wordpress-agid | available |

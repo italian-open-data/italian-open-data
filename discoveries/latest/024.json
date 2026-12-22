@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2032,10 +2032,10 @@
       "name": "Asigliano Veneto",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://portale.comune.asigliano-veneto.vi.it/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-21T12:50:27+00:00",
+      "discovered_at": "2026-12-22T01:20:08+00:00",
       "problem": "transparency root: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": []
     },
@@ -12695,10 +12695,10 @@
       "name": "Orgiano",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://portale.comune.orgiano.vi.it/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-21T12:50:31+00:00",
+      "discovered_at": "2026-12-22T01:20:11+00:00",
       "problem": "transparency root: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": []
     },
@@ -12707,10 +12707,10 @@
       "name": "Poiana Maggiore",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://portale.comune.poiana-maggiore.vi.it/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-21T12:50:33+00:00",
+      "discovered_at": "2026-12-22T01:20:15+00:00",
       "problem": "transparency root: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": []
     },
@@ -15211,10 +15211,10 @@
       "name": "Sossano",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://portale.comune.sossano.vi.it/portale/trasparenza/trasparenzaamministrativa.aspx",
-      "discovered_at": "2026-12-21T12:50:57+00:00",
+      "discovered_at": "2026-12-22T01:20:18+00:00",
       "problem": "transparency root: no answer within 25 s",
       "reason": "unreachable",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": []
     }

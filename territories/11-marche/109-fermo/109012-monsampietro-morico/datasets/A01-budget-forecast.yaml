@@ -11,7 +11,7 @@ documented: false
 editions:
   - period: "2026"
     distributions:
-      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797857112
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797901064
         declared_format: PDF
       - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2026.pdf
         declared_format: PDF
@@ -19,7 +19,7 @@ editions:
         declared_format: PDF
   - period: "2025"
     distributions:
-      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797857115
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797901067
         declared_format: PDF
       - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2025.pdf
         declared_format: PDF
@@ -36,5 +36,5 @@ editions:
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

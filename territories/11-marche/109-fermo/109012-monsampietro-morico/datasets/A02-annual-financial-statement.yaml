@@ -11,7 +11,7 @@ documented: false
 editions:
   - period: "2025"
     distributions:
-      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797857121
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797901073
         declared_format: PDF
       - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2025.pdf
         declared_format: PDF
@@ -19,7 +19,7 @@ editions:
         declared_format: PDF
   - period: "2024"
     distributions:
-      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797857124
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797901077
         declared_format: PDF
       - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2024-1.pdf
         declared_format: PDF
@@ -27,7 +27,7 @@ editions:
         declared_format: PDF
   - period: "2023"
     distributions:
-      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797857127
+      - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797901080
         declared_format: PDF
       - url: https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/4.-Parere-su-Rendiconto-2023.pdf
         declared_format: PDF
@@ -36,5 +36,5 @@ editions:
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

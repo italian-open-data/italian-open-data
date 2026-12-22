@@ -8,7 +8,7 @@ ISTAT 109012 · Province of Fermo · Marche · small municipality
 |---|---|---|---|
 | 7.9 | 12.5 % | 26.7 % | 3 / 39 |
 
-Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 01:21 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -51,19 +51,19 @@ Method v0.2 · reference date 2026-12-21 · links checked 2026-12-21 22:40 UTC �
 | A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-DELLORGANO-DI-REVISORE.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/NOTA-INTEGRATIVA.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PROSPETTO-DIMOSTRATIVO-DEL-RISPETTO-DEI-VINCOLI-DI-INDEBITAMENTO-DEGLI-ENTI-LOCALI-ESERCIZIO-2024.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797857115> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-2.pdf?t=1797901067> | blocked_by_robots | 2026-12-22 |
 | A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2025.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-REVISORE.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797857112> | blocked_by_robots | 2026-12-21 |
+| A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Approvazione-bilancio-di-previsione-2026-2028.pdf?t=1797901064> | blocked_by_robots | 2026-12-22 |
 | A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Nota_integrativa_previsione_2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A01 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/PARERE-REVISORE-VERBALE-N.-14-DEL-19.12.2025-BILANCIO-PREVISIONE-2026-2028.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797857127> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2023.pdf?t=1797901080> | blocked_by_robots | 2026-12-22 |
 | A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/4.-Parere-su-Rendiconto-2023.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/stampe_bilancio_2023.zip> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797857124> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/approvazione-rendiconto-2024.pdf?t=1797901077> | blocked_by_robots | 2026-12-22 |
 | A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2024-1.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/parere-revisore-2024.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797857121> | blocked_by_robots | 2026-12-21 |
+| A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Delibera-copia-uso-amministrativo-3.pdf?t=1797901073> | blocked_by_robots | 2026-12-22 |
 | A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/Relazione-rendiconto-2025.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/presentazione-rendiconto-2025.pdf> | blocked_by_robots | 2026-12-21 |
 | A04 | <https://www.comune.monsampietromorico.fm.it/wp-content/blogs.dir/101/files/IV-trimestre-2022.pdf> | blocked_by_robots | 2026-12-21 |

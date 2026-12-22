@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -5280,12 +5280,650 @@
       "name": "Alfiano Natta",
       "platform": "siscom",
       "transparency_url": "https://www.comune.alfianonatta.al.it/Home/Menu?IDVoceMenu=110461",
-      "discovered_at": "2026-12-21T09:26:30+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:11:30+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110523"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110523"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110535"
+          ],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI 2021 - SECONDO SEMESTRE Pubblicato il 15/03/2022(61,24 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/Pagamenti2021-ComunediAlfianoNatta.pdf",
+                      "name": "PAGAMENTI 2021 - SECONDO SEMESTRE Pubblicato il 15/03/2022(61,24 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dati sui pagamenti primo semestre 2021 Pubblicato il 28/07/2021(35,31 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/Pagamenti2021-ComunediAlfianoNatta.CSV",
+                      "name": "dati sui pagamenti primo semestre 2021 Pubblicato il 28/07/2021(35,31 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "dati pagamenti 2020 Pubblicato il 09/06/2021(84,17 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/Pagamenti2020-ComunediAlfianoNatta.CSV",
+                      "name": "dati pagamenti 2020 Pubblicato il 09/06/2021(84,17 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2018",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti transazioni commerciali 2018 Pubblicato il 03/05/2019(236,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/ProspettoPagamentiDopoScadenza.xls",
+                      "name": "pagamenti transazioni commerciali 2018 Pubblicato il 03/05/2019(236,5 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI PAGAMENTI 2018 Pubblicato il 01/04/2019(60,43 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/Pagamenti2018-ComunediAlfianoNatta.CSV",
+                      "name": "DATI PAGAMENTI 2018 Pubblicato il 01/04/2019(60,43 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110537"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 4_2025 Pubblicato il 28/01/2026(160,06 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/ITP4_25.pdf",
+                      "name": "ITP 4_2025 Pubblicato il 28/01/2026(160,06 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ITP 3_2025 Pubblicato il 30/10/2025(170,05 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/ITP3_25.pdf",
+                      "name": "ITP 3_2025 Pubblicato il 30/10/2025(170,05 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ITP 2_2025 Pubblicato il 30/10/2025(169,57 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/ITP2_25.pdf",
+                      "name": "ITP 2_2025 Pubblicato il 30/10/2025(169,57 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 1\u00B0 trim 2024 Pubblicato il 30/04/2024(79,55 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/ITP1_24.pdf",
+                      "name": "ITP 1\u00B0 trim 2024 Pubblicato il 30/04/2024(79,55 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMP. PAGAMENTI 2023 Pubblicato il 31/01/2024(147,13 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/ITP2023.pdf",
+                      "name": "INDICATORE TEMP. PAGAMENTI 2023 Pubblicato il 31/01/2024(147,13 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ITP 2023 - MEF Pubblicato il 31/01/2024(166,25 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/Screenshot271.png",
+                      "name": "ITP 2023 - MEF Pubblicato il 31/01/2024(166,25 KB)",
+                      "format": "PNG"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "ITP 1_25 Pubblicato il 30/04/2025(192,4 KB)",
+            "ITP 4_24 Pubblicato il 07/04/2025(192,21 KB)",
+            "ITP 3_24 Pubblicato il 07/04/2025(192,34 KB)",
+            "ITP 2_24 Pubblicato il 07/04/2025(191,17 KB)",
+            "INDICATORE TEMP. PAGAMENTI 1-23 Pubblicato il 31/01/2024(79,67 KB)",
+            "INDICATORE TEMP. PAGAMENTI 2-23 Pubblicato il 31/01/2024(146,26 KB)",
+            "INDICATORE TEMP. PAGAMENTI 3-23 Pubblicato il 31/01/2024(145,86 KB)",
+            "INDICATORE TEMP. PAGAMENTI 4-23 Pubblicato il 31/01/2024(147,64 KB)",
+            "STOCK DEL DEBITO AL 31/12/2022 Pubblicato il 31/01/2024(192,39 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110522"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 3,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110498"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2025-2027 - DELIBERA DI APPROVAZIONE Pubblicato il 07/04/2025(276,22 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/_GC-2025-00014.PDF",
+                      "name": "P.I.A.O. 2025-2027 - DELIBERA DI APPROVAZIONE Pubblicato il 07/04/2025(276,22 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2025-2027 Pubblicato il 07/04/2025(277 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/PIAO_ALFIANONATTA_2025.pdf",
+                      "name": "P.I.A.O. 2025-2027 Pubblicato il 07/04/2025(277 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "conto annuale 2025 Pubblicato il 17/11/2026(97,15 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/modello_2025_C_357_1_RALN2.pdf",
+                      "name": "conto annuale 2025 Pubblicato il 17/11/2026(97,15 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2024-2026 Pubblicato il 06/05/2024(274,53 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/PIAO_ALFIANONATTA_2024_001.pdf",
+                      "name": "P.I.A.O. 2024-2026 Pubblicato il 06/05/2024(274,53 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2024-2026 -ALL A Pubblicato il 06/05/2024(213,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/AllegatoA_PIAO_ALFIANONATTA_001.pdf",
+                      "name": "P.I.A.O. 2024-2026 -ALL A Pubblicato il 06/05/2024(213,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2024-2026 - ALL B Pubblicato il 06/05/2024(514,02 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/AllegatoB_PIAO_ALFIANONATTA_001.pdf",
+                      "name": "P.I.A.O. 2024-2026 - ALL B Pubblicato il 06/05/2024(514,02 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "conto annuale 2024 Pubblicato il 17/11/2026(89,96 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/modello_2024_C_357_1_RALN2.pdf",
+                      "name": "conto annuale 2024 Pubblicato il 17/11/2026(89,96 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2023-2025 Pubblicato il 06/09/2023(312,06 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/GC-2023-00029_001.PDF",
+                      "name": "P.I.A.O. 2023-2025 Pubblicato il 06/09/2023(312,06 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO DELIBERA 29/2023 Pubblicato il 06/09/2023(935,62 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/GC-2023-00029-A1_001.PDF",
+                      "name": "ALLEGATO DELIBERA 29/2023 Pubblicato il 06/09/2023(935,62 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110500"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "SECONDO TRIM 2026 Pubblicato il 22/10/2026(39,08 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/_TrasparenzaPresenzeAssenze2_2026.pdf",
+                      "name": "SECONDO TRIM 2026 Pubblicato il 22/10/2026(39,08 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PRIMO TRIM 2026 Pubblicato il 22/10/2026(38,85 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/_TrasparenzaPresenzeAssenze1_26.pdf",
+                      "name": "PRIMO TRIM 2026 Pubblicato il 22/10/2026(38,85 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2025 ANNUALE Pubblicato il 22/10/2026(35,24 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/_TrasparenzaPresenzeAssenze2025.pdf",
+                      "name": "2025 ANNUALE Pubblicato il 22/10/2026(35,24 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110525"
+          ],
+          "editions": [],
+          "without_period": [
+            "elenco beni patrimoniali Pubblicato il 09/06/2021(63,74 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110540"
+          ],
+          "editions": [
+            {
+              "period": "2017",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE 2017/2019 OO.PP. Pubblicato il 03/01/2019(614,36 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/Attidiprogrammazionedelleoperepubbliche.pdf",
+                      "name": "PROGRAMMA TRIENNALE 2017/2019 OO.PP. Pubblicato il 03/01/2019(614,36 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "opere pubbliche BDAP Pubblicato il 03/01/2019(10,85 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110479"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110480"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RELAZIONE FINE LAVORI LOTTA ZANZARE ANNO 2018 Pubblicato il 03/01/2019(1,8 MB) \u00B7 Informazioni ambientali",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/2018-0002307-A01.pdf",
+                      "name": "RELAZIONE FINE LAVORI LOTTA ZANZARE ANNO 2018 Pubblicato il 03/01/2019(1,8 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110484",
+            "https://www.comune.alfianonatta.al.it/Home/Menu?IDDettaglio=110507"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2025-2027 Pubblicato il 07/04/2025(277 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/PIAO_ALFIANONATTA_2025.pdf",
+                      "name": "P.I.A.O. 2025-2027 Pubblicato il 07/04/2025(277 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2025-2027 - ALL A Pubblicato il 07/04/2025(199,68 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/AllegatoA_PIAO_ALFIANONATTA_005.pdf",
+                      "name": "P.I.A.O. 2025-2027 - ALL A Pubblicato il 07/04/2025(199,68 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2025-2027 - DELIBERA DI APPROVAZIONE Pubblicato il 07/04/2025(276,22 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/_GC-2025-00014.PDF",
+                      "name": "P.I.A.O. 2025-2027 - DELIBERA DI APPROVAZIONE Pubblicato il 07/04/2025(276,22 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2024-2026 Pubblicato il 06/05/2024(274,53 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/PIAO_ALFIANONATTA_2024_002.pdf",
+                      "name": "P.I.A.O. 2024-2026 Pubblicato il 06/05/2024(274,53 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2024-2026 - ALL A Pubblicato il 06/05/2024(213,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/AllegatoA_PIAO_ALFIANONATTA_002.pdf",
+                      "name": "P.I.A.O. 2024-2026 - ALL A Pubblicato il 06/05/2024(213,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2024-2026 - ALL B Pubblicato il 06/05/2024(514,02 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/AllegatoB_PIAO_ALFIANONATTA_002.pdf",
+                      "name": "P.I.A.O. 2024-2026 - ALL B Pubblicato il 06/05/2024(514,02 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2023-2025 Pubblicato il 06/09/2023(312,06 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alfianonatta.al.it/portals/1316/SiscomArchivio/8/GC-2023-00029_002.PDF",
+                      "name": "P.I.A.O. 2023-2025 Pubblicato il 06/09/2023(312,06 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "006007",
@@ -10429,10 +11067,10 @@
       "name": "Bosco Marengo",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmsboscomarengo/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-21T12:49:05+00:00",
+      "discovered_at": "2026-12-22T01:19:02+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": [
         {
@@ -12432,10 +13070,10 @@
       "name": "Carbonara Scrivia",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmscarbonarascrivia/portale/gente77/consultaanticorruzione.aspx?P=6300",
-      "discovered_at": "2026-12-21T12:49:05+00:00",
+      "discovered_at": "2026-12-22T01:19:03+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": [
         {
@@ -86410,10 +87048,10 @@
       "name": "Tassarolo",
       "platform": "apkappa-hypersic",
       "transparency_url": "https://servizionline.hspromilaprod.hypersicapp.net/cmstassarolo/listaservizi.aspx?U=1\u0026S=500",
-      "discovered_at": "2026-12-21T12:49:08+00:00",
+      "discovered_at": "2026-12-22T01:19:03+00:00",
       "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
       "reason": "incomplete",
-      "failures": 4,
+      "failures": 5,
       "reader_version": 1,
       "datasets": [
         {

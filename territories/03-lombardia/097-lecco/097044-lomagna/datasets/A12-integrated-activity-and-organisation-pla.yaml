@@ -5,12 +5,12 @@
 expected: A12
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://lomagna.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/igrid/2290
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Publications found, but their titles give no period (e.g. 'INTEGRAZIONE DELLA SOTTOSEZIONE RISCHI CORRUTTIVI E TRASPARENZA DEL PIANO INTEGRATO DI AZIONE E ORGANIZZAZIONE'): set the periods by hand. Adapter note: first page of 3 read (newest publications). Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Amendolara"
 landing_page: https://www.comune.amendolara.cs.it/Home/Menu?IDDettaglio=175931
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC_N_12_del_20-08-2024_Consuntivo2023Amendolara.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC_N_3_del_09-04-2024_Consuntivo2022Amendolara.PDF
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.amendolara.cs.it/portals/1661/SiscomArchivio/8/CC-2021-00008edAllegati.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-18
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-18: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

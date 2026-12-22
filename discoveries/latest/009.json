@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:28:59+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -966,12 +966,1006 @@
       "name": "Altare",
       "platform": "siscom",
       "transparency_url": "https://www.comune.altare.sv.it/Home/Menu?IDVoceMenu=160275",
-      "discovered_at": "2026-12-21T09:33:46+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:12:52+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160382"
+          ],
+          "editions": [
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DUP SEMPLIFICATO 2019.2021 Pubblicato il 06/08/2018(19,84 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DUPSEMPLIFICATO20192021ALTARE.pdf",
+                      "name": "DUP SEMPLIFICATO 2019.2021 Pubblicato il 06/08/2018(19,84 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2018",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "APPROVAZIONE DUP ANNI 2018-2019 E 2020 Pubblicato il 16/10/2017(3,86 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/CC45_17APPROVAZIONEDUP2018_2019_2020.pdf",
+                      "name": "APPROVAZIONE DUP ANNI 2018-2019 E 2020 Pubblicato il 16/10/2017(3,86 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2017",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DUP AGGIORNATO A SEGUITO VARIZ 1 BP 2017_2019 Pubblicato il 21/06/2017(16,14 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DUPAGGIORNATODOPOVAR1_ALLEGATOALLADELCC24_2017.pdf",
+                      "name": "DUP AGGIORNATO A SEGUITO VARIZ 1 BP 2017_2019 Pubblicato il 21/06/2017(16,14 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO DI PREVISIONE 2017_2019 AGGIORNATO A SEGUITO DEL CC 23_2017 Pubblicato il 21/06/2017(13,42 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DELIBERACC23_2017_VAR1BP.pdf",
+                      "name": "BILANCIO DI PREVISIONE 2017_2019 AGGIORNATO A SEGUITO DEL CC 23_2017 Pubblicato il 21/06/2017(13,42 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DUP 2017_2019 (NOTA INTEGRATIVA) Pubblicato il 07/04/2017(5,05 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/CC_15_2017_NOTAINTEGRATIVADUP2017_2019.pdf",
+                      "name": "DUP 2017_2019 (NOTA INTEGRATIVA) Pubblicato il 07/04/2017(5,05 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BILANCIO PREVISIONE 2017_2019 Pubblicato il 07/04/2017(11,28 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/BILANCIO2017_2019.pdf",
+                      "name": "BILANCIO PREVISIONE 2017_2019 Pubblicato il 07/04/2017(11,28 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DUP AGGIORNATO A SEUITO VAR 2 AL BP17/19_DEL CC 40 Pubblicato il 31/07/2017(15,69 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DEL_CC_40_2017_VARIAZIONE2ALDUP.pdf",
+                      "name": "DUP AGGIORNATO A SEUITO VAR 2 AL BP17/19_DEL CC 40 Pubblicato il 31/07/2017(15,69 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160382"
+          ],
+          "editions": [
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RENDICONTO 2016 E OGNI SUO ALLEGATO Pubblicato il 07/04/2017(9,86 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RENDICONTO2016.pdf",
+                      "name": "RENDICONTO 2016 E OGNI SUO ALLEGATO Pubblicato il 07/04/2017(9,86 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2015",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONSUNTIVO 2015 Pubblicato il 16/12/2016(167,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/CONSUNTIVO2015.pdf",
+                      "name": "CONSUNTIVO 2015 Pubblicato il 16/12/2016(167,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2014",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONSUNTIVO 2014 Pubblicato il 21/03/2017(168,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/consuntivo2014.pdf",
+                      "name": "CONSUNTIVO 2014 Pubblicato il 21/03/2017(168,56 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160420"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti 2023 Pubblicato il 20/05/2024(237,14 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Pagamenti2023-ComunediAltare.CSV",
+                      "name": "pagamenti 2023 Pubblicato il 20/05/2024(237,14 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti 2022 Pubblicato il 20/05/2024(215,23 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Pagamenti2022-ComunediAltare.CSV",
+                      "name": "pagamenti 2022 Pubblicato il 20/05/2024(215,23 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PAGAMENTI 2021 Pubblicato il 30/05/2022(199,71 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Pagamenti2021-ComunediAltare.CSV",
+                      "name": "PAGAMENTI 2021 Pubblicato il 30/05/2022(199,71 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160390"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 3\u00B0 TRIMESTRE 2026 Pubblicato il 09/10/2026(439,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ITP_III_trimestre_2026_signed.pdf",
+                      "name": "ITP 3\u00B0 TRIMESTRE 2026 Pubblicato il 09/10/2026(439,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP 2 TRIMESTRE 2026 Pubblicato il 14/07/2026(257,2 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/II_trimestre-signed.pdf",
+                      "name": "ITP 2 TRIMESTRE 2026 Pubblicato il 14/07/2026(257,2 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ITP I TRIMESTRE 2026 Pubblicato il 13/04/2026(227,54 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ITP_Itrimestre_2026_signed.pdf",
+                      "name": "ITP I TRIMESTRE 2026 Pubblicato il 13/04/2026(227,54 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "STOK DEBITO AL 31122022 E TEMPI MEDI RIT PAGAMENTI Pubblicato il 22/02/2023(93,33 KB)",
+            "tempestivita pagamenti dal 01/01/2020 al 28/10/2020 Pubblicato il 28/10/2020(146,48 KB)",
+            "Tempestivit\u00E0 pagamenti Pubblicato il 14/12/2016(122,98 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160381"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "PDF"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160358"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 26_28 Pubblicato il 19/06/2026(528,32 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIAOAltare2026_2028_001.pdf",
+                      "name": "PIAO 26_28 Pubblicato il 19/06/2026(528,32 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO PIAO26_28 Pubblicato il 19/06/2026(111,05 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/AllegatoAPIAOPianodelleAzioniPositive2026_2028_001.pdf",
+                      "name": "ALLEGATO PIAO26_28 Pubblicato il 19/06/2026(111,05 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO PIAO_26_28 Pubblicato il 19/06/2026(127,34 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/AllegatoBPianodellaFormazione2026_2028_002.pdf",
+                      "name": "ALLEGATO PIAO_26_28 Pubblicato il 19/06/2026(127,34 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA PAIO 26_28 Pubblicato il 19/06/2026(1,1 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DGC_17_30MAR2026_APPRPIAO26_28_001.pdf",
+                      "name": "DELIBERA PAIO 26_28 Pubblicato il 19/06/2026(1,1 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MODIFICA PIAO 2025-2027 Pubblicato il 14/07/2025(1,54 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DGC_78_11072025_MODIFICA_PIAO_25_27.pdf",
+                      "name": "MODIFICA PIAO 2025-2027 Pubblicato il 14/07/2025(1,54 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 25_27 Pubblicato il 04/03/2025(5,51 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/DGC_15_31012025_PIAO_2025-2027_002.pdf",
+                      "name": "PIAO 25_27 Pubblicato il 04/03/2025(5,51 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DGC_27_15032024_PIAO_2024_2026 Pubblicato il 11/04/2025(2,64 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIAO_2024_2026.pdf",
+                      "name": "DGC_27_15032024_PIAO_2024_2026 Pubblicato il 11/04/2025(2,64 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "DELIBERA APPROVAZIONE VARIAZIONE PIANTA ORGANICA Pubblicato il 14/12/2016(526,92 KB)",
+            "Approvazione variazione pianta organica personale comunale Pubblicato il 14/12/2016(506,24 KB)",
+            "PIANO DEI FABBISGNI PERSONALE 23_25 Pubblicato il 04/01/2023(842,5 KB)",
+            "ALL 1 PIANO FORMAZIONE Pubblicato il 27/06/2023(99,52 KB)",
+            "ALL ANTICORRUZIONE Pubblicato il 27/06/2023(70,32 KB)",
+            "ALL 2 SEZIONE ANTICORRUZIONE Pubblicato il 27/06/2023(67,08 KB)",
+            "AAL3 SEZIONE ATICORRUZIONE Pubblicato il 27/06/2023(82,47 KB)",
+            "all4 sezione anticorruzione Pubblicato il 27/06/2023(22,41 KB)",
+            "ALL5 SEZIONE ANTICORRUZIONE Pubblicato il 27/06/2023(36,82 KB)",
+            "ALL6 SEZIONE ANTICORRUZIONE Pubblicato il 27/06/2023(319,67 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160352"
+          ],
+          "editions": [
+            {
+              "period": "2020",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "RILEVAZIONE PRESENZE MESE DI GENNAIO 2020 Pubblicato il 27/03/2020(33,59 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PERLAPA-Rilevazioneassenze.pdf",
+                      "name": "RILEVAZIONE PRESENZE MESE DI GENNAIO 2020 Pubblicato il 27/03/2020(33,59 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONI ASSENZE PERIODO GENNAIO_SETTEMBRE 2020 Pubblicato il 26/10/2020(1,48 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASENZEPERIODOGENNAIO_SETTEMBRE2020.pdf",
+                      "name": "RILEVAZIONI ASSENZE PERIODO GENNAIO_SETTEMBRE 2020 Pubblicato il 26/10/2020(1,48 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ASSENZE MSE DI OTTOBRE 2020 Pubblicato il 09/11/2020(193,58 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEOTTOBRE2020.pdf",
+                      "name": "ASSENZE MSE DI OTTOBRE 2020 Pubblicato il 09/11/2020(193,58 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "rielvazione assenze novembre 2020 Pubblicato il 15/12/2020(218,65 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/rilevazioneassenze.pdf",
+                      "name": "rielvazione assenze novembre 2020 Pubblicato il 15/12/2020(218,65 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ASSENZE MESE DI GENNAIO 2019 Pubblicato il 14/02/2019(216,83 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEMESEDIGENNAIO2019.pdf",
+                      "name": "ASSENZE MESE DI GENNAIO 2019 Pubblicato il 14/02/2019(216,83 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE MESE DI FEBBRAIO 2019 Pubblicato il 05/03/2019(207,68 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEMESEDIFEBBRAIO2019.pdf",
+                      "name": "RILEVAZIONE ASSENZE MESE DI FEBBRAIO 2019 Pubblicato il 05/03/2019(207,68 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE MESE DI MARZO 2019 Pubblicato il 05/04/2019(228,8 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RILEVAZIONEASSENZEMARZO2019.pdf",
+                      "name": "RILEVAZIONE ASSENZE MESE DI MARZO 2019 Pubblicato il 05/04/2019(228,8 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE MESE DI APRILE 2019 Pubblicato il 10/05/2019(222,65 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RILEVAZIONEASSENZEAPRILE2019.pdf",
+                      "name": "RILEVAZIONE ASSENZE MESE DI APRILE 2019 Pubblicato il 10/05/2019(222,65 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE MEGGIO 2019 Pubblicato il 05/06/2019(220,68 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RILEVAZIONEASSENZEMAGGIO2019.pdf",
+                      "name": "RILEVAZIONE ASSENZE MEGGIO 2019 Pubblicato il 05/06/2019(220,68 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE MESE DI GIUGNO 2019 Pubblicato il 05/07/2019(281,11 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RILEVAZIONEASSENZEMESEDIGIUGNO2019.pdf",
+                      "name": "RILEVAZIONE ASSENZE MESE DI GIUGNO 2019 Pubblicato il 05/07/2019(281,11 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE LUGLIO 2019 Pubblicato il 08/08/2019(269,85 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RILEVAZIONEASSENZEMESEDILUGLIO2019.pdf",
+                      "name": "RILEVAZIONE ASSENZE LUGLIO 2019 Pubblicato il 08/08/2019(269,85 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE AGOSTO 2019 Pubblicato il 12/09/2019(207,23 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RILEVAZIONEASSENZEAGOSTO2019.pdf",
+                      "name": "RILEVAZIONE ASSENZE AGOSTO 2019 Pubblicato il 12/09/2019(207,23 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE MESE DI SETTEMBRE 2019 Pubblicato il 08/10/2019(279,51 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZESETTEMBRE2019.pdf",
+                      "name": "RILEVAZIONE ASSENZE MESE DI SETTEMBRE 2019 Pubblicato il 08/10/2019(279,51 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ASSENZE MAESE DI OTTOBRE 2019 Pubblicato il 18/11/2019(247,04 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEOTTOBRE2019.pdf",
+                      "name": "ASSENZE MAESE DI OTTOBRE 2019 Pubblicato il 18/11/2019(247,04 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE RESENZE MESE DI NOVEMBRE 2019 Pubblicato il 30/12/2019(297,46 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PRESENZEMESEDINOVEMBRE2019.pdf",
+                      "name": "RILEVAZIONE RESENZE MESE DI NOVEMBRE 2019 Pubblicato il 30/12/2019(297,46 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RIEVAZIONE ASSENZE MESE DI DICEMBRE 2019 Pubblicato il 02/01/2020(279,99 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PRESENZEDICEMBRE2019.pdf",
+                      "name": "RIEVAZIONE ASSENZE MESE DI DICEMBRE 2019 Pubblicato il 02/01/2020(279,99 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2018",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "assenze gennaio 2018 Pubblicato il 05/02/2018(284,73 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/assenzegennaio2018.pdf",
+                      "name": "assenze gennaio 2018 Pubblicato il 05/02/2018(284,73 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "assenze febbraio 2018 Pubblicato il 01/03/2018(350,92 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/assenzefebbraio2018.pdf",
+                      "name": "assenze febbraio 2018 Pubblicato il 01/03/2018(350,92 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "rilevazione assenze marzo 2018 Pubblicato il 11/04/2018(234,15 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/assenzemarzo2018.pdf",
+                      "name": "rilevazione assenze marzo 2018 Pubblicato il 11/04/2018(234,15 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZA APRILE 2018 Pubblicato il 03/05/2018(205,27 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RILEVAZIONEASSENZEAPRILE2018.pdf",
+                      "name": "RILEVAZIONE ASSENZA APRILE 2018 Pubblicato il 03/05/2018(205,27 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ASSENZE MESE DI MAGGIO 2018 Pubblicato il 04/06/2018(224,4 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PRESENZEMAGGIO2018.pdf",
+                      "name": "ASSENZE MESE DI MAGGIO 2018 Pubblicato il 04/06/2018(224,4 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE MEDE DI GIUGNO 2018 Pubblicato il 05/07/2018(289,2 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEMESEDIGIUGNO2018.pdf",
+                      "name": "RILEVAZIONE ASSENZE MEDE DI GIUGNO 2018 Pubblicato il 05/07/2018(289,2 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ASSENZE MESE DI LUGLIO 2018 Pubblicato il 08/08/2018(165,17 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEMESEDILUGLIO2018.pdf",
+                      "name": "ASSENZE MESE DI LUGLIO 2018 Pubblicato il 08/08/2018(165,17 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ASSENZE MESE DI AGOSTO 2018 Pubblicato il 17/09/2018(200,07 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEAGOSTO2018.pdf",
+                      "name": "ASSENZE MESE DI AGOSTO 2018 Pubblicato il 17/09/2018(200,07 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ASSENZE MESE DI SETTEMBRE 2018 Pubblicato il 02/10/2018(247,69 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEMESEDISETTEMBRE2018.pdf",
+                      "name": "ASSENZE MESE DI SETTEMBRE 2018 Pubblicato il 02/10/2018(247,69 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ASSENZE MESE DI OTTOBRE 2018 Pubblicato il 07/11/2018(212,98 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEMESEDIOTTOBRE2018.pdf",
+                      "name": "ASSENZE MESE DI OTTOBRE 2018 Pubblicato il 07/11/2018(212,98 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RILEVAZIONE ASSENZE NOVEMBRE 2018 Pubblicato il 04/12/2018(203,8 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/RILEVAZIONEASSENZENOVEMBRE2018.pdf",
+                      "name": "RILEVAZIONE ASSENZE NOVEMBRE 2018 Pubblicato il 04/12/2018(203,8 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ASSENZE MESE DI DICEMBRE 2018 Pubblicato il 10/01/2019(226,25 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/ASSENZEMESEDIDICEMBRE2018.pdf",
+                      "name": "ASSENZE MESE DI DICEMBRE 2018 Pubblicato il 10/01/2019(226,25 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160384"
+          ],
+          "editions": [
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto patrimonio 2016 Pubblicato il 15/03/2017(57,75 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Patrimonio2016.pdf",
+                      "name": "conto patrimonio 2016 Pubblicato il 15/03/2017(57,75 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "inventario 2016 Pubblicato il 15/03/2017(207,39 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/inve_generale_2016.PDF",
+                      "name": "inventario 2016 Pubblicato il 15/03/2017(207,39 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2015",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto patrimoniale 2015 Pubblicato il 15/03/2017(58,05 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Patrimonio2015.pdf",
+                      "name": "conto patrimoniale 2015 Pubblicato il 15/03/2017(58,05 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "inventario 2015 Pubblicato il 15/03/2017(208,19 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/inve_generale_2015.PDF",
+                      "name": "inventario 2015 Pubblicato il 15/03/2017(208,19 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2014",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto del patrimonio 2014 Pubblicato il 21/03/2017(59,53 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/Patrimonio2014.pdf",
+                      "name": "conto del patrimonio 2014 Pubblicato il 21/03/2017(59,53 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "inventario 2014 Pubblicato il 21/03/2017(208,64 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/inve2014.PDF",
+                      "name": "inventario 2014 Pubblicato il 21/03/2017(208,64 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160428"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE OOPP 2023/2025 Pubblicato il 26/06/2023(335,99 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIANOTRIENNALEOOPP2023-2025.pdf",
+                      "name": "PROGRAMMA TRIENNALE OOPP 2023/2025 Pubblicato il 26/06/2023(335,99 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MODIFICA PROGRAMMA TRIENNALE OOPP 2023/2025 Pubblicato il 26/06/2023(760,56 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIANOTRIENNALEOOPP2023-2025MODIFICA.pdf",
+                      "name": "MODIFICA PROGRAMMA TRIENNALE OOPP 2023/2025 Pubblicato il 26/06/2023(760,56 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE OOPP 2019/2021 Pubblicato il 01/04/2019(911,89 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIANOTRIENNALEOOPP2019-2021.pdf",
+                      "name": "PROGRAMMA TRIENNALE OOPP 2019/2021 Pubblicato il 01/04/2019(911,89 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2018",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE OOPP 2018/2020 Pubblicato il 01/04/2019(461,94 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.altare.sv.it/portals/1576/SiscomArchivio/8/PIANOTRIENNALEOOPP2018-2020.pdf",
+                      "name": "PROGRAMMA TRIENNALE OOPP 2018/2020 Pubblicato il 01/04/2019(461,94 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160313"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160314"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160339",
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=222829",
+            "https://www.comune.altare.sv.it/Home/Menu?IDDettaglio=160362"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "009007",
@@ -8972,12 +9966,469 @@
       "name": "Erli",
       "platform": "siscom",
       "transparency_url": "https://www.comune.erli.sv.it/Home/Menu?IDVoceMenu=110022",
-      "discovered_at": "2026-12-21T09:34:12+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:13:04+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110084"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110084"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110096"
+          ],
+          "editions": [
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti - 3\u00B0 trimestre 2025 Pubblicato il 29/10/2025(3,3 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Pagamenti2025_3-ComunediErli.CSV",
+                      "name": "Dati sui pagamenti - 3\u00B0 trimestre 2025 Pubblicato il 29/10/2025(3,3 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti - 2\u00B0 trimestre 2025 Pubblicato il 29/10/2025(3,74 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Pagamenti2025_2-ComunediErli.CSV",
+                      "name": "Dati sui pagamenti - 2\u00B0 trimestre 2025 Pubblicato il 29/10/2025(3,74 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti - 1\u00B0 trimestre 2025 Pubblicato il 06/05/2025(4,91 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Pagamenti2025_1-Comune%20di%20Erli.CSV",
+                      "name": "Dati sui pagamenti - 1\u00B0 trimestre 2025 Pubblicato il 06/05/2025(4,91 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110098"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI - PRIMO/SECONDO/TERZO TRIMESTRE 2026 Pubblicato il 11/12/2026(10,18 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/pagamenti2026-11122026090924.pdf",
+                      "name": "INDICATORE TEMPESTIVITA\u0027 DEI PAGAMENTI - PRIMO/SECONDO/TERZO TRIMESTRE 2026 Pubblicato il 11/12/2026(10,18 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDICATORE TEMPESTIVITA\u0027\u0027 PAGAMENTI ANNO 2019 Pubblicato il 06/07/2020(94,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/indicatorepagamentianno2019-.doc",
+                      "name": "INDICATORE TEMPESTIVITA\u0027\u0027 PAGAMENTI ANNO 2019 Pubblicato il 06/07/2020(94,5 KB)",
+                      "format": "DOC"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110083"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 3,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110059"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DGC APPROVAZIONE PIAO 2025-2027 Pubblicato il 13/03/2025(35,4 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/GC-2025-00013_001.pdf",
+                      "name": "DGC APPROVAZIONE PIAO 2025-2027 Pubblicato il 13/03/2025(35,4 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025-2027 Pubblicato il 13/03/2025(35,4 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/GC-2025-00013_002.pdf",
+                      "name": "PIAO 2025-2027 Pubblicato il 13/03/2025(35,4 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DOTAZIONE ORGANICA ANNO 2024 Pubblicato il 17/08/2026(3,67 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2024_C_2891_1_RALN_T1.pdf",
+                      "name": "DOTAZIONE ORGANICA ANNO 2024 Pubblicato il 17/08/2026(3,67 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CONTO ANNUALE DEL PERSONALE 2024 Pubblicato il 17/08/2026(82,25 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/modello_2024_C_2891_1_RALN1_001.pdf",
+                      "name": "CONTO ANNUALE DEL PERSONALE 2024 Pubblicato il 17/08/2026(82,25 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "COSTO DEL PERSONALE A TEMPO INDETERMINATO ANNO 2024 Pubblicato il 17/08/2026(3,88 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2024_C_2891_1_RALN_T12.pdf",
+                      "name": "COSTO DEL PERSONALE A TEMPO INDETERMINATO ANNO 2024 Pubblicato il 17/08/2026(3,88 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110061"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA ANNO 2024 Pubblicato il 17/08/2026(7,35 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2024_C_2891_1_RALN_T11.pdf",
+                      "name": "TASSI DI ASSENZA ANNO 2024 Pubblicato il 17/08/2026(7,35 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2017",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tassi assenze personale anno 2017 Pubblicato il 27/12/2018(29,97 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/assenze_2017_-_tabella_annuale.pdf",
+                      "name": "tassi assenze personale anno 2017 Pubblicato il 27/12/2018(29,97 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110086"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Ricognizione delle propriet\u00E0 immobiliari per il triennio 2026-2028 Pubblicato il 28/11/2025(368,04 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/_2025-000299-1Ricognizionedelleproprietimmobiliari.PDF",
+                      "name": "Ricognizione delle propriet\u00E0 immobiliari per il triennio 2026-2028 Pubblicato il 28/11/2025(368,04 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati beni immobili al 31/12/2022 Pubblicato il 28/11/2025(51,49 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/Imm_Amministrazioni_Comunali_LIGURIA_2022_Erli.csv",
+                      "name": "Dati beni immobili al 31/12/2022 Pubblicato il 28/11/2025(51,49 KB)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110101"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONFERENZA DI SERVIZI DECISORIA - DETERMINAZIONE DI CONCLUSIONE POSITIVA Ex art. 14, co. 2, legge n. Pubblicato il 28/06/2022(67,87 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/DT-2022-00012.pdf",
+                      "name": "CONFERENZA DI SERVIZI DECISORIA - DETERMINAZIONE DI CONCLUSIONE POSITIVA Ex art. 14, co. 2, legge n. Pubblicato il 28/06/2022(67,87 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale dei lavori pubblici 2021/2023 ed elenco annuale dei lavori per l\u0027anno 2021 (art. Pubblicato il 26/10/2020(49,72 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/GC-2020-00038.pdf",
+                      "name": "Programma triennale dei lavori pubblici 2021/2023 ed elenco annuale dei lavori per l\u0027anno 2021 (art. Pubblicato il 26/10/2020(49,72 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110040"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "atti di governo del territorio Pubblicato il 27/12/2018(28,5 KB) \u00B7 Pianificazione e governo del territorio",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/pianificazione_e_governo_del_territorio_x1x.xls",
+                      "name": "atti di governo del territorio Pubblicato il 27/12/2018(28,5 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110041"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera di Consiglio Comunale N\u00B0 9 del 28/07/26 Pubblicato il 11/08/2026(2,76 MB) \u00B7 Informazioni ambientali",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.erli.sv.it/portals/1315/SiscomArchivio/8/2026-000196-1pef.PDF",
+                      "name": "Delibera di Consiglio Comunale N\u00B0 9 del 28/07/26 Pubblicato il 11/08/2026(2,76 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110045",
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110107",
+            "https://www.comune.erli.sv.it/Home/Menu?IDDettaglio=110068"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "009036",
@@ -11547,12 +12998,235 @@
       "name": "Osiglia",
       "platform": "siscom",
       "transparency_url": "https://www.comuneosiglia.it/Home/Menu?IDVoceMenu=156191",
-      "discovered_at": "2026-12-21T09:34:15+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:13:09+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156253"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156253"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156265"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156267"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156252"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A06",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156228"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156230"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Assenze 2023 Pubblicato il 08/07/2025(7,52 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/modello_2023_C_5071_1_RALN%20ass.pdf",
+                      "name": "Assenze 2023 Pubblicato il 08/07/2025(7,52 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Assenze 2022 Pubblicato il 08/07/2025(7,67 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/modello_2022_C_5071_1_RALN%20ass.pdf",
+                      "name": "Assenze 2022 Pubblicato il 08/07/2025(7,67 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156255"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156270"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156209"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156210"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera di Consiglio Comunale N\u00B0 19 del 28/07/26 Pubblicato il 11/08/2026(3,19 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/2026-000165-1pef.PDF",
+                      "name": "Delibera di Consiglio Comunale N\u00B0 19 del 28/07/26 Pubblicato il 11/08/2026(3,19 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156214",
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156276",
+            "https://www.comuneosiglia.it/Home/Menu?IDDettaglio=156237"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2022/2024 Pubblicato il 31/01/2023(58,97 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/PIAO2022_2024_003.pdf",
+                      "name": "P.I.A.O. 2022/2024 Pubblicato il 31/01/2023(58,97 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O. 2022/2024 Pubblicato il 31/01/2023(58,97 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comuneosiglia.it/portals/1562/SiscomArchivio/8/PIAO2022_2024_002.pdf",
+                      "name": "P.I.A.O. 2022/2024 Pubblicato il 31/01/2023(58,97 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "009050",

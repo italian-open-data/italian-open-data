@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T00:47:17+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -2894,10 +2894,10 @@
       "name": "Casaleggio Novara",
       "platform": "traspare",
       "transparency_url": "https://unionebassasesia.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:54:13+00:00",
+      "discovered_at": "2026-12-22T01:02:11+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     },
@@ -2906,10 +2906,10 @@
       "name": "Castellazzo Novarese",
       "platform": "traspare",
       "transparency_url": "https://unionebassasesia.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:54:14+00:00",
+      "discovered_at": "2026-12-22T01:02:11+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     },
@@ -12483,12 +12483,750 @@
       "name": "Nebbiuno",
       "platform": "siscom",
       "transparency_url": "https://www.comune.nebbiuno.no.it/Home/Menu?IDVoceMenu=95492",
-      "discovered_at": "2026-12-21T08:59:18+00:00",
-      "problem": "transparency root: HTTP 401",
-      "reason": "refused",
-      "failures": 1,
-      "reader_version": 2,
-      "datasets": []
+      "discovered_at": "2026-12-22T01:04:01+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95607"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti anno 2022 - Comune di Nebbiuno Pubblicato il 31/01/2023(408,42 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/Datipagamentoanno2022-ComunediNebbiuno.pdf",
+                      "name": "Pagamenti anno 2022 - Comune di Nebbiuno Pubblicato il 31/01/2023(408,42 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 1\u00B0 trimestre 2022 Pubblicato il 06/05/2022(70,75 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/Pagamenti2022-ComunediNebbiuno.pdf",
+                      "name": "Pagamenti 1\u00B0 trimestre 2022 Pubblicato il 06/05/2022(70,75 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2021 - Comune di Nebbiuno Pubblicato il 31/01/2022(670 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/anno2021annualeCertificazioneTempiPagamentoDcpm22-9-14.xls",
+                      "name": "Pagamenti 2021 - Comune di Nebbiuno Pubblicato il 31/01/2022(670 KB)",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95542"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2trimestreattestazionetempestivitapagamenti2026 Pubblicato il 03/08/2026(524,47 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/2trimattestazionetempestivitapagamenti.pdf",
+                      "name": "2trimestreattestazionetempestivitapagamenti2026 Pubblicato il 03/08/2026(524,47 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "III trimestre 2025 Pubblicato il 03/10/2025(524,88 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/3_trim_attestazione_tempestivita_pagamenti.pdf",
+                      "name": "III trimestre 2025 Pubblicato il 03/10/2025(524,88 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "II TRIM 2025 TEMPESTIVITA PAGAMENTI Pubblicato il 03/07/2025(523,14 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/_2_trim_attestazione_tempestivita.pdf",
+                      "name": "II TRIM 2025 TEMPESTIVITA PAGAMENTI Pubblicato il 03/07/2025(523,14 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "3 trim.attestazione tempestivita\u0027 pagamenti. Pubblicato il 09/10/2026(524,1 KB)",
+            "1 trim.attestazione tempestivita\u0027 pagamenti Pubblicato il 22/04/2026(568,14 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95571"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 88,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 23,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [
+            "CSV",
+            "HTML"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95556"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025-27 Pubblicato il 27/11/2025(1,25 MB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/GC-2025-00035-A1.PDF",
+                      "name": "PIAO 2025-27 Pubblicato il 27/11/2025(1,25 MB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024-2026 Pubblicato il 13/11/2024(80,67 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/PIAO2024-2026_allegatoDeliberaGC36-2024_001.pdf",
+                      "name": "PIAO 2024-2026 Pubblicato il 13/11/2024(80,67 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "modello_2024_C_4835_1_RALN.pdf Pubblicato il 27/11/2025(92,16 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/modello_2024_C_4835_1_RALN.pdf",
+                      "name": "modello_2024_C_4835_1_RALN.pdf Pubblicato il 27/11/2025(92,16 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera GC n. 36/2024 Pubblicato il 13/11/2024(333,06 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/GC-2024-00036.pdf",
+                      "name": "Delibera GC n. 36/2024 Pubblicato il 13/11/2024(333,06 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "modello_2023_C_4835_1_RALN.pdf Pubblicato il 27/11/2025(91,13 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/modello_2023_C_4835_1_RALN.pdf",
+                      "name": "modello_2023_C_4835_1_RALN.pdf Pubblicato il 27/11/2025(91,13 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95535"
+          ],
+          "editions": [
+            {
+              "period": "2017",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 9,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "febbraio e marzo 2017 Pubblicato il 08/04/2017(42,4 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e17040908590.pdf",
+                      "name": "febbraio e marzo 2017 Pubblicato il 08/04/2017(42,4 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "mese i gennaio 2017 Pubblicato il 12/04/2017(25,8 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e17041309440.pdf",
+                      "name": "mese i gennaio 2017 Pubblicato il 12/04/2017(25,8 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "mese di maggio 2017 Pubblicato il 20/06/2017(23,83 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/presenzemaggio2017.pdf",
+                      "name": "mese di maggio 2017 Pubblicato il 20/06/2017(23,83 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "tassi di assenza giugno luglio 2017 Pubblicato il 01/08/2017(42,19 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/giugnoluglio2017.pdf",
+                      "name": "tassi di assenza giugno luglio 2017 Pubblicato il 01/08/2017(42,19 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "agosto 2017 Pubblicato il 06/09/2017(24,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e17090712490.pdf",
+                      "name": "agosto 2017 Pubblicato il 06/09/2017(24,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SETTEMBRE 2017 Pubblicato il 03/10/2017(24,47 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e17100412250.pdf",
+                      "name": "SETTEMBRE 2017 Pubblicato il 03/10/2017(24,47 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "tassi di assenza mese di ottobre 2017 Pubblicato il 11/11/2017(19,03 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/ottobre2017.pdf",
+                      "name": "tassi di assenza mese di ottobre 2017 Pubblicato il 11/11/2017(19,03 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "novembre 2017 Pubblicato il 02/12/2017(24,11 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/novembre2017.pdf",
+                      "name": "novembre 2017 Pubblicato il 02/12/2017(24,11 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dicembre 2017 Pubblicato il 09/01/2018(27,23 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/dicembre2017.pdf",
+                      "name": "dicembre 2017 Pubblicato il 09/01/2018(27,23 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2016",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tassi di assenza febbraio 2016 Pubblicato il 04/03/2016(29,17 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/tassidiassenzafebbr2016.pdf",
+                      "name": "tassi di assenza febbraio 2016 Pubblicato il 04/03/2016(29,17 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "assenza periodo marzo-luglio2016 Pubblicato il 22/08/2016(120,93 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/assenzamarzo-luglio2016.pdf",
+                      "name": "assenza periodo marzo-luglio2016 Pubblicato il 22/08/2016(120,93 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "presenze aprile giugno luglio 2016 Pubblicato il 03/12/2016(59,83 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/presenzelugliogiugnoaprile2016.pdf",
+                      "name": "presenze aprile giugno luglio 2016 Pubblicato il 03/12/2016(59,83 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "novembre 2016 Pubblicato il 11/01/2017(23,81 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e17011212170.pdf",
+                      "name": "novembre 2016 Pubblicato il 11/01/2017(23,81 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dicembre 2016 Pubblicato il 30/01/2017(27,13 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e17013111520.pdf",
+                      "name": "dicembre 2016 Pubblicato il 30/01/2017(27,13 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2015",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 11,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "trasmisisone assenze febbraio 2015 Pubblicato il 19/03/2015(27,32 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/febbraio2015ok.pdf",
+                      "name": "trasmisisone assenze febbraio 2015 Pubblicato il 19/03/2015(27,32 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "assenze gennaio 2015 Pubblicato il 19/03/2015(26,84 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/assenzegannaio2015.pdf",
+                      "name": "assenze gennaio 2015 Pubblicato il 19/03/2015(26,84 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "presenze mese di aprile 2015 Pubblicato il 11/05/2015(24,2 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e14051114130.pdf",
+                      "name": "presenze mese di aprile 2015 Pubblicato il 11/05/2015(24,2 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "presenze maggio 2015 Pubblicato il 08/06/2015(22,42 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/maggio2015.pdf",
+                      "name": "presenze maggio 2015 Pubblicato il 08/06/2015(22,42 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "presenze luglio 2015 Pubblicato il 04/07/2015(26,32 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e14070406510.pdf",
+                      "name": "presenze luglio 2015 Pubblicato il 04/07/2015(26,32 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "tassi di assenza agosto 2015 Pubblicato il 21/09/2015(25,09 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/agosto2015.pdf",
+                      "name": "tassi di assenza agosto 2015 Pubblicato il 21/09/2015(25,09 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PRESENZE MESE DI SETTEMBRE 2015 Pubblicato il 01/10/2015(27,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/PRESENZEMESEDISETTEMBRE2015.pdf",
+                      "name": "PRESENZE MESE DI SETTEMBRE 2015 Pubblicato il 01/10/2015(27,5 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "presenze ottobre 2015 Pubblicato il 02/11/2015(27,35 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/presenzeottobre2015.pdf",
+                      "name": "presenze ottobre 2015 Pubblicato il 02/11/2015(27,35 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NOVEMBRE 2015 Pubblicato il 09/12/2015(31,79 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/SKM_C224e14120910220.pdf",
+                      "name": "NOVEMBRE 2015 Pubblicato il 09/12/2015(31,79 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "trasmisisone assenze Pubblicato il 02/04/2015(26,45 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/presenzemarzo2015.pdf",
+                      "name": "trasmisisone assenze Pubblicato il 02/04/2015(26,45 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "assenza Pubblicato il 06/02/2016(54,28 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/tassidiassenzadicembre2015egennaio20106.pdf",
+                      "name": "assenza Pubblicato il 06/02/2016(54,28 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "presenze Pubblicato il 03/08/2015(26,96 KB)",
+            "dettaglio presenze agosto, settembre, ottobre Pubblicato il 07/11/2016(65,05 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95574"
+          ],
+          "editions": [
+            {
+              "period": "2015",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Aggiornamento inventario beni comunali anno 2015 Pubblicato il 31/03/2017(65,97 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/NEBBIUNO_2015_nota_CONTO_PATRIMONIO_001.pdf",
+                      "name": "Aggiornamento inventario beni comunali anno 2015 Pubblicato il 31/03/2017(65,97 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "registro inventario beni anno 2015 Pubblicato il 31/03/2017(632,68 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/REGISTRINVENTARIO2015.zip",
+                      "name": "registro inventario beni anno 2015 Pubblicato il 31/03/2017(632,68 KB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2014",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera n. 52/2014 Pubblicato il 19/05/2014(100,33 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/DG52-2014.pdf",
+                      "name": "Delibera n. 52/2014 Pubblicato il 19/05/2014(100,33 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "inventario al 31/12/2013 Pubblicato il 04/07/2014(625,5 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/inventario2013.zip",
+                      "name": "inventario al 31/12/2013 Pubblicato il 04/07/2014(625,5 KB)",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "inventario Pubblicato il 25/01/2014(630,87 KB)"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95583"
+          ],
+          "editions": [
+            {
+              "period": "2014",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIANO TRIENNALE DEI LAVORI PUBBLICI 2014-2016 SCHEDA N. 2 Pubblicato il 29/01/2014(14,75 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/PianoTriennale14-16SCHEDA2.pdf",
+                      "name": "PIANO TRIENNALE DEI LAVORI PUBBLICI 2014-2016 SCHEDA N. 2 Pubblicato il 29/01/2014(14,75 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO TRIENNALE DEI LAVORI PUBBLICI 2014-2016 SCHEDA N. 1 Pubblicato il 29/01/2014(20,84 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/PianoTriennale14-16SCHEDA1_001.pdf",
+                      "name": "PIANO TRIENNALE DEI LAVORI PUBBLICI 2014-2016 SCHEDA N. 1 Pubblicato il 29/01/2014(20,84 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO TRIENNALE DEI LAVORI PUBBLICI 2014-2016 SCHEDA N. 3 Pubblicato il 29/01/2014(24,18 KB)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.nebbiuno.no.it/portals/1238/SiscomArchivio/8/PianoTriennale14-16SCHEDA3.pdf",
+                      "name": "PIANO TRIENNALE DEI LAVORI PUBBLICI 2014-2016 SCHEDA N. 3 Pubblicato il 29/01/2014(24,18 KB)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95520"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_empty",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95521"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A12",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95527",
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95595",
+            "https://www.comune.nebbiuno.no.it/Home/Menu?IDDettaglio=95528"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
     },
     {
       "istat_code": "003106",
@@ -23060,10 +23798,10 @@
       "name": "Sillavengo",
       "platform": "traspare",
       "transparency_url": "https://unionebassasesia.traspare.com/transparency",
-      "discovered_at": "2026-12-21T02:54:16+00:00",
+      "discovered_at": "2026-12-22T01:02:14+00:00",
       "problem": "transparency root: HTTP 403",
       "reason": "refused",
-      "failures": 2,
+      "failures": 3,
       "reader_version": 1,
       "datasets": []
     },
