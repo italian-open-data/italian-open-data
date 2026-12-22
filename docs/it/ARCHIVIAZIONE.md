@@ -1,7 +1,6 @@
 # Archiviazione
 
-*Decisa il 2026-12-22. Non ancora costruita: fino al passaggio (passo 4 qui sotto) la fonte sono i file nel
-repository.*
+*Decisa il 2026-12-22, in costruzione. Fino al passaggio (passo 4 qui sotto) la fonte sono i file nel repository.*
 *[English](../STORAGE.md)*
 
 Come l'indice conserva i suoi dati: traguardo 2 della [roadmap](ROADMAP.md).
@@ -115,17 +114,23 @@ Le prime correzioni sono le 63 schede verificate a dicembre (Foggia, Cerignola, 
 ## Dati personali
 
 Le regole non cambiano: nessun dato personale, mai l'albo pretorio, mai copie dei file dei comuni. Un database con una
-storia e copie datate ne richiede altre tre:
+storia e copie datate ne richiede altre quattro:
 
 - `change` non contiene mai titoli o nomi di file, solo codici, date, esiti e il numero dell'indirizzo.
 - Se dei dati personali entrano per errore, si cancellano le righe, si riscrive il file (`VACUUM`) e si corregge o si
   cancella **ogni copia pubblicata che li contiene**, comprese quelle mensili.
+- Un link che nessuna scheda o scoperta elenca più resta fuori dal database, con la sua storia: può essere un documento
+  su una persona, tolto nel frattempo.
 - Ciò che è stato tolto non deve tornare alla lettura successiva: prima si corregge il filtro che l'ha lasciato passare.
 
 ## Lo schema
 
-Il codice SQL completo è in [STORAGE.md](../STORAGE.md#the-schema). È la versione 1. I nomi sono in inglese, i codici
-sono testo (`071020` conserva lo zero), le date sono ISO 8601 in UTC, gli elenchi sono JSON.
+È la versione 1. I nomi sono in inglese, i codici sono testo (`071020` conserva lo zero), le date sono ISO 8601 in
+UTC, gli elenchi sono JSON.
+
+Il codice SQL è in
+[`src/ItalianOpenData.Cli/Database/schema.sql`](../../src/ItalianOpenData.Cli/Database/schema.sql), con un commento
+dove serve. Il programma costruisce il database da quel file, quindi i due non possono essere diversi.
 
 | Tabella | Che cosa contiene |
 |---|---|
@@ -157,19 +162,20 @@ Le tabelle e le colonne sono il contratto pubblico (vedi *Decisione: l'indice re
 
 ## Il peso
 
-Lo schema è stato provato il 2026-12-22 con tutti i dati del repository: ogni campo dei file che sostituisce ha un
-posto o si calcola dagli altri, e i controlli di integrità passano.
+Misurato il 2026-12-22 con `iod database`, su tutti i dati del repository. Ci mette circa 30 secondi.
 
 | | Database | Compresso |
 |---|---|---|
-| Oggi: 2.174 comuni scoperti, 280.061 file elencati | 210 MB | 30 MB |
+| Oggi: 2.174 comuni scoperti, 279.416 file elencati | 212 MB | 30 MB |
 | 5.000 comuni (proiezione) | circa 450 MB | circa 65 MB |
 | Tutti i 7.893 (proiezione) | circa 700 MB | circa 105 MB |
 
 Le proiezioni suppongono che i prossimi comuni pubblichino quanto quelli già letti. Quasi metà del peso sono gli
-indirizzi. Registrare solo i cambiamenti tiene piccola la storia: gli 83.390 controlli della prima settimana danno 365
+indirizzi. Registrare solo i cambiamenti tiene piccola la storia: gli 83.390 controlli della prima settimana danno 212
 righe di `change`, perché la maggior parte dei link è stata controllata una volta sola; 107.768 righe di storia dei
-punteggi diventano 32.513.
+punteggi diventano 33.898.
+
+I file CSV, compressi: `municipalities.csv` 0,3 MB, `scores.csv` 1,1 MB, `documents.csv` 8 MB.
 
 ## Chi legge che cosa
 
@@ -186,8 +192,8 @@ I siti GitHub Pages arrivano a 1 GB, e il 21 dicembre il sito era di 279 MB: i J
 
 | # | Passo | Fatto quando | Stato |
 |---|---|---|---|
-| 1 | Questo documento | È unito a `main` | in corso |
-| 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | da fare |
+| 1 | Questo documento | È unito a `main` | fatto, 2026-12-22 |
+| 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | in corso: `iod database` lo costruisce, resta da pubblicarlo |
 | 3 | Confrontare il database con i file, a ogni aggiornamento | Una settimana senza differenze in conteggi, schede, link e punteggi | da fare |
 | 4 | Il passaggio: l'aggiornamento scrive nel database; sito e punteggi lo leggono; le correzioni si leggono da `corrections/` | Il sito è uguale prima e dopo | da fare |
 | 5 | Pulizia: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` e `survey/latest.json` escono da git | L'aggiornamento non salva più dati in git | da fare |
@@ -198,5 +204,5 @@ I siti GitHub Pages arrivano a 1 GB, e il 21 dicembre il sito era di 279 MB: i J
 - `survey/provinces-to-add.txt`, la coda, resta in git: la scrivono le persone.
 - Il README principale oggi elenca tutti i comuni: diventa breve, e la classifica resta sul sito.
 - La storia git già scritta non si riduce. Riscriverla non è previsto: romperebbe ogni clone e ogni link.
-- `Microsoft.Data.Sqlite`, la libreria da usare, si dichiara compatibile con Native AOT: da provare per prima cosa nel
-  passo 2.
+- `Microsoft.Data.Sqlite` funziona con Native AOT, ma SQLite è un file accanto al programma (`libe_sqlite3.so`):
+  l'aggiornamento deve tenerli insieme quando conserva il binario.

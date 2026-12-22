@@ -1,0 +1,277 @@
+-- The public contract of the index's data: see docs/STORAGE.md before changing anything here.
+-- Codes are text (071020 keeps its zero), dates are ISO 8601 in UTC, lists are JSON.
+
+PRAGMA user_version = 1;
+
+-- What this version is: schema_version, method_version, catalog_version, platforms_version, sections_version,
+-- built_at, source_commit, reference_date.
+CREATE TABLE meta (
+  key   TEXT PRIMARY KEY,
+  value TEXT NOT NULL
+) WITHOUT ROWID;
+
+-- One update. finished_at is null for a run that stopped.
+CREATE TABLE run (
+  id            INTEGER PRIMARY KEY,
+  started_at    TEXT NOT NULL,
+  finished_at   TEXT,
+  source_commit TEXT
+);
+
+-- ---- Places and catalog ----
+
+CREATE TABLE region (
+  istat_code TEXT PRIMARY KEY,
+  name       TEXT NOT NULL
+) WITHOUT ROWID;
+
+CREATE TABLE province (
+  istat_code  TEXT PRIMARY KEY,
+  region_code TEXT NOT NULL REFERENCES region,
+  name        TEXT NOT NULL,
+  code        TEXT                              -- FG
+) WITHOUT ROWID;
+
+CREATE TABLE municipality (
+  istat_code           TEXT PRIMARY KEY,
+  province_code        TEXT NOT NULL REFERENCES province,
+  name                 TEXT NOT NULL,
+  ipa_code             TEXT,
+  size_class           TEXT NOT NULL,           -- small, medium, large
+  population           INTEGER,
+  population_year      INTEGER,
+  population_source    TEXT,
+  website              TEXT,
+  transparency_section TEXT,
+  open_data_portal     TEXT,
+  federated_catalogs   TEXT,                    -- JSON list
+  services             TEXT                     -- JSON: {"urban_public_transport": true}
+) WITHOUT ROWID;
+
+-- A copy of catalog/expected.yaml, so that the database can be read by itself.
+CREATE TABLE dataset (
+  id                          TEXT PRIMARY KEY, -- A01
+  category                    TEXT NOT NULL,
+  title                       TEXT NOT NULL,
+  title_it                    TEXT,
+  priority                    TEXT NOT NULL,
+  frequency                   TEXT NOT NULL,
+  holder                      TEXT NOT NULL,
+  legal_basis                 TEXT,
+  counts_for_publication_index INTEGER NOT NULL
+) WITHOUT ROWID;
+
+-- ---- What the program found ----
+
+-- The last survey of each municipality: its platform, and whether a program may read it.
+CREATE TABLE survey (
+  istat_code               TEXT PRIMARY KEY REFERENCES municipality,
+  surveyed_at              TEXT NOT NULL,
+  result                   TEXT NOT NULL,
+  reason                   TEXT,
+  problem                  TEXT,
+  failures                 INTEGER NOT NULL DEFAULT 0,
+  website_listed           TEXT,                -- as written in IndicePA
+  website                  TEXT,                -- after redirects
+  website_http_status      INTEGER,
+  website_platform         TEXT,
+  website_generator        TEXT,
+  website_server           TEXT,
+  website_dns              TEXT,                -- JSON list
+  transparency_url         TEXT,
+  transparency_http_status INTEGER,
+  transparency_platform    TEXT,
+  transparency_generator   TEXT,
+  transparency_dns         TEXT,                -- JSON list
+  adapter                  TEXT,                -- none, planned, available
+  platforms_version        TEXT
+) WITHOUT ROWID;
+
+-- The last discovery of each municipality.
+CREATE TABLE discovery (
+  istat_code       TEXT PRIMARY KEY REFERENCES municipality,
+  discovered_at    TEXT NOT NULL,
+  platform         TEXT NOT NULL,
+  transparency_url TEXT,
+  reason           TEXT,
+  problem          TEXT,
+  failures         INTEGER NOT NULL DEFAULT 0,
+  reader_version   INTEGER NOT NULL DEFAULT 1
+) WITHOUT ROWID;
+
+-- How far the discovery got for one dataset.
+CREATE TABLE finding (
+  istat_code              TEXT NOT NULL REFERENCES discovery ON DELETE CASCADE,
+  dataset_id              TEXT NOT NULL REFERENCES dataset,
+  outcome                 TEXT NOT NULL,
+  section_urls            TEXT NOT NULL,        -- JSON list
+  note                    TEXT,
+  without_period_withheld INTEGER NOT NULL DEFAULT 0,
+  withheld_formats        TEXT,                 -- JSON list
+  PRIMARY KEY (istat_code, dataset_id)
+) WITHOUT ROWID;
+
+CREATE TABLE edition (
+  istat_code       TEXT NOT NULL,
+  dataset_id       TEXT NOT NULL,
+  period           TEXT NOT NULL,               -- 2026, 2026-Q1, current
+  whole_year       INTEGER NOT NULL DEFAULT 0,
+  withheld         INTEGER NOT NULL DEFAULT 0,
+  item_count       INTEGER NOT NULL,
+  files_not_loaded INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (istat_code, dataset_id, period),
+  FOREIGN KEY (istat_code, dataset_id) REFERENCES finding ON DELETE CASCADE
+) WITHOUT ROWID;
+
+-- One item of a section. period is null when the title does not say it.
+CREATE TABLE publication (
+  id           INTEGER PRIMARY KEY,
+  istat_code   TEXT NOT NULL,
+  dataset_id   TEXT NOT NULL,
+  period       TEXT,
+  title        TEXT NOT NULL,
+  published_on TEXT,
+  FOREIGN KEY (istat_code, dataset_id) REFERENCES finding ON DELETE CASCADE
+);
+CREATE INDEX publication_finding ON publication (istat_code, dataset_id, period);
+
+-- Every address, written once. It is searched by hash: an index on the address itself would weigh as much as the
+-- addresses. hash = the first 8 bytes of the SHA-256 of the address, as a signed big-endian integer; always compare
+-- the address too.
+CREATE TABLE url (
+  id   INTEGER PRIMARY KEY,
+  hash INTEGER NOT NULL,
+  url  TEXT NOT NULL
+);
+CREATE INDEX url_hash ON url (hash);
+
+CREATE TABLE document (
+  publication_id INTEGER NOT NULL REFERENCES publication ON DELETE CASCADE,
+  position       INTEGER NOT NULL,
+  url_id         INTEGER NOT NULL REFERENCES url,
+  name           TEXT,                          -- null when it is the title of the publication
+  format         TEXT,
+  PRIMARY KEY (publication_id, position)
+) WITHOUT ROWID;
+CREATE INDEX document_url ON document (url_id);
+
+-- ---- The records: what the index says, corrections included ----
+
+CREATE TABLE record (
+  istat_code   TEXT NOT NULL REFERENCES municipality,
+  dataset_id   TEXT NOT NULL REFERENCES dataset,
+  origin       TEXT NOT NULL CHECK (origin IN ('program', 'person')),
+  status       TEXT NOT NULL,                   -- published, missing, not_applicable, to_verify
+  holder       TEXT,
+  landing_page TEXT,
+  license      TEXT,
+  documented   INTEGER NOT NULL DEFAULT 0,
+  verified_by  TEXT,                            -- a GitHub handle, null for the program
+  verified_on  TEXT,
+  notes        TEXT,
+  PRIMARY KEY (istat_code, dataset_id)
+) WITHOUT ROWID;
+
+-- The files of a record: the ones whose links are checked, at most 3 per period for the program's records.
+-- publisher is set for a source other than the municipality; period is then null.
+CREATE TABLE record_file (
+  istat_code      TEXT NOT NULL,
+  dataset_id      TEXT NOT NULL,
+  position        INTEGER NOT NULL,
+  period          TEXT,
+  status          TEXT NOT NULL DEFAULT 'published',
+  url_id          INTEGER REFERENCES url,       -- null for an edition that is missing
+  declared_format TEXT,
+  publisher       TEXT,
+  PRIMARY KEY (istat_code, dataset_id, position),
+  FOREIGN KEY (istat_code, dataset_id) REFERENCES record ON DELETE CASCADE
+) WITHOUT ROWID;
+CREATE INDEX record_file_url ON record_file (url_id);
+
+-- The last check of each link that a record or a discovery still lists.
+CREATE TABLE link (
+  url_id          INTEGER PRIMARY KEY REFERENCES url,
+  first_seen_at   TEXT NOT NULL,
+  last_checked_at TEXT NOT NULL,
+  outcome         TEXT NOT NULL,
+  reason          TEXT,
+  problem         TEXT,
+  detail          TEXT,
+  failures        INTEGER NOT NULL DEFAULT 0,
+  failing_since   TEXT,
+  http_status     INTEGER,
+  final_url       TEXT,
+  content_type    TEXT,
+  detected_format TEXT,
+  bytes           INTEGER,
+  sha256          BLOB,
+  etag            TEXT,
+  last_modified   TEXT,
+  last_changed_at TEXT
+);
+
+-- ---- Scores: computed again at every update ----
+
+CREATE TABLE score (
+  istat_code              TEXT NOT NULL REFERENCES municipality,
+  dataset_id              TEXT NOT NULL REFERENCES dataset,
+  status                  TEXT NOT NULL,        -- as in record, or unreadable
+  score                   REAL,
+  availability            REAL,
+  format                  REAL,
+  timeliness              REAL,
+  completeness            REAL,
+  license                 REAL,
+  expected_latest_period  TEXT,
+  expected_latest_due_date TEXT,
+  latest_listed_period    TEXT,
+  latest_available_period TEXT,
+  best_format             TEXT,
+  format_class            TEXT,
+  links_total             INTEGER NOT NULL,
+  links_working           INTEGER NOT NULL,
+  available_anywhere      INTEGER NOT NULL,
+  actions                 TEXT,                 -- JSON list
+  PRIMARY KEY (istat_code, dataset_id)
+) WITHOUT ROWID;
+
+CREATE TABLE municipality_score (
+  istat_code        TEXT PRIMARY KEY REFERENCES municipality,
+  publication_index REAL,
+  coverage_index    REAL,
+  census_progress   REAL,
+  category_a        REAL,
+  category_b        REAL,
+  category_c        REAL,
+  links_total       INTEGER NOT NULL,
+  links_working     INTEGER NOT NULL
+) WITHOUT ROWID;
+
+-- ---- History: only what changed ----
+
+-- A row when a value differs from the one before; the value holds until the next row. null: no longer assessed.
+CREATE TABLE score_history (
+  istat_code     TEXT NOT NULL REFERENCES municipality,
+  metric         TEXT NOT NULL,                 -- publication_index, coverage_index, links_working_pct…
+  date           TEXT NOT NULL,
+  method_version TEXT NOT NULL,
+  value          REAL,
+  PRIMARY KEY (istat_code, metric, date, method_version)
+) WITHOUT ROWID;
+
+-- What appeared, changed or disappeared. Never a title or the name of a file. For a link, the municipality and the
+-- dataset are the first ones that list it.
+CREATE TABLE change (
+  id         INTEGER PRIMARY KEY,
+  run_id     INTEGER REFERENCES run,            -- null for what comes from the old files
+  at         TEXT NOT NULL,
+  entity     TEXT NOT NULL,                     -- survey, edition, record, link
+  istat_code TEXT REFERENCES municipality,
+  dataset_id TEXT REFERENCES dataset,
+  url_id     INTEGER REFERENCES url ON DELETE CASCADE,
+  field      TEXT NOT NULL,                     -- transparency_platform, period, status, outcome, sha256…
+  old_value  TEXT,                              -- null: it appeared
+  new_value  TEXT                               -- null: it disappeared
+);
+CREATE INDEX change_municipality ON change (istat_code, at);
+CREATE INDEX change_url ON change (url_id);

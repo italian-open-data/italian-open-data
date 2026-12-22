@@ -29,3 +29,7 @@ jobs:
 
       - name: Validate catalog and records
         run: ./out/iod validate
+
+      # With the AOT binary and all the data: SQLite's native library is there, and the files fit the schema.
+      - name: Build the database
+        run: ./out/iod database

@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Net;
 using ItalianOpenData;
 using ItalianOpenData.Checks;
+using ItalianOpenData.Database;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Report;
 using ItalianOpenData.Scoring;
@@ -26,6 +27,8 @@ const string Usage = """
       report                 Write the README.md of every municipality and territories/README.md
       site                   Build the statistics site into site/
       run                    validate, check, score, report and site, in this order
+      database               Build the SQLite database of the index and its CSV files from the files of the
+                             repository, into database/ (never committed: docs/STORAGE.md)
       survey                 Recognise the software platforms of municipalities (list from IndicePA);
                              writes survey/latest.json and survey/README.md; with no option, every
                              province already in the index
@@ -50,6 +53,8 @@ const string Usage = """
       --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
       --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
                          (discover and apply with neither: every surveyed municipality)
+      --out <dir>        database: the folder to write (default: database/ in the repository)
+      --commit <id>      database: the commit the files come from, to write in the database
     """;
 
 if (args.Length == 0 || args[0] is "-h" or "--help" or "help")
@@ -78,7 +83,7 @@ for (var i = 1; i < args.Length; i++)
     }
 }
 
-string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget"];
+string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit"];
 foreach (var key in options.Keys.Where(k => !known.Contains(k)))
 {
     return UsageError($"unknown option --{key}");
@@ -152,6 +157,9 @@ try
                 return checkedOk && ok ? 0 : 3;
             }
 
+        case "database":
+            return RunDatabase();
+
         case "survey":
             return await RunSurvey();
 
@@ -165,7 +173,7 @@ try
             return UsageError($"unknown command '{command}'");
     }
 }
-catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or System.Text.Json.JsonException or ArgumentException or HttpRequestException or InvalidDataException)
+catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or System.Text.Json.JsonException or ArgumentException or HttpRequestException or InvalidDataException or Microsoft.Data.Sqlite.SqliteException)
 {
     Console.Error.WriteLine($"error: {ex.Message}");
     return 3;
@@ -612,6 +620,44 @@ bool Report()
     var written = ReportGenerator.Write(root, scores);
     Console.WriteLine($"report: {written.Count} files written");
     return true;
+}
+
+int RunDatabase()
+{
+    if (!Validate(out var repository))
+    {
+        return 1;
+    }
+
+    var scores = ScoreWriter.ReadLatest(root);
+    if (scores is null)
+    {
+        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found: run 'iod score' first");
+        return 3;
+    }
+
+    var folder = options.TryGetValue("out", out var outOption) ? Path.GetFullPath(outOption) : Path.Combine(root, RepoPaths.DatabaseDir);
+    var path = Path.Combine(folder, DatabaseBuilder.FileName);
+    var result = DatabaseBuilder.Build(DatabaseSources.Load(repository!, scores, options.GetValueOrDefault("commit")), path, now);
+    foreach (var (table, rows) in result.Rows.OrderByDescending(r => r.Value))
+    {
+        Console.WriteLine($"  {table,-20} {rows.ToString("N0", CultureInfo.InvariantCulture),10}");
+    }
+
+    foreach (var left in result.LeftOut)
+    {
+        Console.WriteLine($"database: left out {left}");
+    }
+
+    Console.WriteLine($"database: written {path} ({Megabytes(path)}), checked");
+    foreach (var (file, rows) in DatabaseExport.Write(path, folder))
+    {
+        Console.WriteLine($"database: written {file}, {rows.ToString("N0", CultureInfo.InvariantCulture)} rows ({Megabytes(Path.Combine(folder, file))})");
+    }
+
+    return 0;
+
+    static string Megabytes(string file) => (new FileInfo(file).Length / 1e6).ToString("0.0", CultureInfo.InvariantCulture) + " MB";
 }
 
 bool Site()
