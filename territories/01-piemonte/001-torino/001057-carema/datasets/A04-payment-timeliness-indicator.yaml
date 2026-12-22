@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carema"
+landing_page: https://www.comune.carema.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.carema.to.it/it-it/download/indicatore-tempestivita-dei-pagamenti-iii-trimestre-2026-522406-31-952-f4425253586122ac96e53c07378d0432
+        declared_format: PDF
+      - url: https://www.comune.carema.to.it/it-it/download/stock-del-debito-iii-trimestre-2026-522407-31-952-f7e6bc9de7b01457b4154c8709271bc8
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.carema.to.it/it-it/download/indicatore-tempestivita-dei-pagamenti-ii-trimestre-2026-510221-31-952-91072e06ae9f5e04da8b402e8af50da2
+        declared_format: PDF
+      - url: https://www.comune.carema.to.it/it-it/download/stock-del-debito-ii-trimestre-2026-510223-31-952-4248b9c9e176835828b954b5280d19ea
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.carema.to.it/it-it/download/indicatore-tempestivita-dei-pagamenti-i-trimestre-2026-491304-31-952-97fadffe39eb21c2bec8902b69680fe6
+        declared_format: PDF
+      - url: https://www.comune.carema.to.it/it-it/download/stock-del-debito-i-trimestre-2026-510225-31-952-be35c200d8e6a628fecdf7939f3d3330
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

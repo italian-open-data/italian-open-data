@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T10:47:02+00:00",
+  "generated_at": "2026-12-22T14:56:34+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T10:47:09+00:00",
+  "links_checked_at": "2026-12-22T14:56:46+00:00",
   "municipalities": [
     {
       "istat_code": "006001",
@@ -1145,20 +1145,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006002-albera-ligure",
-      "census_progress": 0,
+      "publication_index": 40.6,
+      "coverage_index": 63.6,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 40.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 7,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 31,
+      "links_working": 31,
       "datasets": [
         {
           "id": "A01",
@@ -1168,16 +1170,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -1187,16 +1219,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 2,
+          "links_working": 2,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -1206,16 +1268,45 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 57,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 25,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025-Q4",
+          "latest_available_period": "2025-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "CSV",
+          "format_class": "machine_readable",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A04",
@@ -1225,16 +1316,46 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 34,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 2,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024-Q4",
+          "latest_available_period": "2024-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "IMAGE",
+          "format_class": "image",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -1244,16 +1365,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A06",
@@ -1263,16 +1413,45 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -1282,8 +1461,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -1291,7 +1471,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -1320,8 +1502,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -1329,7 +1512,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Public works programme\u0022 as CSV."
+          ]
         },
         {
           "id": "A10",
@@ -1339,14 +1524,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -1356,14 +1544,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -1373,16 +1564,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006002-albera-ligure/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -5011,20 +5230,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia",
-      "census_progress": 0,
+      "publication_index": 43.2,
+      "coverage_index": 72.7,
+      "census_progress": 36.7,
       "categories": {
-        "A": null,
+        "A": 43.2,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 8,
+      "missing": 3,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 28,
+      "links_working": 28,
       "datasets": [
         {
           "id": "A01",
@@ -5034,16 +5255,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 7,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -5053,16 +5303,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -5072,8 +5351,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -5081,7 +5361,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -5091,16 +5373,46 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 34,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 2,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023-Q4",
+          "latest_available_period": "2023-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-IMAGE",
+          "format_class": "image",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-11).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -5129,16 +5441,46 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
+          "latest_available_period": "2022",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-07).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A07",
@@ -5148,16 +5490,46 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022-Q4",
+          "latest_available_period": "2022-Q4",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026-Q3 edition (due since 2026-12).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A08",
@@ -5167,8 +5539,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -5176,7 +5549,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -5186,16 +5561,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -5205,14 +5609,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -5222,14 +5629,35 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "score": 61.5,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "current",
+          "latest_available_period": "current",
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A12",
@@ -5239,16 +5667,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006008-alzano-scrivia/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -8916,22 +9372,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006014-belforte-monferrato",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 16.3,
+      "coverage_index": 16.7,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 16.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 7,
       "missing": 5,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 11,
-      "links_working": 0,
+      "links_total": 25,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -8943,44 +9399,42 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2021",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006014-belforte-monferrato/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.belfortemonferrato.al.it/portals/2057/SiscomArchivio/8/All13-20DUP2021-2023_003.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -8991,16 +9445,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006014-belforte-monferrato/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -11285,22 +11768,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006017-bistagno",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 8.1,
+      "coverage_index": 9.1,
       "census_progress": 36.7,
       "categories": {
-        "A": 0,
+        "A": 8.1,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
-      "missing": 1,
+      "published": 11,
+      "missing": 0,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 37,
-      "links_working": 0,
+      "links_total": 38,
+      "links_working": 1,
       "datasets": [
         {
           "id": "A01",
@@ -11514,18 +11997,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 65,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006017-bistagno/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -12851,21 +13360,21 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006019-borgoratto-alessandrino",
-      "publication_index": 8.1,
-      "coverage_index": 10,
-      "census_progress": 33.3,
+      "publication_index": 10.3,
+      "coverage_index": 11.1,
+      "census_progress": 30,
       "categories": {
-        "A": 8.1,
+        "A": 10.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
-      "missing": 3,
+      "published": 8,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 19,
+      "links_total": 28,
       "links_working": 1,
       "datasets": [
         {
@@ -12876,9 +13385,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -12886,9 +13394,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006019-borgoratto-alessandrino/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
-          ]
+          "actions": []
         },
         {
           "id": "A02",
@@ -12898,9 +13404,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -12908,9 +13413,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006019-borgoratto-alessandrino/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -13111,34 +13614,54 @@
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2023",
+          "latest_listed_period": "2027",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "format_class": "none",
-          "links_total": 4,
+          "links_total": 8,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006019-borgoratto-alessandrino/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [
             {
-              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/2022-000028-1.PDF",
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/GC%20122025%20PIAO.PDF",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T14:56:46+00:00"
             },
             {
-              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/2023-000044-1.PDF",
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/PIAO.PDF",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T14:56:46+00:00"
             },
             {
-              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/2023-000044-3.PDF",
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T14:56:46+00:00"
             },
             {
-              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/2023-000044-2.PDF",
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/PIAO%202026_2028.pdf",
               "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_Borgoratto.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Borgoratto.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_Borgoratto.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_Borgoratto.docx",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
             }
           ],
           "actions": [
@@ -13349,16 +13872,67 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 0,
+          "availability": {
+            "points": 0,
+            "max": 30
+          },
+          "format": {
+            "points": 0,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
+          "format_class": "none",
+          "links_total": 5,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006019-borgoratto-alessandrino/datasets/A12-integrated-activity-and-organisation-pla.yaml",
-          "link_problems": [],
-          "actions": []
+          "link_problems": [
+            {
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/PIAO%202024_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/GC%20122025%20PIAO.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/PIAO.PDF",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/PIAO%202026_2028.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Delib%20GC%20n%208_2026.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            }
+          ],
+          "actions": [
+            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+          ]
         },
         {
           "id": "B01",
@@ -14819,22 +15393,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006022-bosio",
-      "publication_index": 0,
-      "coverage_index": 0,
+      "publication_index": 18.3,
+      "coverage_index": 20,
       "census_progress": 33.3,
       "categories": {
-        "A": 0,
+        "A": 18.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 3,
-      "missing": 7,
+      "published": 5,
+      "missing": 5,
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 9,
-      "links_working": 0,
+      "links_total": 24,
+      "links_working": 15,
       "datasets": [
         {
           "id": "A01",
@@ -14844,18 +15418,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006022-bosio/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -14866,18 +15466,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006022-bosio/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -16275,20 +16901,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006024-brignano-frascata",
-      "census_progress": 0,
+      "publication_index": 27.8,
+      "coverage_index": 41.7,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 27.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 0,
-      "missing": 0,
+      "published": 5,
+      "missing": 7,
       "not_applicable": 0,
-      "to_verify": 30,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 0,
-      "links_working": 0,
+      "links_total": 23,
+      "links_working": 23,
       "datasets": [
         {
           "id": "A01",
@@ -16298,16 +16926,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 7,
+          "links_working": 7,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -16317,16 +16974,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -16336,8 +17022,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -16345,7 +17032,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Payments data\u0022 as CSV."
+          ]
         },
         {
           "id": "A04",
@@ -16355,16 +17044,45 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 69,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 2,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026-Q3",
+          "latest_available_period": "2026-Q3",
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "IMAGE",
+          "format_class": "image",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A05",
@@ -16374,8 +17092,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -16383,7 +17102,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+          ]
         },
         {
           "id": "A06",
@@ -16393,8 +17114,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -16402,7 +17124,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff headcount and cost\u0022 as CSV."
+          ]
         },
         {
           "id": "A07",
@@ -16412,8 +17136,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -16421,7 +17146,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Staff absence rates\u0022 as CSV."
+          ]
         },
         {
           "id": "A08",
@@ -16431,8 +17158,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -16440,7 +17168,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Real estate and asset management\u0022 as CSV or GEOJSON."
+          ]
         },
         {
           "id": "A09",
@@ -16450,16 +17180,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 37.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 2,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-IMAGE",
+          "format_class": "image",
+          "links_total": 5,
+          "links_working": 5,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A10",
@@ -16469,14 +17229,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Town planning\u0022 as SHP or GEOJSON."
+          ]
         },
         {
           "id": "A11",
@@ -16486,14 +17249,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Environmental information\u0022 as CSV."
+          ]
         },
         {
           "id": "A12",
@@ -16503,16 +17269,44 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 4,
+          "links_working": 4,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006024-brignano-frascata/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "B01",
@@ -18017,22 +18811,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006027-camino",
-      "publication_index": 0,
-      "coverage_index": 0,
-      "census_progress": 36.7,
+      "publication_index": 23.9,
+      "coverage_index": 25,
+      "census_progress": 40,
       "categories": {
-        "A": 0,
+        "A": 23.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
-      "missing": 2,
+      "published": 11,
+      "missing": 1,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 37,
-      "links_working": 0,
+      "links_total": 54,
+      "links_working": 16,
       "datasets": [
         {
           "id": "A01",
@@ -18044,44 +18838,42 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
           "availability": {
-            "points": 0,
+            "points": 30,
             "max": 30
           },
           "format": {
-            "points": 0,
+            "points": 8,
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2019",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "format_class": "none",
-          "links_total": 1,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006027-camino/datasets/A01-budget-forecast.yaml",
-          "link_problems": [
-            {
-              "url": "https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/parere_preventivo_2019_2021.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            }
-          ],
+          "link_problems": [],
           "actions": [
-            "Allow automated clients in robots.txt for these files: a program cannot read them today."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -18092,16 +18884,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006027-camino/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -18241,18 +19062,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 68.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "HTML",
+          "format_class": "document",
+          "links_total": 1,
+          "links_working": 1,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006027-camino/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Grants, subsidies and economic benefits\u0022 as CSV."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -18480,11 +19327,26 @@
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "format_class": "none",
-          "links_total": 5,
+          "links_total": 7,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006027-camino/datasets/A09-public-works-programme.yaml",
           "link_problems": [
+            {
+              "url": "https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/Avviso%20sul%20sito%20fondi%20CIPESS%20anno%202023_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/allegato_160320221722_001.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
+            {
+              "url": "https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/PTO%202023%20-%202025.pdf",
+              "outcome": "blocked_by_robots",
+              "failing_since": "2026-12-22T14:56:46+00:00"
+            },
             {
               "url": "https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/Avviso%20sul%20sito%20fondi%20CIPESS%20anno%202024.pdf",
               "outcome": "blocked_by_robots",
@@ -18492,11 +19354,6 @@
             },
             {
               "url": "https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/LP003754900672024001.pdf",
-              "outcome": "blocked_by_robots",
-              "failing_since": "2026-12-20T01:14:09+00:00"
-            },
-            {
-              "url": "https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/Scheda%20G%20programma%20triennale%20acquisti%20beni%20e%20servizi.pdf",
               "outcome": "blocked_by_robots",
               "failing_since": "2026-12-20T01:14:09+00:00"
             },

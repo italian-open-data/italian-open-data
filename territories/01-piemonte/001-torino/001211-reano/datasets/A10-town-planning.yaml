@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Reano"
+landing_page: https://www.comune.reano.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/n-t-a-280022-31-1106-d267e88621bad980faacb806c3a96ff5
+        declared_format: PDF
+      - url: https://www.comune.reano.to.it/it-it/download/regolamento-edilizio-280029-31-1106-fdf735c0961f516d0ac48b746cb2e8d8
+        declared_format: PDF
+      - url: https://www.comune.reano.to.it/it-it/download/tabelle-di-sintesi-280023-31-1106-09e8c864acb0c58415815dcd39bd76f9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

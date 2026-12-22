@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alto"
+landing_page: https://www.comune.alto.cn.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.alto.cn.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-iii-trimestre-pdf-518289-31-650-b6e972650bd5b8ec47f73ad32d22af67
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.alto.cn.it/it-it/download/indice-di-tempestivita-dei-pagamenti-2-trimestre-2026-pdf-502089-31-650-e07729ec5048a0635b693ff524fad39f
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.alto.cn.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-1-trimestre-2026-pdf-484012-31-650-34ce1db75dd24c648e1bffe187d798f6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

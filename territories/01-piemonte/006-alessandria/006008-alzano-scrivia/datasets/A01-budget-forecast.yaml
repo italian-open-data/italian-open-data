@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alzano Scrivia"
+landing_page: https://www.comune.alzanoscrivia.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/documento-unico-di-programmazione-d-u-p-periodo-2027-2029-art-170-comma-1-d-lgs-n-267-2-107753-14-342-065e2d9c54202b306c203b0626e95eba
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/documento-unico-di-programmazione-2026-2027-2028-96011-14-342-9bd590f24881a66c8be0b8ec70b7e3e2
+        declared_format: PDF
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/deliberazione-di-gc-n-27-del-04-07-2025-96012-14-342-6d28c726ef1d2a774d162474b9755a6c
+        declared_format: PDF
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/parere-del-revisore-96013-14-342-5a803372493b8f1ec3022e9b67a07233
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/bilancio-di-previsione-2024-84275-14-342-e0ee20795e7e0d68c377a5e786a31b1c
+        declared_format: PDF
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/approvazione-bilancio-di-previsione-2025-2027-88736-14-342-7b81623c057c442e5d63bdb76da9ee15
+        declared_format: PDF
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/documento-unico-di-programmazione-dup-periodo-2025-2027-85879-14-342-00fbc0f4e28e09073d65931e2e479756
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

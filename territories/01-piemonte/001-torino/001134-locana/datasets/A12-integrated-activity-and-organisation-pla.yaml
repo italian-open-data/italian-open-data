@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Locana"
+landing_page: https://www.comune.locana.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.locana.to.it/it-it/download/delibera-431974-31-1029-55450fafaada732cb8693fea5de5e99c
+        declared_format: PDF
+      - url: https://www.comune.locana.to.it/it-it/download/piao-2025-2027-431975-31-1029-572ae537f8bebfb77ca1ad90e4d9e7fc
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.locana.to.it/it-it/download/scheda-relazione-annuale-362142-31-1029-588ab30e207c70ef965e8c9774b25aa2
+        declared_format: XLSX
+      - url: https://www.comune.locana.to.it/it-it/download/allegato-b-mappatura-dei-processi-e-catalogo-dei-rischi-362411-31-1029-a39e28aef139ecff9073b9ae9df1e34f
+        declared_format: PDF
+      - url: https://www.comune.locana.to.it/it-it/download/allegato-c-analisi-dei-rischi-362412-31-1029-b0c52cab4e71fd04f4f931b69c20c5f4
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.locana.to.it/it-it/download/delibera-277639-31-1029-5662ec79a146548f4db8163ae4a404ae
+        declared_format: PDF
+      - url: https://www.comune.locana.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2022-2024-277638-31-1029-7bd74099da6f266ecc7744657143aa99
+        declared_format: PDF
+      - url: https://www.comune.locana.to.it/it-it/download/delibera-296194-31-1029-cfe7ccc8d3a6eb335ede5753d6232e8f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

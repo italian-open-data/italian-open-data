@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Francesco al Campo"
+landing_page: https://www.comune.sanfrancescoalcampo.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/dups-2027-2029-107923-14-1135-debdadba8d784ccffcd69d61f33dc163
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/delibera-di-approvazione-di-giunta-comunale-79-2026-107924-14-1135-3596593e70fea09c03cf5fe2df787bf7
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/deliberazione-di-approvazione-di-consiglio-comunale-20-2026-107925-14-1135-8bbee19a6916f0959e83a656078a0b3f
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/deliberazione-di-consiglio-comunale-n-37-2025-di-approvazione-98312-14-1135-2ebb3efc28fbe58ccc2f7647d54a4b7a
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/deliberazione-di-giunta-comunale-n-163-2025-di-approvazione-98313-14-1135-e36c6a9a01f34ad53ece8054f2b12cc2
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/allegati-al-bilancio-2026-2028-98314-14-1135-42c9b3f72f329483c639a603d4b825aa
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/deliberazione-di-consiglio-comunale-n-56-2024-di-approvazione-88252-14-1135-55065d36c45720c64cc6d85788685c3b
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/deliberazione-di-giunta-comunale-n-164-2024-di-approvazione-88254-14-1135-d8da08bb351c299a2a624fede354a872
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/allegati-al-bilancio-2025-2027-88255-14-1135-bc83d56cb056053198195bb57f29e94e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

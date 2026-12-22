@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Susa"
+landing_page: https://www.comune.susa.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.susa.to.it/it-it/download/rendiconto-2025-102986-14-1165-5063acf5fa41028eb0311f325f2418c7
+        declared_format: PDF
+      - url: https://www.comune.susa.to.it/it-it/download/relazione-al-rendiconto-della-gestione-2025-102987-14-1165-2f1cda301c4e47a3e253ce074d16a186
+        declared_format: PDF
+      - url: https://www.comune.susa.to.it/it-it/download/agenti-contabili-2025-102988-14-1165-e65585b05c7bd026f6647af2b19934f6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.susa.to.it/it-it/download/rendiconto-completo-2024-95344-14-1165-9104aceab52c9fadb04b87b35d7d4969
+        declared_format: PDF
+      - url: https://www.comune.susa.to.it/it-it/download/relazione-al-rendiconto-della-gestione-2024-95345-14-1165-101afe0d6b131449076eb22a88700517
+        declared_format: PDF
+      - url: https://www.comune.susa.to.it/it-it/download/agenti-contabili-2024-95346-14-1165-e76cef5adf8716ec38b2236ad76b07e5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

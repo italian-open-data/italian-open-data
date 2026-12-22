@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Momo"
+landing_page: https://www.comune.momo.no.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.momo.no.it/it-it/download/avviso-94714-31-55-bd2e068a5c4960442462c1192e26fe61
+        declared_format: PDF
+      - url: https://www.comune.momo.no.it/it-it/download/01-aggiornamento-2013-pdf-28072-31-55-302dd370e3855289cc3238347d8d7410
+        declared_format: PDF
+      - url: https://www.comune.momo.no.it/it-it/download/vas-prgc-77940-31-55-7b2647e3768a6fde8d7e039026107e27
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

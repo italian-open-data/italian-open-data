@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cressa"
+landing_page: https://www.comune.cressa.no.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cressa.no.it/it-it/download/piao-2026-2028-486557-31-31-a19611674e53dfaba9b773bd59511603
+        declared_format: PDF
+      - url: https://www.comune.cressa.no.it/it-it/download/modello-osservazioni-480489-31-31-01e71dde244561e8c14594ce5b5a34ab
+        declared_format: DOC
+      - url: https://www.comune.cressa.no.it/it-it/download/sezione-anticorruzione-480491-31-31-cf0da499d91c09f2ad1be4933c111ce1
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cressa.no.it/it-it/download/piao-2025-2027-486558-31-31-adbc8aa72505fcc184340fe366f038a2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

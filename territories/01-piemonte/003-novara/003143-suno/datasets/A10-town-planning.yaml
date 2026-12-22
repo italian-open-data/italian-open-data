@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Suno"
+landing_page: https://www.comune.suno.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.suno.no.it/it-it/download/controdeduzioni-vas-489697-31-79-849f9cb39cb5064456a87d2ce59499e7
+        declared_format: null
+      - url: https://www.comune.suno.no.it/it-it/download/delibera-c-c-n-10-del-29-04-2026-489703-31-79-1de00d1c9581d79a6ea18a23aeeb13e4
+        declared_format: PDF
+      - url: https://www.comune.suno.no.it/it-it/download/pfte-zip-489701-31-79-c2313d907bf4b3884b24d78c9bebb99d
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

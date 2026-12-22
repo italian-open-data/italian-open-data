@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gattico-Veruno"
+landing_page: https://www.comune.gattico-veruno.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/deliberazione-g-c-n-39-del-30-03-2026-approvazione-piao-2026-2028-485863-31-40-fd560235e2bba36517aa7f523b432c73
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/piao-2026-2028-approvato-con-dgc-39-2026-485864-31-40-9fc18d3d79212bd13a92138465b2a30e
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/allegato-a-485865-31-40-de5a4d2847211d982363855a4dd522ba
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/piao-2025-2027-449878-31-40-6fd1ea973c31a1b4d75c2cf31cc745bb
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/relazione-2024-449873-31-40-471f64286cd09a89ae33c7963afa9fec
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'DELIBERA C.C. N. 42 DEL 28.7.2021 · Codice comportamento dei dipendenti pubblici'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

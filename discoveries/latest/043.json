@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T12:51:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -14290,7 +14290,6 @@
           ],
           "without_period": [
             "Modifica macrostruttura organizzativa dell\u2019Ente",
-            "Curriculum Vitae Responsabile Settore I \u2013 Vicesegretario",
             "RILEVAZIONE ANNUALE DEL PERSONALE IN SOVRANNUMERO O DI QUELLO ECCEDENTE EX ART. 16 L. 183/2011",
             "RILEVAZIONE ANNUALE DEL PERSONALE IN SOVRANNUMERO O DI QUELLO ECCEDENTE EX ART. 16 L. 183/2011",
             "Nuova dotazione organica servizio polizia municipale",
@@ -37515,11 +37514,7 @@
             }
           ],
           "without_period": [
-            "Costi tempo indeterminato",
-            "Dichiarazione di insussistenza di cause di inconferibilit\u00E0 ed incompatibilit\u00E0.",
-            "Dichiarazione di insussistenza di cause di inconferibilit\u00E0 ed incompatibilit\u00E0.",
-            "Dichiarazione di insussistenza di cause di inconferibilit\u00E0 ed incompatibilit\u00E0.",
-            "Dichiarazione di insussistenza di cause di inconferibilit\u00E0 ed incompatibilit\u00E0."
+            "Costi tempo indeterminato"
           ],
           "without_period_withheld": 0,
           "withheld_formats": []

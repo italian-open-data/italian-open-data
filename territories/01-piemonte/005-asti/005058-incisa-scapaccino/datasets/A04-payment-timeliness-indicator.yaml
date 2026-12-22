@@ -3,14 +3,24 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Incisa Scapaccino"
+landing_page: https://amministrazionetrasparente.comune.incisascapaccino.at.it/Menu?IDDettaglio=358375
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022-Q4"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.incisascapaccino.at.it/portals/20074/SiscomArchivio/8/IVtrimestre.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.incisascapaccino.at.it/portals/20074/SiscomArchivio/8/AnnualeIncisaS.pdf
+        declared_format: PDF
+  - period: "2022-Q2"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.incisascapaccino.at.it/portals/20074/SiscomArchivio/8/IItrimestre.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

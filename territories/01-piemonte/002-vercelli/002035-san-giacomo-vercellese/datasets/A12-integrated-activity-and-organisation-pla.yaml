@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Giacomo Vercellese"
+landing_page: https://www.comune.sangiacomovercellese.vc.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/piao-2026-2028-allegato-487368-31-320-cca3d88f418a9967af7e6a222a4807bf
+        declared_format: PDF
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/piao-2026-2028-deliberazione-gc-n-16-2026-487367-31-320-fcdb5a6b34603d4ba16660a9f7a9f372
+        declared_format: PDF
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/piao-2026-2028-allegato-487366-31-320-8dc5d570fb5eb7ba72175a2ed5e02baf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/piao-2023-2025-approvazione-303686-31-320-03ca1eca76b705badac77d7bf3007d10
+        declared_format: PDF
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/piao-2023-2025-allegato-303687-31-320-c36d2847fdf56c637327fd0e7d859c5f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

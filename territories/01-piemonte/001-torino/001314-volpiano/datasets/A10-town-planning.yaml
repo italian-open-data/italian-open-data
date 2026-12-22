@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Volpiano"
+landing_page: https://www.comune.volpiano.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.volpiano.to.it/it-it/download/avviso-di-indagine-conoscitiva-e-partecipativa-per-variante-strutturale-al-p-r-g-c-285117-31-1209-1ae85016bc7211c532258ce08ce5dde0
+        declared_format: PDF
+      - url: https://www.comune.volpiano.to.it/it-it/download/proposta-variazione-al-p-r-g-c-2022-2023-285118-31-1209-7d3f9591fd7b12f61721a4bc959fe22c
+        declared_format: PDF
+      - url: https://www.comune.volpiano.to.it/it-it/download/erir-comunevolpiano-marzo2016-249796-31-1209-8f62eaef92c91c013bdf3680e1424033
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

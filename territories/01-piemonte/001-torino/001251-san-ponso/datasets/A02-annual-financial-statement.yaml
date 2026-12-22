@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Ponso"
+landing_page: https://www.comune.sanponso.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanponso.to.it/it-it/download/deliberazione-di-g-c-n-19-2026-99401-14-1145-de4c2fc94e8b0b8c20aea92e2e0cea74
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/delibera-di-c-c-n-5-2026-103050-14-1145-8987f78a203caca2054a5122bcf35c3d
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/relazione-al-rendiconto-99402-14-1145-0b2b661ddbeb0ab064a666a696a38ffa
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

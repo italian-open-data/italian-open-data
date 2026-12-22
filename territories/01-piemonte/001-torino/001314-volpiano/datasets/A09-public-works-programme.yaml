@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Volpiano"
+landing_page: https://www.comune.volpiano.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.volpiano.to.it/it-it/download/delibera-di-approvazione-518600-31-1209-420723bd9928d8552fd37f0d7f69c862
+        declared_format: PDF
+      - url: https://www.comune.volpiano.to.it/it-it/download/schede-servizi-518601-31-1209-1359e646459c335abbf877991acd5abe
+        declared_format: null
+      - url: https://www.comune.volpiano.to.it/it-it/download/delibera-di-adozione-505488-31-1209-9608f0970e9866bad50af2a28e3eab55
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.volpiano.to.it/it-it/download/d-c-c-n-5-del-23-02-2026-479312-31-1209-7551aabc936cccaff8aa22712d08f82c
+        declared_format: DOC
+      - url: https://www.comune.volpiano.to.it/it-it/download/schede-mit-479313-31-1209-d57851ccd9b3e970110cd69d981b083e
+        declared_format: PDF
+      - url: https://www.comune.volpiano.to.it/it-it/download/delibera-c-c-n-18-26-488155-31-1209-70c72c0678406ab01f26e1e9a52b49c0
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.volpiano.to.it/it-it/download/delibera-di-approvazione-434116-31-1209-677b21e332c1d245c00794c173c7d810
+        declared_format: PDF
+      - url: https://www.comune.volpiano.to.it/it-it/download/schede-lavori-434118-31-1209-95c775b531309111c45b3772c665b9bc
+        declared_format: PDF
+      - url: https://www.comune.volpiano.to.it/it-it/download/delibera-di-approvazione-468624-31-1209-a001f2a1af334cdcdebdc37580c9a12c
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,24 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalino"
+landing_page: https://www.comune.casalino.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.casalino.no.it/it-it/download/bilancio-24-26-zip-78473-14-21-3e3479673712de96a5f0795638fb1d05
+        declared_format: ZIP
+      - url: https://www.comune.casalino.no.it/it-it/download/relazione-del-revisore-78475-14-21-d298b7ee622bd2553dc09c29e0d91883
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.casalino.no.it/it-it/download/piano-degli-indicatori-e-risultati-attesi-di-bilancio-64886-14-21-7547d2a8014778b16dec2f5977881c86
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

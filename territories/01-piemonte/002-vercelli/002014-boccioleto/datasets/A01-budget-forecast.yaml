@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Boccioleto"
+landing_page: https://www.comune.boccioleto.vc.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/0-spese-1-pdf-84287-14-257-8d98db0e29d9969ace9dce315cfb82b5
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/0-spese-2-pdf-84288-14-257-15d6ba5f9bd8b97c19af1c62e44a93b7
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/allegato9-equilibridibilancio-pdf-84289-14-257-1ceaa0e380cd75dc6212eaaed3226bdb
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/entrate-pdf-59194-14-257-2e58edd1856ad3ce8bd03c88c132a901
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/spese-pdf-59195-14-257-704ca95f68d147a4c7670522e9a9d093
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/riep-gen-ent-x-tit-pdf-59196-14-257-2e7cf02786d2329a73b673fca4808a8b
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/avviso-importante-41516-14-257-aaec8a583b6ed36cd40007cdee103aa4
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/bilancio-di-previsione-entrate-41491-14-257-ba0972e6e46b339016e352eb3b490117
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/bilancio-di-previsione-spese-41492-14-257-f7e282d9223881b9f2098b67df464668
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

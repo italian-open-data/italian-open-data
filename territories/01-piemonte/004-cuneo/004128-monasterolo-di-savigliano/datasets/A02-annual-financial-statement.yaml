@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monasterolo di Savigliano"
+landing_page: https://www.comune.monasterolodisavigliano.cn.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/conto-consuntivo-entrate-103414-14-773-0d3e05cef41d9477473b35690c0b728b
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/conto-consuntivo-spese-103415-14-773-2980b069aefdf6a9a9f33df84d477844
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/relazione-revisore-conto-consuntivo-2025-103416-14-773-96e9b9336ebf61a542c8555904bff4ca
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/conto-consuntivo-2024-entrate-90935-14-773-b286455967babe7a9bca7b7682c85c55
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/conto-consuntio-2024-spese-90936-14-773-6c67c753bdb83cf20c55c97359117d49
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/relazione-revisore-conto-consuntivo-2024-90937-14-773-eb2c0969f99ebafcea82c97b54061efb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

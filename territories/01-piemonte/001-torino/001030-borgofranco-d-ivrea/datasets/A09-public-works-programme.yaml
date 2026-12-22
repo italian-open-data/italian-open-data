@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgofranco D'Ivrea"
+landing_page: https://www.comune.borgofranco.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/allegato-359732-31-925-25991c6e568765b4d50ea9bec78b8933
+        declared_format: PDF
+      - url: https://www.comune.borgofranco.to.it/it-it/download/delibera-359730-31-925-2db4580093000d1f78d22c8ba8ee0565
+        declared_format: PDF
+      - url: https://www.comune.borgofranco.to.it/it-it/download/allegato-359736-31-925-c9c734fae80fb53bbf8ba1906db42609
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/dup-2023-2025-316434-31-925-6360630bfe77b7d9d265080016bd15e6
+        declared_format: PDF
+      - url: https://www.comune.borgofranco.to.it/it-it/download/dgc-piano-treinnale-lavori-pubblici-2023-2025-303606-31-925-4cb6ebb1d9a43aaf372804e586f18000
+        declared_format: PDF
+      - url: https://www.comune.borgofranco.to.it/it-it/download/piano-triennale-lavori-pubblici-2023-2025-303607-31-925-fb0daf0789e4274672f0384a58024888
+        declared_format: XLSX
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/programma-triennale-2021-2023-221641-31-925-fe054c54feefb95f3576041da46427c6
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'DELIBERAZIONE DI CONSIGLIO COMUNALE DI APPROVAZIONE · DOCUMENTO UNICO DI PROGRAMMAZIONE (DUP)'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

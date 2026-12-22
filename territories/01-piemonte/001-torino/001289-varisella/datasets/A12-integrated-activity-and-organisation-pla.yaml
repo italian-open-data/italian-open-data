@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Varisella"
+landing_page: https://www.comune.varisella.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.varisella.to.it/it-it/download/piao-2025-2027-432312-31-1184-f91938b54df5023e715fefe1b7c20ecf
+        declared_format: PDF
+      - url: https://www.comune.varisella.to.it/it-it/download/allegati-piao-2025-2027-432313-31-1184-70a7e388e1549ea18ef1122c5f4544b2
+        declared_format: ZIP
+      - url: https://www.comune.varisella.to.it/it-it/download/modello-422464-31-1184-17eb63bedbcd18ef49501a24c70d60f0
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.varisella.to.it/it-it/download/piao-2023-2025-348189-31-1184-32471f5340a68f24cbc2ea7c5caa160b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

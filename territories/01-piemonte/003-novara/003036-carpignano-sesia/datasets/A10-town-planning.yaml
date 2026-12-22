@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carpignano Sesia"
+landing_page: https://www.comune.carpignanosesia.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/delibera-c-c-n-39-del-06-10-2020-187846-31-18-ecbf5e39dbe0b2febe5f581e32dfb203
+        declared_format: PDF
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/allegato-1-187849-31-18-237c6dd25718476814239da5190d250b
+        declared_format: PDF
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/allegato-2-187847-31-18-518936247ce6c36ef174e1cdaeeb9774
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

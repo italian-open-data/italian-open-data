@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albera Ligure"
+landing_page: https://www.comune.alberaligure.al.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.alberaligure.al.it/it-it/download/allegato-1-479077-31-336-d7cdaf9744a64979a08a20f6cbda46c3
+        declared_format: PDF
+      - url: https://www.comune.alberaligure.al.it/it-it/download/allegato-2-479078-31-336-2d62559fa48e3105e34d6efeeab1a8bb
+        declared_format: PDF
+      - url: https://www.comune.alberaligure.al.it/it-it/download/deliberazione-479075-31-336-0a174487816e086f2575474c84175392
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alberaligure.al.it/it-it/download/deliberazione-424590-31-336-514ba7d72d84a1119637a9200b69bb67
+        declared_format: PDF
+      - url: https://www.comune.alberaligure.al.it/it-it/download/performance-424591-31-336-9069f8e954a06069dfe6682fe662b68b
+        declared_format: PDF
+      - url: https://www.comune.alberaligure.al.it/it-it/download/piao-424592-31-336-ef5bb5cf85bd34f2b781341cd1b58665
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alberaligure.al.it/it-it/download/deliberazione-372423-31-336-c225ef93994a1cf252e8b169aec279a7
+        declared_format: PDF
+      - url: https://www.comune.alberaligure.al.it/it-it/download/performance-372424-31-336-0055bd59563fe11b819ed5d5ee09a3f1
+        declared_format: PDF
+      - url: https://www.comune.alberaligure.al.it/it-it/download/piao-372425-31-336-b441834af683fcaf1d0d0c78f05c7e84
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

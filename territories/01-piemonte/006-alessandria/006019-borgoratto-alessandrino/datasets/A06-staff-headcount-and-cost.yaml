@@ -9,20 +9,30 @@ landing_page: https://www.comune.borgoratto.al.it/Menu?IDDettaglio=223527
 license: null
 documented: false
 editions:
-  - period: "2023"
+  - period: "2027"
     distributions:
-      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/2023-000044-1.PDF
+      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_Borgoratto.pdf
         declared_format: PDF
-      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/2023-000044-3.PDF
-        declared_format: PDF
-      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/2023-000044-2.PDF
-        declared_format: PDF
-  - period: "2022"
+      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_Borgoratto.docx
+        declared_format: DOCX
+  - period: "2026"
     distributions:
-      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/2022-000028-1.PDF
+      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/PIAO%202026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_Borgoratto.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Borgoratto.docx
+        declared_format: DOCX
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/GC%20122025%20PIAO.PDF
+        declared_format: PDF
+      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/PIAO.PDF
+        declared_format: PDF
+      - url: https://www.comune.borgoratto.al.it/portals/1841/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

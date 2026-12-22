@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceresole d'Alba"
+landing_page: https://www.comune.ceresoledalba.cn.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/conto-annuale-2024-dati-anno-2023-438910-31-707-51568da158c11220128065c55df235d9
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/deliberazione-gc-25-2023-305357-31-707-9aa592ec9aae4eb519c8d70db2eb151f
+        declared_format: DOC
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/allegato-a-305358-31-707-b95e0e34f19d020dcfb1638bce524336
+        declared_format: XLSX
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/allegato-b-305359-31-707-40ce6048565f076187129277ba7a89b2
+        declared_format: XLSX
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/conto-annuale-2022-284029-31-707-76362c3233803dc161686b4e638850e1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

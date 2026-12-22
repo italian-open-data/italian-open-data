@@ -3,14 +3,24 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Aglie'"
+landing_page: https://www.comune.aglie.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/conto-annuale-2025-518170-31-896-8ac49027bf5178ce1f1cbc37ca6b0295
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/contgo-annuale-dati-2024-518187-31-896-6ce14b7222b27d3ca589de6414927027
+        declared_format: PDF
+      - url: https://www.comune.aglie.to.it/it-it/download/costo-personale-2024-466944-31-896-6f32d4b5cdf6d63f5637a20b6a1a2a7a
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

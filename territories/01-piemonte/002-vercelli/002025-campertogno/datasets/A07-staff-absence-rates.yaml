@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Campertogno"
+landing_page: https://www.comune.campertogno.vc.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/tassi-di-presenze-assenze-pesonale-anno-2026-514354-31-263-06880d3a270f1ed40c9ee22169c81f96
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/tassi-di-presenze-assenze-anno-2025-514346-31-263-37318163e6d6ea25e3cc2228ab030880
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/tassi-di-presenze-assenze-pesonale-anno-2024-514351-31-263-8932ce8c8dff0586624f42c751cd0982
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

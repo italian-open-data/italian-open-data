@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Busano"
+landing_page: https://www.comune.busano.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.busano.to.it/it-it/download/indicatore-di-tempestivita-pagamenti-2-trim-2026-506698-31-938-dbcf2cca551c2089d9b2095e4f2ab37e
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.busano.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-1-trim-2026-487492-31-938-c07560b1ada7920cb6d20cb8f7cb7552
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.busano.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-4-trim-2025-475258-31-938-c7d1bc4b08e45028a7ba3a48cd8dc0f4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

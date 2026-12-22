@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rivarolo Canavese"
+landing_page: https://www.rivarolocanavese.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/deliberazione-della-giunta-comunale-n-254-2025-adozione-del-programma-triennale-dei-lavori-pubblici-498001-31-1112-6e97d861d7169c1131acfea146876816
+        declared_format: ZIP
+      - url: https://www.rivarolocanavese.it/it-it/download/deliberazione-di-consiglio-comunale-n-58-2025-approvazione-del-programma-triennale-dei-lavori-pubb-498003-31-1112-2bde6bb9626935781fd25c02bb789356
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/programma-triennale-degli-acquisti-di-beni-e-servizi-2025-2027-423127-31-1112-1c4d8c7d0b3d9bda2eabe7beee375fef
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/programma-triennale-dei-lavori-pubblici-2025-2027-423128-31-1112-a90081c99cbd1a3669e7dd862786cb68
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/deliberazione-di-giunta-comunale-n-118-2025-variazione-1-lavori-467001-31-1112-2020fbf33c5ea220587af457fff3eede
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/piano-triennale-lavori-pubblici-ed-acquisti-beni-e-servizi-358113-31-1112-93a80228909168986b3d25c8a70072e7
+        declared_format: ZIP
+      - url: https://www.rivarolocanavese.it/it-it/download/deliberazione-di-giunta-comunale-246-2024-adozione-466998-31-1112-f942cd99e0d624de49fb20833416f9c5
+        declared_format: ZIP
+      - url: https://www.rivarolocanavese.it/it-it/download/deliberazione-di-consiglio-comunale-75-2024-approvazione-466999-31-1112-9d4382924572cb393ba0dc6c48b0e243
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

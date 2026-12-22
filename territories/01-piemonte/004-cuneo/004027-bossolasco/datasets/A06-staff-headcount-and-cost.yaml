@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bossolasco"
+landing_page: https://www.comune.bossolasco.cn.it/Menu?IDDettaglio=127147
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/PIAO%202026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20PIAO25_27Appr.pdf
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20PIAO25_27.pdf
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Bossolasco.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/modello_2024_C_1077_1_RALN%201%20CON%20ANNUALE.pdf
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20DGC%2014%20del%2027_03_24%20ApprPIAO%2024_26.pdf
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20DGC%2014%20del%2027_03_24%20PIAO%2024_26.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

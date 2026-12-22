@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Maurizio Canavese"
+landing_page: https://www.comune.sanmauriziocanavese.to.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/beni-demaniali-2023-368902-31-1142-396c9edeecd6bd82531e99fa9adf6109
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/beni-immobili-disponibili-2023-368904-31-1142-acc45fd00589ace7559aa9a5cc2559f0
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/beni-immobili-indisponibili-2023-368903-31-1142-2f2055ea27a763182ed6ad66c87ca292
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/beni-demaniali-2022-368899-31-1142-48b423100ffe55c2907f7f6dbe528f4d
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/beni-immobili-disponibili-2022-368901-31-1142-a07d32b6f9ba59a179da63a1977516f2
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/beni-immobili-indisponibili-2022-368900-31-1142-0d79e74ba04ef881a22c9c353c125553
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/inventario-zip-250069-31-1142-36b12c2ae100bb9635916b5737a96bb0
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'beni immobili non strumentali.pdf · Elenco dei beni immobili di proprietà comunale non strumentali'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

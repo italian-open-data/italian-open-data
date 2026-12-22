@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Moncalvo"
+landing_page: https://amministrazionetrasparente.comune.moncalvo.at.it/Menu?IDDettaglio=354041
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.moncalvo.at.it/portals/20066/SiscomArchivio/8/GC-2025-00006.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.moncalvo.at.it/portals/20066/SiscomArchivio/8/GCn6del27_01ALLEGATOPIAO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.moncalvo.at.it/portals/20066/SiscomArchivio/8/PianointegratodiattivitorganizzazionePIAO.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.moncalvo.at.it/portals/20066/SiscomArchivio/8/GC32ALLEGATOPIAO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

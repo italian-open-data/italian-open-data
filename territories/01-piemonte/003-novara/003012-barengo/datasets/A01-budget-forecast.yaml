@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barengo"
+landing_page: https://www.comune.barengo.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/d-u-p-s-2027-2029-107761-14-5-221453070ea1d39bbb791b71a16e4ea7
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/deliberazione-di-approvazione-bilancio-2026-2028-e-parre-revisore-99025-14-5-cce642e3d76903c326a5ab3add0ca1ec
+        declared_format: PDF
+      - url: https://www.comune.barengo.no.it/it-it/download/bilancio-2026-2028-entrata-99026-14-5-e344fd8d0fb1dd1f47825d6146d83b0e
+        declared_format: PDF
+      - url: https://www.comune.barengo.no.it/it-it/download/bilancio-2026-2028-spesa-99027-14-5-102ecd931784549c0922a1e5e19327a7
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/deliberazione-di-approvazione-bilancio-2025-2027-e-parere-revisore-89163-14-5-6652b340cb0b29c085543b761dc973f4
+        declared_format: PDF
+      - url: https://www.comune.barengo.no.it/it-it/download/bilancio-2025-2027-entrata-89164-14-5-0b23390be5db13c96146265c19121a96
+        declared_format: PDF
+      - url: https://www.comune.barengo.no.it/it-it/download/bilancio-2025-2027-spesa-89165-14-5-623209249ee007d6ce25fa7a97962a2a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

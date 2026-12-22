@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rossa"
+landing_page: https://www.comune.rossa.vc.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rossa.vc.it/it-it/download/ptpct-388270-31-313-053c0c039fd909568321e3a9bcb91729
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/allegati-al-ptpct-388271-31-313-fd445c982ef2f684459fc1d5ef07651a
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/piao-388269-31-313-7467935e59153d497d5fd6b357848214
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.rossa.vc.it/it-it/download/piao-388263-31-313-63e418ada2e4c33c4b761eae09f714d3
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/piao-2023-2025-388259-31-313-28dc924b8e47cdf99443ecafdbcc5b45
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/piao-anticorruzione-388264-31-313-52804c2a6c504243a061bc7643737410
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

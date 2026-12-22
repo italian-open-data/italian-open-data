@@ -3,14 +3,18 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alzano Scrivia"
+landing_page: https://www.comune.alzanoscrivia.al.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/ordinanza-n-1-del-14-03-2022-336017-31-342-be69a66b9b16ecbe3622b232da54e79c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bellinzago Novarese"
+landing_page: https://www.comune.bellinzago.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bellinzago.no.it/it-it/download/delibera-giunta-143-481573-31-6-8973777e677944b9b73eac1e2e9f4643
+        declared_format: PDF
+      - url: https://www.comune.bellinzago.no.it/it-it/download/schede-delibera-giunta-143-481572-31-6-e7b7c0c54a6518e8efc8aa59e20f65ae
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bellinzago.no.it/it-it/download/delibera-giunta-132-aggiornamento-novembre-481570-31-6-1b4f4a389bacf0cae7c7b12f76fd8bdf
+        declared_format: PDF
+      - url: https://www.comune.bellinzago.no.it/it-it/download/schede-delibera-giunta-132-aggiornamento-novembre-481569-31-6-5ed07135ab00b7a8d2f0da3fbf02ae43
+        declared_format: PDF
+      - url: https://www.comune.bellinzago.no.it/it-it/download/delibera-giunta-96-aggiornamento-agosto-481566-31-6-31cd09ddfc2371afa16d6ecc36b35e5b
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bellinzago.no.it/it-it/download/delibera-giunta-141-aggiornamento-ottobre-481555-31-6-cc6709173c1249cbfaafaac071d151e9
+        declared_format: PDF
+      - url: https://www.comune.bellinzago.no.it/it-it/download/schede-delibera-giunta-141-aggiornamento-ottobre-481554-31-6-5f2fc029555015522bf857d4524295aa
+        declared_format: PDF
+      - url: https://www.comune.bellinzago.no.it/it-it/download/delibera-giunta-124-aggiornamento-settembre-481552-31-6-7d9588e9edff4a13b60f0ec15d30f426
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

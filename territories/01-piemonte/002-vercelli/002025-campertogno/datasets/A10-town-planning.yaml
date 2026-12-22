@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Campertogno"
+landing_page: https://www.comune.campertogno.vc.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/delibera-c-c-n-5-in-data-07-04-2026-pdf-488887-31-263-372b302badf5c40bfebc72e1a8e84ee9
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/elaborati-488888-31-263-8f1d2e4ab0060fb54be5b93e16e17ff9
+        declared_format: ZIP
+      - url: https://www.comune.campertogno.vc.it/it-it/download/norme-tecniche-di-attuazione-384174-31-263-732a538b11008be954462a5aec795bb3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

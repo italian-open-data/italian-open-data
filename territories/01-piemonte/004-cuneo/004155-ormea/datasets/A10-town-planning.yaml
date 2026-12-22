@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ormea"
+landing_page: https://www.comune.ormea.cn.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/regolamento-edilizio-83979-31-800-de0cac6c562c8168ec8a46228a71f722
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/delibera-cc-28-2018-approvazione-regolamento-edilizio-280283-31-800-143963773a23b3c0db38074d7facdeea
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/regolamento-edilizio-280284-31-800-932eae4987f7d55a9d4245f365a93e9d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

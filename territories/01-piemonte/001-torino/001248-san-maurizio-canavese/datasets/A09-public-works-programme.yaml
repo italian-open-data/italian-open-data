@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Maurizio Canavese"
+landing_page: https://www.comune.sanmauriziocanavese.to.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/programma-triennale-degli-acquisti-di-beni-e-servizi-2027-2029-523803-31-1142-199e75042b9dbaf641aed4deec59e052
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/programma-triennale-dei-lavori-pubblici-2027-2029-523802-31-1142-426bc7260667c99d1b837f33ed8a72ed
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/programma-triennale-acquisti-beni-e-servizi-465734-31-1142-2bde953948b9b14babafe89d8d487637
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/programma-triennale-opere-pubbliche-465733-31-1142-418bfd721048ec73455b8fa6afd81d32
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/deliberazione-della-giunta-comunale-n-176-del-15-11-2024-adozione-programma-lavori-pubblici-2025-455500-31-1142-5b2d83dbb836c82fe3e328ef5b8a5945
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/programma-triennale-lavori-pubblici-2025-2027-413195-31-1142-1d938c76ebe3177c3a8650fb0fabd5b4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

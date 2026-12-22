@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garbagna Novarese"
+landing_page: https://www.comune.garbagna.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/compensazioni-472879-31-38-1ed6adee19f79d91bf24285e23d790cd
+        declared_format: PDF
+      - url: https://www.comune.garbagna.no.it/it-it/download/delibera-c-c-n-38-2025-472876-31-38-60265745eb5979fc92461888198e1033
+        declared_format: PDF
+      - url: https://www.comune.garbagna.no.it/it-it/download/documento-tecnico-di-verifica-assoggettabilita-vas-472877-31-38-6c62493444ba84defe68978b55dcfb88
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

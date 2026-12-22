@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albiano d'Ivrea"
+landing_page: https://www.comune.albianodivrea.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/gc-2026-00026-490756-31-899-1d2e7854658bac256468a9550a4c9060
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/piao-2026-2028-490757-31-899-05583475e55d8d785e76a4c7773a3466
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/gc-2025-00015-489302-31-899-bc6152c1ba329e6d9acc8901b7cf0248
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/gc-2025-00086-489303-31-899-3e7bd389fdd2aecfa3485f89deb7349e
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/gc-2025-00020-pdf-453310-31-899-cee2a8b168b3a986dc741ec4b3b39349
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/gc-2024-00025-pdf-pdf-392899-31-899-936edbab8a694c24ffd82ac78400d041
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/piano-dei-rischi-2024-392903-31-899-43e2ce2b7c861ab8dbf90d5774ff341b
+        declared_format: XLS
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/piano-dettagliato-del-obj-2024-dell-allegato-1-piano-performance-2024-2026-392904-31-899-5757eeef2ff9861b2901bff3d08b19b7
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'REGOLAMENTO.pdf · (C.U.G.) - Comitato Unico di Garanzia'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

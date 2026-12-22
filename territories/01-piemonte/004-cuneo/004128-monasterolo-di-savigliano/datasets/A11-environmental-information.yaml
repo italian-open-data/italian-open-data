@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monasterolo di Savigliano"
+landing_page: https://www.comune.monasterolodisavigliano.cn.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/delibera-del-consiglio-comunale-n-07-2025-revisione-del-piano-di-classificazione-acustica-appro-446050-31-773-5785f7e590a0096bc722fe10531a145e
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/relazione-controdeduzioni-446056-31-773-bd6e67870f4fdcf3b78b203f15e061fb
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/relazione-tecnica-pca-446051-31-773-8a1f804a69beb6c196215584ed5dd28b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

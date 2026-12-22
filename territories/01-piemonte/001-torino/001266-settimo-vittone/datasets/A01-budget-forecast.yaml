@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Settimo Vittone"
+landing_page: https://www.comune.settimovittone.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.settimovittone.to.it/it-it/download/gc-2026-00036-pdf-p7m-109500-14-1161-5829b3c47b0efbac19007972e6dda30b
+        declared_format: null
+      - url: https://www.comune.settimovittone.to.it/it-it/download/dups-2027-2029-pdf-109501-14-1161-e8cb32a1caf0f2c97e5ac94040ad52c7
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.settimovittone.to.it/it-it/download/approvazione-schema-di-bilancio-di-previsione-2026-2028-e-nota-di-aggiornamento-al-documento-unico-d-104691-14-1161-155f962f7ae6c0166c435c17ccc679d1
+        declared_format: PDF
+      - url: https://www.comune.settimovittone.to.it/it-it/download/allegati-bilancio-2026-2028-zip-104693-14-1161-eb93871f71156c00a39769f6ade3582f
+        declared_format: ZIP
+      - url: https://www.comune.settimovittone.to.it/it-it/download/dups-2026-2028-pdf-104698-14-1161-b2af3434dad3ab9830ebd61aad875bf4
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.settimovittone.to.it/it-it/download/approvazione-bilancio-di-previsione-2025-2027-e-documento-unico-di-programmazione-2025-2027-95564-14-1161-5488402c924a5f3df79fd3d783453393
+        declared_format: PDF
+      - url: https://www.comune.settimovittone.to.it/it-it/download/allegati-zip-95565-14-1161-ef3863b21e574405896ea3789982fec2
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

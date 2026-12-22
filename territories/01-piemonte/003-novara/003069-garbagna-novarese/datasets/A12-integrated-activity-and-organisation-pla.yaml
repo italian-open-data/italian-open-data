@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garbagna Novarese"
+landing_page: https://www.comune.garbagna.no.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/delibera-g-c-n-17-del-22-04-25-434245-31-38-a8586af220df6f6999aade58e3b46fd0
+        declared_format: PDF
+      - url: https://www.comune.garbagna.no.it/it-it/download/piao-2025-2027-434247-31-38-ae9e8a0998ba2a54e0bcdad63b7442f2
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/c-g-n-30-2024-414957-31-38-59749bbb80f09bac1edfd2c610bb7bf3
+        declared_format: PDF
+      - url: https://www.comune.garbagna.no.it/it-it/download/piao-2024-2026-414958-31-38-de6507d47f5d7588441cb16bc6bcade9
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/deliberazione-di-approvazione-gc-n-27-del-28-04-2022-255486-31-38-c13ff1caf334dc481f726d31b27863c9
+        declared_format: PDF
+      - url: https://www.comune.garbagna.no.it/it-it/download/piano-2022-2024-255487-31-38-fc9eb6fcff7c7a16df3f02957afa4f77
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

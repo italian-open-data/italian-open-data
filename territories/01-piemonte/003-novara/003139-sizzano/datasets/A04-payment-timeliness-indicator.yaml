@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sizzano"
+landing_page: https://www.comune.sizzano.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/rilevazione-3-trimestre-2026-518586-31-76-9682ac180bfdd815ac0ef711e812fb4d
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/rilevazione-2-trimestre-2026-502098-31-76-cd9deaabeba5059b1794d9a6461ed7fc
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/rilevazione-1-trimestre-2026-483892-31-76-0a7efe89a0c58957d3959ea95db7f589
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

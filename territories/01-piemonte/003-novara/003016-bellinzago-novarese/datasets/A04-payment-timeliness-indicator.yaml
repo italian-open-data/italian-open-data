@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bellinzago Novarese"
+landing_page: https://www.comune.bellinzago.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.bellinzago.no.it/it-it/download/indicatore-tempestivita-pagamenti-4-trimestre-2025-508260-31-6-709bf9da8bc89879e5aca903b450d5e9
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.bellinzago.no.it/it-it/download/indicatore-tempestivita-pagamenti-3-trimestre-2025-508259-31-6-3952c78ab8f1ccebda493e00bfdb09c9
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.bellinzago.no.it/it-it/download/indicatore-tempestivita-pagamenti-2-trimestre-2025-508258-31-6-15766f3f979bb3f9e3c734f522a771e8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'GIUNTA 43.pdf · ART.9 DEL D.L. 78/2009. APPROVAZIONE MISURE ORGANIZZATIVE FINALIZZATE AL RISPETTO DEL PATTO DI STABILITA' ED ALLA TEMPESTIVITA' DEI PAGAMENTI DELL'ENTE · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

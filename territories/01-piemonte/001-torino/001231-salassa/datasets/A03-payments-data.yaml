@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Salassa"
+landing_page: https://www.comune.salassa.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.salassa.to.it/it-it/download/tabella-in-formato-csv-dei-pagamenti-effettuati-iii-trimestre-2026-518683-31-1126-2ac196cbc32b3927b4af66481b0291d7
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.salassa.to.it/it-it/download/tabella-in-formato-csv-dei-pagamenti-effettuati-ii-trimestre-2026-502284-31-1126-e847e5d8369dd007814bb0de6f80f053
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.salassa.to.it/it-it/download/tabella-in-formato-csv-dei-pagamenti-effettuati-i-trimestre-2026-486119-31-1126-201676a0e5681d9c074e1741539ce1a0
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

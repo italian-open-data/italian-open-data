@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vauda Canavese"
+landing_page: https://www.comune.vaudacanavese.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/programma-lavori-518692-31-1185-1ceb2af48eee555d168e05758f6a9f14
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/dgc-n-42-2026-di-adozione-516698-31-1185-01b474d40ce44c2d1f2b195761284088
+        declared_format: PDF
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/aggiornamento-programma-triennale-ed-elenco-annuale-516700-31-1185-20062afade3b647138e894bdfa9e4520
+        declared_format: PDF
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/programma-triennale-2026-28-461820-31-1185-f79d38dded59aa34f23a26cf5c0328a4
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/elenco-lavori-pubblici-2025-2027-436679-31-1185-1fc695e46ce31c1a22db1330b758c366
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

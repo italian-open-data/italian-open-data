@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Pino D'Asti"
 landing_page: https://www.comune.pinodasti.at.it/Menu?IDDettaglio=250433
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_2026-000097-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_2026-000097-5.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/PIAO_2025_2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_GC-2025-00015.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/GC-2024-00015.pdf
+        declared_format: PDF
+      - url: https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_GC-2024-00015-A1.PDF
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section lists publications, but none looks like this dataset: check by hand. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

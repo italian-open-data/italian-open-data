@@ -6,9 +6,9 @@ ISTAT 005098 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 40 % | 0 / 0 |
+| 0 | 0 % | 40 % | 0 / 3 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -41,7 +41,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 - Publish "Real estate and asset management" as CSV or GEOJSON.
 
 **A10 · Town planning** — score 0, medium priority
-- Publish "Town planning" as SHP or GEOJSON.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
@@ -51,6 +51,15 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 
 **A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
 - Publish "Integrated activity and organisation plan (PIAO)" as PDF.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A10 | <https://www.comune.sangiorgioscarampi.at.it/portals/1691/SiscomArchivio/8/Pgt4_001.PDF> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.sangiorgioscarampi.at.it/portals/1691/SiscomArchivio/8/Pgt4-2.PDF> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.sangiorgioscarampi.at.it/portals/1691/SiscomArchivio/8/Pgt4-3.PDF> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
@@ -66,7 +75,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | missing | – | 2026 | – | – | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |

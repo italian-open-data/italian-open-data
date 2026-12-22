@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colleretto Giacosa"
+landing_page: https://www.comune.collerettogiacosa.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/fabbricati-2025-498804-31-987-f401f19acf679a8367a69041781c58d9
+        declared_format: PDF
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/terreni-2025-498805-31-987-4a60634fd890866edcd5b1482f80e01f
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/fabbricati-476016-31-987-af675685b57a985bd855f52ee41d9411
+        declared_format: PDF
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/terreni-476014-31-987-a7911341faea8d746ae7d85c543f14d5
+        declared_format: PDF
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/elenco-degli-immobili-2024-440440-31-987-8014cacb8fa2fc50a28d5c761bf728b8
+        declared_format: CSV
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/beni-immobili-fabbricati-2022-386806-31-987-ae1deee6dd70471492ca6b662d599549
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Patrimonio immobiliare'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castello di Annone"
+landing_page: https://www.comune.castellodiannone.at.it/Menu?IDDettaglio=138052
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/conto%20consuntivo%202025.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/CdA%20DGC%2013%20del%2019_03_25%20ApprRendiconto24.pdf
+        declared_format: PDF
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/CdA%20DCC%205%20del%2014_04_25%20ApprRendiconto24.PDF
+        declared_format: PDF
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/CdA%20DGC%2013%20del%2019_03_25%20Rendiconto24Entrate.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/CdA%20DGC%2024%20del%2003_04_24%20ApprRendiconto23.PDF
+        declared_format: PDF
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/CdA%20DGC%2024%20del%2003_04_24%20Rendiconto23Relazione.PDF
+        declared_format: PDF
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/CdA%20DGC%2024%20del%2003_04_24%20Rendiconto23Entrate.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

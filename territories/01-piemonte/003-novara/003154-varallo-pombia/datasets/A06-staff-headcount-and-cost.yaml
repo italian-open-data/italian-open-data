@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Varallo Pombia"
+landing_page: https://www.comune.varallopombia.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.varallopombia.no.it/it-it/download/delibera-di-approvazione-1-modifica-g-c-50-2026-490488-31-84-514ba6ce51ff0f8536b51b4c02b1c513
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/piao-2026-2028-1-modifica-490489-31-84-90a34130bb12bdbcb9bc69ddf3a7ad1a
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/delibera-di-approvazione-gc-40-2026-487533-31-84-3bd2e30fb61e8c746a4feac0e86f0b4f
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.varallopombia.no.it/it-it/download/delibera-di-approvazione-4-modifica-g-c-140-2025-477711-31-84-0165d04c9fb5bc291fa4b1262a245dc5
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/piao-2025-2027-4-modifica-477713-31-84-128fcfcb987b1333f380f55eb52b929b
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/delibera-di-approvazione-3-modifica-g-c-117-2025-477703-31-84-c20083ce8ce51a5c965edc76e0903b40
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.varallopombia.no.it/it-it/download/delibera-di-approvazione-1-modifica-g-c-74-2024-401916-31-84-1216fa3f6f5afc564320b0aeefde6c29
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/piao-piano-integrato-di-attivita-e-organizzazione-piao-2024-2026-modificato-401917-31-84-9787d37339c1e8e6a9980a8dc6f87089
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/delibera-di-approvazione-g-c-125-2024-419354-31-84-bf88801b46bdf9b6bb35cd39fa17cc9a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

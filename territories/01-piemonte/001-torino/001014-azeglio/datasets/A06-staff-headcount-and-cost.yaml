@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Azeglio"
+landing_page: https://www.comune.azeglio.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.azeglio.to.it/it-it/download/conto-annuale-del-personale-442694-31-909-f48ca03a796e34dc3fb9a5136ab4d2ca
+        declared_format: PDF
+      - url: https://www.comune.azeglio.to.it/it-it/download/costo-personale-tempo-indeterminato-442723-31-909-ea2d4956a23f6da751a7812ab377c6d6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

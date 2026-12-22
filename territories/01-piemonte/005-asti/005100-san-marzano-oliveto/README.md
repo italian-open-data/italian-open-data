@@ -6,9 +6,9 @@ ISTAT 005100 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 30 % | 0 / 20 |
+| 0 | 0 % | 26.7 % | 0 / 25 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,11 +16,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Publish "Budget forecast" as CSV or XLSX.
-
 **A02 · Annual financial statement** — score 0, high priority
-- Publish "Annual financial statement" as CSV or XLSX.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -35,10 +32,10 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A10 · Town planning** — score 0, medium priority
-- Publish "Town planning" as SHP or GEOJSON.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A11 · Environmental information** — score 0, medium priority
-- Publish "Environmental information" as CSV.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A07 · Staff absence rates** — score 0, low priority
 - Publish "Staff absence rates" as CSV.
@@ -48,6 +45,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/ren2021.pdf> | blocked_by_robots | 2026-12-22 |
 | A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/Aprile2023.csv> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/giugno2023.csv> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/luglio2023.csv> | blocked_by_robots | 2026-12-21 |
@@ -68,14 +66,18 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | A09 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/2021-000137-1.PDF> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/triennale2022.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/2022-000197-1.PDF> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/deliberaadozione.PDF> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/tav3compressed.pdf> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/tav3acompressed.pdf> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.servizipubblicaamministrazione.it/cms/portals/10140/SiscomArchivio/8/NOMINARESPONSABILESERVIZIOAMBIENTEETUTELADELTERRITORIO_001.PDF> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
@@ -83,8 +85,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 1 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
@@ -107,5 +109,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 
 ## Not researched yet
 
-21 datasets still have to be researched: A04, A05, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+22 datasets still have to be researched: A01, A04, A05, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Giaglione"
+landing_page: https://www.comune.giaglione.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/d-u-p-2026-2027-2028-491401-31-1009-0d2d6e979cf3ba10a200c24ee9b881cc
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/prgc-giaglione-definitivo-nta-139372-31-1009-1d956a382ce576d26c7ce7741826ac50
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/prgc-giaglione-definitivo-tavola-grafica-vprg-a-scala-1-2000-139366-31-1009-614781b6fd0bada9e9050e364fb2cb1d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

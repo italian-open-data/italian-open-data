@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T12:51:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -3279,9 +3279,7 @@
               ]
             }
           ],
-          "without_period": [
-            "ATTO DI NOMINA SEGRETARIO COMUNALE DOTT.SSA ROSALIA SINAGRA E CURRICULUM VITAE"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },

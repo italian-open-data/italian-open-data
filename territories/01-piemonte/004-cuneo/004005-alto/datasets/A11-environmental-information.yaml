@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alto"
+landing_page: https://www.comune.alto.cn.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.alto.cn.it/it-it/download/relazione-sullo-stato-dell-ambiente-ministero-dell-ambiente-136039-31-650-6d16e40cfc1d097f429a549d41eb3afa
+        declared_format: PDF
+      - url: https://www.comune.alto.cn.it/it-it/download/logo-emas-136035-31-650-b3b78628f50e9f33c9cba5c45f7a07f4
+        declared_format: DOC
+      - url: https://www.comune.alto.cn.it/it-it/download/dichiarazione-emas-convalidata-2012-136033-31-650-d2ebb0fd21e950d174af9df41187d222
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

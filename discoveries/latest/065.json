@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T12:51:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -6254,7 +6254,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 33,
+              "item_count": 32,
               "files_not_loaded": 25,
               "items": [
                 {
@@ -7195,10 +7195,6 @@
                 },
                 {
                   "title": "Cartografie di Piano \u00B7 Piano di Gestione Forestale",
-                  "documents": []
-                },
-                {
-                  "title": "Dichiarazione sostitutiva Rup \u00B7 Piano di Gestione Forestale",
                   "documents": []
                 },
                 {
@@ -27587,8 +27583,6 @@
             "Approvazione attivit\u00E0 extra officium del D.Lgs.165/2011 del dipendente dr. Sessa Costantino per lo svolgimento dell\u2019incarico di Revisori dei Conti presso il Comune di Pompei .",
             "Segretario comunale Dott.ssa Maria Luisa Mandara- Decreto di Nomina- Dichiarazione insussistenza di cause ostative a ricoprire incarico \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
             "Segretario comunale Dott.ssa Ida Smaldone- Decreto di Nomina- Dichiarazione insussistenza di cause ostative a ricoprire incarico_Cv \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
-            "Curriculum vitae dr.ssa Annunziata Alfano Dichiarazione ex Legge 39/2013 retribuzione \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
-            "Curriculum vitae dr.ssa Annunziata Alfano Dichiarazione ex Legge 39/2013 Retribuzione annua \u00B7 Dirigenti",
             "EELL \u00B7 Contrattazione Collettiva"
           ],
           "without_period_withheld": 0,
@@ -27704,8 +27698,6 @@
             "Approvazione attivit\u00E0 extra officium del D.Lgs.165/2011 del dipendente dr. Sessa Costantino per lo svolgimento dell\u2019incarico di Revisori dei Conti presso il Comune di Pompei .",
             "Segretario comunale Dott.ssa Maria Luisa Mandara- Decreto di Nomina- Dichiarazione insussistenza di cause ostative a ricoprire incarico \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
             "Segretario comunale Dott.ssa Ida Smaldone- Decreto di Nomina- Dichiarazione insussistenza di cause ostative a ricoprire incarico_Cv \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
-            "Curriculum vitae dr.ssa Annunziata Alfano Dichiarazione ex Legge 39/2013 retribuzione \u00B7 Titolari di incarichi dirigenziali amministrativi di vertice",
-            "Curriculum vitae dr.ssa Annunziata Alfano Dichiarazione ex Legge 39/2013 Retribuzione annua \u00B7 Dirigenti",
             "EELL \u00B7 Contrattazione Collettiva"
           ],
           "without_period_withheld": 0,
@@ -30050,8 +30042,6 @@
             }
           ],
           "without_period": [
-            "DICHIARAZIONE INSUSSISTENZA CAUSE INCONFERIBILITA\u0027 E INCOMPATIBILITA\u0027 DOTT.SSA RUSSO MICHELA",
-            "DICHIARAZIONE INSUSSISTENZA CAUSE INCONFERIBILITA\u0027 E INCOMPATIBILITA\u0027 DOTT.MICHELE MERLINO",
             "DECRETO CONFERIMENTO INCARICO 110 TUEL - AREA TECNICA URBANISTICA",
             "Incremento orario di lavoro dipendenti comunali - Provvedimenti",
             "CONCORSO PUBBLICO PER ESAMI PER N.1 POSTO DI ISTRUTTORE TECNICO - GEOMETRA, CAT. C, POSIZIONE ECONOMICA C1, A TEMPO PIENO E INDETERMINATO. AVVISO SVOLGIMENTO PRIMA PROVA SCRITTA",
@@ -30242,8 +30232,6 @@
             }
           ],
           "without_period": [
-            "DICHIARAZIONE INSUSSISTENZA CAUSE INCONFERIBILITA\u0027 E INCOMPATIBILITA\u0027 DOTT.SSA RUSSO MICHELA",
-            "DICHIARAZIONE INSUSSISTENZA CAUSE INCONFERIBILITA\u0027 E INCOMPATIBILITA\u0027 DOTT.MICHELE MERLINO",
             "DECRETO CONFERIMENTO INCARICO 110 TUEL - AREA TECNICA URBANISTICA",
             "CONCORSO PUBBLICO PER ESAMI PER N.1 POSTO DI ISTRUTTORE TECNICO - GEOMETRA, CAT. C, POSIZIONE ECONOMICA C1, A TEMPO PIENO E INDETERMINATO. AVVISO SVOLGIMENTO PRIMA PROVA SCRITTA",
             "PROT.N.10594 DEL 30.11.2022 - DECRETO DI NOMINA RESPONSABILE DELL\u2019AREA TECNICA URBANISTICA ED ATTRIBUZIONE DI POSIZIONE ORGANIZZATIVA EX ART.110, COMMA 1 TUEL, CON INQUADRAMENTO IN CAT. D, POS. EC. D1 CON CONTRATTO DI LAVORO PART-TIME 18/36."

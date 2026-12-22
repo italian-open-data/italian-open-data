@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carpignano Sesia"
+landing_page: https://www.comune.carpignanosesia.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/indicatore-riduzione-debito-commerciale-residuo-494476-31-18-4b0e3dd5e804212d6ddd23ea255e3fc3
+        declared_format: XLS
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/indicatore-ritardo-annuale-pagamenti-494477-31-18-4e50d3b52b3fc135346c7813bb64e35f
+        declared_format: XLS
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/tempestivita-pagamenti-4-trim-2022-pdf-405201-31-18-a811694d3f409c100bee63af48851118
+        declared_format: PDF
+  - period: "2022-Q3"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/tempestivita-pagamenti-3-trim-2022-pdf-405200-31-18-c82dd6ec3f1312218baefb6c948e1cc6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

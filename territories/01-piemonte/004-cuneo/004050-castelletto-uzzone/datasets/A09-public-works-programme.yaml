@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelletto Uzzone"
+landing_page: https://www.comune.castelletto-uzzone.cn.it/Menu?IDDettaglio=121137
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castelletto-uzzone.cn.it/portals/1367/SiscomArchivio/8/2024-000005-3.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.castelletto-uzzone.cn.it/portals/1367/SiscomArchivio/8/PROGRAMMATRIENNALEDEILAVORIPUBBLICI2022-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelletto-uzzone.cn.it/portals/1367/SiscomArchivio/8/PROGRAMMATRIENNALEDEILAVORIPUBBLICI2022-2024AGGIORNAMENTO.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelletto-uzzone.cn.it/portals/1367/SiscomArchivio/8/PROGRAMMATRIENNALEDEILAVORIPUBBLICI2022-2024-AGGIORNAMENTO.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.castelletto-uzzone.cn.it/portals/1367/SiscomArchivio/8/PROGRAMMATRIENNALEDEILAVORIPUBBLICI2021-2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.castelletto-uzzone.cn.it/portals/1367/SiscomArchivio/8/PROGRAMMATRIENNALEDEILAVORIPUBBLICI2021-2023-AGGIORNAMENTO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 20222024 DELL'AMMINISTRAZIONE Comune di Castelletto Uzzone'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

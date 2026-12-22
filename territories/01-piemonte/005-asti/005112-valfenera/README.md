@@ -8,7 +8,7 @@ ISTAT 005112 · Province of Asti · Piemonte · small municipality
 |---|---|---|---|
 | 0 | 0 % | 30 % | 0 / 35 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -65,7 +65,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | A07 | <https://amministrazionetrasparente.comune.valfenera.at.it/portals/20037/SiscomArchivio/8/TASSI%20DI%20ASSENZA%20PERSONALE%20ANNO%202026%20-%20I%20TRIMESTRE.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://amministrazionetrasparente.comune.valfenera.at.it/portals/20037/SiscomArchivio/8/TASSI%20DI%20ASSENZA%20PERSONALE%20ANNO%202026%20-%20II%20TRIMESTRE.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://amministrazionetrasparente.comune.valfenera.at.it/portals/20037/SiscomArchivio/8/TASSI%20DI%20ASSENZA%20PERSONALE%20ANNO%202026%20-%20III%20TRIMESTRE.pdf> | blocked_by_robots | 2026-12-20 |
-| A09 | <https://amministrazionetrasparente.comune.valfenera.at.it/portals/20037/SiscomArchivio/8/triennaleacquistibenieservizi.pdf> | blocked_by_robots | 2026-12-20 |
+| A09 | <https://amministrazionetrasparente.comune.valfenera.at.it/portals/20037/SiscomArchivio/8/2022-000236-2-23-31.pdf> | blocked_by_robots | 2026-12-22 |
 | A09 | <https://amministrazionetrasparente.comune.valfenera.at.it/portals/20037/SiscomArchivio/8/_2025-000112-3.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://amministrazionetrasparente.comune.valfenera.at.it/portals/20037/SiscomArchivio/8/AGGIORNAMENTOELENCOANNUALEEPIANOTRIENNALEOPEREPUBBLICHE2025-2027LUGLIO2025.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://amministrazionetrasparente.comune.valfenera.at.it/portals/20037/SiscomArchivio/8/AGGIORNAMENTOPIANOTRIENNALEOPEREPUBBLICHE2025-2027NOVEMBRE2024.pdf> | blocked_by_robots | 2026-12-20 |

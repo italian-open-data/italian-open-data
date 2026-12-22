@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Suno"
+landing_page: https://www.comune.suno.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.suno.no.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-primo-trimestre-2026-485551-31-79-1d96b4bbcdd2702ba8a644249136cc5f
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.suno.no.it/it-it/download/tempestivita-pagamenti-4-trim-2025-pdf-476985-31-79-8f955f4a466ba408e0b639c2dd56b4c0
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.suno.no.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-terzo-trimestre-2025-462431-31-79-3edd498ad55c64feb7f4274c8b9a8030
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

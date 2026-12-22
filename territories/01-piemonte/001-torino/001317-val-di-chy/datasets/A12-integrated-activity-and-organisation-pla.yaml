@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Val di Chy"
+landing_page: https://www.comune.valdichy.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.valdichy.to.it/it-it/download/delibera-di-giunta-comunale-n-44-del-16-09-2026-516833-31-1347-625b678b5dbe8220cc8427e1b8b54160
+        declared_format: PDF
+      - url: https://www.comune.valdichy.to.it/it-it/download/piao-2026-2028-aggiornato-516834-31-1347-6a0a15deb6b56d18aafbcc167bcaff2d
+        declared_format: PDF
+      - url: https://www.comune.valdichy.to.it/it-it/download/delibera-di-giunta-comunale-n-14-del-30-03-2026-483910-31-1347-b29244c982958e8b28896c225de465d3
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valdichy.to.it/it-it/download/delibera-di-giunta-n-18-del-21-03-2025-449049-31-1347-252f970d5bd761a302871239890868ce
+        declared_format: PDF
+      - url: https://www.comune.valdichy.to.it/it-it/download/piao-2025-2027-449050-31-1347-5c866332bc294b0fa4b1a2994bdce9e2
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.valdichy.to.it/it-it/download/delibera-di-giunta-n-19-del-28-03-2024-385401-31-1347-b5ac67e77979bbac451872c2d5759ca6
+        declared_format: PDF
+      - url: https://www.comune.valdichy.to.it/it-it/download/piao-2024-2026-385402-31-1347-c5985bfd1af3e7fd0f43bbd7e10dec91
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alpette"
+landing_page: https://www.comune.alpette.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.alpette.to.it/it-it/download/norme-di-attuazione-76006-9-902-6e1a91d2cdb854a3a98d0753b4c4187c
+        declared_format: PDF
+      - url: https://www.comune.alpette.to.it/it-it/download/tavola-2-assetto-generale-del-piano-76007-9-902-ed77a493fc4cdd8b6a01ea3cac031789
+        declared_format: PDF
+      - url: https://www.comune.alpette.to.it/it-it/download/tavola-3-concentrico-76008-9-902-47cba6f8674756c7face94c08ed519c2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

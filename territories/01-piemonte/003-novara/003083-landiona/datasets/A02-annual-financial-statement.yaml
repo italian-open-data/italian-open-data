@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Landiona"
+landing_page: https://www.comune.landiona.no.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.landiona.no.it/it-it/download/delibera-c-c-07-2020-38828-14-46-9151d7b220a0d41d9f2621546c5c841d
+        declared_format: PDF
+      - url: https://www.comune.landiona.no.it/it-it/download/allegati-rendiconto-2019-38829-14-46-1645d3e483d8d43d6efad20f7007c86a
+        declared_format: ZIP
+      - url: https://www.comune.landiona.no.it/it-it/download/conto-del-tesoriere-38830-14-46-e0fb0fe0f2b8f163a360ed0d4dd0b9e1
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

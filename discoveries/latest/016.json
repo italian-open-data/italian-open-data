@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T12:51:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -31623,7 +31623,7 @@
               "period": "current",
               "whole_year": false,
               "withheld": false,
-              "item_count": 189,
+              "item_count": 187,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -31688,17 +31688,6 @@
                     {
                       "url": "https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/.2025.P7M",
                       "name": "Bozza di convenzione urbanistica",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "Dichiarazione sostitutiva dell\u0027atto di notoriet\u00E0 \u00B7 Progetto di S.U.A.P. per opere di ampliamento insediamento industriale a destinazione magazzino - logistica ditta Magris SpA (ai sensi dell\u0027art. 97 della L.R. 12/2005 e dell\u0027art. 8 del D.P.R. 160/2010) in variante al PGT",
-                  "published_on": "2025-02-18",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/.A4ASS1.P7M",
-                      "name": "Dichiarazione sostitutiva dell\u0027atto di notoriet\u00E0",
                       "format": "P7M"
                     }
                   ]
@@ -32612,17 +32601,6 @@
                     {
                       "url": "https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/.2025.P7M",
                       "name": "Bozza di convenzione urbanistica",
-                      "format": "P7M"
-                    }
-                  ]
-                },
-                {
-                  "title": "Dichiarazione sostitutiva dell\u0027atto di notoriet\u00E0 \u00B7 Progetto di S.U.A.P. per opere di ampliamento insediamento industriale a destinazione magazzino - logistica ditta Magris SpA (ai sensi dell\u0027art. 97 della L.R. 12/2005 e dell\u0027art. 8 del D.P.R. 160/2010) in variante al PGT",
-                  "published_on": "2025-02-18",
-                  "documents": [
-                    {
-                      "url": "https://www.comune.faraolivanaconsola.bg.it/portals/2260/SiscomArchivio/8/.A4ASS1.P7M",
-                      "name": "Dichiarazione sostitutiva dell\u0027atto di notoriet\u00E0",
                       "format": "P7M"
                     }
                   ]

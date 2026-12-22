@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rivarolo Canavese"
+landing_page: https://www.rivarolocanavese.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/conto-annuale-2025-spese-2024-467041-31-1112-5c86cd8b526b21863c4078191b1e071b
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/conto-annuale-2024-spese-2023-442844-31-1112-6f361e0822be949835aa2ca93f824eb2
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/piao-2023-2025-definitivo-g-c-n-294-del-21-12-2023-357679-31-1112-7b5fba3799070085f4b2f30860da0778
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/piao-2023-2025-novembre-2023-333426-31-1112-54947239a3221a9a295d736854abc94c
+        declared_format: ZIP
+      - url: https://www.rivarolocanavese.it/it-it/download/conto-annuale-2023-spese-2022-345036-31-1112-233c3ac1a504d6a8d351e8e3f02e4970
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Dotazione organica al 29/02/2024'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

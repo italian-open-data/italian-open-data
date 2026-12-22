@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Granozzo con Monticello"
+landing_page: https://www.comune.granozzoconmonticello.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/entrate-2-pdf-103365-14-43-8a44f8d60200e54e71ad57d5933ed6ea
+        declared_format: PDF
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/spese-1-pdf-103366-14-43-5d1b8909a6bcbaec58a8ea3db8b04ea8
+        declared_format: PDF
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/riepilogogeneraleentratetitoli-1-pdf-103367-14-43-05fa7d7708a01daf890be4c6350b94cd
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/allegatoa-risultatopresuntoamministrazione-1-pdf-92814-14-43-049f57ee955dc53f09da3253a481b11d
+        declared_format: PDF
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/allegatoa1-elencoanaliticorisorseaccantonate-92815-14-43-3d41b404587f8c7e3fead69a122a99ad
+        declared_format: PDF
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/allegatoa3-elencoanaliticorisorsedestinate-92816-14-43-26a842d2c08b5633a546b1df3fc7eada
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/risultato-presunto-di-amministrazione-83232-14-43-04c4bf956a2e5597738fed1cb86222e3
+        declared_format: PDF
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/elenco-analitico-risorse-vincolate-83233-14-43-6b220d40d2094e4629661d5bbd12fa1e
+        declared_format: PDF
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/elenco-analitico-risorse-destinate-83234-14-43-f83de2326d349387b305834e4ed17c57
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

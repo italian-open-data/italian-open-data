@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garbagna Novarese"
+landing_page: https://www.comune.garbagna.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/programma-triennale-2025-2027-442193-31-38-d86c39d8418d4bfd4f8a2a1428266025
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/programma-triennale-441321-31-38-07b88023edebd8b90c4533768478a79c
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/delibera-approvazione-programma-opere-pubbliche-441307-31-38-b1fd71035b85eb7d616b396479d4f9c3
+        declared_format: PDF
+      - url: https://www.comune.garbagna.no.it/it-it/download/programma-triennale-441308-31-38-ca9fceaf2c465071c09b892b37d0d53e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

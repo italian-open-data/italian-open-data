@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marano Ticino"
+landing_page: https://www.comune.maranoticino.no.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-g-c-39-del-26-03-2026-490208-31-50-3cb5fc4b9f4f7d73acd7dc2f8ca949ca
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-g-c-39-del-26-03-2026-490210-31-50-e8fd645e540138092b0326e4ba2bb274
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/p-i-a-o-2025-2027-marano-ticino-pdf-427214-31-50-da3b634cdc0711791b15e0934a3b8907
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/g-c-94-del-22-10-2025-464297-31-50-7d61c4cab24b93cde9e849141fe8bb98
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/g-c-94-del-22-10-2025-allegato-464298-31-50-6ef70643b4c1ad2f1f170d04cba1b3ad
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vidracco"
+landing_page: https://www.comune.vidracco.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/primo-trimestre-2026-493713-31-1193-bc822def36b824b05ba04caf0c4e9965
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/quartotrim-2025-476646-31-1193-dbb2570abeab81caeb20e38ec1a40b12
+        declared_format: CSV
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/terzotrim-2025-476645-31-1193-8da4aff3520be7304d7bcf5411f7d5e6
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Front Canavese"
+landing_page: https://www.comune.front.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.front.to.it/it-it/download/delibera-di-giunta-484342-31-1004-f611b80a7f337afe9a253cdd3703aa54
+        declared_format: PDF
+      - url: https://www.comune.front.to.it/it-it/download/piao-2026-484343-31-1004-f7532c161fc5460faafc973ac2aa40db
+        declared_format: PDF
+      - url: https://www.comune.front.to.it/it-it/download/delibera-piao-2026-2028-pdf-488366-31-1004-026cc7171352c433fb4d6e392d3c9b99
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.front.to.it/it-it/download/piao-2025-2027-prima-modifica-459432-31-1004-f25be9185f5f54726c63d1add9db024d
+        declared_format: PDF
+      - url: https://www.comune.front.to.it/it-it/download/piao-446652-31-1004-bea2392997a23810a2205241bdc2b1a5
+        declared_format: PDF
+      - url: https://www.comune.front.to.it/it-it/download/piano-prevenzione-corruzione-e-trasparenza-pdf-412697-31-1004-639edcf243b3d2eb5801d49a6fb7d469
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

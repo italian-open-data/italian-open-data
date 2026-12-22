@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Momo"
+landing_page: https://www.comune.momo.no.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.momo.no.it/it-it/download/elenco-fabbricati-413375-31-55-ee6a2dc673b119057cc96f3234d95182
+        declared_format: PDF
+      - url: https://www.comune.momo.no.it/it-it/download/elenco-terreni-413374-31-55-3e7e8a6a316c06c9814e8205af2c4bd4
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.momo.no.it/it-it/download/elenco-fabbricati-413373-31-55-3a7d90f75159bf5f7b6347dfd74940ff
+        declared_format: PDF
+      - url: https://www.comune.momo.no.it/it-it/download/elenco-terreni-413372-31-55-b7f807fdfcdf61977de148fb46966d4c
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.momo.no.it/it-it/download/elenco-fabbricati-413371-31-55-7362fbcd2a7d1ef6656e324ae925aa62
+        declared_format: PDF
+      - url: https://www.comune.momo.no.it/it-it/download/elenco-terreni-413370-31-55-8e5cb112658cbd8f7298c78e20409a52
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

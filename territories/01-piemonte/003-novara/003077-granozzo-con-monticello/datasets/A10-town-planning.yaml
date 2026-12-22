@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Granozzo con Monticello"
+landing_page: https://www.comune.granozzoconmonticello.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/prgc-piano-regolatore-generale-comunale-pdf-10797-122-43-f9715a5b58ef09dbf54509a1e23e50f0
+        declared_format: PDF
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/p-r-g-c-norme-tecniche-di-attuazione-18337-9-43-ef9e44be528916e0ac95a2df6d896898
+        declared_format: PDF
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/p-r-g-c-norme-tecniche-di-attuazione-modifiche-introdotte-con-la-variante-strutturale-n-1-2008-18360-9-43-beb9341a9f062340f0a7056efc673052
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Suno"
+landing_page: https://www.comune.suno.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.suno.no.it/it-it/download/nota-di-aggiornamento-dup-2026-28-98214-14-79-53949b60888728c3daec3465f12b5710
+        declared_format: PDF
+      - url: https://www.comune.suno.no.it/it-it/download/nota-integrativa-2026-28-98215-14-79-41c37d3372e4fc673dcc4776757e64f3
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Suno/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.suno.no.it/it-it/download/piano-degli-indicatori-103643-14-79-54f820beb445ce453453b23fcd98be36
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Suno/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Suno/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.suno.no.it/it-it/download/piano-indicatori-2024-mod-2a-83030-14-79-b3ce6e0fe0c2a2ea060591a4e4f1a886
+        declared_format: PDF
+      - url: https://www.comune.suno.no.it/it-it/download/piano-indicatori-2024-mod-2b-83034-14-79-24d2620984e855afe7f1aecfd6addb8f
+        declared_format: PDF
+      - url: https://www.comune.suno.no.it/it-it/download/piano-indicatori-2024-mod-2c-83035-14-79-f9759f4dc347db47c6aea4f14e426a27
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

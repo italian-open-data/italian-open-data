@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villar Focchiardo"
+landing_page: https://www.comune.villarfocchiardo.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.villarfocchiardo.to.it/it-it/download/dati-sui-pagamenti-528259-31-1198-9ab7c1f94ea01bc8ef73bcf3e50dd705
+        declared_format: XLSX
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.villarfocchiardo.to.it/it-it/download/dati-sui-pagamenti-528258-31-1198-177463ecbec735e5dd900e17db16d8dd
+        declared_format: XLSX
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.villarfocchiardo.to.it/it-it/download/dati-sui-pagamenti-528257-31-1198-08ca6055d5b40d9320814120575d133c
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

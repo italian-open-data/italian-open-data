@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Colombano Belmonte"
+landing_page: https://www.comune.sancolombanobelmonte.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sancolombanobelmonte.to.it/it-it/download/all-1-485796-31-1133-66f1e14d271bf581494b78afff72bfe3
+        declared_format: PDF
+      - url: https://www.comune.sancolombanobelmonte.to.it/it-it/download/all-2-485797-31-1133-4b05561f7d71691bc1fa7a1281a3b977
+        declared_format: PDF
+      - url: https://www.comune.sancolombanobelmonte.to.it/it-it/download/all-3-485798-31-1133-06eaf7ba4a6657a366ecd7ee93c71edd
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sancolombanobelmonte.to.it/it-it/download/all-a-432604-31-1133-0739481a40395228dda291cf2957bc43
+        declared_format: PDF
+      - url: https://www.comune.sancolombanobelmonte.to.it/it-it/download/allegato-b-429886-31-1133-1a2ccfd9145da75eb3e62040049568a6
+        declared_format: PDF
+      - url: https://www.comune.sancolombanobelmonte.to.it/it-it/download/allegato-c-429887-31-1133-856203ad05826b6c591bf5301d7dd348
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sancolombanobelmonte.to.it/it-it/download/delibera-n-07-2024-giunta-comunale-378039-31-1133-9bbf2e267658d91bf7e3e8606442fe1c
+        declared_format: PDF
+      - url: https://www.comune.sancolombanobelmonte.to.it/it-it/download/piao-2024-e-allegati-378040-31-1133-9dbfd94c0366827f928bd60ecbb628ff
+        declared_format: PDF
+      - url: https://www.comune.sancolombanobelmonte.to.it/it-it/download/piano-rischi-produttivi-e-trasparenza-505063-31-1133-e6f5f1865b3537a1b13c234597503be0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

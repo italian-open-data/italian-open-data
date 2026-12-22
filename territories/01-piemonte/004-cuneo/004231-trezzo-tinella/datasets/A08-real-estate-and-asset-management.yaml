@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Trezzo Tinella"
+landing_page: https://www.comune.trezzotinella.cn.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.trezzotinella.cn.it/it-it/download/patrimoniali-disponibili-218402-31-876-3d3b78f980a722f29fa335726a5f39dc
+        declared_format: XLS
+      - url: https://www.comune.trezzotinella.cn.it/it-it/download/patrimoniali-indisponibili-218403-31-876-657a6344bd3e1449b71c460a688d9660
+        declared_format: XLS
+      - url: https://www.comune.trezzotinella.cn.it/it-it/download/uso-pubblico-218404-31-876-757cb624c7f6de0dd14a1121c4bdf51b
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

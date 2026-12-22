@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rivarolo Canavese"
+landing_page: https://www.rivarolocanavese.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/piano-triennale-di-prevenzione-della-corruzione-2025-2027-445235-31-1112-56e6bdb3050632eeb817a92e3752d3b1
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/piao-2025-2027-434500-31-1112-2d1ac2303449eddaff55ff4e3b3a8f30
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/piao-2025-2027-variazione-1-450430-31-1112-5399e390fc5ca4e0eb6d292976aef5b6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/piao-2024-2026-372538-31-1112-30d5e14b664a5f33d53e287275fbaca0
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/piao-2024-2026-variante-1-467340-31-1112-0f4a53367e7e91deb36601eb5e5226aa
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/piao-2023-2025-333439-31-1112-6336c273e49b9669627ccec30c44256f
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

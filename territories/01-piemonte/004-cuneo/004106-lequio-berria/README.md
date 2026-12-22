@@ -6,9 +6,9 @@ ISTAT 004106 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 23.9 | 25 % | 40 % | 16 / 51 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,107 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 71.7, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A02 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Rendiconto%202022.zip> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/art.4-bis-20260101-20260331.csv> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/art.4-bis-20260401-20260630.csv> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/art.4-bis-20260701-20260930_001.csv> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/I_trimestre%20sito.pdf> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/II_trimestre%20sito.pdf> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/III_trimestre%20sito.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/2020-000230-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/2020-000231-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/42739-2-LEQUIO_BERRIA_CONTO_.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/2021-000225-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/2021-000226-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/_46828-3-Lequio_Berria_conto_.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/_52637-3-Lequio_Berria_conto_2023%20certificato.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/TrasparenzaPresenzeAssenze2024.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/TrasparenzaPresenzeAssenze2025.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/TrasparenzaPresenzeAssenze2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/2020-000184-3-33_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/alienazioni2022.pdf> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/alienazioni2023.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Programmatriennaleoperepubbliche2021-2023.zip> | blocked_by_robots | 2026-12-22 |
+| A10 | <http://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/7/DCC28.PDF> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/2022-000033-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Variante%20Parziale%2010.zip> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/2022-000136-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/2022-000136-3.XLSX> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/presa%20datto%20pef.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/StampaA4%20-%202024-10-14T101931620.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/PIAO_2024-2026_LEQUIO_BERRIA.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/C_3792_2025_2027_20250422121317.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/_GC-2025-00013-A3.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Aggiornamento%20Piano%20triennale%20Fabbisgno%20personale%2020252027-1_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Piao_Leq_Ber_2026_2028_DEF.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Lequio_a_mappatura_processi.xlsm> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Lequio_B_analisi_rischio.xlsx> | blocked_by_robots | 2026-12-22 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 7 | 71.7 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +138,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

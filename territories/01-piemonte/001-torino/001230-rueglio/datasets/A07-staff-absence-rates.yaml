@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rueglio"
+landing_page: https://www.comune.rueglio.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.rueglio.to.it/it-it/download/ottobre-2025-466624-31-1125-0c92f6843fcbda5879b5c4e8d039005c
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.rueglio.to.it/it-it/download/settembre-2025-466623-31-1125-15bc1babc183513821970f5a2c925945
+        declared_format: PDF
+      - url: https://www.comune.rueglio.to.it/it-it/download/agosto-2025-466622-31-1125-babaaa77a81a75c1d90f3493a059caf2
+        declared_format: PDF
+      - url: https://www.comune.rueglio.to.it/it-it/download/luglio-2025-466621-31-1125-a92915ccaa942ccab4d8a8ddbb8514aa
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.rueglio.to.it/it-it/download/giugno-2025-466620-31-1125-408fc48c71b7e7e2593b641c1b8d3f6a
+        declared_format: PDF
+      - url: https://www.comune.rueglio.to.it/it-it/download/maggio-2025-466619-31-1125-c50bcc059b4fe1c5ba0ea95c29dccd23
+        declared_format: PDF
+      - url: https://www.comune.rueglio.to.it/it-it/download/aprile-2025-466618-31-1125-6a4df07285fa66492b62a1028e3f1a3e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

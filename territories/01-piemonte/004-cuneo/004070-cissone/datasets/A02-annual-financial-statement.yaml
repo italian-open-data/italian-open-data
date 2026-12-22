@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cissone"
+landing_page: https://www.comune.cissone.cn.it/Menu?IDDettaglio=131634
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20Rendiconto25Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20Rendiconto25Spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20Rendiconto25Quadro.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%208%20del%2005_04_25%20ApprRendiconto24.pdf
+        declared_format: PDF
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%208%20del%2005_04_25%20Rendiconto24RisAmm.pdf
+        declared_format: PDF
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%208%20del%2005_04_25%20Rendiconto24Rel.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2011%20del%2030_03_2024%20ApprRendiconto23.pdf
+        declared_format: PDF
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2011%20del%2030_03_2024%20Rendiconto23Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2011%20del%2030_03_2024%20Rendiconto23Spese.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

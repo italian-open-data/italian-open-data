@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pila"
+landing_page: https://www.comune.pila.vc.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/dgc-n-3-2024-365384-31-299-aa1ade0788f40dd31c484b8785bbcfa7
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/piao-2024-2026-365383-31-299-9669342addef7425ef6e6a02ba67d5b9
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/piao-2023-2025-316239-31-299-f67579cd9904dd85fb1deb98a9425fdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/conto-annuale-2018-163849-31-299-a92d51ca6599c5f677a3b55e001c87b0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

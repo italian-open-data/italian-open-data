@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montanaro"
+landing_page: https://www.comune.montanaro.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/delibera-di-g-c-n-46-del-08-04-2026-approvazione-del-piano-integrato-di-attivita-e-organizzazion-486447-31-1056-5c0193491f3aa7c136ca88876c22f68c
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-486448-31-1056-c3b9c8c4c7122b886171cc420e58987c
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/parere-revisore-dei-conti-piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-486449-31-1056-0cc957d88d8a2163234995230b46fadf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/delibera-di-g-c-n-53-del-16-04-2025-approvazione-del-piano-integrato-di-attivita-e-organizzazion-432974-31-1056-2e41d8e61aac008ab0e71415372117d2
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2025-2027-432975-31-1056-61fb15fc82ad1bce775831c51d0d9f94
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/parere-revisore-dei-conti-piano-integrato-di-attivita-e-organizzazione-piao-2025-2027-432977-31-1056-d3a914780ce2ecf790dd9f5a00b776d4
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/delibera-di-g-c-n-54-del-03-05-2024-approvazione-piano-integrato-di-attivita-e-organizzazione-p-375661-31-1056-009d72fe136a2c2df3aeef4fce5da9e6
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2024-2026-piao-375660-31-1056-ccc4c03662c6cbaa3446aecf6b8de728
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/parere-revisore-dei-conti-375662-31-1056-bb62ac15b68110c05e030402d99fd831
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

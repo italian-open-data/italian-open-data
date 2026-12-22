@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garessio"
+landing_page: https://www.comune.garessio.cn.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.garessio.cn.it/it-it/download/aggiornamento-dup-2025-2027-447341-31-740-49c24d991e8ba1488800165b7f642688
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/dup-2025-2027-447340-31-740-71a1b2de232015e4e7878634a454f569
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/gc-151-aggiornamento-programma-triennale-dei-lavori-pubblici-2025-2026-2027-pdf-458642-31-740-2aff9cf221ce757459088d8c9747a583
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.garessio.cn.it/it-it/download/aggiornamento-dup-2024-2026-447339-31-740-6341b59d2769133f54ed3995e4d43787
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/dup-2024-2026-447338-31-740-74071bb62c542942f4a5573f15b8c2ce
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/cc-2024-00013-pdf-458673-31-740-44f49903b2fedc142314f24757b9883a
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.garessio.cn.it/it-it/download/piano-triennale-lavori-pubblici-inserito-nel-dup-339537-31-740-8579b5b6371383056d498d5dfb9a8c6a
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/piano-triennale-lavori-pubblici-339530-31-740-e3936bc25551ef4dd13226e27d937443
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

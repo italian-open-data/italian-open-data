@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marano Ticino"
+landing_page: https://www.comune.maranoticino.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/indicatore-ritardo-annuale-pagamenti-2025-488746-31-50-4ad32211d099f99728759bce5b5b99b8
+        declared_format: PDF
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/iv-trimestre-2022-339787-31-50-adcbd33de36427ab45c0f1343c474c4e
+        declared_format: PDF
+  - period: "2022-Q3"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/iii-trimestre-2022-339786-31-50-2ecd7c03ef60bcf27dffeaeb8ca6c260
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

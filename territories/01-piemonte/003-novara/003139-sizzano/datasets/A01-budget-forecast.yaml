@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sizzano"
+landing_page: https://www.comune.sizzano.no.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/2027-approvazione-documento-unico-di-programmazione-d-u-p-2027-2029-approvato-con-delibera-di-g-107647-14-76-4efdd9329789efa732d91d41ff0cb3ed
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/bilancio-di-previsione-2026-2028-approvato-con-d-c-c-n-22-del-29-12-2025-98318-14-76-c652b030f8d639bf21d7353cfe996664
+        declared_format: PDF
+      - url: https://www.comune.sizzano.no.it/it-it/download/2026-approvazione-documento-unico-di-programmazione-d-u-p-2026-2028-approvato-con-delibera-di-g-107650-14-76-9cc77b717e833330a5be7abd251102de
+        declared_format: PDF
+      - url: https://www.comune.sizzano.no.it/it-it/download/2026-1-aggiornamento-documento-unico-di-programmazione-dup-2026-2028-approvato-dalla-giunta-com-107649-14-76-fdacf6d2c1c58c8ee6ee7f3c038d7071
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/delibera-c-c-n-33-del-30-12-2024-approvazione-bilancio-di-previsione-2025-2027-88117-14-76-6c5e84d8c89219cbd4c4e7969cd32ba2
+        declared_format: PDF
+      - url: https://www.comune.sizzano.no.it/it-it/download/2025-1-aggiornamento-dup-2025-2027-limitatamente-alla-sezione-b-principali-investimenti-programma-107651-14-76-d6d0ccd5c80312aa9582104c4123b3dc
+        declared_format: PDF
+      - url: https://www.comune.sizzano.no.it/it-it/download/2025-1-aggiornamento-dup-2025-2027-sezione-b-spese-parte-seconda-limitatamente-al-programma-tr-107652-14-76-2a6d17a25284b77608580b1f16f93003
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

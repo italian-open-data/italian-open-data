@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Scarmagno"
+landing_page: https://www.comune.scarmagno.to.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.scarmagno.to.it/it-it/download/elaborato-procedimento-ambientale-1-295453-31-1156-a5c35773dff5d2ee81766a82565c149d
+        declared_format: PDF
+      - url: https://www.comune.scarmagno.to.it/it-it/download/elaborato-procedimento-ambientale-2-295454-31-1156-604ad000a5fb36563b3fbd8f27816a33
+        declared_format: PDF
+      - url: https://www.comune.scarmagno.to.it/it-it/download/elaborato-procedimento-ambientale-3-295455-31-1156-3038aa1eed687db417756fa9a9fcb864
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

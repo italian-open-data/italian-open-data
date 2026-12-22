@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alto"
+landing_page: https://www.comune.alto.cn.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alto.cn.it/it-it/download/rendiconto-di-gestione-2025-entrate-101924-14-650-1652cb8027783d8f7077765fb0918da7
+        declared_format: PDF
+      - url: https://www.comune.alto.cn.it/it-it/download/rendiconto-di-gestione-2025-spese-101925-14-650-6025f484a436b09c54dd07df4a9e169c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alto.cn.it/it-it/download/rendiconto-2024-entrate-99647-14-650-1b1b3356180b52b5fa16e1013a064966
+        declared_format: PDF
+      - url: https://www.comune.alto.cn.it/it-it/download/rendiconto-2024-spese-99648-14-650-95c7af9ac888b92844ea6191c29e96e7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

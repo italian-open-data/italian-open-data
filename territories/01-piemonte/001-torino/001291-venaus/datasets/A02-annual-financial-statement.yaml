@@ -3,14 +3,24 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Venaus"
+landing_page: https://www.comune.venaus.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.venaus.to.it/it-it/download/deliberazione-di-approvazione-109276-14-1187-6fd568deb035643f55d4ac3501d4acb6
+        declared_format: PDF
+      - url: https://www.comune.venaus.to.it/it-it/download/stampa-rendiconto-completa-con-indicatori-109277-14-1187-b2f8580755ac4966767103057012b7a6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.venaus.to.it/it-it/download/rendiconto-esercizio-2024-90500-14-1187-155d0f180d88b86de455cae629335dc1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

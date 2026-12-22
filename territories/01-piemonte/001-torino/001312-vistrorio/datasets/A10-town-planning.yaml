@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vistrorio"
+landing_page: https://www.comune.vistrorio.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/delibera-di-approvazione-116696-31-1207-a707808f0a8b6e0af80fc2660e73c59f
+        declared_format: PDF
+      - url: https://www.comune.vistrorio.to.it/it-it/download/norme-di-attuazione-116692-31-1207-7c5e994a09caea22ac5dba1548f74aff
+        declared_format: PDF
+      - url: https://www.comune.vistrorio.to.it/it-it/download/tav-12b-centro-abitato-1-2000-116694-31-1207-8c6d245f89ec2a78cfe3f8aeb0d704bc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

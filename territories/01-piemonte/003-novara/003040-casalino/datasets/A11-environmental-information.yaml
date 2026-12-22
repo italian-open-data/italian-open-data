@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalino"
+landing_page: https://www.comune.casalino.no.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.casalino.no.it/it-it/download/pef-2022-2025-466845-31-21-673b651ef84cb826fcab21df2597464e
+        declared_format: PDF
+      - url: https://www.comune.casalino.no.it/it-it/download/relazione-di-accompagnamento-al-piano-economico-finanziario-regolato-aggiornamento-biennale-2024-2-466847-31-21-445e82ec9d4dab68a69c5eaa5d9f2b5f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

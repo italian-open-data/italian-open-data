@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rocca Canavese"
+landing_page: https://www.comune.roccacanavese.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/indicatore-di-tempestivita-iii-trimestre-2026-518698-31-1116-d62d7180a1225f24bfe152e1f412176c
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/indicatore-di-tempestivita-ii-trimestre-2026-502161-31-1116-3b2ac73d7fda0503e6df1d3f21ecab85
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/indicatore-di-tempestivita-i-trimestre-2026-485272-31-1116-7e03e45729c5d70fa03304e1fb34f95a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

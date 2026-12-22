@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellamonte"
+landing_page: https://www.comune.castellamonte.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castellamonte.to.it/it-it/download/rendiconto-2025-109037-14-961-ce7adeeb88a20d11f06b7b0d57369bb9
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/nota-integrativa-al-rendiconto-2025-109038-14-961-11edd28aa9bd36f28ac3d690b194e650
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/parere-del-revisore-al-rendiconto-2025-109039-14-961-85deeeb40d477812484c01283f45fd83
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castellamonte.to.it/it-it/download/rendiconto-2024-109027-14-961-f3aaca201ee00d2c52fcbb311dee49bb
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/nota-integrativa-al-rendiconto-2024-109028-14-961-a83c8ef366e200be204fd42ee935873a
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/parere-del-revisore-al-rendiconto-2024-109029-14-961-4bb83f4ead2dd00dbce181a0d2dc8580
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

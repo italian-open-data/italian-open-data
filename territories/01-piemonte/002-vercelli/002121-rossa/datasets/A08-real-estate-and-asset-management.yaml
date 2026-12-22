@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rossa"
+landing_page: https://www.comune.rossa.vc.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.rossa.vc.it/it-it/download/in-corso-d-opera-396222-31-313-9091770f7fca39c7fb16555dc4c8a22b
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/beni-immobili-disponibili-396224-31-313-4d1483d740aa54622ecfbb1770c91cdc
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/beni-immobili-indisponibili-396227-31-313-4ac7d9112ee934634cd29cacbbce43e1
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.rossa.vc.it/it-it/download/patrimonio-immobiliare-alla-data-del-24-marzo-2017-74598-31-313-d3674ae3623d69e9621f5111378446f2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'ASTA PUBBLICA LOCAZIONE APPARTAMENTO.pdf · AVVISO ASTA PUBBLICA LOCAZIONE APPARTAMENTO'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

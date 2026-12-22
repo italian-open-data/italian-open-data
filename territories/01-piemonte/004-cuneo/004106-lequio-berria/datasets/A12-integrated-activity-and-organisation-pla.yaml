@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lequio Berria"
+landing_page: https://www.comune.lequioberria.cn.it/Menu?IDDettaglio=129099
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Piao_Leq_Ber_2026_2028_DEF.pdf
+        declared_format: PDF
+      - url: https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Lequio_a_mappatura_processi.xlsm
+        declared_format: null
+      - url: https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Lequio_B_analisi_rischio.xlsx
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/C_3792_2025_2027_20250422121317.pdf
+        declared_format: PDF
+      - url: https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/_GC-2025-00013-A3.pdf
+        declared_format: PDF
+      - url: https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/Aggiornamento%20Piano%20triennale%20Fabbisgno%20personale%2020252027-1_001.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/StampaA4%20-%202024-10-14T101931620.PDF
+        declared_format: PDF
+      - url: https://www.comune.lequioberria.cn.it/portals/1421/SiscomArchivio/8/PIAO_2024-2026_LEQUIO_BERRIA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

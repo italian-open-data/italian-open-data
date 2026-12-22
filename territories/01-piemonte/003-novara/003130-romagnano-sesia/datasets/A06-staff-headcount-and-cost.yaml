@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Romagnano Sesia"
+landing_page: https://www.comune.romagnano-sesia.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/conto-annuale-del-personale-2025-515837-31-70-80e916b161541c504d1efc516039ebba
+        declared_format: PDF
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/dicembre-2025-pdf-471358-31-70-cf89edbc1cfa4e078e96aa4ed0e292b3
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/conto-annuale-del-personale-2024-512673-31-70-9e68b2974deeae7d453f4671543a7c6f
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/conto-annuale-del-personale-anno-2023-512655-31-70-0332f446fa0c359228b2cf33439b3bd3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'PROSPETTO DIPENDENTI 21-1-2015.pdf · PIANTA ORGANICA'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

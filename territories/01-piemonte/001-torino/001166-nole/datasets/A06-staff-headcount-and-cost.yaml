@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nole"
+landing_page: https://www.comune.nole.to.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/piano-integrato-di-attivita-e-di-organizzazione-2026-2028-approvato-con-deliberazione-di-gc-n-7-del-476572-31-1061-4ade5a538beddb14330dc6d8f9b0b9ee
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/piao-2026-2028-modifica-1-deliberazione-gc-n-24-del-20-02-2026-513959-31-1061-6a4ceb60c8397db540b3c8cbbcf84a28
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/piao-2026-2028-modifica-2-deliberazione-gc-n-50-del-14-04-2026-513960-31-1061-f6d10cf6174384b914a093c550e4157d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/piano-integrato-di-attivita-e-di-organizzazione-2025-2027-approvato-con-deliberazione-gc-n-5-del-24-421761-31-1061-70efed8ae8861cc96fb11cf42a3ae12c
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/deliberazione-della-giunta-comunale-n-26-del-18-03-2025-428352-31-1061-ee26baf837f374d5a0d55de116d24ae4
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/deliberazione-della-giunta-comunale-n-56-del-20-05-2025-443450-31-1061-6e9963e965533a361da9bd305471a09c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/deliberazione-della-giunta-comunale-n-10-del-30-01-2024-363719-31-1061-bdc5808de0d3508840f2e4aa5d5978f5
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/piao-2024-2026-363721-31-1061-68d51e4db8adb7c26b28e9f0843c11bd
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/deliberazione-della-giunta-comunale-n-22-del-29-02-2024-e-allegati-366102-31-1061-7a3b55503a6dae5f0ac1e3cb778c336e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

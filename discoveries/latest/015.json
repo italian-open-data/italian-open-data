@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T12:51:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -53221,7 +53221,7 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 2,
+              "item_count": 1,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -53236,17 +53236,6 @@
                     {
                       "url": "https://paullo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9201753\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
                       "name": "2023 C 5260 1 RALN T13",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "CURRICULUM DR. MAURIZIO VIETRI",
-                  "published_on": "2025-05-31",
-                  "documents": [
-                    {
-                      "url": "https://paullo.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=9215557\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Curriculum Professionale Aggiornato 2024 Maurizio Vietri",
                       "format": "PDF"
                     }
                   ]

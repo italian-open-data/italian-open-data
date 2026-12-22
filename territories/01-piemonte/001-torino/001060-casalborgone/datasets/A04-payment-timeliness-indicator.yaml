@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalborgone"
+landing_page: https://www.comune.casalborgone.to.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.casalborgone.to.it/it-it/download/indicatore-trimestrale-di-tempestivita-dei-pagamenti-ii-trim-2026-signed-pdf-502665-31-955-8656ede1727433bf1a748c9411693470
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.casalborgone.to.it/it-it/download/indicatore-trimestrale-di-tempestivita-dei-pagamenti-i-trim-2026-signed-pdf-487491-31-955-15ab69ef682f94684acbe36388722bd0
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.casalborgone.to.it/it-it/download/indicatore-trimestrale-di-tempestivita-dei-pagamenti-iv-trim-2025-pdf-487489-31-955-d9af8672e3910032456a45e2f0e61c8d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

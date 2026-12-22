@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albera Ligure"
+landing_page: https://www.comune.alberaligure.al.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alberaligure.al.it/it-it/download/rendiconto-di-gestione-2024-96932-14-336-025de9e3c348303c60d3f8b5537431fc
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.alberaligure.al.it/it-it/download/rendiconto-di-gestione-85596-14-336-35b3bebf17acabe3d69c82a813b60f56
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

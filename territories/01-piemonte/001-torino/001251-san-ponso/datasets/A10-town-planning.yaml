@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Ponso"
+landing_page: https://www.comune.sanponso.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.sanponso.to.it/it-it/download/avviso-di-deposito-e-pubblicazione-piano-esecutivo-convenzionato-pn1-121919-31-1145-002a80dcd266e0e2f286e0490c6f61bf
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/avviso-di-deposito-e-pubblicazione-piano-esecutivo-convenzionato-pn1-121922-31-1145-ce06439e04044c8cec8cecff56e9a36a
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/avviso-di-deposito-e-pubblicazione-piano-esecutivo-convenzionato-pn1-121923-31-1145-ef113edc807e22ba9743513b56f4e6f0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

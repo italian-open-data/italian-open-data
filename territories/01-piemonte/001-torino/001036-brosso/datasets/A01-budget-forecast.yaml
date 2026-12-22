@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Brosso"
+landing_page: https://www.comune.brosso.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.brosso.to.it/it-it/download/bilancio-di-previsione-2026-2028-105031-14-931-fa486849731c31578386f0b23b4c4e38
+        declared_format: PDF
+      - url: https://www.comune.brosso.to.it/it-it/download/documento-unico-di-programmazione-2026-2028-105032-14-931-07c9dbc579f084b4894513a870ea89d7
+        declared_format: PDF
+      - url: https://www.comune.brosso.to.it/it-it/download/nota-integrativa-105033-14-931-154a7f59cb2966d08fe0e6000e62e824
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.brosso.to.it/it-it/download/delibera-c-c-n-3-del-3-2-2025-94016-14-931-1f18391b084ae38b0c497b21ab3a708d
+        declared_format: PDF
+      - url: https://www.comune.brosso.to.it/it-it/download/allegato-94017-14-931-1dc61295ee51c7f867883c34f35c6502
+        declared_format: PDF
+      - url: https://www.comune.brosso.to.it/it-it/download/allegato-94018-14-931-c456d158245425bc30598b3a425c2688
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.brosso.to.it/it-it/download/deliberazione-del-c-c-n-2-del-26-2-2024-93847-14-931-94ce832450b5ec8371185f019e974b97
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Brosso/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Brosso/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

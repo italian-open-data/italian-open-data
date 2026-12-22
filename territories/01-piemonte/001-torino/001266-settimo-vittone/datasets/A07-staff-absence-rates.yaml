@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Settimo Vittone"
+landing_page: https://www.comune.settimovittone.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.settimovittone.to.it/it-it/download/2-trim-2026-pdf-506152-31-1161-273884a797634583ea2b9fea175d07ac
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.settimovittone.to.it/it-it/download/1-trim-2026-pdf-506151-31-1161-925e0f6e88c4a73b728acf79528c7bad
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.settimovittone.to.it/it-it/download/4-trim-2025-pdf-506149-31-1161-0ad9f11e0fea2d74eec757860fe546d3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

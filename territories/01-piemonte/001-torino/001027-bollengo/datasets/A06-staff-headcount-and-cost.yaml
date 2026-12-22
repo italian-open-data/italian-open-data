@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bollengo"
+landing_page: https://www.comune.bollengo.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/2025-519910-31-922-8ef3d7e6259670314e97bfaf298713ee
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/costo-tempo-indeterminato-519912-31-922-270eec926f90e691bc15a66a64c22c41
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/piano-fabbisogni-2024-2026-pdf-403817-31-922-bf848c6331c50cedeb7d856c4076191f
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/2024-459049-31-922-906fc0727902c716623147cb309e55d2
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/costo-personale-a-tempo-indeterminato-pdf-459048-31-922-92c712506d62d506ee04bb427b4d2e68
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/piano-fabbisogni-2023-2025-pdf-403815-31-922-c9116811ea69ac35ccb186826e0a4b96
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/2023-459078-31-922-531493862b53cf2ccc2940f41ce22316
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

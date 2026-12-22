@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caprie"
+landing_page: https://www.comune.caprie.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/deliberazione-di-giunta-comunale-n-47-del-10-12-2026-496384-31-950-a82d0f0a4338345e1d43f00ce3d85dd2
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/dups-496387-31-950-63ff93308e2162d08a9d988e0384334b
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/programma-triennale-delle-opere-pubbliche-2025-2027-498814-31-950-b54820888fae48e3907499a8eb852989
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/all-a-relazione-illustrativa-232976-31-950-f0c7cd2ee3748becd163af78a1f5b1d0
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/all-b-relazione-idraulica-232977-31-950-dd9b1e0703f639366987a67c2b01de56
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/all-c-capitolato-speciale-d-appalto-232978-31-950-2497813a5ebf67ca699b451451103fe6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

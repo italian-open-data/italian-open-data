@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Candia Canavese"
+landing_page: https://www.comune.candia.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.candia.to.it/it-it/download/allegato-322514-31-945-70b6e1c360b5f900cc8b733614d915bd
+        declared_format: PDF
+      - url: https://www.comune.candia.to.it/it-it/download/programma-triennale-delle-opere-pubbliche-2023-2024-2025-ed-elenco-annuale-2023-322518-31-945-eaa84c0f92080a40510ce6fa37acfb8b
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.candia.to.it/it-it/download/allegato-322512-31-945-9dbccf1ddf177b0bcc3c4e07a02827fc
+        declared_format: PDF
+      - url: https://www.comune.candia.to.it/it-it/download/programma-trennale-opere-pubbliche-annualita-2021-2022-2023-ed-elenco-annuale-2021-322511-31-945-117b822092d6c3a107636d0e88c74c13
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.candia.to.it/it-it/download/piano-triennale-delle-opere-pubbliche-2020-221791-31-945-a7f8c6a950faac8a972242bb55dd3725
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

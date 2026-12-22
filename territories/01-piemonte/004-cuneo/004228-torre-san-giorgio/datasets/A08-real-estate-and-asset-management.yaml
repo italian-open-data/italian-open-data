@@ -3,14 +3,18 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre San Giorgio"
+landing_page: https://amministrazionetrasparente.comune.torresangiorgio.cn.it/Menu?IDDettaglio=325373
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.torresangiorgio.cn.it/portals/20030/SiscomArchivio/8/elencoimmobili2018.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'IMMOBILI COMUNALI'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

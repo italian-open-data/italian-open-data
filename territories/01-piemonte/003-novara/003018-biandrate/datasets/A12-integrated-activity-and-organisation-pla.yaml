@@ -5,12 +5,12 @@
 expected: A12
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://www.comune.biandrate.no.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Publications found, but their titles give no period (e.g. 'Delibera G.C. n. 6 del 21.01.2025 · Conferma della sottosezione rischi corruttivi e trasparenza del piano integrato di azione e organizzazione'): set the periods by hand. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

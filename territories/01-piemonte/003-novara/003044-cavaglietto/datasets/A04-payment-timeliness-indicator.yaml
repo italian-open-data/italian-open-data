@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cavaglietto"
+landing_page: https://www.comune.cavaglietto.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.cavaglietto.no.it/it-it/download/indicatore-tempestivita-dei-pagamenti-3-trimestre-2026-520082-31-25-89b6ff528cef3aa5d05ca96af612e4f0
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.cavaglietto.no.it/it-it/download/indicatore-tempestivita-dei-pagamenti-2-trimestre-2026-520081-31-25-772b6ea9efcedcfeb4d75acadc52ddbd
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.cavaglietto.no.it/it-it/download/indicatore-tempestivita-dei-pagamenti-1-trimestre-2026-487031-31-25-29c02f969fde10e528791a11f42a418d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

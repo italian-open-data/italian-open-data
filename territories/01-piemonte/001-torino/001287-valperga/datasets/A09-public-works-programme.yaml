@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valperga"
+landing_page: https://www.comune.valperga.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/allegato-3-documento-unico-di-programmazione-semplificato-2027-2029-506672-31-1182-124099ead3352ebe0d5f516a99d2e008
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/delibera-cc-n-20-del-07-07-2026-506671-31-1182-6eb1d040c47f9cf9895a804afab5b32f
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/delibera-gc-n-53-del-30-06-2026-506662-31-1182-8d1a080cef815655d3f021ab7db786a7
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/delibera-cc-n-19-del-07-07-2026-506666-31-1182-34a2dc88f04abaa7469a8dd2cdc451bf
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/piano-triennale-dei-lavori-pubblici-2026-2028-473913-31-1182-504589aa23177293a9a27d2bdd4b680a
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/piano-triennale-opere-pubbliche-2025-2027-445798-31-1182-55f6fe154bfb9a4cb890c41e20bf1fae
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/programma-triennale-dei-lavori-pubblici-2025-2027-dell-amministrazione-comune-di-valperga-aggiorna-465799-31-1182-4c59ab6627a983cecea48bc08d90c4c0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

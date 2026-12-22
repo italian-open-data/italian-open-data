@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vialfre'"
+landing_page: https://www.comune.vialfre.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.vialfre.to.it/it-it/download/piano-di-classificazione-acustica-comunale-zip-273746-31-1191-dd3528fd8c3e8c7c796f27b639a6c57f
+        declared_format: ZIP
+      - url: https://www.comune.vialfre.to.it/it-it/download/avviso-attivazione-mude-open-470359-31-1191-b96591074dd750829d8813b0b0066116
+        declared_format: PDF
+      - url: https://www.comune.vialfre.to.it/it-it/download/elenco-dei-procedimenti-amministrativi-ufficio-edilizia-xls-29590-122-1191-9675d0c62cb5a4bc2b2d98bfb6b5ebc0
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

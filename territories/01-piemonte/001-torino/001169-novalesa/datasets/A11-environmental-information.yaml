@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Novalesa"
+landing_page: https://www.comune.novalesa.to.it/Amministrazione-Trasparente/Informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/451/9134/3/a529f94774ab95ef3e1387156f187f88.pdf/file/PAGAMENTO-TASSA-RIFIUTI-TARI.pdf
+        declared_format: PDF
+      - url: https://www.acselspa.it/wp-content/uploads/CARTA-DEI-SERVIZI-ACSEL-SPA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

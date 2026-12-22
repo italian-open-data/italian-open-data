@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cuorgne'"
+landing_page: https://www.comune.cuorgne.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cuorgne.to.it/it-it/download/sezione-3-pdf-431784-31-993-e496317f3d764506671c5ed7749a907c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cuorgne.to.it/it-it/download/sezione3-pdf-367741-31-993-c686f61c9033f27da22fb5b56068e786
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cuorgne.to.it/it-it/download/2023-pdf-436595-31-993-395e39167e6316ea57fc3d5c8f1f73ce
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

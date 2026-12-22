@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgolavezzaro"
+landing_page: https://www.comune.borgolavezzaro.no.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.borgolavezzaro.no.it/it-it/download/delibera-436776-31-12-1ef4a3fdeb0a214e0b4f2cc6a772f538
+        declared_format: PDF
+      - url: https://www.comune.borgolavezzaro.no.it/it-it/download/piao-436777-31-12-eedb0e5baf508691b4aa59b2e869dfd2
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.borgolavezzaro.no.it/it-it/download/allegato-373206-31-12-830d3b2b09b0f2653cce8251c81d6760
+        declared_format: PDF
+      - url: https://www.comune.borgolavezzaro.no.it/it-it/download/delibera-373205-31-12-1a3a9e01a7ba11b300c93b113f166d54
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.borgolavezzaro.no.it/it-it/download/2022-316127-31-12-5c562416321a8a7b2dff71f2a6f697f6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

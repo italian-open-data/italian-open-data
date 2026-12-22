@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Campertogno"
+landing_page: https://www.comune.campertogno.vc.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/delibera-363610-31-263-2f7bed4643568d7c47557136a2b2a774
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/allegato-363611-31-263-b46a09201b04659791f4f962a72e20f3
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/delibera-321189-31-263-4b740ea9c2fd899e763421834b896d91
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/documento-unico-di-programmazione-2023-2025-321191-31-263-cd9e06e7af647c4b9772cae7d89c03e4
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/delibera-323512-31-263-b6fb01455633aa82999f9410606532f3
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/dups-2022-2024-323508-31-263-1fbe51c6812947301e7bdc041cbca122
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/delibera-323506-31-263-03e0d0f3b47d5d95b7d39405581ee5f9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Forno Canavese"
+landing_page: https://www.comune.fornocanavese.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/rendiconto-di-gestione-anno-2025-110070-14-1002-9f49a403194ce94963dac78872fb4a3e
+        declared_format: ZIP
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/parere-revisore-110071-14-1002-602363be380d60f36f81e68131ab5c17
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/rendiconto-di-gestione-anno-2024-94195-14-1002-ee7f0763e545e1cc1c094c5bea4a66a7
+        declared_format: ZIP
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/parere-revisore-94196-14-1002-889e1650f0eb6e3cee058eae6b70b5bc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

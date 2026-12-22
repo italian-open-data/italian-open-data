@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ameno"
+landing_page: https://www.comune.ameno.novara.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-della-giunta-comunale-n-32-del-30-03-2026-495566-31-2-d7d64e760d084ef1c9209800a9b6400f
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/allegato-alla-deliberazione-della-giunta-comunale-n-32-del-30-03-2026-piao-495567-31-2-484d6d66ff9bacb61ec488d3ca5174c3
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/allegato-alla-deliberazione-della-giunta-comunale-n-32-del-30-03-2026-parere-del-revisore-dei-con-495570-31-2-897fd238b2f50375452a6c068f4df3f2
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-giunta-comune-n-85-del-01-10-2025-460044-31-2-f76eae3bb08f33ce9e169a3b8939281f
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/allegato-alla-deliberazione-di-giunta-comune-n-85-del-01-10-2025-460046-31-2-6c0436c81277a55e185556c2c8cbb6b0
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/allegato-alla-deliberazione-di-giunta-comune-n-85-del-01-10-2025-460045-31-2-e1c5bfc532208405fd60e21ffed28671
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-del-commissario-prefettizio-con-poteri-della-giunta-comunale-n-28-del-15-04-2024-391545-31-2-3157a34167faa406be6b076189be9f40
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/allegato-alla-deliberazione-del-commissario-prefettizio-con-poteri-della-giunta-comunale-n-28-del-1-391546-31-2-e8bcc88af500e43ab02ccd5a7bbed076
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-del-commissario-prefettizio-con-poteri-della-giunta-comunale-n-55-del-06-12-2023-364837-31-2-fbbae13bc5c71cc8209c3e54d82e5ebf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'Deliberazione di Giunta Comunale n. 59 del 17.06.2026 · Deliberazione di Giunta Comunale n. 59 del 17.06.2026 \"Utilizzo prestazione lavorativa ai sensi dell'art. 1, comma 557, L. 311/2004 di dipendente del Comune di Orta San Giulio\"'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

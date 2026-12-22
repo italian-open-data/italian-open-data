@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gattico-Veruno"
+landing_page: https://www.comune.gattico-veruno.no.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/assenze-febbraio-2026-480232-31-40-9e3d0d810999015c5ea88b4174ff01ea
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/assenze-gennaio-2026-480231-31-40-351c6fc3b0e33fe6778bea9dbfcecc93
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/assenze-dicembre-2025-477309-31-40-dd41ae6c7b17e697fc99431deab4c965
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/assenze-novembre-2025-477308-31-40-ca9fd00699f42879df3d9640272e3afa
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/assenze-ottobre-2025-477307-31-40-a95582713c18f5a5cdbbd6f4d42f28e4
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/assenze-settembre-2025-477306-31-40-647f86d25db256f624166225e8241f4e
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/assenze-agosto-2025-477305-31-40-1d6cc8b35e7f77a613de887f68ae36db
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/assenze-luglio-2025-456770-31-40-7f780b2905ee02767a3969a01e13b8f1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

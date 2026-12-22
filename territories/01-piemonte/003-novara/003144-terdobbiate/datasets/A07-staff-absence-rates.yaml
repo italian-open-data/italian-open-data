@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Terdobbiate"
+landing_page: https://www.comune.terdobbiate.no.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/novembre-2026-rilevazione-assenze-presenze-web-pdf-527099-31-80-f03571e00e493d34091d950fd9007051
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/ottobre-2026-rilevazione-assenze-presenze-web-522878-31-80-38e637c8f60f3df40c5a5d48ccb5f0de
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/settembre-2026-rilevazione-assenze-presenze-web-pdf-518496-31-80-b26584d0b3fad237deb3ef7f5c3a9abd
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/agosto-2026-web-rilevazione-assenze-presenze-pdf-511424-31-80-14b3a2544b6781b6a5ffd1b2b6c6473f
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/luglio-2026-web-rilevazione-assenze-presenze-pdf-507022-31-80-82f7d1b1ee7fa8fb58066113cab86fb3
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/giugno-2026-rilevazione-assenze-presenze-web-pdf-502271-31-80-7b67232081c0b76e5d3d5e1c13101ba3
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/maggio-2026-rilevazione-assenze-presenze-web-pdf-493395-31-80-62b4e2ef916242c8bbe94999328607cc
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/aprile-2026-rilevazione-assenze-presenze-web-pdf-488108-31-80-e8ee33d62f9a03041549ddd93facefa4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

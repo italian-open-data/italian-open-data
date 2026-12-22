@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Briona"
+landing_page: https://www.comune.briona.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.briona.no.it/it-it/download/0-delibera-n-9-392335-31-15-c1f40e82962f23a1e3e369ce4205d497
+        declared_format: null
+      - url: https://www.comune.briona.no.it/it-it/download/1-a-r-r-0-relazione-a-392316-31-15-89c07d3b6aad17fca71ddb4ae6f2f278
+        declared_format: null
+      - url: https://www.comune.briona.no.it/it-it/download/2-r-r-1-tav-ad01a-beni-paesaggistici-alla-scala-locale-5000-a-392318-31-15-563780cf8ef01a2fd2a509cad70efdfb
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

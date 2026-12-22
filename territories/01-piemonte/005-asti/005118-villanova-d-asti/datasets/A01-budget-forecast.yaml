@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villanova D'Asti"
+landing_page: https://amministrazionetrasparente.comune.villanova.at.it/Menu?IDDettaglio=322363
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/Testo%20Delibera.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/Allegato%201%20-%20Allegato9_EquilibridiBilancio.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/CC49-2025.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/Allegato1-Allegato9_EquilibridiBilancio.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/GC-2023-00146.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/CC41-2023.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/Allegato1-EquilibridiBilancio.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/GC163-2022schemabilanco23-25.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/allegatoDGC163-2022.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Adapter note: only the 12 most recent of 75 subsections read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

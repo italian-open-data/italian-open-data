@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sant'Antonino di Susa"
+landing_page: https://www.comune.santantoninodisusa.to.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.santantoninodisusa.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-iii-trimestre-2026-519708-31-1151-59759ffa56675c54f50ae62f93049401
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.santantoninodisusa.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-ii-trimestre-2026-506124-31-1151-1316815a05f1ff8d4372d788af1e8f41
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.santantoninodisusa.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-i-trimestre-2026-487957-31-1151-7b78f5f64e05d92084a58fb4afcef246
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

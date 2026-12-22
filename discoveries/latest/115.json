@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:47:17+00:00",
+  "updated_at": "2026-12-22T12:51:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -18534,10 +18534,7 @@
               ]
             }
           ],
-          "without_period": [
-            "Assenza conflitto d\u0027interessi e cause di inconferibilit\u00E0/incompatibilit\u00E0 PORCU GIANLUCA \u00B7 Dichiarazioni dei Responsabili di Procedimento non titolari di incarichi dirigenziali",
-            "Assenza conflitto d\u0027ineressi e cause inconferibilit\u00E0/incompatibilit\u00E0 MURU ANNA RITA \u00B7 Dichiarazioni dei Responsabili di Procedimento non titolari di incarichi dirigenziali"
-          ],
+          "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },

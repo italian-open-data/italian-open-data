@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ormea"
+landing_page: https://www.comune.ormea.cn.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022-Q2"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/assenze-giugno-2022-269393-31-800-705eae5972dd654ed86719bb26df077b
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/assenze-maggio-2022-269392-31-800-17d387513c90e9a4e49937008c02f5d3
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/assenze-aprile-2022-269391-31-800-6827b019acb7e0c31b22596169518eb4
+        declared_format: PDF
+  - period: "2022-Q1"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/assenze-marzo-2022-250968-31-800-b11a2ed9f9f1cfabcc32b7f24d9d4e68
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/assenze-febbraio-2022-250967-31-800-2f2bb62460567e212f6bcbbacdcdc054
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/assenze-gennaio-2022-250966-31-800-1edd644ba347e4aa8ab8dfabf7c12d8d
+        declared_format: PDF
+  - period: "2021-Q4"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/presenze-assenze-dicembre-2021-242105-31-800-afceeb6f4a451293087d63ba3c43a629
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/presenze-assenze-novembre-2021-242103-31-800-4c720ea42e1155d34e23a82c59cb1a65
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/presenze-assenze-ottobre-2021-242102-31-800-936e12d5d7f9c333154489d41b90dafc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

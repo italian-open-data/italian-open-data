@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Armeno"
+landing_page: https://www.comune.armeno.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/delibera-giunta-comunale-37-2023-337951-31-3-0ff5f46aca299ee5cb7f366f21121b09
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/dgc-115-2022-289031-31-3-d8b73d368a247b65851d1598b963528c
+        declared_format: PDF
+      - url: https://www.comune.armeno.no.it/it-it/download/piao-2022-2024-289033-31-3-d552ba8a7debb149d88f6e00b3917365
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/delibera-di-giunta-96-2020-178811-31-3-74230db7801850485bceb29a13be6cb4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

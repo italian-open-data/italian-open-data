@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piode"
+landing_page: https://www.comune.piode.vc.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.piode.vc.it/it-it/download/conto-annuale-del-personale-2025-526406-31-300-a0be3fdf1431f31634311762d14c6a44
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.piode.vc.it/it-it/download/conto-annuale-del-personale-2024-526405-31-300-09f483df6063ee32e8398de69a81db41
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.piode.vc.it/it-it/download/conto-annuale-del-personale-2023-526404-31-300-14559936054648acc8b003e7999cfdbc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'x · INCARICO DI SUPPORTO AL RUP edilizia/urbanistica · Costo personale tempo indeterminato'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

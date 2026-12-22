@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Agliano Terme"
+landing_page: https://amministrazionetrasparente.comune.aglianoterme.at.it/Menu?IDDettaglio=324070
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/GC_N_%2036_del_31-03-2026.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/GC_N_19_del_28-03-20252.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/GC_N_26_del_26-03-2024.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

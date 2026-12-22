@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marano Ticino"
+landing_page: https://www.comune.maranoticino.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/schede-356871-31-50-e89b67dda14feac7d8ecaea7f0c59474
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/schede-programmazione-triennale-lavori-pubblici-2023-2025-304162-31-50-a80d5e7483096f72bc69c315e709a583
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/schede-programma-triennale-ll-pp-2023-2025-304161-31-50-aabe6dd500b46d95137ffabeb05812ce
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/programma-biennale-forniture-e-servizi-2021-2022-205923-31-50-9f7ab895077ebc0161b5297dd3b73c14
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/programma-triennale-2021-2023-ed-elenco-annuale-2021-205922-31-50-b1e1cc50f6c5debb1c2e7fb00f539a17
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 29 more publications whose title gives no period, e.g. 'DELIBERA G.C. N. 59 DEL 24.06.2022.pdf · REALIZZAZIONE NUOVA MENSA SCUOLA PRIMARIA \"DON L. MILANI\"'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

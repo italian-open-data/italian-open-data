@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Coazzolo"
+landing_page: https://amministrazionetrasparente.comune.coazzolo.at.it/Menu?IDDettaglio=325209
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Lavori%20manutenzione%20strada%20Piani%20-%20Nomina%20RUP.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Lavori%20riqualificazione%20urbana%20abbattimento%20barriere%20architettoniche%20-%20Nomina%20RUP.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Riqualificazione%20energetica%20Municipio%20tramite%20coibentazione%20tetto%20e%20sostituzione%20serramenti%20-%20Nomina%20RUP.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Manutenzione%20idraulica%20Rio%20Bera%20-%20Approvazione%20progetto%20esecutivo.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Piano%20triennale%20delle%20opere%20pubblico%202022-2024.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.coazzolo.at.it/portals/20029/SiscomArchivio/8/Realizzazione%20sistema%20di%20videosorveglianza%20-%20Approvazione%20progetto%20preliminare.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Investimento contributo · Contributo Ministeriale di € 83.798,98'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

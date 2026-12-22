@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vistrorio"
+landing_page: https://www.comune.vistrorio.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/tempestivita-pagamenti-3-trim-2026-pdf-518431-31-1207-65aaf4d896b4d54b97fc6a2211dbdea7
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/tempestivita-pagamenti-2-trim-2026-pdf-503802-31-1207-6f0d8d461eca2caf8cd2be6df7273447
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/tempestivita-pagamenti-1-trim-2026-pdf-484396-31-1207-4e99ffc3b1c527c81192f9e3f453ebf5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

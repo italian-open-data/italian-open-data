@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montaldo Torinese"
+landing_page: https://www.comune.montaldotorinese.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-iii-trimestre-2026-521699-31-1053-33600ade61ed40ca18e92b4ec8bb1176
+        declared_format: PDF
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-iii-trimestre-2026-521700-31-1053-6b8675b1d59687a439614ebbcb07dad9
+        declared_format: XLSX
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-ii-trimestre-2026-504106-31-1053-18f07f9f74485b8c07ca4467791547e9
+        declared_format: PDF
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-ii-trimestre-2026-504107-31-1053-7bde40dd5fe06b1a731b92aef616f858
+        declared_format: XLSX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-i-trimestre-2026-487134-31-1053-6bc9043b64aedc5a303cfcc40b787965
+        declared_format: PDF
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-i-trimestre-2026-487135-31-1053-b8455f7d76b29a0057a668e76d4d5866
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

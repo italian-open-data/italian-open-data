@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bussoleno"
+landing_page: https://www.comune.bussoleno.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/tassi-di-assenza-iii-trimestre-518686-31-939-a7c8923d4bdb1486aa2cae0bdd93ea66
+        declared_format: XLS
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/tassi-di-assenza-ii-trimestre-507176-31-939-639170159237cf50d71569e1cd0fa6a2
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/tassi-di-assenza-i-trimestre-486848-31-939-c6d3c99d51c489700d9fa108817f39fa
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

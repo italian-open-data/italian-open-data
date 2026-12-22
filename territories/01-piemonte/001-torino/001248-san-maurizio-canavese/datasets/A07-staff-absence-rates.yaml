@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Maurizio Canavese"
+landing_page: https://www.comune.sanmauriziocanavese.to.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/tassi-assenza-gennaio-pdf-487064-31-1142-9636799e0550cda417891fc8d13fcbe7
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/tassi-assenza-febbraio-pdf-487065-31-1142-e937f0dbde8aa137c19a2439a5210d0e
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/tassi-assenza-marzo-pdf-487067-31-1142-a53eef7693cd5f1ee4681bd8a98b3044
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/tassi-assenza-gennaio-pdf-433398-31-1142-055d7aafe7ca5fb95fb5eee64cf05823
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/tassi-assenza-febbraio-pdf-433399-31-1142-a66ef60209cd1c3b910a805922708255
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/tassi-assenza-marzo-pdf-433400-31-1142-2da24db843868549f4141eb4acd48249
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/tassi-assenza-gennaio-pdf-364018-31-1142-a68633da173ebb4fbefb65bf36bb97f0
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/tassi-assenza-febbraio-pdf-370610-31-1142-b44a055228296cfdf81fe7d83b832c15
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/tassi-assenza-marzo-pdf-370611-31-1142-f0dc72dce553185611320a41c9f9c5a0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

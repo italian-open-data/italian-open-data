@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Romagnano Sesia"
+landing_page: https://www.comune.romagnano-sesia.no.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/delibera-giunta-comunale-n-9-del-30-01-2026-505878-31-70-49dd50c2cee85adbbfb35d1c4980296a
+        declared_format: PDF
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/piao-2026-2028-505877-31-70-d741daa13e749423a5ccd77c27bcac7d
+        declared_format: PDF
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/piao-2026-2028-505874-31-70-39a4ff5bace3c6cba825a01f2a7b1244
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/deliberazione-giunta-comunale-n-6-del-28-01-2025-431057-31-70-e3c0e1ea6752561905f273cef5865ff4
+        declared_format: PDF
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/piao-2025-2027-431058-31-70-cccbf2a83e0ee37ef209041e7a6f7356
+        declared_format: PDF
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/deliberazione-giunta-comunale-n-6-del-28-01-2025-431063-31-70-6fe14360ff919e0e9b0c9e50491b2870
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/deliberazione-giunta-comunale-n-72-del-03-09-2024-piano-integrato-di-attivita-e-organizzazione-p-409651-31-70-2c48212c965bfd9efb7e09c360927b6d
+        declared_format: PDF
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/deliberazione-giunta-comunale-n-9-del-25-01-2024-piano-integrato-di-attivita-e-organizzazione-pi-366191-31-70-6871c875d1331cf3ba3f367b6ca8d732
+        declared_format: PDF
+      - url: https://www.comune.romagnano-sesia.no.it/it-it/download/piao-2024-2026-366189-31-70-3ab8ae74646a99a4434fbedac5fbc2c7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

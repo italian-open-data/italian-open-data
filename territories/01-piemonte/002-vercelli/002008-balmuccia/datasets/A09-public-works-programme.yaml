@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Balmuccia"
+landing_page: https://www.comune.balmuccia.vc.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/investimenti-previsti-al-titolo-ii-delle-spese-pdf-499203-31-254-a6b347db530b5a9fb3d4e3ea69e735bc
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/programma-triennale-2026-2028-ed-elenco-annuale-2026-delle-opere-pubbliche-pdf-499224-31-254-ba57da43a3f138732d39d522891d1f2d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/investimenti-2025-2027-2-pdf-448415-31-254-3b8cab5413736bab742d946ff20fd67d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/finalizzazione-contributo-2024-414820-31-254-7be1c7a3d322473b405efe68ce11db10
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/finalizzazione-contributo-2024-376930-31-254-6a75a658981332d2c130ae0213688762
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/programma-opere-pubbliche-2024-2026-comune-di-balmuccia-pdf-509026-31-254-44b9a8add43bdfee20b22d0a0f0e70af
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

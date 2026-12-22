@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bollengo"
+landing_page: https://www.comune.bollengo.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/tassi-assenza-pdf-487159-31-922-1f13965b932a3cac1038ef600e58a324
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/2025-4-trim-472175-31-922-9cee3c14e5664f0b963cc93db4b04ed1
+        declared_format: XLSX
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/2025-3-trim-xlsx-462990-31-922-d4481c40d16ff31779690c5381c50e14
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

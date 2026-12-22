@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Buttigliera Alta"
+landing_page: https://www.comune.buttiglieraalta.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/piao-2026-2028-483801-31-940-005ef081616a868299a38e12b49b2930
+        declared_format: PDF
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/parere-del-revisore-dei-conti-su-programma-fabbisogno-di-personale-483807-31-940-e4978dc7fea8120a5ae829f322d6e0b8
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/parere-del-revisore-dei-conti-su-programma-fabbisogno-di-personale-426186-31-940-3fe3bf639a2041adabe2b5340c8089e6
+        declared_format: PDF
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/piao-2025-2027-426185-31-940-2a481b89a0fc65387e8ed73efccdcf56
+        declared_format: PDF
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/costo-del-personale-a-tempo-indeterminato-2025-446611-31-940-b5f3571caefe135519e3754edfb1fdb0
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/piao-2024-2026-365174-31-940-e627bd52280d450f2ba162ae7a11d6e5
+        declared_format: PDF
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/parere-del-revisore-dei-conti-su-programma-fabbisogno-di-personale-365175-31-940-05ff071e09b57a9cda8f13537e1e4673
+        declared_format: PDF
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/costo-del-personale-a-tempo-indeterminato-2024-446612-31-940-29cd470a3e946d0d6881318f4e1a7160
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

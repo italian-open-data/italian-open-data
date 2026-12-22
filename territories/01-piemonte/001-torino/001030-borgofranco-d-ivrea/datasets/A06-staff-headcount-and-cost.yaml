@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgofranco D'Ivrea"
+landing_page: https://www.comune.borgofranco.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/delibera-fabbisogno-personale-2025-2027-e-dotazione-organica-439538-31-925-7f6968613bcaf925cd0a424affa6049b
+        declared_format: PDF
+      - url: https://www.comune.borgofranco.to.it/it-it/download/pianta-organica-439539-31-925-6eb6d64d3e13c50fd4c891d574fb33fe
+        declared_format: PDF
+      - url: https://www.comune.borgofranco.to.it/it-it/download/conto-annuale-del-personale-2025-pdf-508470-31-925-509f09aa9723846c1e2385efd203e667
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/conto-annuale-2024-pdf-508131-31-925-50e09d55e23f666525560e071d15dc28
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/personale-a-tempo-indeterminato-triennio-2023-2025-pdf-510379-31-925-c4957d5ba24e6c17292a45d4ae4d7d1a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

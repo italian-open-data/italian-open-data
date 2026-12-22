@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Balmuccia"
+landing_page: https://www.comune.balmuccia.vc.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/entrate-2026-2028-102022-14-254-be5fd9e7f4fd2410a2970acc91380166
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/spese-2026-2028-102023-14-254-e127e4b6c5ef336cbee61910c849f182
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/riepilogo-generale-delle-entrate-per-titoli-102024-14-254-ada53653c521ef08b7cead06d22c8464
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/5-stampabilancioprevisione118-entrate-16122024-111934-pdf-89406-14-254-47593bbe20a2d10337db00400aaaa558
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/5-stampabilancioprevisione118-spese-16122024-111943-pdf-89407-14-254-8e953705b4dddb4c84636fbb0069fd32
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/5-stampabilancioprevisione118-riep-gen-entratetitoli-16122024-111952-pdf-89408-14-254-38355cc0e952d21da3e784a84bba8af3
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/entrate-pdf-108219-14-254-b39820dffca715a8c847240b69d1d1dd
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/spese-pdf-108220-14-254-32aa3fe9bceb40a29859c7200e96b8e4
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/riepilogogeneralespesetitoli-pdf-108221-14-254-28737412932809940ab7296e1e61cc88
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

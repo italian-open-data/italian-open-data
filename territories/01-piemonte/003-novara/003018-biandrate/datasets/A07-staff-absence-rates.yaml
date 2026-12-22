@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Biandrate"
+landing_page: https://www.comune.biandrate.no.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/dati-relativi-ai-tassi-di-assenza-e-presenza-del-personale-l-69-2009-476707-31-7-2c7e994b7e86fd67b64d8584bc7065a7
+        declared_format: PDF
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/dati-relativi-ai-tassi-di-assenza-e-presenza-del-personale-l-69-2009-423569-31-7-fc20b0e9bb1447d23e4958a37fd419b4
+        declared_format: PDF
+  - period: "2024-Q1"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/dati-relativi-ai-tassi-di-assenza-e-presenza-del-personale-l-69-2009-362976-31-7-51b6ba8a1b55af1d21464b02f02b1e24
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

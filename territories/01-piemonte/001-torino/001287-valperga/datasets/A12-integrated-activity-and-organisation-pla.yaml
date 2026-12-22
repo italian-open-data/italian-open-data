@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valperga"
+landing_page: https://www.comune.valperga.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/deliberazione-giunta-comunale-n-29-del-28-03-2026-485357-31-1182-3d835816298f3d3722c46ff6d5b23aa9
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/piao-2026-2028-485356-31-1182-d1c525469c2a9c9077252ca190d7236a
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/deliberazione-giunta-comunale-n-29-del-28-03-2026-485599-31-1182-9470cef62f40165531334e4ab3a0a57a
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/piao-2025-2027-504160-31-1182-bd27a510aeece61d1f3a67693739d7a0
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/deliberazione-giunta-comunale-n-30-del-29-03-2025-504159-31-1182-064c1049777888be1039af46e46bb926
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2024-2026-369617-31-1182-82c21da6699177df4d4780ea111dc209
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/piao-2024-2026-sezione-2-valore-pubblico-performance-e-anticorruzione-sottosezione-2-2-per-369761-31-1182-9717d9132626c2aef7a5f193acf7b4ab
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

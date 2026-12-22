@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Giaglione"
+landing_page: https://www.comune.giaglione.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/delibera-g-c-n-48-2026-516250-31-1009-fe01956214cd5642a59d9f59ff4ee70c
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/piano-triennale-delle-opere-pubbliche-2026-2028-473655-31-1009-2cf68931b334237fd1ee9bb63b7b0132
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/piano-triennale-delle-opere-pubbliche-2025-2027-437515-31-1009-8c183a418ff712094b943eb713791e6b
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/ptop-2021-2023-229922-31-1009-cd03b445c343a0aba44507aa05fdc871
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

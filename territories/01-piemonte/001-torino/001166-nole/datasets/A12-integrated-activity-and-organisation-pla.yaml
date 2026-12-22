@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nole"
+landing_page: https://www.comune.nole.to.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/modello-per-segnalazioni-523189-31-1061-007d7172c044efe4efe1c19db612dd30
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/piano-integrato-di-attivita-e-di-organizzazione-2026-2028-approvato-con-deliberazione-di-gc-n-7-del-476566-31-1061-aedeeecd046144b7f18c3d29618e8d99
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/piao-2026-2028-modifica-1-deliberazione-gc-n-24-del-20-02-2026-513953-31-1061-c68b7303ee60d5a74f6bdf66a1e5f1f8
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/piao-2026-2028-modifica-2-deliberazione-gc-n-50-del-14-04-2026-513954-31-1061-2d38906c82cfadb5a70b6197544a9f30
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/piano-integrato-di-attivita-e-di-organizzazione-2025-2027-approvato-con-deliberazione-gc-n-5-del-24-421755-31-1061-803d9bfab809dd081d80d922be10c992
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/modello-per-segnalazioni-409701-31-1061-3c2b4f694417cba534bf56581db8350e
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/piano-integrato-di-attivita-e-di-organizzazione-2025-2027-approvato-con-deliberazione-gc-n-5-del-24-421760-31-1061-ddac454a0dd5d38e9714aa15b5066927
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

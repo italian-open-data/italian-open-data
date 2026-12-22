@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellamonte"
+landing_page: https://www.comune.castellamonte.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castellamonte.to.it/it-it/download/conto-annuale-del-personale-2025-513922-31-961-66226ef0ceeb90b85c3c8e8532c9abfb
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/costo-personale-tempo-indeterminato-2025-513931-31-961-209ff274a350e2b6c2ed5798b46c82a5
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castellamonte.to.it/it-it/download/conto-annuale-del-personale-2024-513921-31-961-7416c32321a5287996709dbe5bc90bb8
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/costo-personale-tempo-indeterminato-2024-513930-31-961-61b17d0d45e1d21384b07ef0c79d9f4b
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.castellamonte.to.it/it-it/download/conto-annuale-del-personale-2023-513920-31-961-df9b85e7aaa37241c814cc7a3f53f441
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/costo-personale-tempo-indeterminato-2023-513929-31-961-4c79eb40e2c23ec009a0ab184ea02c1c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

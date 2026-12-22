@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Martino Canavese"
+landing_page: https://comune.sanmartinocanavese.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/deliberazione-di-g-c-n-23-2026-488333-31-1141-0d0f25642f9c6712f2618b4346a1bee9
+        declared_format: PDF
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/piao-488330-31-1141-a64bab379cc2b4e1da105f648051a022
+        declared_format: PDF
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/performance-2026-488318-31-1141-a1540ecd2532d2697878128c388e2987
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/allegato-a-parte-prima-454023-31-1141-c5799471fa425bc624b78bfb6e58ff55
+        declared_format: PDF
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/allegato-a-parte-seconda-454024-31-1141-bb8f036d2b37491d4c649451402eb6be
+        declared_format: PDF
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/deliberazione-di-g-c-n-34-2025-454021-31-1141-3cc47ca72728571d7caa43a5185c45d8
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/delibera-approvazione-piao-2023-2025-333661-31-1141-e1f0a4642122a2498454dc92afcf05d5
+        declared_format: PDF
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/piao-2023-2025-333662-31-1141-822838836927f916b40f1005d99955af
+        declared_format: PDF
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/piao-2023-2025-333671-31-1141-b78fe1955e1a9cf7587a0eb71cb4d22d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

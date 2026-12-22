@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Condove"
+landing_page: https://www.comune.condove.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.condove.to.it/it-it/download/4362-provvedimento-accoglimento-pdf-45455-31-988-dacd14992688de0aa0e86ee5609774ed
+        declared_format: PDF
+      - url: https://www.comune.condove.to.it/it-it/download/consultazione-prgc-pdf-2771-122-988-4bd1477988deb00465d4aef7e82e234f
+        declared_format: PDF
+      - url: https://www.comune.condove.to.it/it-it/download/norme-di-attuazione-40092-9-988-cd69daec942110cfa8ad6a324499c4db
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

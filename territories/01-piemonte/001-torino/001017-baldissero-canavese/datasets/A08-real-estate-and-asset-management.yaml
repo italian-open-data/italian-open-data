@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Baldissero Canavese"
+landing_page: https://www.comune.baldisserocanavese.to.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/fabbricati-517440-31-912-1eb1427696dcd8f4efdffcfbbef33e23
+        declared_format: PDF
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/terreni-517441-31-912-07e1ab032cc463d86b07fcf086a1eae1
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/fabbricati-517438-31-912-dd27778cbde1734054aa027fd44eb027
+        declared_format: PDF
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/terreni-517439-31-912-176661ecba7a24a073b430ee8fc8097d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/beniimmobili-terreni-cf-83501370015-anno-2023-pdf-376255-31-912-0a0ed517dc7690546a24cf40875723e8
+        declared_format: PDF
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/patrimonio-immobiliare-2023-376254-31-912-b8218d87621cedebc2a731171735cd4d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

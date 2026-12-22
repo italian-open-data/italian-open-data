@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Canischio"
+landing_page: https://www.comune.canischio.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.canischio.to.it/it-it/download/delibera-gc-20-2026-approvazione-piao-2026-2028-483279-31-947-23b7dc80f1beb40042e5f4dabfb52b1a
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/piao-2026-2028-pdf-483280-31-947-f46041efc6abf7e057935204c2ec2146
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/sottosezione-performance-allegato-a-pdf-483281-31-947-6692dd26744ce54b551b303c54969711
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.canischio.to.it/it-it/download/delibera-gc-n-15-2025-430631-31-947-e45992ec84bf94fc448732221d4e82d3
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/piao-2025-2027-430632-31-947-7f36fe9cc3164b6cd597f15276a9acae
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/sottosezione-performance-allegato-a-430634-31-947-5444b526020ff996db5370caf9ad78af
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.canischio.to.it/it-it/download/dgc-n-15-2024-approvazione-piao-2024-2026-372584-31-947-dc00fcd3cc476faab8854be5620f5996
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/piao-2024-2026-372585-31-947-102e19dcb5dbbe3fba2be226b9d1c51b
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/sottosezione-performance-allegato-a-372586-31-947-12362a56210d53a67e7ea8da05327469
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

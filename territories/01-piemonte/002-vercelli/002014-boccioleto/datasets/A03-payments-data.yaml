@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Boccioleto"
+landing_page: https://www.comune.boccioleto.vc.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/pagamenti-2022-aggiornati-al-12-10-2022-in-relazione-alla-tipologia-di-spesa-sostenuta-all-ambito-t-277173-31-257-e73e89b452f130fb6f8231b8064e323d
+        declared_format: CSV
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/pagamenti2022-comune-di-boccioleto-csv-303011-31-257-068be4eb9ebe8ed8a775f6a4e169f9f2
+        declared_format: CSV
+  - period: "2021-Q4"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/dati-sui-pagamenti-2021-277170-31-257-a96029ee1197145913b66ece79ca915e
+        declared_format: CSV
+  - period: "2020-Q4"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/dati-sui-pagamenti-2020-277172-31-257-d4e02884542bf3710280cf357919effa
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

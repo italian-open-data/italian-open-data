@@ -6,9 +6,9 @@ ISTAT 004070 · Province of Cuneo · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 36.7 % | 0 / 45 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,107 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Publish "Staff absence rates" as CSV.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DCC%2031%20del%2028_12_23%20ApprBilPrev24_26.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20BilPrev24_26Entrate.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20BilPrev24_26Spese.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2030%20del%2010_12_24%20ApprBilPrev25_27.PDF> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2030%20del%2010_12_24%20BilPrev25_27Entrate.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2030%20del%2010_12_24%20BilPrev25_27Quadro.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DCC%2022%20del%2009_12_25%20ApprBilPrev26_28.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DCC%2022%20del%2009_12_25%20BilPrev26_28Entrate.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DCC%2022%20del%2009_12_25%20BilPrev26_28Spese.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2011%20del%2030_03_2024%20ApprRendiconto23.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2011%20del%2030_03_2024%20Rendiconto23Entrate.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2011%20del%2030_03_2024%20Rendiconto23Spese.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%208%20del%2005_04_25%20ApprRendiconto24.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%208%20del%2005_04_25%20Rendiconto24RisAmm.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%208%20del%2005_04_25%20Rendiconto24Rel.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20Rendiconto25Entrate.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20Rendiconto25Spese.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20Rendiconto25Quadro.pdf> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Pagamenti2021-ComunediCissone.csv> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/II%20trimestre.pdf.p7m> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/III%20trimestre.pdf.p7m> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/I%20trimestre_003.pdf.p7m> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone_relazione_ann_rif_2024_certificazione_1%201-signed.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/gc-2024-00012.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/PRGC-2024-00013-A1.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20relazione%20conto%20annuale%202025_NUOVA%20certificazione.pdf.p7m> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20Testo%20Delibera%20Firmata.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Allegato%201%20-%20PIAO%202025-2027%20Comune%20di%20Cissone.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_bozza_Cissone.pdf> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/CissoneDGC12del29_07_2021DUPS22_24-Alienazioni.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/cissone%20DGC%208%20del%2027_03_2024%20Strade.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2019%20del%2028_06_25%20DUPS26_28OOPP.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2022%20del%2004_07_26%20DUPS27_29_001.PDF> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/2020-000077-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/CissoneDCC9del02_04_2021AdProgPrelVarParz10PRGC.PDF> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/CissoneDCC9del02_04_2021AdProgPrelVarParz10Tav8.pdf> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/CissoneDCC11del30_05_22PEF22_25.xlsx> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/CissoneDCC11del30_05_22ApprPEF22_25.PDF> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/CissoneDCC11del30_05_22PEF22_25Tariffe.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone_PIAO2022_2024semplificato.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/gc-2024-00012.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/PRGC-2024-00013-A1.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20Testo%20Delibera%20Firmata.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Allegato%201%20-%20PIAO%202025-2027%20Comune%20di%20Cissone.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Allegato%202%20-%20Allegato%202%20Disciplina%20Prevenzione%20della%20Corruzione%20e%20Trasparenza_001.pdf> | blocked_by_robots | 2026-12-22 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 1 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +138,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A05, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

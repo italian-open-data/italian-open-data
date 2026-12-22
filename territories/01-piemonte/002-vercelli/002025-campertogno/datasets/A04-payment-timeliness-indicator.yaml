@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Campertogno"
+landing_page: https://www.comune.campertogno.vc.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/elenco-indicatore-tempestivita-dei-pagamenti-anno-2025-489185-31-263-043808bbe6b9ca02750c93ee2f85ce45
+        declared_format: PDF
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-anno-2022-306893-31-263-06c4b6f8cb73e39649c76a5e2a4c5c00
+        declared_format: PDF
+  - period: "2021-Q4"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/indicatore-tempestivita-pagamenti-2021-dpcm-campertogno-pdf-248593-31-263-baa91f42858db24c4b5807a072fb37a4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alto Sermenza"
+landing_page: https://www.comune.altosermenza.vc.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.altosermenza.vc.it/it-it/download/elenco-beni-in-corso-d-opera-aggiornati-al-rendiconto-dell-esercizio-finanziario-2023-385541-31-1336-2b2359faaf02ae99162f33af457a8e4b
+        declared_format: PDF
+      - url: https://www.comune.altosermenza.vc.it/it-it/download/beni-immobili-patrimoniale-disponibile-cc-2023-pdf-385540-31-1336-e5e18edeba902d8abff154451c79d368
+        declared_format: PDF
+      - url: https://www.comune.altosermenza.vc.it/it-it/download/beni-immobili-patrimoniali-indisponibili-cc-2023-pdf-385539-31-1336-3a9ce2c5d14db9ca9d0df43b6a480863
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.altosermenza.vc.it/it-it/download/patrimonio-immobiliare-alto-sermenza-208215-31-1336-9d6d91f12137daca034b1fa4182fac08
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

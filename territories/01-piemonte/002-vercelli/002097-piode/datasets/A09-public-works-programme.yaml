@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piode"
+landing_page: https://www.comune.piode.vc.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.piode.vc.it/it-it/download/piano-triennale-dei-lavori-pubblici-2024-2026-357520-31-300-23ccfabc9e54dd4063e9de87afe8fd75
+        declared_format: PDF
+      - url: https://www.comune.piode.vc.it/it-it/download/piano-triennale-dei-lavori-pubblici-2024-2026-primo-aggiornamento-375302-31-300-0cb302e083752d35ff32e9bc8f8ae8e9
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.piode.vc.it/it-it/download/piano-triennale-lavori-pubblici-2023-xls-347233-31-300-7d9181a36144237f79443457571959a3
+        declared_format: XLS
+      - url: https://www.comune.piode.vc.it/it-it/download/piano-triennale-lavori-pubblici-2023-xls-344046-31-300-63181a53a88d6cf0c1e1c4c6c15409f7
+        declared_format: XLS
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.piode.vc.it/it-it/download/piano-triennale-lavori-pubblici-2022-xls-347232-31-300-52a69ebdb03f73664f970d04fb80749a
+        declared_format: XLS
+      - url: https://www.comune.piode.vc.it/it-it/download/piano-triennale-lavori-pubblici-2022-xls-344049-31-300-ff067ee2576a549f1354e54ac69f5238
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

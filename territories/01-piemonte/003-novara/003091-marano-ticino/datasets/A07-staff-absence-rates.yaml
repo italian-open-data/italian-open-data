@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marano Ticino"
+landing_page: https://www.comune.maranoticino.no.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/assenze-giugno-2026-506897-31-50-ed1999fb3e03f0e8a966f38168982f6b
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/assenze-aprile-2026-506895-31-50-4080d422a606fd87e2e389324fe986b7
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/assenze-maggio-2026-506896-31-50-fe098c096a764ca08d120ba2d552b83b
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/assenze-marzo-2026-506894-31-50-199579574fecd03b8db50365540f742e
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/assenze-gennaio-2026-479857-31-50-3bbf84bc7d1b79cd7a80a178f910e3e0
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/assenze-febbraio-2026-479858-31-50-18384328a40452879fc40d7b724cdaeb
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/assenze-dicembre-2025-472841-31-50-0e18baefff6e775601780407323bffc3
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/assenze-novembre-2025-472840-31-50-2f349770467347a7c6543071c2c2acf0
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/assenze-ottobre-2025-472838-31-50-adc7737b6903e0d9e02c7192597b7e34
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

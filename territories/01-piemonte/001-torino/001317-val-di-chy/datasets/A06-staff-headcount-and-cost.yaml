@@ -3,14 +3,24 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Val di Chy"
+landing_page: https://www.comune.valdichy.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.valdichy.to.it/it-it/download/conto-annuale-val-di-chy-2024-pdf-466820-31-1347-6d4c040a62faeeed868ea47b691eaa25
+        declared_format: PDF
+      - url: https://www.comune.valdichy.to.it/it-it/download/conto-annuale-val-di-chy-2024-personale-a-tempo-indeterminato-pdf-466821-31-1347-f4d96f39312a3ec8ce68082835adcc4a
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.valdichy.to.it/it-it/download/conto-annuale-428096-31-1347-4ce8eba03676a8926066c9a3aa8db9de
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

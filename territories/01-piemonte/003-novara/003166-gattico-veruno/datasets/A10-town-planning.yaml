@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gattico-Veruno"
+landing_page: https://www.comune.gattico-veruno.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/relazione-tecnica-di-verifica-assoggettabilita-a-v-a-s-131607-9-40-56dc47bdb15ac735025c7758b90ed157
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/avviso-di-pubblicazione-art-43-commi-3-e-4-l-r-56-77-e-smi-proposta-di-pec-per-ampliamento-stabil-126890-9-40-23ea7367dbc027163fd04e0b8ac6d4bd
+        declared_format: null
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/avviso-di-avvio-del-procedimento-di-verifica-assoggettabilita-alla-fase-di-valutazione-ambientale-st-126891-9-40-dd83ac4bd717742ac8a64617630d1a9f
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

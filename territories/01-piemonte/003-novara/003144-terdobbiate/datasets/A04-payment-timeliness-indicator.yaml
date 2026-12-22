@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Terdobbiate"
+landing_page: https://www.comune.terdobbiate.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/indicat-trim-pag-pa-2026-03trim-pdf-518544-31-80-0f84a536f27752aa88003a7040b014d0
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/indicat-trim-pag-pa-2026-02trim-pdf-502460-31-80-56b8e42e74b044a9fba9f04510679a04
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/indicat-trim-pag-pa-2026-01trim-pdf-484132-31-80-b5a6ee08e25ac0b31b1a142dfde5b780
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

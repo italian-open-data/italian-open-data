@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vidracco"
+landing_page: https://www.comune.vidracco.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/beniimmobili-fabbricati-cf-02013430018-anno-2022-pdf-377542-31-1193-ad953dda256f1ec16f961e541718cdcf
+        declared_format: PDF
+      - url: https://www.comune.vidracco.to.it/it-it/download/beniimmobili-terreni-cf-02013430018-anno-2022-pdf-377543-31-1193-d692baa1b91ba161cd2241bf2d7acafa
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/beniimmobili-fabbricati-cf-02013430018-anno-2021-pdf-377540-31-1193-77d95c74f5c7419b6214c5582abec4bf
+        declared_format: PDF
+      - url: https://www.comune.vidracco.to.it/it-it/download/beniimmobili-terreni-cf-02013430018-anno-2021-pdf-377541-31-1193-06132224b567cec37a15543fe5cd3327
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/beniimmobili-fabbricati-cf-02013430018-anno-2020-pdf-377538-31-1193-b5a8c876791a3e836bbda6cdbe49ed41
+        declared_format: PDF
+      - url: https://www.comune.vidracco.to.it/it-it/download/beniimmobili-terreni-cf-02013430018-anno-2020-pdf-377539-31-1193-aa3b8ce55ed0b475075f01ff7e097a8a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

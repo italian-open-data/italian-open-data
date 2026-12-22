@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caselette"
+landing_page: https://www.comune.caselette.to.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.caselette.to.it/it-it/download/tabella-assenze-presenze-del-personale-riepilogo-anno-2018-142389-31-957-cc72f0181551fd6fe87996b30fbec2bc
+        declared_format: PDF
+  - period: "2017-Q4"
+    distributions:
+      - url: https://www.comune.caselette.to.it/it-it/download/tabella-assenze-presenze-del-personale-riepilogo-anno-2017-142388-31-957-1a48571200c1ad24831bf19bfaa19ad2
+        declared_format: PDF
+  - period: "2016-Q4"
+    distributions:
+      - url: https://www.comune.caselette.to.it/it-it/download/tabella-assenze-presenze-del-personale-riepilogo-anno-2016-85183-31-957-4a75f51e984d9e175527dc34fe21f2bd
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

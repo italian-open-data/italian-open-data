@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Forno Canavese"
+landing_page: https://www.comune.fornocanavese.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/programma-triennale-degli-acquisti-di-beni-e-servizi-2025-2027-dell-amministrazione-comune-di-forno-443967-31-1002-6ad987a49905e03c1b648248508f0ad1
+        declared_format: PDF
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/programma-triennale-lavori-approvato-443916-31-1002-21b418b2033937cc4b18c8dcc8b5bf9c
+        declared_format: PDF
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/dup-2025-2027-pdf-444688-31-1002-177a99e7796464d78d392e2ee6075538
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/programma-triennale-dei-lavori-pubblici-2024-2026-444273-31-1002-37390cffa3eed87875727cf661fb0255
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

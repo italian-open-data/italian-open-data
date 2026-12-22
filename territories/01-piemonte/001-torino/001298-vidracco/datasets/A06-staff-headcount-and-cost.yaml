@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vidracco"
+landing_page: https://www.comune.vidracco.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/deliberazione-435837-31-1193-b326211fd8df27665ed17d87a6469912
+        declared_format: PDF
+      - url: https://www.comune.vidracco.to.it/it-it/download/piao-435840-31-1193-698f4b629b8a1310a998d57a29b24268
+        declared_format: PDF
+      - url: https://www.comune.vidracco.to.it/it-it/download/conto-annuale-468064-31-1193-7fdfdf4c3e8eaf76d7ae6be7458a8a87
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/conto-annuale-438575-31-1193-033ad5be4033851ec6a043da5987f957
+        declared_format: PDF
+  - period: "2013"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/conto-annuale-del-personale-2013-112584-31-1193-af78f2bc11df1a4b3f7f83f9005dc5de
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

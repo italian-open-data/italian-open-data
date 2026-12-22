@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villanova D'Asti"
+landing_page: https://amministrazionetrasparente.comune.villanova.at.it/Menu?IDDettaglio=322284
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/GC76-2026.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/GC85-2026.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2026-2028_VillanovadAsti.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/GC_N_124_del_10-11-2025.zip
+        declared_format: ZIP
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/GC163-2025.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/TestoDeliberaGC-2023-00168_001.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/Allegato1-allegatodotazioneorganica.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/TestoDelibera_007.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Personale in servizio e dotazione organica'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

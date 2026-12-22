@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rivarolo Canavese"
+landing_page: https://www.rivarolocanavese.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/deliberazione-del-consiglio-comunale-n-23-del-28-04-2022-466852-31-1112-59beab604fe2a069feb8dff1e3f3b490
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/allegato-a-mtr2-pef-2022-2025-466853-31-1112-8fe826b890905f43e80f9ba3669bbbd3
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/deliberazione-del-consiglio-comunale-n-7-del-19-04-2024-466304-31-1112-8086066ceeff9b117fb84ad80fa250f2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

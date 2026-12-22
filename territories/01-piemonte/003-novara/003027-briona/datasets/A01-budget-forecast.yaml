@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Briona"
+landing_page: https://www.comune.briona.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.briona.no.it/it-it/download/delibera-approvazione-bilancio-di-previsione-2026-2028-98831-14-15-71fb105a33941ce8ab0654ac3d770748
+        declared_format: PDF
+      - url: https://www.comune.briona.no.it/it-it/download/bilancio-di-previsione-2026-2028-98832-14-15-a5c4b7fea2cf8f2de76c90972ee6b435
+        declared_format: ZIP
+      - url: https://www.comune.briona.no.it/it-it/download/parere-del-revisore-bilancio-di-previsione-2026-2028-98833-14-15-ed2b718595dce0b327085ed95b7b8faf
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.briona.no.it/it-it/download/delibera-n-37-del-20-12-2024-e-parere-servizio-finanziario-90418-14-15-ae652caa1b72f7a14a6c36c0c632b975
+        declared_format: PDF
+      - url: https://www.comune.briona.no.it/it-it/download/bilancio-previsione-2025-2027-entrate-90419-14-15-51635f1f006bb242d064636dc14648d9
+        declared_format: PDF
+      - url: https://www.comune.briona.no.it/it-it/download/bilancio-previsione-2025-2027-spese-90420-14-15-cac5cf9d55f972646c43cf2de7762da2
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.briona.no.it/it-it/download/delibera-n-27-del-11-12-2023-e-parere-servizio-finanziario-80405-14-15-a4dfaa273c10142de141a7c0b6e7a3ce
+        declared_format: PDF
+      - url: https://www.comune.briona.no.it/it-it/download/bilancio-previsione-2024-2026-entrate-80406-14-15-350509c3891a27bbf769da5ea531ffac
+        declared_format: PDF
+      - url: https://www.comune.briona.no.it/it-it/download/bilancio-previsione-2024-2026-spese-80407-14-15-5f38b1e5e3aaf512dc96f4abc1ec8ad3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

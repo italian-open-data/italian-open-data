@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sozzago"
+landing_page: https://www.comune.sozzago.no.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.sozzago.no.it/it-it/download/patrimonio-immobiliare-anno-2022-fabbricati-382278-31-78-b59c78d34a6be50f22881593b5bbc332
+        declared_format: XLSX
+      - url: https://www.comune.sozzago.no.it/it-it/download/patrimonio-immobiliare-anno-2022-terreni-382279-31-78-8f5f426eade136adac2c8a5ee9379725
+        declared_format: XLSX
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.sozzago.no.it/it-it/download/patrimonio-immobiliare-anno-2021-fabbricati-382275-31-78-80e63d4089f87e0b3929b4719db044f3
+        declared_format: XLSX
+      - url: https://www.comune.sozzago.no.it/it-it/download/patrimonio-immobiliare-anno-2021-terreni-382277-31-78-1c268cc8d8e17c17a952129eda07c5de
+        declared_format: XLSX
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.sozzago.no.it/it-it/download/patrimonio-immobiliare-anno-2020-fabbricati-382271-31-78-33d3a80bb437878db3a955478cf1c0d3
+        declared_format: XLSX
+      - url: https://www.comune.sozzago.no.it/it-it/download/patrimonio-immobiliare-anno-2020-terreni-382269-31-78-765fa176e8efec5cd1b84d2ed18a7a3a
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Patrimonio al 31.12.2019 · Patrimonio immobiliare fino al 31.12.2019'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

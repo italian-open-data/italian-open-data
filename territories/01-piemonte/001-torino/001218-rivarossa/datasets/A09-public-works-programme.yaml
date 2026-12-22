@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rivarossa"
+landing_page: https://www.comune.rivarossa.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rivarossa.to.it/it-it/download/piano-opere-2024-2026-pdf-356245-31-1113-22c94eafcde0e54eeeaaf9eb005b67be
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.rivarossa.to.it/it-it/download/delibera-330793-31-1113-f9ab94daceb343b433176eb4458d544f
+        declared_format: PDF
+      - url: https://www.comune.rivarossa.to.it/it-it/download/delibera-integrazione-330794-31-1113-0a09a258686b0bec2c40c9597dcbccf7
+        declared_format: PDF
+      - url: https://www.comune.rivarossa.to.it/it-it/download/incremento-anno-2023-330784-31-1113-83a94198d0a2bbf90f668ecd79a76494
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.rivarossa.to.it/it-it/download/programma-triennale-2022-2024-ii-variazione-doc-276672-31-1113-4a93e9be3bfecb5c37d7f195a5a46566
+        declared_format: PDF
+      - url: https://www.comune.rivarossa.to.it/it-it/download/programma-triennale-opere-2022-2024-276668-31-1113-31165dba3cf7d0b86041af1baa0d6e62
+        declared_format: PDF
+      - url: https://www.comune.rivarossa.to.it/it-it/download/programma-triennale-2022-2024-variazione-n-1-276671-31-1113-81ba16152d8108dabec501580abc9a44
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

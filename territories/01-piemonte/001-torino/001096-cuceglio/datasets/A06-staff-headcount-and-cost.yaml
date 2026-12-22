@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cuceglio"
+landing_page: https://www.comune.cuceglio.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cuceglio.to.it/it-it/download/2024-459134-31-991-88e2014076c0b6f22ea67d76f0c632d8
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cuceglio.to.it/it-it/download/2023-454879-31-991-1e8a5bc71126fc4995dfdf0ece8e7542
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cuceglio.to.it/it-it/download/2022-454880-31-991-52b5a0f8fe9cdf78e19e9fe850c26ac8
+        declared_format: PDF
+      - url: https://www.comune.cuceglio.to.it/it-it/download/tempo-indeterminato-costo-pdf-459145-31-991-f8215df8275daec6264b26855049ecd7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Azeglio"
+landing_page: https://www.comune.azeglio.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.azeglio.to.it/it-it/download/tempestivita-dei-pagamenti-1-trimestre-2026-495408-31-909-26b18c50de27195c2734d5f0d1182ee5
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.azeglio.to.it/it-it/download/tempestivita-pagamenti-4-trimestre-2025-495390-31-909-98e4d9646e050c2ca222f04654790b5b
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.azeglio.to.it/it-it/download/tempestivita-pagamenti-3-trimestre-2025-495389-31-909-ac9553b91197d8eb7c445a71d5666bcb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

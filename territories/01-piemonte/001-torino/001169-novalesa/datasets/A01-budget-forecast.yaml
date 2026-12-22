@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Novalesa"
+landing_page: https://www.comune.novalesa.to.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.novalesa.to.it/content/download/610/13308/1/Bilancio+di+previsione+completo+2026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/610/13309/1/2d5a6c26e574ae79b4bbbc0b3a66e9b1.pdf/file/d000500078_016000_ocn_500078.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/610/13309/1/6412237842bef20c10f14faf7e484d92.pdf/file/P000500090_003000.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/579/12109/1/e6bd424ac3970d4d00043b186ff13b4c.pdf/file/D000500031_019000_OCN_500031.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/579/12109/1/b9083cb562a1a7cd17a9c3716ae2578d.pdf/file/P000500040_004000_bilanciodiprevisione.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/579/12109/1/fa6bb6833a66a703b9ea43eed55db906.pdf/file/P000500040_005000_notaintegrativa.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.novalesa.to.it/content/download/516/10732/3/stampa-completa-bilancio-2020-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/516/10734/3/47bb9a2782380735ebc3b9cdeb8d5774.pdf/file/stampa-completa-bilancio-2022-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/516/10734/3/735b0b01c45f677ed23338a4ae0a5f99.pdf/file/stampa-completa-bil-2021-2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

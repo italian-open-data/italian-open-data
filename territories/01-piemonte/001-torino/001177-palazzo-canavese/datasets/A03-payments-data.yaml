@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Palazzo Canavese"
+landing_page: https://www.comune.palazzocanavese.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019-Q4"
+    distributions:
+      - url: https://www.comune.palazzocanavese.to.it/it-it/download/certificazione-tempi-pagamento-2019-162234-31-1072-00d6168828a3a9d9ec41a8a5f86d2906
+        declared_format: XLS
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.palazzocanavese.to.it/it-it/download/certificazione-dati-pagamento-2018-162236-31-1072-bb6a129f02ea91a754431de8b67c3722
+        declared_format: XLS
+  - period: "2015-Q4"
+    distributions:
+      - url: https://www.comune.palazzocanavese.to.it/it-it/download/certificazionetempipagamento-2015-pdf-71882-31-1072-629e3bb7f7a6954825ce5a22c9f3165a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

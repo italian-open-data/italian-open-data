@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marano Ticino"
+landing_page: https://www.comune.maranoticino.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/tempestivita-pagamenti-ii-trimestre-2026-pdf-505081-31-50-ba2e4e33af3d664048a7378bb8bfd743
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-i-trimestre-2026-488718-31-50-acb3e3a5a56139eb987d5bbcdf029d17
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/indicatore-iv-trimestre-2025-488710-31-50-56848ba28ed9de9cc0b7c9bf29cfe88c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

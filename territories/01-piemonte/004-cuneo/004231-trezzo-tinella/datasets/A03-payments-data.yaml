@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Trezzo Tinella"
+landing_page: https://www.comune.trezzotinella.cn.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.trezzotinella.cn.it/it-it/download/dati-sui-pagamenti-2025-483999-31-876-06dfa582477db5da380cc8565e87827f
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.trezzotinella.cn.it/it-it/download/art-4-bis-20210101-20261014-519959-31-876-0cea9b7196d1bd4a9348ca05f8137fec
+        declared_format: CSV
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.trezzotinella.cn.it/it-it/download/dati-sui-pagamenti-ii-semestre-2023-374526-31-876-e3caa082d24daea26f101fc7b3a722b8
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

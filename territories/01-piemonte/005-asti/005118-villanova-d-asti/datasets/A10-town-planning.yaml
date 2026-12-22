@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villanova D'Asti"
+landing_page: https://amministrazionetrasparente.comune.villanova.at.it/Menu?IDDettaglio=322265
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/DELIBERACCN3DEL17032022.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/gc-2020-00152.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.villanova.at.it/portals/20019/SiscomArchivio/8/cc-2021-00045.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

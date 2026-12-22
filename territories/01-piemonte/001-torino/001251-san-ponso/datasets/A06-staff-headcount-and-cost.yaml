@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Ponso"
+landing_page: https://www.comune.sanponso.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanponso.to.it/it-it/download/parere-al-fabbisogno-personale-contenuto-nel-p-i-a-o-2025-2027-429126-31-1145-3fd2780eb70effde7b140c4e6767cb5a
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/relazione-allegata-al-conto-annuale-506632-31-1145-6e9915533fc015ff184bf06e9d0558c1
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sanponso.to.it/it-it/download/p-i-a-o-2024-2026-367900-31-1145-28d7ea6eb406a2540e3cba1a1cc3fd24
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/conto-annuale-2024-459014-31-1145-79227784a0506b264aed03d9727181cc
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/conto-annuale-2024-464520-31-1145-a5b9df9cf50f1f35fb4de28184bd30bf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sanponso.to.it/it-it/download/conto-annuale-2023-408606-31-1145-ed8043a58d02c17dc577be909fb96b28
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/conto-annuale-2023-437179-31-1145-6b2f47f63f4c45241ae9ddd048c26261
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Francesco al Campo"
+landing_page: https://www.comune.sanfrancescoalcampo.to.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/delibera-di-approvazione-192275-31-1135-8fdb1332032e309e1725a3e28856e65d
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/relazione-illustrativa-192276-31-1135-695cc02f56916e779247f4fc54e6fd64
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/tavola-1-192277-31-1135-536c06efd44e643fbbb1b818738b0955
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

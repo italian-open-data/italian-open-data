@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Brosso"
+landing_page: https://www.comune.brosso.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.brosso.to.it/it-it/download/piano-438345-31-931-f7a9f656bb83c688411c27600e0a8687
+        declared_format: PDF
+      - url: https://www.comune.brosso.to.it/it-it/download/contoannuale2025-pdf-515073-31-931-89d8515b260b81109ac90312736b5400
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.brosso.to.it/it-it/download/conto-annuale-del-personale-anno-2024-465414-31-931-4217d05dd8e3e9bedb9fbf358ed8bf9f
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.brosso.to.it/it-it/download/conto-annuale-del-personale-anno-2023-465417-31-931-89ed9542a296040139fdeea3fc5150c7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

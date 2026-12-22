@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Maurizio Canavese"
+landing_page: https://www.comune.sanmauriziocanavese.to.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/piao-2026-2028-493876-31-1142-345506699b7f3fcc0516b2f0c46c670a
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/allegati-piao-2026-2028-493877-31-1142-e0e2ea2c6dc62848070c6ff4bf99afe0
+        declared_format: ZIP
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/piao-2026-2028-493881-31-1142-cbda7f4951a6a6bd53abcfa8a9787138
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/deliberazione-della-giunta-comunale-n-18-del-24-2-2025-di-approvazione-del-piao-2025-2027-429869-31-1142-95c7d7d6044e8e70da814348d53af77a
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/piao-2025-2027-429870-31-1142-f8a7ee40b0993b7bfdf1b304d698f405
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/allegati-piao-2025-2027-429872-31-1142-fa1dc02f011681d7bbd8326f87a1d87e
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/deliberazione-della-giunta-comunale-n-78-del-27-5-2024-di-approvazione-del-piao-2024-2026-404078-31-1142-277bb8a7e2129d507861b31fbfeb17d0
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/piao-2024-2026-404079-31-1142-1ffc28df906e472f6afb27b50850d5e2
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziocanavese.to.it/it-it/download/allegati-piao-2024-2026-404080-31-1142-a4e1fe595bd5957de6c296168f572482
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

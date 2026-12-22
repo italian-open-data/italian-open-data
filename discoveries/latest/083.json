@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:36:38+00:00",
+  "updated_at": "2026-12-22T12:51:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -8749,7 +8749,7 @@
               "period": "2025",
               "whole_year": false,
               "withheld": false,
-              "item_count": 28,
+              "item_count": 27,
               "files_not_loaded": 0,
               "items": [
                 {
@@ -8893,17 +8893,6 @@
                     {
                       "url": "https://comune.furcisiculo.me.it/wp-content/uploads/2025/08/Delibera-C.C.-n.43-del-24.07.2023.pdf",
                       "name": "PDF Delibera C.C. n.43 del 24.07.2023",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "Dichiarazione sostitutiva",
-                  "published_on": "2023-06-12",
-                  "documents": [
-                    {
-                      "url": "https://comune.furcisiculo.me.it/wp-content/uploads/2025/08/Dichiarazione-sostitutiva.pdf",
-                      "name": "PDF Dichiarazione sostitutiva",
                       "format": "PDF"
                     }
                   ]

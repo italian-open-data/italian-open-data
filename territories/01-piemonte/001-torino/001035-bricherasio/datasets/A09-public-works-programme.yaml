@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bricherasio"
+landing_page: https://www.comune.bricherasio.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/programma-triennale-forniture-e-servizi-414961-31-930-64611d0ac6fa66e71a3bea33a5a91ab7
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/programma-triennale-llpp-scheda-a-414954-31-930-aeddfa18d45e0ecba2046d55444c2ef3
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/programma-triennale-llpp-scheda-b-414955-31-930-08c4473bd1dd2d49909ce72062c30bea
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/d-gc-2024-00074-414962-31-930-394dce07e0359f3b0efe73081c133fca
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

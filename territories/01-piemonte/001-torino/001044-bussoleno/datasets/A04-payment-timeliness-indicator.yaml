@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bussoleno"
+landing_page: https://www.comune.bussoleno.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-terzo-trimestre-2026-521052-31-939-d6dadd17f340d37cbb8fd5bb347a43ad
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-secondo-trimestre-2026-502619-31-939-d561a7bdf50d69c82e3c3c2b23331a2c
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-primo-trimestre-2026-485332-31-939-d5f623feb2a5a4b1099424d06d135d6b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

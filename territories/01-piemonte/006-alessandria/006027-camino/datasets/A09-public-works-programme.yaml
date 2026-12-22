@@ -15,18 +15,22 @@ editions:
         declared_format: PDF
       - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/delibera%20con%20nota%20di%20aggiornamento%20al%20DUPS%202026-2028.pdf
         declared_format: PDF
-  - period: "2025"
-    distributions:
-      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/Scheda%20G%20programma%20triennale%20acquisti%20beni%20e%20servizi.pdf
-        declared_format: PDF
   - period: "2024"
     distributions:
       - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/Avviso%20sul%20sito%20fondi%20CIPESS%20anno%202024.pdf
         declared_format: PDF
       - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/LP003754900672024001.pdf
         declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/Avviso%20sul%20sito%20fondi%20CIPESS%20anno%202023_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/allegato_160320221722_001.pdf
+        declared_format: PDF
+      - url: https://www.comune.camino.al.it/portals/1804/SiscomArchivio/8/PTO%202023%20-%202025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

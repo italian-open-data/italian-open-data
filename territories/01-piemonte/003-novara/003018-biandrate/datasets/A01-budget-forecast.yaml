@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Biandrate"
+landing_page: https://www.comune.biandrate.no.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/parere-approvazione-del-bilancio-di-previsione-finanziario-2026-2028-102229-14-7-cbe787732e98d89bc0df09620ceccea3
+        declared_format: PDF
+      - url: https://www.comune.biandrate.no.it/it-it/download/parere-revisore-nota-di-aggiornamento-al-dup-2026-2028-102230-14-7-42c266c21603406671f0c0affd601081
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/parere-organo-di-revisore-88051-14-7-fc86c497a5594745b96d49b996bf8ec6
+        declared_format: PDF
+      - url: https://www.comune.biandrate.no.it/it-it/download/nota-integrativa-al-bilancio-2025-2027-88052-14-7-1dd79715f4d27f0760b4ea288aca4390
+        declared_format: PDF
+      - url: https://www.comune.biandrate.no.it/it-it/download/dup-nota-di-aggiornamento-2025-2027-88053-14-7-fd7b3cd117e23ee7fbf985b40a32ff86
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/parere-del-revisore-al-bilancio-di-previsione-2024-2026-81782-14-7-7782fcae3f77dae8c44e88e4c5148850
+        declared_format: PDF
+      - url: https://www.comune.biandrate.no.it/it-it/download/dup-2024-2026-81784-14-7-4baa69f15deb280d94becce9989878ac
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T10:47:02+00:00",
+  "generated_at": "2026-12-22T14:56:34+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T10:47:09+00:00",
+  "links_checked_at": "2026-12-22T14:56:46+00:00",
   "municipalities": [
     {
       "istat_code": "115001",
@@ -12,18 +12,26 @@
       "region": "Sardegna",
       "size_class": "small",
       "directory": "territories/20-sardegna/115-oristano/115001-abbasanta",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "unreachable",
+        "problem": "website: Unable to read data from the transport connection: Connection reset by peer.",
+        "surveyed_at": "2026-12-22T12:33:26+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -35,8 +43,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -44,7 +53,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A02",
@@ -54,8 +65,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -63,7 +75,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A03",
@@ -73,8 +87,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -82,7 +97,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A04",
@@ -92,8 +109,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -101,7 +119,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A05",
@@ -111,8 +131,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -120,7 +141,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A06",
@@ -130,8 +153,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -139,7 +163,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A07",
@@ -149,8 +175,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -158,7 +185,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A08",
@@ -168,8 +197,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -177,7 +207,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A09",
@@ -187,8 +219,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -196,7 +229,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A10",
@@ -206,14 +241,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A11",
@@ -223,14 +261,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A12",
@@ -240,8 +281,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -249,7 +291,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B01",
@@ -259,14 +303,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B02",
@@ -276,14 +323,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B03",
@@ -293,8 +343,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -302,7 +353,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B04",
@@ -312,14 +365,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B05",
@@ -329,14 +385,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B06",
@@ -346,14 +405,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B07",
@@ -363,14 +425,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B08",
@@ -380,14 +445,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B09",
@@ -397,14 +465,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115001-abbasanta/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "C01",
@@ -3523,18 +3594,26 @@
       "region": "Sardegna",
       "size_class": "small",
       "directory": "territories/20-sardegna/115-oristano/115007-ardauli",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "unreachable",
+        "problem": "website: Unable to read data from the transport connection: Connection reset by peer.",
+        "surveyed_at": "2026-12-22T12:33:29+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -3546,8 +3625,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -3555,7 +3635,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A02",
@@ -3565,8 +3647,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -3574,7 +3657,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A03",
@@ -3584,8 +3669,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -3593,7 +3679,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A04",
@@ -3603,8 +3691,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -3612,7 +3701,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A05",
@@ -3622,8 +3713,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -3631,7 +3723,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A06",
@@ -3641,8 +3735,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -3650,7 +3745,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A07",
@@ -3660,8 +3757,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -3669,7 +3767,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A08",
@@ -3679,8 +3779,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -3688,7 +3789,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A09",
@@ -3698,8 +3801,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -3707,7 +3811,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A10",
@@ -3717,14 +3823,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A11",
@@ -3734,14 +3843,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A12",
@@ -3751,8 +3863,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -3760,7 +3873,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B01",
@@ -3770,14 +3885,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B02",
@@ -3787,14 +3905,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B03",
@@ -3804,8 +3925,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -3813,7 +3935,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B04",
@@ -3823,14 +3947,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B05",
@@ -3840,14 +3967,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B06",
@@ -3857,14 +3987,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B07",
@@ -3874,14 +4007,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B08",
@@ -3891,14 +4027,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B09",
@@ -3908,14 +4047,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115007-ardauli/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "C01",
@@ -16577,9 +16719,11 @@
       "region": "Sardegna",
       "size_class": "small",
       "directory": "territories/20-sardegna/115-oristano/115027-gonnostramatza",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
@@ -16587,8 +16731,14 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 18,
+      "unreadable": 12,
+      "access": {
+        "scope": "transparency",
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-22T12:33:38+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -16600,8 +16750,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -16609,7 +16760,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A02",
@@ -16619,8 +16772,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -16628,7 +16782,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A03",
@@ -16638,8 +16794,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -16647,7 +16804,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A04",
@@ -16657,8 +16816,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -16666,7 +16826,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A05",
@@ -16676,8 +16838,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -16685,7 +16848,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A06",
@@ -16695,8 +16860,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -16704,7 +16870,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A07",
@@ -16714,8 +16882,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -16723,7 +16892,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A08",
@@ -16733,8 +16904,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -16742,7 +16914,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A09",
@@ -16752,8 +16926,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -16761,7 +16936,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A10",
@@ -16771,14 +16948,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A11",
@@ -16788,14 +16968,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "A12",
@@ -16805,8 +16988,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -16814,7 +16998,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115027-gonnostramatza/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
+          ]
         },
         {
           "id": "B01",
@@ -37972,18 +38158,26 @@
       "region": "Sardegna",
       "size_class": "small",
       "directory": "territories/20-sardegna/115-oristano/115059-sedilo",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 70,
       "categories": {
-        "A": null,
-        "B": null,
+        "A": 0,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 9,
+      "unreadable": 21,
+      "access": {
+        "scope": "website",
+        "reason": "unreachable",
+        "problem": "website: Unable to read data from the transport connection: Connection reset by peer.",
+        "surveyed_at": "2026-12-22T12:33:48+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -37995,8 +38189,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -38004,7 +38199,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A02",
@@ -38014,8 +38211,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -38023,7 +38221,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A03",
@@ -38033,8 +38233,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -38042,7 +38243,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A04",
@@ -38052,8 +38255,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -38061,7 +38265,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A05",
@@ -38071,8 +38277,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -38080,7 +38287,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A06",
@@ -38090,8 +38299,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -38099,7 +38309,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A07",
@@ -38109,8 +38321,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -38118,7 +38331,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A08",
@@ -38128,8 +38343,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -38137,7 +38353,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A09",
@@ -38147,8 +38365,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -38156,7 +38375,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A10",
@@ -38166,14 +38387,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A11",
@@ -38183,14 +38407,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A12",
@@ -38200,8 +38427,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -38209,7 +38437,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B01",
@@ -38219,14 +38449,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B02",
@@ -38236,14 +38469,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B03",
@@ -38253,8 +38489,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -38262,7 +38499,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B04",
@@ -38272,14 +38511,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B05",
@@ -38289,14 +38531,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B06",
@@ -38306,14 +38551,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B07",
@@ -38323,14 +38571,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B08",
@@ -38340,14 +38591,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B09",
@@ -38357,14 +38611,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/115-oristano/115059-sedilo/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "C01",

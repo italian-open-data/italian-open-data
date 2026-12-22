@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barbania"
+landing_page: https://www.comune.barbania.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.barbania.to.it/it-it/download/elaborato-e-pdf-68-1519781513-102-916-83bb26736ff293ac1a7d5d8065ff022c
+        declared_format: PDF
+      - url: https://www.comune.barbania.to.it/it-it/download/elaborato-f-pdf-68-724747080-102-916-0c1a27efe3be421518503339bc8b04e0
+        declared_format: PDF
+      - url: https://www.comune.barbania.to.it/it-it/download/tavola-d-2-pdf-68-1078092790-102-916-554b2e8897092665fef506ffc310ba93
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

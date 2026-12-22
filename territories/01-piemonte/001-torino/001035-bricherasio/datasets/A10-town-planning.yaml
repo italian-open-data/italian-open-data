@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bricherasio"
+landing_page: https://www.comune.bricherasio.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/il-piano-regolatore-generale-pdf-52931-122-930-6fa2f387f75e1b7ec07fb92d806057da
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/m216-peba-01-quadro-insieme00-mappatura-delle-criticita-in-ambito-urbano-quadro-d-insieme-163999-9-930-4b39dcb5dc87cd2eb408c76a461aee49
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/piano-per-l-eliminazione-delle-barriere-architettoniche-p-e-b-a-164000-9-930-efbd3ee2528406be687431e0302d61c0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

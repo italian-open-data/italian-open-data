@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Reano"
+landing_page: https://www.comune.reano.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/bilancio-di-previsione-77538-14-1106-ae83c393f07fdd2166865cc3568f10f7
+        declared_format: PDF
+      - url: https://www.comune.reano.to.it/it-it/download/allegati-al-bilancio-di-previsione-77539-14-1106-f050a159b5a80de5b80c87edb3e5b000
+        declared_format: ZIP
+      - url: https://www.comune.reano.to.it/it-it/download/1-variazione-al-bilancio-di-previsione-2023-2025-77543-14-1106-c2165389d6a04b3d22d47d027fe3e271
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/bilancio-di-previsione-2022-2024-74435-14-1106-bd8a16ee6339957b8088f7b264bd7585
+        declared_format: PDF
+      - url: https://www.comune.reano.to.it/it-it/download/allegati-al-bilancio-2022-74436-14-1106-4d904f30a8441a596e4848762776629c
+        declared_format: ZIP
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/bilancio-di-previsione-2021-2023-74432-14-1106-a3e1fa37102e885690dd9eb58daf7d10
+        declared_format: PDF
+      - url: https://www.comune.reano.to.it/it-it/download/allegati-al-bilancio-2021-74434-14-1106-6844df29c3116f44ed81263861be23a9
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

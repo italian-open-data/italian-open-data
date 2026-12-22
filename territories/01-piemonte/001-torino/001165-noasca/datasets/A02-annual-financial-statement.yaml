@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Noasca"
+landing_page: https://www.comune.noasca.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.noasca.to.it/it-it/download/allegatoa-risultatoamministrazione-pdf-104083-14-1060-10015e6f2d5e1955ec854a813f3a36af
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/allegatoa1-elencoanaliticorisorseaccantonate-pdf-104084-14-1060-776af7f4364a3c78793bf462a861ae8c
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/allegatoa2-elencoanaliticorisorsevincolate-pdf-104085-14-1060-11e322ea7691757052d8d6f268e3440c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.noasca.to.it/it-it/download/allegatoa-risultatoamministrazione-pdf-104049-14-1060-b7aa75f9f900eb3a7a2cd04d79554ee8
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/allegatoa1-elencoanaliticorisorseaccantonate-pdf-104050-14-1060-8cf916daf1b4c0d2e88bf7b5056e5309
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/allegatoa2-elencoanaliticorisorsevincolate-pdf-104051-14-1060-a0bbc90424b24b2737d875f00dad0bd1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

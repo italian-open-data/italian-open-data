@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cressa"
+landing_page: https://www.comune.cressa.no.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.cressa.no.it/it-it/download/mese-di-luglio-508661-31-31-755f0ac56b9705e074095af138933e16
+        declared_format: PDF
+      - url: https://www.comune.cressa.no.it/it-it/download/mese-di-giugno-508660-31-31-50f84b146f7096259fa522cb7547669c
+        declared_format: PDF
+      - url: https://www.comune.cressa.no.it/it-it/download/mese-di-maggio-508659-31-31-61a10458de64b4531fd8b92f6af42e2d
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.cressa.no.it/it-it/download/mese-di-dicembre-508301-31-31-1f7ef294def42d9c47d332f57545b820
+        declared_format: PDF
+      - url: https://www.comune.cressa.no.it/it-it/download/mese-di-novembre-508293-31-31-3341d2f4688add90c6541fff65fbaea1
+        declared_format: PDF
+      - url: https://www.comune.cressa.no.it/it-it/download/mese-di-ottobre-508292-31-31-5977bafe2d767b37e1f18afc41cfa721
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.cressa.no.it/it-it/download/mese-di-settembre-2025-508290-31-31-2c199a9377a33bf71ab9788a94c9f0bf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T10:47:02+00:00",
+  "generated_at": "2026-12-22T14:56:34+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T10:47:09+00:00",
+  "links_checked_at": "2026-12-22T14:56:46+00:00",
   "municipalities": [
     {
       "istat_code": "042001",
@@ -8308,9 +8308,11 @@
       "region": "Marche",
       "size_class": "small",
       "directory": "territories/11-marche/042-ancona/042015-corinaldo",
-      "census_progress": 0,
+      "publication_index": 0,
+      "coverage_index": 0,
+      "census_progress": 40,
       "categories": {
-        "A": null,
+        "A": 0,
         "B": null,
         "C": null
       },
@@ -8318,8 +8320,14 @@
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 30,
-      "unreadable": 0,
+      "to_verify": 18,
+      "unreadable": 12,
+      "access": {
+        "scope": "transparency",
+        "reason": "unreachable",
+        "problem": "transparency page: Unable to read data from the transport connection: Connection reset by peer. (platform recognised from DNS)",
+        "surveyed_at": "2026-12-22T12:26:28+00:00"
+      },
       "links_total": 0,
       "links_working": 0,
       "datasets": [
@@ -8331,8 +8339,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -8340,7 +8349,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A02",
@@ -8350,8 +8361,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -8359,7 +8371,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A03",
@@ -8369,8 +8383,9 @@
           "priority": "high",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -8378,7 +8393,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A03-payments-data.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A04",
@@ -8388,8 +8405,9 @@
           "priority": "medium",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-11-01",
           "links_total": 0,
@@ -8397,7 +8415,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A05",
@@ -8407,8 +8427,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -8416,7 +8437,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A06",
@@ -8426,8 +8449,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-07-01",
           "links_total": 0,
@@ -8435,7 +8459,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A07",
@@ -8445,8 +8471,9 @@
           "priority": "low",
           "frequency": "quarterly",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026-Q3",
           "expected_latest_due_date": "2026-12-01",
           "links_total": 0,
@@ -8454,7 +8481,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A08",
@@ -8464,8 +8493,9 @@
           "priority": "medium",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-03-01",
           "links_total": 0,
@@ -8473,7 +8503,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A09",
@@ -8483,8 +8515,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -8492,7 +8525,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A10",
@@ -8502,14 +8537,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A10-town-planning.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A11",
@@ -8519,14 +8557,17 @@
           "priority": "medium",
           "frequency": "on_event",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A11-environmental-information.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "A12",
@@ -8536,8 +8577,9 @@
           "priority": "low",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -8545,7 +8587,9 @@
           "available_anywhere": false,
           "record_file": "territories/11-marche/042-ancona/042015-corinaldo/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B01",

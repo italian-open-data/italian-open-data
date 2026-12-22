@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pila"
+landing_page: https://www.comune.pila.vc.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/bilancio-entrata-2025-2027-89349-14-299-2298d804405a7da29f4b39c120737421
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/bilancio-spesa-2025-2027-89350-14-299-10f922a6ef6b23c5522777bd480e69cd
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/riepilogo-generale-entrate-2025-2027-89351-14-299-f9ecd0e2494d5b6eda8794927e70bd4e
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/bilancio-entrata-2024-2026-89332-14-299-4428254a0a37f3137372e1681a1d9d42
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/bilancio-spesa-2024-2026-89333-14-299-cebab6c4f5a947a952cb18a1b78a2a37
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/riepilogo-generale-entrate-2024-2026-89334-14-299-b8b5d4dc6f755d597100705df367ddb4
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/bilancio-entrata-2023-2025-67617-14-299-ca8bb69b5670d7efcd7bdddc50d8fb48
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/bilancio-spesa-2023-2025-67618-14-299-a9037433828f0d7b97b6de484c7b75c0
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/riepilogo-generale-entrate-2023-2025-67619-14-299-c402fc2d08d20371e31fbeb77e23fdd0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

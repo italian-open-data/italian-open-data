@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Reano"
+landing_page: https://www.comune.reano.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q3"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/pagamenti-354104-31-1106-91762ee442d9fa246619eaeb4b69b1c8
+        declared_format: CSV
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/pagamenti-354096-31-1106-c455ba7a61d131a8eff7c0786e4afa25
+        declared_format: CSV
+  - period: "2021-Q4"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/pagamenti-2021-354094-31-1106-5e3ca3af07a77930570cd1996645511d
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

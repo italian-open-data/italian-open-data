@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cuorgne'"
+landing_page: https://www.comune.cuorgne.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.cuorgne.to.it/it-it/download/pagamenti2026-comune-di-cuorgne-3-trimestre-2026-csv-522816-31-993-b68563c7fdc82382899455f0f6052f26
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.cuorgne.to.it/it-it/download/pagamenti2026-comune-di-cuorgne-2-trimestre-2026-csv-504706-31-993-1afc6d0e1a0136f67a059cf45539204f
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.cuorgne.to.it/it-it/download/pagamenti2026-comune-di-cuorgne-1-trimestre-2026-csv-486947-31-993-85393536380c0bd704f4bb8d87d1f056
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'ProspettoPagamentiDopoScadenza.pdf · Prospetto attestante l'Importo dei Pagamenti relativi a Transazioni Commerciali effettuati dopo la Scadenza (Art 41 comma 1 D.L. 66/2014) alla data del 31/12/2025'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

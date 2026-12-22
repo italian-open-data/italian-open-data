@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bricherasio"
+landing_page: https://www.comune.bricherasio.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/approvazione-piano-triennale-fabbisogno-del-personale-2026-2028-509781-31-930-af8c311da42b60915fd2f1ae57795a48
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/delibera-di-gc-n-29-2025-445584-31-930-b639e6592513e72299491bcd4788e1a1
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/conto-annuale-del-personale-anno-2025-509783-31-930-2324456c4f46cee96929bc26469d1d20
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/conto-annuale-del-personale-anno-2025-509804-31-930-323b59094c36b4532c44ceef376b1e9c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/delibera-di-gc-112-2024-piano-triennale-fabbisogno-del-personale-2025-2027-445576-31-930-ca22298365bf6fb3b20b418f97b5ca3a
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/conto-annuale-del-personale-anno-2024-509782-31-930-a05a9c4c2452f66fe600be94f55f887d
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/conto-annuale-del-personale-anno-2024-509803-31-930-d7a599cd69c76c990dd0688413134a08
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

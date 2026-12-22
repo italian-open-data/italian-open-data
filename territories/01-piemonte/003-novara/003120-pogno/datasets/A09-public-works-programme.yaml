@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pogno"
+landing_page: https://www.comune.pogno.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pogno.no.it/it-it/download/deliberazione-gc-n-7-del-19-01-2024-364986-31-66-5cd62a2acd041e88c3fc694a8dd9f30e
+        declared_format: PDF
+      - url: https://www.comune.pogno.no.it/it-it/download/1-scheda-a-quadro-delle-risorse-necessarie-alla-realizzazione-del-programma-xls-364983-31-66-6e7276648f191074c7942936373beada
+        declared_format: XLS
+      - url: https://www.comune.pogno.no.it/it-it/download/4-scheda-d-elenco-degli-interventi-del-programma-xls-364984-31-66-0d8c5f11adec56713889c60f9e2f7ebf
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

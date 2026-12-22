@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quassolo"
+landing_page: https://www.comune.quassolo.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.quassolo.to.it/it-it/download/programma-triennale-dei-lavori-pubblici-2025-2027-411200-31-1104-406e820c596298dea75a659a19e8e747
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.quassolo.to.it/it-it/download/allegato-deliberazione-di-giunta-comunale-309042-31-1104-3cd7cdf55b0ccf8715801ac2e14d2414
+        declared_format: PDF
+      - url: https://www.comune.quassolo.to.it/it-it/download/deliberazione-di-giunta-comunale-309041-31-1104-b3ce78ccebd0cd353eee9da40621ec1e
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.quassolo.to.it/it-it/download/delibera-consiglio-comunale-n-6-del-04-04-2019-138652-31-1104-1f3161aaabe22312620ddddd0f24f1a8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

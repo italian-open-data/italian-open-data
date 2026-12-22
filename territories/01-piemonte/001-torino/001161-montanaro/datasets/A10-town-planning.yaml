@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montanaro"
+landing_page: https://www.comune.montanaro.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/piano-regolatore-cimiteriale-pdf-27473-122-1056-3957334c05792a74f058a92ef011f679
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/approvazione-2-variante-al-piano-regolatore-cimiteriale-delibera-di-c-c-n-37-del-21-07-2021-121809-9-1056-ef9d22b4685bd53b2de5da1bfc01c568
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/2-variante-al-piano-regolatore-cimiteriale-allegati-121810-9-1056-725dd9db8978c02eddb9f1e767405d1d
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

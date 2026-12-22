@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Settimo Rottaro"
+landing_page: https://www.comune.settimorottaro.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/indicatore-tempestivita-pagamento-iii-trimestre-2026-522567-31-1159-dea30a3c6debe8ad383265ddfd8f691c
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/indicatore-tempestivita-pagamento-ii-trimestre-2026-502264-31-1159-cfef9725ca6342438cc748dc8b79d2d0
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/indicatore-tempestivita-pagamento-i-trimestre-2026-488228-31-1159-44126aee81f27febb2c48dfcc94c4f5c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

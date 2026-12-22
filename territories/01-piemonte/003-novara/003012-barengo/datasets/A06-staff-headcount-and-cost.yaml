@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barengo"
+landing_page: https://www.comune.barengo.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/conto-annuale-2025-516496-31-5-2f5a347d103ec481c8d388e410e18a8d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/conto-annuale-2024-516495-31-5-4401b84886509096705037b09b13deea
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/conto-annuale-2023-404824-31-5-c878c51fecc97a2b87c6a4f9f458d41e
+        declared_format: PDF
+      - url: https://www.comune.barengo.no.it/it-it/download/tabella-12-442273-31-5-d512d0a2be7bb222754b670577718d48
+        declared_format: PDF
+      - url: https://www.comune.barengo.no.it/it-it/download/tabella-13-442276-31-5-e33eb110417e2ceb9bb47f083a65716a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

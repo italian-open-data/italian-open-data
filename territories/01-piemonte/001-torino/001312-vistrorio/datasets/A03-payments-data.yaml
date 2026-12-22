@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vistrorio"
+landing_page: https://www.comune.vistrorio.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/pagamenti-3-trimestre-2026-pdf-518430-31-1207-82a075c391093d8b8dec5c1553cfb981
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/pagamenti-2-trimestre-2026-pdf-503803-31-1207-c5e76da6196801efa4bfd723cc8c86d7
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/pagamenti-1-trimestre-2026-pdf-484400-31-1207-e93028e2fc5ae77df030b292c66d42d3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

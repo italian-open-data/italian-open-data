@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bollengo"
+landing_page: https://www.comune.bollengo.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/approvazione-modifiche-piao-2026-2028-502551-31-922-03541d90d8448f82592a3cd47f600a5c
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/piao-2026-2028-modificato-502552-31-922-924eadfd59e9d0118e60a8968ec58cf1
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/delibera-approvazione-piao-2026-2028-477415-31-922-8b7836705ba60830143bc1788d363640
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/2-3-rischi-corruttivi-trasparenza-def-pdf-428990-31-922-5732969f986fb22e4eaa710484fca8a6
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/allegato-2-3-a-429005-31-922-90e003c7fe30369ffe249f20b138977d
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/allegato-2-3-b-429001-31-922-cd3cd672d9872b9b5740168b27d2673b
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/analisi-rischi-bollengo-xlsx-364548-31-922-f6b8ab4e74a40b28bd1f9232c5e7bc1e
+        declared_format: XLSX
+      - url: https://www.comune.bollengo.to.it/it-it/download/mappatura-processi-xlsx-364549-31-922-56d61a620bce7620984f4f0dfb09f569
+        declared_format: XLSX
+      - url: https://www.comune.bollengo.to.it/it-it/download/misure-prevenzione-bollengo-xlsx-364550-31-922-356ff43c8464560a3346630fdbe55b34
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pratiglione"
+landing_page: https://www.comune.pratiglione.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pratiglione.to.it/it-it/download/delibera-482126-31-1102-e7a81389141487432dcfdd0bb365cfa0
+        declared_format: PDF
+      - url: https://www.comune.pratiglione.to.it/it-it/download/parere-revisore-482128-31-1102-bd84a65fe05510f5bda3eb51d238318d
+        declared_format: PDF
+      - url: https://www.comune.pratiglione.to.it/it-it/download/piao-2026-2028-482127-31-1102-a2133135cc8dce827ac2b8afc0009636
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pratiglione.to.it/it-it/download/delibera-441889-31-1102-fbe310392757e23cfa87ddbba489b39f
+        declared_format: PDF
+      - url: https://www.comune.pratiglione.to.it/it-it/download/piao-441884-31-1102-c5245fd4ccca51a3070d67d2565c79ca
+        declared_format: PDF
+      - url: https://www.comune.pratiglione.to.it/it-it/download/delibera-di-g-c-di-approvazione-piao-2025-2027-430803-31-1102-48a5e88ec8a43f8cef3a8b5c9ccd3378
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pratiglione.to.it/it-it/download/delibera-441894-31-1102-af8bcc7e57bcbd489a434ab36a161fe0
+        declared_format: PDF
+      - url: https://www.comune.pratiglione.to.it/it-it/download/piao-441892-31-1102-24a7c8b5c930155aab47f000f0d38127
+        declared_format: PDF
+      - url: https://www.comune.pratiglione.to.it/it-it/download/delibera-di-g-c-di-approvazione-piao-2024-2026-371046-31-1102-0d1f88a1395876983a7307849d07141a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

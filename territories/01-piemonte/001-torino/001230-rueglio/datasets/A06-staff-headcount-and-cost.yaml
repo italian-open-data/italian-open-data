@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rueglio"
+landing_page: https://www.comune.rueglio.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.rueglio.to.it/it-it/download/delibera-di-aggiornamento-gc-n-78-2025-470683-31-1125-bbf39827a2e043acfa9c50b4ac8a7794
+        declared_format: PDF
+      - url: https://www.comune.rueglio.to.it/it-it/download/delibera-di-approvazione-gc-n-11-2025-470682-31-1125-f4afd8ef226a46c82d23b7d6d9ef7e23
+        declared_format: PDF
+      - url: https://www.comune.rueglio.to.it/it-it/download/piao-2025-2027-470684-31-1125-c9c241671ed101c27bc9160e754fd371
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rueglio.to.it/it-it/download/piao-2024-2026-365570-31-1125-4aad5cc9308c9770da1f3e4b0de02fa7
+        declared_format: PDF
+      - url: https://www.comune.rueglio.to.it/it-it/download/allegato-a-piano-performance-2024-365571-31-1125-01b15c8ae9bcee81f2ac68ce64fd5322
+        declared_format: PDF
+      - url: https://www.comune.rueglio.to.it/it-it/download/conto-annuale-certificato-2024-dati-al-31-12-2023-435315-31-1125-74bef352d99b3066f233749f79830d21
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.rueglio.to.it/it-it/download/conto-annuale-2023-dati-2022-356352-31-1125-c24e5aae9ed9bd2fd517711484ac5d1d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

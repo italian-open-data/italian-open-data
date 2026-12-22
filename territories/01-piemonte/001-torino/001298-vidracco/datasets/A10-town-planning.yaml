@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vidracco"
+landing_page: https://www.comune.vidracco.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.vidracco.to.it/it-it/download/avviso-pubblicazione-213876-31-1193-cbf3df7c8c43e3a72d97a13ed4994035
+        declared_format: PDF
+      - url: https://www.comune.vidracco.to.it/it-it/download/delibera-c-c-n-18-2021-213931-31-1193-38f94c3af5ef9a482e5497dd63750688
+        declared_format: PDF
+      - url: https://www.comune.vidracco.to.it/it-it/download/documento-di-verifica-di-assoggettabilita-vas-213868-31-1193-5d969df12b1dcdbf35c40ce5a8d888f5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sant'Antonino di Susa"
+landing_page: https://www.comune.santantoninodisusa.to.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.santantoninodisusa.to.it/it-it/download/regolamento-edilizio-approvato-con-dcc-36-del-28-11-2018-130152-31-1151-39da54c1975bbc3c438135f7e7355f20
+        declared_format: PDF
+      - url: https://www.comune.santantoninodisusa.to.it/it-it/download/regolamento-edilizio-approvato-con-dcc-59-del-30-11-2010-130154-31-1151-bf4c85808b707401dcba0e9dda3eed45
+        declared_format: PDF
+      - url: https://www.comune.santantoninodisusa.to.it/it-it/download/allegato-energetico-ambientale-al-regolamento-edilizio-130156-31-1151-85325072e00ae5e23625534ee2f6cfa3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

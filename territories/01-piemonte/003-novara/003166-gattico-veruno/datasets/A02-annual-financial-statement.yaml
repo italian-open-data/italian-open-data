@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gattico-Veruno"
+landing_page: https://www.comune.gattico-veruno.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/conto-del-bilancio-entrate-103442-14-40-7e6b536e3605901ea72f3e078d51155b
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/riepilogo-generale-entrate-103443-14-40-77529dfbd042d131b9be7bf1ec508db1
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/conto-del-bilancio-spese-103444-14-40-f89e32033f0f4b9448d894fc95f8beb2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

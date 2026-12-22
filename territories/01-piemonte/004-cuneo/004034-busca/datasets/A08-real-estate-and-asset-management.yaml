@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Busca"
+landing_page: https://amministrazionetrasparente.comune.busca.cn.it/Menu?IDDettaglio=324787
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/D3-2026-00272_005.PDF.P7M
+        declared_format: null
+      - url: https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/D3-2026-00272_004.PDF.P7M
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/D3-2024-00392.PDF.P7M
+        declared_format: null
+      - url: https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/_D3-2024-00392.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/D3-2024-00188.PDF.P7M
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 18 more publications whose title gives no period, e.g. 'AVVISO_PUBBLICO_002.pdf.p7m'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

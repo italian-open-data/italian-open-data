@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Grignasco"
+landing_page: https://www.comune.grignasco.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.grignasco.no.it/it-it/download/conto-annuale-2024-509116-31-44-d4bd1f81b73d1ab062a824e2b105000d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.grignasco.no.it/it-it/download/conto-annuale-2023-458149-31-44-cb83fe898e468dd35f0eaf9cbbf6e22b
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.grignasco.no.it/it-it/download/conto-annuale-2022-336292-31-44-c4eaab18a8495617e7f18b028c3b1898
+        declared_format: PDF
+      - url: https://www.comune.grignasco.no.it/it-it/download/costo-del-personale-a-tempo-indeterminato-2022-2024-509117-31-44-765f783ce28bda6d7af197d384ee5eb4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Pianta organica · NUOVA DOTAZIONE ORGANICA E RELATIVI PROFILI PROFESSIONALI'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

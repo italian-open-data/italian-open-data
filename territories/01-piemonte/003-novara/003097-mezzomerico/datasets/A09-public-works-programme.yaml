@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzomerico"
+landing_page: https://www.comune.mezzomerico.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/aggiornamento-acquisto-beni-e-servizi-466251-31-53-832a296038ad3c4ed7fbbfe2a3f3bfac
+        declared_format: PDF
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/aggiornamento-lavori-pubblici-466250-31-53-78c7ab49f62094dfa3db3b001abe9653
+        declared_format: PDF
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/delibera-gc-adozione-piano-triennale-420767-31-53-7ee0bdc02db91dfce26037c9372d269c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/programma-triennale-opere-pubbliche-2024-2026-370322-31-53-c21463057b4996719fbb6fea0734708a
+        declared_format: PDF
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/modifica-programma-triennale-opere-pubbliche-2024-2026-370323-31-53-b9e68192791f674ce0f68b1f9ab04926
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/delibera-giunta-comunale-n-109-del-25-11-2022-pdf-332245-31-53-1378adaa270308f04f48cfcf626d7e88
+        declared_format: PDF
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/programma-triennale-lavori-pubblici-2023-2025-ed-elenco-annuale-2023-332217-31-53-3e6ebdacd51d773c5facb700fe69c84d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 158 more publications whose title gives no period, e.g. 'A-01 Planimetria generale di rilievo · PNRR – Missione 4: Istruzione e Ricerca – Componente 1 – Potenziamento dell’offerta dei servizi di istruzione: dagli asili nido alle Università – Investimento 3.3: Piano antincendio e Interventi urgenti di messa in sicurezza – MESSA IN SICUREZZA E ADEGUEMENTO ANTINCENDIO SCUOLA PRIMARIA “MARESCIALLO ORESTE LEONARDI” CUP: J59I25002650001'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

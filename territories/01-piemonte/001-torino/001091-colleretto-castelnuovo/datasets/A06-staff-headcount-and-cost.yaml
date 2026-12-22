@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colleretto Castelnuovo"
+landing_page: https://www.comune.collerettocastelnuovo.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.collerettocastelnuovo.to.it/it-it/download/certificato-firmato-conto-annuale-pdf-517775-31-986-c14729d2962aa47ac024b85d575492c6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.collerettocastelnuovo.to.it/it-it/download/modello-certificato-pdf-466928-31-986-4d7cc87e1c6714e21d29b7440408f77b
+        declared_format: PDF
+  - period: "2013"
+    distributions:
+      - url: https://www.comune.collerettocastelnuovo.to.it/it-it/download/550-ordinamento-degli-uffici-e-dei-servizi-pdf-43723-31-986-f27553d6bff77ad300d21286883ac7c8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

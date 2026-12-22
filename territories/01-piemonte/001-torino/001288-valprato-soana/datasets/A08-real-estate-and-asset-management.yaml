@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valprato Soana"
+landing_page: https://comune.valpratosoana.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.valpratosoana.to.it/it-it/download/2024-pdf-506335-31-1183-c1c17124dd66e8f22a2477aaa5d67f28
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://comune.valpratosoana.to.it/it-it/download/2023-pdf-506332-31-1183-0faf5493d387018b754adf33d7a324ec
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://comune.valpratosoana.to.it/it-it/download/2022-pdf-506331-31-1183-eca01c5c570d6deffd59e7f48e5b11d5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

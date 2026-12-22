@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ameno"
+landing_page: https://www.comune.ameno.novara.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/2018-relazione-74187-9-2-cfcadd2a731b3b7f03d9917700388a15
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/piano-regolatore-74188-9-2-0792c6d3c7c4f4a4f3133a27e012c3ef
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/piano-regolatore-geologico-74189-9-2-cbe9659540779fa33d9bbcfa97067d8b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Giaglione"
+landing_page: https://www.comune.giaglione.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/d-u-p-semplificato-2027-2029-110558-14-1009-873838a10086c597a392040fef8bf952
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/delibera-g-c-n-69-26-del-20-11-2026-110555-14-1009-a21287428c1da9f2b67aae68fc199d1b
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/d-u-p-semplificato-2026-2028-97066-14-1009-a98d99ac564d79f6b6fba6a1caef6c0a
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/bilancio-di-previsione-2025-2027-87154-14-1009-68545d99e1782c479d8d10339af7d936
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/nota-integrativa-al-bilancio-2025-87155-14-1009-a815991d51f37c28fd971fc778ade2f9
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/delibera-c-c-29-24-approvazione-bilancio-previsione-25-27-87156-14-1009-b73409a78eaf3af03320cfe02d0228ef
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/terza-variazione-del-15-07-2024-determina-92235-14-1009-bcb20beec45fa2a701ad5f8fe7578602
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/terza-variazione-del-15-07-2024-prospetto-contabile-92236-14-1009-4abc1945966dac2a0748088a0eda3fb2
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/quinta-variazione-del-19-09-2024-delibera-92237-14-1009-174d6414a49fac56f1a495fec45bf9b3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

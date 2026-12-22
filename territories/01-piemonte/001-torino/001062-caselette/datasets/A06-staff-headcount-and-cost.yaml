@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caselette"
+landing_page: https://www.comune.caselette.to.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.caselette.to.it/it-it/download/allegato-a-365039-31-957-cdf37ccca12e50393288d396d75c650d
+        declared_format: PDF
+      - url: https://www.comune.caselette.to.it/it-it/download/allegato-b-365040-31-957-a4d1e942e73b7d4d7a7ccd229fed8dd2
+        declared_format: PDF
+      - url: https://www.comune.caselette.to.it/it-it/download/deliberazione-della-giunta-comunale-n-11-del-15-02-2024-365037-31-957-53ec405755eb94e7a7d167f373efb1cf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.caselette.to.it/it-it/download/deliberazione-giunta-comunale-n-1-del-12-01-2023-315172-31-957-7eed162fad385ca54eb4cd61056c925f
+        declared_format: PDF
+      - url: https://www.comune.caselette.to.it/it-it/download/deliberazione-della-giunta-comunale-n-67-del-27-07-2023-365032-31-957-a3f68844c4a848b3737dd13e5b8a2d56
+        declared_format: PDF
+      - url: https://www.comune.caselette.to.it/it-it/download/allegato-a-365030-31-957-9c0eea1dbf8faaccad454ba13bfaed19
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.caselette.to.it/it-it/download/deliberazione-giunta-comunale-n-13-del-27-01-2022-315166-31-957-d62c79376bd5aba836192a9878f3c413
+        declared_format: PDF
+      - url: https://www.comune.caselette.to.it/it-it/download/deliberazione-g-c-le-n-5-del-27-01-2022-247946-31-957-7495cbf315a6496c71f60cc55bdc05e5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

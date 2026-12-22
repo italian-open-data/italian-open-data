@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vinzaglio"
+landing_page: https://www.comune.vinzaglio.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/gc-19-del-31-03-2026-piao-2026-2028-pdf-484151-31-88-9f41b17f2fcd4343cca24840443fd30c
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/piao-2025-2027-436468-31-88-bb6263e006a7d5c94bfd1911791f96c4
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/piao-24-26-366089-31-88-12e01fa49894a6ce9844dec8841ac415
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

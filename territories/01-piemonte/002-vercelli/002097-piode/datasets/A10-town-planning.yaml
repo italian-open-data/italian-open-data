@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piode"
+landing_page: https://www.comune.piode.vc.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.piode.vc.it/it-it/download/tavola-256194-31-300-a33e7e69d8214aabf5dceefd17f73681
+        declared_format: PDF
+      - url: https://www.comune.piode.vc.it/it-it/download/x-256193-31-300-bd0c6abaab1a939177dd32c7713a235d
+        declared_format: PDF
+      - url: https://www.comune.piode.vc.it/it-it/download/orario-uffici-pdf-35742-122-300-0c3466be01d940254d5d2fb9489136a8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

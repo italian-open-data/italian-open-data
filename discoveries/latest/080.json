@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T14:27:26+00:00",
+  "updated_at": "2026-12-22T12:51:39+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -21435,68 +21435,12 @@
               "period": "2024",
               "whole_year": false,
               "withheld": false,
-              "item_count": 9,
+              "item_count": 1,
               "files_not_loaded": 8,
               "items": [
                 {
-                  "title": "DICHIARAZIONE ASSENZA SITUAZIONI DI INCOMPATIBILITA\u2019 E INCONFERIBILITA\u2019 INCARICO DI POSIZIONE ORGANIZZATIVA \u2013 SETTORE RAGIONERIA - DR. GIOVANNI MARIO PITTARI TABELLE RETRIBUZIONI ANNO 2024 - 2025",
-                  "published_on": "2026-09-24",
-                  "documents": [
-                    {
-                      "url": "https://siderno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11370332\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "DICHIARAZIONE ASSENZA INCOMPATIBILITA dott. PITTARI signed",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://siderno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11370347\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "retribuzione anno 2024 PITTARI",
-                      "format": "PDF"
-                    },
-                    {
-                      "url": "https://siderno.trasparenza-valutazione-merito.it/web/trasparenza/papca-g?p_p_id=jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet\u0026p_p_lifecycle=2\u0026p_p_state=pop_up\u0026p_p_mode=view\u0026p_p_resource_id=downloadAllegato\u0026p_p_cacheability=cacheLevelPage\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_downloadSigned=true\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_id=11370348\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_action=mostraDettaglio\u0026_jcitygovalbopubblicazioni_WAR_jcitygovalbiportlet_fromAction=recuperaDettaglio",
-                      "name": "Retribuzione anno 2025 PITTARI",
-                      "format": "PDF"
-                    }
-                  ]
-                },
-                {
-                  "title": "DICHIARAZIONE SOSTITUTIVA RELATIVA ALLE PARTECIPAZIONI AZIONARIE AGLI ALTRI INTERESSI FINANZIARI E ALLA SITRUAZIONE PATRIMONIALE AI SENSI DELL\u0027ART. 13 DEL DPR 62/2013 E DEL CODICE DI COMPORTAMENTO (ART. 47 D.P.R. N. 445 DEL 28/12/2000) DICHARAZIONE SOSTITUTIVA RELATIVA AI RAPPOLRTI DIRETTIVI DI COLLABORAZIONE AI SENSI DELL\u0027ART. 13 DPR 62/2013 E DEL CODICE DI COMPORTAMENTO -TABELLE RETRIBUZIONE ANNI 2024 - 2025 - DR.SSA ROSANNA LOPRESTI",
-                  "published_on": "2026-09-18",
-                  "documents": []
-                },
-                {
-                  "title": "DICHIARAZIONE SOSTITUTIVA RELATIVA ALLE PARTECIPAZIONI AZIONARIE AGLI ALTRI INTERESSI FINANZIARI E ALLA SITRUAZIONE PATRIMONIALE AI SENSI DELL\u0027ART. 13 DEL DPR 62/2013 E DEL CODICE DI COMPORTAMENTO (ART. 47 D.P.R. N. 445 DEL 28/12/2000) DICHARAZIONE SOSTITUTIVA RELATIVA AI RAPPOLRTI DIRETTIVI DI COLLABORAZIONE AI SENSI DELL\u0027ART. 13 DPR 62/2013 E DEL CODICE DI COMPORTAMENTO - TABELLE RETRIBUZIONI ANNI 2024 - 2025 - DR.SSA ANGELA ALFIERI",
-                  "published_on": "2026-09-18",
-                  "documents": []
-                },
-                {
-                  "title": "DICHIARAZIONE SOSTITUTIVA RELATIVA ALLE PARTECIPAZIONI AZIONARIE AGLI ALTRI INTERESSI FINANZIARI E ALLA SITRUAZIONE PATRIMONIALE AI SENSI DELL\u0027ART. 13 DEL DPR 62/2013 E DEL CODICE DI COMPORTAMENTO (ART. 47 D.P.R. N. 445 DEL 28/12/2000) DICHARAZIONE SOSTITUTIVA RELATIVA AI RAPPOLRTI DIRETTIVI DI COLLABORAZIONE AI SENSI DELL\u0027ART. 13 DPR 62/2013 E DEL CODICE DI COMPORTAMENTO -TABELLE RETRIBUZIONE ANNI 2024 - 2025 - DR. ANTONELLO RUGGIERO",
-                  "published_on": "2026-09-18",
-                  "documents": []
-                },
-                {
-                  "title": "DICHIARAZIONE SOSTITUTIVA RELATIVA ALLE PARTECIPAZIONI AZIONARIE AGLI ALTRI INTERESSI FINANZIARI E ALLA SITRUAZIONE PATRIMONIALE AI SENSI DELL\u0027ART. 13 DEL DPR 62/2013 E DEL CODICE DI COMPORTAMENTO (ART. 47 D.P.R. N. 445 DEL 28/12/2000) DICHARAZIONE SOSTITUTIVA RELATIVA AI RAPPOLRTI DIRETTIVI DI COLLABORAZIONE AI SENSI DELL\u0027ART. 13 DPR 62/2013 E DEL CODICE DI COMPORTAMENTO - TABELLE RETRIBUZIONE ANNO 2024 - 2025 - ING. ANTONELLO MANNO",
-                  "published_on": "2026-09-18",
-                  "documents": []
-                },
-                {
-                  "title": "AVV.TO PIETRO PARROTTA - \u0022AVVOCATORA CIVICA COMUNALE\u0022 DICHIARAZIONE SOSTITUTIVA RELATIVA ALLE PARTECIPAZIONI AZIONARIE AGLI ALTRI INTERESSI FINANZIARI E ALLA SITRUAZIONE PATRIMONIALE AI SENSI DELL\u0027ART. 13 DEL DPR 62/2013 E DEL CODICE DI COMPORTAMENTO (ART. 47 D.P.R. N. 445 DEL 28/12/2000) DICHARAZIONE SOSTITUTIVA RELATIVA AI RAPPOLRTI DIRETTIVI DI COLLABORAZIONE AI SENSI DELL\u0027ART. 13 DPR 62/2013 E DEL CODICE DI COMPORTAMENTO - TABELLE RETRIBUZIONE - ANNO 2024 - 2025",
-                  "published_on": "2026-09-16",
-                  "documents": []
-                },
-                {
-                  "title": "DICHIARAZIONE SOSTITUTIVA RELATIVA ALLE PARTECIPAZIONI AZIONARIE AGLI ALTRI INTERESSI FINANZIARI E ALLA SITRUAZIONE PATRIMONIALE AI SENSI DELL\u0027ART. 13 DEL DPR 62/2013 E DEL CODICE DI COMPORTAMENTO (ART. 47 D.P.R. N. 445 DEL 28/12/2000) DICHARAZIONE SOSTITUTIVA RELATIVA AI RAPPOLRTI DIRETTIVI DI COLLABORAZIONE AI SENSI DELL\u0027ART. 13 DPR 62/2013 E DEL CODICE DI COMPORTAMENTO - TABELLE RETRIBUZIONE ANNO 2024 - 2025 - DR.SSA PAOLA COMMISSO",
-                  "published_on": "2026-09-16",
-                  "documents": []
-                },
-                {
                   "title": "PIANO INTEGRATO ATTIVIT\u00C0 ED ORGANIZZAZIONE (PIAO) 2024-2026 - APPROVAZIONE MODIFICA SEZIONE II: VALORE PUBBLICO, PERFORMANCE E ANTICORRUZIONE \u2013 SOTTOSEZIONE 2.2 \u201CPERFORMANCE\u201D E SEZIONE III: ORGANIZZAZIONE E CAPITALE UMANO SOTTO-SEZIONE 3.3.2 \u201CPROGRAMMAZIONE STRATEGICA DELLE RISORSE UMANE\u201D E SOTTO-SEZIONE 3.3.4 \u201CSTRATEGIA DI COPERTURA DEL FABBISOGNO\u201D - APPROVATO CON DELIBERA G.C. N. 164 DEL 27.06.2024",
                   "published_on": "2024-07-25",
-                  "documents": []
-                },
-                {
-                  "title": "DICHIARAZIONE SOSTITUTIVA RELATIVA ALLE PARTECIPAZIONI AZIONARIE AGLI ALTRI INTERESSI FINANZIARI E ALLA SITRUAZIONE PATRIMONIALE AI SENSI DELL\u0027ART. 13 DEL DPR 62/2013 E DEL CODICE DI COMPORTAMENTO (ART. 47 D.P.R. N. 445 DEL 28/12/2000) DICHARAZIONE SOSTITUTIVA RELATIVA AI RAPPOLRTI DIRETTIVI DI COLLABORAZIONE AI SENSI DELL\u0027ART. 13 DPR 62/2013 E DEL CODICE DI COMPORTAMENTO - TABELLA RETRIBUZIONE ANNO 2024 - DR. GRAZIANO MURATORE",
-                  "published_on": "2024-06-13",
                   "documents": []
                 }
               ]

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sparone"
+landing_page: https://www.comune.sparone.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sparone.to.it/it-it/download/deliberazione-di-giunta-comunale-n-84-del-01-10-2026-518652-31-1162-725aef2f678f54f9f6246fefca4421ee
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/allegato-a-calcolo-limite-spesa-per-assunzioni-anno-2026-518654-31-1162-b017898af3b648b78a90ce8d9257d3b6
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/allegato-b-nuova-assunzione-area-amministrativa-2026-518655-31-1162-cb1c768c21af4f86dd84a7e28b083614
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sparone.to.it/it-it/download/deliberazione-giunta-comunale-n-28-del-16-04-2025-435307-31-1162-75489409385d004adbecbeca776349b7
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/piao-piano-integrato-di-attivita-e-organizzazione-2025-2027-435308-31-1162-8b5f1a04d948ffcf4e6f62cba07687d1
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/conto-annuale-anno-2025-517942-31-1162-d1c11c375666f4fd20bb5170f4f04a0e
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sparone.to.it/it-it/download/deliberazione-della-giunta-comunale-n-43-del-30-07-2024-421051-31-1162-184138ecc9c4be5f2e439a8d380e6bf0
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/piao-piano-integrato-di-attivita-e-organizzazione-2024-2026-421050-31-1162-6d72a99688bbadc090ce38148657f3c0
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/deliberazione-della-giunta-comunale-n-68-del-27-11-2024-421052-31-1162-45e9bb5a129ae4db68a349d93442685d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

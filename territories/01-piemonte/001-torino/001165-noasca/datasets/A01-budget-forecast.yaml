@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Noasca"
+landing_page: https://www.comune.noasca.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.noasca.to.it/it-it/download/1-stampabilancioprevisione118-entrate-27042026-120514-pdf-103848-14-1060-7802347bfebc239c9a388ccf8de7590b
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/2-stampabilancioprevisione118-riep-gen-entratetitoli-27042026-120600-pdf-103849-14-1060-1278c726cf49dea4703a1328def1159c
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/3-stampabilancioprevisione118-spese-27042026-120527-1-pdf-103850-14-1060-4a7f871bbe7e5e8304c132c82aa752bd
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.noasca.to.it/it-it/download/1-stampabilancioprevisione118-entrate-03062025-092921-pdf-103838-14-1060-01d2943702213e3bc49fd6e5ca9a26d8
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/2-stampabilancioprevisione118-riep-gen-entratetitoli-03062025-092944-pdf-103839-14-1060-6c0f4fa95625adbd45ad131829325184
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/3-stampabilancioprevisione118-spese-03062025-092933-pdf-103840-14-1060-7ed694576cb9692adb02c16e6160fa54
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.noasca.to.it/it-it/download/1-stampabilancioprevisione118-entrate-27042026-114438-pdf-103828-14-1060-1e7838f6a187c64609d2a354035bbb32
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/2-stampabilancioprevisione118-riep-gen-entratetitoli-27042026-114518-pdf-103829-14-1060-15dc3a78fc96e21ab08faa5f8eddfc17
+        declared_format: PDF
+      - url: https://www.comune.noasca.to.it/it-it/download/3-stampabilancioprevisione118-spese-27042026-114456-pdf-103830-14-1060-9685d911d6418f97e5fa8ee5820665ee
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

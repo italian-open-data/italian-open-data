@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Varallo Pombia"
+landing_page: https://www.comune.varallopombia.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.varallopombia.no.it/it-it/download/dup-2026-103637-14-84-675f7a6e5a50c2212c36869626e62ab7
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/dup-2026-nov-2025-103638-14-84-54bc0f34500b22600a476e5c62538502
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/programma-trien-dei-servizi-e-forniture-2026-2028-103639-14-84-548c970f78ac92385c5aa05d6470835b
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.varallopombia.no.it/it-it/download/dup-2025-103631-14-84-e5e8278234f9915f4de0885946524559
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/programma-trien-dei-lavori-pubblici-2025-2027-103632-14-84-5f750359facd78438031f05fe44f730b
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/programma-trien-dei-servizi-e-forniture-2025-2027-103633-14-84-1a1cf2e44cf22befc77ded3dcca43a26
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.varallopombia.no.it/it-it/download/dup-2024-2026-80509-14-84-9e1562e8d4b1fc4e256a901fe4e09901
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/nota-di-aggiornamento-al-dup-2024-26-80510-14-84-74d0cce950292e4002b880d107e26551
+        declared_format: PDF
+      - url: https://www.comune.varallopombia.no.it/it-it/download/piano-triennale-acquisti-e-servizi-2024-2026-80511-14-84-16b0c91bbcdf459ccae9be8cb78061fc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alto"
+landing_page: https://www.comune.alto.cn.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.alto.cn.it/it-it/download/bilancio-di-previsione-2026-2028-entrate-99643-14-650-b52a2a5dcadac6d354dd501e77877651
+        declared_format: PDF
+      - url: https://www.comune.alto.cn.it/it-it/download/bilancio-di-previsione-2026-2028-spese-99644-14-650-b7836b78f92ad2ef0229135e06cab42d
+        declared_format: PDF
+      - url: https://www.comune.alto.cn.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-99645-14-650-ccf14d4360908f4f9a61c36d27f09aab
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alto.cn.it/it-it/download/bilancio-di-previsione-2025-2027-entrate-99639-14-650-1e98073f480ea9b8055c038f348cfeb2
+        declared_format: PDF
+      - url: https://www.comune.alto.cn.it/it-it/download/bilancio-di-previsione-2025-2027-spese-99640-14-650-f4440c094ff00428305b2395d3019146
+        declared_format: PDF
+      - url: https://www.comune.alto.cn.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2025-2027-99641-14-650-8627c6bde908351df3fedf9d78df780f
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alto.cn.it/it-it/download/bilancio-di-previsione-2024-2026-entrate-99635-14-650-ee7285df4da4a422c4d4b997045657ee
+        declared_format: PDF
+      - url: https://www.comune.alto.cn.it/it-it/download/bilancio-di-previsione-2024-2026-spese-99636-14-650-5d9705f3115900dc4ca0107c78a24475
+        declared_format: PDF
+      - url: https://www.comune.alto.cn.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2024-2026-99637-14-650-0eea4dfedd9047f6faee472272e1a99c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

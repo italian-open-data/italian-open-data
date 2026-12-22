@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garessio"
+landing_page: https://www.comune.garessio.cn.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.garessio.cn.it/it-it/download/conto-annuale-del-personale-anno-2024-498878-31-740-058a18e9ef76b24ad47c372902c907db
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.garessio.cn.it/it-it/download/certificazione-conto-annuale-2023-412379-31-740-32e5d49b8bffd9d4b4c19f142017f359
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/tabelle-t12-13-14-2023-433160-31-740-ca24c37a7631c208458794e7a1be5571
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.garessio.cn.it/it-it/download/piao-2022-2024-288075-31-740-66fd1bcdee058640c6cd229d4b00ca45
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/certificazione-conto-annuale-2022-384388-31-740-0b58ec75177510e3e301853b1855bb2f
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/tabelle-t12-t13-t14-2022-383758-31-740-c4f733a784ea645a1d01dc61ffbfb14b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

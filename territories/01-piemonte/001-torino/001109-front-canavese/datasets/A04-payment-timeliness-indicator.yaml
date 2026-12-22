@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Front Canavese"
+landing_page: https://www.comune.front.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.front.to.it/it-it/download/tempestivita-anno-2026-iii-trimestre-pdf-518198-31-1004-36d4d08f821fe5894e34bfa5d23ecf6e
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.front.to.it/it-it/download/tempestivita-anno-2026-ii-trimestre-pdf-502238-31-1004-f936b7c56f5db094293eedec59f9cfa5
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.front.to.it/it-it/download/tempestivita-anno-2026-i-trimestre-pdf-484006-31-1004-a0b8cedbb7509190925d9016369c5a11
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

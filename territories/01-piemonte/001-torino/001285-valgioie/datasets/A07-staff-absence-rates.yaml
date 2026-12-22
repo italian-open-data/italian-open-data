@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valgioie"
+landing_page: https://www.comune.valgioie.to.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.valgioie.to.it/it-it/download/gennaio-2025-pdf-426363-31-1180-7c831054a579bd49842caa92d82c30f9
+        declared_format: PDF
+      - url: https://www.comune.valgioie.to.it/it-it/download/febbraio-2025-pdf-426364-31-1180-b1fb7a812013405ff3e2623adf262d4d
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.valgioie.to.it/it-it/download/ottobre-2024-pdf-414563-31-1180-6f6a4091e71c15961b5f83363c431fe8
+        declared_format: PDF
+      - url: https://www.comune.valgioie.to.it/it-it/download/novembre-2024-pdf-414564-31-1180-ab7d92eb2cce2fe652cdfd03d329cb31
+        declared_format: PDF
+      - url: https://www.comune.valgioie.to.it/it-it/download/dicembre-2024-pdf-425069-31-1180-ccc59a3c1866f63ea0e10b26ad3ea44d
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.valgioie.to.it/it-it/download/luglio-2024-pdf-405829-31-1180-847aec89cb81b101566ed4a7f3555fbf
+        declared_format: PDF
+      - url: https://www.comune.valgioie.to.it/it-it/download/agosto-2024-pdf-405830-31-1180-99cf4e27ae82f23b0bc84d5c8b8a16b4
+        declared_format: PDF
+      - url: https://www.comune.valgioie.to.it/it-it/download/settembre-2024-pdf-414562-31-1180-2fb654ae83088eab358acf250906becd
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

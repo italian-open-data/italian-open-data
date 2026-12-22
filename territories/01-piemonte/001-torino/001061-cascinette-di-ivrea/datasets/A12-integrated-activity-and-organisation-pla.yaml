@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cascinette di Ivrea"
+landing_page: https://www.comune.cascinette.to.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cascinette.to.it/it-it/download/piao-2026-2028-obiettivi-pdf-502335-31-956-48904a8e2217a7efa894d8786457250e
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cascinette.to.it/it-it/download/piao-2025-2027-452134-31-956-9860d6ea1af55e0e2685853a30b86a69
+        declared_format: PDF
+      - url: https://www.comune.cascinette.to.it/it-it/download/piao-2025-2027-obiettivi-002-pdf-502333-31-956-be69190626fa59eed295c68c613b5b3c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cascinette.to.it/it-it/download/piao-2024-2026-452131-31-956-e7aaad9148fc6655163a9cef1fd56444
+        declared_format: PDF
+      - url: https://www.comune.cascinette.to.it/it-it/download/delibera-c-p-g-n-84-2024-428909-31-956-5b1f4cbf12db45d48dee31af2c1b93b2
+        declared_format: PDF
+      - url: https://www.comune.cascinette.to.it/it-it/download/piao-2024-2026-428910-31-956-fccd42dc3c1e6f9c9d7a96dad1c4c3e2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

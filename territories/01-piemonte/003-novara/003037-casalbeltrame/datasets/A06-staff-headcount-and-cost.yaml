@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalbeltrame"
+landing_page: https://www.comune.casalbeltrame.no.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/delibera-giunta-519014-31-19-75b7b2d1431cb5bad70382501de04807
+        declared_format: PDF
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/obbiettivi-519010-31-19-5c98e4d2f64d48fb8b53d512c62b4be6
+        declared_format: PDF
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/parere-revisore-519007-31-19-02b255b5a94a3d91242f7f89c3743af5
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/delibera-piao-2024-2026-472278-31-19-108caeca0cf91fd725a51218149f189f
+        declared_format: PDF
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/parere-revisore-dei-conti-piao-2024-2026-472279-31-19-9cb17c76b5d2664c8237cc09a4c78c9f
+        declared_format: PDF
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/piao-2024-2026-472277-31-19-b5f67c964a13c6dae9de91be34549dce
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/allegato-piao-519095-31-19-b88ab8b826168666586d47a12383b946
+        declared_format: PDF
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/giunta-piao-23-25-519093-31-19-9d6535792c792e009a9f12cf75fae66c
+        declared_format: PDF
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/parere-piao-23-25-519094-31-19-210872b93d72dac7775f0a2ebf1f6804
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

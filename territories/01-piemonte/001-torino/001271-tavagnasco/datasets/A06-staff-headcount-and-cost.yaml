@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tavagnasco"
+landing_page: https://www.comune.tavagnasco.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.tavagnasco.to.it/it-it/download/piao-2026-2028-514042-31-1166-53d1439f1b1901ee8964f8e786d0ecda
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.tavagnasco.to.it/it-it/download/relazione-al-conto-annuale-del-personale-anno-2025-516697-31-1166-bc5c28b351a15f8c1dd92fad53db9f4e
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.tavagnasco.to.it/it-it/download/relazione-conto-annuale-del-personale-anno-2024-516696-31-1166-df1f1066cd6faaf9e947a6704f53d79f
+        declared_format: PDF
+      - url: https://www.comune.tavagnasco.to.it/it-it/download/conto-annuale-del-personale-anno-2024-516691-31-1166-9e3e90492bbe3cac28912c097659a701
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Delibera di Giunta · PIAO 20026/2028'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

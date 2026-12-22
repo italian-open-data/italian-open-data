@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pila"
+landing_page: https://www.comune.pila.vc.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/dgc-1-2025-425666-31-299-02cc853ce85b9e263b5e6ffafda1a3a9
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/piao-2025-2027-425665-31-299-1bf146fd0475ea8a8eeb3bfa35e0bb3e
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/dgc-1-2025-429260-31-299-443c294f400f47a55148efc6cad55027
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/dgc-n-3-2024-365393-31-299-021a410eae32d4ddba046640a6a0e1be
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/piao-2024-2026-365390-31-299-78bd353b9e29dc7718296960ec37d532
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/dgc-n-3-2024-365382-31-299-f9c614affff62ca57890087586b000af
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/piao-2023-2025-316242-31-299-b5c37c497dde196fdac72fd851b43bb5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalbeltrame"
+landing_page: https://www.comune.casalbeltrame.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-iii-trimestre-2026-521411-31-19-8df9c3d96c268209df915c77bb8245f3
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-ii-trimestre-2026-521410-31-19-14e05852fb0523c6febd1273f0eb64e9
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-i-trimestre-2026-521409-31-19-480a9b333e2bcfaf7dcad614e2fcf4f1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -6,9 +6,9 @@ ISTAT 005085 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 30 % | 0 / 19 |
+| 9.8 | 10 % | 33.3 % | 1 / 31 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -19,11 +19,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**A05 · Grants, subsidies and economic benefits** — score 0, high priority
-- Publish "Grants, subsidies and economic benefits" as CSV.
-
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Publish "Payment timeliness indicator" as CSV.
@@ -43,6 +45,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 **A07 · Staff absence rates** — score 0, low priority
 - Publish "Staff absence rates" as CSV.
 
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
 
 ## Links that do not work
 
@@ -51,9 +56,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | A03 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/Dati%20sui%20pagamenti%20II%20semestre%202023.zip> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/Pino%20Pagamenti24.csv> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Pino%20dAsti%201.CSV> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/modello_2022_C_5503_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/modello_2023_C_5503_1_RALN.pdf> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/modello_2024_C_5503_1_RALN-3%20definitivo.pdf> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/PIAO_2025_2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_GC-2025-00015.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_Pino%20dAsti.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Pino%20dAsti.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_2026-000097-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_PinoAsti.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_PinoAsti.docx> | blocked_by_robots | 2026-12-22 |
 | A08 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/alienazioni2024.pdf> | blocked_by_robots | 2026-12-20 |
 | A08 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/alienazioni2025.pdf> | blocked_by_robots | 2026-12-20 |
 | A08 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/alienazioni2026.pdf> | blocked_by_robots | 2026-12-20 |
@@ -67,6 +77,12 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | A11 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/2022-000105-4.XLSX> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/2022-000105-1.PDF> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/PINO_DASTI_PEF_MTR2_2024_2025_SINTESI_-_AGGIORNATO_COI.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/GC-2024-00015.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_GC-2024-00015-A1.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/PIAO_2025_2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_GC-2025-00015.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_2026-000097-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.pinodasti.at.it/portals/1911/SiscomArchivio/8/_2026-000097-5.PDF> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
@@ -77,14 +93,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | missing | – | 2026-Q3 | – | – | 0 |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -106,5 +122,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 
 ## Not researched yet
 
-21 datasets still have to be researched: A01, A02, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A01, A02, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

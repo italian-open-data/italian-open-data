@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ribordone"
+landing_page: https://www.comune.ribordone.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/conto-annuale-personale-2025-524353-31-1107-52ce0591f3f30a7a850952712eea5a43
+        declared_format: PDF
+      - url: https://www.comune.ribordone.to.it/it-it/download/costo-personale-indeterminato-2025-524351-31-1107-02d427c3dabc2587fb66aa543a35df59
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/conto-annuale-personale-2024-526656-31-1107-3c5c7735e6f959f60d8001fbe8f5e223
+        declared_format: PDF
+      - url: https://www.comune.ribordone.to.it/it-it/download/costo-personale-indeterminato-2024-526661-31-1107-b5bf4d2521a0b65ab286493bfb70e3d0
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/conto-annuale-personale-2023-526657-31-1107-093cf1fcd957128836a55e809246196e
+        declared_format: PDF
+      - url: https://www.comune.ribordone.to.it/it-it/download/costo-personale-indeterminato-2023-526664-31-1107-8480043c753cde43074d02fbf6b1414c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

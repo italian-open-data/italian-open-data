@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quagliuzzo"
+landing_page: https://www.comune.quagliuzzo.to.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/regolamento-acustico-norme-attuazione-205698-31-1103-a1fdfc571c41c3e37262144f24f117c1
+        declared_format: PDF
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/regolamento-acustico-relazione-205699-31-1103-5f6d094fbd6918c4395ba235b3733fd7
+        declared_format: PDF
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/regolamento-acustico-t1-205700-31-1103-62af2a80508458dbffed35760516ffa6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

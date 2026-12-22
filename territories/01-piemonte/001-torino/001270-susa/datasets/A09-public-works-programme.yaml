@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Susa"
+landing_page: https://www.comune.susa.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.susa.to.it/it-it/download/programma-triennale-oo-pp-2024-2026-373597-31-1165-9579427e8f157d8a523ef8ee3eee07d5
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.susa.to.it/it-it/download/il-programma-triennale-dei-lavori-pubblici-2023-2025-327584-31-1165-3baf8860750bc3d2d217ae77bdd853ed
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.susa.to.it/it-it/download/programma-biennale-servizi-e-forniture-2020-2021-171280-31-1165-c10f5902b61ea3fcee3aa3bedea2243f
+        declared_format: PDF
+      - url: https://www.comune.susa.to.it/it-it/download/programma-triennale-opere-pubbliche-2020-2022-171279-31-1165-27476fdb31ec4d5986e05de2088e5684
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

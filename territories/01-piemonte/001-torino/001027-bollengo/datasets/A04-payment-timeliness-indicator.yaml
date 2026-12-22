@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bollengo"
+landing_page: https://www.comune.bollengo.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/quarto-trimestre-2024-418255-31-922-951c2efd047aa4e6029986aed1ae3f4b
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/terzo-trimestre-2024-406381-31-922-6d17a5db118542eb5b2b99a66f044956
+        declared_format: PDF
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/secondo-trimestre-2024-403896-31-922-1530534b1f0ef9037bbef9810c82fc85
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

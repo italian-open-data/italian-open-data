@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Prascorsano"
+landing_page: https://www.comune.prascorsano.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.prascorsano.to.it/it-it/download/vs1-pai-ptpp-relazione-illustrativa-528200-31-1101-662da7f35b3107c5a03c246e4ed18b04
+        declared_format: PDF
+      - url: https://www.comune.prascorsano.to.it/it-it/download/vs1-pai-ptpp-norme-tecniche-di-attuazione-e-tabelle-pdf-528202-31-1101-fa8089dcf28d20f844aca5228e73021a
+        declared_format: PDF
+      - url: https://www.comune.prascorsano.to.it/it-it/download/vs1-pai-ptpp-tavola-14-528209-31-1101-1652e787fc48611a142859e39bf84077
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

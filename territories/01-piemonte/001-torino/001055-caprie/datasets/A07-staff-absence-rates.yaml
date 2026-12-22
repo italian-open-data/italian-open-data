@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caprie"
+landing_page: https://www.comune.caprie.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/mese-di-ottobre-2026-523570-31-950-410e5546dea334198df350bdbde3685d
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/mese-di-novembre-2026-527311-31-950-2676a08e029f7e150c0c6b91e8af394c
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/mese-di-luglio-2026-506892-31-950-5d85e18c46f8b752ad53182ccfe5e143
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/mese-di-agosto-2026-519178-31-950-13ebda327f6350cb0c817fbb2bd53529
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/mese-di-settembre-2026-519177-31-950-d5b831812800bd3bb05ec7de7c947e66
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/mese-di-aprile-2026-488747-31-950-1313d955772b26616df095daa71bf7ee
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/mese-di-maggio-2026-495474-31-950-075076789678b75b23aac0d80e7e16bf
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/mese-di-giugno-2026-502251-31-950-cba36d617610a3757de76a1602332c99
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

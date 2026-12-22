@@ -3,14 +3,14 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
 # Field reference: CONTRIBUTING.md
 expected: A05
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di San Colombano Belmonte"
+landing_page: http://www.servizipubblicaamministrazione.it/servizi/saturnwebaffid/Home.aspx?ce=snclmbn450
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "The section exists in 'Amministrazione trasparente' (platform comweb) but lists no publication. Adapter note: no act of concession in 2025–2026 (data updated on 2026-12-11). Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

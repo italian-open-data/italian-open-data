@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Front Canavese"
+landing_page: https://www.comune.front.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.front.to.it/it-it/download/bilancio-di-previsione-2026-2028-97644-14-1004-ea6fab1c6424e81c5b5ebcf95cfc8f7b
+        declared_format: ZIP
+      - url: https://www.comune.front.to.it/it-it/download/rendiconto-2025-102417-14-1004-031cdd8acfad411ba8a2752b71db0ac7
+        declared_format: ZIP
+      - url: https://www.comune.front.to.it/it-it/download/piano-annuale-flussi-di-cassa-102423-14-1004-cfc880e0f211ea7b7d15b65d89cfa6d0
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.front.to.it/it-it/download/documenti-rendiconto-anno-2025-102416-14-1004-c8eb2d0f4979018cc6c1f3f739236e43
+        declared_format: ZIP
+      - url: https://www.comune.front.to.it/it-it/download/bilancio-di-previsione-2025-2027-88563-14-1004-8341af76255b2171d950a81fe7d74187
+        declared_format: ZIP
+      - url: https://www.comune.front.to.it/it-it/download/rendiconto-2024-92754-14-1004-f01937ab8b82a2d6062defb4ff1da19c
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

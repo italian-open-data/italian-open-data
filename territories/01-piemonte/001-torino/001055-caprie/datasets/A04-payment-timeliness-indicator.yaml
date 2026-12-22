@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caprie"
+landing_page: https://www.comune.caprie.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/tempestivita-dei-pagamenti-1-trim-2026-elenco-fatture-pagate-487524-31-950-260ad098447e0c7cff4dec787a4101e2
+        declared_format: XLS
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-2025-475223-31-950-94ed0adea4a9a4399b16c2b0e55ebee9
+        declared_format: null
+      - url: https://www.comune.caprie.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-2025-annuale-487508-31-950-3f3ebdc01946ef9bc8dbf426ab9b471c
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamento-3-trim-2025-464045-31-950-028d0d0bfb1854dc14e1ecb9b4a46870
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Buttigliera Alta"
+landing_page: https://www.comune.buttiglieraalta.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/indicatore-4-trimestre-2025-473891-31-940-f7c9715b14e850759fc5001b892e3263
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/indicatore-3-trimestre-2025-473889-31-940-320971fade1f6584d38c5873bff7923b
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/indicatore-2-trimestre-2025-473888-31-940-747195ca4fb3e1f0ba979656666529c5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

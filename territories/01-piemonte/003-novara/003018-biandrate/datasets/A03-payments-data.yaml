@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Biandrate"
+landing_page: https://www.comune.biandrate.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/anno-2024-432790-31-7-c8cfb9993643b55d5e7f10c82f0bac50
+        declared_format: XLS
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/anno-2023-371092-31-7-b1320a19cea82898fb515ef111b3c404
+        declared_format: XLS
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/pagamenti-anno-2022-347854-31-7-59e12667bd38770b4fc275f21da9b189
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

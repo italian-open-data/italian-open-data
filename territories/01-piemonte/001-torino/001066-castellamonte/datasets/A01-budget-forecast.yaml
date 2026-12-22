@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellamonte"
+landing_page: https://www.comune.castellamonte.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.castellamonte.to.it/it-it/download/bilancio-di-previsione-2026-2028-109040-14-961-65362a1bb799d9ecd8acfa7e9ec74dfc
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2026-2028-109042-14-961-31e3908ec884bd5cbf6440fa2850798e
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/parere-del-revisore-al-bilancio-di-previsione-2026-2028-109043-14-961-895af4d0f91231cc3fa4b04aef44cdb5
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castellamonte.to.it/it-it/download/bilancio-di-previsione-2025-2027-109033-14-961-1384300f2744b277b5c23dfbb9e67bdf
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2025-2027-109034-14-961-8a6e8c5f97f75e8b2ca46e965a230db7
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/parere-del-revisore-al-bilancio-di-previsione-2025-2027-109035-14-961-5db4c8d2aa4317c08df9aebc89106b04
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castellamonte.to.it/it-it/download/bilancio-di-previsione-2024-2026-109023-14-961-0f46d1626135b036ae468400c469afe9
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2024-2026-109024-14-961-d22058ce05779eda16359b150182a2bc
+        declared_format: PDF
+      - url: https://www.comune.castellamonte.to.it/it-it/download/parere-del-revisore-al-bilancio-di-previsione-2024-2026-109025-14-961-48518c3b797a77d26bb7181e9677aac1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

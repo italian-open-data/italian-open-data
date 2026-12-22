@@ -3,14 +3,24 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Andezeno"
+landing_page: https://www.comune.andezeno.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.andezeno.to.it/it-it/download/gc-2025-00002-pdf-426131-31-904-ec3e5eccf52848c7bc8d71dd055b3034
+        declared_format: PDF
+      - url: https://www.comune.andezeno.to.it/it-it/download/gc-2025-00002-a1-1-pdf-426132-31-904-406324997959e602a982f773f11cb9cf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.andezeno.to.it/it-it/download/decreto-nomina-rcpt-pdf-426134-31-904-6a882c2b75fb988a630e88f3bc5c1256
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

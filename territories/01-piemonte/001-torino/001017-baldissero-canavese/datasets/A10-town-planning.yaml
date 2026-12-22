@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Baldissero Canavese"
+landing_page: https://www.comune.baldisserocanavese.to.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/quadro-unione-1-5000-68605-9-912-bce7a842970968cec783b1be668562f2
+        declared_format: null
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/delibera-c-c-n-29-del-20-12-2017-approvazione-progetto-definitivo-di-variante-n-5-al-prgc-68403-9-912-debe6c0cef762c460469a74fce57a43d
+        declared_format: PDF
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/relazione-illustrativa-approvazione-progetto-definitivo-di-variante-n-5-al-prgc-68404-9-912-b618a1cef2e257effbcd24ac9ea25691
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

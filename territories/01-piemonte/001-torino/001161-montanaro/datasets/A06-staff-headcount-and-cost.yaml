@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montanaro"
+landing_page: https://www.comune.montanaro.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/delibera-di-g-c-n-107-del-31-08-2026-approvazione-1-modifica-piao-2026-2028-pdf-514084-31-1056-2693f36bd54797044315a01251076a02
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/1-modifica-piao-2026-2028-pdf-514085-31-1056-682963a5d00a0a60e69ba2aff4c3000a
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/verbale-n-10-del-24-08-2026-revisore-dei-conti-pdf-514083-31-1056-9db4c48aa21a0605a854b1e2054b1f24
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/piao-2025-2027-459806-31-1056-01c28b1d5d063c65daa3e36017d24c39
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/modifiche-al-piao-2025-2027-459807-31-1056-6178a0224a97b4c6f40501f4d1cd6414
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/delibera-di-g-c-n-53-del-16-04-2025-approvazione-piano-integrato-di-attivita-e-organizzazione-p-432980-31-1056-c92462a4716a099241140c9dde70402c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/delibera-di-g-c-n-54-del-03-05-2024-approvazione-piano-integrato-di-attivita-e-organizzazione-p-376283-31-1056-1ab9f2d0ba064f36abd91cea810b77ab
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2024-2026-376286-31-1056-95b8361c2640cd1543fa2d831e99871b
+        declared_format: PDF
+      - url: https://www.comune.montanaro.to.it/it-it/download/parere-revisore-dei-conti-376289-31-1056-9f3fe81ee023582b3391acbdd5365342
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Delibera di G.C. n. 134 del 24.09.2025 - Approvazione PIAO · Piano Integrato di attività e organizzazione'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

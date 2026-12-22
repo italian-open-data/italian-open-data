@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vinzaglio"
+landing_page: https://www.comune.vinzaglio.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/bilancio-di-previsione-2026-2028-98131-14-88-deee1ed5f5f69db5d3eafd7c28627f47
+        declared_format: PDF
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/quadro-generale-riassuntivo-bilancio-di-previsione-2026-2028-98132-14-88-ecd1e40b61015fa5e9fa8c75178db7bb
+        declared_format: PDF
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/riepilogo-dei-titoli-di-bilancio-2026-2028-98133-14-88-fc0879aa4547bf47bd1262a6f9be556c
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/bilancio-di-previsione-2025-2027-90511-14-88-13a20b5d7f7f4195ed3c86a481448498
+        declared_format: PDF
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/quadro-generale-riassuntivo-bilancio-di-previsione-2025-2027-90512-14-88-9fdfafc356089e9a10029e07f9028718
+        declared_format: PDF
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/riepilogo-dei-titoli-di-bilancio-2025-2027-90513-14-88-ba9a33b205b9b6db916c2923a10a6bdc
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/bilancio-di-previsione-2024-2026-79961-14-88-33b963f5ede594687e3232e9e75440f6
+        declared_format: PDF
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/quadro-generale-riassuntivo-bilancio-di-previsione-2024-2026-79962-14-88-51a549a65b6f90ae979825e79a891729
+        declared_format: PDF
+      - url: https://www.comune.vinzaglio.no.it/it-it/download/riepilogo-dei-titoli-di-bilancio-2024-2026-79963-14-88-a188877524ef6ed768a83a20fdc9eb81
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

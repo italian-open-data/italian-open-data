@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgofranco D'Ivrea"
+landing_page: https://www.comune.borgofranco.to.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/misure-amministrative-adottate-dall-ente-508962-31-925-bef9410ba9918923501a6a183721968a
+        declared_format: PDF
+      - url: https://www.comune.borgofranco.to.it/it-it/download/misure-amministrative-pdf-508963-31-925-3ff75059c4100ef359829ee4de2ad5b1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

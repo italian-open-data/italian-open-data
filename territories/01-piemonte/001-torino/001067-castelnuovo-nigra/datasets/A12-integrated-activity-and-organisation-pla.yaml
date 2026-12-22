@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelnuovo Nigra"
+landing_page: https://comune.castelnuovonigra.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.castelnuovonigra.to.it/it-it/download/piao-478116-31-962-d3a1b8e3cc04522e9437c5fe6a58c2dd
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.castelnuovonigra.to.it/it-it/download/piao-2024-2026-411077-31-962-ebfea1e0bcaff1b26b083f9ad0ae1442
+        declared_format: PDF
+      - url: https://comune.castelnuovonigra.to.it/it-it/download/piao-2024-2026-411086-31-962-0b1d6ce1bc9a73a6cb56f0c763c411e4
+        declared_format: PDF
+      - url: https://comune.castelnuovonigra.to.it/it-it/download/piao-2024-2026-411083-31-962-df512473dc914fa77347b4d4fd8a3628
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

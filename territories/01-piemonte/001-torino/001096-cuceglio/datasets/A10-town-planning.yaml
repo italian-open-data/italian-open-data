@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cuceglio"
+landing_page: https://www.comune.cuceglio.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cuceglio.to.it/it-it/download/ret2018-330536-31-991-8df364464feb766d175b0199c144d146
+        declared_format: PDF
+      - url: https://www.comune.cuceglio.to.it/it-it/download/elenco-varianti-prgc-csv-382388-31-991-db209f43aaabc7bf6c9e3bb107d02cf1
+        declared_format: CSV
+      - url: https://www.comune.cuceglio.to.it/it-it/download/norme-tecniche-di-attuazione-382381-31-991-3c761904c2762e7763157db8263f7f6a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

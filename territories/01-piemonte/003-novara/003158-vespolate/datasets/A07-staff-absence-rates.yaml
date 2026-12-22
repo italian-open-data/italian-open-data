@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vespolate"
+landing_page: https://www.comune.vespolate.no.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2014-Q4"
+    distributions:
+      - url: https://www.comune.vespolate.no.it/it-it/download/tassi-assenza-2014-4-tr-pdf-35581-31-86-ceee80040baec3010e07b681954b1bc6
+        declared_format: PDF
+  - period: "2014-Q3"
+    distributions:
+      - url: https://www.comune.vespolate.no.it/it-it/download/tassi-assenza-2014-3-tr-pdf-35580-31-86-b81b4e198827f7717b058c7b994ed0e0
+        declared_format: PDF
+  - period: "2014-Q2"
+    distributions:
+      - url: https://www.comune.vespolate.no.it/it-it/download/tassi-assenza-2014-2-tr-pdf-31528-31-86-a5c54727d13758e11c1af5c42554a304
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

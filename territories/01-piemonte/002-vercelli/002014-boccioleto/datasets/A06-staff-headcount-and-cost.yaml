@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Boccioleto"
+landing_page: https://www.comune.boccioleto.vc.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/conto-annuale-del-personale-anno-2018-157396-31-257-2944f8c3041ed03df912f7159576add4
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/costo-annuale-del-personale-anno-2018-157401-31-257-b90768f5d140a28da79af6c1243eb8e1
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/conto-annuale-del-personale-anno-2017-157395-31-257-8f1b617f359f7ff5105388de5b22c7c8
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/costo-annuale-del-personale-anno-2017-157400-31-257-b120586828df3122ff6b3b2bbb309da7
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/conto-annuale-del-personale-anno-2016-157394-31-257-735f2896736c182837299378bbb4cfd8
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/costo-annuale-del-personale-anno-2016-157399-31-257-f34d8fe41ebd3ab715852c84412df857
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

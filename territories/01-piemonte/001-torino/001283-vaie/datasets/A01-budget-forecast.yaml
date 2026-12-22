@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vaie"
+landing_page: https://www.comune.vaie.to.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vaie.to.it/it-it/download/bilancio-di-previsione-105998-14-1178-7658b294a34e208ea275b8b7aa4dd039
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vaie.to.it/it-it/download/bilancio-di-previsione-entrate-94048-14-1178-153214194e34ad406065aea96d122e64
+        declared_format: PDF
+      - url: https://www.comune.vaie.to.it/it-it/download/bilancio-di-previsione-spese-94049-14-1178-64d1f7d7075469c47a8ff335884f2e56
+        declared_format: PDF
+      - url: https://www.comune.vaie.to.it/it-it/download/quadro-generale-riassuntivo-94088-14-1178-78144a4e30ea7cd10697c70af5f47df7
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vaie.to.it/it-it/download/bilancio-di-previsione-entrate-95048-14-1178-c6a69d5508aaf70a806710a1609bb0e3
+        declared_format: PDF
+      - url: https://www.comune.vaie.to.it/it-it/download/bilancio-di-previsione-spese-95049-14-1178-7dcf1db77173618c9be456623e75ba2d
+        declared_format: PDF
+      - url: https://www.comune.vaie.to.it/it-it/download/quadro-generale-riassuntivo-95050-14-1178-a689f393be499e47c0b8bdd73a0a9f81
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

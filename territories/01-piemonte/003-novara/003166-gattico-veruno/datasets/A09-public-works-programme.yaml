@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gattico-Veruno"
+landing_page: https://www.comune.gattico-veruno.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/programma-triennale-aggiornato-2027-2029-elenco-annuale-2027-525991-31-40-6db1944d0a1da17e7d39e28405a68c98
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/delibera-gc-126-16-11-2026-525990-31-40-50b229010ccfaa665917f3f293be4723
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/adozione-schema-programma-beni-e-servizi-518663-31-40-ebaec5cd4a94daca9007c93d65ce54c5
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/programma-triennale-26-28-elenco-annuale-2026-525989-31-40-d1e361331352bec4e3445efaad562269
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/delibera-gc-125-16-11-2026-525987-31-40-30eca67c077cad5b9eaac58979208821
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/programma-aggiornato-triennale-26-28-elenco-annuale-2026-525977-31-40-285aea8564350c4633c8e3562abea04b
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/delibera-c-c-n-15-del-22-05-2025-447465-31-40-797993970bea07e2015eaa0765272a6c
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/schede-allegate-447467-31-40-abec66b9b092e5c6427510b6bff281c6
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/delibera-g-c-n-137-del-09-09-2024-405720-31-40-9eacd649567bb3276b3abe63c6713bd1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 5 more publications whose title gives no period, e.g. 'delibera_GC_137_schema_lavori_pubblici · delibera nomina referente e relative schede'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quassolo"
+landing_page: https://www.comune.quassolo.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.quassolo.to.it/it-it/download/mappatura-dei-processi-488285-31-1104-76d83d4109506dd73b9794107aae53b9
+        declared_format: PDF
+      - url: https://www.comune.quassolo.to.it/it-it/download/misure-di-prevenzione-488286-31-1104-ccd7370fa0848363229b4d063ccfbaa6
+        declared_format: PDF
+      - url: https://www.comune.quassolo.to.it/it-it/download/performance-e-obiettivi-488287-31-1104-fc5c0fdc25c31f8973559054d6c712be
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.quassolo.to.it/it-it/download/piao-2025-2027-520325-31-1104-4ec8de0edf99f706e8cde39cd0a9f215
+        declared_format: PDF
+      - url: https://www.comune.quassolo.to.it/it-it/download/delibera-approvazione-piao-2025-2027-520881-31-1104-65d03952c70dfbf547e66030491a6520
+        declared_format: PDF
+      - url: https://www.comune.quassolo.to.it/it-it/download/piao-2025-2027-520879-31-1104-383b3053a1b1077ce9e6fd4af6200489
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.quassolo.to.it/it-it/download/piao-2024-2026-pdf-520329-31-1104-f633c4b50742cae9907a9703f750377e
+        declared_format: PDF
+      - url: https://www.comune.quassolo.to.it/it-it/download/allegato-1-piano-della-performance-pdf-520326-31-1104-1262f980876e1b40a7f1a5821df64084
+        declared_format: PDF
+      - url: https://www.comune.quassolo.to.it/it-it/download/allegato-2-mappatura-dei-processi-pdf-520328-31-1104-e4e3c5a42fa4d5af509056df293e124d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

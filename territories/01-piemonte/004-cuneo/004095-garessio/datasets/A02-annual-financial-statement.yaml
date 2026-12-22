@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garessio"
+landing_page: https://www.comune.garessio.cn.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.garessio.cn.it/it-it/download/conto-del-bilancio-anno-2025-106577-14-740-db094b7b8764083035fdf11b10978c17
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/conto-del-patrimonio-semplificato-anno-2025-106578-14-740-a421ebe3fa711c299729c82f93a95946
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/indicatori-anno-2025-106579-14-740-642e8aef1285565e70161e26b31aa6a4
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.garessio.cn.it/it-it/download/rendiconto-di-gestione-anno-2024-conto-del-bilancio-90436-14-740-d5caac7f415a448c956f50d76cd63e6e
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/rendiconto-di-gestione-anno-2024-conto-del-patrimonio-90437-14-740-f18b90c506bba71fdbbaf727827d2cd3
+        declared_format: PDF
+      - url: https://www.comune.garessio.cn.it/it-it/download/rendiconto-di-gestione-anno-2024-relazione-illustrativa-90438-14-740-89dac895fe1b34a778252aa99166865f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

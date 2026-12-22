@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vicolungo"
+landing_page: https://www.comune.vicolungo.no.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vicolungo.no.it/it-it/download/conferma-per-il-triennio-2026-2028-della-sezione-del-piao-2025-2027-relativa-alla-prevenzione-della-477732-31-87-5fa2126ef240954269d472876e0bc556
+        declared_format: PDF
+      - url: https://www.comune.vicolungo.no.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-483462-31-87-9809832e3f9a45b3551b0366570a3e00
+        declared_format: PDF
+      - url: https://www.comune.vicolungo.no.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-483461-31-87-51e5c54c0b406513ed23fda30d7ebfc4
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vicolungo.no.it/it-it/download/adozione-piao-2025-2027-477733-31-87-5e25429759d671fb464552ef8d6554cb
+        declared_format: PDF
+      - url: https://www.comune.vicolungo.no.it/it-it/download/deliberazione-di-adozione-piao-2025-2027-477734-31-87-7376ebc3b9bcc289d73c61ebc2468aed
+        declared_format: PDF
+      - url: https://www.comune.vicolungo.no.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2025-2027-427180-31-87-462ba8f7aa0763fc422e35076a375917
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vicolungo.no.it/it-it/download/piao-piano-integrato-di-attivita-e-organizzazione-2024-2026-372485-31-87-94da280a2da98e2bdc3129fa0b1ff2a8
+        declared_format: PDF
+      - url: https://www.comune.vicolungo.no.it/it-it/download/piao-piano-integrato-di-attivita-e-organizzazione-2024-2026-372484-31-87-08cc6aefb9dc49d4f2657ba4a1a6b5b5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

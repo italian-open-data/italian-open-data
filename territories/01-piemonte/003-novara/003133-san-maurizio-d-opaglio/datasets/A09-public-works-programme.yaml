@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Maurizio d'Opaglio"
+landing_page: https://www.comune.sanmauriziodopaglio.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanmauriziodopaglio.no.it/it-it/download/relazione-tecnico-illustrativa-451248-31-72-da13f1d3e6313555fec21185b93d1141
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziodopaglio.no.it/it-it/download/relazione-storica-e-paesaggistica-451250-31-72-efde3a3247ce5ca3b89ec059ecf52057
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziodopaglio.no.it/it-it/download/disciplinare-descrittivo-e-prestazionale-degli-elementi-tecnici-451253-31-72-5fe5e8899049ffab75c21ac8b5a9712d
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.sanmauriziodopaglio.no.it/it-it/download/avviso-assegnazione-contributi-decreto-crescita-146360-31-72-755761023f9e54466df17191b9296a96
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziodopaglio.no.it/it-it/download/avviso-di-assegnazione-contributo-legge-di-bilancio-2019-138866-31-72-6a0ad874233fbf3a37658dc4ef70a18e
+        declared_format: PDF
+      - url: https://www.comune.sanmauriziodopaglio.no.it/it-it/download/programma-triennale-lavori-pubblici-2019-2021-134222-31-72-0d47261e20fc8b4bc8e8492a9ac8f72c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

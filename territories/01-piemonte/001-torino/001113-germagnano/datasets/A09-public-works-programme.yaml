@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Germagnano"
+landing_page: https://www.comune.germagnano.to.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.germagnano.to.it/it-it/download/piano-triennale-2023-2025-324198-31-1008-ac15671cc8270e7394b903d7e44850e3
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.germagnano.to.it/it-it/download/pianotriennale-2022-2024-324193-31-1008-626d9cd481cae5ccca99ce326bb178a8
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.germagnano.to.it/it-it/download/piano-triennale-2021-2023-324192-31-1008-5499dec0e6d098149d6bf019e5d6f02e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

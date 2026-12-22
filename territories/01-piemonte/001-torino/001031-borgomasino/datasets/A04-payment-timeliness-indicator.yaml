@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgomasino"
+landing_page: https://www.comune.borgomasino.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.borgomasino.to.it/it-it/download/indice-di-tempestivita-dei-pagamenti-3-trim-26-522118-31-926-0b0d576bd7eead0e3ad992a2c2cb326a
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.borgomasino.to.it/it-it/download/indice-di-tempestivita-dei-pagamenti-2-trim-26-507251-31-926-d7042be91964f7851b1d89270c87bdcd
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.borgomasino.to.it/it-it/download/indice-di-tempestivita-dei-pagamenti-i-trimestre-2026-487787-31-926-e5b03ecc211b4e0681159c35b91e36ed
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

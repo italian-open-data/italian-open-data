@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caltignaga"
+landing_page: https://www.comune.caltignaga.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.caltignaga.no.it/it-it/download/indicatore-tempestivita-dei-pagamenti-iii-trimestre-2026-518742-31-16-7fb72525e63f64661a1c5696d1b136d3
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.caltignaga.no.it/it-it/download/indicatore-tempestivita-dei-pagamenti-ii-trimestre-2026-503090-31-16-59589f71305dd2a0bb001ba88f5f9a33
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.caltignaga.no.it/it-it/download/indicatore-tempestivita-dei-pagamenti-i-trimestre-2026-503089-31-16-e243db0c5211ee28c9a9757e17d4c966
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,24 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lozzolo"
+landing_page: https://www.comune.lozzolo.vc.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/conto-annuale-del-personale-2022-339066-31-290-79152f4f820ca03652130b9e4b9f345b
+        declared_format: PDF
+  - period: "2013"
+    distributions:
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/dotazione-organica-332771-31-290-3ce44e11d69ad5e554f44b2381d3cfa1
+        declared_format: PDF
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/organigramma-332770-31-290-13841d96b0d54770cc99917022084fd4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

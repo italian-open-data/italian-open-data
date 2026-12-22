@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ribordone"
+landing_page: https://www.comune.ribordone.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/3-trimestre-464101-31-1107-2cd9fa7ab81e2e178fe58e388289e247
+        declared_format: CSV
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/2-trimestre-464100-31-1107-089e16fc99856850ebb8c6ac19349b5c
+        declared_format: CSV
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/1-trimestre-438863-31-1107-d78aa9d81ac90206cbd2c0e29d394d42
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -6,9 +6,9 @@ ISTAT 005109 · Province of Asti · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 15.6 | 16.7 % | 40 % | 4 / 60 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,126 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 68.3, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A05 · Grants, subsidies and economic benefits** — score 71.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC58del22_11_23ApprBilPrev24_26.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDCC49del16_12_23ApprBilPrev24_26.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC58del22_11_23BilPrev24_26Entrate.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDCC43del16_12_24BilPrev25_27Entrate.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDCC43del16_12_24ApprBilPrev25_27.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDCC43del16_12_24BilPrev25_27Spese.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/Bilanciodiprevisione2026-2028ApprovazioneConsiglioComunale.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/entrate.pdf> | blocked_by_robots | 2026-12-22 |
+| A01 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/spese.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoRendiconto23Entrate.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoRendiconto23Spese.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoRendiconto23Quadro.pdf> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDCC20del10_04_25ApprRendiconto24.PDF> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDCC20del10_04_25Rendiconto24Entrate.PDF> | blocked_by_robots | 2026-12-22 |
+| A02 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDCC20del10_04_25Rendiconto24Spese.PDF> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/Pagamenti2021-ComunediTonco_03.CSV> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/Pagamenti2021-ComunediTonco_04.CSV> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/Pagamenti2022-ComunediTonco.CSV> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/2026-01_tempestivitapagamenti.pdf> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/2026-02_tempestivitapagamenti.pdf> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/2026-03_tempestivita%20pagamenti.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/FIRMATA2024_relazioneallegatacontoannuale-2-12.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/FIRMATOmodello_2024_C_7470_1_RALN.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2024-2026Tonco1.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2025-2027Tonco.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/Moduloproposteeosservazioni-PIAO2025-2027Tonco.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/PIAO_TONCO_2025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/AvvisopubblicoaggiornamentoPIAO2026-2028_Tonco.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/Moduloproposteeosservazioni-PIAO2026-2028_Tonco.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/PIAO_TONCO_2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/20261_TrasparenzaPresenzeAssenze.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/20262_TrasparenzaPresenzeAssenze.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/2026%203_TrasparenzaPresenzeAssenze.pdf> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC3del12_02_2022MonetizzazioneareeFabbricati.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC51del02_10_2020SostCaldaiaMunicipio.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC39del31_08_2020MessaSicurpatrComunApprProgDefin.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC39del31_08_2020MessaSicurpatrComunElaborati.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC55del11_12_2021RestauroLaBersaglieraProgEsec.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC43del31_08_2021ManutenzioneMantoStradaleProgDefEsec.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC40del26_06_2021MessaSicPatrimonioComunaleProgDef.PDF> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC34del24_08_2022ManutStraorSedeProLoco.PDF> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/NTA_Var6DEF_Coord__.pdf> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/Rell_Ill_Var6DEF__.pdf> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/Var6Defin_Tav1__.pdf> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDCC38del24_11_23ApprPianoProtCivile.pdf> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoPianoProtezione.zip> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDCC21del30_04_22PianoGestioneRifiuti.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/AllegatoA_PIAO_TONCO_2024-2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/AllegatoA_PIAO_TONCO_SOTTOSEZIONE222024-2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/AllegatoB_PIAO_TONCO_SOTTOSEZIONE232024-2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/PIAO_TONCO_2025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/ToncoDGC11del20_02_25PIAO25_27Sott2_2.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/AllegatoB_PIAO_2025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/PIAO_TONCO_2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/AllegatoAPIAO2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.tonco.at.it/portals/20067/SiscomArchivio/8/Allegato233-AllegatoUnicoMappadellaTrasparenza2026.pdf> | blocked_by_robots | 2026-12-22 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 3 / 9 | 68.3 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 71.7 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +157,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

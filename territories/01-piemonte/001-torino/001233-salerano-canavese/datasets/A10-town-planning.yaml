@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Salerano Canavese"
+landing_page: https://www.comune.saleranocanavese.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.saleranocanavese.to.it/it-it/download/termini-e-condizioni-di-servizio-pdf-53349-122-1128-c698a38d7b92aebfa2607ed1b42cf679
+        declared_format: PDF
+      - url: https://www.comune.saleranocanavese.to.it/it-it/download/relazione-geologico-tecnica-145875-9-1128-f2455205befa5bdebb005e6a592f2a34
+        declared_format: PDF
+      - url: https://www.comune.saleranocanavese.to.it/it-it/download/schede-geologico-tecniche-145874-9-1128-069752c8ba7df2595d59feb92dcf6ba8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

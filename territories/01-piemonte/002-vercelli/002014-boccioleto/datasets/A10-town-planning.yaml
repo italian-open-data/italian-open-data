@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Boccioleto"
+landing_page: https://www.comune.boccioleto.vc.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/tav-1-relazione-71192-9-257-29d8365ccf0d0e4b44027225c188e735
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/tav-2-planimetria-generale-71193-9-257-3505eb787f915b5b46bb0798fc3c94ab
+        declared_format: PDF
+      - url: https://www.comune.boccioleto.vc.it/it-it/download/tav-3-planimetria-generale-71194-9-257-c40112d7794473aebaef26b18418836c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,24 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgomasino"
+landing_page: https://www.comune.borgomasino.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.borgomasino.to.it/it-it/download/bilancio-di-previsione-2025-2026-95452-14-926-17829b835b6457cc9be11333b74c2aef
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.borgomasino.to.it/it-it/download/bilancio-previsione-2024-2026-95449-14-926-7cbe3f8c669792a0952a64bccbbd48c8
+        declared_format: ZIP
+      - url: https://www.comune.borgomasino.to.it/it-it/download/rendiconto-2024-95454-14-926-e2b09cbe18b2d406803859d42173f9c1
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

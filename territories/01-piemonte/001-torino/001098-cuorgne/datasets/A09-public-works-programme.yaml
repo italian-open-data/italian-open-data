@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cuorgne'"
+landing_page: https://www.comune.cuorgne.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cuorgne.to.it/it-it/download/triennale-2026-2028-zip-471759-31-993-48bb8df0e443c9b161c915981b879b7b
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cuorgne.to.it/it-it/download/pt-lavori-2025-2027-427734-31-993-f696f008cd0256815d0d3307ebfb31ae
+        declared_format: PDF
+      - url: https://www.comune.cuorgne.to.it/it-it/download/ptsf-2025-2027-427733-31-993-532e6cb91014380ae54549648613d50f
+        declared_format: PDF
+      - url: https://www.comune.cuorgne.to.it/it-it/download/ptsf-2025-2027-aggiornamento-427728-31-993-eace205f10f0e2a7e6e4317fddf1fa08
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cuorgne.to.it/it-it/download/dcc-52-2024-427732-31-993-47a3c484471d6e6954fa635b56845e6b
+        declared_format: PDF
+      - url: https://www.comune.cuorgne.to.it/it-it/download/dgc-187-2024-aggioranamento-dup-e-pt-2025-2027-427727-31-993-c3afb75dc52f9cdc722fbd47b1d49b93
+        declared_format: PDF
+      - url: https://www.comune.cuorgne.to.it/it-it/download/dgc-112-2024-427725-31-993-10223d3c0b333cdc942d5842f5b23419
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

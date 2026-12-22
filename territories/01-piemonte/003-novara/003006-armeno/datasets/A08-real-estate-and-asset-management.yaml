@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Armeno"
+landing_page: https://www.comune.armeno.no.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/alpe-del-bosco-2025-505178-31-3-244a66208a9a41ec1f13c45ae6dbcba9
+        declared_format: PDF
+      - url: https://www.comune.armeno.no.it/it-it/download/rep-n-10-2025-505177-31-3-c3eff9b51b3ebc86ec729e0ffe54cb73
+        declared_format: PDF
+      - url: https://www.comune.armeno.no.it/it-it/download/rep-n-09-2025-505176-31-3-b2522a273deb3625d1da6830c5363b0d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/dgc-1-2024-396794-31-3-41d68f3a29581439366dd80af009f056
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/dgc-29-2023-396796-31-3-3ecd72e800bf070c717aa81d4bbbf442
+        declared_format: PDF
+      - url: https://www.comune.armeno.no.it/it-it/download/dgc-2-2023-396797-31-3-bd72434e72cd34123eba0a96a1e6ff8b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Determina n. 112 · Concessione Locazione Alpeggio Denominato \"Alpe Del Bosco E Alpe Cervecchio\" - Approvazione Verbale E Aggiudicazione'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

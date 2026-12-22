@@ -3,14 +3,20 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Grignasco"
+landing_page: https://www.comune.grignasco.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.grignasco.no.it/it-it/download/rendiconto-finanziario-2025-102007-14-44-1fe8842c760cd89b3e53ae4460ae3df3
+        declared_format: ZIP
+      - url: https://www.comune.grignasco.no.it/it-it/download/relazione-della-giunta-102008-14-44-303050d6f23634f86981b849fee874bc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

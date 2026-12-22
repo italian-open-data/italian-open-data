@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pralormo"
+landing_page: https://www.comune.pralormo.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pralormo.to.it/it-it/download/bilancio-di-previsione-2026-2028-98235-14-1098-d93a9eb9673cd1f12ee67b5d4de602b2
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/bilancio-di-previsione-2026-2028-allegati-98236-14-1098-fd3eec5aed09dc4d30007fc2c7ad2e55
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/bilancio-di-previsione-2026-2028-entrate-tabellare-98237-14-1098-2f8154f460b8f5697bd8a87d28fca85c
+        declared_format: CSV
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pralormo.to.it/it-it/download/bilancio-di-previsione-2025-2027-87880-14-1098-c3c2a186297bd1b841ece58a30b883c1
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/bilancio-di-previsione-2025-2027-allegati-87887-14-1098-7fbe139c3374240f67228453d08fcf2e
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/bilancio-di-previsione-2025-2027-nota-integrativa-87888-14-1098-3439e6066f29a3a95b239299538fb43a
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pralormo.to.it/it-it/download/bilancio-di-previsione-2024-2026-81561-14-1098-13fea8893181696770dd492d637897a1
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/bilancio-di-previsione-2024-2026-allegati-81562-14-1098-e5589dc7788aa13f86b23e86a78c4a40
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/bilancio-di-previsione-2024-2026-nota-integrativa-81563-14-1098-8190f8fd3ea1a83d30576a45fa12f3ed
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

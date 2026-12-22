@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Giacomo Vercellese"
+landing_page: https://www.comune.sangiacomovercellese.vc.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20San%20Giacomo%20V.se/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20San%20Giacomo%20V.se/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20San%20Giacomo%20V.se/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/rendiconto-esercizio-2023-83189-14-320-5ec7f959457fecc8c6cf5878ea59e175
+        declared_format: ZIP
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/parere-revisore-dei-conti-83190-14-320-65bc6c3b247980489ebecde7a4959cbf
+        declared_format: PDF
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/rendiconto-esercizio-2024-92579-14-320-d950a5bbbc13ce5612241972f472d46e
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/rendiconto-esercizio-2023-83187-14-320-0d3fbeccc36836e98b8463da680af96c
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -6,9 +6,9 @@ ISTAT 004034 · Province of Cuneo · Piemonte · medium municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 23.9 | 25 % | 40 % | 16 / 46 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,101 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 71.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A03 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Pagamentitransazionicommercialidoposcadenza2023.pdf> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Pagamentitransazionicommercialidoposcadenza2024.pdf> | blocked_by_robots | 2026-12-22 |
+| A03 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Pagamenti%20transazioni%20commerciali%20dopo%20scadenza%202025_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Quarto_trimestre_2025.pdf> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Primo_trimestre_2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Secondo_trimestre_2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/piao2022-24.zip> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Allegato%202%20-%20dotazione%20organica%20Comune%20di%20busca%202026.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Allegato%201%20-%20Organigramma%20Busca%202026.PDF> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Primo%20Trimestre%202026.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Secondo%20Trimestre%202026.pdf> | blocked_by_robots | 2026-12-22 |
+| A07 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Terzo%20Trimestre%202026.pdf> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/D3-2024-00392.PDF.P7M> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/_D3-2024-00392.PDF> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/D3-2024-00188.PDF.P7M> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/D3-2026-00272_005.PDF.P7M> | blocked_by_robots | 2026-12-22 |
+| A08 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/D3-2026-00272_004.PDF.P7M> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/pianooperepubbliche20222024.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/PROGRAMMATRIENNALEDEILAVORIPUBBLICI2023-2025.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/FS800039100412024002.pdf> | blocked_by_robots | 2026-12-22 |
+| A09 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/LP800039100412024001.pdf> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Domanda%20CEC.docx> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Dichiaraz%20SOSTITUTIVA%20ATTO%20NOTORIETA_NEW.docx> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/AVVISO%20CEC1.pdf.p7m> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/piaorischiocorruzioneetrasparenza2024.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/schedamonitoraggio2023.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/allegato3delibera9_2024.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/TestoDeliberaFirmata.PDF.P7M> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Allegato1-PIAO2025_27.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://amministrazionetrasparente.comune.busca.cn.it/portals/20026/SiscomArchivio/8/Allegato%201%20-%20PIAO%202026-2028%20Firmato%20Digitalmente.PDF.P7M> | blocked_by_robots | 2026-12-22 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 6 | 71.7 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +132,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

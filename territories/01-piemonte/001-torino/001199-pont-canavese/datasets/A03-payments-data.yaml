@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pont Canavese"
+landing_page: https://www.comune.pontcanavese.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/elenco-pagamenti-titolo-i-ii-iii-1-semestre-2026-502562-31-1094-b408a55e83117794f8cddb2efd2253ff
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/elenco-pagamenti-titolo-i-ii-iii-1-semestre-2025-454918-31-1094-4f20fbcedc93245871ede186204d653c
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/elenco-pagamenti-titolo-i-ii-iii-2-semestre-2025-476623-31-1094-94f4bebaaa427b403388a43fd60d8e3d
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/elenco-pagamenti-titolo-i-ii-iii-1-semestre-2024-420352-31-1094-f9b2d242002504010651b6f9b806cdc1
+        declared_format: XLS
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/elenco-pagamenti-titolo-i-ii-iii-2-semestre-2024-420353-31-1094-55d20f634a49ba0049b6d1edbdd29ffb
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

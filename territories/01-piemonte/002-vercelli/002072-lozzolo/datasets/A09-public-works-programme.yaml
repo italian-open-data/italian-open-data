@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lozzolo"
+landing_page: https://www.comune.lozzolo.vc.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/piano-triennale-oo-pp-aggiornamento-maggio-2024-394414-31-290-e0fed757824d935fad654f66ee459f6c
+        declared_format: PDF
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/programma-triennale-forniture-beni-e-servizi-393563-31-290-5f806e3f9784dfaa1175ebada59319bb
+        declared_format: PDF
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/programma-triennale-oo-pp-393562-31-290-ada19dbae38c21de5993f7369d549cce
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/programma-biennale-servizi-e-forniture-335616-31-290-01694aa263aa81c51bb79b0573a9c6d9
+        declared_format: PDF
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/programma-triennale-ll-pp-2023-2025-335615-31-290-043808e9cebde26d64ac310b2a50f264
+        declared_format: PDF
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/piano-triennale-llpp-335626-31-290-6594fa7b698f016b70328b4d033fa1be
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/piano-triennale-llpp-335614-31-290-1092098603afd1862e4074473498dca4
+        declared_format: PDF
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/tabella-contributi-332878-31-290-c90774739375378280b7857bceb281e8
+        declared_format: PDF
+      - url: https://www.comune.lozzolo.vc.it/it-it/download/triennale-ll-pp-335620-31-290-06778a9b5b3ddd259bfe889f8c155757
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Candia Canavese"
+landing_page: https://www.comune.candia.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.candia.to.it/it-it/download/itp-2026-07-01-114942-png-506889-31-945-141af9d6bb2d69c6f1e416f2c6276e30
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.candia.to.it/it-it/download/itp-1-trim-2026-486267-31-945-28528e83011a16bd7caac648c2a79e63
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.candia.to.it/it-it/download/itp-iv-trimestre-2025-475001-31-945-722a541d3d5254df96ee4a4acd1dc649
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -13,4 +13,4 @@ other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-19
-  notes: "Publications found, but their titles give no period (e.g. 'Assenza conflitto d'interessi e cause di inconferibilità/incompatibilità PORCU GIANLUCA · Dichiarazioni dei Responsabili di Procedimento non titolari di incarichi dirigenziali'): set the periods by hand. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  notes: "Publications found, but their titles give no period: set the periods by hand. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."

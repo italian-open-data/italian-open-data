@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Balmuccia"
+landing_page: https://www.comune.balmuccia.vc.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/legenda-prgc-balmuccia-276500-31-254-638f8e77f3e0fd6b056516a456b7b874
+        declared_format: null
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/n-t-a-norme-tecniche-di-attuazione-276493-31-254-0bda658ff5ebe2739d7abb10b35bb55a
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/stralcio-tavola-b6-prgc-balmuccia-276491-31-254-5e7db0e0e744dfc535d2f362945e7c8b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

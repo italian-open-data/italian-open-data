@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vialfre'"
+landing_page: https://www.comune.vialfre.to.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.vialfre.to.it/it-it/download/delibera-pef-2021-233410-31-1191-62453bbea1c87593f6b4d390e9b0f9e3
+        declared_format: PDF
+      - url: https://www.comune.vialfre.to.it/it-it/download/pef-2021-233409-31-1191-423107c583b24c80807e6e26e9e6d05b
+        declared_format: PDF
+      - url: https://www.comune.vialfre.to.it/it-it/download/approvazione-pef-2024-436197-31-1191-35cf1bdf9b80112543c68be1f53b1f6f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

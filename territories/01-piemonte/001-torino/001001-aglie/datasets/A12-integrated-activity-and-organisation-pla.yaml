@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Aglie'"
+landing_page: https://www.comune.aglie.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/piao-2026-2028-pdf-487335-31-896-56d35ef4b202f07d25dd92d6ee84e51f
+        declared_format: PDF
+      - url: https://www.comune.aglie.to.it/it-it/download/allegato-al-piao-piano-anti-corruzione-2026-2028-pdf-487339-31-896-b802d784c7941e344ceea4f4d5c6b248
+        declared_format: PDF
+      - url: https://www.comune.aglie.to.it/it-it/download/performance-individuale-2026-pdf-487342-31-896-f8b4fd57c88059e680986a10a5282ab1
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/allegato-a-piano-anti-corruzione-2025-2027-433094-31-896-041dcf6a03129d3f5cae859280ddbd21
+        declared_format: PDF
+      - url: https://www.comune.aglie.to.it/it-it/download/allegato-a1-mappature-aree-processi-433095-31-896-b7e18366e4ed8de938dfbd336ad586c8
+        declared_format: PDF
+      - url: https://www.comune.aglie.to.it/it-it/download/allegato-b-pap-433097-31-896-05e7d2d5dec61192d2fff3ce60a72a2d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/gc-37-2024-411901-31-896-f88966f2fb530e67ec85bcd089483aa3
+        declared_format: PDF
+      - url: https://www.comune.aglie.to.it/it-it/download/parere-ndv-411905-31-896-5e2384c4e2421544ab5a66c3c4db589c
+        declared_format: PDF
+      - url: https://www.comune.aglie.to.it/it-it/download/parere-revisore-411904-31-896-40198e1b086d015ab2035d61c52d231a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

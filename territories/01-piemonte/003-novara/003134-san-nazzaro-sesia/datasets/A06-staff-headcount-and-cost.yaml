@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Nazzaro Sesia"
+landing_page: https://www.comune.sannazzarosesia.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/modello-2025-c-6569-1-raln-pdf-514755-31-73-a9ef3055d46a05126fa8a5544400ecda
+        declared_format: PDF
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/personale-tempo-indeterminato-2025-pdf-514765-31-73-2874be36ed654d1b9de043843bdff3fe
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/modello-2024-c-6569-1-raln-2-pdf-514756-31-73-e5ea9822f92b93367e483108c6dd6e9b
+        declared_format: PDF
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/personale-tempo-indeterminato-2024-pdf-514764-31-73-4c69d6daad40b1332c51bf67ca93e88b
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/2023-c-6569-1-raln-t26-pdf-513888-31-73-8b58a6b8964a0f52dd71d47395c07721
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Aglie'"
+landing_page: https://www.comune.aglie.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/programma-triennale-lavori-pubblici-pdf-523060-31-896-e0e96a9d21acf976485fd5d295a8d1db
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/programma-triennale-oo-pp-2025-2027-pdf-412653-31-896-5d2a80b58a2b404714346dfeb7381bd1
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/gc-74-2024-403432-31-896-aa26c5dc37c0be22f22596f116ee0df5
+        declared_format: PDF
+      - url: https://www.comune.aglie.to.it/it-it/download/schede-aggiornate-403433-31-896-c3d6ac54a567057bc9036af679896b08
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'programma triennale acquisti.pdf · Programma triennale beni e servizi'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bricherasio"
+landing_page: https://www.comune.bricherasio.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/indice-medio-pagamenti-3-trim-2026-dato-519948-31-930-37d6ab4fcfe91bfe812021df61630072
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/indice-medio-pagamenti-3-trim-2026-lettera-519949-31-930-c3beebb2f11beda32998d549e7f8591a
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/indice-medio-pagamenti-2-trim-2026-dato-506361-31-930-f27c1c86e5ceebbee1654265120817fc
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/indice-medio-pagamenti-2-trim-2026-lettera-506362-31-930-ddd22ce60109bedac0ab3ec226b8f622
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/indice-medio-pagamenti-1-trim-2026-dato-484733-31-930-402135f2c58d90022c3e66f9b00d23ac
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/indice-medio-pagamenti-1-trim-2026-lettera-484734-31-930-78e9aeca10d845c2bedd89b0715cac67
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

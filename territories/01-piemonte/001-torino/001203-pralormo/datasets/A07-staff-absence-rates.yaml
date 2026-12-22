@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pralormo"
+landing_page: https://www.comune.pralormo.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pralormo.to.it/it-it/download/tassi-assenza-personale-2026-terzo-trimestre-519542-31-1098-2199412a79a7d1d7e5ea348e017a2dbe
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pralormo.to.it/it-it/download/tassi-assenza-personale-2026-secondo-trimestre-503377-31-1098-0fbc51f6f9b2a87efed0e2585f4c39ab
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pralormo.to.it/it-it/download/tassi-assenza-personale-2026-primo-trimestre-503375-31-1098-ebbd7c19168e726b1c3afda7b11a60f0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bosia"
+landing_page: https://www.comune.bosia.cn.it/Menu?IDDettaglio=107540
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bosia.cn.it/portals/1303/SiscomArchivio/8/triennale2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bosia.cn.it/portals/1303/SiscomArchivio/8/triennale2023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.bosia.cn.it/portals/1303/SiscomArchivio/8/02-2022-00038-00037.pdf
+        declared_format: PDF
+      - url: https://www.comune.bosia.cn.it/portals/1303/SiscomArchivio/8/2022-000055-3.PDF
+        declared_format: PDF
+      - url: https://www.comune.bosia.cn.it/portals/1303/SiscomArchivio/8/2022-000019-1.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Approvazione contabilità finale - CUP D47H16001710009'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

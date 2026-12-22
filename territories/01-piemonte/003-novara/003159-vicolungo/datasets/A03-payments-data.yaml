@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vicolungo"
+landing_page: https://www.comune.vicolungo.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.vicolungo.no.it/it-it/download/attestazione-art-41-anno-2025-473398-31-87-307c225fe2ac17ef2f0aebb75707a09a
+        declared_format: PDF
+      - url: https://www.comune.vicolungo.no.it/it-it/download/pagamenti2025-comune-di-vicolungo-473396-31-87-2cc13b81deeceee37a2f7a5782d5e5e3
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.vicolungo.no.it/it-it/download/dati-sui-pagamenti-2024-420514-31-87-076f888485e3b66a4520ee037506095f
+        declared_format: CSV
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.vicolungo.no.it/it-it/download/dati-sui-pagamenti-2023-386559-31-87-f9bdd5feebfcd3d412e422d75aae3ad8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rossa"
+landing_page: https://www.comune.rossa.vc.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.rossa.vc.it/it-it/download/carta-acclivita-527179-31-313-068f2eb678949974315f9edcc9138a2d
+        declared_format: null
+      - url: https://www.comune.rossa.vc.it/it-it/download/carta-dei-vincoli-527216-31-313-1d6dfa6553fb97bb60247ab5ad25eb99
+        declared_format: null
+      - url: https://www.comune.rossa.vc.it/it-it/download/carta-di-sintesi-idoenita-urbanistica-utilizzazione-del-suolo-527218-31-313-e315426b69288f29d2adfe669d5d5c01
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

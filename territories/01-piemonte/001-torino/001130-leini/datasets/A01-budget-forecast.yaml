@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Leini'"
+landing_page: https://trasparenza.comune.leini.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-cc-n-30-12-2025-107048-14-1025-578b27186b25d05648b299709b1aafd5
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/bilancio-unico-di-previsione-2026-2028-107049-14-1025-f9f5e44aa679f7ea0d34ce6ea3366bfc
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/parere-revisori-107050-14-1025-ac06a77e5fff64444f5f96ca4f5f5aa0
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/bilancio-2025-2027-g-c-n-249-del-13-11-2024-appr-bilancio-di-previsione-pdf-89064-14-1025-27898eea0a331ae6f7bffc718db4e6ad
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/bilancio-2025-2027-g-c-n-249-del-13-11-2024-appr-bilancio-di-previsione-allegato-1-pdf-89065-14-1025-f1c9f11e8bfda0bbb9106c999cae984e
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/bilancio-2025-2027-g-c-n-249-del-13-11-2024-appr-bilancio-di-previsione-allegato-2-pdf-89066-14-1025-dca1907b5776fcdd4e24773ce5c1dd4c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/bilancio-delibera-cc-n-68-del-27-12-2023-81156-14-1025-0e84b573a268f57a5a3de071c48dc6cf
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/prcc-2023-00064-a1-81157-14-1025-e8805abf26e5b1576358f68a5164380c
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/prcc-2023-00064-a2-81158-14-1025-ee7fc081c1287eeec2e450aabf97195b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

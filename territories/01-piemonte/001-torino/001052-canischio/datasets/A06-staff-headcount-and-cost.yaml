@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Canischio"
+landing_page: https://www.comune.canischio.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.canischio.to.it/it-it/download/delibera-gc-20-2026-approvazione-piao-2026-2028-483263-31-947-129bd4721804efe30438927d2c9b865c
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/piao-2026-2028-pdf-483264-31-947-1bb8a78f93d0ebf3c4c05abd78f2d810
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/sottosezione-performance-allegato-a-pdf-483267-31-947-f93f6f2e972f62454ab6be9acaea286f
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.canischio.to.it/it-it/download/delibera-gc-n-15-2025-430621-31-947-60de7fe22e4ab2711625567039f18639
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/piao-2025-2027-430623-31-947-18a3dd15a1f832559039a75c5cb5d2c6
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/sottosezione-performance-allegato-a-430624-31-947-9498eab5cae49a0dcd8bc8ec071a2565
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.canischio.to.it/it-it/download/dgc-n-15-2024-approvazione-piao-2024-2026-372570-31-947-d33f756863c9ad0df5f9fa00d7175227
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/piao-2024-2026-372571-31-947-2e0627b796544075a8b2373da13024a7
+        declared_format: PDF
+      - url: https://www.comune.canischio.to.it/it-it/download/sottosezione-performance-allegato-a-372572-31-947-de55d4cc1c2e63b7cf195f86fa7c4313
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

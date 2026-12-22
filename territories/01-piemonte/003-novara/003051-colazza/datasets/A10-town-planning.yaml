@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colazza"
+landing_page: https://www.comune.colazza.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.colazza.no.it/it-it/download/norme-tecniche-di-attuazione-100601-31-29-fe5bff10c2361aec6e734f8d96b629de
+        declared_format: PDF
+      - url: https://www.comune.colazza.no.it/it-it/download/regolamento-edilizio-100602-31-29-93da1bf6e525f1715d7cf8e741d42f53
+        declared_format: PDF
+      - url: https://www.comune.colazza.no.it/it-it/download/tavola-2-prg-100580-31-29-1c0857e2eba0641fe843d2139c449b2a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

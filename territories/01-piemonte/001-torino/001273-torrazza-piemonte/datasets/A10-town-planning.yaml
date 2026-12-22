@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torrazza Piemonte"
+landing_page: https://www.comune.torrazzapiemonte.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/allegato-4-372309-31-1168-8cf2d0aa6c8901504cb325f2241cdc71
+        declared_format: PDF
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/allegato-5-372310-31-1168-ef273027c09c05bd53c6996781cb7056
+        declared_format: PDF
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/allegato-a1-372306-31-1168-9ec20e8b3694849f32b60ef2a0cb7c94
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

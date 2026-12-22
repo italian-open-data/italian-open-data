@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Terdobbiate"
+landing_page: https://www.comune.terdobbiate.no.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/dup-2027-2029-108842-14-80-76802ee9a11f7ce74a07a4af1bb077ae
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/bilancio-di-previsione-2026-2028-97861-14-80-6dd950cf0d54d8c76f3c56e7de7a2390
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/bilancio-di-previsione-2026-2028-nota-integrativa-97862-14-80-7cec29631ad1567537484e4b434ed71b
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/bilancio-di-previsione-2026-2028-entrate-2026-dpcm-2016-97863-14-80-0c41c067e84240490496f98ed7cbbdb3
+        declared_format: CSV
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/bilancio-di-previsione-2025-2027-87562-14-80-61bc42fb8c74095a16256130c18570ce
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/bilancio-di-previsione-2025-2027-nota-integrativa-87561-14-80-ebbf5c30c48cd7acc26fc9138d9d0df5
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/bilancio-di-previsione-2025-2027-entrate-2025-dpcm-2016-87563-14-80-dc3b72e7a12d07c97372b79591034d78
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

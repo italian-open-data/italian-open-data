@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Terdobbiate"
+landing_page: https://www.comune.terdobbiate.no.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/programma-di-previsione-e-prevenzione-dei-rischi-analisi-e-dati-territoriali-127572-31-80-34e4500b64935c47a2db114922c73868
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/programma-di-previsione-e-prevenzione-i-rischi-127573-31-80-791510c6e04deaccd4a00a5326aa1384
+        declared_format: PDF
+      - url: https://www.comune.terdobbiate.no.it/it-it/download/programma-di-previsione-e-prevenzione-dei-rischi-bersagli-e-risorse-127574-31-80-28862541b44fffcf0427fa0cea93b529
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

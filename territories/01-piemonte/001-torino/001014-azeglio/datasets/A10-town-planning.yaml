@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Azeglio"
+landing_page: https://www.comune.azeglio.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.azeglio.to.it/it-it/download/nta-norme-tecniche-di-attuazione-418725-31-909-d81e9690c38ea9721c488c5e77c91a74
+        declared_format: PDF
+      - url: https://www.comune.azeglio.to.it/it-it/download/tavola-1-var-planimetria-generale-1-5000-418704-31-909-6c797c536e25f5e8c8073b8b5dcdc45a
+        declared_format: PDF
+      - url: https://www.comune.azeglio.to.it/it-it/download/tavola-1-1-var-planimetria-generale-usi-civici-1-5000-418705-31-909-56f1cfb9afa05bf45c0124275ba88db4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

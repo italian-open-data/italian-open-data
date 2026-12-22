@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caltignaga"
+landing_page: https://www.comune.caltignaga.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.caltignaga.no.it/it-it/download/b1-allegati-relazione-geologica-410842-31-16-3ec9a5204a107876f2f8a4f7e2f59432
+        declared_format: null
+      - url: https://www.comune.caltignaga.no.it/it-it/download/controdeduzioni-410839-31-16-493c3261148ce8f024604db9fa122efa
+        declared_format: null
+      - url: https://www.comune.caltignaga.no.it/it-it/download/e-nta-410840-31-16-744329eb45bb0c65e16870653d38d502
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

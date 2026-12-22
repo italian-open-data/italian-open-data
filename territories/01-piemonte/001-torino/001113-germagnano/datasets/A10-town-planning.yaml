@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Germagnano"
+landing_page: https://www.comune.germagnano.to.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.germagnano.to.it/it-it/download/sd-color-of14020413170-pdf-24151-31-1008-414680f3d362e8127b566d1e70ea5870
+        declared_format: PDF
+      - url: https://www.comune.germagnano.to.it/it-it/download/norme-tecniche-di-attuazione-del-p-r-g-c-134343-9-1008-ee2e4839fb64fdae88cc754cd7aeb1a0
+        declared_format: PDF
+      - url: https://www.comune.germagnano.to.it/it-it/download/regolamento-approvato-dcc-25-2018-pdf-23818-5-1008-10e7f141313f6b1f1096dac208ea670e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

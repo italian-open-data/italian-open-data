@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ribordone"
+landing_page: https://www.comune.ribordone.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/delibera-cc-2022-00007-255326-31-1107-4981b448a6376659352431b372c6cc6a
+        declared_format: PDF
+      - url: https://www.comune.ribordone.to.it/it-it/download/dups-cc-2022-00007-a9-255327-31-1107-ddca8bc768244127e64a9dcfe808f5a1
+        declared_format: PDF
+      - url: https://www.comune.ribordone.to.it/it-it/download/pb-2022-2023-255328-31-1107-30940457844c6a312932731e39afd9bd
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

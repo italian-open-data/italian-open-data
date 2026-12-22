@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monasterolo di Savigliano"
+landing_page: https://www.comune.monasterolodisavigliano.cn.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/deliberazione-di-consiglio-comunale-205030-31-773-f19fee61a25fcc54a33581443b0e69ad
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/piano-205029-31-773-d7c62a948fadc5fa6bbf76e32b12d634
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/deliberazione-di-consiglio-comunale-200145-31-773-5087f7db0ff5df9c202b944de0c05464
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

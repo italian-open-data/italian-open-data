@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sozzago"
+landing_page: https://www.comune.sozzago.no.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.sozzago.no.it/it-it/download/cc09-allegato-com-9-no-estratto-pipc-pdf-28244-31-78-431efc8aef71eb5d56a65cdbce765d33
+        declared_format: PDF
+      - url: https://www.comune.sozzago.no.it/it-it/download/delibera-249529-31-78-081de38945fc7fe52f0c2b83f088646d
+        declared_format: PDF
+      - url: https://www.comune.sozzago.no.it/it-it/download/pef-249531-31-78-ad74834cb35da278ed1d498f8706c4e7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

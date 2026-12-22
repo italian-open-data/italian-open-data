@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vialfre'"
+landing_page: https://www.comune.vialfre.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vialfre.to.it/it-it/download/programma-fabbisogno-personale-2023-2025-dup-pdf-313866-31-1191-294fc04f833942c123cf77f4ed316c3a
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.vialfre.to.it/it-it/download/programma-fabbisogno-personale-2022-2024-dup-pdf-313865-31-1191-34f41bd1c1fb265c78c97cfa64be04d6
+        declared_format: PDF
+      - url: https://www.comune.vialfre.to.it/it-it/download/piao-2022-2024-277161-31-1191-c2d7ae984686df5abf2eb7958d59dbb9
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.vialfre.to.it/it-it/download/programma-fabbisogno-personale-2021-2023-dup-pdf-313864-31-1191-002730479b13ea6093fb770413843af6
+        declared_format: PDF
+      - url: https://www.comune.vialfre.to.it/it-it/download/costo-personale-tempo-indeterminato-2021-pdf-313852-31-1191-a3fec46c14a82cadcc19a16d0493c1f4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nibbiola"
+landing_page: https://www.comune.nibbiola.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.nibbiola.no.it/it-it/download/dati-pagamenti-ii-trimestre-2025-452080-31-57-dd7eb8d6b1a35eba11173d9e0ba47ffd
+        declared_format: CSV
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.nibbiola.no.it/it-it/download/pagamenti2025-comune-di-nibbiola-csv-430659-31-57-bb132ea43e9635297284d6207aca3505
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.nibbiola.no.it/it-it/download/pagamenti2024-comune-di-nibbiola-3-csv-420811-31-57-5be7ffbfdb923e4ae5fa6ec43523c40b
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

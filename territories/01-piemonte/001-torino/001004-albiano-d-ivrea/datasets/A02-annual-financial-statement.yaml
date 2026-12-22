@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albiano d'Ivrea"
+landing_page: https://www.comune.albianodivrea.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/allegati-104799-14-899-b26afcd348301bbb2496ecf0ea636d6a
+        declared_format: ZIP
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/parere-revisore-dei-conti-104800-14-899-856d8019418666e24d11bba7f9a15e60
+        declared_format: null
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/deliberazione-cc-n-7-2026-104801-14-899-82bfb0abc22ae44579346c68e7d84849
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garbagna Novarese"
+landing_page: https://www.comune.garbagna.no.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/1-trim-2025-443331-31-38-bbd182bdd311bc22fe955eb408eb31bc
+        declared_format: XLSX
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/4-trim-2024-443306-31-38-46737152e1472f37673c7059f24bee3a
+        declared_format: XLSX
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.garbagna.no.it/it-it/download/3-trim-2024-443304-31-38-3273ddd655f9cdf73e4eb5b281319cfe
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

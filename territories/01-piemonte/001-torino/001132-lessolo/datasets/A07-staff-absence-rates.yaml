@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lessolo"
+landing_page: https://www.comune.lessolo.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.lessolo.to.it/it-it/download/tassi-di-assenza-1-trimestre-2025-441747-31-1027-469c789dc53bb7a22ce682581ebff744
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.lessolo.to.it/it-it/download/tassi-di-assenza-anno-2024-441619-31-1027-7532fbc918baa08ba53aa7a48383f957
+        declared_format: PDF
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.lessolo.to.it/it-it/download/tassi-di-assenza-2022-pdf-327635-31-1027-ba671c098097d9abee29e808fe82d7e9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

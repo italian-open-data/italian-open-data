@@ -3,14 +3,24 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castello di Annone"
+landing_page: https://www.comune.castellodiannone.at.it/Menu?IDDettaglio=138069
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/CdA%20DCC%2016%20del%2030_07_26%20DUPS27_29PianoOOPP.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/CdADGC30del26_06_2021SostSerramentiPlessoscolasticoProgDefEsec.pdf
+        declared_format: PDF
+      - url: https://www.comune.castellodiannone.at.it/portals/1462/SiscomArchivio/8/CdADGC34del10_07_2021CentraleTermicaProgDefEsec.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. 5 more publications whose title gives no period, e.g. 'Progetto asfaltatura strade'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

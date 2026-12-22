@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgofranco D'Ivrea"
+landing_page: https://www.comune.borgofranco.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/assenze-del-personale-iii-trimestre-2026-pdf-519860-31-925-c02988720850faa74de5bca88a06f03c
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/assenze-personale-2-trim-2026-pdf-503175-31-925-c031af9e21e0767b85d0cea513c8cf2a
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.borgofranco.to.it/it-it/download/1-trimestre-pdf-484504-31-925-1f20cc4e2e0b5d9adeecc70fbe305c94
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

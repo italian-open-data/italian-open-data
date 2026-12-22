@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Giaglione"
+landing_page: https://www.comune.giaglione.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/delibera-approvazione-piao-2026-2028-484201-31-1009-38a6d1b0739d65578bb2b046076413a3
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/piao-2026-2028-484202-31-1009-99a6a620b7bf7d873eafa4f954275f24
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/piao-2025-2027-437253-31-1009-84533ffc8e94127d46d01c2131a7b3fd
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/delibera-gc-approvazione-piao-2025-2027-437328-31-1009-768c607f2eabffd5487b01f9a8e8aba4
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/piao-2025-2027-piano-delle-performance-437327-31-1009-5c15eaee13af701ae05cfe44c477dbff
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.giaglione.to.it/it-it/download/piao-2024-2026-437255-31-1009-1e8a0f0843dd877d5913b82bd5c012cb
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/delibera-gc-20-24-approvazione-piao-2024-2026-380287-31-1009-4be6a48bd8f1a0f6184bb98aa42efae2
+        declared_format: PDF
+      - url: https://www.comune.giaglione.to.it/it-it/download/piao-2024-2026-piano-delle-performance-2024-380288-31-1009-a9d635e18e7821c7c150147bce1358cf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

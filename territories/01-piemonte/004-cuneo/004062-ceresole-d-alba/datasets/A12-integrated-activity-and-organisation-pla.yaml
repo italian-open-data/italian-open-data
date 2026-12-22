@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceresole d'Alba"
+landing_page: https://www.comune.ceresoledalba.cn.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/piao-2026-2028-480718-31-707-c162072833db287cb8b01c53445ac578
+        declared_format: PDF
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/all-1-480719-31-707-33f929376b7a1b22d881099ae601ea87
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/all-1-430641-31-707-ab7daf7c3fa05ea779b4ffa099f2d905
+        declared_format: PDF
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/piao-2025-2027-430640-31-707-c3b96684fb92a1c9f66c4e4e9d76a264
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/piao-2024-2026-383523-31-707-b690855b18035911daca252ac84881b6
+        declared_format: PDF
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/all-1-1-383526-31-707-3fdc039ef9f783cbf48e8d14456b7ca5
+        declared_format: XLSX
+      - url: https://www.comune.ceresoledalba.cn.it/it-it/download/all-1-2-383527-31-707-4ea601a5d0f9f83c2254d00ba5a07707
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

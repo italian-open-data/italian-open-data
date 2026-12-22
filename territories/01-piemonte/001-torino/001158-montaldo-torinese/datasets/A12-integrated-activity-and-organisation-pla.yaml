@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montaldo Torinese"
+landing_page: https://www.comune.montaldotorinese.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/allegato-alla-delibera-g-c-n-8-del-18-02-2026-piano-integrato-di-attivita-e-organizzazione-piao-2-486993-31-1053-caaabc983fd24de26c5b566b35d156f4
+        declared_format: PDF
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/delibera-gc-n-8-del-18-02-2026-approvazione-piao-2026-2028-483320-31-1053-b9fbf986836feb318049a8584728303f
+        declared_format: PDF
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-483321-31-1053-1b6b9e9ca60f2ad0ea724f0747e24712
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/allegato-alla-delibera-g-c-n-18-del-28-03-2025-piano-integrato-di-attivita-e-organizzazione-piao-475060-31-1053-2fd44e247f994fe6f691189556bb734a
+        declared_format: PDF
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/delibera-gc-n-18-del-28-03-2025-431547-31-1053-4e54435a6f8eeb0dd3e843644f531b58
+        declared_format: PDF
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2025-2027-431548-31-1053-785d138d111e1c4a1f05751e676cfa7a
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/delibera-gc-15-del-22-03-2023-390928-31-1053-e430b7d2c1894783a244dc4bedc49ddd
+        declared_format: PDF
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/allegato-piao-390929-31-1053-1ff56d793986553d346a059b6d157aed
+        declared_format: PDF
+      - url: https://www.comune.montaldotorinese.to.it/it-it/download/parere-del-revisore-piao-390930-31-1053-eb6ba87e8e5e31b9b61b2328c311e1dc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

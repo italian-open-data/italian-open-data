@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Volpiano"
+landing_page: https://www.comune.volpiano.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.volpiano.to.it/it-it/download/volpiano-dichiarazione-3-trim-2026-pdf-519082-31-1209-f02a8d57564b4879ab3daefcc0b1cd2e
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.volpiano.to.it/it-it/download/volpiano-dichiarazione-2-trim-2026-pdf-502419-31-1209-ccad7b17872c3d0fb38b90d536da1d45
+        declared_format: PDF
+      - url: https://www.comune.volpiano.to.it/it-it/download/volpiano-certificazionetempipagamentodcpm22-9-14trim2-2026-xlsx-502420-31-1209-0f3bb285d166aa7ef81a04aadc6bfa89
+        declared_format: XLSX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.volpiano.to.it/it-it/download/volpiano-dichiarazione-1-trim-2026-pdf-485259-31-1209-7eecd1d7f6bd7b9f5a643eb5412bbd3e
+        declared_format: PDF
+      - url: https://www.comune.volpiano.to.it/it-it/download/volpiano-certificazionetempipagamentodcpm22-9-14trim1-2026-xlsx-485260-31-1209-ec9de364c39bdc20c0d0ed3e8f83d3a4
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

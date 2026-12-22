@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Val di Chy"
+landing_page: https://www.comune.valdichy.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.valdichy.to.it/it-it/download/allegato-piano-triennale-2023-2025-352552-31-1347-18fae1c771064177e5c30d47079bca49
+        declared_format: PDF
+      - url: https://www.comune.valdichy.to.it/it-it/download/delibera-piano-triennale-opere-pubbliche-2023-2025-352551-31-1347-ac9ac32d51c678ae9b1d982bd4c5187f
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.valdichy.to.it/it-it/download/allegato-piano-triennale-2022-2024-352557-31-1347-ce255b584715aaf69e45dffca2388721
+        declared_format: PDF
+      - url: https://www.comune.valdichy.to.it/it-it/download/delibera-piano-triennale-opere-pubbliche-2022-2024-352555-31-1347-53915a3b5924d727e0d76e532b1d3885
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.valdichy.to.it/it-it/download/dcp-14-gen-2020-0-pdf-421950-31-1347-1481d73b4cfe0501dfe067179c1ee850
+        declared_format: PDF
+      - url: https://www.comune.valdichy.to.it/it-it/download/dcp-14-gen-2020-0-pdf-421949-31-1347-95bf05f0fddca617d9ac10951bcda9df
+        declared_format: PDF
+      - url: https://www.comune.valdichy.to.it/it-it/download/dcp-14-gen-2020-0-pdf-421948-31-1347-eedd8a6d36809a8c9f52ad813582aba4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

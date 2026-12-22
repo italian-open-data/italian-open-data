@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Aglie'"
+landing_page: https://www.comune.aglie.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/stato-patrimoniale-2023-391487-31-896-46b1f7ddda4f68cafe57c127748d07e4
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/stato-patrimoniale-2022-391485-31-896-9829bd1ab9e7c28012f4be9b4414852a
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.aglie.to.it/it-it/download/stato-patrimoniale-2021-391488-31-896-d2404423d9669a9da6f29f5a9410765c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

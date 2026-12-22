@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pratiglione"
+landing_page: https://www.comune.pratiglione.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pratiglione.to.it/it-it/download/costo-personale-2024-444691-31-1102-1b6710aa241dda4fc4a8b464e3976ccf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pratiglione.to.it/it-it/download/conto-annuale-del-personale-anno-2023-443318-31-1102-6e7ed3998232f3283d77c49b3e02ef01
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pratiglione.to.it/it-it/download/conto-annuale-del-personale-anno-2022-443317-31-1102-f9bc7bdb517430326cc3385f1eff58e3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

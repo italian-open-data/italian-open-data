@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ormea"
+landing_page: https://www.comune.ormea.cn.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/delibera-approvazione-rendiconto-2025-103530-14-800-d7340048189e38e5825248e301d17009
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/piano-degli-indicatori-103531-14-800-273f5b34f8b7286681e355c159246566
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/relazione-al-rendiconto-della-gestione-103532-14-800-092e6cf89707aa41cb11d1d2a8560347
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/rendiconto-2024-90861-14-800-f9179fea7d77245046781cab05596e8c
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/stato-patrimoniale-2024-90863-14-800-12d511aebaeeb5f33a920c9f74d7696a
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/relazione-al-rendiconto-2024-90864-14-800-e1409c580a65a7bb039115fc0cab812c
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/piano-degli-indicatori-rendiconto-2023-88132-14-800-4fab532b4efdf69c840a8fa599af1ddb
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/rendiconto-2023-88130-14-800-29f056228ac556bdda71c52cd03affae
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/relazione-al-rendiconto-2023-88131-14-800-fa3cf04d8312592680ed316e9141fd3a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

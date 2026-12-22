@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Leini'"
+landing_page: https://trasparenza.comune.leini.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/elenco-beni-confiscati-480237-31-1025-0aa6ce6250fcb8ce8dfd83b6a077e921
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/elenco-beni-confiscati-431836-31-1025-8c89abad14c3f9b0122cbf6b88b02729
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/elenco-beni-confiscati-382746-31-1025-ae4ee1e269e3f91e4e9d4a3f7a2cc3c1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Elenco fabbricato comunali · Anni precedenti'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

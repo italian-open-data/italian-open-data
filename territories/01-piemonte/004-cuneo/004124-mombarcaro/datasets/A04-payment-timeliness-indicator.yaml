@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mombarcaro"
+landing_page: https://www.comune.mombarcaro.cn.it/Menu?IDDettaglio=125303
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.mombarcaro.cn.it/portals/1397/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20PAGAMENTI.pdf
+        declared_format: PDF
+      - url: https://www.comune.mombarcaro.cn.it/portals/1397/SiscomArchivio/8/INDICATORE%20DEBITI%20E%20IMPRESE.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.mombarcaro.cn.it/portals/1397/SiscomArchivio/8/Debito_e_imprese_creditrici_2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.mombarcaro.cn.it/portals/1397/SiscomArchivio/8/Indicatore%20annuale%20di%20tempestivit%20-%20anno%202025.pdf
+        declared_format: PDF
+      - url: https://www.comune.mombarcaro.cn.it/portals/1397/SiscomArchivio/8/modello_stock_mombarcaro_2025.pdf
+        declared_format: PDF
+  - period: "2024-Q1"
+    distributions:
+      - url: https://www.comune.mombarcaro.cn.it/portals/1397/SiscomArchivio/8/INDICATORE%20TEMPESTIVITA%20PAGAMENTI%202024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

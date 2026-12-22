@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vialfre'"
+landing_page: https://www.comune.vialfre.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.vialfre.to.it/it-it/download/pubblicazione-pagamenti-3-trimestre-pdf-525088-31-1191-fe83816e69b786b0fe3a51a4218a22b6
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.vialfre.to.it/it-it/download/pubblicazione-pagamenti-2-trimestre-pdf-525087-31-1191-b17a17388c6a08c2bb6b0b158c2f9557
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.vialfre.to.it/it-it/download/pubblicazione-pagamenti-1-trimestre-pdf-525086-31-1191-ceb3a1e4dc1ff8fb4a8386f9cf508b4b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

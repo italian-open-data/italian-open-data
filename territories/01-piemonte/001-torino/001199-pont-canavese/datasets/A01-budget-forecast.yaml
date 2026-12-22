@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pont Canavese"
+landing_page: https://www.comune.pontcanavese.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/bilancio-di-previsione-2026-2028-entrata-98998-14-1094-7a2a0e48522bb29e6f59dd7950a643e3
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/bilancio-di-previsione-2026-2028-spesa-99000-14-1094-fba19eb7a3779e1c4c8eddcf048f85e1
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/bilancio-di-previsione-2026-2028-riepiloghi-titoli-entrata-99002-14-1094-5af05c338fb1d0940ef6806e137db8fd
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/bilancio-di-previsione-2025-2027-entrata-88587-14-1094-46ea2e228794e0939e05bda9472456bd
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/bilancio-di-previsione-2025-2027-spesa-88588-14-1094-6b438d66657bd57b55cfeddbd32006d4
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/bilancio-di-previsione-2025-2027-riepiloghi-titoli-entrata-88589-14-1094-1d2566348526fcdfd8826b4786cdc721
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/bilancio-di-previsione-2024-2026-entrata-82468-14-1094-558609b372c87e3023894391089e6135
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/bilancio-di-previsione-2024-2026-spesa-82469-14-1094-df4ba235700803427046eac7001b7a28
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/bilancio-di-previsione-2024-2026-riepilogo-titoli-entrata-82470-14-1094-92d8d7c13fcc15beeafabaad14cb2905
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

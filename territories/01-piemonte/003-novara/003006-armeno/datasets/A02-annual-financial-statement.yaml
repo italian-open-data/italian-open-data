@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Armeno"
+landing_page: https://www.comune.armeno.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/rendiconto-2022-68067-14-3-cc5df963ee02b0e12258e43fa1219040
+        declared_format: ZIP
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/rendiconto-2021-58619-14-3-4575e35577e97aa11b2472a92bdee494
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

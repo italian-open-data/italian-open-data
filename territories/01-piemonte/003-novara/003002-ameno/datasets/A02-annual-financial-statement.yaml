@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ameno"
+landing_page: https://www.comune.ameno.novara.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-giunta-comunale-n-7-del-28-01-2026-approvazione-preconsuntivo-per-utilizzo-di-quo-99125-14-2-f58d1dadc6fcb189d1d1acb5d7f9daa5
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-giunta-comunale-n-41-del-08-04-2026-proposta-di-rendiconto-esercizio-finanziario-102393-14-2-b6afef3e00b6569daf9d9f0e33506605
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-consiglio-comunale-n-9-del-29-04-2026-approvazione-rendiconto-esercizio-finanziar-102392-14-2-2c8ade87a533c79ebbacfbc6a54ba640
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-consiglio-comunale-n-12-del-30-04-2025-approvazione-rendiconto-esercizio-finanzia-90783-14-2-92a1fb5fe0d416e119116ac70fd76acc
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-giunta-comunale-n-35-del-09-04-2025-proposta-di-rendiconto-esercizio-finanziario-90450-14-2-85a4bd1ee58eca99066ff145d225b4e0
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/relazione-al-rendiconto-della-gestione-esercizio-2024-90784-14-2-64ec6be089ed7c1d8cf6210ecfffd182
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-del-commissario-prefettizio-con-poteri-della-giunta-comunale-n-27-dell-8-04-2024-pro-84674-14-2-bd63e6358f1b7b5d8d371d7df79063a8
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-del-commissario-prefettizio-con-poteri-del-consiglio-comunale-n-6-del-30-04-2024-app-84778-14-2-c76aa76c05ed9997b68cc7227085458f
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/relazione-al-rendiconto-della-gestione-esercizio-2023-82400-14-2-f5144ffa0d5029c0b7ede8292e51926e
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

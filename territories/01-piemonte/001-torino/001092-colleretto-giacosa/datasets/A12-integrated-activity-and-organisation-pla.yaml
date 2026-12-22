@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colleretto Giacosa"
+landing_page: https://www.comune.collerettogiacosa.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/deliberazione-piao-2026-2028-490538-31-987-4ea51ded161d673749a976b5d449053c
+        declared_format: PDF
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/piao-2026-2028-490539-31-987-1e3e0d5985c8496f1239e37865a7f2ca
+        declared_format: PDF
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/deliberazione-piao-2026-2028-490536-31-987-1d46ad91112ab10e4e93c548fa9d6bee
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/delibera-approvazione-piao-425441-31-987-d5cdd5f7e9d03ddbe4a7056a6e013a67
+        declared_format: PDF
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/piao-2025-2027-425442-31-987-d945a14b485bf7568bf961d707dbc6fa
+        declared_format: PDF
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/delibera-approvazione-piao-425439-31-987-a0db32a11f3ab550b549a4008b1a8d52
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/all-a-obblighi-di-pubblicazione-aggiornati-2024-376040-31-987-3fcfdc5db0deaca10cab6485deb512c8
+        declared_format: PDF
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/all-b-limite-spesa-personale-376041-31-987-e0da6b974b2531f9d761c5361e260f62
+        declared_format: PDF
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/all-c-cap-assunzionale-2024-376042-31-987-7fc98fa0b099a13c3199adf973be8b5c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vicolungo"
+landing_page: https://www.comune.vicolungo.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vicolungo.no.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-483458-31-87-f671f09896e36347f88d18cdf6253121
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vicolungo.no.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2025-2027-427177-31-87-17017984552969e9169906481de52685
+        declared_format: PDF
+      - url: https://www.comune.vicolungo.no.it/it-it/download/dotazione-organica-da-conto-annuale-2025-dati-2024-478282-31-87-d6c560f6e9f4bf2524d97a52c29cc701
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vicolungo.no.it/it-it/download/piao-piano-integrato-di-attivita-e-organizzazione-2024-2026-372481-31-87-d5d7a84f5d2178531785ed5d319fb910
+        declared_format: PDF
+      - url: https://www.comune.vicolungo.no.it/it-it/download/modello-2024-c-7980-1-raln-2-signed-pdf-506321-31-87-01312142c55305419e71cb897c16b98b
+        declared_format: PDF
+      - url: https://www.comune.vicolungo.no.it/it-it/download/dotazione-organica-da-conto-annuale-2024-dati-2023-449964-31-87-3854282e1b65c25fbc650e88db78c9f2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'n.07 del 02.03.2015 - Eccedenze personale.pdf · D.Lgs. 165/2001 art.33 soprannumero ed eccedenze di personale. Ricognizione. Determinazioni. - G.C. n.7 del 02.03.2015'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

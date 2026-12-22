@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carpignano Sesia"
+landing_page: https://www.comune.carpignanosesia.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/delibera-approvazione-426065-31-18-3c31112de78e9a6fb78a3def55bc9c26
+        declared_format: PDF
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/piao-426066-31-18-3b8254fb14c2a4201fb536c5fce1fec5
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/conto-annuale-del-personale-anno-2023-438755-31-18-a909101a799c1338b57a5e5c7f10e083
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/conto-annuale-del-personale-anno-2022-438754-31-18-def66e0d71e3f9080a8177c583303c82
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

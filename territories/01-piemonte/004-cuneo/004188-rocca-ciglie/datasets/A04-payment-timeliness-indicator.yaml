@@ -3,14 +3,24 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rocca Ciglie'"
+landing_page: https://www.comune.roccaciglie.cn.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.roccaciglie.cn.it/it-it/download/indicatore-tempestivita-pagamenti-4-trimestre-2023-369453-31-832-deb29adde8aec1f345b78e3192ef2700
+        declared_format: PDF
+      - url: https://www.comune.roccaciglie.cn.it/it-it/download/anno-2023-369455-31-832-33c95e0c47e7fc58e9590fd58ce34dd1
+        declared_format: PDF
+  - period: "2023-Q2"
+    distributions:
+      - url: https://www.comune.roccaciglie.cn.it/it-it/download/indicatore-tempestivita-pagamenti-2-trim-2023-336090-31-832-3f2abd6c1215fb45a7e89e6be419de36
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

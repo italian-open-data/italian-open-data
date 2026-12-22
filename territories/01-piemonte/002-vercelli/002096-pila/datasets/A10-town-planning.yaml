@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pila"
+landing_page: https://www.comune.pila.vc.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/regolamento-edilizio-144221-31-299-daa7a4d2318024fe7f2eeaeb7ee204a4
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/norme-tecniche-di-attuazione-154564-31-299-7eba6b3ba05fc7eecafaa6e32f566577
+        declared_format: PDF
+      - url: https://www.comune.pila.vc.it/it-it/download/tav-1-confini-comunali-125354-31-299-bc397852608269b05ecc0a363db1cdc8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

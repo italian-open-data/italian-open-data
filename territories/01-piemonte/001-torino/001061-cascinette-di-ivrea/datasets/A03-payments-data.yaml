@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cascinette di Ivrea"
+landing_page: https://www.comune.cascinette.to.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.cascinette.to.it/it-it/download/pagamenti-3-trimestre-2026-518612-31-956-c8e8e72c84a283e329cb10425cc69a4b
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.cascinette.to.it/it-it/download/pagamenti-2-trimestre-2026-518611-31-956-173a8d6fcb772975e7c10bc30503f6d3
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.cascinette.to.it/it-it/download/dati-sui-pagamenti-1-trimestre-2026-495127-31-956-41a08a328634bc812a582e9f23c2da67
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

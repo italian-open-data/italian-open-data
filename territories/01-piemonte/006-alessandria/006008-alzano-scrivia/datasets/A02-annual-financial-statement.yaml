@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alzano Scrivia"
+landing_page: https://www.comune.alzanoscrivia.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/approvazione-schema-di-rendiconto-esercizio-finanziario-2025-e-relazione-sulla-gestione-ai-sensi-deg-108256-14-342-573bd69adbe611a7d3f3b33d7a7d014c
+        declared_format: PDF
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/approvazione-del-rendiconto-della-gestione-per-l-esercizio-2025-ai-sensi-dell-art-227-d-lgs-n-26-106949-14-342-abd744a0a1698c5c14c7a5199b585adf
+        declared_format: PDF
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/conto-del-bilancio-2025-108257-14-342-2b731c8f51e36b3f4b21ff3d01cba541
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/approvazione-della-relazione-sulla-gestione-art-151-comma-6-e-art-231-comma-1-d-lgs-n-267-20-96016-14-342-088a495e0cbdd286fb3798daad0a82a2
+        declared_format: PDF
+      - url: https://www.comune.alzanoscrivia.al.it/it-it/download/relazione-al-rendiconto-96017-14-342-0a6674ebedda23f003d95199c3891a67
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Martino Canavese"
+landing_page: https://comune.sanmartinocanavese.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/ii-trimestre-2026-507256-31-1141-d78d8c76cd1387cd1c33585e6e7f095d
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/i-trimestre-2026-492057-31-1141-d3be1943f4101b23fd878b7ce426ee93
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://comune.sanmartinocanavese.to.it/it-it/download/iv-trimestre-2025-477188-31-1141-39e2ce91e4f49700f76d171bd46fe6d6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

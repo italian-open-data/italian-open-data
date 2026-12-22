@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ameno"
+landing_page: https://www.comune.ameno.novara.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-consiglio-comunale-n-34-del-17-12-2025-approvazione-schema-bilancio-di-previsione-97912-14-2-dae52ac5fc530730bac0a336b184101b
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-giunta-comunale-n-123-del-04-12-2025-approvazione-schema-bilancio-di-previsione-t-97394-14-2-d9b79879c335329d325958ff6b1eb019
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-consiglio-comunale-n-30-del-17-12-2025-approvazione-nota-di-aggiornamento-al-dups-97899-14-2-a699ee0d8d02b0e01975cc2082276378
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-consiglio-comunale-n-24-del-27-12-2024-esame-ed-approvazione-del-bilancio-di-prev-88267-14-2-305df8ba411187f1bd03ae7f7514a4dd
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-giunta-comunale-n-61-del-13-12-2024-approvazione-schema-di-bilancio-di-previsione-87426-14-2-8f74489f3130fcae33d86255a3a389b2
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-giunta-comunale-n-37-del-07-11-2024-variazione-al-bilancio-di-previsione-triennal-87167-14-2-e2770d0cf766da0d3ac8c21c84084936
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-del-commissario-prefettizio-con-i-poteri-del-consiglio-comunale-n-15-del-22-12-2023-78947-14-2-cc7cf3c03f9f14734f629ac42f1d3edf
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-del-commissario-prefettizio-con-poteri-di-giunta-comunale-n-58-del-06-12-2023-approv-78474-14-2-ca9e97a112b9a03acf814dc8ff5934b8
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

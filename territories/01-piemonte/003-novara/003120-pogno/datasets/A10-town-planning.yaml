@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pogno"
+landing_page: https://www.comune.pogno.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pogno.no.it/it-it/download/deliberazione-c-c-12-del-27-05-2002-approvazione-variante-n-01-2002-pdf-43060-31-66-492a2a19385eb204cde908d4f96be517
+        declared_format: PDF
+      - url: https://www.comune.pogno.no.it/it-it/download/deliberazione-c-c-1-del-28-02-2003-approvazione-variante-n-02-2002-pdf-43062-31-66-26574d0647dbc981ae337e060e9ce83a
+        declared_format: PDF
+      - url: https://www.comune.pogno.no.it/it-it/download/variante-n-1-2002-pdf-43061-31-66-ba09b5a03486b6fae8a6d89fdd057a51
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

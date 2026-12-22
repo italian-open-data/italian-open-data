@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Levone"
+landing_page: https://www.comune.levone.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.levone.to.it/it-it/download/delibera-g-c-26-2024-approvazione-schema-di-bilancio-di-previsione-2025-2027-93263-14-1028-6405724ef6577cccaafd6b1dbd980183
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/delibera-c-c-n-42-2024-approvazione-bilancio-di-previsione-2025-2027-93267-14-1028-d8ce120055c550ecaa72c7e0f1bed56b
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/d-g-c-39-2024-approvazione-dups-2025-2027-94572-14-1028-f1cd9aa6b3d1eb0f01341fef79a7f4e7
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.levone.to.it/it-it/download/delibera-g-c-58-2023-approvazione-schema-di-bilancio-2024-2026-93282-14-1028-9be58f95a5e6cb66559870f0da4fa5ec
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/delibera-c-c-n-33-2023-approvazione-bilancio-di-previsione-2024-2026-93283-14-1028-b1298825e0f7be4c969eb406913d8ef3
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/d-g-c-28-2023-approvazione-dups-2024-2026-94568-14-1028-e9b9c7ee7891054c743494e9e549f480
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Levone/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Levone/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Levone/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202023.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

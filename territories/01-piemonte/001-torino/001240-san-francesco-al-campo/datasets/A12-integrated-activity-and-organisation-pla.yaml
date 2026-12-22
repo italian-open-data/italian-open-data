@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Francesco al Campo"
+landing_page: https://www.comune.sanfrancescoalcampo.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/ptpct-2026-2028-dopo-ii-aggiornamento-528796-31-1135-073a7c2455d44256767f5a1917910696
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/deliberazione-gc-155-2026-di-approvazione-ii-aggiornamento-piao-2026-2028-528794-31-1135-deb6b629878163633be280934e2f02dd
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/ptpct-2026-2028-aggiornato-522781-31-1135-244acc19a456bbf8ddef382d873c238e
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/piao-2025-2027-425403-31-1135-8d5e5eabdf72c2c7d8af86cdf6bbe4df
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/allegato-a-schede-piano-performance-obiettivi-di-performance-2025-425404-31-1135-76bbc5ab6f6784c8ed563ea1931ceaf4
+        declared_format: ZIP
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/allegato-a-schede-piano-performance-progetti-2025-425405-31-1135-18f90d368bff2df55f79114ce0d1662d
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/piao-2024-2026-conferma-ptpct-2022-2024-364075-31-1135-9b7cf117a2034fb93f37fb83845aa2ae
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/all-a-al-piao-2024-2026-364076-31-1135-347d6556ce4baeb3d5b69c91ff7c8e7f
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/piao-2024-2026-cosi-come-aggiornato-con-g-c-n-8372024-364077-31-1135-8767b51d2ab888e92c19fa7389441e46
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

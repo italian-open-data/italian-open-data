@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rivarolo Canavese"
+landing_page: https://www.rivarolocanavese.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/3-trimestre-2026-certificazionedebiti-imprese-art29-518429-31-1112-80b9dafb1c006b5ef2283471559c07c4
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/3-trimestre-2026-itp-fatture-incluse-518450-31-1112-8331d7c557565d79b9270b13192971ae
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/3-trimestre-2026-tempo-medio-ponderato-di-pagamento-518426-31-1112-1ea87926c01eddf52cf675cfe5a322a2
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/2-trimestre-2026-certificazionedebiti-imprese-art29-503529-31-1112-9bd8441e20b1e7ab2faecd19698efaeb
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/2-trimestre-2026-itp-fatture-incluse-503636-31-1112-8dfd691b73150753dbf11b925d918fd7
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/2-trimestre-2026-tempo-medio-ponderato-di-pagamento-503526-31-1112-cf204d13edfd6f363a54096b87137d34
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.rivarolocanavese.it/it-it/download/1-trimestre-2026-certificazionedebiti-imprese-art29-485644-31-1112-cd927ce1087ae0ef4a753ba45c12417a
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/1-trimestre-2026-itp-fatture-incluse-485645-31-1112-32f76142be2ab5bbccb6d58d66209259
+        declared_format: PDF
+      - url: https://www.rivarolocanavese.it/it-it/download/1-trimestre-2026-tempo-medio-ponderato-di-pagamento-485646-31-1112-3779457ea07884b83a1c0eaa49ed9c1c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

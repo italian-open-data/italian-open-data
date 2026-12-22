@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalborgone"
+landing_page: https://www.comune.casalborgone.to.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.casalborgone.to.it/it-it/download/a-partire-dal-16-01-2022-determina-dd-40-a1822a-2022-del-14-01-2022-239308-31-955-2371f9179f7877ccb3cb584c87d2d7fe
+        declared_format: PDF
+      - url: https://www.comune.casalborgone.to.it/it-it/download/a-partire-dal-21-07-2022-determina-dd-2195-a1821a-2022-del-19-05-2022-269260-31-955-ccaba8650b0bb0f3344fc2ca4f3c5b13
+        declared_format: PDF
+      - url: https://www.comune.casalborgone.to.it/it-it/download/revoca-a-partire-dal-18-08-2022-determina-dirigenziale-dd-2532-a1821a-2022-del-16-08-2022-272141-31-955-f0bb635c1b1623be909380932132e20c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

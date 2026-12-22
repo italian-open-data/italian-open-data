@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pont Canavese"
+landing_page: https://www.comune.pontcanavese.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/conto-del-bilancio-gestione-entrata-103266-14-1094-cab063c4b357398051896e301474aec1
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/conto-del-bilancio-gestione-spesa-103267-14-1094-eb8c91be53b97de183077d0233994399
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/quadro-generale-riassuntivo-103268-14-1094-4b5a59c9b7dee58b152b1206bbf618ae
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/conto-del-bilancio-2024-gestione-entrata-90940-14-1094-3bb75cf17efeab668d54f34dd79fca13
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/conto-del-bilancio-2024-gestione-spesa-90941-14-1094-22d28a74e900d3746cb709a13257c4d3
+        declared_format: PDF
+      - url: https://www.comune.pontcanavese.to.it/it-it/download/quadro-generale-riassuntivo-90942-14-1094-e33ce506e58bb15cd6be2e15eb35e5a2
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

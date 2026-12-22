@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Reano"
+landing_page: https://www.comune.reano.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/rendiconto-di-gestione-anno-2022-77552-14-1106-eace3cf305bc633bf41252a64946ec89
+        declared_format: PDF
+      - url: https://www.comune.reano.to.it/it-it/download/allegati-77553-14-1106-f07d62642ee34c9a570b7825ff008416
+        declared_format: ZIP
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/rendiconto-di-gestione-anno-2021-77550-14-1106-f5ace1f3b501d128c74204dd8774b99e
+        declared_format: PDF
+      - url: https://www.comune.reano.to.it/it-it/download/allegati-77551-14-1106-a33856f79b126f888956a8c8085af939
+        declared_format: ZIP
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.reano.to.it/it-it/download/rendiconto-di-gestione-anno-2020-77548-14-1106-d7f752a310c821438e7423b3d956d573
+        declared_format: PDF
+      - url: https://www.comune.reano.to.it/it-it/download/allegati-77549-14-1106-e91c6932d5fa2b138a03848d7cf6a1eb
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ameno"
+landing_page: https://www.comune.ameno.novara.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/piano-triennale-della-prevenzione-della-corruzione-e-della-trasparenza-2026-2028-528942-31-2-550afc903bd72db32e1a7be0013f0e9c
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-della-giunta-comunale-n-32-del-30-03-2026-528938-31-2-03b8b5e6b76a7491ff020456250d67e4
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/allegato-alla-deliberazione-della-giunta-comunale-n-32-del-30-03-2026-528939-31-2-950d52c0c7d5c543a06fa09fc706b974
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-giunta-comune-n-85-del-01-10-2025-460047-31-2-b0ca430cdb529b7ab0f26fe6b6085787
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/allegato-alla-deliberazione-di-giunta-comune-n-85-del-01-10-2025-460049-31-2-ef0e2ad38f164ca966eacce2943edb94
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/allegato-alla-deliberazione-di-giunta-comune-n-85-del-01-10-2025-460048-31-2-8c058c49293bf26fb2b16ba331926eb9
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-del-commissario-prefettizio-con-poteri-della-giunta-comunale-n-28-del-15-04-2024-391550-31-2-792941a7259be01b4cc8eebb906e7e31
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/allegato-alla-deliberazione-del-commissario-prefettizio-con-poteri-della-giunta-comunale-n-28-del-1-391549-31-2-457934ec2f97329a8d8bdc353c1bc06b
+        declared_format: PDF
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-del-commissario-prefettizio-con-poteri-della-giunta-comunale-n-28-del-15-04-2024-391547-31-2-d0cbbe7a982e675c83dfad18058a45a5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

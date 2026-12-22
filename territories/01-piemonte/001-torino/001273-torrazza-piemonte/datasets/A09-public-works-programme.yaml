@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torrazza Piemonte"
+landing_page: https://www.comune.torrazzapiemonte.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/triennale-oo-pp-2026-allegato-dup-456239-31-1168-870439336bac067355bae734cc61554f
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/triennale-opere-pubbliche-2025-allegato-nota-di-aggiornamento-al-dup-449556-31-1168-42bab384020eace7c2b7b737e1fbc8d6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/variazione-triennale-pdf-378456-31-1168-9a670e1de61872f44f0728d816fbc06f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

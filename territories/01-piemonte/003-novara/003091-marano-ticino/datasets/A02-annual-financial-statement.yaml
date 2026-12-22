@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marano Ticino"
+landing_page: https://www.comune.maranoticino.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/relazione-della-giunta-sulla-gestione-2025-rendiconto-2025-106507-14-50-fbfef634fc88e24f589b84550c899295
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/relazionerendiconto118-definitiva-pdf-106617-14-50-bde1af37c6b546904c812b798606e775
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

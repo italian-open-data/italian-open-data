@@ -2,7 +2,7 @@
 
 # Territories
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC · [how scores are computed](../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 14:56 UTC · [how scores are computed](../docs/METHODOLOGY.md)
 
 | Municipality | Province | Size | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|---|---|---|
@@ -787,7 +787,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Scilla](18-calabria/080-reggio-calabria/080085-scilla/) | Reggio Calabria | small | 50.3 | 91.7 % | 40 % | 49 / 49 |
 | [Seminara](18-calabria/080-reggio-calabria/080086-seminara/) | Reggio Calabria | small | 57.8 | 83.3 % | 40 % | 50 / 50 |
 | [Serrata](18-calabria/080-reggio-calabria/080087-serrata/) | Reggio Calabria | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Siderno](18-calabria/080-reggio-calabria/080088-siderno/) | Reggio Calabria | medium | 44.2 | 72.7 % | 36.7 % | 46 / 46 |
+| [Siderno](18-calabria/080-reggio-calabria/080088-siderno/) | Reggio Calabria | medium | 43.9 | 72.7 % | 36.7 % | 43 / 43 |
 | [Sinopoli](18-calabria/080-reggio-calabria/080089-sinopoli/) | Reggio Calabria | small | – | – | 0 % | 0 / 0 |
 | [Staiti](18-calabria/080-reggio-calabria/080090-staiti/) | Reggio Calabria | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Stignano](18-calabria/080-reggio-calabria/080091-stignano/) | Reggio Calabria | small | 17.1 | 18.2 % | 36.7 % | 4 / 4 |
@@ -986,11 +986,11 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Castelvetere In Val Fortore](15-campania/062-benevento/062020-castelvetere-in-val-fortore/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Cautano](15-campania/062-benevento/062021-cautano/) | Benevento | small | – | – | 0 % | 0 / 0 |
 | [Ceppaloni](15-campania/062-benevento/062022-ceppaloni/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Cerreto Sannita](15-campania/062-benevento/062023-cerreto-sannita/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Cerreto Sannita](15-campania/062-benevento/062023-cerreto-sannita/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Circello](15-campania/062-benevento/062024-circello/) | Benevento | small | – | – | 0 % | 0 / 0 |
 | [Colle Sannita](15-campania/062-benevento/062025-colle-sannita/) | Benevento | small | – | – | 0 % | 0 / 0 |
-| [Cusano Mutri](15-campania/062-benevento/062026-cusano-mutri/) | Benevento | small | – | – | 0 % | 0 / 0 |
-| [Dugenta](15-campania/062-benevento/062027-dugenta/) | Benevento | small | – | – | 0 % | 0 / 0 |
+| [Cusano Mutri](15-campania/062-benevento/062026-cusano-mutri/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Dugenta](15-campania/062-benevento/062027-dugenta/) | Benevento | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Durazzano](15-campania/062-benevento/062028-durazzano/) | Benevento | small | – | – | 0 % | 0 / 0 |
 | [Faicchio](15-campania/062-benevento/062029-faicchio/) | Benevento | small | – | – | 0 % | 0 / 0 |
 | [Foglianise](15-campania/062-benevento/062030-foglianise/) | Benevento | small | – | – | 0 % | 0 / 0 |
@@ -1196,7 +1196,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Meta](15-campania/063-napoli/063046-meta/) | Napoli | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Monte di Procida](15-campania/063-napoli/063047-monte-di-procida/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Mugnano di Napoli](15-campania/063-napoli/063048-mugnano-di-napoli/) | Napoli | medium | – | – | 0 % | 0 / 0 |
-| [Napoli](15-campania/063-napoli/063049-napoli/) | Napoli | large | – | – | 0 % | 0 / 0 |
+| [Napoli](15-campania/063-napoli/063049-napoli/) | Napoli | large | 0 | 0 % | 70 % | 0 / 0 |
 | [Nola](15-campania/063-napoli/063050-nola/) | Napoli | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Ottaviano](15-campania/063-napoli/063051-ottaviano/) | Napoli | medium | 43.3 | 75 % | 40 % | 45 / 45 |
 | [Palma Campania](15-campania/063-napoli/063052-palma-campania/) | Napoli | medium | 0 | 0 % | 40 % | 0 / 0 |
@@ -1389,7 +1389,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Torraca](15-campania/065-salerno/065148-torraca/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Torre Orsaia](15-campania/065-salerno/065149-torre-orsaia/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Tortorella](15-campania/065-salerno/065150-tortorella/) | Salerno | small | 7 | 20 % | 33.3 % | 2 / 2 |
-| [Tramonti](15-campania/065-salerno/065151-tramonti/) | Salerno | small | – | – | 0 % | 0 / 0 |
+| [Tramonti](15-campania/065-salerno/065151-tramonti/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Trentinara](15-campania/065-salerno/065152-trentinara/) | Salerno | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Valle dell'Angelo](15-campania/065-salerno/065153-valle-dell-angelo/) | Salerno | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Vallo della Lucania](15-campania/065-salerno/065154-vallo-della-lucania/) | Salerno | small | – | – | 0 % | 0 / 0 |
@@ -1943,7 +1943,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Zuglio](06-friuli-venezia-giulia/030-udine/030136-zuglio/) | Udine | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Acquafondata](12-lazio/060-frosinone/060001-acquafondata/) | Frosinone | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Acuto](12-lazio/060-frosinone/060002-acuto/) | Frosinone | small | 42.2 | 60 % | 33.3 % | 28 / 28 |
-| [Alatri](12-lazio/060-frosinone/060003-alatri/) | Frosinone | medium | – | – | 0 % | 0 / 0 |
+| [Alatri](12-lazio/060-frosinone/060003-alatri/) | Frosinone | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Alvito](12-lazio/060-frosinone/060004-alvito/) | Frosinone | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Amaseno](12-lazio/060-frosinone/060005-amaseno/) | Frosinone | small | 46 | 87.5 % | 26.7 % | 25 / 25 |
 | [Anagni](12-lazio/060-frosinone/060006-anagni/) | Frosinone | medium | 0 | 0 % | 40 % | 0 / 0 |
@@ -3356,7 +3356,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Casalpusterlengo](03-lombardia/098-lodi/098010-casalpusterlengo/) | Lodi | medium | 60 | 90 % | 33.3 % | 34 / 34 |
 | [Caselle Landi](03-lombardia/098-lodi/098011-caselle-landi/) | Lodi | small | – | – | 0 % | 0 / 0 |
 | [Caselle Lurani](03-lombardia/098-lodi/098012-caselle-lurani/) | Lodi | small | – | – | 0 % | 0 / 0 |
-| [Castelgerundo](03-lombardia/098-lodi/098062-castelgerundo/) | Lodi | small | 56.6 | 80 % | 33.3 % | 44 / 44 |
+| [Castelgerundo](03-lombardia/098-lodi/098062-castelgerundo/) | Lodi | small | 56.6 | 80 % | 33.3 % | 42 / 42 |
 | [Castelnuovo Bocca D'Adda](03-lombardia/098-lodi/098013-castelnuovo-bocca-d-adda/) | Lodi | small | – | – | 0 % | 0 / 0 |
 | [Castiglione d'Adda](03-lombardia/098-lodi/098014-castiglione-d-adda/) | Lodi | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Castiraga Vidardo](03-lombardia/098-lodi/098015-castiraga-vidardo/) | Lodi | small | 58.7 | 91.7 % | 40 % | 43 / 43 |
@@ -3374,7 +3374,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Graffignana](03-lombardia/098-lodi/098028-graffignana/) | Lodi | small | 36.7 | 66.7 % | 40 % | 41 / 41 |
 | [Guardamiglio](03-lombardia/098-lodi/098029-guardamiglio/) | Lodi | small | 62 | 91.7 % | 40 % | 45 / 45 |
 | [Livraga](03-lombardia/098-lodi/098030-livraga/) | Lodi | small | – | – | 0 % | 0 / 0 |
-| [Lodi](03-lombardia/098-lodi/098031-lodi/) | Lodi | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Lodi](03-lombardia/098-lodi/098031-lodi/) | Lodi | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Lodi Vecchio](03-lombardia/098-lodi/098032-lodi-vecchio/) | Lodi | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Maccastorna](03-lombardia/098-lodi/098033-maccastorna/) | Lodi | small | – | – | 0 % | 0 / 0 |
 | [Mairago](03-lombardia/098-lodi/098034-mairago/) | Lodi | small | – | – | 0 % | 0 / 0 |
@@ -3553,8 +3553,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Ozzero](03-lombardia/015-milano/015165-ozzero/) | Milano | small | – | – | 0 % | 0 / 0 |
 | [Paderno Dugnano](03-lombardia/015-milano/015166-paderno-dugnano/) | Milano | medium | – | – | 0 % | 0 / 0 |
 | [Pantigliate](03-lombardia/015-milano/015167-pantigliate/) | Milano | small | 71.7 | 100 % | 33.3 % | 58 / 58 |
-| [Parabiago](03-lombardia/015-milano/015168-parabiago/) | Milano | medium | – | – | 0 % | 0 / 0 |
-| [Paullo](03-lombardia/015-milano/015169-paullo/) | Milano | medium | 54.9 | 100 % | 40 % | 59 / 59 |
+| [Parabiago](03-lombardia/015-milano/015168-parabiago/) | Milano | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Paullo](03-lombardia/015-milano/015169-paullo/) | Milano | medium | 54.9 | 100 % | 40 % | 58 / 58 |
 | [Pero](03-lombardia/015-milano/015170-pero/) | Milano | medium | 69.1 | 100 % | 40 % | 45 / 45 |
 | [Peschiera Borromeo](03-lombardia/015-milano/015171-peschiera-borromeo/) | Milano | medium | – | – | 0 % | 0 / 0 |
 | [Pessano Con Bornago](03-lombardia/015-milano/015172-pessano-con-bornago/) | Milano | small | 56.8 | 100 % | 33.3 % | 51 / 51 |
@@ -4067,7 +4067,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Castelplanio](11-marche/042-ancona/042012-castelplanio/) | Ancona | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Cerreto D'Esi](11-marche/042-ancona/042013-cerreto-d-esi/) | Ancona | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Chiaravalle](11-marche/042-ancona/042014-chiaravalle/) | Ancona | medium | 69.7 | 100 % | 30 % | 47 / 47 |
-| [Corinaldo](11-marche/042-ancona/042015-corinaldo/) | Ancona | small | – | – | 0 % | 0 / 0 |
+| [Corinaldo](11-marche/042-ancona/042015-corinaldo/) | Ancona | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Cupramontana](11-marche/042-ancona/042016-cupramontana/) | Ancona | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Fabriano](11-marche/042-ancona/042017-fabriano/) | Ancona | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Falconara Marittima](11-marche/042-ancona/042018-falconara-marittima/) | Ancona | medium | – | – | 0 % | 0 / 0 |
@@ -4416,33 +4416,33 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Vastogirardi](14-molise/094-isernia/094051-vastogirardi/) | Isernia | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Venafro](14-molise/094-isernia/094052-venafro/) | Isernia | medium | – | – | 0 % | 0 / 0 |
 | [Acqui Terme](01-piemonte/006-alessandria/006001-acqui-terme/) | Alessandria | medium | 4.4 | 8.3 % | 40 % | 1 / 54 |
-| [Albera Ligure](01-piemonte/006-alessandria/006002-albera-ligure/) | Alessandria | small | – | – | 0 % | 0 / 0 |
+| [Albera Ligure](01-piemonte/006-alessandria/006002-albera-ligure/) | Alessandria | small | 40.6 | 63.6 % | 36.7 % | 31 / 31 |
 | [Alessandria](01-piemonte/006-alessandria/006003-alessandria/) | Alessandria | medium | 68.1 | 100 % | 36.7 % | 56 / 56 |
 | [Alfiano Natta](01-piemonte/006-alessandria/006004-alfiano-natta/) | Alessandria | small | 10.8 | 11.1 % | 30 % | 1 / 32 |
 | [Alice Bel Colle](01-piemonte/006-alessandria/006005-alice-bel-colle/) | Alessandria | small | – | – | 0 % | 0 / 0 |
 | [Alluvioni Piovera](01-piemonte/006-alessandria/006192-alluvioni-piovera/) | Alessandria | small | 9.4 | 9.1 % | 36.7 % | 1 / 44 |
 | [Altavilla Monferrato](01-piemonte/006-alessandria/006007-altavilla-monferrato/) | Alessandria | small | 7.6 | 8.3 % | 40 % | 1 / 31 |
-| [Alzano Scrivia](01-piemonte/006-alessandria/006008-alzano-scrivia/) | Alessandria | small | – | – | 0 % | 0 / 0 |
+| [Alzano Scrivia](01-piemonte/006-alessandria/006008-alzano-scrivia/) | Alessandria | small | 43.2 | 72.7 % | 36.7 % | 28 / 28 |
 | [Arquata Scrivia](01-piemonte/006-alessandria/006009-arquata-scrivia/) | Alessandria | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Avolasca](01-piemonte/006-alessandria/006010-avolasca/) | Alessandria | small | – | – | 0 % | 0 / 0 |
 | [Balzola](01-piemonte/006-alessandria/006011-balzola/) | Alessandria | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Basaluzzo](01-piemonte/006-alessandria/006012-basaluzzo/) | Alessandria | small | – | – | 0 % | 0 / 0 |
 | [Bassignana](01-piemonte/006-alessandria/006013-bassignana/) | Alessandria | small | 0 | 0 % | 36.7 % | 0 / 32 |
-| [Belforte Monferrato](01-piemonte/006-alessandria/006014-belforte-monferrato/) | Alessandria | small | 0 | 0 % | 36.7 % | 0 / 11 |
+| [Belforte Monferrato](01-piemonte/006-alessandria/006014-belforte-monferrato/) | Alessandria | small | 16.3 | 16.7 % | 40 % | 15 / 25 |
 | [Bergamasco](01-piemonte/006-alessandria/006015-bergamasco/) | Alessandria | small | 6.4 | 9.1 % | 36.7 % | 1 / 34 |
 | [Berzano di Tortona](01-piemonte/006-alessandria/006016-berzano-di-tortona/) | Alessandria | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Bistagno](01-piemonte/006-alessandria/006017-bistagno/) | Alessandria | small | 0 | 0 % | 36.7 % | 0 / 37 |
+| [Bistagno](01-piemonte/006-alessandria/006017-bistagno/) | Alessandria | small | 8.1 | 9.1 % | 36.7 % | 1 / 38 |
 | [Borghetto di Borbera](01-piemonte/006-alessandria/006018-borghetto-di-borbera/) | Alessandria | small | – | – | 0 % | 0 / 0 |
 | [Borgo San Martino](01-piemonte/006-alessandria/006020-borgo-san-martino/) | Alessandria | small | – | – | 0 % | 0 / 0 |
-| [Borgoratto Alessandrino](01-piemonte/006-alessandria/006019-borgoratto-alessandrino/) | Alessandria | small | 8.1 | 10 % | 33.3 % | 1 / 19 |
+| [Borgoratto Alessandrino](01-piemonte/006-alessandria/006019-borgoratto-alessandrino/) | Alessandria | small | 10.3 | 11.1 % | 30 % | 1 / 28 |
 | [Bosco Marengo](01-piemonte/006-alessandria/006021-bosco-marengo/) | Alessandria | small | – | – | 0 % | 0 / 0 |
-| [Bosio](01-piemonte/006-alessandria/006022-bosio/) | Alessandria | small | 0 | 0 % | 33.3 % | 0 / 9 |
+| [Bosio](01-piemonte/006-alessandria/006022-bosio/) | Alessandria | small | 18.3 | 20 % | 33.3 % | 15 / 24 |
 | [Bozzole](01-piemonte/006-alessandria/006023-bozzole/) | Alessandria | small | 5.2 | 10 % | 33.3 % | 1 / 8 |
-| [Brignano Frascata](01-piemonte/006-alessandria/006024-brignano-frascata/) | Alessandria | small | – | – | 0 % | 0 / 0 |
+| [Brignano Frascata](01-piemonte/006-alessandria/006024-brignano-frascata/) | Alessandria | small | 27.8 | 41.7 % | 40 % | 23 / 23 |
 | [CERRINA MONFERRATO](01-piemonte/006-alessandria/006059-cerrina-monferrato/) | Alessandria | small | 0 | 0 % | 33.3 % | 0 / 19 |
 | [Cabella Ligure](01-piemonte/006-alessandria/006025-cabella-ligure/) | Alessandria | small | – | – | 0 % | 0 / 0 |
 | [Camagna Monferrato](01-piemonte/006-alessandria/006026-camagna-monferrato/) | Alessandria | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Camino](01-piemonte/006-alessandria/006027-camino/) | Alessandria | small | 0 | 0 % | 36.7 % | 0 / 37 |
+| [Camino](01-piemonte/006-alessandria/006027-camino/) | Alessandria | small | 23.9 | 25 % | 40 % | 16 / 54 |
 | [Cantalupo Ligure](01-piemonte/006-alessandria/006028-cantalupo-ligure/) | Alessandria | small | – | – | 0 % | 0 / 0 |
 | [Capriata D'Orba](01-piemonte/006-alessandria/006029-capriata-d-orba/) | Alessandria | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Carbonara Scrivia](01-piemonte/006-alessandria/006030-carbonara-scrivia/) | Alessandria | small | – | – | 0 % | 0 / 0 |
@@ -4602,7 +4602,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Volpedo](01-piemonte/006-alessandria/006188-volpedo/) | Alessandria | small | – | – | 0 % | 0 / 0 |
 | [Volpeglino](01-piemonte/006-alessandria/006189-volpeglino/) | Alessandria | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Voltaggio](01-piemonte/006-alessandria/006190-voltaggio/) | Alessandria | small | – | – | 0 % | 0 / 0 |
-| [Agliano Terme](01-piemonte/005-asti/005001-agliano-terme/) | Asti | small | – | – | 0 % | 0 / 0 |
+| [Agliano Terme](01-piemonte/005-asti/005001-agliano-terme/) | Asti | small | 15.6 | 16.7 % | 40 % | 11 / 45 |
 | [Albugnano](01-piemonte/005-asti/005002-albugnano/) | Asti | small | – | – | 0 % | 0 / 0 |
 | [Antignano](01-piemonte/005-asti/005003-antignano/) | Asti | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Aramengo](01-piemonte/005-asti/005004-aramengo/) | Asti | small | 7.9 | 9.1 % | 36.7 % | 1 / 34 |
@@ -4616,7 +4616,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Buttigliera D'Asti](01-piemonte/005-asti/005012-buttigliera-d-asti/) | Asti | small | 7.5 | 9.1 % | 36.7 % | 1 / 28 |
 | [CALLIANO MONFERRATO](01-piemonte/005-asti/005014-calliano-monferrato/) | Asti | small | 8.7 | 9.1 % | 36.7 % | 1 / 28 |
 | [CASORZO MONFERRATO](01-piemonte/005-asti/005020-casorzo-monferrato/) | Asti | small | 6.9 | 10 % | 33.3 % | 1 / 28 |
-| [Calamandrana](01-piemonte/005-asti/005013-calamandrana/) | Asti | small | – | – | 0 % | 0 / 0 |
+| [Calamandrana](01-piemonte/005-asti/005013-calamandrana/) | Asti | small | 8 | 11.1 % | 30 % | 1 / 40 |
 | [Calosso](01-piemonte/005-asti/005015-calosso/) | Asti | small | 0 | 0 % | 33.3 % | 0 / 32 |
 | [Camerano Casasco](01-piemonte/005-asti/005016-camerano-casasco/) | Asti | small | 7.9 | 9.1 % | 36.7 % | 1 / 23 |
 | [Canelli](01-piemonte/005-asti/005017-canelli/) | Asti | medium | 9.8 | 11.1 % | 30 % | 1 / 12 |
@@ -4630,8 +4630,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Castell'Alfero](01-piemonte/005-asti/005025-castell-alfero/) | Asti | small | 4.4 | 8.3 % | 40 % | 1 / 34 |
 | [Castellero](01-piemonte/005-asti/005026-castellero/) | Asti | small | 16.9 | 18.2 % | 36.7 % | 15 / 45 |
 | [Castelletto Molina](01-piemonte/005-asti/005027-castelletto-molina/) | Asti | small | 5 | 10 % | 33.3 % | 1 / 33 |
-| [Castello di Annone](01-piemonte/005-asti/005028-castello-di-annone/) | Asti | small | – | – | 0 % | 0 / 0 |
-| [Castelnuovo Belbo](01-piemonte/005-asti/005029-castelnuovo-belbo/) | Asti | small | – | – | 0 % | 0 / 0 |
+| [Castello di Annone](01-piemonte/005-asti/005028-castello-di-annone/) | Asti | small | 6.5 | 8.3 % | 40 % | 1 / 54 |
+| [Castelnuovo Belbo](01-piemonte/005-asti/005029-castelnuovo-belbo/) | Asti | small | 12 | 16.7 % | 40 % | 4 / 41 |
 | [Castelnuovo Calcea](01-piemonte/005-asti/005030-castelnuovo-calcea/) | Asti | small | 7.9 | 9.1 % | 36.7 % | 1 / 23 |
 | [Castelnuovo Don Bosco](01-piemonte/005-asti/005031-castelnuovo-don-bosco/) | Asti | small | 8.3 | 9.1 % | 36.7 % | 1 / 27 |
 | [Cellarengo](01-piemonte/005-asti/005033-cellarengo/) | Asti | small | 8.5 | 9.1 % | 36.7 % | 1 / 28 |
@@ -4642,7 +4642,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Chiusano D'Asti](01-piemonte/005-asti/005038-chiusano-d-asti/) | Asti | small | 0 | 0 % | 36.7 % | 0 / 23 |
 | [Cinaglio](01-piemonte/005-asti/005039-cinaglio/) | Asti | small | 20 | 25 % | 40 % | 13 / 29 |
 | [Cisterna d'Asti](01-piemonte/005-asti/005040-cisterna-d-asti/) | Asti | small | 13.5 | 18.2 % | 36.7 % | 15 / 42 |
-| [Coazzolo](01-piemonte/005-asti/005041-coazzolo/) | Asti | small | – | – | 0 % | 0 / 0 |
+| [Coazzolo](01-piemonte/005-asti/005041-coazzolo/) | Asti | small | 4.4 | 8.3 % | 40 % | 1 / 45 |
 | [Cocconato](01-piemonte/005-asti/005042-cocconato/) | Asti | small | – | – | 0 % | 0 / 0 |
 | [Corsione](01-piemonte/005-asti/005044-corsione/) | Asti | small | – | – | 0 % | 0 / 0 |
 | [Cortandone](01-piemonte/005-asti/005045-cortandone/) | Asti | small | 18.3 | 20 % | 33.3 % | 15 / 36 |
@@ -4658,7 +4658,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Frinco](01-piemonte/005-asti/005055-frinco/) | Asti | small | 8 | 8.3 % | 40 % | 1 / 51 |
 | [Grana](01-piemonte/005-asti/005056-grana/) | Asti | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Grazzano Badoglio](01-piemonte/005-asti/005057-grazzano-badoglio/) | Asti | small | 8 | 8.3 % | 40 % | 1 / 44 |
-| [Incisa Scapaccino](01-piemonte/005-asti/005058-incisa-scapaccino/) | Asti | small | – | – | 0 % | 0 / 0 |
+| [Incisa Scapaccino](01-piemonte/005-asti/005058-incisa-scapaccino/) | Asti | small | 68 | 100 % | 33.3 % | 48 / 48 |
 | [Isola D'Asti](01-piemonte/005-asti/005059-isola-d-asti/) | Asti | small | 8.5 | 10 % | 33.3 % | 1 / 34 |
 | [Loazzolo](01-piemonte/005-asti/005060-loazzolo/) | Asti | small | 6.8 | 9.1 % | 36.7 % | 1 / 41 |
 | [MORANSENGO-TONENGO](01-piemonte/005-asti/005122-moransengo-tonengo/) | Asti | small | 6.9 | 10 % | 33.3 % | 1 / 30 |
@@ -4670,7 +4670,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Mombercelli](01-piemonte/005-asti/005066-mombercelli/) | Asti | small | 24.8 | 27.3 % | 36.7 % | 12 / 39 |
 | [Monale](01-piemonte/005-asti/005067-monale/) | Asti | small | 18.3 | 20 % | 33.3 % | 15 / 44 |
 | [Monastero Bormida](01-piemonte/005-asti/005068-monastero-bormida/) | Asti | small | 0 | 0 % | 36.7 % | 0 / 50 |
-| [Moncalvo](01-piemonte/005-asti/005069-moncalvo/) | Asti | small | – | – | 0 % | 0 / 0 |
+| [Moncalvo](01-piemonte/005-asti/005069-moncalvo/) | Asti | small | 17.5 | 25 % | 40 % | 16 / 34 |
 | [Moncucco Torinese](01-piemonte/005-asti/005070-moncucco-torinese/) | Asti | small | 7.6 | 8.3 % | 40 % | 1 / 43 |
 | [Mongardino](01-piemonte/005-asti/005071-mongardino/) | Asti | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Montabone](01-piemonte/005-asti/005072-montabone/) | Asti | small | 0 | 0 % | 30 % | 0 / 34 |
@@ -4685,30 +4685,30 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Passerano Marmorito](01-piemonte/005-asti/005082-passerano-marmorito/) | Asti | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Penango](01-piemonte/005-asti/005083-penango/) | Asti | small | 17.6 | 18.2 % | 36.7 % | 15 / 39 |
 | [Piea](01-piemonte/005-asti/005084-piea/) | Asti | small | 0 | 0 % | 33.3 % | 0 / 29 |
-| [Pino D'Asti](01-piemonte/005-asti/005085-pino-d-asti/) | Asti | small | 0 | 0 % | 30 % | 0 / 19 |
+| [Pino D'Asti](01-piemonte/005-asti/005085-pino-d-asti/) | Asti | small | 9.8 | 10 % | 33.3 % | 1 / 31 |
 | [Piova' Massaia](01-piemonte/005-asti/005086-piova-massaia/) | Asti | small | 7.9 | 9.1 % | 36.7 % | 1 / 38 |
 | [Portacomaro](01-piemonte/005-asti/005087-portacomaro/) | Asti | small | 8.2 | 9.1 % | 36.7 % | 1 / 56 |
-| [Quaranti](01-piemonte/005-asti/005088-quaranti/) | Asti | small | 0 | 0 % | 36.7 % | 0 / 15 |
+| [Quaranti](01-piemonte/005-asti/005088-quaranti/) | Asti | small | 0 | 0 % | 33.3 % | 0 / 15 |
 | [Refrancore](01-piemonte/005-asti/005089-refrancore/) | Asti | small | 0 | 0 % | 33.3 % | 0 / 30 |
 | [Revigliasco d'Asti](01-piemonte/005-asti/005090-revigliasco-d-asti/) | Asti | small | 7.9 | 9.1 % | 36.7 % | 1 / 33 |
-| [Roatto](01-piemonte/005-asti/005091-roatto/) | Asti | small | 0 | 0 % | 33.3 % | 0 / 23 |
+| [Roatto](01-piemonte/005-asti/005091-roatto/) | Asti | small | 18.3 | 20 % | 33.3 % | 15 / 38 |
 | [Robella](01-piemonte/005-asti/005092-robella/) | Asti | small | – | – | 0 % | 0 / 0 |
-| [Rocca d'Arazzo](01-piemonte/005-asti/005093-rocca-d-arazzo/) | Asti | small | 0 | 0 % | 36.7 % | 0 / 27 |
+| [Rocca d'Arazzo](01-piemonte/005-asti/005093-rocca-d-arazzo/) | Asti | small | 7.6 | 8.3 % | 40 % | 1 / 41 |
 | [Roccaverano](01-piemonte/005-asti/005094-roccaverano/) | Asti | small | 8 | 8.3 % | 40 % | 1 / 55 |
 | [Rocchetta Palafea](01-piemonte/005-asti/005095-rocchetta-palafea/) | Asti | small | 8 | 8.3 % | 40 % | 1 / 46 |
-| [Rocchetta Tanaro](01-piemonte/005-asti/005096-rocchetta-tanaro/) | Asti | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Rocchetta Tanaro](01-piemonte/005-asti/005096-rocchetta-tanaro/) | Asti | small | 7.5 | 9.1 % | 36.7 % | 1 / 1 |
 | [San Damiano D'Asti](01-piemonte/005-asti/005097-san-damiano-d-asti/) | Asti | small | 8 | 8.3 % | 40 % | 1 / 70 |
-| [San Giorgio Scarampi](01-piemonte/005-asti/005098-san-giorgio-scarampi/) | Asti | small | 0 | 0 % | 40 % | 0 / 0 |
-| [San Martino Alfieri](01-piemonte/005-asti/005099-san-martino-alfieri/) | Asti | small | 10.2 | 11.1 % | 30 % | 1 / 23 |
-| [San Marzano Oliveto](01-piemonte/005-asti/005100-san-marzano-oliveto/) | Asti | small | 0 | 0 % | 30 % | 0 / 20 |
-| [San Paolo Solbrito](01-piemonte/005-asti/005101-san-paolo-solbrito/) | Asti | small | 0 | 0 % | 30 % | 0 / 27 |
+| [San Giorgio Scarampi](01-piemonte/005-asti/005098-san-giorgio-scarampi/) | Asti | small | 0 | 0 % | 40 % | 0 / 3 |
+| [San Martino Alfieri](01-piemonte/005-asti/005099-san-martino-alfieri/) | Asti | small | 9.8 | 10 % | 33.3 % | 1 / 35 |
+| [San Marzano Oliveto](01-piemonte/005-asti/005100-san-marzano-oliveto/) | Asti | small | 0 | 0 % | 26.7 % | 0 / 25 |
+| [San Paolo Solbrito](01-piemonte/005-asti/005101-san-paolo-solbrito/) | Asti | small | 18.3 | 20 % | 33.3 % | 15 / 39 |
 | [Scurzolengo](01-piemonte/005-asti/005103-scurzolengo/) | Asti | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Serole](01-piemonte/005-asti/005104-serole/) | Asti | small | 7.9 | 9.1 % | 36.7 % | 1 / 26 |
 | [Sessame](01-piemonte/005-asti/005105-sessame/) | Asti | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Settime](01-piemonte/005-asti/005106-settime/) | Asti | small | 0 | 0 % | 36.7 % | 0 / 3 |
 | [Soglio](01-piemonte/005-asti/005107-soglio/) | Asti | small | 7.2 | 8.3 % | 40 % | 1 / 36 |
 | [Tigliole](01-piemonte/005-asti/005108-tigliole/) | Asti | small | – | – | 0 % | 0 / 0 |
-| [Tonco](01-piemonte/005-asti/005109-tonco/) | Asti | small | – | – | 0 % | 0 / 0 |
+| [Tonco](01-piemonte/005-asti/005109-tonco/) | Asti | small | 15.6 | 16.7 % | 40 % | 4 / 60 |
 | [Vaglio Serra](01-piemonte/005-asti/005111-vaglio-serra/) | Asti | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Valfenera](01-piemonte/005-asti/005112-valfenera/) | Asti | small | 0 | 0 % | 30 % | 0 / 35 |
 | [Vesime](01-piemonte/005-asti/005113-vesime/) | Asti | small | 10.2 | 12.5 % | 26.7 % | 1 / 27 |
@@ -4717,7 +4717,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Vigliano D'Asti](01-piemonte/005-asti/005116-vigliano-d-asti/) | Asti | small | 0 | 0 % | 36.7 % | 0 / 51 |
 | [Villa San Secondo](01-piemonte/005-asti/005119-villa-san-secondo/) | Asti | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Villafranca D'Asti](01-piemonte/005-asti/005117-villafranca-d-asti/) | Asti | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Villanova D'Asti](01-piemonte/005-asti/005118-villanova-d-asti/) | Asti | small | – | – | 0 % | 0 / 0 |
+| [Villanova D'Asti](01-piemonte/005-asti/005118-villanova-d-asti/) | Asti | small | 8.1 | 9.1 % | 36.7 % | 1 / 52 |
 | [Vinchio](01-piemonte/005-asti/005120-vinchio/) | Asti | small | 0 | 0 % | 33.3 % | 0 / 31 |
 | [Ailoche](01-piemonte/096-biella/096001-ailoche/) | Biella | small | 0 | 0 % | 36.7 % | 0 / 0 |
 | [Andorno Micca](01-piemonte/096-biella/096002-andorno-micca/) | Biella | small | 5.2 | 9.1 % | 36.7 % | 1 / 51 |
@@ -4797,7 +4797,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Aisone](01-piemonte/004-cuneo/004002-aisone/) | Cuneo | small | 8.3 | 9.1 % | 36.7 % | 1 / 37 |
 | [Alba](01-piemonte/004-cuneo/004003-alba/) | Cuneo | medium | – | – | 0 % | 0 / 0 |
 | [Albaretto della Torre](01-piemonte/004-cuneo/004004-albaretto-della-torre/) | Cuneo | small | 8 | 8.3 % | 40 % | 1 / 39 |
-| [Alto](01-piemonte/004-cuneo/004005-alto/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Alto](01-piemonte/004-cuneo/004005-alto/) | Cuneo | small | 48.4 | 75 % | 40 % | 33 / 33 |
 | [Argentera](01-piemonte/004-cuneo/004006-argentera/) | Cuneo | small | 0 | 0 % | 40 % | 0 / 48 |
 | [Arguello](01-piemonte/004-cuneo/004007-arguello/) | Cuneo | small | 5 | 9.1 % | 36.7 % | 1 / 29 |
 | [Bagnasco](01-piemonte/004-cuneo/004008-bagnasco/) | Cuneo | small | 0 | 0 % | 33.3 % | 0 / 21 |
@@ -4818,15 +4818,15 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Bonvicino](01-piemonte/004-cuneo/004023-bonvicino/) | Cuneo | small | 0 | 0 % | 30 % | 0 / 36 |
 | [Borgo San Dalmazzo](01-piemonte/004-cuneo/004025-borgo-san-dalmazzo/) | Cuneo | medium | – | – | 0 % | 0 / 0 |
 | [Borgomale](01-piemonte/004-cuneo/004024-borgomale/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 50 |
-| [Bosia](01-piemonte/004-cuneo/004026-bosia/) | Cuneo | small | – | – | 0 % | 0 / 0 |
-| [Bossolasco](01-piemonte/004-cuneo/004027-bossolasco/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Bosia](01-piemonte/004-cuneo/004026-bosia/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 41 |
+| [Bossolasco](01-piemonte/004-cuneo/004027-bossolasco/) | Cuneo | small | 8.3 | 9.1 % | 36.7 % | 1 / 42 |
 | [Boves](01-piemonte/004-cuneo/004028-boves/) | Cuneo | small | 0 | 0 % | 33.3 % | 0 / 35 |
 | [Bra](01-piemonte/004-cuneo/004029-bra/) | Cuneo | medium | 69.7 | 100 % | 40 % | 60 / 60 |
 | [Briaglia](01-piemonte/004-cuneo/004030-briaglia/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Briga Alta](01-piemonte/004-cuneo/004031-briga-alta/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Brondello](01-piemonte/004-cuneo/004032-brondello/) | Cuneo | small | 0 | 0 % | 33.3 % | 0 / 22 |
 | [Brossasco](01-piemonte/004-cuneo/004033-brossasco/) | Cuneo | small | – | – | 0 % | 0 / 0 |
-| [Busca](01-piemonte/004-cuneo/004034-busca/) | Cuneo | medium | – | – | 0 % | 0 / 0 |
+| [Busca](01-piemonte/004-cuneo/004034-busca/) | Cuneo | medium | 23.9 | 25 % | 40 % | 16 / 46 |
 | [Camerana](01-piemonte/004-cuneo/004035-camerana/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 34 |
 | [Canale](01-piemonte/004-cuneo/004037-canale/) | Cuneo | small | 8.5 | 10 % | 33.3 % | 1 / 17 |
 | [Canosio](01-piemonte/004-cuneo/004038-canosio/) | Cuneo | small | 23.9 | 25 % | 40 % | 16 / 44 |
@@ -4840,7 +4840,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Castagnito](01-piemonte/004-cuneo/004046-castagnito/) | Cuneo | small | 23.9 | 25 % | 40 % | 16 / 19 |
 | [Casteldelfino](01-piemonte/004-cuneo/004047-casteldelfino/) | Cuneo | small | 20.8 | 27.3 % | 36.7 % | 13 / 29 |
 | [Castelletto Stura](01-piemonte/004-cuneo/004049-castelletto-stura/) | Cuneo | small | – | – | 0 % | 0 / 0 |
-| [Castelletto Uzzone](01-piemonte/004-cuneo/004050-castelletto-uzzone/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Castelletto Uzzone](01-piemonte/004-cuneo/004050-castelletto-uzzone/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 35 |
 | [Castellinaldo](01-piemonte/004-cuneo/004051-castellinaldo/) | Cuneo | small | 16.3 | 16.7 % | 40 % | 15 / 34 |
 | [Castellino Tanaro](01-piemonte/004-cuneo/004052-castellino-tanaro/) | Cuneo | small | 0 | 0 % | 30 % | 0 / 9 |
 | [Castelmagno](01-piemonte/004-cuneo/004053-castelmagno/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 0 |
@@ -4852,7 +4852,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Cavallermaggiore](01-piemonte/004-cuneo/004059-cavallermaggiore/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Celle di Macra](01-piemonte/004-cuneo/004060-celle-di-macra/) | Cuneo | small | 9.8 | 10 % | 33.3 % | 9 / 22 |
 | [Centallo](01-piemonte/004-cuneo/004061-centallo/) | Cuneo | small | 20 | 22.2 % | 30 % | 13 / 31 |
-| [Ceresole d'Alba](01-piemonte/004-cuneo/004062-ceresole-d-alba/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Ceresole d'Alba](01-piemonte/004-cuneo/004062-ceresole-d-alba/) | Cuneo | small | 53.2 | 83.3 % | 40 % | 41 / 41 |
 | [Cerretto Langhe](01-piemonte/004-cuneo/004063-cerretto-langhe/) | Cuneo | small | 7.5 | 9.1 % | 36.7 % | 1 / 32 |
 | [Cervasca](01-piemonte/004-cuneo/004064-cervasca/) | Cuneo | small | 5 | 9.1 % | 36.7 % | 1 / 33 |
 | [Cervere](01-piemonte/004-cuneo/004065-cervere/) | Cuneo | small | 7.6 | 8.3 % | 40 % | 1 / 27 |
@@ -4860,10 +4860,10 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Cherasco](01-piemonte/004-cuneo/004067-cherasco/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Chiusa di Pesio](01-piemonte/004-cuneo/004068-chiusa-di-pesio/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 24 |
 | [Ciglie'](01-piemonte/004-cuneo/004069-ciglie/) | Cuneo | small | 25.4 | 27.3 % | 36.7 % | 16 / 42 |
-| [Cissone](01-piemonte/004-cuneo/004070-cissone/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Cissone](01-piemonte/004-cuneo/004070-cissone/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 45 |
 | [Clavesana](01-piemonte/004-cuneo/004071-clavesana/) | Cuneo | small | 62.3 | 100 % | 33.3 % | 43 / 43 |
 | [Corneliano d'Alba](01-piemonte/004-cuneo/004072-corneliano-d-alba/) | Cuneo | small | 61.3 | 100 % | 36.7 % | 50 / 50 |
-| [Cortemilia](01-piemonte/004-cuneo/004073-cortemilia/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Cortemilia](01-piemonte/004-cuneo/004073-cortemilia/) | Cuneo | small | 8.6 | 9.1 % | 36.7 % | 1 / 50 |
 | [Cossano Belbo](01-piemonte/004-cuneo/004074-cossano-belbo/) | Cuneo | small | 4.6 | 9.1 % | 36.7 % | 1 / 33 |
 | [Costigliole Saluzzo](01-piemonte/004-cuneo/004075-costigliole-saluzzo/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Cravanzana](01-piemonte/004-cuneo/004076-cravanzana/) | Cuneo | small | 5.2 | 9.1 % | 36.7 % | 1 / 49 |
@@ -4885,7 +4885,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Frassino](01-piemonte/004-cuneo/004092-frassino/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Gaiola](01-piemonte/004-cuneo/004093-gaiola/) | Cuneo | small | 0 | 0 % | 33.3 % | 0 / 40 |
 | [Gambasca](01-piemonte/004-cuneo/004094-gambasca/) | Cuneo | small | – | – | 0 % | 0 / 0 |
-| [Garessio](01-piemonte/004-cuneo/004095-garessio/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Garessio](01-piemonte/004-cuneo/004095-garessio/) | Cuneo | small | 64.3 | 100 % | 40 % | 54 / 54 |
 | [Genola](01-piemonte/004-cuneo/004096-genola/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Gorzegno](01-piemonte/004-cuneo/004097-gorzegno/) | Cuneo | small | 4.6 | 9.1 % | 36.7 % | 1 / 32 |
 | [Gottasecca](01-piemonte/004-cuneo/004098-gottasecca/) | Cuneo | small | 7.9 | 9.1 % | 36.7 % | 1 / 27 |
@@ -4896,7 +4896,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Isasca](01-piemonte/004-cuneo/004103-isasca/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [La Morra](01-piemonte/004-cuneo/004105-la-morra/) | Cuneo | small | 13.5 | 18.2 % | 36.7 % | 15 / 39 |
 | [Lagnasco](01-piemonte/004-cuneo/004104-lagnasco/) | Cuneo | small | – | – | 0 % | 0 / 0 |
-| [Lequio Berria](01-piemonte/004-cuneo/004106-lequio-berria/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Lequio Berria](01-piemonte/004-cuneo/004106-lequio-berria/) | Cuneo | small | 23.9 | 25 % | 40 % | 16 / 51 |
 | [Lequio Tanaro](01-piemonte/004-cuneo/004107-lequio-tanaro/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Lesegno](01-piemonte/004-cuneo/004108-lesegno/) | Cuneo | small | 17.6 | 18.2 % | 36.7 % | 15 / 45 |
 | [Levice](01-piemonte/004-cuneo/004109-levice/) | Cuneo | small | 16.3 | 16.7 % | 40 % | 15 / 45 |
@@ -4914,11 +4914,11 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Martiniana Po](01-piemonte/004-cuneo/004121-martiniana-po/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Melle](01-piemonte/004-cuneo/004122-melle/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Moiola](01-piemonte/004-cuneo/004123-moiola/) | Cuneo | small | 8.2 | 9.1 % | 36.7 % | 1 / 41 |
-| [Mombarcaro](01-piemonte/004-cuneo/004124-mombarcaro/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Mombarcaro](01-piemonte/004-cuneo/004124-mombarcaro/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 40 |
 | [Mombasiglio](01-piemonte/004-cuneo/004125-mombasiglio/) | Cuneo | small | 19.7 | 27.3 % | 36.7 % | 8 / 38 |
 | [Monastero di Vasco](01-piemonte/004-cuneo/004126-monastero-di-vasco/) | Cuneo | small | 16.3 | 16.7 % | 40 % | 15 / 46 |
 | [Monasterolo Casotto](01-piemonte/004-cuneo/004127-monasterolo-casotto/) | Cuneo | small | 8.6 | 9.1 % | 36.7 % | 8 / 27 |
-| [Monasterolo di Savigliano](01-piemonte/004-cuneo/004128-monasterolo-di-savigliano/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Monasterolo di Savigliano](01-piemonte/004-cuneo/004128-monasterolo-di-savigliano/) | Cuneo | small | 60.8 | 100 % | 33.3 % | 40 / 40 |
 | [Monchiero](01-piemonte/004-cuneo/004129-monchiero/) | Cuneo | small | 0 | 0 % | 33.3 % | 0 / 34 |
 | [Mondovi](01-piemonte/004-cuneo/004130-mondovi/) | Cuneo | medium | – | – | 0 % | 0 / 0 |
 | [Monesiglio](01-piemonte/004-cuneo/004131-monesiglio/) | Cuneo | small | 7.5 | 9.1 % | 36.7 % | 1 / 36 |
@@ -4935,7 +4935,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Monticello D'Alba](01-piemonte/004-cuneo/004142-monticello-d-alba/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 6 |
 | [Moretta](01-piemonte/004-cuneo/004143-moretta/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Morozzo](01-piemonte/004-cuneo/004144-morozzo/) | Cuneo | small | – | – | 0 % | 0 / 0 |
-| [Murazzano](01-piemonte/004-cuneo/004145-murazzano/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Murazzano](01-piemonte/004-cuneo/004145-murazzano/) | Cuneo | small | 7.2 | 8.3 % | 40 % | 1 / 49 |
 | [Murello](01-piemonte/004-cuneo/004146-murello/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Narzole](01-piemonte/004-cuneo/004147-narzole/) | Cuneo | small | 22.4 | 27.3 % | 36.7 % | 16 / 39 |
 | [Neive](01-piemonte/004-cuneo/004148-neive/) | Cuneo | small | – | – | 0 % | 0 / 0 |
@@ -4945,7 +4945,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Novello](01-piemonte/004-cuneo/004152-novello/) | Cuneo | small | 7.9 | 9.1 % | 36.7 % | 1 / 26 |
 | [Nucetto](01-piemonte/004-cuneo/004153-nucetto/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Oncino](01-piemonte/004-cuneo/004154-oncino/) | Cuneo | small | – | – | 0 % | 0 / 0 |
-| [Ormea](01-piemonte/004-cuneo/004155-ormea/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Ormea](01-piemonte/004-cuneo/004155-ormea/) | Cuneo | small | 63.3 | 100 % | 33.3 % | 49 / 49 |
 | [Ostana](01-piemonte/004-cuneo/004156-ostana/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Paesana](01-piemonte/004-cuneo/004157-paesana/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Pagno](01-piemonte/004-cuneo/004158-pagno/) | Cuneo | small | – | – | 0 % | 0 / 0 |
@@ -4966,7 +4966,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Pradleves](01-piemonte/004-cuneo/004173-pradleves/) | Cuneo | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Prazzo](01-piemonte/004-cuneo/004174-prazzo/) | Cuneo | small | 16.3 | 16.7 % | 40 % | 15 / 46 |
 | [Priero](01-piemonte/004-cuneo/004175-priero/) | Cuneo | small | 0 | 0 % | 33.3 % | 0 / 29 |
-| [Priocca](01-piemonte/004-cuneo/004176-priocca/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Priocca](01-piemonte/004-cuneo/004176-priocca/) | Cuneo | small | 55.8 | 81.8 % | 36.7 % | 40 / 40 |
 | [Priola](01-piemonte/004-cuneo/004177-priola/) | Cuneo | small | 0 | 0 % | 26.7 % | 0 / 15 |
 | [Prunetto](01-piemonte/004-cuneo/004178-prunetto/) | Cuneo | small | 7.6 | 8.3 % | 40 % | 1 / 36 |
 | [Racconigi](01-piemonte/004-cuneo/004179-racconigi/) | Cuneo | small | – | – | 0 % | 0 / 0 |
@@ -4977,7 +4977,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Roascio](01-piemonte/004-cuneo/004184-roascio/) | Cuneo | small | 0 | 0 % | 33.3 % | 0 / 11 |
 | [Robilante](01-piemonte/004-cuneo/004185-robilante/) | Cuneo | small | 24.6 | 25 % | 40 % | 16 / 56 |
 | [Roburent](01-piemonte/004-cuneo/004186-roburent/) | Cuneo | small | 0 | 0 % | 40 % | 0 / 9 |
-| [Rocca Ciglie'](01-piemonte/004-cuneo/004188-rocca-ciglie/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Rocca Ciglie'](01-piemonte/004-cuneo/004188-rocca-ciglie/) | Cuneo | small | 16.7 | 41.7 % | 40 % | 16 / 16 |
 | [Rocca De Baldi](01-piemonte/004-cuneo/004189-rocca-de-baldi/) | Cuneo | small | 23.9 | 25 % | 40 % | 15 / 33 |
 | [Roccabruna](01-piemonte/004-cuneo/004187-roccabruna/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Roccaforte Mondovi'](01-piemonte/004-cuneo/004190-roccaforte-mondovi/) | Cuneo | small | – | – | 0 % | 0 / 0 |
@@ -5016,12 +5016,12 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Sommariva del Bosco](01-piemonte/004-cuneo/004222-sommariva-del-bosco/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Stroppo](01-piemonte/004-cuneo/004224-stroppo/) | Cuneo | small | 7.6 | 8.3 % | 40 % | 1 / 26 |
 | [Tarantasca](01-piemonte/004-cuneo/004225-tarantasca/) | Cuneo | small | 26.9 | 27.3 % | 36.7 % | 16 / 35 |
-| [Torre Bormida](01-piemonte/004-cuneo/004226-torre-bormida/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Torre Bormida](01-piemonte/004-cuneo/004226-torre-bormida/) | Cuneo | small | 24.3 | 25 % | 40 % | 16 / 53 |
 | [Torre Mondovi](01-piemonte/004-cuneo/004227-torre-mondovi/) | Cuneo | small | 0 | 0 % | 40 % | 0 / 48 |
-| [Torre San Giorgio](01-piemonte/004-cuneo/004228-torre-san-giorgio/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Torre San Giorgio](01-piemonte/004-cuneo/004228-torre-san-giorgio/) | Cuneo | small | 5.7 | 11.1 % | 30 % | 1 / 15 |
 | [Torresina](01-piemonte/004-cuneo/004229-torresina/) | Cuneo | small | 6.7 | 12.5 % | 26.7 % | 5 / 27 |
 | [Treiso](01-piemonte/004-cuneo/004230-treiso/) | Cuneo | small | – | – | 0 % | 0 / 0 |
-| [Trezzo Tinella](01-piemonte/004-cuneo/004231-trezzo-tinella/) | Cuneo | small | – | – | 0 % | 0 / 0 |
+| [Trezzo Tinella](01-piemonte/004-cuneo/004231-trezzo-tinella/) | Cuneo | small | 59.3 | 91.7 % | 40 % | 38 / 38 |
 | [Trinita'](01-piemonte/004-cuneo/004232-trinita/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Valdieri](01-piemonte/004-cuneo/004233-valdieri/) | Cuneo | small | 21 | 22.2 % | 30 % | 15 / 38 |
 | [Valgrana](01-piemonte/004-cuneo/004234-valgrana/) | Cuneo | small | 0 | 0 % | 36.7 % | 0 / 0 |
@@ -5041,62 +5041,62 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Viola](01-piemonte/004-cuneo/004249-viola/) | Cuneo | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Vottignasco](01-piemonte/004-cuneo/004250-vottignasco/) | Cuneo | small | – | – | 0 % | 0 / 0 |
 | [Agrate Conturbia](01-piemonte/003-novara/003001-agrate-conturbia/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Ameno](01-piemonte/003-novara/003002-ameno/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Armeno](01-piemonte/003-novara/003006-armeno/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Ameno](01-piemonte/003-novara/003002-ameno/) | Novara | small | 62.5 | 100 % | 40 % | 65 / 65 |
+| [Armeno](01-piemonte/003-novara/003006-armeno/) | Novara | small | 43 | 91.7 % | 40 % | 39 / 40 |
 | [Arona](01-piemonte/003-novara/003008-arona/) | Novara | medium | – | – | 0 % | 0 / 0 |
-| [Barengo](01-piemonte/003-novara/003012-barengo/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Bellinzago Novarese](01-piemonte/003-novara/003016-bellinzago-novarese/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Biandrate](01-piemonte/003-novara/003018-biandrate/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Barengo](01-piemonte/003-novara/003012-barengo/) | Novara | small | 67.3 | 100 % | 36.7 % | 43 / 43 |
+| [Bellinzago Novarese](01-piemonte/003-novara/003016-bellinzago-novarese/) | Novara | small | 53 | 90.9 % | 36.7 % | 46 / 46 |
+| [Biandrate](01-piemonte/003-novara/003018-biandrate/) | Novara | small | 59.9 | 100 % | 36.7 % | 38 / 38 |
 | [Boca](01-piemonte/003-novara/003019-boca/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Bogogno](01-piemonte/003-novara/003021-bogogno/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Bolzano Novarese](01-piemonte/003-novara/003022-bolzano-novarese/) | Novara | small | 24.8 | 30 % | 33.3 % | 13 / 30 |
 | [Borgo Ticino](01-piemonte/003-novara/003025-borgo-ticino/) | Novara | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Borgolavezzaro](01-piemonte/003-novara/003023-borgolavezzaro/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Borgolavezzaro](01-piemonte/003-novara/003023-borgolavezzaro/) | Novara | small | 64.6 | 100 % | 36.7 % | 52 / 52 |
 | [Borgomanero](01-piemonte/003-novara/003024-borgomanero/) | Novara | medium | – | – | 0 % | 0 / 0 |
 | [Briga Novarese](01-piemonte/003-novara/003026-briga-novarese/) | Novara | small | 7.6 | 8.3 % | 40 % | 1 / 54 |
-| [Briona](01-piemonte/003-novara/003027-briona/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Caltignaga](01-piemonte/003-novara/003030-caltignaga/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Cameri](01-piemonte/003-novara/003032-cameri/) | Novara | medium | – | – | 0 % | 0 / 0 |
-| [Carpignano Sesia](01-piemonte/003-novara/003036-carpignano-sesia/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Casalbeltrame](01-piemonte/003-novara/003037-casalbeltrame/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Briona](01-piemonte/003-novara/003027-briona/) | Novara | small | 43.2 | 72.7 % | 36.7 % | 30 / 30 |
+| [Caltignaga](01-piemonte/003-novara/003030-caltignaga/) | Novara | small | 43.2 | 72.7 % | 36.7 % | 31 / 31 |
+| [Cameri](01-piemonte/003-novara/003032-cameri/) | Novara | medium | 24.8 | 27.3 % | 36.7 % | 16 / 39 |
+| [Carpignano Sesia](01-piemonte/003-novara/003036-carpignano-sesia/) | Novara | small | 36.8 | 66.7 % | 40 % | 28 / 28 |
+| [Casalbeltrame](01-piemonte/003-novara/003037-casalbeltrame/) | Novara | small | 59.8 | 100 % | 33.3 % | 36 / 36 |
 | [Casaleggio Novara](01-piemonte/003-novara/003039-casaleggio-novara/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Casalino](01-piemonte/003-novara/003040-casalino/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Casalino](01-piemonte/003-novara/003040-casalino/) | Novara | small | 49.3 | 90 % | 33.3 % | 30 / 30 |
 | [Casalvolone](01-piemonte/003-novara/003041-casalvolone/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Castellazzo Novarese](01-piemonte/003-novara/003042-castellazzo-novarese/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Castelletto sopra Ticino](01-piemonte/003-novara/003043-castelletto-sopra-ticino/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Cavaglietto](01-piemonte/003-novara/003044-cavaglietto/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Cavaglietto](01-piemonte/003-novara/003044-cavaglietto/) | Novara | small | 58.1 | 81.8 % | 36.7 % | 37 / 40 |
 | [Cavaglio d'Agogna](01-piemonte/003-novara/003045-cavaglio-d-agogna/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Cavallirio](01-piemonte/003-novara/003047-cavallirio/) | Novara | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Cerano](01-piemonte/003-novara/003049-cerano/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Colazza](01-piemonte/003-novara/003051-colazza/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Colazza](01-piemonte/003-novara/003051-colazza/) | Novara | small | 48.5 | 91.7 % | 40 % | 23 / 23 |
 | [Comignago](01-piemonte/003-novara/003052-comignago/) | Novara | small | 20.2 | 30 % | 33.3 % | 10 / 37 |
-| [Cressa](01-piemonte/003-novara/003055-cressa/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Cressa](01-piemonte/003-novara/003055-cressa/) | Novara | small | 62 | 90.9 % | 36.7 % | 43 / 43 |
 | [Cureggio](01-piemonte/003-novara/003058-cureggio/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Divignano](01-piemonte/003-novara/003060-divignano/) | Novara | small | 24.4 | 30 % | 33.3 % | 16 / 45 |
 | [Dormelletto](01-piemonte/003-novara/003062-dormelletto/) | Novara | small | 44.3 | 63.6 % | 36.7 % | 22 / 22 |
-| [Fara Novarese](01-piemonte/003-novara/003065-fara-novarese/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Fara Novarese](01-piemonte/003-novara/003065-fara-novarese/) | Novara | small | 45.9 | 72.7 % | 36.7 % | 33 / 33 |
 | [Fontaneto D'Agogna](01-piemonte/003-novara/003066-fontaneto-d-agogna/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Galliate](01-piemonte/003-novara/003068-galliate/) | Novara | medium | – | – | 0 % | 0 / 0 |
-| [Garbagna Novarese](01-piemonte/003-novara/003069-garbagna-novarese/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Garbagna Novarese](01-piemonte/003-novara/003069-garbagna-novarese/) | Novara | small | 66.3 | 100 % | 36.7 % | 49 / 49 |
 | [Gargallo](01-piemonte/003-novara/003070-gargallo/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Gattico-Veruno](01-piemonte/003-novara/003166-gattico-veruno/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Gattico-Veruno](01-piemonte/003-novara/003166-gattico-veruno/) | Novara | small | 63.1 | 100 % | 40 % | 62 / 62 |
 | [Ghemme](01-piemonte/003-novara/003073-ghemme/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Gozzano](01-piemonte/003-novara/003076-gozzano/) | Novara | small | 7.6 | 8.3 % | 40 % | 1 / 49 |
-| [Granozzo con Monticello](01-piemonte/003-novara/003077-granozzo-con-monticello/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Grignasco](01-piemonte/003-novara/003079-grignasco/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Granozzo con Monticello](01-piemonte/003-novara/003077-granozzo-con-monticello/) | Novara | small | 64.7 | 90.9 % | 36.7 % | 41 / 41 |
+| [Grignasco](01-piemonte/003-novara/003079-grignasco/) | Novara | small | 61 | 100 % | 33.3 % | 38 / 38 |
 | [Invorio](01-piemonte/003-novara/003082-invorio/) | Novara | small | 4.4 | 8.3 % | 40 % | 1 / 33 |
-| [Landiona](01-piemonte/003-novara/003083-landiona/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Landiona](01-piemonte/003-novara/003083-landiona/) | Novara | small | 35.1 | 83.3 % | 40 % | 30 / 30 |
 | [Lesa](01-piemonte/003-novara/003084-lesa/) | Novara | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Maggiora](01-piemonte/003-novara/003088-maggiora/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Mandello Vitta](01-piemonte/003-novara/003090-mandello-vitta/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Marano Ticino](01-piemonte/003-novara/003091-marano-ticino/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Marano Ticino](01-piemonte/003-novara/003091-marano-ticino/) | Novara | small | 60.9 | 100 % | 36.7 % | 42 / 42 |
 | [Massino Visconti](01-piemonte/003-novara/003093-massino-visconti/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Meina](01-piemonte/003-novara/003095-meina/) | Novara | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Mezzomerico](01-piemonte/003-novara/003097-mezzomerico/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Mezzomerico](01-piemonte/003-novara/003097-mezzomerico/) | Novara | small | 55 | 90 % | 33.3 % | 44 / 44 |
 | [Miasino](01-piemonte/003-novara/003098-miasino/) | Novara | small | 23.5 | 25 % | 40 % | 13 / 47 |
-| [Momo](01-piemonte/003-novara/003100-momo/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Momo](01-piemonte/003-novara/003100-momo/) | Novara | small | 64.6 | 91.7 % | 40 % | 53 / 54 |
 | [Nebbiuno](01-piemonte/003-novara/003103-nebbiuno/) | Novara | small | 0 | 0 % | 30 % | 0 / 26 |
-| [Nibbiola](01-piemonte/003-novara/003104-nibbiola/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Nibbiola](01-piemonte/003-novara/003104-nibbiola/) | Novara | small | 54.5 | 91.7 % | 40 % | 34 / 34 |
 | [Novara](01-piemonte/003-novara/003106-novara/) | Novara | large | 71.7 | 100 % | 40 % | 51 / 51 |
 | [Oleggio](01-piemonte/003-novara/003108-oleggio/) | Novara | medium | – | – | 0 % | 0 / 0 |
 | [Oleggio Castello](01-piemonte/003-novara/003109-oleggio-castello/) | Novara | small | 24.8 | 27.3 % | 36.7 % | 16 / 50 |
@@ -5105,94 +5105,94 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Pella](01-piemonte/003-novara/003115-pella/) | Novara | small | 7.6 | 8.3 % | 40 % | 1 / 34 |
 | [Pettenasco](01-piemonte/003-novara/003116-pettenasco/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Pisano](01-piemonte/003-novara/003119-pisano/) | Novara | small | 25.8 | 27.3 % | 36.7 % | 16 / 41 |
-| [Pogno](01-piemonte/003-novara/003120-pogno/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Pogno](01-piemonte/003-novara/003120-pogno/) | Novara | small | 58.3 | 90.9 % | 36.7 % | 34 / 34 |
 | [Pombia](01-piemonte/003-novara/003121-pombia/) | Novara | small | 21.7 | 25 % | 40 % | 13 / 45 |
 | [Prato Sesia](01-piemonte/003-novara/003122-prato-sesia/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Recetto](01-piemonte/003-novara/003129-recetto/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Romagnano Sesia](01-piemonte/003-novara/003130-romagnano-sesia/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Romagnano Sesia](01-piemonte/003-novara/003130-romagnano-sesia/) | Novara | small | 39.1 | 72.7 % | 36.7 % | 33 / 33 |
 | [Romentino](01-piemonte/003-novara/003131-romentino/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [San Maurizio d'Opaglio](01-piemonte/003-novara/003133-san-maurizio-d-opaglio/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [San Nazzaro Sesia](01-piemonte/003-novara/003134-san-nazzaro-sesia/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [San Maurizio d'Opaglio](01-piemonte/003-novara/003133-san-maurizio-d-opaglio/) | Novara | small | 54.7 | 90.9 % | 36.7 % | 32 / 33 |
+| [San Nazzaro Sesia](01-piemonte/003-novara/003134-san-nazzaro-sesia/) | Novara | small | 57.9 | 83.3 % | 40 % | 39 / 39 |
 | [San Pietro Mosezzo](01-piemonte/003-novara/003135-san-pietro-mosezzo/) | Novara | small | – | – | 0 % | 0 / 0 |
 | [Sillavengo](01-piemonte/003-novara/003138-sillavengo/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Sizzano](01-piemonte/003-novara/003139-sizzano/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Sizzano](01-piemonte/003-novara/003139-sizzano/) | Novara | small | 62.1 | 91.7 % | 40 % | 45 / 45 |
 | [Soriso](01-piemonte/003-novara/003140-soriso/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Sozzago](01-piemonte/003-novara/003141-sozzago/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Suno](01-piemonte/003-novara/003143-suno/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Terdobbiate](01-piemonte/003-novara/003144-terdobbiate/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Tornaco](01-piemonte/003-novara/003146-tornaco/) | Novara | small | – | – | 0 % | 0 / 0 |
+| [Sozzago](01-piemonte/003-novara/003141-sozzago/) | Novara | small | 73 | 100 % | 36.7 % | 44 / 44 |
+| [Suno](01-piemonte/003-novara/003143-suno/) | Novara | small | 54.6 | 91.7 % | 40 % | 55 / 56 |
+| [Terdobbiate](01-piemonte/003-novara/003144-terdobbiate/) | Novara | small | 64.7 | 90 % | 33.3 % | 39 / 39 |
+| [Tornaco](01-piemonte/003-novara/003146-tornaco/) | Novara | small | 44.8 | 70 % | 33.3 % | 28 / 28 |
 | [Trecate](01-piemonte/003-novara/003149-trecate/) | Novara | medium | 66.7 | 100 % | 36.7 % | 64 / 64 |
 | [Vaprio D'Agogna](01-piemonte/003-novara/003153-vaprio-d-agogna/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Varallo Pombia](01-piemonte/003-novara/003154-varallo-pombia/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Vespolate](01-piemonte/003-novara/003158-vespolate/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Vicolungo](01-piemonte/003-novara/003159-vicolungo/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Vinzaglio](01-piemonte/003-novara/003164-vinzaglio/) | Novara | small | – | – | 0 % | 0 / 0 |
-| [Aglie'](01-piemonte/001-torino/001001-aglie/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Varallo Pombia](01-piemonte/003-novara/003154-varallo-pombia/) | Novara | small | 62.4 | 100 % | 36.7 % | 49 / 49 |
+| [Vespolate](01-piemonte/003-novara/003158-vespolate/) | Novara | small | 43.8 | 72.7 % | 36.7 % | 31 / 31 |
+| [Vicolungo](01-piemonte/003-novara/003159-vicolungo/) | Novara | small | 48.2 | 81.8 % | 36.7 % | 36 / 36 |
+| [Vinzaglio](01-piemonte/003-novara/003164-vinzaglio/) | Novara | small | 42.8 | 58.3 % | 40 % | 36 / 36 |
+| [Aglie'](01-piemonte/001-torino/001001-aglie/) | Torino | small | 65.6 | 100 % | 40 % | 49 / 49 |
 | [Airasca](01-piemonte/001-torino/001002-airasca/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Ala di Stura](01-piemonte/001-torino/001003-ala-di-stura/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Albiano d'Ivrea](01-piemonte/001-torino/001004-albiano-d-ivrea/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Albiano d'Ivrea](01-piemonte/001-torino/001004-albiano-d-ivrea/) | Torino | small | 65.9 | 100 % | 40 % | 61 / 61 |
 | [Almese](01-piemonte/001-torino/001006-almese/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Alpette](01-piemonte/001-torino/001007-alpette/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Alpette](01-piemonte/001-torino/001007-alpette/) | Torino | small | 33.2 | 50 % | 33.3 % | 9 / 9 |
 | [Alpignano](01-piemonte/001-torino/001008-alpignano/) | Torino | medium | 0 | 0 % | 40 % | 0 / 0 |
-| [Andezeno](01-piemonte/001-torino/001009-andezeno/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Andezeno](01-piemonte/001-torino/001009-andezeno/) | Torino | small | 60.1 | 100 % | 36.7 % | 39 / 39 |
 | [Andrate](01-piemonte/001-torino/001010-andrate/) | Torino | small | 4.8 | 8.3 % | 40 % | 1 / 34 |
 | [Angrogna](01-piemonte/001-torino/001011-angrogna/) | Torino | small | 8.9 | 20 % | 33.3 % | 12 / 38 |
 | [Arignano](01-piemonte/001-torino/001012-arignano/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Avigliana](01-piemonte/001-torino/001013-avigliana/) | Torino | medium | 70.5 | 100 % | 40 % | 51 / 51 |
-| [Azeglio](01-piemonte/001-torino/001014-azeglio/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Azeglio](01-piemonte/001-torino/001014-azeglio/) | Torino | small | 45.6 | 72.7 % | 36.7 % | 32 / 32 |
 | [Bairo](01-piemonte/001-torino/001015-bairo/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Balangero](01-piemonte/001-torino/001016-balangero/) | Torino | small | 5 | 9.1 % | 36.7 % | 1 / 37 |
-| [Baldissero Canavese](01-piemonte/001-torino/001017-baldissero-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Baldissero Canavese](01-piemonte/001-torino/001017-baldissero-canavese/) | Torino | small | 44 | 80 % | 33.3 % | 28 / 32 |
 | [Baldissero Torinese](01-piemonte/001-torino/001018-baldissero-torinese/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Balme](01-piemonte/001-torino/001019-balme/) | Torino | small | 0 | 0 % | 36.7 % | 0 / 38 |
 | [Banchette](01-piemonte/001-torino/001020-banchette/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Barbania](01-piemonte/001-torino/001021-barbania/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Barbania](01-piemonte/001-torino/001021-barbania/) | Torino | small | 54.3 | 80 % | 33.3 % | 22 / 25 |
 | [Bardonecchia](01-piemonte/001-torino/001022-bardonecchia/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Barone Canavese](01-piemonte/001-torino/001023-barone-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Beinasco](01-piemonte/001-torino/001024-beinasco/) | Torino | medium | – | – | 0 % | 0 / 0 |
 | [Bibiana](01-piemonte/001-torino/001025-bibiana/) | Torino | small | 8.2 | 9.1 % | 36.7 % | 1 / 38 |
 | [Bobbio Pellice](01-piemonte/001-torino/001026-bobbio-pellice/) | Torino | small | 0 | 0 % | 33.3 % | 0 / 24 |
-| [Bollengo](01-piemonte/001-torino/001027-bollengo/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Bollengo](01-piemonte/001-torino/001027-bollengo/) | Torino | small | 63.9 | 100 % | 36.7 % | 53 / 53 |
 | [Borgaro Torinese](01-piemonte/001-torino/001028-borgaro-torinese/) | Torino | medium | – | – | 0 % | 0 / 0 |
 | [Borgiallo](01-piemonte/001-torino/001029-borgiallo/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Borgofranco D'Ivrea](01-piemonte/001-torino/001030-borgofranco-d-ivrea/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Borgomasino](01-piemonte/001-torino/001031-borgomasino/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Borgofranco D'Ivrea](01-piemonte/001-torino/001030-borgofranco-d-ivrea/) | Torino | small | 61.5 | 100 % | 40 % | 46 / 46 |
+| [Borgomasino](01-piemonte/001-torino/001031-borgomasino/) | Torino | small | 53.3 | 90 % | 33.3 % | 28 / 31 |
 | [Borgone Susa](01-piemonte/001-torino/001032-borgone-susa/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Bosconero](01-piemonte/001-torino/001033-bosconero/) | Torino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Brandizzo](01-piemonte/001-torino/001034-brandizzo/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Bricherasio](01-piemonte/001-torino/001035-bricherasio/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Brosso](01-piemonte/001-torino/001036-brosso/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Bricherasio](01-piemonte/001-torino/001035-bricherasio/) | Torino | small | 57.8 | 91.7 % | 40 % | 56 / 56 |
+| [Brosso](01-piemonte/001-torino/001036-brosso/) | Torino | small | 51.5 | 81.8 % | 36.7 % | 39 / 39 |
 | [Brozolo](01-piemonte/001-torino/001037-brozolo/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Bruino](01-piemonte/001-torino/001038-bruino/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Brusasco](01-piemonte/001-torino/001039-brusasco/) | Torino | small | 25.4 | 27.3 % | 36.7 % | 16 / 41 |
 | [Bruzolo](01-piemonte/001-torino/001040-bruzolo/) | Torino | small | 8 | 8.3 % | 40 % | 1 / 44 |
 | [Buriasco](01-piemonte/001-torino/001041-buriasco/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Burolo](01-piemonte/001-torino/001042-burolo/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Busano](01-piemonte/001-torino/001043-busano/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Bussoleno](01-piemonte/001-torino/001044-bussoleno/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Buttigliera Alta](01-piemonte/001-torino/001045-buttigliera-alta/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Busano](01-piemonte/001-torino/001043-busano/) | Torino | small | 57.7 | 91.7 % | 40 % | 43 / 43 |
+| [Bussoleno](01-piemonte/001-torino/001044-bussoleno/) | Torino | small | 55.4 | 80 % | 33.3 % | 37 / 37 |
+| [Buttigliera Alta](01-piemonte/001-torino/001045-buttigliera-alta/) | Torino | small | 63.5 | 100 % | 40 % | 55 / 55 |
 | [Cafasse](01-piemonte/001-torino/001046-cafasse/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Caluso](01-piemonte/001-torino/001047-caluso/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Cambiano](01-piemonte/001-torino/001048-cambiano/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Campiglione Fenile](01-piemonte/001-torino/001049-campiglione-fenile/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Candia Canavese](01-piemonte/001-torino/001050-candia-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Candia Canavese](01-piemonte/001-torino/001050-candia-canavese/) | Torino | small | 51.1 | 83.3 % | 40 % | 48 / 48 |
 | [Candiolo](01-piemonte/001-torino/001051-candiolo/) | Torino | small | 45.6 | 66.7 % | 30 % | 14 / 15 |
-| [Canischio](01-piemonte/001-torino/001052-canischio/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Canischio](01-piemonte/001-torino/001052-canischio/) | Torino | small | 59 | 100 % | 40 % | 57 / 57 |
 | [Cantalupa](01-piemonte/001-torino/001053-cantalupa/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Cantoira](01-piemonte/001-torino/001054-cantoira/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Caprie](01-piemonte/001-torino/001055-caprie/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Cantoira](01-piemonte/001-torino/001054-cantoira/) | Torino | small | 61.4 | 100 % | 40 % | 53 / 55 |
+| [Caprie](01-piemonte/001-torino/001055-caprie/) | Torino | small | 64.2 | 91.7 % | 40 % | 42 / 42 |
 | [Caravino](01-piemonte/001-torino/001056-caravino/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Carema](01-piemonte/001-torino/001057-carema/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Carema](01-piemonte/001-torino/001057-carema/) | Torino | small | 52.9 | 83.3 % | 40 % | 48 / 49 |
 | [Carignano](01-piemonte/001-torino/001058-carignano/) | Torino | small | 24.8 | 27.3 % | 36.7 % | 16 / 46 |
 | [Carmagnola](01-piemonte/001-torino/001059-carmagnola/) | Torino | medium | – | – | 0 % | 0 / 0 |
-| [Casalborgone](01-piemonte/001-torino/001060-casalborgone/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Cascinette di Ivrea](01-piemonte/001-torino/001061-cascinette-di-ivrea/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Caselette](01-piemonte/001-torino/001062-caselette/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Casalborgone](01-piemonte/001-torino/001060-casalborgone/) | Torino | small | 61.1 | 100 % | 36.7 % | 36 / 36 |
+| [Cascinette di Ivrea](01-piemonte/001-torino/001061-cascinette-di-ivrea/) | Torino | small | 61 | 90.9 % | 36.7 % | 39 / 39 |
+| [Caselette](01-piemonte/001-torino/001062-caselette/) | Torino | small | 47.8 | 90 % | 33.3 % | 24 / 24 |
 | [Caselle Torinese](01-piemonte/001-torino/001063-caselle-torinese/) | Torino | medium | 63 | 90.9 % | 36.7 % | 54 / 54 |
 | [Castagneto Po](01-piemonte/001-torino/001064-castagneto-po/) | Torino | small | 17.6 | 18.2 % | 36.7 % | 15 / 46 |
 | [Castagnole Piemonte](01-piemonte/001-torino/001065-castagnole-piemonte/) | Torino | small | 4.6 | 9.1 % | 36.7 % | 1 / 57 |
-| [Castellamonte](01-piemonte/001-torino/001066-castellamonte/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Castelnuovo Nigra](01-piemonte/001-torino/001067-castelnuovo-nigra/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Castellamonte](01-piemonte/001-torino/001066-castellamonte/) | Torino | small | 58.7 | 100 % | 36.7 % | 44 / 44 |
+| [Castelnuovo Nigra](01-piemonte/001-torino/001067-castelnuovo-nigra/) | Torino | small | 38.6 | 63.6 % | 36.7 % | 30 / 30 |
 | [Castiglione Torinese](01-piemonte/001-torino/001068-castiglione-torinese/) | Torino | small | 16.3 | 16.7 % | 40 % | 15 / 44 |
 | [Cavagnolo](01-piemonte/001-torino/001069-cavagnolo/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Cavour](01-piemonte/001-torino/001070-cavour/) | Torino | small | 5.5 | 10 % | 33.3 % | 1 / 39 |
@@ -5204,62 +5204,62 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Chianocco](01-piemonte/001-torino/001076-chianocco/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Chiaverano](01-piemonte/001-torino/001077-chiaverano/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Chieri](01-piemonte/001-torino/001078-chieri/) | Torino | medium | 71.2 | 100 % | 26.7 % | 29 / 29 |
-| [Chiesanuova](01-piemonte/001-torino/001079-chiesanuova/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Chiesanuova](01-piemonte/001-torino/001079-chiesanuova/) | Torino | small | 23.9 | 55.6 % | 30 % | 16 / 16 |
 | [Chiomonte](01-piemonte/001-torino/001080-chiomonte/) | Torino | small | 8.9 | 11.1 % | 30 % | 1 / 37 |
 | [Chiusa di San Michele](01-piemonte/001-torino/001081-chiusa-di-san-michele/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Chivasso](01-piemonte/001-torino/001082-chivasso/) | Torino | medium | – | – | 0 % | 0 / 0 |
 | [Ciconio](01-piemonte/001-torino/001083-ciconio/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Cintano](01-piemonte/001-torino/001084-cintano/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Cintano](01-piemonte/001-torino/001084-cintano/) | Torino | small | 54.6 | 83.3 % | 40 % | 30 / 30 |
 | [Cinzano](01-piemonte/001-torino/001085-cinzano/) | Torino | small | 10.7 | 11.1 % | 30 % | 9 / 29 |
 | [Cirie'](01-piemonte/001-torino/001086-cirie/) | Torino | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Claviere](01-piemonte/001-torino/001087-claviere/) | Torino | small | 4.6 | 9.1 % | 36.7 % | 1 / 38 |
 | [Coassolo Torinese](01-piemonte/001-torino/001088-coassolo-torinese/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Coazze](01-piemonte/001-torino/001089-coazze/) | Torino | small | 25.8 | 27.3 % | 36.7 % | 16 / 39 |
 | [Collegno](01-piemonte/001-torino/001090-collegno/) | Torino | medium | 0 | 0 % | 70 % | 0 / 0 |
-| [Colleretto Castelnuovo](01-piemonte/001-torino/001091-colleretto-castelnuovo/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Colleretto Giacosa](01-piemonte/001-torino/001092-colleretto-giacosa/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Condove](01-piemonte/001-torino/001093-condove/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Colleretto Castelnuovo](01-piemonte/001-torino/001091-colleretto-castelnuovo/) | Torino | small | 33.2 | 63.6 % | 36.7 % | 27 / 27 |
+| [Colleretto Giacosa](01-piemonte/001-torino/001092-colleretto-giacosa/) | Torino | small | 65.6 | 100 % | 40 % | 57 / 57 |
+| [Condove](01-piemonte/001-torino/001093-condove/) | Torino | small | 45.7 | 81.8 % | 36.7 % | 33 / 33 |
 | [Corio](01-piemonte/001-torino/001094-corio/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Cossano Canavese](01-piemonte/001-torino/001095-cossano-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Cuceglio](01-piemonte/001-torino/001096-cuceglio/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Cuceglio](01-piemonte/001-torino/001096-cuceglio/) | Torino | small | 66.7 | 91.7 % | 40 % | 46 / 46 |
 | [Cumiana](01-piemonte/001-torino/001097-cumiana/) | Torino | small | 16.2 | 18.2 % | 36.7 % | 10 / 49 |
-| [Cuorgne'](01-piemonte/001-torino/001098-cuorgne/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Cuorgne'](01-piemonte/001-torino/001098-cuorgne/) | Torino | small | 71.6 | 100 % | 36.7 % | 42 / 42 |
 | [Druento](01-piemonte/001-torino/001099-druento/) | Torino | small | 24.8 | 27.3 % | 36.7 % | 16 / 54 |
 | [Exilles](01-piemonte/001-torino/001100-exilles/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Favria](01-piemonte/001-torino/001101-favria/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Feletto](01-piemonte/001-torino/001102-feletto/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Feletto](01-piemonte/001-torino/001102-feletto/) | Torino | small | 43.9 | 81.8 % | 36.7 % | 40 / 40 |
 | [Fenestrelle](01-piemonte/001-torino/001103-fenestrelle/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Fiano](01-piemonte/001-torino/001104-fiano/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Fiorano Canavese](01-piemonte/001-torino/001105-fiorano-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Foglizzo](01-piemonte/001-torino/001106-foglizzo/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Forno Canavese](01-piemonte/001-torino/001107-forno-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Forno Canavese](01-piemonte/001-torino/001107-forno-canavese/) | Torino | small | 66 | 100 % | 40 % | 57 / 57 |
 | [Frassinetto](01-piemonte/001-torino/001108-frassinetto/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Front Canavese](01-piemonte/001-torino/001109-front-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Frossasco](01-piemonte/001-torino/001110-frossasco/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Front Canavese](01-piemonte/001-torino/001109-front-canavese/) | Torino | small | 64.6 | 100 % | 40 % | 36 / 36 |
+| [Frossasco](01-piemonte/001-torino/001110-frossasco/) | Torino | small | 55.4 | 91.7 % | 40 % | 50 / 51 |
 | [Garzigliana](01-piemonte/001-torino/001111-garzigliana/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Gassino Torinese](01-piemonte/001-torino/001112-gassino-torinese/) | Torino | small | 66.3 | 100 % | 40 % | 47 / 47 |
-| [Germagnano](01-piemonte/001-torino/001113-germagnano/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Giaglione](01-piemonte/001-torino/001114-giaglione/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Germagnano](01-piemonte/001-torino/001113-germagnano/) | Torino | small | 50.5 | 90.9 % | 36.7 % | 37 / 37 |
+| [Giaglione](01-piemonte/001-torino/001114-giaglione/) | Torino | small | 67.1 | 100 % | 40 % | 53 / 53 |
 | [Giaveno](01-piemonte/001-torino/001115-giaveno/) | Torino | medium | – | – | 0 % | 0 / 0 |
-| [Givoletto](01-piemonte/001-torino/001116-givoletto/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Givoletto](01-piemonte/001-torino/001116-givoletto/) | Torino | small | 67.2 | 91.7 % | 40 % | 49 / 49 |
 | [Gravere](01-piemonte/001-torino/001117-gravere/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Groscavallo](01-piemonte/001-torino/001118-groscavallo/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Grosso](01-piemonte/001-torino/001119-grosso/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Grosso](01-piemonte/001-torino/001119-grosso/) | Torino | small | 51.1 | 100 % | 33.3 % | 25 / 25 |
 | [Grugliasco](01-piemonte/001-torino/001120-grugliasco/) | Torino | medium | 68.6 | 100 % | 30 % | 40 / 40 |
 | [Ingria](01-piemonte/001-torino/001121-ingria/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Inverso Pinasca](01-piemonte/001-torino/001122-inverso-pinasca/) | Torino | small | 25.4 | 27.3 % | 36.7 % | 16 / 36 |
 | [Isolabella](01-piemonte/001-torino/001123-isolabella/) | Torino | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Issiglio](01-piemonte/001-torino/001124-issiglio/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Issiglio](01-piemonte/001-torino/001124-issiglio/) | Torino | small | 54 | 88.9 % | 30 % | 30 / 30 |
 | [Ivrea](01-piemonte/001-torino/001125-ivrea/) | Torino | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [La Cassa](01-piemonte/001-torino/001126-la-cassa/) | Torino | small | 20 | 20 % | 33.3 % | 15 / 38 |
 | [La Loggia](01-piemonte/001-torino/001127-la-loggia/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Lanzo Torinese](01-piemonte/001-torino/001128-lanzo-torinese/) | Torino | small | 7.6 | 8.3 % | 40 % | 1 / 55 |
 | [Lauriano](01-piemonte/001-torino/001129-lauriano/) | Torino | small | 23.9 | 25 % | 40 % | 16 / 45 |
-| [Leini'](01-piemonte/001-torino/001130-leini/) | Torino | medium | – | – | 0 % | 0 / 0 |
+| [Leini'](01-piemonte/001-torino/001130-leini/) | Torino | medium | 66.5 | 100 % | 36.7 % | 48 / 48 |
 | [Lemie](01-piemonte/001-torino/001131-lemie/) | Torino | small | 15.6 | 16.7 % | 40 % | 12 / 42 |
-| [Lessolo](01-piemonte/001-torino/001132-lessolo/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Levone](01-piemonte/001-torino/001133-levone/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Locana](01-piemonte/001-torino/001134-locana/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Lessolo](01-piemonte/001-torino/001132-lessolo/) | Torino | small | 55.6 | 90.9 % | 36.7 % | 47 / 47 |
+| [Levone](01-piemonte/001-torino/001133-levone/) | Torino | small | 66.2 | 100 % | 40 % | 58 / 58 |
+| [Locana](01-piemonte/001-torino/001134-locana/) | Torino | small | 41 | 75 % | 40 % | 42 / 42 |
 | [Lombardore](01-piemonte/001-torino/001135-lombardore/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Lombriasco](01-piemonte/001-torino/001136-lombriasco/) | Torino | small | 0 | 0 % | 36.7 % | 0 / 34 |
 | [Loranze'](01-piemonte/001-torino/001137-loranze/) | Torino | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -5267,7 +5267,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Lusernetta](01-piemonte/001-torino/001140-lusernetta/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Lusiglie'](01-piemonte/001-torino/001141-lusiglie/) | Torino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Macello](01-piemonte/001-torino/001142-macello/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Maglione](01-piemonte/001-torino/001143-maglione/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Maglione](01-piemonte/001-torino/001143-maglione/) | Torino | small | 49.3 | 87.5 % | 26.7 % | 19 / 19 |
 | [Mappano](01-piemonte/001-torino/001316-mappano/) | Torino | small | 0 | 0 % | 40 % | 0 / 48 |
 | [Marentino](01-piemonte/001-torino/001144-marentino/) | Torino | small | 18.3 | 18.2 % | 36.7 % | 15 / 46 |
 | [Massello](01-piemonte/001-torino/001145-massello/) | Torino | small | – | – | 0 % | 0 / 0 |
@@ -5282,18 +5282,18 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Monastero di Lanzo](01-piemonte/001-torino/001155-monastero-di-lanzo/) | Torino | small | 27.5 | 28.6 % | 23.3 % | 15 / 22 |
 | [Moncalieri](01-piemonte/001-torino/001156-moncalieri/) | Torino | medium | 66.6 | 100 % | 33.3 % | 54 / 54 |
 | [Moncenisio](01-piemonte/001-torino/001157-moncenisio/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Montaldo Torinese](01-piemonte/001-torino/001158-montaldo-torinese/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Montaldo Torinese](01-piemonte/001-torino/001158-montaldo-torinese/) | Torino | small | 53.8 | 81.8 % | 36.7 % | 51 / 51 |
 | [Montalenghe](01-piemonte/001-torino/001159-montalenghe/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Montalto Dora](01-piemonte/001-torino/001160-montalto-dora/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Montanaro](01-piemonte/001-torino/001161-montanaro/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Montanaro](01-piemonte/001-torino/001161-montanaro/) | Torino | small | 68 | 100 % | 40 % | 55 / 55 |
 | [Monteu da Po](01-piemonte/001-torino/001162-monteu-da-po/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Moriondo Torinese](01-piemonte/001-torino/001163-moriondo-torinese/) | Torino | small | 0 | 0 % | 36.7 % | 0 / 0 |
 | [Nichelino](01-piemonte/001-torino/001164-nichelino/) | Torino | medium | – | – | 0 % | 0 / 0 |
-| [Noasca](01-piemonte/001-torino/001165-noasca/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Nole](01-piemonte/001-torino/001166-nole/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Noasca](01-piemonte/001-torino/001165-noasca/) | Torino | small | 36.2 | 58.3 % | 40 % | 26 / 26 |
+| [Nole](01-piemonte/001-torino/001166-nole/) | Torino | small | 73.3 | 100 % | 36.7 % | 59 / 59 |
 | [Nomaglio](01-piemonte/001-torino/001167-nomaglio/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [None](01-piemonte/001-torino/001168-none/) | Torino | small | 16.8 | 18.2 % | 36.7 % | 12 / 39 |
-| [Novalesa](01-piemonte/001-torino/001169-novalesa/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Novalesa](01-piemonte/001-torino/001169-novalesa/) | Torino | small | 24.5 | 30 % | 33.3 % | 18 / 18 |
 | [Oglianico](01-piemonte/001-torino/001170-oglianico/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Orbassano](01-piemonte/001-torino/001171-orbassano/) | Torino | medium | 61.5 | 91.7 % | 40 % | 50 / 50 |
 | [Orio Canavese](01-piemonte/001-torino/001172-orio-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
@@ -5301,9 +5301,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Osasio](01-piemonte/001-torino/001174-osasio/) | Torino | small | 26.9 | 30 % | 33.3 % | 16 / 33 |
 | [Oulx](01-piemonte/001-torino/001175-oulx/) | Torino | small | 49.1 | 81.8 % | 36.7 % | 49 / 49 |
 | [Ozegna](01-piemonte/001-torino/001176-ozegna/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Palazzo Canavese](01-piemonte/001-torino/001177-palazzo-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Palazzo Canavese](01-piemonte/001-torino/001177-palazzo-canavese/) | Torino | small | 56.3 | 83.3 % | 40 % | 47 / 47 |
 | [Pancalieri](01-piemonte/001-torino/001178-pancalieri/) | Torino | small | 25 | 27.3 % | 36.7 % | 12 / 54 |
-| [Parella](01-piemonte/001-torino/001179-parella/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Parella](01-piemonte/001-torino/001179-parella/) | Torino | small | 66.1 | 100 % | 36.7 % | 44 / 44 |
 | [Pavarolo](01-piemonte/001-torino/001180-pavarolo/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Pavone Canavese](01-piemonte/001-torino/001181-pavone-canavese/) | Torino | small | 16.3 | 16.7 % | 40 % | 15 / 42 |
 | [Pecetto Torinese](01-piemonte/001-torino/001183-pecetto-torinese/) | Torino | small | 16.3 | 16.7 % | 40 % | 15 / 47 |
@@ -5318,33 +5318,33 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Pino Torinese](01-piemonte/001-torino/001192-pino-torinese/) | Torino | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Piobesi Torinese](01-piemonte/001-torino/001193-piobesi-torinese/) | Torino | small | 16.3 | 16.7 % | 40 % | 15 / 49 |
 | [Piossasco](01-piemonte/001-torino/001194-piossasco/) | Torino | medium | – | – | 0 % | 0 / 0 |
-| [Piscina](01-piemonte/001-torino/001195-piscina/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Piscina](01-piemonte/001-torino/001195-piscina/) | Torino | small | 58.2 | 100 % | 40 % | 50 / 50 |
 | [Piverone](01-piemonte/001-torino/001196-piverone/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Poirino](01-piemonte/001-torino/001197-poirino/) | Torino | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Pomaretto](01-piemonte/001-torino/001198-pomaretto/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Pont Canavese](01-piemonte/001-torino/001199-pont-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Pont Canavese](01-piemonte/001-torino/001199-pont-canavese/) | Torino | small | 60.3 | 90.9 % | 36.7 % | 43 / 43 |
 | [Porte](01-piemonte/001-torino/001200-porte/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Pragelato](01-piemonte/001-torino/001201-pragelato/) | Torino | small | 6 | 11.1 % | 30 % | 1 / 17 |
 | [Prali](01-piemonte/001-torino/001202-prali/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Pralormo](01-piemonte/001-torino/001203-pralormo/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Pralormo](01-piemonte/001-torino/001203-pralormo/) | Torino | small | 76.7 | 100 % | 36.7 % | 58 / 58 |
 | [Pramollo](01-piemonte/001-torino/001204-pramollo/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Prarostino](01-piemonte/001-torino/001205-prarostino/) | Torino | small | 25.8 | 27.3 % | 36.7 % | 16 / 47 |
-| [Prascorsano](01-piemonte/001-torino/001206-prascorsano/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Pratiglione](01-piemonte/001-torino/001207-pratiglione/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Quagliuzzo](01-piemonte/001-torino/001208-quagliuzzo/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Quassolo](01-piemonte/001-torino/001209-quassolo/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Quincinetto](01-piemonte/001-torino/001210-quincinetto/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Reano](01-piemonte/001-torino/001211-reano/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Ribordone](01-piemonte/001-torino/001212-ribordone/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Prascorsano](01-piemonte/001-torino/001206-prascorsano/) | Torino | small | 64.8 | 90.9 % | 36.7 % | 58 / 58 |
+| [Pratiglione](01-piemonte/001-torino/001207-pratiglione/) | Torino | small | 53.1 | 90.9 % | 36.7 % | 45 / 45 |
+| [Quagliuzzo](01-piemonte/001-torino/001208-quagliuzzo/) | Torino | small | 69.3 | 100 % | 36.7 % | 51 / 51 |
+| [Quassolo](01-piemonte/001-torino/001209-quassolo/) | Torino | small | 48.7 | 75 % | 40 % | 45 / 45 |
+| [Quincinetto](01-piemonte/001-torino/001210-quincinetto/) | Torino | small | 57.3 | 90 % | 33.3 % | 43 / 43 |
+| [Reano](01-piemonte/001-torino/001211-reano/) | Torino | small | 36.1 | 70 % | 33.3 % | 26 / 26 |
+| [Ribordone](01-piemonte/001-torino/001212-ribordone/) | Torino | small | 59.3 | 100 % | 36.7 % | 45 / 45 |
 | [Riva presso Chieri](01-piemonte/001-torino/001215-riva-presso-chieri/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Rivalba](01-piemonte/001-torino/001213-rivalba/) | Torino | small | 16.3 | 16.7 % | 40 % | 15 / 52 |
 | [Rivalta di Torino](01-piemonte/001-torino/001214-rivalta-di-torino/) | Torino | medium | 55.4 | 90.9 % | 36.7 % | 56 / 56 |
-| [Rivara](01-piemonte/001-torino/001216-rivara/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Rivarolo Canavese](01-piemonte/001-torino/001217-rivarolo-canavese/) | Torino | medium | – | – | 0 % | 0 / 0 |
-| [Rivarossa](01-piemonte/001-torino/001218-rivarossa/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Rivara](01-piemonte/001-torino/001216-rivara/) | Torino | small | 67.1 | 100 % | 36.7 % | 53 / 53 |
+| [Rivarolo Canavese](01-piemonte/001-torino/001217-rivarolo-canavese/) | Torino | medium | 70 | 100 % | 40 % | 62 / 62 |
+| [Rivarossa](01-piemonte/001-torino/001218-rivarossa/) | Torino | small | 50.4 | 83.3 % | 40 % | 45 / 45 |
 | [Rivoli](01-piemonte/001-torino/001219-rivoli/) | Torino | medium | – | – | 0 % | 0 / 0 |
 | [Robassomero](01-piemonte/001-torino/001220-robassomero/) | Torino | small | 9.3 | 10 % | 33.3 % | 1 / 28 |
-| [Rocca Canavese](01-piemonte/001-torino/001221-rocca-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Rocca Canavese](01-piemonte/001-torino/001221-rocca-canavese/) | Torino | small | 63.9 | 91.7 % | 40 % | 53 / 53 |
 | [Roletto](01-piemonte/001-torino/001222-roletto/) | Torino | small | 16.3 | 16.7 % | 40 % | 15 / 44 |
 | [Romano Canavese](01-piemonte/001-torino/001223-romano-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Ronco Canavese](01-piemonte/001-torino/001224-ronco-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
@@ -5353,50 +5353,50 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Rosta](01-piemonte/001-torino/001228-rosta/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Roure](01-piemonte/001-torino/001227-roure/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Rubiana](01-piemonte/001-torino/001229-rubiana/) | Torino | small | 25 | 27.3 % | 36.7 % | 13 / 46 |
-| [Rueglio](01-piemonte/001-torino/001230-rueglio/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Salassa](01-piemonte/001-torino/001231-salassa/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Rueglio](01-piemonte/001-torino/001230-rueglio/) | Torino | small | 66.3 | 100 % | 40 % | 47 / 47 |
+| [Salassa](01-piemonte/001-torino/001231-salassa/) | Torino | small | 71.1 | 100 % | 36.7 % | 44 / 44 |
 | [Salbertrand](01-piemonte/001-torino/001232-salbertrand/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Salerano Canavese](01-piemonte/001-torino/001233-salerano-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Salerano Canavese](01-piemonte/001-torino/001233-salerano-canavese/) | Torino | small | 66.3 | 100 % | 33.3 % | 26 / 26 |
 | [Salza di Pinerolo](01-piemonte/001-torino/001234-salza-di-pinerolo/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Samone](01-piemonte/001-torino/001235-samone/) | Torino | small | 8.6 | 9.1 % | 36.7 % | 1 / 38 |
 | [San Benigno Canavese](01-piemonte/001-torino/001236-san-benigno-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [San Carlo Canavese](01-piemonte/001-torino/001237-san-carlo-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [San Colombano Belmonte](01-piemonte/001-torino/001238-san-colombano-belmonte/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [San Colombano Belmonte](01-piemonte/001-torino/001238-san-colombano-belmonte/) | Torino | small | 51.8 | 81.8 % | 36.7 % | 43 / 43 |
 | [San Didero](01-piemonte/001-torino/001239-san-didero/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [San Francesco al Campo](01-piemonte/001-torino/001240-san-francesco-al-campo/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [San Francesco al Campo](01-piemonte/001-torino/001240-san-francesco-al-campo/) | Torino | small | 72.2 | 100 % | 36.7 % | 55 / 56 |
 | [San Germano Chisone](01-piemonte/001-torino/001242-san-germano-chisone/) | Torino | small | 24 | 27.3 % | 36.7 % | 13 / 43 |
 | [San Gillio](01-piemonte/001-torino/001243-san-gillio/) | Torino | small | 4.8 | 8.3 % | 40 % | 1 / 46 |
 | [San Giorgio Canavese](01-piemonte/001-torino/001244-san-giorgio-canavese/) | Torino | small | 0 | 0 % | 40 % | 0 / 0 |
 | [San Giorio di Susa](01-piemonte/001-torino/001245-san-giorio-di-susa/) | Torino | small | 4.6 | 9.1 % | 36.7 % | 1 / 32 |
 | [San Giusto Canavese](01-piemonte/001-torino/001246-san-giusto-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [San Martino Canavese](01-piemonte/001-torino/001247-san-martino-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [San Maurizio Canavese](01-piemonte/001-torino/001248-san-maurizio-canavese/) | Torino | medium | – | – | 0 % | 0 / 0 |
+| [San Martino Canavese](01-piemonte/001-torino/001247-san-martino-canavese/) | Torino | small | 40.8 | 58.3 % | 40 % | 36 / 36 |
+| [San Maurizio Canavese](01-piemonte/001-torino/001248-san-maurizio-canavese/) | Torino | medium | 70.5 | 100 % | 36.7 % | 63 / 63 |
 | [San Mauro Torinese](01-piemonte/001-torino/001249-san-mauro-torinese/) | Torino | medium | 68.6 | 100 % | 40 % | 53 / 53 |
 | [San Pietro Val Lemina](01-piemonte/001-torino/001250-san-pietro-val-lemina/) | Torino | small | 16.3 | 16.7 % | 40 % | 15 / 58 |
-| [San Ponso](01-piemonte/001-torino/001251-san-ponso/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [San Ponso](01-piemonte/001-torino/001251-san-ponso/) | Torino | small | 62.5 | 90.9 % | 36.7 % | 38 / 38 |
 | [San Raffaele Cimena](01-piemonte/001-torino/001252-san-raffaele-cimena/) | Torino | small | 0 | 0 % | 30 % | 0 / 36 |
 | [San Sebastiano da Po](01-piemonte/001-torino/001253-san-sebastiano-da-po/) | Torino | small | 16.3 | 16.7 % | 40 % | 15 / 59 |
 | [San Secondo di Pinerolo](01-piemonte/001-torino/001254-san-secondo-di-pinerolo/) | Torino | small | 26.9 | 30 % | 33.3 % | 16 / 46 |
 | [Sangano](01-piemonte/001-torino/001241-sangano/) | Torino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Sant'Ambrogio di Torino](01-piemonte/001-torino/001255-sant-ambrogio-di-torino/) | Torino | small | 18.3 | 18.2 % | 36.7 % | 18 / 35 |
-| [Sant'Antonino di Susa](01-piemonte/001-torino/001256-sant-antonino-di-susa/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Sant'Antonino di Susa](01-piemonte/001-torino/001256-sant-antonino-di-susa/) | Torino | small | 63.8 | 100 % | 36.7 % | 44 / 44 |
 | [Santena](01-piemonte/001-torino/001257-santena/) | Torino | medium | 20 | 25 % | 40 % | 13 / 59 |
 | [Sauze d'Oulx](01-piemonte/001-torino/001259-sauze-d-oulx/) | Torino | small | 17.5 | 18.2 % | 36.7 % | 12 / 48 |
 | [Sauze di Cesana](01-piemonte/001-torino/001258-sauze-di-cesana/) | Torino | small | 4.6 | 9.1 % | 36.7 % | 1 / 36 |
 | [Scalenghe](01-piemonte/001-torino/001260-scalenghe/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Scarmagno](01-piemonte/001-torino/001261-scarmagno/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Sciolze](01-piemonte/001-torino/001262-sciolze/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Scarmagno](01-piemonte/001-torino/001261-scarmagno/) | Torino | small | 58.9 | 90 % | 33.3 % | 32 / 33 |
+| [Sciolze](01-piemonte/001-torino/001262-sciolze/) | Torino | small | 47.9 | 90 % | 33.3 % | 18 / 20 |
 | [Sestriere](01-piemonte/001-torino/001263-sestriere/) | Torino | small | 8 | 14.3 % | 23.3 % | 1 / 14 |
-| [Settimo Rottaro](01-piemonte/001-torino/001264-settimo-rottaro/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Settimo Rottaro](01-piemonte/001-torino/001264-settimo-rottaro/) | Torino | small | 64 | 100 % | 33.3 % | 38 / 38 |
 | [Settimo Torinese](01-piemonte/001-torino/001265-settimo-torinese/) | Torino | medium | 64.5 | 100 % | 40 % | 72 / 72 |
-| [Settimo Vittone](01-piemonte/001-torino/001266-settimo-vittone/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Sparone](01-piemonte/001-torino/001267-sparone/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Strambinello](01-piemonte/001-torino/001268-strambinello/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Settimo Vittone](01-piemonte/001-torino/001266-settimo-vittone/) | Torino | small | 70.5 | 100 % | 40 % | 46 / 46 |
+| [Sparone](01-piemonte/001-torino/001267-sparone/) | Torino | small | 54.5 | 81.8 % | 36.7 % | 49 / 49 |
+| [Strambinello](01-piemonte/001-torino/001268-strambinello/) | Torino | small | 57.7 | 90 % | 33.3 % | 33 / 33 |
 | [Strambino](01-piemonte/001-torino/001269-strambino/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Susa](01-piemonte/001-torino/001270-susa/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Tavagnasco](01-piemonte/001-torino/001271-tavagnasco/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Susa](01-piemonte/001-torino/001270-susa/) | Torino | small | 61.9 | 90.9 % | 36.7 % | 53 / 54 |
+| [Tavagnasco](01-piemonte/001-torino/001271-tavagnasco/) | Torino | small | 50.5 | 77.8 % | 30 % | 30 / 31 |
 | [Torino](01-piemonte/001-torino/001272-torino/) | Torino | large | – | – | 0 % | 0 / 0 |
-| [Torrazza Piemonte](01-piemonte/001-torino/001273-torrazza-piemonte/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Torrazza Piemonte](01-piemonte/001-torino/001273-torrazza-piemonte/) | Torino | small | 60.1 | 100 % | 40 % | 42 / 43 |
 | [Torre Canavese](01-piemonte/001-torino/001274-torre-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Torre Pellice](01-piemonte/001-torino/001275-torre-pellice/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Trana](01-piemonte/001-torino/001276-trana/) | Torino | small | 23.9 | 25 % | 40 % | 16 / 47 |
@@ -5405,28 +5405,28 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Trofarello](01-piemonte/001-torino/001280-trofarello/) | Torino | medium | 4.4 | 8.3 % | 40 % | 1 / 46 |
 | [Usseaux](01-piemonte/001-torino/001281-usseaux/) | Torino | small | 25.8 | 27.3 % | 36.7 % | 16 / 17 |
 | [Usseglio](01-piemonte/001-torino/001282-usseglio/) | Torino | small | 25 | 27.3 % | 36.7 % | 13 / 42 |
-| [Vaie](01-piemonte/001-torino/001283-vaie/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Val della Torre](01-piemonte/001-torino/001284-val-della-torre/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Val di Chy](01-piemonte/001-torino/001317-val-di-chy/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Valchiusa](01-piemonte/001-torino/001318-valchiusa/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Valgioie](01-piemonte/001-torino/001285-valgioie/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Vaie](01-piemonte/001-torino/001283-vaie/) | Torino | small | 57 | 90 % | 33.3 % | 29 / 30 |
+| [Val della Torre](01-piemonte/001-torino/001284-val-della-torre/) | Torino | small | 64.8 | 100 % | 33.3 % | 38 / 38 |
+| [Val di Chy](01-piemonte/001-torino/001317-val-di-chy/) | Torino | small | 61 | 90 % | 33.3 % | 35 / 35 |
+| [Valchiusa](01-piemonte/001-torino/001318-valchiusa/) | Torino | small | 45.4 | 81.8 % | 36.7 % | 29 / 29 |
+| [Valgioie](01-piemonte/001-torino/001285-valgioie/) | Torino | small | 50.6 | 81.8 % | 36.7 % | 34 / 34 |
 | [Vallo Torinese](01-piemonte/001-torino/001286-vallo-torinese/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Valperga](01-piemonte/001-torino/001287-valperga/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Valprato Soana](01-piemonte/001-torino/001288-valprato-soana/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Varisella](01-piemonte/001-torino/001289-varisella/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Vauda Canavese](01-piemonte/001-torino/001290-vauda-canavese/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Valperga](01-piemonte/001-torino/001287-valperga/) | Torino | small | 72.4 | 100 % | 36.7 % | 57 / 57 |
+| [Valprato Soana](01-piemonte/001-torino/001288-valprato-soana/) | Torino | small | 51.3 | 83.3 % | 40 % | 39 / 39 |
+| [Varisella](01-piemonte/001-torino/001289-varisella/) | Torino | small | 35.7 | 72.7 % | 36.7 % | 26 / 26 |
+| [Vauda Canavese](01-piemonte/001-torino/001290-vauda-canavese/) | Torino | small | 60.2 | 90.9 % | 36.7 % | 41 / 41 |
 | [Venaria Reale](01-piemonte/001-torino/001292-venaria-reale/) | Torino | medium | 67.2 | 100 % | 40 % | 64 / 64 |
-| [Venaus](01-piemonte/001-torino/001291-venaus/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Venaus](01-piemonte/001-torino/001291-venaus/) | Torino | small | 48.3 | 80 % | 33.3 % | 28 / 28 |
 | [Verolengo](01-piemonte/001-torino/001293-verolengo/) | Torino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Verrua Savoia](01-piemonte/001-torino/001294-verrua-savoia/) | Torino | small | 23.9 | 25 % | 40 % | 16 / 49 |
 | [Vestigne'](01-piemonte/001-torino/001295-vestigne/) | Torino | small | 44 | 80 % | 33.3 % | 26 / 26 |
-| [Vialfre'](01-piemonte/001-torino/001296-vialfre/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Vidracco](01-piemonte/001-torino/001298-vidracco/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Vialfre'](01-piemonte/001-torino/001296-vialfre/) | Torino | small | 60.2 | 90 % | 33.3 % | 37 / 37 |
+| [Vidracco](01-piemonte/001-torino/001298-vidracco/) | Torino | small | 58.3 | 100 % | 40 % | 52 / 52 |
 | [Vigone](01-piemonte/001-torino/001299-vigone/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Villafranca Piemonte](01-piemonte/001-torino/001300-villafranca-piemonte/) | Torino | small | – | – | 0 % | 0 / 0 |
 | [Villanova Canavese](01-piemonte/001-torino/001301-villanova-canavese/) | Torino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Villar Dora](01-piemonte/001-torino/001303-villar-dora/) | Torino | small | 15.6 | 16.7 % | 40 % | 12 / 53 |
-| [Villar Focchiardo](01-piemonte/001-torino/001305-villar-focchiardo/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Villar Focchiardo](01-piemonte/001-torino/001305-villar-focchiardo/) | Torino | small | 46 | 66.7 % | 40 % | 29 / 29 |
 | [Villar Pellice](01-piemonte/001-torino/001306-villar-pellice/) | Torino | small | 60.9 | 100 % | 36.7 % | 42 / 43 |
 | [Villar Perosa](01-piemonte/001-torino/001307-villar-perosa/) | Torino | small | 65.9 | 90 % | 33.3 % | 31 / 31 |
 | [Villarbasse](01-piemonte/001-torino/001302-villarbasse/) | Torino | small | 0 | 0 % | 36.7 % | 0 / 35 |
@@ -5434,10 +5434,10 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Villastellone](01-piemonte/001-torino/001308-villastellone/) | Torino | small | 4.8 | 8.3 % | 40 % | 1 / 44 |
 | [Vinovo](01-piemonte/001-torino/001309-vinovo/) | Torino | medium | 53.1 | 83.3 % | 20 % | 13 / 13 |
 | [Virle Piemonte](01-piemonte/001-torino/001310-virle-piemonte/) | Torino | small | 22.4 | 27.3 % | 36.7 % | 16 / 52 |
-| [Vische](01-piemonte/001-torino/001311-vische/) | Torino | small | – | – | 0 % | 0 / 0 |
-| [Vistrorio](01-piemonte/001-torino/001312-vistrorio/) | Torino | small | – | – | 0 % | 0 / 0 |
+| [Vische](01-piemonte/001-torino/001311-vische/) | Torino | small | 60.5 | 90.9 % | 36.7 % | 38 / 38 |
+| [Vistrorio](01-piemonte/001-torino/001312-vistrorio/) | Torino | small | 62.6 | 90.9 % | 36.7 % | 36 / 36 |
 | [Viu'](01-piemonte/001-torino/001313-viu/) | Torino | small | 17 | 20 % | 33.3 % | 12 / 34 |
-| [Volpiano](01-piemonte/001-torino/001314-volpiano/) | Torino | medium | – | – | 0 % | 0 / 0 |
+| [Volpiano](01-piemonte/001-torino/001314-volpiano/) | Torino | medium | 72.7 | 100 % | 40 % | 67 / 67 |
 | [Volvera](01-piemonte/001-torino/001315-volvera/) | Torino | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Antrona Schieranco](01-piemonte/103-verbano-cusio-ossola/103001-antrona-schieranco/) | Verbano-Cusio-Ossola | small | – | – | 0 % | 0 / 0 |
 | [Anzola D'Ossola](01-piemonte/103-verbano-cusio-ossola/103002-anzola-d-ossola/) | Verbano-Cusio-Ossola | small | – | – | 0 % | 0 / 0 |
@@ -5516,18 +5516,18 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Alagna Valsesia](01-piemonte/002-vercelli/002002-alagna-valsesia/) | Vercelli | small | – | – | 0 % | 0 / 0 |
 | [Albano Vercellese](01-piemonte/002-vercelli/002003-albano-vercellese/) | Vercelli | small | – | – | 0 % | 0 / 0 |
 | [Alice Castello](01-piemonte/002-vercelli/002004-alice-castello/) | Vercelli | small | 23.9 | 25 % | 40 % | 16 / 53 |
-| [Alto Sermenza](01-piemonte/002-vercelli/002170-alto-sermenza/) | Vercelli | small | – | – | 0 % | 0 / 0 |
+| [Alto Sermenza](01-piemonte/002-vercelli/002170-alto-sermenza/) | Vercelli | small | 49.1 | 81.8 % | 36.7 % | 32 / 32 |
 | [Arborio](01-piemonte/002-vercelli/002006-arborio/) | Vercelli | small | 17.6 | 18.2 % | 36.7 % | 15 / 45 |
 | [Asigliano Vercellese](01-piemonte/002-vercelli/002007-asigliano-vercellese/) | Vercelli | small | – | – | 0 % | 0 / 0 |
-| [Balmuccia](01-piemonte/002-vercelli/002008-balmuccia/) | Vercelli | small | – | – | 0 % | 0 / 0 |
+| [Balmuccia](01-piemonte/002-vercelli/002008-balmuccia/) | Vercelli | small | 60.4 | 90.9 % | 36.7 % | 41 / 41 |
 | [Balocco](01-piemonte/002-vercelli/002009-balocco/) | Vercelli | small | 0 | 0 % | 36.7 % | 0 / 44 |
 | [Bianze'](01-piemonte/002-vercelli/002011-bianze/) | Vercelli | small | 4.4 | 8.3 % | 40 % | 1 / 50 |
-| [Boccioleto](01-piemonte/002-vercelli/002014-boccioleto/) | Vercelli | small | – | – | 0 % | 0 / 0 |
+| [Boccioleto](01-piemonte/002-vercelli/002014-boccioleto/) | Vercelli | small | 38.1 | 80 % | 33.3 % | 36 / 36 |
 | [Borgo D'Ale](01-piemonte/002-vercelli/002015-borgo-d-ale/) | Vercelli | small | 18.3 | 18.2 % | 36.7 % | 15 / 55 |
 | [Borgo Vercelli](01-piemonte/002-vercelli/002017-borgo-vercelli/) | Vercelli | small | 0 | 0 % | 30 % | 0 / 22 |
 | [Borgosesia](01-piemonte/002-vercelli/002016-borgosesia/) | Vercelli | medium | 0 | 0 % | 26.7 % | 0 / 24 |
 | [Buronzo](01-piemonte/002-vercelli/002021-buronzo/) | Vercelli | small | 0 | 0 % | 36.7 % | 0 / 23 |
-| [Campertogno](01-piemonte/002-vercelli/002025-campertogno/) | Vercelli | small | – | – | 0 % | 0 / 0 |
+| [Campertogno](01-piemonte/002-vercelli/002025-campertogno/) | Vercelli | small | 63 | 100 % | 36.7 % | 52 / 52 |
 | [Carcoforo](01-piemonte/002-vercelli/002029-carcoforo/) | Vercelli | small | – | – | 0 % | 0 / 0 |
 | [Caresana](01-piemonte/002-vercelli/002030-caresana/) | Vercelli | small | 0 | 0 % | 33.3 % | 0 / 32 |
 | [Caresanablot](01-piemonte/002-vercelli/002031-caresanablot/) | Vercelli | small | 9.8 | 10 % | 33.3 % | 1 / 38 |
@@ -5553,8 +5553,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Lamporo](01-piemonte/002-vercelli/002067-lamporo/) | Vercelli | small | – | – | 0 % | 0 / 0 |
 | [Lenta](01-piemonte/002-vercelli/002068-lenta/) | Vercelli | small | 9.6 | 18.2 % | 36.7 % | 15 / 24 |
 | [Lignana](01-piemonte/002-vercelli/002070-lignana/) | Vercelli | small | 4.4 | 8.3 % | 40 % | 1 / 24 |
-| [Livorno Ferraris](01-piemonte/002-vercelli/002071-livorno-ferraris/) | Vercelli | small | – | – | 0 % | 0 / 0 |
-| [Lozzolo](01-piemonte/002-vercelli/002072-lozzolo/) | Vercelli | small | – | – | 0 % | 0 / 0 |
+| [Livorno Ferraris](01-piemonte/002-vercelli/002071-livorno-ferraris/) | Vercelli | small | 65.5 | 100 % | 33.3 % | 45 / 46 |
+| [Lozzolo](01-piemonte/002-vercelli/002072-lozzolo/) | Vercelli | small | 44.6 | 81.8 % | 36.7 % | 33 / 33 |
 | [Mollia](01-piemonte/002-vercelli/002078-mollia/) | Vercelli | small | 23.5 | 25 % | 40 % | 16 / 40 |
 | [Moncrivello](01-piemonte/002-vercelli/002079-moncrivello/) | Vercelli | small | 6 | 11.1 % | 30 % | 1 / 8 |
 | [Motta De' Conti](01-piemonte/002-vercelli/002082-motta-de-conti/) | Vercelli | small | – | – | 0 % | 0 / 0 |
@@ -5563,8 +5563,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Palazzolo Vercellese](01-piemonte/002-vercelli/002090-palazzolo-vercellese/) | Vercelli | small | 6 | 11.1 % | 30 % | 1 / 26 |
 | [Pertengo](01-piemonte/002-vercelli/002091-pertengo/) | Vercelli | small | 44.5 | 90.9 % | 36.7 % | 36 / 37 |
 | [Pezzana](01-piemonte/002-vercelli/002093-pezzana/) | Vercelli | small | 0 | 0 % | 36.7 % | 0 / 35 |
-| [Pila](01-piemonte/002-vercelli/002096-pila/) | Vercelli | small | – | – | 0 % | 0 / 0 |
-| [Piode](01-piemonte/002-vercelli/002097-piode/) | Vercelli | small | – | – | 0 % | 0 / 0 |
+| [Pila](01-piemonte/002-vercelli/002096-pila/) | Vercelli | small | 40.8 | 77.8 % | 30 % | 30 / 30 |
+| [Piode](01-piemonte/002-vercelli/002097-piode/) | Vercelli | small | 53.9 | 80 % | 33.3 % | 33 / 33 |
 | [Postua](01-piemonte/002-vercelli/002102-postua/) | Vercelli | small | – | – | 0 % | 0 / 0 |
 | [Prarolo](01-piemonte/002-vercelli/002104-prarolo/) | Vercelli | small | 16.3 | 16.7 % | 40 % | 15 / 44 |
 | [Quarona](01-piemonte/002-vercelli/002107-quarona/) | Vercelli | small | 0 | 0 % | 36.7 % | 0 / 39 |
@@ -5574,13 +5574,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Rive](01-piemonte/002-vercelli/002115-rive/) | Vercelli | small | – | – | 0 % | 0 / 0 |
 | [Roasio](01-piemonte/002-vercelli/002116-roasio/) | Vercelli | small | 0 | 0 % | 36.7 % | 0 / 37 |
 | [Ronsecco](01-piemonte/002-vercelli/002118-ronsecco/) | Vercelli | small | 8 | 8.3 % | 40 % | 1 / 42 |
-| [Rossa](01-piemonte/002-vercelli/002121-rossa/) | Vercelli | small | – | – | 0 % | 0 / 0 |
+| [Rossa](01-piemonte/002-vercelli/002121-rossa/) | Vercelli | small | 56.2 | 91.7 % | 40 % | 49 / 49 |
 | [Rovasenda](01-piemonte/002-vercelli/002122-rovasenda/) | Vercelli | small | 18.3 | 18.2 % | 36.7 % | 14 / 36 |
 | [Salasco](01-piemonte/002-vercelli/002126-salasco/) | Vercelli | small | 16.8 | 18.2 % | 36.7 % | 12 / 31 |
 | [Sali Vercellese](01-piemonte/002-vercelli/002127-sali-vercellese/) | Vercelli | small | 0 | 0 % | 36.7 % | 0 / 0 |
 | [Saluggia](01-piemonte/002-vercelli/002128-saluggia/) | Vercelli | small | – | – | 0 % | 0 / 0 |
 | [San Germano Vercellese](01-piemonte/002-vercelli/002131-san-germano-vercellese/) | Vercelli | small | 0 | 0 % | 33.3 % | 0 / 25 |
-| [San Giacomo Vercellese](01-piemonte/002-vercelli/002035-san-giacomo-vercellese/) | Vercelli | small | – | – | 0 % | 0 / 0 |
+| [San Giacomo Vercellese](01-piemonte/002-vercelli/002035-san-giacomo-vercellese/) | Vercelli | small | 39.4 | 58.3 % | 40 % | 35 / 35 |
 | [Santhia'](01-piemonte/002-vercelli/002133-santhia/) | Vercelli | small | 7.6 | 8.3 % | 40 % | 1 / 50 |
 | [Scopa](01-piemonte/002-vercelli/002134-scopa/) | Vercelli | small | 8.2 | 9.1 % | 36.7 % | 1 / 37 |
 | [Scopello](01-piemonte/002-vercelli/002135-scopello/) | Vercelli | small | 20.7 | 25 % | 40 % | 16 / 41 |
@@ -5893,7 +5893,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Quartucciu](20-sardegna/118-cagliari/118039-quartucciu/) | Cagliari | medium | – | – | 0 % | 0 / 0 |
 | [Sadali](20-sardegna/118-cagliari/118040-sadali/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Samatzai](20-sardegna/118-cagliari/118041-samatzai/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
-| [San Basilio](20-sardegna/118-cagliari/118042-san-basilio/) | Cagliari | small | – | – | 0 % | 0 / 0 |
+| [San Basilio](20-sardegna/118-cagliari/118042-san-basilio/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [San Nicolo' Gerrei](20-sardegna/118-cagliari/118043-san-nicolo-gerrei/) | Cagliari | small | 0 | 0 % | 40 % | 0 / 0 |
 | [San Sperate](20-sardegna/118-cagliari/118044-san-sperate/) | Cagliari | small | – | – | 0 % | 0 / 0 |
 | [San Vito](20-sardegna/118-cagliari/118045-san-vito/) | Cagliari | small | 54.3 | 83.3 % | 40 % | 52 / 52 |
@@ -5905,7 +5905,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Serdiana](20-sardegna/118-cagliari/118051-serdiana/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Serri](20-sardegna/118-cagliari/118052-serri/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Sestu](20-sardegna/118-cagliari/118053-sestu/) | Cagliari | medium | – | – | 0 % | 0 / 0 |
-| [Settimo San Pietro](20-sardegna/118-cagliari/118054-settimo-san-pietro/) | Cagliari | small | – | – | 0 % | 0 / 0 |
+| [Settimo San Pietro](20-sardegna/118-cagliari/118054-settimo-san-pietro/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Siliqua](20-sardegna/118-cagliari/118056-siliqua/) | Cagliari | small | – | – | 0 % | 0 / 0 |
 | [Silius](20-sardegna/118-cagliari/118057-silius/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Sinnai](20-sardegna/118-cagliari/118058-sinnai/) | Cagliari | medium | 0 | 0 % | 70 % | 0 / 0 |
@@ -5917,7 +5917,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Vallermosa](20-sardegna/118-cagliari/118065-vallermosa/) | Cagliari | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Villa San Pietro](20-sardegna/118-cagliari/118066-villa-san-pietro/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Villanova Tulo](20-sardegna/118-cagliari/118067-villanova-tulo/) | Cagliari | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Villaputzu](20-sardegna/118-cagliari/118068-villaputzu/) | Cagliari | small | – | – | 0 % | 0 / 0 |
+| [Villaputzu](20-sardegna/118-cagliari/118068-villaputzu/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Villasalto](20-sardegna/118-cagliari/118069-villasalto/) | Cagliari | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Villasimius](20-sardegna/118-cagliari/118070-villasimius/) | Cagliari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Villasor](20-sardegna/118-cagliari/118071-villasor/) | Cagliari | small | – | – | 0 % | 0 / 0 |
@@ -5932,7 +5932,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Guspini](20-sardegna/117-medio-campidano/117008-guspini/) | Medio Campidano | medium | – | – | 0 % | 0 / 0 |
 | [Las Plassas](20-sardegna/117-medio-campidano/117009-las-plassas/) | Medio Campidano | small | 4.4 | 8.3 % | 40 % | 1 / 51 |
 | [Lunamatrona](20-sardegna/117-medio-campidano/117010-lunamatrona/) | Medio Campidano | small | 8 | 8.3 % | 40 % | 1 / 61 |
-| [Pabillonis](20-sardegna/117-medio-campidano/117011-pabillonis/) | Medio Campidano | small | – | – | 0 % | 0 / 0 |
+| [Pabillonis](20-sardegna/117-medio-campidano/117011-pabillonis/) | Medio Campidano | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Pauli Arbarei](20-sardegna/117-medio-campidano/117012-pauli-arbarei/) | Medio Campidano | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Samassi](20-sardegna/117-medio-campidano/117013-samassi/) | Medio Campidano | small | 0 | 0 % | 70 % | 0 / 0 |
 | [San Gavino Monreale](20-sardegna/117-medio-campidano/117014-san-gavino-monreale/) | Medio Campidano | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -5945,7 +5945,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Siddi](20-sardegna/117-medio-campidano/117021-siddi/) | Medio Campidano | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Tuili](20-sardegna/117-medio-campidano/117022-tuili/) | Medio Campidano | small | – | – | 0 % | 0 / 0 |
 | [Turri](20-sardegna/117-medio-campidano/117023-turri/) | Medio Campidano | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Ussaramanna](20-sardegna/117-medio-campidano/117024-ussaramanna/) | Medio Campidano | small | – | – | 0 % | 0 / 0 |
+| [Ussaramanna](20-sardegna/117-medio-campidano/117024-ussaramanna/) | Medio Campidano | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Villacidro](20-sardegna/117-medio-campidano/117025-villacidro/) | Medio Campidano | medium | – | – | 0 % | 0 / 0 |
 | [Villamar](20-sardegna/117-medio-campidano/117026-villamar/) | Medio Campidano | small | – | – | 0 % | 0 / 0 |
 | [Villanovaforru](20-sardegna/117-medio-campidano/117027-villanovaforru/) | Medio Campidano | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -5981,7 +5981,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Austis](20-sardegna/114-nuoro/114003-austis/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Belvi'](20-sardegna/114-nuoro/114004-belvi/) | Nuoro | small | – | – | 0 % | 0 / 0 |
 | [Birori](20-sardegna/114-nuoro/114005-birori/) | Nuoro | small | – | – | 0 % | 0 / 0 |
-| [Bitti](20-sardegna/114-nuoro/114006-bitti/) | Nuoro | small | – | – | 0 % | 0 / 0 |
+| [Bitti](20-sardegna/114-nuoro/114006-bitti/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Bolotana](20-sardegna/114-nuoro/114007-bolotana/) | Nuoro | small | 65.3 | 100 % | 33.3 % | 56 / 56 |
 | [Borore](20-sardegna/114-nuoro/114008-borore/) | Nuoro | small | 57.5 | 100 % | 36.7 % | 51 / 54 |
 | [Bortigali](20-sardegna/114-nuoro/114009-bortigali/) | Nuoro | small | – | – | 0 % | 0 / 0 |
@@ -5990,19 +5990,19 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Dualchi](20-sardegna/114-nuoro/114012-dualchi/) | Nuoro | small | – | – | 0 % | 0 / 0 |
 | [Fonni](20-sardegna/114-nuoro/114013-fonni/) | Nuoro | small | – | – | 0 % | 0 / 0 |
 | [Gadoni](20-sardegna/114-nuoro/114014-gadoni/) | Nuoro | small | – | – | 0 % | 0 / 0 |
-| [Galtelli](20-sardegna/114-nuoro/114015-galtelli/) | Nuoro | small | – | – | 0 % | 0 / 0 |
-| [Gavoi](20-sardegna/114-nuoro/114016-gavoi/) | Nuoro | small | – | – | 0 % | 0 / 0 |
+| [Galtelli](20-sardegna/114-nuoro/114015-galtelli/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gavoi](20-sardegna/114-nuoro/114016-gavoi/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Irgoli](20-sardegna/114-nuoro/114017-irgoli/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Lei](20-sardegna/114-nuoro/114018-lei/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Loculi](20-sardegna/114-nuoro/114019-loculi/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Lode'](20-sardegna/114-nuoro/114020-lode/) | Nuoro | small | – | – | 0 % | 0 / 0 |
-| [Lodine](20-sardegna/114-nuoro/114021-lodine/) | Nuoro | small | – | – | 0 % | 0 / 0 |
+| [Lodine](20-sardegna/114-nuoro/114021-lodine/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Lula](20-sardegna/114-nuoro/114022-lula/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Macomer](20-sardegna/114-nuoro/114023-macomer/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Mamoiada](20-sardegna/114-nuoro/114024-mamoiada/) | Nuoro | small | – | – | 0 % | 0 / 0 |
-| [Meana Sardo](20-sardegna/114-nuoro/114025-meana-sardo/) | Nuoro | small | – | – | 0 % | 0 / 0 |
+| [Mamoiada](20-sardegna/114-nuoro/114024-mamoiada/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Meana Sardo](20-sardegna/114-nuoro/114025-meana-sardo/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Noragugume](20-sardegna/114-nuoro/114026-noragugume/) | Nuoro | small | – | – | 0 % | 0 / 0 |
-| [Nuoro](20-sardegna/114-nuoro/114027-nuoro/) | Nuoro | medium | – | – | 0 % | 0 / 0 |
+| [Nuoro](20-sardegna/114-nuoro/114027-nuoro/) | Nuoro | medium | 0 | 0 % | 70 % | 0 / 0 |
 | [Oliena](20-sardegna/114-nuoro/114028-oliena/) | Nuoro | small | – | – | 0 % | 0 / 0 |
 | [Ollolai](20-sardegna/114-nuoro/114029-ollolai/) | Nuoro | small | 60.8 | 100 % | 33.3 % | 36 / 36 |
 | [Olzai](20-sardegna/114-nuoro/114030-olzai/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
@@ -6010,16 +6010,16 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Onifai](20-sardegna/114-nuoro/114032-onifai/) | Nuoro | small | – | – | 0 % | 0 / 0 |
 | [Oniferi](20-sardegna/114-nuoro/114033-oniferi/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Orani](20-sardegna/114-nuoro/114034-orani/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Orgosolo](20-sardegna/114-nuoro/114035-orgosolo/) | Nuoro | small | – | – | 0 % | 0 / 0 |
+| [Orgosolo](20-sardegna/114-nuoro/114035-orgosolo/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Orosei](20-sardegna/114-nuoro/114036-orosei/) | Nuoro | small | – | – | 0 % | 0 / 0 |
 | [Orotelli](20-sardegna/114-nuoro/114037-orotelli/) | Nuoro | small | – | – | 0 % | 0 / 0 |
 | [Ortueri](20-sardegna/114-nuoro/114038-ortueri/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Orune](20-sardegna/114-nuoro/114039-orune/) | Nuoro | small | – | – | 0 % | 0 / 0 |
-| [Osidda](20-sardegna/114-nuoro/114040-osidda/) | Nuoro | small | – | – | 0 % | 0 / 0 |
+| [Orune](20-sardegna/114-nuoro/114039-orune/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Osidda](20-sardegna/114-nuoro/114040-osidda/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Ottana](20-sardegna/114-nuoro/114041-ottana/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Ovodda](20-sardegna/114-nuoro/114042-ovodda/) | Nuoro | small | – | – | 0 % | 0 / 0 |
+| [Ovodda](20-sardegna/114-nuoro/114042-ovodda/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Posada](20-sardegna/114-nuoro/114043-posada/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Sarule](20-sardegna/114-nuoro/114044-sarule/) | Nuoro | small | – | – | 0 % | 0 / 0 |
+| [Sarule](20-sardegna/114-nuoro/114044-sarule/) | Nuoro | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Seulo](20-sardegna/114-nuoro/114045-seulo/) | Nuoro | small | – | – | 0 % | 0 / 0 |
 | [Silanus](20-sardegna/114-nuoro/114046-silanus/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Sindia](20-sardegna/114-nuoro/114047-sindia/) | Nuoro | small | 0 | 0 % | 40 % | 0 / 0 |
@@ -6044,21 +6044,21 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Osini](20-sardegna/116-ogliastra/116013-osini/) | Ogliastra | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Perdasdefogu](20-sardegna/116-ogliastra/116014-perdasdefogu/) | Ogliastra | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Seui](20-sardegna/116-ogliastra/116023-seui/) | Ogliastra | small | – | – | 0 % | 0 / 0 |
-| [Talana](20-sardegna/116-ogliastra/116015-talana/) | Ogliastra | small | – | – | 0 % | 0 / 0 |
-| [Tertenia](20-sardegna/116-ogliastra/116016-tertenia/) | Ogliastra | small | – | – | 0 % | 0 / 0 |
+| [Talana](20-sardegna/116-ogliastra/116015-talana/) | Ogliastra | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Tertenia](20-sardegna/116-ogliastra/116016-tertenia/) | Ogliastra | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Tortoli](20-sardegna/116-ogliastra/116017-tortoli/) | Ogliastra | medium | 0 | 0 % | 40 % | 0 / 0 |
-| [Triei](20-sardegna/116-ogliastra/116018-triei/) | Ogliastra | small | – | – | 0 % | 0 / 0 |
-| [Ulassai](20-sardegna/116-ogliastra/116019-ulassai/) | Ogliastra | small | – | – | 0 % | 0 / 0 |
+| [Triei](20-sardegna/116-ogliastra/116018-triei/) | Ogliastra | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ulassai](20-sardegna/116-ogliastra/116019-ulassai/) | Ogliastra | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Urzulei](20-sardegna/116-ogliastra/116020-urzulei/) | Ogliastra | small | 6.5 | 8.3 % | 40 % | 1 / 36 |
 | [Ussassai](20-sardegna/116-ogliastra/116021-ussassai/) | Ogliastra | small | – | – | 0 % | 0 / 0 |
 | [Villagrande Strisaili](20-sardegna/116-ogliastra/116022-villagrande-strisaili/) | Ogliastra | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Abbasanta](20-sardegna/115-oristano/115001-abbasanta/) | Oristano | small | – | – | 0 % | 0 / 0 |
+| [Abbasanta](20-sardegna/115-oristano/115001-abbasanta/) | Oristano | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Aidomaggiore](20-sardegna/115-oristano/115002-aidomaggiore/) | Oristano | small | – | – | 0 % | 0 / 0 |
 | [Albagiara](20-sardegna/115-oristano/115003-albagiara/) | Oristano | small | – | – | 0 % | 0 / 0 |
 | [Ales](20-sardegna/115-oristano/115004-ales/) | Oristano | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Allai](20-sardegna/115-oristano/115005-allai/) | Oristano | small | – | – | 0 % | 0 / 0 |
 | [Arborea](20-sardegna/115-oristano/115006-arborea/) | Oristano | small | 0 | 0 % | 40 % | 0 / 0 |
-| [Ardauli](20-sardegna/115-oristano/115007-ardauli/) | Oristano | small | – | – | 0 % | 0 / 0 |
+| [Ardauli](20-sardegna/115-oristano/115007-ardauli/) | Oristano | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Assolo](20-sardegna/115-oristano/115008-assolo/) | Oristano | small | 0 | 0 % | 33.3 % | 0 / 33 |
 | [Asuni](20-sardegna/115-oristano/115009-asuni/) | Oristano | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Baradili](20-sardegna/115-oristano/115010-baradili/) | Oristano | small | 0 | 0 % | 40 % | 0 / 0 |
@@ -6078,7 +6078,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Ghilarza](20-sardegna/115-oristano/115024-ghilarza/) | Oristano | small | – | – | 0 % | 0 / 0 |
 | [Gonnoscodina](20-sardegna/115-oristano/115025-gonnoscodina/) | Oristano | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Gonnosno'](20-sardegna/115-oristano/115026-gonnosno/) | Oristano | small | – | – | 0 % | 0 / 0 |
-| [Gonnostramatza](20-sardegna/115-oristano/115027-gonnostramatza/) | Oristano | small | – | – | 0 % | 0 / 0 |
+| [Gonnostramatza](20-sardegna/115-oristano/115027-gonnostramatza/) | Oristano | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Laconi](20-sardegna/115-oristano/115028-laconi/) | Oristano | small | 4.4 | 8.3 % | 40 % | 1 / 49 |
 | [Magomadas](20-sardegna/115-oristano/115029-magomadas/) | Oristano | small | – | – | 0 % | 0 / 0 |
 | [Marrubiu](20-sardegna/115-oristano/115030-marrubiu/) | Oristano | small | 71.3 | 100 % | 33.3 % | 46 / 46 |
@@ -6110,7 +6110,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Santa Giusta](20-sardegna/115-oristano/115056-santa-giusta/) | Oristano | small | 0 | 0 % | 33.3 % | 0 / 38 |
 | [Santu Lussurgiu](20-sardegna/115-oristano/115057-santu-lussurgiu/) | Oristano | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Scano di Montiferro](20-sardegna/115-oristano/115058-scano-di-montiferro/) | Oristano | small | – | – | 0 % | 0 / 0 |
-| [Sedilo](20-sardegna/115-oristano/115059-sedilo/) | Oristano | small | – | – | 0 % | 0 / 0 |
+| [Sedilo](20-sardegna/115-oristano/115059-sedilo/) | Oristano | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Seneghe](20-sardegna/115-oristano/115060-seneghe/) | Oristano | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Senis](20-sardegna/115-oristano/115061-senis/) | Oristano | small | – | – | 0 % | 0 / 0 |
 | [Sennariolo](20-sardegna/115-oristano/115062-sennariolo/) | Oristano | small | – | – | 0 % | 0 / 0 |
@@ -6163,7 +6163,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Esporlatu](20-sardegna/112-sassari/112022-esporlatu/) | Sassari | small | – | – | 0 % | 0 / 0 |
 | [Florinas](20-sardegna/112-sassari/112023-florinas/) | Sassari | small | – | – | 0 % | 0 / 0 |
 | [Giave](20-sardegna/112-sassari/112024-giave/) | Sassari | small | – | – | 0 % | 0 / 0 |
-| [Illorai](20-sardegna/112-sassari/112025-illorai/) | Sassari | small | – | – | 0 % | 0 / 0 |
+| [Illorai](20-sardegna/112-sassari/112025-illorai/) | Sassari | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Ittireddu](20-sardegna/112-sassari/112026-ittireddu/) | Sassari | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Ittiri](20-sardegna/112-sassari/112027-ittiri/) | Sassari | small | – | – | 0 % | 0 / 0 |
 | [Laerru](20-sardegna/112-sassari/112028-laerru/) | Sassari | small | 0 | 0 % | 40 % | 0 / 0 |
@@ -6488,7 +6488,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Bagheria](19-sicilia/082-palermo/082006-bagheria/) | Palermo | medium | 58 | 100 % | 40 % | 47 / 47 |
 | [Balestrate](19-sicilia/082-palermo/082007-balestrate/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Baucina](19-sicilia/082-palermo/082008-baucina/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Belmonte Mezzagno](19-sicilia/082-palermo/082009-belmonte-mezzagno/) | Palermo | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Belmonte Mezzagno](19-sicilia/082-palermo/082009-belmonte-mezzagno/) | Palermo | medium | 0 | 0 % | 40 % | 0 / 0 |
 | [Bisacquino](19-sicilia/082-palermo/082010-bisacquino/) | Palermo | small | – | – | 0 % | 0 / 0 |
 | [Blufi](19-sicilia/082-palermo/082082-blufi/) | Palermo | small | 64.8 | 100 % | 33.3 % | 52 / 52 |
 | [Bolognetta](19-sicilia/082-palermo/082011-bolognetta/) | Palermo | small | 0 | 0 % | 70 % | 0 / 0 |
@@ -6895,119 +6895,119 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Trequanda](09-toscana/052-siena/052036-trequanda/) | Siena | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Aldino](04-trentino-alto-adige/021-bolzano/021001-aldino/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
 | [Andriano](04-trentino-alto-adige/021-bolzano/021002-andriano/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Anterivo](04-trentino-alto-adige/021-bolzano/021003-anterivo/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Appiano Sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021004-appiano-sulla-strada-del-vino/) | Bolzano/Bozen | medium | – | – | 0 % | 0 / 0 |
-| [Avelengo - Gemeinde Hafling](04-trentino-alto-adige/021-bolzano/021005-avelengo-gemeinde-hafling/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Badia](04-trentino-alto-adige/021-bolzano/021006-badia/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Barbiano](04-trentino-alto-adige/021-bolzano/021007-barbiano/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
+| [Anterivo](04-trentino-alto-adige/021-bolzano/021003-anterivo/) | Bolzano/Bozen | small | 0 | 0 % | 40 % | 0 / 0 |
+| [Appiano Sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021004-appiano-sulla-strada-del-vino/) | Bolzano/Bozen | medium | 0 | 0 % | 40 % | 0 / 0 |
+| [Avelengo - Gemeinde Hafling](04-trentino-alto-adige/021-bolzano/021005-avelengo-gemeinde-hafling/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Badia](04-trentino-alto-adige/021-bolzano/021006-badia/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Barbiano](04-trentino-alto-adige/021-bolzano/021007-barbiano/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Bolzano](04-trentino-alto-adige/021-bolzano/021008-bolzano/) | Bolzano/Bozen | large | – | – | 0 % | 0 / 0 |
-| [Borgata Monguelfo-Tesido](04-trentino-alto-adige/021-bolzano/021052-borgata-monguelfo-tesido/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Braies](04-trentino-alto-adige/021-bolzano/021009-braies/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Brennero](04-trentino-alto-adige/021-bolzano/021010-brennero/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
+| [Borgata Monguelfo-Tesido](04-trentino-alto-adige/021-bolzano/021052-borgata-monguelfo-tesido/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Braies](04-trentino-alto-adige/021-bolzano/021009-braies/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Brennero](04-trentino-alto-adige/021-bolzano/021010-brennero/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Bressanone](04-trentino-alto-adige/021-bolzano/021011-bressanone/) | Bolzano/Bozen | medium | – | – | 0 % | 0 / 0 |
-| [Bronzolo](04-trentino-alto-adige/021-bolzano/021012-bronzolo/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Brunico](04-trentino-alto-adige/021-bolzano/021013-brunico/) | Bolzano/Bozen | medium | – | – | 0 % | 0 / 0 |
-| [Caines](04-trentino-alto-adige/021-bolzano/021073-caines/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Caldaro sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021015-caldaro-sulla-strada-del-vino/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Campo Tures](04-trentino-alto-adige/021-bolzano/021017-campo-tures/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Campo di Trens](04-trentino-alto-adige/021-bolzano/021016-campo-di-trens/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Castelbello-Ciardes](04-trentino-alto-adige/021-bolzano/021018-castelbello-ciardes/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
+| [Bronzolo](04-trentino-alto-adige/021-bolzano/021012-bronzolo/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Brunico](04-trentino-alto-adige/021-bolzano/021013-brunico/) | Bolzano/Bozen | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Caines](04-trentino-alto-adige/021-bolzano/021073-caines/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Caldaro sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021015-caldaro-sulla-strada-del-vino/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Campo Tures](04-trentino-alto-adige/021-bolzano/021017-campo-tures/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Campo di Trens](04-trentino-alto-adige/021-bolzano/021016-campo-di-trens/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Castelbello-Ciardes](04-trentino-alto-adige/021-bolzano/021018-castelbello-ciardes/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Castelrotto](04-trentino-alto-adige/021-bolzano/021019-castelrotto/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Cermes](04-trentino-alto-adige/021-bolzano/021020-cermes/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Chienes](04-trentino-alto-adige/021-bolzano/021021-chienes/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Chiusa](04-trentino-alto-adige/021-bolzano/021022-chiusa/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Cornedo All'Isarco](04-trentino-alto-adige/021-bolzano/021023-cornedo-all-isarco/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Cortaccia sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021024-cortaccia-sulla-strada-del-vino/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Cortina sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021025-cortina-sulla-strada-del-vino/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Corvara in Badia](04-trentino-alto-adige/021-bolzano/021026-corvara-in-badia/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Curon Venosta](04-trentino-alto-adige/021-bolzano/021027-curon-venosta/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Dobbiaco](04-trentino-alto-adige/021-bolzano/021028-dobbiaco/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Egna](04-trentino-alto-adige/021-bolzano/021029-egna/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Falzes](04-trentino-alto-adige/021-bolzano/021030-falzes/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Fie' Allo Sciliar](04-trentino-alto-adige/021-bolzano/021031-fie-allo-sciliar/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Fortezza](04-trentino-alto-adige/021-bolzano/021032-fortezza/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Funes](04-trentino-alto-adige/021-bolzano/021033-funes/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Gais](04-trentino-alto-adige/021-bolzano/021034-gais/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Gargazzone - Gemeinde Gargazon](04-trentino-alto-adige/021-bolzano/021035-gargazzone-gemeinde-gargazon/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Glorenza](04-trentino-alto-adige/021-bolzano/021036-glorenza/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [La Valle](04-trentino-alto-adige/021-bolzano/021117-la-valle/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Laces](04-trentino-alto-adige/021-bolzano/021037-laces/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Lagundo](04-trentino-alto-adige/021-bolzano/021038-lagundo/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Laion](04-trentino-alto-adige/021-bolzano/021039-laion/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Laives](04-trentino-alto-adige/021-bolzano/021040-laives/) | Bolzano/Bozen | medium | – | – | 0 % | 0 / 0 |
-| [Lana](04-trentino-alto-adige/021-bolzano/021041-lana/) | Bolzano/Bozen | medium | – | – | 0 % | 0 / 0 |
-| [Lasa](04-trentino-alto-adige/021-bolzano/021042-lasa/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Lauregno](04-trentino-alto-adige/021-bolzano/021043-lauregno/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Luson](04-trentino-alto-adige/021-bolzano/021044-luson/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Magre' Sulla Strada Del Vino](04-trentino-alto-adige/021-bolzano/021045-magre-sulla-strada-del-vino/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Malles Venosta](04-trentino-alto-adige/021-bolzano/021046-malles-venosta/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
+| [Cermes](04-trentino-alto-adige/021-bolzano/021020-cermes/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Chienes](04-trentino-alto-adige/021-bolzano/021021-chienes/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Chiusa](04-trentino-alto-adige/021-bolzano/021022-chiusa/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cornedo All'Isarco](04-trentino-alto-adige/021-bolzano/021023-cornedo-all-isarco/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cortaccia sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021024-cortaccia-sulla-strada-del-vino/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Cortina sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021025-cortina-sulla-strada-del-vino/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Corvara in Badia](04-trentino-alto-adige/021-bolzano/021026-corvara-in-badia/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Curon Venosta](04-trentino-alto-adige/021-bolzano/021027-curon-venosta/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Dobbiaco](04-trentino-alto-adige/021-bolzano/021028-dobbiaco/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Egna](04-trentino-alto-adige/021-bolzano/021029-egna/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Falzes](04-trentino-alto-adige/021-bolzano/021030-falzes/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Fie' Allo Sciliar](04-trentino-alto-adige/021-bolzano/021031-fie-allo-sciliar/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Fortezza](04-trentino-alto-adige/021-bolzano/021032-fortezza/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Funes](04-trentino-alto-adige/021-bolzano/021033-funes/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gais](04-trentino-alto-adige/021-bolzano/021034-gais/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Gargazzone - Gemeinde Gargazon](04-trentino-alto-adige/021-bolzano/021035-gargazzone-gemeinde-gargazon/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Glorenza](04-trentino-alto-adige/021-bolzano/021036-glorenza/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [La Valle](04-trentino-alto-adige/021-bolzano/021117-la-valle/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Laces](04-trentino-alto-adige/021-bolzano/021037-laces/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lagundo](04-trentino-alto-adige/021-bolzano/021038-lagundo/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Laion](04-trentino-alto-adige/021-bolzano/021039-laion/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Laives](04-trentino-alto-adige/021-bolzano/021040-laives/) | Bolzano/Bozen | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Lana](04-trentino-alto-adige/021-bolzano/021041-lana/) | Bolzano/Bozen | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Lasa](04-trentino-alto-adige/021-bolzano/021042-lasa/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Lauregno](04-trentino-alto-adige/021-bolzano/021043-lauregno/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Luson](04-trentino-alto-adige/021-bolzano/021044-luson/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Magre' Sulla Strada Del Vino](04-trentino-alto-adige/021-bolzano/021045-magre-sulla-strada-del-vino/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Malles Venosta](04-trentino-alto-adige/021-bolzano/021046-malles-venosta/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Marebbe](04-trentino-alto-adige/021-bolzano/021047-marebbe/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Marlengo](04-trentino-alto-adige/021-bolzano/021048-marlengo/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Martello - Gemeinde Martell](04-trentino-alto-adige/021-bolzano/021049-martello-gemeinde-martell/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Meltina](04-trentino-alto-adige/021-bolzano/021050-meltina/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Merano](04-trentino-alto-adige/021-bolzano/021051-merano/) | Bolzano/Bozen | medium | – | – | 0 % | 0 / 0 |
-| [Montagna sulla strada del vino](04-trentino-alto-adige/021-bolzano/021053-montagna-sulla-strada-del-vino/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Moso in Passiria](04-trentino-alto-adige/021-bolzano/021054-moso-in-passiria/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Nalles](04-trentino-alto-adige/021-bolzano/021055-nalles/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Naturno](04-trentino-alto-adige/021-bolzano/021056-naturno/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Naz Sciaves](04-trentino-alto-adige/021-bolzano/021057-naz-sciaves/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Nova Levante](04-trentino-alto-adige/021-bolzano/021058-nova-levante/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Nova Ponente](04-trentino-alto-adige/021-bolzano/021059-nova-ponente/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Ora](04-trentino-alto-adige/021-bolzano/021060-ora/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Ortisei](04-trentino-alto-adige/021-bolzano/021061-ortisei/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Parcines](04-trentino-alto-adige/021-bolzano/021062-parcines/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Perca](04-trentino-alto-adige/021-bolzano/021063-perca/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Plaus](04-trentino-alto-adige/021-bolzano/021064-plaus/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Ponte Gardena](04-trentino-alto-adige/021-bolzano/021065-ponte-gardena/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Postal](04-trentino-alto-adige/021-bolzano/021066-postal/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Prato allo Stelvio](04-trentino-alto-adige/021-bolzano/021067-prato-allo-stelvio/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Predoi](04-trentino-alto-adige/021-bolzano/021068-predoi/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Proves](04-trentino-alto-adige/021-bolzano/021069-proves/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Racines](04-trentino-alto-adige/021-bolzano/021070-racines/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Rasun Anterselva](04-trentino-alto-adige/021-bolzano/021071-rasun-anterselva/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Renon](04-trentino-alto-adige/021-bolzano/021072-renon/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Rio di Pusteria](04-trentino-alto-adige/021-bolzano/021074-rio-di-pusteria/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Rodengo](04-trentino-alto-adige/021-bolzano/021075-rodengo/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Salorno](04-trentino-alto-adige/021-bolzano/021076-salorno/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [San Candido](04-trentino-alto-adige/021-bolzano/021077-san-candido/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [San Genesio Atesino](04-trentino-alto-adige/021-bolzano/021079-san-genesio-atesino/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [San Leonardo in Passiria](04-trentino-alto-adige/021-bolzano/021080-san-leonardo-in-passiria/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [San Lorenzo di Sebato](04-trentino-alto-adige/021-bolzano/021081-san-lorenzo-di-sebato/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [San Martino In Badia](04-trentino-alto-adige/021-bolzano/021082-san-martino-in-badia/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [San Martino in Passiria](04-trentino-alto-adige/021-bolzano/021083-san-martino-in-passiria/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [San Pancrazio](04-trentino-alto-adige/021-bolzano/021084-san-pancrazio/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Santa Cristina Valgardena](04-trentino-alto-adige/021-bolzano/021085-santa-cristina-valgardena/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Sarentino](04-trentino-alto-adige/021-bolzano/021086-sarentino/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Scena](04-trentino-alto-adige/021-bolzano/021087-scena/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Selva Dei Molini](04-trentino-alto-adige/021-bolzano/021088-selva-dei-molini/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Selva di Val Gardena](04-trentino-alto-adige/021-bolzano/021089-selva-di-val-gardena/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Senale - San Felice](04-trentino-alto-adige/021-bolzano/021118-senale-san-felice/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Senales](04-trentino-alto-adige/021-bolzano/021091-senales/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Sesto Pusteria](04-trentino-alto-adige/021-bolzano/021092-sesto-pusteria/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Silandro](04-trentino-alto-adige/021-bolzano/021093-silandro/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Sluderno](04-trentino-alto-adige/021-bolzano/021094-sluderno/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Stelvio](04-trentino-alto-adige/021-bolzano/021095-stelvio/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Terento](04-trentino-alto-adige/021-bolzano/021096-terento/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Terlano](04-trentino-alto-adige/021-bolzano/021097-terlano/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Termeno sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021098-termeno-sulla-strada-del-vino/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
+| [Marlengo](04-trentino-alto-adige/021-bolzano/021048-marlengo/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Martello - Gemeinde Martell](04-trentino-alto-adige/021-bolzano/021049-martello-gemeinde-martell/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Meltina](04-trentino-alto-adige/021-bolzano/021050-meltina/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Merano](04-trentino-alto-adige/021-bolzano/021051-merano/) | Bolzano/Bozen | medium | 0 | 0 % | 70 % | 0 / 0 |
+| [Montagna sulla strada del vino](04-trentino-alto-adige/021-bolzano/021053-montagna-sulla-strada-del-vino/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Moso in Passiria](04-trentino-alto-adige/021-bolzano/021054-moso-in-passiria/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Nalles](04-trentino-alto-adige/021-bolzano/021055-nalles/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Naturno](04-trentino-alto-adige/021-bolzano/021056-naturno/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Naz Sciaves](04-trentino-alto-adige/021-bolzano/021057-naz-sciaves/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Nova Levante](04-trentino-alto-adige/021-bolzano/021058-nova-levante/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Nova Ponente](04-trentino-alto-adige/021-bolzano/021059-nova-ponente/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ora](04-trentino-alto-adige/021-bolzano/021060-ora/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ortisei](04-trentino-alto-adige/021-bolzano/021061-ortisei/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Parcines](04-trentino-alto-adige/021-bolzano/021062-parcines/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Perca](04-trentino-alto-adige/021-bolzano/021063-perca/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Plaus](04-trentino-alto-adige/021-bolzano/021064-plaus/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ponte Gardena](04-trentino-alto-adige/021-bolzano/021065-ponte-gardena/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Postal](04-trentino-alto-adige/021-bolzano/021066-postal/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Prato allo Stelvio](04-trentino-alto-adige/021-bolzano/021067-prato-allo-stelvio/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Predoi](04-trentino-alto-adige/021-bolzano/021068-predoi/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Proves](04-trentino-alto-adige/021-bolzano/021069-proves/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Racines](04-trentino-alto-adige/021-bolzano/021070-racines/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rasun Anterselva](04-trentino-alto-adige/021-bolzano/021071-rasun-anterselva/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Renon](04-trentino-alto-adige/021-bolzano/021072-renon/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rio di Pusteria](04-trentino-alto-adige/021-bolzano/021074-rio-di-pusteria/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Rodengo](04-trentino-alto-adige/021-bolzano/021075-rodengo/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Salorno](04-trentino-alto-adige/021-bolzano/021076-salorno/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Candido](04-trentino-alto-adige/021-bolzano/021077-san-candido/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Genesio Atesino](04-trentino-alto-adige/021-bolzano/021079-san-genesio-atesino/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Leonardo in Passiria](04-trentino-alto-adige/021-bolzano/021080-san-leonardo-in-passiria/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Lorenzo di Sebato](04-trentino-alto-adige/021-bolzano/021081-san-lorenzo-di-sebato/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Martino In Badia](04-trentino-alto-adige/021-bolzano/021082-san-martino-in-badia/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Martino in Passiria](04-trentino-alto-adige/021-bolzano/021083-san-martino-in-passiria/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [San Pancrazio](04-trentino-alto-adige/021-bolzano/021084-san-pancrazio/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Santa Cristina Valgardena](04-trentino-alto-adige/021-bolzano/021085-santa-cristina-valgardena/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sarentino](04-trentino-alto-adige/021-bolzano/021086-sarentino/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Scena](04-trentino-alto-adige/021-bolzano/021087-scena/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Selva Dei Molini](04-trentino-alto-adige/021-bolzano/021088-selva-dei-molini/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Selva di Val Gardena](04-trentino-alto-adige/021-bolzano/021089-selva-di-val-gardena/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Senale - San Felice](04-trentino-alto-adige/021-bolzano/021118-senale-san-felice/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Senales](04-trentino-alto-adige/021-bolzano/021091-senales/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sesto Pusteria](04-trentino-alto-adige/021-bolzano/021092-sesto-pusteria/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Silandro](04-trentino-alto-adige/021-bolzano/021093-silandro/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Sluderno](04-trentino-alto-adige/021-bolzano/021094-sluderno/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Stelvio](04-trentino-alto-adige/021-bolzano/021095-stelvio/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Terento](04-trentino-alto-adige/021-bolzano/021096-terento/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Terlano](04-trentino-alto-adige/021-bolzano/021097-terlano/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Termeno sulla Strada del Vino](04-trentino-alto-adige/021-bolzano/021098-termeno-sulla-strada-del-vino/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Tesimo](04-trentino-alto-adige/021-bolzano/021099-tesimo/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Tires](04-trentino-alto-adige/021-bolzano/021100-tires/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Tirolo](04-trentino-alto-adige/021-bolzano/021101-tirolo/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Trodena nel Parco naturale - Truden im Naturpark](04-trentino-alto-adige/021-bolzano/021102-trodena-nel-parco-naturale-truden-im-nat/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Tubre](04-trentino-alto-adige/021-bolzano/021103-tubre/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Ultimo](04-trentino-alto-adige/021-bolzano/021104-ultimo/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Vadena](04-trentino-alto-adige/021-bolzano/021105-vadena/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Val di Vizze](04-trentino-alto-adige/021-bolzano/021107-val-di-vizze/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Valdaora](04-trentino-alto-adige/021-bolzano/021106-valdaora/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Valle Aurina](04-trentino-alto-adige/021-bolzano/021108-valle-aurina/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Valle di Casies](04-trentino-alto-adige/021-bolzano/021109-valle-di-casies/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Vandoies](04-trentino-alto-adige/021-bolzano/021110-vandoies/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Varna](04-trentino-alto-adige/021-bolzano/021111-varna/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Velturno](04-trentino-alto-adige/021-bolzano/021116-velturno/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Verano](04-trentino-alto-adige/021-bolzano/021112-verano/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Villabassa](04-trentino-alto-adige/021-bolzano/021113-villabassa/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Villandro](04-trentino-alto-adige/021-bolzano/021114-villandro/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
-| [Vipiteno](04-trentino-alto-adige/021-bolzano/021115-vipiteno/) | Bolzano/Bozen | small | – | – | 0 % | 0 / 0 |
+| [Tires](04-trentino-alto-adige/021-bolzano/021100-tires/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Tirolo](04-trentino-alto-adige/021-bolzano/021101-tirolo/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Trodena nel Parco naturale - Truden im Naturpark](04-trentino-alto-adige/021-bolzano/021102-trodena-nel-parco-naturale-truden-im-nat/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Tubre](04-trentino-alto-adige/021-bolzano/021103-tubre/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Ultimo](04-trentino-alto-adige/021-bolzano/021104-ultimo/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vadena](04-trentino-alto-adige/021-bolzano/021105-vadena/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Val di Vizze](04-trentino-alto-adige/021-bolzano/021107-val-di-vizze/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Valdaora](04-trentino-alto-adige/021-bolzano/021106-valdaora/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Valle Aurina](04-trentino-alto-adige/021-bolzano/021108-valle-aurina/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Valle di Casies](04-trentino-alto-adige/021-bolzano/021109-valle-di-casies/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vandoies](04-trentino-alto-adige/021-bolzano/021110-vandoies/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Varna](04-trentino-alto-adige/021-bolzano/021111-varna/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Velturno](04-trentino-alto-adige/021-bolzano/021116-velturno/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Verano](04-trentino-alto-adige/021-bolzano/021112-verano/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Villabassa](04-trentino-alto-adige/021-bolzano/021113-villabassa/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Villandro](04-trentino-alto-adige/021-bolzano/021114-villandro/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
+| [Vipiteno](04-trentino-alto-adige/021-bolzano/021115-vipiteno/) | Bolzano/Bozen | small | 0 | 0 % | 70 % | 0 / 0 |
 | [ALTAVALLE](04-trentino-alto-adige/022-trento/022235-altavalle/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Ala](04-trentino-alto-adige/022-trento/022001-ala/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Albiano](04-trentino-alto-adige/022-trento/022002-albiano/) | Trento | small | – | – | 0 % | 0 / 0 |
@@ -7074,7 +7074,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Fornace](04-trentino-alto-adige/022-trento/022089-fornace/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Frassilongo](04-trentino-alto-adige/022-trento/022090-frassilongo/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Garniga Terme](04-trentino-alto-adige/022-trento/022091-garniga-terme/) | Trento | small | – | – | 0 % | 0 / 0 |
-| [Giovo](04-trentino-alto-adige/022-trento/022092-giovo/) | Trento | small | – | – | 0 % | 0 / 0 |
+| [Giovo](04-trentino-alto-adige/022-trento/022092-giovo/) | Trento | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Giustino](04-trentino-alto-adige/022-trento/022093-giustino/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Grigno](04-trentino-alto-adige/022-trento/022095-grigno/) | Trento | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Imer](04-trentino-alto-adige/022-trento/022097-imer/) | Trento | small | – | – | 0 % | 0 / 0 |
@@ -7107,7 +7107,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Palu' del Fersina](04-trentino-alto-adige/022-trento/022133-palu-del-fersina/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Panchia'](04-trentino-alto-adige/022-trento/022134-panchia/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Peio](04-trentino-alto-adige/022-trento/022136-peio/) | Trento | small | – | – | 0 % | 0 / 0 |
-| [Pellizzano](04-trentino-alto-adige/022-trento/022137-pellizzano/) | Trento | small | – | – | 0 % | 0 / 0 |
+| [Pellizzano](04-trentino-alto-adige/022-trento/022137-pellizzano/) | Trento | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Pelugo](04-trentino-alto-adige/022-trento/022138-pelugo/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Pergine Valsugana](04-trentino-alto-adige/022-trento/022139-pergine-valsugana/) | Trento | medium | – | – | 0 % | 0 / 0 |
 | [Pieve Tesino](04-trentino-alto-adige/022-trento/022142-pieve-tesino/) | Trento | small | – | – | 0 % | 0 / 0 |
@@ -7161,7 +7161,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Ton](04-trentino-alto-adige/022-trento/022200-ton/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Torcegno](04-trentino-alto-adige/022-trento/022202-torcegno/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Trambileno](04-trentino-alto-adige/022-trento/022203-trambileno/) | Trento | small | – | – | 0 % | 0 / 0 |
-| [Tre Ville](04-trentino-alto-adige/022-trento/022247-tre-ville/) | Trento | small | – | – | 0 % | 0 / 0 |
+| [Tre Ville](04-trentino-alto-adige/022-trento/022247-tre-ville/) | Trento | small | 0 | 0 % | 40 % | 0 / 0 |
 | [Trento](04-trentino-alto-adige/022-trento/022205-trento/) | Trento | large | – | – | 0 % | 0 / 0 |
 | [Valdaone](04-trentino-alto-adige/022-trento/022232-valdaone/) | Trento | small | – | – | 0 % | 0 / 0 |
 | [Valfloriana](04-trentino-alto-adige/022-trento/022209-valfloriana/) | Trento | small | – | – | 0 % | 0 / 0 |
@@ -7212,7 +7212,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 10:47 UTC �
 | [Paciano](10-umbria/054-perugia/054036-paciano/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Panicale](10-umbria/054-perugia/054037-panicale/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Passignano sul Trasimeno](10-umbria/054-perugia/054038-passignano-sul-trasimeno/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
-| [Perugia](10-umbria/054-perugia/054039-perugia/) | Perugia | large | – | – | 0 % | 0 / 0 |
+| [Perugia](10-umbria/054-perugia/054039-perugia/) | Perugia | large | 0 | 0 % | 40 % | 0 / 0 |
 | [Piegaro](10-umbria/054-perugia/054040-piegaro/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Pietralunga](10-umbria/054-perugia/054041-pietralunga/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |
 | [Poggiodomo](10-umbria/054-perugia/054042-poggiodomo/) | Perugia | small | 0 | 0 % | 70 % | 0 / 0 |

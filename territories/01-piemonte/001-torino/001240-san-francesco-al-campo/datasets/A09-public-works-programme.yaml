@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Francesco al Campo"
+landing_page: https://www.comune.sanfrancescoalcampo.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/programma-triennale-dei-servizi-2026-2028-456177-31-1135-67c090d31fa63553885109cb1e8a10d9
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/programma-triennale-dei-servizi-2026-2028-aggiornamento-467860-31-1135-66ea7d18cbc875834084c7b4185d32a6
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/programma-triennale-opere-pubbliche-aggiornamento-febbraio-2026-484861-31-1135-4b8df78ab3513f960a747c67733fdd31
+        declared_format: XLS
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/i-variazione-al-programma-triennale-2025-2-07-oo-pp-approvaz-c-c-7-2025-434707-31-1135-ea8e1f197c5f23488605c302d547e455
+        declared_format: PDF
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/programma-triennale-dei-ll-pp-2025-2027-417321-31-1135-557fb8668a0fbdd598294a954db5d3de
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sanfrancescoalcampo.to.it/it-it/download/prospetto-ll-pp-2024-2026-367327-31-1135-7b7fc2a0a824f4d8a677db7efdf8b5ae
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

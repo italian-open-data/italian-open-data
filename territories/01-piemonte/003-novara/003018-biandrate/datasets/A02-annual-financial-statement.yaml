@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Biandrate"
+landing_page: https://www.comune.biandrate.no.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/parere-organo-revisore-al-conto-consuntivo-2025-102232-14-7-f0eb381195a7de79ed3747965bcfba25
+        declared_format: PDF
+      - url: https://www.comune.biandrate.no.it/it-it/download/relazione-al-rendiconto-della-gestione-esercizio-2025-102233-14-7-a16fb0e0b3dd5cb6b4900ce24fb64ab3
+        declared_format: PDF
+      - url: https://www.comune.biandrate.no.it/it-it/download/testo-delibera-approvazione-di-consiglio-102234-14-7-c18b5ba19c0ef16b71b5bd01878fafda
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/parere-organo-revisore-90158-14-7-aaf5b5e76fdaec9c11412261cf17fe89
+        declared_format: PDF
+      - url: https://www.comune.biandrate.no.it/it-it/download/relazione-al-rendiconto-della-gestione-esercizio-2024-90160-14-7-9a70c2a13d40b774f668d6fc7fb7d709
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

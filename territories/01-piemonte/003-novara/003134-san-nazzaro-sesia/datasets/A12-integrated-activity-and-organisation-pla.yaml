@@ -3,14 +3,20 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Nazzaro Sesia"
+landing_page: https://www.comune.sannazzarosesia.no.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/sottosezione-rischi-corruttivi-2026-pdf-514791-31-73-5a6bf6eb41284a4a38806e55592c480c
+        declared_format: PDF
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/allegati-corruzione-zip-514792-31-73-bcf660c3b3a6a9f0e15b72892eeec85a
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

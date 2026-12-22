@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cissone"
+landing_page: https://www.comune.cissone.cn.it/Menu?IDDettaglio=131667
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2022%20del%2004_07_26%20DUPS27_29_001.PDF
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/Cissone%20DGC%2019%20del%2028_06_25%20DUPS26_28OOPP.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cissone.cn.it/portals/1441/SiscomArchivio/8/cissone%20DGC%208%20del%2027_03_2024%20Strade.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'Rigenerazione culturale e sociale del Borgo di Cissone - Prog Fatt Tecnico Economica'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

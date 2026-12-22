@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vauda Canavese"
+landing_page: https://www.comune.vaudacanavese.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/dati-pagamenti-2023-361964-31-1185-7b136a090c458a686ddf56482475a1a5
+        declared_format: CSV
+  - period: "2020-Q4"
+    distributions:
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/pagamenti-2020-200446-31-1185-1fdc00f6cd62c7ab19d1d7cb4ada67d7
+        declared_format: CSV
+  - period: "2019-Q4"
+    distributions:
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/pagamenti-2019-200445-31-1185-7793a2fd86735a3706fecf9990f0933f
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

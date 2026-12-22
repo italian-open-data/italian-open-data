@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bollengo"
+landing_page: https://www.comune.bollengo.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/2025-000658-3-pdf-469582-31-922-b38ac0b19c66b3a582b117fd12b5cacd
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/prcc-2025-00023-a1-pdf-468983-31-922-ea146bd35aa9a671fb47a0f4aa33a2d6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/programma-triennale-dei-lavori-pubblici-2024-2026-403889-31-922-fded0caba60d27090081605dbdd84a7e
+        declared_format: PDF
+      - url: https://www.comune.bollengo.to.it/it-it/download/2024-000046-2-pdf-360851-31-922-0ecf2370504f32908c401448119aaf4e
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bollengo.to.it/it-it/download/programma-triennale-dei-lavori-pubblici-2023-2025-pdf-403891-31-922-4daf8486b2d4552cc9528f0dccef607d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

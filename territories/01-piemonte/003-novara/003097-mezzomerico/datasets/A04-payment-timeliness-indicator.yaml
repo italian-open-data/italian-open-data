@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzomerico"
+landing_page: https://www.comune.mezzomerico.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/certificazionetempipagamento-i-trim-2026-488994-31-53-fa87f4bafd9bd3b79f3b5f10bb5ac571
+        declared_format: PDF
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/indice-tempestivita-pagamento-i-trim-2026-488995-31-53-f2a86858d1fc9ce52b88bc43a44da7fb
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/indice-tempestivita-pagamenti-iv-trim-2025-474216-31-53-03b63a12fc9d407a940ccd856bf6ad90
+        declared_format: PDF
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/certificazionetempipagamentodcpm22-9-14-474219-31-53-f0a37e5e585a31d8420e4cea5db31711
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/indice-tempestivita-dei-pagamenti-e-delle-transazioni-commerciali-iii-trimestre-2025-460069-31-53-816eb3fccd5cea1a6afe1456d5305656
+        declared_format: PDF
+      - url: https://www.comune.mezzomerico.no.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim3-460070-31-53-0a3c61d21cfff2ce32ab3ba23ebf6761
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

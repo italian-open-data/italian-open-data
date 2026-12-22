@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Leini'"
+landing_page: https://trasparenza.comune.leini.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-cc-n-44-del-28-11-2025-479036-31-1025-755b5b450d671fea28b42f54c7e19099
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/scheda-opere-pubbliche-479037-31-1025-0bbeb08a22042477a8b649fc0fb6af35
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-cc-n-29-del-25-07-2025-479032-31-1025-c89d9a5f09480db9424599c4442fee50
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/approvazione-variazione-al-programma-triennale-delle-opere-pubbliche-2024-2026-450161-31-1025-f4186f92f6772bcff1d58e8f6b2a0f79
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/schede-programma-triennale-2024-2026-450163-31-1025-8ab87b6e9f7af55cb6284689a1713053
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/adozione-piano-triennale-2023-2025-324002-31-1025-6615759c317e16fe63268b4e52f1737c
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/schede-programma-triennale-2023-2025-324003-31-1025-0973321ea399d38925baa2a902a114a4
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/approvazione-variazione-al-programma-triennale-delle-opere-pubbliche-2023-2025-327281-31-1025-fed23e1362e57a74d33915b1cb146935
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

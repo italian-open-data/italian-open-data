@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sparone"
+landing_page: https://www.comune.sparone.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.sparone.to.it/it-it/download/indicatore-tempestivita-pagamenti-1-trimestre-2026-487878-31-1162-54b2b80072404e5fb01f0406331fbde1
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/indicatore-tempestivita-pagamenti-2-trimestre-2026-522607-31-1162-fdb3ccc087d604e655a01b0002d9e2c4
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/indicatore-tempestivita-pagamenti-3-trimestre-2026-522608-31-1162-fe84f1c9e3179be2efacdd79c873229a
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.sparone.to.it/it-it/download/indicatore-tempestivita-pagamenti-1-trimestre-2025-445312-31-1162-b630e06243918cc4af5e41e81f59501c
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/indicatore-tempestivita-pagamenti-2-trimestre-2025-455333-31-1162-a0b65138570c2eec2f05da934fb11501
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/indicatore-tempestivita-pagamenti-3-trimestre-2025-478499-31-1162-5f1f7c9653abf4446b3cccd1bb07d428
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.sparone.to.it/it-it/download/indicatore-tempestivita-pagamenti-1-trimestre-2024-423177-31-1162-75ae524d1352ac562df79ed23ff5827b
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/indicatore-tempestivita-pagamenti-2-trimestre-2024-423178-31-1162-6b24807d1bfd7eebb38a43e121b4626b
+        declared_format: PDF
+      - url: https://www.comune.sparone.to.it/it-it/download/indicatore-tempestivita-pagamenti-3-trimestre-2024-423179-31-1162-33cba1e421d8f21af8a3bea10f040dbb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

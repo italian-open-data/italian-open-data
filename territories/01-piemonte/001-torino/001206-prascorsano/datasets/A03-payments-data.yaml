@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Prascorsano"
+landing_page: https://www.comune.prascorsano.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.prascorsano.to.it/it-it/download/2-trimestre-510154-31-1101-a2c804f718a934e3caf96afca45ff180
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.prascorsano.to.it/it-it/download/1-trimestre-489722-31-1101-815a12bb58a5193abdcec619b3af3274
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.prascorsano.to.it/it-it/download/4-trimestre-489705-31-1101-07523f10463094bd05b5d0d8aa09bfef
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Pagamenti relativi a Transazioni Commerciali effettuati dopo la Scadenza · Dati sui Pagamenti relativi a Transazioni Commerciali effettuati dopo la Scadenza (Art 41 comma 1 D.L. 66/2014) alla data del 31/12/2025'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Settimo Rottaro"
+landing_page: https://www.comune.settimorottaro.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/elab-a-relazione-pdf-227237-31-1159-aa7a857c5311b73876ee38ddc8b98f14
+        declared_format: PDF
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/elab-b-relazione-geologica-geotecnica-calcolo-pdf-227238-31-1159-c75f67f138ae9bb2cd377a16d0c2aedd
+        declared_format: PDF
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/elab-c-elenco-prezzi-pdf-227239-31-1159-c1594db9b2558868a6d06a3daa63dd7b
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/capitolato-speciale-d-appalto-182715-31-1159-30f099acfcf30cf0f349436030d203ae
+        declared_format: PDF
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/computo-metrico-estimativo-182716-31-1159-ab77480894ffff82310cf2aaa8e0f3b4
+        declared_format: PDF
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/cronoprogramma-lavori-182717-31-1159-245ff4246353dc50ff9ec7caa66f49f4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'DELIBERA G.C. N. 21 DEL 18.08.2020 · CONTRIBUTO ASSEGNATO AI COMUNI CON POPOLAZIONE INFERIORE O UGUALE A 5.000 ABITANTI, AI SENSI DELLA L. 27.12.2019 N. 160, ART. 1 COMMI 29-30'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

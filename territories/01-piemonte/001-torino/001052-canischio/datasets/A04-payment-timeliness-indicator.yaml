@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Canischio"
+landing_page: https://www.comune.canischio.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.canischio.to.it/it-it/download/comunicazione-2026-10-14-110950-png-525408-31-947-bf54a001d44184ded50c7c15b483d864
+        declared_format: null
+      - url: https://www.comune.canischio.to.it/it-it/download/itp-2026-10-14-111103-png-525409-31-947-6b7c58c666dfe913d928d7ea53405e92
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.canischio.to.it/it-it/download/comunicazione-2026-07-16-145404-png-525406-31-947-a992dda3772962646d60d314c9c58817
+        declared_format: null
+      - url: https://www.comune.canischio.to.it/it-it/download/itp-2026-07-01-140551-png-525407-31-947-4a24c14afd35ea92ebd0f0056f621daa
+        declared_format: null
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.canischio.to.it/it-it/download/indicatore-tempestivita-pagamenti-4-trimestre-2023-379574-31-947-aff0f2cbb75b1478b4c24d5a5bfb8350
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Novalesa"
+landing_page: https://www.comune.novalesa.to.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/642/14016/1/77bd33f0f5c3739ac4a70e10efb8041d.pdf/file/Approvazione%2Bdel%2Brendiconto%2Bdella%2Bgestione%2Bper%2Bl%2527esercizio%2B2025%2Bai%2Bsensi%2Bdell%2527ART.%2B227-2000.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/642/14016/1/43deaded4fe758225a1470819753855a.pdf/file/Conto%2Bdel%2Bbilancio%2B-%2Bgestione%2Bdelle%2Bentrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/642/14016/1/5367162898fe864df294bb14e1fb074e.pdf/file/Relazione%2Bdell%2527organo%2Bdi%2Brevisione.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/590/12524/2/3e975334704fd21c5aab489edf119bd6.pdf/file/STAMPA%2BCOMPLETA%2B-%2Bcontobilancio.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.novalesa.to.it/content/download/574/11897/1/P000000007_002000_Rendiconto2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/574/11899/1/124ed410349c56e20ea996c60100c1f0.pdf/file/P000000007_003000_Novalesarelazionerevisorerendiconto2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.novalesa.to.it/ocmultibinary/download/574/11899/1/1c6778e29ed04b6cf2848034d5a5ab29.pdf/file/P000000007_001000_relazionesullagestionerendiconto.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

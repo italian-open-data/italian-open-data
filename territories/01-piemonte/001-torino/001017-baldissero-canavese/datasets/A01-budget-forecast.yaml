@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Baldissero Canavese"
+landing_page: https://www.comune.baldisserocanavese.to.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/piano-indicatori-rendiconto-2024-92076-14-912-ec619d7fda9fd1796eae365f587589a9
+        declared_format: PDF
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/rendiconto-all-2-a-104678-14-912-66f85f9ce5529a6b48c11a348173308c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/piano-indicatori-rendiconto-2024-92078-14-912-69d6a3eb5ed1852a0dc3989eb4b6d2fd
+        declared_format: PDF
+      - url: https://www.comune.baldisserocanavese.to.it/it-it/download/piano-indicatori-rendiconto-2024-92079-14-912-5ce8a7fc2a193f6802e873594a5e696c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

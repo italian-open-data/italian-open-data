@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vaie"
+landing_page: https://www.comune.vaie.to.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.vaie.to.it/it-it/download/1-trimestre-2026-499502-31-1178-36bdf9b221a0aa6bd7f45ad25e11311f
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.vaie.to.it/it-it/download/tassi-di-assenza-2-3-4-trimestre-499503-31-1178-d6f29ab27f66c7f0f28cba4855b65d9c
+        declared_format: PDF
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.vaie.to.it/it-it/download/tabella-assenze-1-trimestre-2025-449260-31-1178-18d5a0cc4d1e22876bd7f732cd94c1d5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

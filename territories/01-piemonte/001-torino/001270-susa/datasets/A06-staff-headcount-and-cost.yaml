@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Susa"
+landing_page: https://www.comune.susa.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.susa.to.it/it-it/download/deliberazione-gc-25-del-30-marzo-2026-487614-31-1165-546d1d387b969f879ef958492d4ec789
+        declared_format: PDF
+      - url: https://www.comune.susa.to.it/it-it/download/elenco-attivita-smartabili-487617-31-1165-88bd421ef75c8f05e7bacab5737ba678
+        declared_format: PDF
+      - url: https://www.comune.susa.to.it/it-it/download/mappatura-trasparenza-487620-31-1165-ef16e07e71ccf2901643054fd5f08cc1
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.susa.to.it/it-it/download/organigramma-31-dicembre-2025-485987-31-1165-d6028af1db39b8c1796e650a0933b5a1
+        declared_format: PDF
+      - url: https://www.comune.susa.to.it/it-it/download/deliberazione-di-giunta-comunale-n-28-del-25-marzo-2025-430125-31-1165-771434e53d70750d1fbb8705dc7f9c6b
+        declared_format: PDF
+      - url: https://www.comune.susa.to.it/it-it/download/all-1-piano-performance-2025-430133-31-1165-2d5925e0d2717005ebc383271f7bc2f6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.susa.to.it/it-it/download/conto-annuale-423083-31-1165-1c8c8dfeb34ed89616ab7e191634edda
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'organigramma al 31.12.2024'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

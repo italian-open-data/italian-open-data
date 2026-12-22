@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lessolo"
+landing_page: https://www.comune.lessolo.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.lessolo.to.it/it-it/download/pagamenti-1-trimeste-2026-498394-31-1027-0a7890024ab81b150a616d7618991f96
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.lessolo.to.it/it-it/download/pagamenti-1-trimeste-2025-498379-31-1027-5e62aabc2827925e3d8bf844db6c37e3
+        declared_format: CSV
+      - url: https://www.comune.lessolo.to.it/it-it/download/pagamenti-2-trimeste-2025-498380-31-1027-2e037bbba629b3f8a3363745cf0ecde0
+        declared_format: CSV
+      - url: https://www.comune.lessolo.to.it/it-it/download/pagamenti-3-trimeste-2025-498381-31-1027-010cdddf80868ee5d12e0284a318cea6
+        declared_format: CSV
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.lessolo.to.it/it-it/download/dati-pagamento-295693-31-1027-b7249d98987f801a10b8e1802e8d80ad
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

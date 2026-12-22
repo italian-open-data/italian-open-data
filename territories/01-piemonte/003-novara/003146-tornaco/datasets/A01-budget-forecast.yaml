@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tornaco"
+landing_page: https://www.comune.tornaco.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.tornaco.no.it/it-it/download/bilancio-di-previsione-2026-2028-99687-14-81-bd6302b3998e52409bcc72d0b52c53c3
+        declared_format: ZIP
+      - url: https://www.comune.tornaco.no.it/it-it/download/parere-del-revisore-sul-bilancio-di-previsione-2026-2028-99688-14-81-4e02fe8c74d806f50a343c13433de5e2
+        declared_format: null
+      - url: https://www.comune.tornaco.no.it/it-it/download/nota-di-aggiornamento-al-dups-2026-2028-99689-14-81-5b9acde7ff782fda99088df72e65411e
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.tornaco.no.it/it-it/download/tornaco-nota-integrativa-2025-2027-pdf-90151-14-81-f5ee32cc584042fc492f5c66ceffe88a
+        declared_format: PDF
+      - url: https://www.comune.tornaco.no.it/it-it/download/piano-degli-indicatori-e-risultati-attesi-2025-2027-pdf-90152-14-81-2e95a1069ac408959d3e672b06173846
+        declared_format: PDF
+      - url: https://www.comune.tornaco.no.it/it-it/download/documento-unico-di-programmazione-2025-2027-90153-14-81-997dd102c9ef8d949c17c1f64c3be4b8
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.tornaco.no.it/it-it/download/tornaco-nota-integrativa-bilancio-2024-2026-79411-14-81-8487fc62fb672ec1d271af7c275bec26
+        declared_format: PDF
+      - url: https://www.comune.tornaco.no.it/it-it/download/parere-del-revisore-bilancio-2024-2026-79424-14-81-ccc45f7438e0a2cdfb17c0ade2c8e74f
+        declared_format: PDF
+      - url: https://www.comune.tornaco.no.it/it-it/download/dups-2024-2026-75629-14-81-628b625b7cd52a51acaa83fce007c4df
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Nazzaro Sesia"
+landing_page: https://www.comune.sannazzarosesia.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/delibera-approvazione-109120-14-73-2f7cc90556d17e8ee2317c87121da3c2
+        declared_format: PDF
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/allegati-delibera-109121-14-73-3a8e8c848e9b215cea96d7ddeff55bf2
+        declared_format: ZIP
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/cc-2026-00009-a2-pdf-109123-14-73-8f7e548da03dcdcaf1b859ea1c366c6b
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/delibera-approvazione-consuntivo-2024-109091-14-73-0d6cc3efb7753d7e2c80e4d3a8e1f4fe
+        declared_format: PDF
+      - url: https://www.comune.sannazzarosesia.no.it/it-it/download/allegati-consuntivo-2024-109092-14-73-e093a7476658de326208bb762304c6a6
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

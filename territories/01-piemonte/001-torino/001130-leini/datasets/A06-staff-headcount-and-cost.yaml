@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Leini'"
+landing_page: https://trasparenza.comune.leini.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/conto-annuale-2025-514751-31-1025-3681fadca58714a94c39a24e45c10632
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-di-g-c-n-61-del-23-03-2025-approvazione-del-piao-triennio-2025-2027-449846-31-1025-eb3f52c8b5438c936fca3e10eeaa571a
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/allegato-fabbisogno-del-personale-449847-31-1025-08576bca12d621ba3a2f143c9fa8ce00
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-di-g-c-n-18-del-30-01-2024-approvazione-del-piao-triennio-2024-2026-449118-31-1025-9bb5b021a9b70e271378393cc5c6aa27
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-di-g-c-n-155-del-06-06-2024-1-variazione-al-fabbisogno-del-personale-449116-31-1025-b84da743e27260a126e52700138f008a
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-di-g-c-n-155-del-06-06-2024-allegato-449117-31-1025-be7ff88d5c2445fb95aa5d26c9affd0f
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/allegato-a-306802-31-1025-bf22ba4f619a75102bfe5699554ad7bd
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-g-c-del-05-12-2022-n-276-piano-triennale-dei-fabbisogni-di-personale-2023-2025-307598-31-1025-c02707543513063133c655599e07d697
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-g-c-del-05-12-2022-n-276-allegato-a-307599-31-1025-25fd79fe2558544a5a95260a3ffe15bb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Provvedimento n. 1 del 30.03.2023 · C.C.N.L. del 16.11.2022 - INQUADRAMENTO NEL NUOVO SISTEMA DI CLASSIFICAZIONE DEI PROFILI PROFESSIONALI'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nibbiola"
+landing_page: https://www.comune.nibbiola.no.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.nibbiola.no.it/it-it/download/delibera-consigliare-approvazione-329154-31-57-6fc0db544d34a517776966a59102f4b4
+        declared_format: PDF
+      - url: https://www.comune.nibbiola.no.it/it-it/download/nta-329149-31-57-3df144103d2341ec644057a8433cc8b8
+        declared_format: PDF
+      - url: https://www.comune.nibbiola.no.it/it-it/download/pubblicazione-bur-329155-31-57-01626b8c6616d3d2911f7eb8cf8606c4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Levone"
+landing_page: https://www.comune.levone.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.levone.to.it/it-it/download/delibera-g-c-14-2026-106890-14-1028-57838bad3c040862c1983594eb706411
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/delibera-c-c-5-2026-106891-14-1028-e0e1cd80f1a013f79ced94714a73ecda
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/allegati-106892-14-1028-f121dcf26adefc98be16d3e9df20d626
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.levone.to.it/it-it/download/d-g-c-29-2025-approvazione-schema-di-rendiconto-2024-93379-14-1028-c0f6de2bed86a79e20524006914d04d5
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/d-c-c-2-2025-approvazione-rendiconto-esercizio-finanziario-2024-93380-14-1028-023e3378605639676c5739cde8376c30
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/allegati-rendiconto-2024-93395-14-1028-444a63bf5b29c9740c6d24a7be6d59d2
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

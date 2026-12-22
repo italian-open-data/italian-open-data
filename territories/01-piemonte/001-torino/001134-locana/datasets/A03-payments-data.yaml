@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Locana"
+landing_page: https://www.comune.locana.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.locana.to.it/it-it/download/dati-sui-pagamenti-del-primo-trimestre-2026-495397-31-1029-3b325fdba51cb9cf02b2f629674a8c14
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.locana.to.it/it-it/download/dati-sui-pagamenti-iv-trim-2025-475132-31-1029-c46d28ad62996f87df7ba8d880d904ea
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.locana.to.it/it-it/download/dati-sui-pagamento-iii-trim-2025-460816-31-1029-9feea09d09975fc0ef0e3168feb99060
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colleretto Castelnuovo"
+landing_page: https://www.comune.collerettocastelnuovo.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.collerettocastelnuovo.to.it/it-it/download/piao-2025-2027-pdf-429947-31-986-a5411aae94f1bd38ab53f3d9fbfc7ff4
+        declared_format: PDF
+      - url: https://www.comune.collerettocastelnuovo.to.it/it-it/download/gc-2025-00011-pdf-429949-31-986-5afd4c122bb13ecf5c2ef97080408b39
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.collerettocastelnuovo.to.it/it-it/download/deliberazione-giunta-comunale-n-27-2023-approvazione-p-i-a-o-2023-2023-331496-31-986-cdf9a4847e1dcfa76ff9adcd7218bb5a
+        declared_format: PDF
+      - url: https://www.comune.collerettocastelnuovo.to.it/it-it/download/p-i-a-o-2023-2025-331472-31-986-1818bc8265a470e507276211cf947104
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

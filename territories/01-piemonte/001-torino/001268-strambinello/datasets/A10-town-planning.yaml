@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Strambinello"
+landing_page: https://www.comune.strambinello.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.strambinello.to.it/it-it/download/relazione-126094-9-1163-d98ddbb7e926dbed4f3d52547d34b53d
+        declared_format: PDF
+      - url: https://www.comune.strambinello.to.it/it-it/download/documentazione-integrativa-126095-9-1163-ee046688fc0db74002a6464444c50969
+        declared_format: PDF
+      - url: https://www.comune.strambinello.to.it/it-it/download/norme-di-attuazione-126096-9-1163-29b7473ad85dff5e336d61627f24a002
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

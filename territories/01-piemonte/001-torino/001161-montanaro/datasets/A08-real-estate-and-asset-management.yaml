@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montanaro"
+landing_page: https://www.comune.montanaro.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/patrimonio-immobiliare-anno-2024-367793-31-1056-c25293ae5a498e29df28842087b1f7ac
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/patrimonio-immobiliare-anno-2023-367791-31-1056-38a1e9ac499fd9b105392d0c8f79a41f
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/patrimonio-immobiliare-anno-2022-367792-31-1056-a49a3849955839022af4c435c5928059
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Patrimonio immobiliare'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

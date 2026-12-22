@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Caprie"
+landing_page: https://www.comune.caprie.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/bilancio-di-previsione-2026-2028-98786-14-950-ac13cf8c864e681ef00734dccc55bff0
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/bilancio-2025-88760-14-950-12ad5e7d5fc757bfff992c4728a40fa6
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.caprie.to.it/it-it/download/entrata-79888-14-950-853f185d9857deb8672abbaaed716a06
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/spesa-79889-14-950-04e1f8132cd1bca4ecf93732d6473fb3
+        declared_format: PDF
+      - url: https://www.comune.caprie.to.it/it-it/download/riepilogo-79890-14-950-b218c14cd239d3d62cac2a3de9fa4d28
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

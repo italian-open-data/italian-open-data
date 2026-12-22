@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Grignasco"
+landing_page: https://www.comune.grignasco.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.grignasco.no.it/it-it/download/dia-pdf-38950-31-44-b74e9daded7720ee4d690cfed37dce27
+        declared_format: PDF
+      - url: https://www.comune.grignasco.no.it/it-it/download/scia-pdf-38952-31-44-c8c5540c13aa8e4396d373d418691e37
+        declared_format: PDF
+      - url: https://www.comune.grignasco.no.it/it-it/download/condizioni-di-servizio-pdf-29106-122-44-86cd5e699d8a4f6497dc031ae7108d50
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

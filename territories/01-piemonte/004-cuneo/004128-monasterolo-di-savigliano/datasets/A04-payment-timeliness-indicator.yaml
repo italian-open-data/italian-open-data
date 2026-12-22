@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monasterolo di Savigliano"
+landing_page: https://www.comune.monasterolodisavigliano.cn.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/indice-di-tempestivita-di-pagamenti-iii-trimestre-2026-520096-31-773-35bd32405dc6e94a9d83bc903c34e881
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/indice-di-tempestivita-pagamenti-ii-trimestre-2026-505637-31-773-039e9bb62ce40500e330111119e8a14f
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/indice-di-tempestivita-pagamenti-i-trimestre-2026-487308-31-773-464a51e0cf6c9ebf42623ee628160d2c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Biandrate"
+landing_page: https://www.comune.biandrate.no.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.biandrate.no.it/it-it/download/delibera-c-c-n-31-del-14-10-2021-257413-31-7-4dd49cbabc7f332fe9500704994fe025
+        declared_format: PDF
+      - url: https://www.comune.biandrate.no.it/it-it/download/delibera-c-c-n-5-del-27-04-2018-257414-31-7-f41f7c8006a89869a7944670202a294e
+        declared_format: PDF
+      - url: https://www.comune.biandrate.no.it/it-it/download/prgc-tavola-scala-1-5000-65449-9-7-3683ec2931217a9638ef598f6593575b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montanaro"
+landing_page: https://www.comune.montanaro.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/dati-sui-pagamenti-3-trimestre-2026-518435-31-1056-fe9c557841f85664ac2599dcabf29784
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/dati-sui-pagamenti-2-trimestre-2026-503314-31-1056-890e86f02bb0771a9b075db86a7298d2
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.montanaro.to.it/it-it/download/dati-sui-pagamenti-1-trimestre-2026-486138-31-1056-8e3a5af5a0466779e9598e2e9c229a1b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

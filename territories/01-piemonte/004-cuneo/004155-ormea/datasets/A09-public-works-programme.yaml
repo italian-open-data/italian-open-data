@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ormea"
+landing_page: https://www.comune.ormea.cn.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/deliberazione-gc-131-del-13-11-2024-421004-31-800-4d443a4309e4278e55267dce2faf598b
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/gc-131-24-piano-acquisti-420998-31-800-733be37373f3f1d6ed821186510a57b4
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/gc-131-24-piano-triennale-oo-pp-420999-31-800-27eb68dc3401b586894cf6624e66c65d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/deliberazione-gc-158-del-01-12-2023-421007-31-800-20c0755c1a5e70cabcd1f0b9dff9cecd
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/gc-158-23-piano-triennale-oo-pp-421009-31-800-b8e4f7a028302895ae70c7dfdb0596b9
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/gc-158-24-piano-acquisti-24-26-421010-31-800-460288179cff6083765f97006dea2ce2
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ormea.cn.it/it-it/download/gc-18-2023-421011-31-800-d3089b7746147fb5bb679ec6ca87a8ef
+        declared_format: PDF
+      - url: https://www.comune.ormea.cn.it/it-it/download/programmazione-triennale-opere-pubbliche-2023-2025-328076-31-800-57b32d61654847a59caacbaa4d34f961
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

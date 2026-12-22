@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Leini'"
+landing_page: https://trasparenza.comune.leini.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/delibera-c-c-n-11-del-29-04-2026-107015-14-1025-f426e67ded566e142d7ca7b2d1a2151b
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/relazione-organo-revisione-107016-14-1025-a034aecf9e9ba47a85c2ab534bc67046
+        declared_format: PDF
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/rendiconto-di-gestione-2025-107017-14-1025-852eaae731165f2d187cd373b851d31a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

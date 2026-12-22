@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Leini'"
+landing_page: https://trasparenza.comune.leini.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/tassi-di-assenza-ii-trimestre-2026-505644-31-1025-0667bac1323b3488756270b3fc801a3b
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/tassi-di-assenza-i-trimestre-2026-505642-31-1025-4d5643133602717604aaab476db4fe36
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/tassi-di-assenza-iv-trimestre-2025-478353-31-1025-ae2feead6b03b63b1b31b1484f69f9dd
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

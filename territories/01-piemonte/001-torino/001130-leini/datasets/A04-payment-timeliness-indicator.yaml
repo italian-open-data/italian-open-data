@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Leini'"
+landing_page: https://trasparenza.comune.leini.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-iii-trimestre-2026-522849-31-1025-a7222fa65571589d8c97aec194cc9124
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/indicatore-di-tempestivita-di-pagamenti-ii-trimestre-2026-506871-31-1025-d72f664bc73a558c2d1bfd0770f9dcdb
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.comune.leini.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-i-trimestre-2026-486832-31-1025-f094d0466b0f207ba34231632a685c18
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

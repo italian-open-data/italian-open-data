@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Condove"
+landing_page: https://www.comune.condove.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.condove.to.it/it-it/download/tassi-assenza-presenza-mese-di-luglio-2026-507539-31-988-1748f0f719751b9e94425fb58b821961
+        declared_format: PDF
+      - url: https://www.comune.condove.to.it/it-it/download/tassi-assenza-presenza-mese-di-agosto-2026-513971-31-988-342773c3a29dd75ed65d90cef2cc80b6
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.condove.to.it/it-it/download/tassi-assenza-presenza-mese-di-aprile-2026-499417-31-988-37725a5145aed7ca0ba0a489bdd18e07
+        declared_format: PDF
+      - url: https://www.comune.condove.to.it/it-it/download/tassi-assenza-presenza-mese-di-maggio-2026-499416-31-988-2be572122c291157e36a854bfc5f3e25
+        declared_format: PDF
+      - url: https://www.comune.condove.to.it/it-it/download/tassi-assenza-presenza-mese-di-giugno-2026-503476-31-988-b37b474a5c1869cc64a10861ef059cd6
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.condove.to.it/it-it/download/tassi-assenza-presenza-mese-di-gennaio-2026-484157-31-988-414769e0e544aa413b0898a65e7f0967
+        declared_format: PDF
+      - url: https://www.comune.condove.to.it/it-it/download/tassi-assenza-presenza-mese-di-febbraio-2026-484158-31-988-cb08ff4ee15164c5b001470b86df4a2b
+        declared_format: PDF
+      - url: https://www.comune.condove.to.it/it-it/download/tassi-assenza-presenza-mese-di-marzo-2026-484155-31-988-cc75263ff5327e698232641de92f03ca
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

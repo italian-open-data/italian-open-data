@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vistrorio"
+landing_page: https://www.comune.vistrorio.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/fabbricati-2025-517186-31-1207-2ee30bd57b5c106f519ae77ace6ac34e
+        declared_format: PDF
+      - url: https://www.comune.vistrorio.to.it/it-it/download/terreni-2025-517179-31-1207-fab0de487821bd656cbc9d960f3b4f3a
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/fabbricati-2024-517185-31-1207-d18066a73c95ac4ac9534778dc35cf81
+        declared_format: PDF
+      - url: https://www.comune.vistrorio.to.it/it-it/download/terreni-2024-517178-31-1207-5c1d12ad1ee3b353846dc479ba132608
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/fabbricati-2023-517184-31-1207-4fc2f2bd7492c8caf8def30e64466bed
+        declared_format: PDF
+      - url: https://www.comune.vistrorio.to.it/it-it/download/terreni-2023-517177-31-1207-7c80da737eec11e0c9b484c657c80990
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

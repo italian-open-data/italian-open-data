@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nole"
+landing_page: https://www.comune.nole.to.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/dati-sui-pagamenti-3-trimestre-2026-518379-31-1061-5a6d90d3c8718435cb1cb32e48a086e2
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/dati-sui-pagamenti-2-trimestre-2026-502245-31-1061-881e454d470dfa6e0b85089c7dfd7e23
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/dati-sui-pagamenti-1-trimestre-2026-491237-31-1061-cbb043a43d3df3d1f4d7d3324dd1f850
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

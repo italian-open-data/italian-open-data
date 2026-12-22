@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barbania"
+landing_page: https://www.comune.barbania.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.barbania.to.it/it-it/download/gc-2026-00025-1-pdf-515437-31-916-222ee7883e88b19d8d29c2b849f08ca6
+        declared_format: PDF
+      - url: https://www.comune.barbania.to.it/it-it/download/tabella-a-pdf-515439-31-916-f91252cd70877704caac9c17d8eac4c7
+        declared_format: PDF
+      - url: https://www.comune.barbania.to.it/it-it/download/tabella-b-pdf-515440-31-916-cf96bf40ea8357c2c4913e99c4ef8098
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.barbania.to.it/it-it/download/delibera-di-approvazione-piao-2025-2027-514723-31-916-c5f19b995a8eebaf46a4fa5123276b19
+        declared_format: PDF
+      - url: https://www.comune.barbania.to.it/it-it/download/piao-2025-2027-514724-31-916-dc5d6eb64bd995ec395074c6cd2057b1
+        declared_format: PDF
+      - url: https://www.comune.barbania.to.it/it-it/download/tabella-a-515415-31-916-224460455b5faac12d23e86a6e2d44e6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

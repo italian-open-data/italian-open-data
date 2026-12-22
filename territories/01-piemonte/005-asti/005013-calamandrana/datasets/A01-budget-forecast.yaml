@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Calamandrana"
+landing_page: https://amministrazionetrasparente.comune.calamandrana.at.it/Menu?IDDettaglio=353657
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.calamandrana.at.it/portals/20064/SiscomArchivio/8/GC-2025-00049%201.PDF
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.calamandrana.at.it/portals/20064/SiscomArchivio/8/Calamandrana%20DCC%2020%20del%2018_12_26%20ApprBilPrev26_28.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.calamandrana.at.it/portals/20064/SiscomArchivio/8/Calamandrana%20BilPrev26_28Allegati.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.calamandrana.at.it/portals/20064/SiscomArchivio/8/Bilanciodiprevisione2025-2027_ApprovazioneschemaGiuntaComunale.PDF.P7M
+        declared_format: null
+      - url: https://amministrazionetrasparente.comune.calamandrana.at.it/portals/20064/SiscomArchivio/8/Bilanciodiprevisione2025-2027_ApprovazioneConsiglioComunale.PDF.P7M
+        declared_format: null
+      - url: https://amministrazionetrasparente.comune.calamandrana.at.it/portals/20064/SiscomArchivio/8/Bilanciodiprevisione2025-2027_Allegati.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.calamandrana.at.it/portals/20064/SiscomArchivio/8/CalamandranaDGC47del14_11_23ApprBilPrev24_26.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.calamandrana.at.it/portals/20064/SiscomArchivio/8/CalamandranaDGC47del14_11_23BilPrev24_26Allegatibilancio.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.calamandrana.at.it/portals/20064/SiscomArchivio/8/CalamandranaDGC47del14_11_23BilPrev24_26NotaIntegrativa.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Bilancio di previsione Nota Integrativa'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

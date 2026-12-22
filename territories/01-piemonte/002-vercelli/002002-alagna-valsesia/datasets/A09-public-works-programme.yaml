@@ -5,12 +5,12 @@
 expected: A09
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259926
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page could not be downloaded: no answer within 25 s. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

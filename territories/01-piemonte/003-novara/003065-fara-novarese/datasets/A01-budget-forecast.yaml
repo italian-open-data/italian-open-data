@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fara Novarese"
+landing_page: https://www.comune.faranovarese.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.faranovarese.no.it/it-it/download/delibera-approvazione-bilancio-di-previsione-2026-2028-98816-14-35-bb5698a1dcd1621cb2ad455615cc47bc
+        declared_format: PDF
+      - url: https://www.comune.faranovarese.no.it/it-it/download/bilancio-di-previsione-2026-2028-98818-14-35-f3e8ea3855bf8997a86acefa9d027fd2
+        declared_format: ZIP
+      - url: https://www.comune.faranovarese.no.it/it-it/download/parere-del-revisore-bilancio-di-previsione-2026-2028-98823-14-35-ba0acc92d5408495ceb8cf2ea901e7e3
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.faranovarese.no.it/it-it/download/delibera-n-35-del-20-12-2024-e-parere-servizio-finanziario-90399-14-35-23752477c3c351b2ae774960bc299031
+        declared_format: PDF
+      - url: https://www.comune.faranovarese.no.it/it-it/download/bilancio-previsione-2025-2027-entrate-90400-14-35-440d5f0b8de1db7c3bf1bc83445f4c38
+        declared_format: PDF
+      - url: https://www.comune.faranovarese.no.it/it-it/download/bilancio-previsione-2025-2027-spese-90401-14-35-384e795b622fa1a9a4cd1a5ca61ac146
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.faranovarese.no.it/it-it/download/delibera-n-27-del-18-12-2023-e-parere-servizio-finanziario-80415-14-35-9f6549dc1c48b9926bfb559294837ab4
+        declared_format: PDF
+      - url: https://www.comune.faranovarese.no.it/it-it/download/bilancio-previsione-2024-2026-uscite-80416-14-35-e69e282cf9e77396b89f670990ef738b
+        declared_format: PDF
+      - url: https://www.comune.faranovarese.no.it/it-it/download/bilancio-previsione-2024-2026-entrate-80417-14-35-d17e563be15519b7751cf8f15c1e02ef
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

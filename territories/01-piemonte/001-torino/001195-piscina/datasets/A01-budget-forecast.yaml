@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piscina"
+landing_page: https://www.comune.piscina.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.piscina.to.it/it-it/download/approvazione-dello-schema-del-documento-unico-di-programmazione-semplificato-dups-2027-2029-107594-14-1090-c2ef9757774b74b765f1005417db6a11
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.piscina.to.it/it-it/download/allegato9-equilibridibilancio-pdf-92793-14-1090-b73e71cf242a328b4330c7fb7b78a89c
+        declared_format: PDF
+      - url: https://www.comune.piscina.to.it/it-it/download/bilancio-di-previsione-entrata-pdf-92794-14-1090-a33894e430c75f9b47d1f969aea70c9f
+        declared_format: PDF
+      - url: https://www.comune.piscina.to.it/it-it/download/bilancio-di-previsione-spesa-pdf-92795-14-1090-fc85b3083e0fdec0de89561a22c66e99
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.piscina.to.it/it-it/download/delibera-di-bilancio-di-previsione-2024-2026-78928-14-1090-cdbee641b8bcee2bc073378c5f060812
+        declared_format: PDF
+      - url: https://www.comune.piscina.to.it/it-it/download/nota-integrativa-al-bilancio-78929-14-1090-ea8f79fa1d16f73127405a3ed481c8ff
+        declared_format: PDF
+      - url: https://www.comune.piscina.to.it/it-it/download/bilancio-di-previsione-entrate-78930-14-1090-68dbb61c6a5cda86e52a9744ce1104d9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

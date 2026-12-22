@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalborgone"
+landing_page: https://www.comune.casalborgone.to.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.casalborgone.to.it/it-it/download/carta-pericolosita-idrogeologica-pdf-21126-31-955-8ed65f13593c5df2a352935569714275
+        declared_format: PDF
+      - url: https://www.comune.casalborgone.to.it/it-it/download/carta-geologica-e-dei-dissesti-pdf-21125-31-955-1006c94d14981961f89138b1a5cbc23e
+        declared_format: PDF
+      - url: https://www.comune.casalborgone.to.it/it-it/download/delibera-approvazione-pdf-21121-31-955-ebbf7c29c58e358375f9bb0bdd38612f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

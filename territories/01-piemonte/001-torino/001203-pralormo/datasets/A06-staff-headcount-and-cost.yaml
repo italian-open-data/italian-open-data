@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pralormo"
+landing_page: https://www.comune.pralormo.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pralormo.to.it/it-it/download/delibera-di-giunta-n-43-del-24-06-2026-501580-31-1098-df52a1117b62a247414f48a4bbae9ec3
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/delibera-di-giunta-n-40-del-25-05-2026-491851-31-1098-bf0420ca4448e1ce2491eeff01228135
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/delibera-di-giunta-n-16-del-25-02-26-pdf-479793-31-1098-c740cf59e41e1c2d9a05d10b8fd439ea
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pralormo.to.it/it-it/download/dgc-8-31-01-2025-423979-31-1098-7fc91f0c2d87116b2b0c5437d60c3984
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/a-piao-semplificato-2025-2027-423980-31-1098-cbd99098246d8a8a04da078b0da114bf
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/1-mappatura-processi-e-catalogo-rischi-423982-31-1098-4464678d83987c33d4586c519870261c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pralormo.to.it/it-it/download/b-stralcio-piao-semplificato-2024-2026-pdf-479795-31-1098-a187fb2e1d1579fb623579e6ba12c4ea
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/1-mappaturaprocessiecatalogorischi-piao2024-2026-pdf-479797-31-1098-b71b4d11732aa32d0fc5c9d6a7bfb50d
+        declared_format: PDF
+      - url: https://www.comune.pralormo.to.it/it-it/download/2-analisideirischi-piao2024-2026-pdf-479798-31-1098-404fef0f9dcd8ca318ca63d6f1a035cd
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

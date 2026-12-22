@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Granozzo con Monticello"
+landing_page: https://www.comune.granozzoconmonticello.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/piao-2026-2028-approvato-con-deliberazione-della-giunta-comunale-n-16-del-30-03-2026-486057-31-43-1fa2e44058d54d976d91d3603d308b98
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/piao-2025-2027-approvato-con-deliberazione-della-giunta-comunale-n-14-in-data-19-03-2025-428612-31-43-218959ff88d7823b85740578a4463887
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/piao-2024-2026-approvato-con-deliberazione-della-giunta-comunale-n-15-in-data-15-03-2024-369359-31-43-213415a43c175f6e7f4df08fb7018461
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ameno"
+landing_page: https://www.comune.ameno.novara.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ameno.novara.it/it-it/download/delibera-del-commissario-prefettizio-n-7-del-30-04-2024-453476-31-2-a056eda9d1d41618b7d8df8c9b64c839
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-consiglio-comunale-n-10-del-30-05-2022-453471-31-2-c3e345f57197b958be422ccb0aa7badf
+        declared_format: ZIP
+      - url: https://www.comune.ameno.novara.it/it-it/download/deliberazione-di-consiglio-comunale-n-22-del-30-06-2021-453449-31-2-4d9e6696965ea382516b7ad3212fd93b
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

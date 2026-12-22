@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tornaco"
+landing_page: https://www.comune.tornaco.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.tornaco.no.it/it-it/download/indicatore-annuale-tempestivita-pagamenti-2025-476870-31-81-b036f3f5a204c4f85b187f8423549e18
+        declared_format: PDF
+  - period: "2024-Q1"
+    distributions:
+      - url: https://www.comune.tornaco.no.it/it-it/download/2024-1-389019-31-81-1f635c6bff1e086b563406e87ed666d2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

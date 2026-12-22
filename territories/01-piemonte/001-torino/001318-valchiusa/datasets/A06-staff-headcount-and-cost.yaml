@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valchiusa"
+landing_page: https://www.comune.valchiusa.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valchiusa.to.it/it-it/download/conto-annuale-del-personale-anno-2025-516765-31-1350-e59c8a08f2293a8332751117edaf3bcd
+        declared_format: PDF
+      - url: https://www.comune.valchiusa.to.it/it-it/download/conto-annuale-del-personale-anno-2025-516760-31-1350-5f442b2cfb283002310b21266fbed3ea
+        declared_format: PDF
+      - url: https://www.comune.valchiusa.to.it/it-it/download/costo-personale-tempo-indeterminato-2025-516774-31-1350-fd3c894733cc7ac95372a4cd956d75e1
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.valchiusa.to.it/it-it/download/conto-annuale-del-personale-anno-2024-516126-31-1350-b405247d23acb7abfcee3993f8fd00d6
+        declared_format: PDF
+      - url: https://www.comune.valchiusa.to.it/it-it/download/conto-annuale-del-personale-anno-2024-483477-31-1350-3cdbb3d96264547bd95620ac0ebaaac4
+        declared_format: PDF
+      - url: https://www.comune.valchiusa.to.it/it-it/download/costo-personale-tempo-indeterminato-2024-516773-31-1350-745060e8845eb52efc8121710f256b8b
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.valchiusa.to.it/it-it/download/conto-annuale-del-personale-anno-2023-516124-31-1350-6c9bbc2c98031629d591dd3e2ea1a43f
+        declared_format: PDF
+      - url: https://www.comune.valchiusa.to.it/it-it/download/conto-annuale-del-personale-anno-2023-483473-31-1350-b2375ba43de3cde47a3506e771344647
+        declared_format: PDF
+      - url: https://www.comune.valchiusa.to.it/it-it/download/costo-personale-tempo-indeterminato-2023-516772-31-1350-2ff6f5022e474709a31381d7e52c96d5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

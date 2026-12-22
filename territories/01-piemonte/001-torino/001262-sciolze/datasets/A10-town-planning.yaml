@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sciolze"
+landing_page: https://www.comune.sciolze.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.sciolze.to.it/it-it/download/prgc-pdf-9568-122-1157-4ee51b35925e018e5fec2beac0151f98
+        declared_format: PDF
+      - url: https://www.comune.sciolze.to.it/it-it/download/avviso-di-pubblicazione-pai-corretto-pdf-68-231320124-102-1157-b00f4878da0a8e714cb82afe3a9bf6bf
+        declared_format: PDF
+      - url: https://www.comune.sciolze.to.it/it-it/download/avviso-di-pubblicazione-pai-corretto-pdf-p7m-68-42133778-102-1157-28d53349e540b9b6c0f36b07bd5990b8
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

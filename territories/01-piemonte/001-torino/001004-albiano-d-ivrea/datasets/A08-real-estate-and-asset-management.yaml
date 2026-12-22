@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albiano d'Ivrea"
+landing_page: https://www.comune.albianodivrea.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/conto-del-patrimonio-anno-2023-attivo-388995-31-899-11d2ced013f8d2c680f4f3a0489374ab
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/conto-del-patrimonio-anno-2023-passivo-388996-31-899-866074905ff109cb57ca22b6b370529e
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/allegato-triennio-2023-2025-303938-31-899-0153d33ba9fa07e3ceec64953c739870
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/conto-del-patrimonio-anno-2022-attivo-388990-31-899-42a5f23133350259a319a7ce7714e7f9
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/conto-del-patrimonio-anno-2022-passivo-388993-31-899-7c06341ff94b6c3ca89466f4da0b29db
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/conto-del-patrimonio-anno-2021-attivo-389011-31-899-171e8e2ad1c41a10cdb858b8cdd3ca7b
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/conto-del-patrimonio-anno-2021-passivo-389013-31-899-78ce2b2d633c0386a474c8b34ffcf483
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

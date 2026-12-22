@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Maglione"
+landing_page: https://www.comune.maglione.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.maglione.to.it/it-it/download/delibera-n-14-del-01-04-2025-440556-31-1038-06ff0a5e38c0df455cc451c88cc4ab23
+        declared_format: PDF
+      - url: https://www.comune.maglione.to.it/it-it/download/piao-2025-2027-440548-31-1038-213e0627bee23440ef600d8e59e25422
+        declared_format: PDF
+      - url: https://www.comune.maglione.to.it/it-it/download/conto-annuale-e-relazione-al-conto-2025-514193-31-1038-6791762d96305f1735f5299120e74a97
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.maglione.to.it/it-it/download/delibera-n-15-del-02-04-2024-440561-31-1038-6607dadb6f4755d579c950fb512896ff
+        declared_format: PDF
+      - url: https://www.comune.maglione.to.it/it-it/download/piao-2024-2026-440545-31-1038-19322b4826eaadcaf1da51a8fcd1e05d
+        declared_format: PDF
+      - url: https://www.comune.maglione.to.it/it-it/download/conto-annuale-2024-514188-31-1038-7a7a393ea7ae3283041044bdd2c597b7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

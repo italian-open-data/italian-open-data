@@ -9,22 +9,30 @@ landing_page: https://www.comune.sanmartinoalfieri.at.it/Menu?IDDettaglio=138399
 license: null
 documented: false
 editions:
-  - period: "2023"
+  - period: "2027"
     distributions:
-      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/SC-2024-00012.pdf
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_SanMartinoAlfieri.pdf
         declared_format: PDF
-      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/CONTO%20ANNUALE%202023.pdf
-        declared_format: PDF
-  - period: "2022"
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_SanMartinoAlfieri.docx
+        declared_format: DOCX
+  - period: "2026"
     distributions:
-      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/modello_2022_C_6526_1_RALN.pdf
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_San%20Martino%20Alfieri_signed.pdf
         declared_format: PDF
-  - period: "2021"
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_San%20Martino%20Alfieri.docx
+        declared_format: DOCX
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/Testo%20Delibera_002.PDF
+        declared_format: PDF
+  - period: "2025"
     distributions:
-      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/modello_2021_C_6526_1_RALN%201.pdf
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/GC-2025-00011.pdf
+        declared_format: PDF
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/_PRGC-2025-00008-A1.PDF
+        declared_format: PDF
+      - url: https://www.comune.sanmartinoalfieri.at.it/portals/1472/SiscomArchivio/8/_PRGC-2025-00008-A2.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

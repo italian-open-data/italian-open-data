@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nole"
+landing_page: https://www.comune.nole.to.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.nole.to.it/it-it/download/beni-immobili-demaniali-317961-31-1061-ac4d97612a5b7287fd507c2bb8964267
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/beni-immobili-disponibili-317963-31-1061-bd42f627d1824ccd62c4d37cfe8a2c3a
+        declared_format: PDF
+      - url: https://www.comune.nole.to.it/it-it/download/beni-immobili-indisponibili-317962-31-1061-56d2c51f09eaf12178cd8f748658bee5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

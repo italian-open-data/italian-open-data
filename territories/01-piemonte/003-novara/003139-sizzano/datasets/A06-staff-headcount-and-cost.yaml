@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sizzano"
+landing_page: https://www.comune.sizzano.no.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/programma-triennale-del-fabbisogno-di-personale-anni-2026-2028-454570-31-76-afe0436d50c85e150807f3c91d5cb9a6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/conto-annuale-del-personale-2024-446906-31-76-53988e6c7a37e85d5030a310168526e4
+        declared_format: PDF
+      - url: https://www.comune.sizzano.no.it/it-it/download/costo-personale-a-tempo-indeterminato-2024-446911-31-76-9744817f561416f4d0611aeb134b379d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/conto-annuale-del-personale-2023-446905-31-76-30bfbfbfa36ab04b0cd19a1ee0423ae8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lessolo"
+landing_page: https://www.comune.lessolo.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.lessolo.to.it/it-it/download/regolamento-edilizio-pdf-50632-122-1027-3e3b232c500154121767258a9d4aa23b
+        declared_format: PDF
+      - url: https://www.comune.lessolo.to.it/it-it/download/calea-al-2000-149447-9-1027-67d1cfca8c8e424b928cc69a15bb204d
+        declared_format: PDF
+      - url: https://www.comune.lessolo.to.it/it-it/download/lessolo-al-2000-149448-9-1027-ee220070984a861fe243355ffb8071e9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

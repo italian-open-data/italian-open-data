@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Armeno"
+landing_page: https://www.comune.armeno.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/delibera-approvazione-piano-2024-2026-361918-31-3-c787102dcc7e31808db9af58699d343b
+        declared_format: PDF
+      - url: https://www.comune.armeno.no.it/it-it/download/piano-triennale-361920-31-3-70ed33d77978a6ca3b937995d33c9d22
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/allegati-339265-31-3-56aada23ca27e57a9b846ae9ebeac28d
+        declared_format: PDF
+      - url: https://www.comune.armeno.no.it/it-it/download/delibera-339264-31-3-5fba365bac1ba4900dd79db382435977
+        declared_format: PDF
+      - url: https://www.comune.armeno.no.it/it-it/download/programma-triennale-opere-pubbliche-315565-31-3-69496641bde663a5c1a982592a507e65
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/piano-triennale-274259-31-3-6e75b54dee6ef95c51ddaf3310a1b8bb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

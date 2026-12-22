@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Varisella"
+landing_page: https://www.comune.varisella.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.varisella.to.it/it-it/download/elaborato-3-norme-tecniche-di-attuazione-87371-31-1184-3c04693524ca14d0a3726053444c11a7
+        declared_format: PDF
+      - url: https://www.comune.varisella.to.it/it-it/download/tav-3a-carta-dei-vincoli-planimetria-generale-87372-31-1184-693e6427ce835363f764b2d53e180a27
+        declared_format: PDF
+      - url: https://www.comune.varisella.to.it/it-it/download/tav-3b-carta-dei-vincoli-sviluppo-concentrico-87373-31-1184-7c7ee5eb25be11321b955edf11ed71b3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

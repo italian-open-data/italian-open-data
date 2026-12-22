@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bricherasio"
+landing_page: https://www.comune.bricherasio.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/piano-degli-indicatori-2a-102772-14-930-066228abf46d6eb5efc60370fe5e9b25
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/piano-degli-indicatori-2b-102773-14-930-ad849150f2413faec6443f45c42f0393
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/piano-degli-indicatori-2c-102774-14-930-fd31bb89f7a0411a3a02cab01cf50b59
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bricherasio.to.it/it-it/download/piano-indicatori-rendiconto-2024-allegato-2a-91438-14-930-df6e7b5b36b40deff3d06e45562b4d77
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/piano-indicatori-rendiconto-2024-allegato-2b-91439-14-930-284a5e4a2144a7ee68be4f81c2ca1902
+        declared_format: PDF
+      - url: https://www.comune.bricherasio.to.it/it-it/download/piano-indicatori-rendiconto-2024-allegato-2c-91440-14-930-3c2b94302ed69995596cc63bb1496131
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

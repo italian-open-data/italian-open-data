@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marano Ticino"
+landing_page: https://www.comune.maranoticino.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-g-c-39-del-26-03-2026-490209-31-50-cc9dfad8b0ab2fd25d53cdb00f413a38
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-g-c-39-del-26-03-2026-490331-31-50-b30bd668a2b2ca71799744e66b2d5057
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/attivita-e-obiettivi-gestionali-anno-2025-458778-31-50-af379268aa4a8976a72594d25b6a692f
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/delibera-di-giunta-n-71-del-11-09-2025-458776-31-50-f0a2c97b0780420be3ee7f26b93ee2c6
+        declared_format: PDF
+      - url: https://www.comune.maranoticino.no.it/it-it/download/p-i-a-o-2025-2027-marano-ticino-pdf-427210-31-50-b6edf6c33332888b1a6f63abf8626fa8
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.maranoticino.no.it/it-it/download/modello-2023-c-4072-1-raln-pdf-452686-31-50-962d38ec496687de4a24029eb324b38f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

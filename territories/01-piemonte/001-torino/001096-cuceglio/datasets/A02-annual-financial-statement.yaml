@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cuceglio"
+landing_page: https://www.comune.cuceglio.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cuceglio.to.it/it-it/download/link-ai-bilanci-degli-enti-partecipati-dal-comune-105575-14-991-c6ada298812c21c313d1cd37373323a4
+        declared_format: PDF
+      - url: https://www.comune.cuceglio.to.it/it-it/download/conto-tesoriere-intesa-san-paolo-107093-14-991-f5b6c2b4a8cb10be6604d815b009e561
+        declared_format: PDF
+      - url: https://www.comune.cuceglio.to.it/it-it/download/conto-agenzia-riscossioni-107094-14-991-3f5ac6fc6423f50a7a5e2ec576276b23
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/venere_storico/ccgl752/Data/Delibere/cc-2024-00008.pdf
+        declared_format: PDF
+      - url: https://www.comune.cuceglio.to.it/it-it/download/link-ai-bilanci-degli-enti-partecipati-dal-comune-105573-14-991-3e736b7041eeac742eb3568b73409457
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/venere_storico/ccgl752/Data/Delibere/cc-2025-00009.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

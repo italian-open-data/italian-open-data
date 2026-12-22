@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Armeno"
+landing_page: https://www.comune.armeno.no.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/gennaio-giugno-398744-31-3-a69d069e4004c75dfde4a936fd66a8aa
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/gennaio-dicembre-2023-317912-31-3-02889513ad3223d6c0fe4eb7c5824d08
+        declared_format: PDF
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.armeno.no.it/it-it/download/dicembre-317911-31-3-5051b53f77b72809cceaf07c516e3c82
+        declared_format: PDF
+      - url: https://www.comune.armeno.no.it/it-it/download/novembre-317910-31-3-79c0f9ab0dfc481eb7ac162060c151f5
+        declared_format: PDF
+      - url: https://www.comune.armeno.no.it/it-it/download/ottobre-317908-31-3-c2816d6448d72bc639e2f7cb24f33430
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Issiglio"
+landing_page: https://www.comune.issiglio.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.issiglio.to.it/it-it/download/g-c-n-17-2026-approvazione-del-piano-integrato-di-attivita-e-organizzazione-piao-2026-2028-497194-31-1019-fee16db681cd7f6dfc9d7223c6489d44
+        declared_format: PDF
+      - url: https://www.comune.issiglio.to.it/it-it/download/piao-2026-2028-495989-31-1019-61b8e218d1418c4e8435cb16ab1edd86
+        declared_format: PDF
+      - url: https://www.comune.issiglio.to.it/it-it/download/allegato-integrazione-piao-514917-31-1019-4dbed1097eec1b1ac15f56a34e499b64
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.issiglio.to.it/it-it/download/g-c-n-13-2025-approvazione-piao-2025-2027-497189-31-1019-33948b0ab19bc8365ad8dd7fd710f642
+        declared_format: PDF
+      - url: https://www.comune.issiglio.to.it/it-it/download/piao-2025-2027-495990-31-1019-7d1447eda2c9d85f3b3800f9fccbcde6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.issiglio.to.it/it-it/download/g-c-n-28-2024-approvazione-piao-2024-2026-497188-31-1019-c1b2ac6e943d4dd28b77aafd1bd45a9b
+        declared_format: PDF
+      - url: https://www.comune.issiglio.to.it/it-it/download/piao-2024-2026-495993-31-1019-1f6c7a4171629c2dd185c75876e5974c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

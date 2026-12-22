@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Grignasco"
+landing_page: https://www.comune.grignasco.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.grignasco.no.it/it-it/download/piano-triennale-dei-lavori-pubblici-2027-2029-107743-14-44-fcd8a82883c27a24aa42628a8aa9eb71
+        declared_format: PDF
+      - url: https://www.comune.grignasco.no.it/it-it/download/programma-triennale-degli-acquisti-di-beni-e-servizi-2027-20209-107744-14-44-fa8e2c3f19f8dc1afccf38ead222ddca
+        declared_format: PDF
+      - url: https://www.comune.grignasco.no.it/it-it/download/documento-unico-di-programmazione-semplificato-d-u-p-s-2027-2029-107741-14-44-b0a146bdf095d169fbe55cb6792eec2f
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.grignasco.no.it/it-it/download/documento-unico-di-programmazione-semplificato-d-u-p-s-2026-2026-95641-14-44-28acd7185d6b3bd6d764dd4a8608908c
+        declared_format: PDF
+      - url: https://www.comune.grignasco.no.it/it-it/download/piano-triennale-dei-lavori-pubblici-2026-2028-95642-14-44-f1f5018a7afec818878da6d0e478c962
+        declared_format: PDF
+      - url: https://www.comune.grignasco.no.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2026-2028-97362-14-44-0e09e4d1e7ebab20ba725805882089d6
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.grignasco.no.it/it-it/download/documento-unico-di-programmazione-semplificato-dups-2025-2027-85712-14-44-702e671a98eca497089fb4792b5a0c1b
+        declared_format: PDF
+      - url: https://www.comune.grignasco.no.it/it-it/download/piano-triennale-ed-elenco-annuale-dei-lavori-pubblici-per-il-periodo-2025-2027-85713-14-44-bbb07476df2f03368a97c4c5f495e8ea
+        declared_format: PDF
+      - url: https://www.comune.grignasco.no.it/it-it/download/piano-triennale-dei-beni-e-servizi-per-il-periodo-2025-2027-85714-14-44-841c8b00e7db58978bb407490e124ba5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

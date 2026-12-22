@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rossa"
+landing_page: https://www.comune.rossa.vc.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.rossa.vc.it/it-it/download/1-0-conto-del-bilancio-entrate-pdf-109549-14-313-2f2e6b81471e9b35b5d1a2ad4d2cb407
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/2-0-conto-del-bilancio-spese-pdf-109550-14-313-59ac85a19aececf4e1cf0f1144459e5e
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/3-0-allegato10-quadrogeneraleriassuntivo-pdf-109551-14-313-95ec03c1baca875ba7f41fa6de46fc53
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rossa.vc.it/it-it/download/entrate-per-categorie-110256-14-313-7bc4da52056df0d575a2086c525b3255
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/entrate-110257-14-313-2756cd001c9a677b57706ce8a0364cfc
+        declared_format: PDF
+      - url: https://www.comune.rossa.vc.it/it-it/download/equilibri-110259-14-313-b0c115121efb087b2d50716a0ce14557
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

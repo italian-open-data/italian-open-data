@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Settimo Rottaro"
+landing_page: https://www.comune.settimorottaro.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/presenze-assenze-del-personale-novembre-2026-527490-31-1159-3dc382bcf5e0071862164ed349a68084
+        declared_format: PDF
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/presenze-assenze-del-personale-ottobre-2026-527488-31-1159-e8815d913b586492d06e9242f6fbac09
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/presenze-assenze-del-personale-agosto-2026-513569-31-1159-c932123e2cb0ccdf11b8d9d3ca0a2884
+        declared_format: PDF
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/presenze-assenze-del-personale-luglio-2026-508324-31-1159-e63b6acde76ba94f0ffb280e5ecd6f25
+        declared_format: PDF
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/presenze-assenze-del-personale-settembre-2026-519469-31-1159-88ed561cb03ebea120698480acb51f7a
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/presenze-assenze-del-personale-aprile-2026-488870-31-1159-83f3787f2da2704c60e2e551cb9b09c6
+        declared_format: PDF
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/presenze-assenze-del-personale-giugno-2026-501823-31-1159-a869d31ff8dd157c954bbb8c2291dea4
+        declared_format: PDF
+      - url: https://www.comune.settimorottaro.to.it/it-it/download/presenze-assenze-del-personale-maggio-2026-501824-31-1159-e83173cc40ba38f7125265b26856aee3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

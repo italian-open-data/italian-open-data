@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frossasco"
+landing_page: https://amministrazionetrasparente.comune.frossasco.to.it/Menu?IDDettaglio=362157
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.frossasco.to.it/portals/20077/SiscomArchivio/8/125139-9-Relazione_illustrati.pdf.p7m
+        declared_format: null
+      - url: https://amministrazionetrasparente.comune.frossasco.to.it/portals/20077/SiscomArchivio/8/125139-12-Allegato_A_alla_rela.PDF.P7M
+        declared_format: null
+      - url: https://amministrazionetrasparente.comune.frossasco.to.it/portals/20077/SiscomArchivio/8/125139-10-Tavola_2_-_stato_di_.pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

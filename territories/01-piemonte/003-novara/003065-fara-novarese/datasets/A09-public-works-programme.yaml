@@ -3,14 +3,24 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fara Novarese"
+landing_page: https://www.comune.faranovarese.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.faranovarese.no.it/it-it/download/dups-463963-31-35-a0a97c1189bc3383e893e3bacdb59c3c
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.faranovarese.no.it/it-it/download/copertina-schede-opere-pubbliche-di-fara-novarese-pdf-242782-31-35-786120acdbc931ae9bdef8a4d0d026a1
+        declared_format: PDF
+      - url: https://www.comune.faranovarese.no.it/it-it/download/schede-opere-pubbliche-fara-novarese-pdf-242783-31-35-023b55ed658158e2ce07df61da048945
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

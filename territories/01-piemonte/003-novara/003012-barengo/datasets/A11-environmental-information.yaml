@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barengo"
+landing_page: https://www.comune.barengo.no.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/pef-2024-2025-512820-31-5-f6671fbd356bc7d39b6bd38aa98fc9bf
+        declared_format: PDF
+      - url: https://www.comune.barengo.no.it/it-it/download/relazione-di-accompagnamento-al-piano-economico-finanziario-regolato-agg-2024-2025-512826-31-5-44679ced594b27607d181831538cdc45
+        declared_format: PDF
+      - url: https://www.comune.barengo.no.it/it-it/download/relazione-di-accompagnamento-al-piano-economico-finanziario-regolato-e-pef-2026-2029-512827-31-5-be39d4b53177dd74ba3141244b23ca05
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

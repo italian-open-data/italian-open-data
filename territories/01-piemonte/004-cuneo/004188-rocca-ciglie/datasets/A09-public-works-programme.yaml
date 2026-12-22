@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rocca Ciglie'"
+landing_page: https://www.comune.roccaciglie.cn.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.roccaciglie.cn.it/it-it/download/all-delib-cc-9-2022-282676-31-832-843db2285d67fdcd5c1fc3b7b1e1df8e
+        declared_format: PDF
+      - url: https://www.comune.roccaciglie.cn.it/it-it/download/all-delib-gc-5-2022-282669-31-832-0d2d1d7ebfda66765345b7c1b7ff1497
+        declared_format: PDF
+      - url: https://www.comune.roccaciglie.cn.it/it-it/download/delib-gc-n-5-del-28-03-2022-282667-31-832-440eca9848fc490fe02e1ddbbb1c2660
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.roccaciglie.cn.it/it-it/download/contributo-per-i-piccoli-comuni-legge-145-2018-136638-31-832-cbd2e9f6793f0e700eee5b69195ac31c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monasterolo di Savigliano"
+landing_page: https://www.comune.monasterolodisavigliano.cn.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/relazione-e-rapporto-preliminare-435073-31-773-926ed073fdeecf28aad72e9969c0b5b2
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/norme-di-attuazione-e-tabelle-di-zona-435074-31-773-b1e5590f9f7d4acc69cdf9ec831ec2bb
+        declared_format: PDF
+      - url: https://www.comune.monasterolodisavigliano.cn.it/it-it/download/tavola-1-azzonamento-del-territorio-comunale-435075-31-773-beba6c0d93d628271f2b05490ed28a73
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

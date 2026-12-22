@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalino"
+landing_page: https://www.comune.casalino.no.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2015-Q1"
+    distributions:
+      - url: https://www.comune.casalino.no.it/it-it/download/gennaio-2015-pdf-41260-31-21-3b38c97be6760fbadec7671fa60ace0b
+        declared_format: PDF
+      - url: https://www.comune.casalino.no.it/it-it/download/febbraio-2015-pdf-41261-31-21-59ab9eccdad0d35a92dad4a5966cfe93
+        declared_format: PDF
+  - period: "2014-Q4"
+    distributions:
+      - url: https://www.comune.casalino.no.it/it-it/download/ottobre-2014-pdf-33790-31-21-312fc7749a01da164a80cd385ee965bf
+        declared_format: PDF
+      - url: https://www.comune.casalino.no.it/it-it/download/novembre-2014-pdf-36757-31-21-b310b86196d8679c78767f16d797c704
+        declared_format: PDF
+      - url: https://www.comune.casalino.no.it/it-it/download/dicembre-2014-pdf-36758-31-21-4d012bb1b01fc6d8b9952c80ee1143e8
+        declared_format: PDF
+  - period: "2014-Q3"
+    distributions:
+      - url: https://www.comune.casalino.no.it/it-it/download/luglio-2014-pdf-33787-31-21-7a0c446ad8179d65ae1a4e561d3562d8
+        declared_format: PDF
+      - url: https://www.comune.casalino.no.it/it-it/download/agosto-2014-pdf-33788-31-21-f161f2768909eae3e0d97eacbf770e6a
+        declared_format: PDF
+      - url: https://www.comune.casalino.no.it/it-it/download/settembre-2014-pdf-33789-31-21-aaf8492be3651c73206bde134adb63cc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

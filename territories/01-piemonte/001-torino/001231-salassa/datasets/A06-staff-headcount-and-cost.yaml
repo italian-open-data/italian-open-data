@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Salassa"
+landing_page: https://www.comune.salassa.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.salassa.to.it/it-it/download/sez-3-piao-2025-27-pdf-442239-31-1126-6dd7c6f8bfcc2ca517ac210412c16cc9
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.salassa.to.it/it-it/download/sez-3-piao-2024-2026-96-113-pdf-442206-31-1126-64e9da5aa1e954a9c7dcb10c4323a6c3
+        declared_format: PDF
+      - url: https://www.comune.salassa.to.it/it-it/download/anno-2024-473892-31-1126-c210050b8afcea640bcb2cfc80bb1f00
+        declared_format: PDF
+      - url: https://www.comune.salassa.to.it/it-it/download/anno-2024-473894-31-1126-0a2e61f572d4aac527c406d6dc169dde
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.salassa.to.it/it-it/download/anno-2023-442674-31-1126-4840061f895065696c28af2ee442fb8d
+        declared_format: PDF
+      - url: https://www.comune.salassa.to.it/it-it/download/anno-2023-442735-31-1126-27dd252a67a1d5395bd52c29000befbf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barengo"
+landing_page: https://www.comune.barengo.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-3-trim-2026-519196-31-5-479c71e91ed4ea7355ec01e7f1f69266
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-2-trim-2026-504712-31-5-25b0967c94322ae0871a331fb34ee3e4
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-1-trim-2026-486131-31-5-03d17fd6c2861f623a738276f61f6e5a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

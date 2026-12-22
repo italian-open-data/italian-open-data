@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cressa"
+landing_page: https://www.comune.cressa.no.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cressa.no.it/it-it/download/tabella-costo-personale-anno-2025-473148-31-31-3bcbce4e53a878680f099e09e2f6e730
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cressa.no.it/it-it/download/deliberazione-g-c-15-2023-311490-31-31-9eedff5df1e369501b25b3316a7aa76d
+        declared_format: PDF
+      - url: https://www.comune.cressa.no.it/it-it/download/conto-annuale-del-personale-anno-2023-445279-31-31-811f59467b6d374bb6f9f5f19cc96508
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.cressa.no.it/it-it/download/deliberazione-g-c-n-17-2022-311489-31-31-a7444dca52df72ecc682b078942bc200
+        declared_format: PDF
+      - url: https://www.comune.cressa.no.it/it-it/download/conto-annuale-del-personale-anno-2022-400160-31-31-0ef4c0345e4c8f4e70e9ec7a6fc7df61
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

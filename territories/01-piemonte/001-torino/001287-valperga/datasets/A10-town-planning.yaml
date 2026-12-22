@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valperga"
+landing_page: https://www.comune.valperga.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/piano-colore-83901-31-1182-b86b0e6431d029750d30615533c35d0c
+        declared_format: ZIP
+      - url: https://www.comune.valperga.to.it/it-it/download/controdeduzioni-alle-osservazioni-86334-31-1182-4314a4324da31652667fde1b9b0be22e
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/deliberazione-del-consiglio-comunale-n-27-del-22-06-2017-86336-31-1182-0cb1d88cd667198b1aff6bc8e6f811e2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albiano d'Ivrea"
+landing_page: https://www.comune.albianodivrea.to.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/rapporto-sullo-stato-dell-ambiente-2024-440623-31-899-23151d498f6e2909a2d3132135854e89
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/delibera-approvazione-pef-505547-31-899-a4d7448be7cddfad9743a285089658b4
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/pef-505548-31-899-5ead1c7f4052bb774bc9261766aebe34
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

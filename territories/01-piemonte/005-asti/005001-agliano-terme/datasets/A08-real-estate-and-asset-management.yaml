@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Agliano Terme"
+landing_page: https://amministrazionetrasparente.comune.aglianoterme.at.it/Menu?IDDettaglio=324123
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-82000250058_Anno-2022.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/BeniImmobili-Terreni_CF-82000250058_Anno-2022.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/BeniImmobili-Terreni_CF-82000250058_Anno-2021.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-82000250058_Anno-2021.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/PATRIMONIOIMMOBILARE2021.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/BeniImmobili-Terreni_CF-82000250058_Anno-2020.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-82000250058_Anno-2020.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.aglianoterme.at.it/portals/20023/SiscomArchivio/8/PATRIMONIOIMMOBILIARE2020.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Patrimonio Immobiliare'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

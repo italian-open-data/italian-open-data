@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valchiusa"
+landing_page: https://www.comune.valchiusa.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.valchiusa.to.it/it-it/download/decreto-fl-14-01-2022-351392-31-1350-c08f07b68f37721a156b51bc693a8d76
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.valchiusa.to.it/it-it/download/decreto-278169-31-1350-7c399d0a36519771b0ef34fff49eeec1
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.valchiusa.to.it/it-it/download/dcp-14-gen-2020-421368-31-1350-9b6766b583ea46c8cdbbea5e707f3634
+        declared_format: PDF
+      - url: https://www.comune.valchiusa.to.it/it-it/download/dcp-14-gen-2020-421367-31-1350-608be195f94069d5014f89f97dd0999a
+        declared_format: PDF
+      - url: https://www.comune.valchiusa.to.it/it-it/download/dcp-14-gen-2020-421366-31-1350-5f2ab7d33e886b6a87704542a2e52c92
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'PROGRAMMA TRIENNALE LAVORI PUBBLICI'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

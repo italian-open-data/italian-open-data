@@ -5,12 +5,12 @@
 expected: A08
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://www.comune.tavagnasco.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Publications found, but their titles give no period (e.g. 'Immobili · Elenco in corso di aggiornamento generale riepilogativo dei Beni Immobili ricadenti nel Territorio di competenza del comune non strumentali all'esercizio delle proprie funzioni istituzionali suscettibili di valorizzazione ovvero di dismissione (ai sensi dell'Art. 58, comma 1, del D.L. 25.06.2008, n° 112, convertito con modificazioni nella legge 06.08.2008, n° 133)'): set the periods by hand. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

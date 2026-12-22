@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bossolasco"
+landing_page: https://www.comune.bossolasco.cn.it/Menu?IDDettaglio=127164
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20BilPrev25_27Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20BilPrev25_27Spese.pdf
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20BilPrev25_27Quadro.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20DCC%2021%20del%2019_12_2023%20ApprBilPrev24_26.pdf
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20DCC%2021%20del%2019_12_2023%20BilPrev24_26Entrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/Bossolasco%20DCC%2021%20del%2019_12_2023%20BilPrev24_26Spese.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/BorgomaleDCC21del27_12_22ApprBilPrev23_25.PDF
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/BorgomaleDCC21del27_12_22BilPrev23_25EntrateSpese.pdf
+        declared_format: PDF
+      - url: https://www.comune.bossolasco.cn.it/portals/1398/SiscomArchivio/8/BorgomaleDCC21del27_12_22BilPrev23_25Quadro.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albera Ligure"
+landing_page: https://www.comune.alberaligure.al.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.alberaligure.al.it/it-it/download/elenco-476241-31-336-3225c4c20930903ee33adca0de958486
+        declared_format: CSV
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.alberaligure.al.it/it-it/download/elenco-476240-31-336-08e79eb313944ade089b80e3d57d907c
+        declared_format: CSV
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.alberaligure.al.it/it-it/download/elenco-476238-31-336-64d27ab5e5ef0c6eb0cf27f9ca0cc6e3
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

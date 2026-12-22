@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Levone"
+landing_page: https://www.comune.levone.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.levone.to.it/it-it/download/beni-immobili-2025-fabbricati-508129-31-1028-0bf36272bebec768897e799972381e68
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/beni-immobili-2025-terreni-508128-31-1028-c9458ee7387bbb32d250e6ade2c3f7c6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.levone.to.it/it-it/download/beni-immobili-2024-fabbricati-508127-31-1028-00bd56be096c69502342cc90f6be1c98
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/beni-immobili-2024-terreni-508126-31-1028-369b75917e0fab88c9ee993a3f64d9fc
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.levone.to.it/it-it/download/beni-immobili-2023-fabbricati-508125-31-1028-ac5dcd35991a6e04fd14c07820ac8288
+        declared_format: PDF
+      - url: https://www.comune.levone.to.it/it-it/download/beni-immobili-2023-terreni-508124-31-1028-170531fd811183e65f5b764821fe9fed
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Buttigliera Alta"
+landing_page: https://www.comune.buttiglieraalta.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/relazione-illustrativa-della-gestione-2025-108868-14-940-911bcf52031fafa33d750304c1c92094
+        declared_format: PDF
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/dati-relativi-alle-entrate-e-alla-spesa-dei-bilanci-preventivi-in-formato-tabellare-aperto-allegato-108869-14-940-372b751b3f244866d126780fb10a8788
+        declared_format: XLS
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/dati-relativi-alle-entrate-e-alla-spesa-dei-bilanci-preventivi-in-formato-tabellare-aperto-allegato-108870-14-940-ebed4c5b88274c9c18a6adb956a52455
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/relazione-illustrativa-della-gestione-2024-92057-14-940-f570f33d57074fa1f10da32ae39098a3
+        declared_format: PDF
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/dati-relativi-alle-entrate-e-alla-spesa-dei-bilanci-preventivi-in-formato-tabellare-aperto-allegato-94733-14-940-9381c653459c82a5f652aaa5dbe3126f
+        declared_format: XLS
+      - url: https://www.comune.buttiglieraalta.to.it/it-it/download/dati-relativi-alle-entrate-e-alla-spesa-dei-bilanci-preventivi-in-formato-tabellare-aperto-allegato-94732-14-940-32cd77f6b9bbf54c61231d4301f630be
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

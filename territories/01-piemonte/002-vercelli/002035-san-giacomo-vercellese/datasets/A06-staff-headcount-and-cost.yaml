@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Giacomo Vercellese"
+landing_page: https://www.comune.sangiacomovercellese.vc.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/piao-2026-2028-allegato-487362-31-320-41ea2a3f7c620568f25bbb08781054f0
+        declared_format: PDF
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/piao-2026-2028-deliberazione-gc-n-16-2026-487361-31-320-f6eb0c59bf534c06a49783ac508be969
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/piao-2023-2025-allegato-303683-31-320-8f5650eab3db428d519ba396bc8124ad
+        declared_format: PDF
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/piao-2023-2025-approvazione-303682-31-320-b170b2983bd3dc30d146f0535e7e0b8e
+        declared_format: PDF
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/pola-2023-2025-allegato-303691-31-320-056324cc9c6be7f6731d796f378ce2a0
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/conto-annuale-2016-88927-31-320-bca04d360e7524f2c5850a9947c92747
+        declared_format: PDF
+      - url: https://www.comune.sangiacomovercellese.vc.it/it-it/download/relazione-al-conto-annuale-2016-88934-31-320-4db449f116f566c3fe882cb8b7ac7d38
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Aggiornamento Codice Disciplinare - Allegato'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

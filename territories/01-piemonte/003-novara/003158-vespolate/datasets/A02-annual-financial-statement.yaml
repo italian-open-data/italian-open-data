@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vespolate"
+landing_page: https://www.comune.vespolate.no.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vespolate.no.it/it-it/download/rendiconto-2025-103425-14-86-4d1fff0ca4afb06c2ae564d0966f24a6
+        declared_format: ZIP
+      - url: https://www.comune.vespolate.no.it/it-it/download/parere-del-revisore-su-rendiconto-2025-103426-14-86-618f354a4498745e7b1c7d7c7405ae4c
+        declared_format: null
+      - url: https://www.comune.vespolate.no.it/it-it/download/relazione-al-rendiconto-2025-103427-14-86-9732d490e45aca7f1877b1ad55c849e0
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vespolate.no.it/it-it/download/relazione-giunta-94948-14-86-7f68806a18e830061ec9baf5de8eeb1e
+        declared_format: PDF
+      - url: https://www.comune.vespolate.no.it/it-it/download/parere-del-revisore-del-conto-94949-14-86-d2f023f1b72511b39052fa5ca1813af3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

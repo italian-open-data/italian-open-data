@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sizzano"
+landing_page: https://www.comune.sizzano.no.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sizzano.no.it/it-it/download/allegato-a-conto-consuntivo-2025-102370-14-76-43d34ffbc1f2bba2d5c8103da1802b97
+        declared_format: PDF
+      - url: https://www.comune.sizzano.no.it/it-it/download/allegato-b-conto-consuntivo-2025-102371-14-76-10837735f472b3b2232c7672fdcecf4a
+        declared_format: PDF
+      - url: https://www.comune.sizzano.no.it/it-it/download/relazione-revisore-conto-consuntivo-2025-102372-14-76-9c7c42ba90ba1ce90df9b16fa4936644
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

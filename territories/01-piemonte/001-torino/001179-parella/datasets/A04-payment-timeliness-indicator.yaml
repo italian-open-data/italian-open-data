@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Parella"
+landing_page: https://www.comune.parella.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.parella.to.it/it-it/download/indicatore-trimestrale-di-tempestivita-dei-pagamenti-3trim2026-pdf-519045-31-1074-82ab7183a1b52a6953d5b57069d453c7
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.parella.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-ii-trimestre-2026-502782-31-1074-e3e2244628d4f45530cb9e22ab733f20
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.parella.to.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-i-trimestre-2026-485529-31-1074-2fe8094b00ce987b170a8c79b4aee168
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

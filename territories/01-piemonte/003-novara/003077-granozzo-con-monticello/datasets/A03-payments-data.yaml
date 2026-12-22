@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Granozzo con Monticello"
+landing_page: https://www.comune.granozzoconmonticello.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/pagamenti2026-comune-di-granozzo-con-monticello-2-pdf-521204-31-43-c4aabbe7455ba661625fa81a6309bb11
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/dati-pagamenti-2-trim-2026-503557-31-43-fb28a447c3cc6c1d7210cca788d63d1a
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.granozzoconmonticello.no.it/it-it/download/dati-pagamenti-1-trim-2026-486281-31-43-2e36d6f1056abb6ad24d4d616d0c5d56
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

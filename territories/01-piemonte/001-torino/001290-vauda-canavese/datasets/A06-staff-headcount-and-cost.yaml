@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vauda Canavese"
+landing_page: https://www.comune.vaudacanavese.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/conto-annuale-439542-31-1185-a4208623d7583e412f9b093eeca8b204
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/conto-annuale-439537-31-1185-95e8990114239a6f0c529d0442ba9a5a
+        declared_format: PDF
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/costo-personale-t-in-2023-439555-31-1185-1d6f329781023f6ed34b359a22122f5d
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/conto-annuale-439532-31-1185-0545dd3e5b62782eb593a693c87034cd
+        declared_format: PDF
+      - url: https://www.comune.vaudacanavese.to.it/it-it/download/costo-personale-t-in-2022-439552-31-1185-5d3aa32eb76e057c08e0934dac31f8fd
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

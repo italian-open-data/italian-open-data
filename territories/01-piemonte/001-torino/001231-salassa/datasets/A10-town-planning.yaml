@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Salassa"
+landing_page: https://www.comune.salassa.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.salassa.to.it/it-it/download/d-g-r-n-55-3576-approvazione-p-r-g-c-154180-9-1126-82ce8e702e82f1052b26ba7e8644a608
+        declared_format: PDF
+      - url: https://www.comune.salassa.to.it/it-it/download/delibera-c-c-n-22-del-21-05-2011-approvazione-2-variante-prgc-154181-9-1126-678e491791661660ce2e200c022e7e82
+        declared_format: PDF
+      - url: https://www.comune.salassa.to.it/it-it/download/allegato-alla-delibera-di-c-c-n-22-2011-154182-9-1126-974105c42d99a8c53cae4ea54a750e16
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

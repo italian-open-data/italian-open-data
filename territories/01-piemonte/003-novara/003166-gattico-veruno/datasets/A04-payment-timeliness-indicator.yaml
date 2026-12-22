@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gattico-Veruno"
+landing_page: https://www.comune.gattico-veruno.no.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/tempestivita-pagamenti-3-trim-pdf-519555-31-40-3ea608f9c6c945270a6fff19aa131936
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/tempestivita-pagamenti-3-trim-pdf-p7m-519556-31-40-e32fe47452399c1073ef1629cd41634f
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/tempestivita-pagamenti-2-trim-pdf-503231-31-40-d5b37ed4ca35df616befacd9cfdcfacf
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/tempestivita-pagamenti-2-trim-pdf-p7m-503230-31-40-258c67332871c0db3d50713d433f3dc3
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/tempestivita-pagamenti-1-trim-pdf-485077-31-40-1780bdda2ea1000c80bc6c758ef0a3e7
+        declared_format: PDF
+      - url: https://www.comune.gattico-veruno.no.it/it-it/download/tempestivita-pagamenti-1-trim-pdf-p7m-485078-31-40-5f0a6bc4ee936c0413a4fedff29dfa3d
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

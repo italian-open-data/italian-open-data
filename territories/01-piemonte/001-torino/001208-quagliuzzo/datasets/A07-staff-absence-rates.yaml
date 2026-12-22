@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Quagliuzzo"
+landing_page: https://www.comune.quagliuzzo.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/tasso-di-assenza-novembre-2026-527288-31-1103-8bb4c6f2611a27bd6ba3dd5c36732e46
+        declared_format: PDF
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/tasso-di-assenza-ottobre-2026-523552-31-1103-58e6029d3556644379e9c735544db78f
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/tasso-di-assenza-settembre-2026-518826-31-1103-e56ecae570e8d32663ba9e2873f96e39
+        declared_format: PDF
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/tasso-di-assenza-agosto-2026-513781-31-1103-4ea258d81af1edbe07e34928422e2b99
+        declared_format: PDF
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/tasso-di-assenza-luglio-2026-508541-31-1103-66ae26c61398427b53577c6beb85f666
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/tasso-di-assenza-giugno-2026-503497-31-1103-a82712f361de5e9e7f01792ad3c867d9
+        declared_format: PDF
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/tasso-di-assenza-maggio-2026-494497-31-1103-ef6e92e0108208d191530762599b87a7
+        declared_format: PDF
+      - url: https://www.comune.quagliuzzo.to.it/it-it/download/tasso-di-assenza-aprile-2026-488430-31-1103-566afe44f28500dbc1b2aee25b5dfab4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

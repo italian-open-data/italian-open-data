@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bussoleno"
+landing_page: https://www.comune.bussoleno.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/piao-2026-2028-528532-31-939-235b95ce2dcf4414cb844cbcd482cd0d
+        declared_format: PDF
+      - url: https://www.comune.bussoleno.to.it/it-it/download/all-sott-sez-2-3-analisi-dei-rischi-528533-31-939-8faf737677f05efd63c1981bd53d2b71
+        declared_format: PDF
+      - url: https://www.comune.bussoleno.to.it/it-it/download/all-sott-sez-2-3-pattodintegrita-528534-31-939-9d1bf190681674db8ac51e77270fc90a
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/piao-2025-2027-429942-31-939-cdb6d65deb6f55f02c407c7fff1733a3
+        declared_format: PDF
+      - url: https://www.comune.bussoleno.to.it/it-it/download/all-sott-sez-2-3-mapp-processi-catalogo-dei-rischi-429943-31-939-c162d8709cd5af368a919e540953f62f
+        declared_format: PDF
+      - url: https://www.comune.bussoleno.to.it/it-it/download/all-sott-sez-2-3-analisi-dei-rischi-429944-31-939-3e11a8c12b4c51c13a4d0d8f3c6d7561
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/piao-2024-2026-370684-31-939-d16a4b30803d79f11d3dc8196b02d22a
+        declared_format: PDF
+      - url: https://www.comune.bussoleno.to.it/it-it/download/all-sott-sez-2-3-mapp-processi-catalogo-dei-rischi-370683-31-939-23bab5ab2fd51cc44e01ea23e3aa143f
+        declared_format: PDF
+      - url: https://www.comune.bussoleno.to.it/it-it/download/all-sott-sez-2-3-analisi-dei-rischi-370682-31-939-0d65f57a0e391fa01fdff0208d32f8bf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 26 more publications whose title gives no period, e.g. 'Delibera della Giunta Comunale n. 131 del 29/10/2026 · PIAO – Piano Integrato di Attività e Organizzazione'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

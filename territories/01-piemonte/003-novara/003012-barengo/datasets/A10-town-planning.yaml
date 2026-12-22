@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barengo"
+landing_page: https://www.comune.barengo.no.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.barengo.no.it/it-it/download/relazione-idraulica-480733-31-5-28d24745472a24b59b4b5ac147d65619
+        declared_format: null
+      - url: https://www.comune.barengo.no.it/it-it/download/avviso-480731-31-5-c12f086c68caa1dc64f2e4b234d09dd5
+        declared_format: PDF
+      - url: https://www.comune.barengo.no.it/it-it/download/bozza-convenzione-pec-barengo-480739-31-5-782c14c9e41cda0e460024c23318b6b0
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

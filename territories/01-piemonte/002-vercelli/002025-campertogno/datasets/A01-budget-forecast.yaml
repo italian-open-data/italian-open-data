@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Campertogno"
+landing_page: https://www.comune.campertogno.vc.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/delibera-g-c-n-36-approvazione-dups-107950-14-263-ac1891682db8b366bf2685add8bfdf88
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/all-alla-delibera-g-c-n-36-del-15-07-2026-107951-14-263-f50ee92b2b95dd9b026be48fa06fae97
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/delibera-c-c-n-15-in-data-29-07-2026-approvazione-schema-di-documento-unico-di-programmazione-in-f-107952-14-263-68b15a1c08898a48a5666ac21e9c2a8e
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/delibera-approvazione-bilancio-2026-2027-2028-102868-14-263-17b840115e91680bc15b0c440fe908ec
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/all-a-risultato-di-amministrazione-104206-14-263-917923c32e1fddb08f7dda53fe4e5efa
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/all-a-1-risultato-di-amministrazione-quote-accantonate-104207-14-263-40f78d7831e1bb3a9a91a9e4f8cde96b
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.campertogno.vc.it/it-it/download/bilancio-2025-2026-2027-88887-14-263-7a2355c3115cf04b2de4ecc13b1c76d4
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/parere-revisore-88889-14-263-41f372f8f5265bf82a6ca9ac33e4f22d
+        declared_format: PDF
+      - url: https://www.comune.campertogno.vc.it/it-it/download/all-a-risultato-presunto-di-amministrazione-88890-14-263-dcf2225995ac0be87cff25e4cc15965e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

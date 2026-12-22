@@ -3,14 +3,20 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nibbiola"
+landing_page: https://www.comune.nibbiola.no.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.nibbiola.no.it/it-it/download/programma-triennale-dei-lavori-pubblici-2022-2024-272310-31-57-478819f4fe52c697cc7e3baa8e8ac9d5
+        declared_format: PDF
+      - url: https://www.comune.nibbiola.no.it/it-it/download/programma-triennale-dei-lavori-pubblici-2022-2024-326033-31-57-32d9123a7a53ab28912b7f1f1b5baa73
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nibbiola"
+landing_page: https://www.comune.nibbiola.no.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.nibbiola.no.it/it-it/download/piao-2025-2027-434197-31-57-41c1b99023478826bba74c3f5adce874
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.nibbiola.no.it/it-it/download/dotazione-organica0001-pdf-45294-31-57-dd48598c5a3956fc06a81e15483cf101
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

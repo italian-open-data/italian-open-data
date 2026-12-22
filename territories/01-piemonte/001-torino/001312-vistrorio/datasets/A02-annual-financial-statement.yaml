@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vistrorio"
+landing_page: https://www.comune.vistrorio.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/spese-di-rappresentanza-2025-106212-14-1207-1368c0e9358c9d4bd85035d6c04e261f
+        declared_format: PDF
+      - url: https://www.comune.vistrorio.to.it/it-it/download/attestazione-debiti-fuori-bilancio-2025-106213-14-1207-e00c0d7bd7950a315bab49a54ee27a4f
+        declared_format: PDF
+      - url: https://www.comune.vistrorio.to.it/it-it/download/elenco-residui-attivi-al-31-12-2025-106214-14-1207-212814e96789f1dd6427b50c3817f63f
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vistrorio.to.it/it-it/download/spese-di-rappresentanza-2024-106222-14-1207-3a8848ae7b9a58eb39ea9325720ce3d5
+        declared_format: PDF
+      - url: https://www.comune.vistrorio.to.it/it-it/download/attestazione-debiti-fuori-bilancio-2024-106223-14-1207-76072d8850e78d032ecee13674f9bef1
+        declared_format: PDF
+      - url: https://www.comune.vistrorio.to.it/it-it/download/elenco-residui-attivi-al-31-12-2024-106224-14-1207-2ec9a6acb6ab967726424bb0fdfa00a5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

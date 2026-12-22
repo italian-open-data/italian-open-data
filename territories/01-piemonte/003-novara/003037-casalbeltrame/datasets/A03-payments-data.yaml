@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casalbeltrame"
+landing_page: https://www.comune.casalbeltrame.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020-Q4"
+    distributions:
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/pagamenti-2020-226230-31-19-d9c0e1c19b960636a0aaaa790926bb14
+        declared_format: CSV
+  - period: "2019-Q4"
+    distributions:
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/pagamenti-2019-226229-31-19-da781c1f43ec8c58e3869ca347b4c66b
+        declared_format: CSV
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.casalbeltrame.no.it/it-it/download/mandati-2108-128840-31-19-f84c10cbc808c97dc5cb0457b0bf4441
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

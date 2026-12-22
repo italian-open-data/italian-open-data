@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torrazza Piemonte"
+landing_page: https://www.comune.torrazzapiemonte.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/delibera-approvazione-piao-2025-2027-pdf-425149-31-1168-c63b6f94f8d8b7f3375f78026628e322
+        declared_format: PDF
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/delibera-approvazione-piao-2025-2027-f-to-digit-p7m-425150-31-1168-e9ebd4fb4cfdcd0acad7fcb28baa8af6
+        declared_format: null
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/piao-2025-2027-pdf-425152-31-1168-21af2c691eb547b54db190bb24fc9c24
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/allegato-367251-31-1168-7dc8bedbde427daf99b9ae95ab826e8e
+        declared_format: null
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/delibera-approvazione-piao-2024-2026-367250-31-1168-0ed5cabe85d34a1e9a19dfc51712d38d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/performance-e-obiettivi-2023-pdf-378368-31-1168-77ebf7eabecf1bfd11dcae46fdd5b890
+        declared_format: PDF
+      - url: https://www.comune.torrazzapiemonte.to.it/it-it/download/obiettivi-2023-varianti-e-assegnazione-pdf-378371-31-1168-ff181bc0671e079c3f8937be0e1239b1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

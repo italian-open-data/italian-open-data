@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Ponso"
+landing_page: https://www.comune.sanponso.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sanponso.to.it/it-it/download/deliberazione-di-g-c-n-20-2026-479034-31-1145-cb8ceca6a500648521455daf05812eb9
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sanponso.to.it/it-it/download/p-i-a-o-2024-2026-367907-31-1145-bd1c9a47f0425dd84818d1f935d22ff2
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/p-i-a-o-2024-2026-421003-31-1145-f3e566e89552d01b37cf149ab2262ce7
+        declared_format: PDF
+      - url: https://www.comune.sanponso.to.it/it-it/download/all-a-367899-31-1145-93bac3cfa05e05d4d10bea8fee75cd34
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

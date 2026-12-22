@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Balmuccia"
+landing_page: https://www.comune.balmuccia.vc.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/rendiconto-2025-allegato-sub-a-102013-14-254-81c588ae9c732dc3b4c09e5708b661d6
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/rendiconto-2025-allegato-sub-b-102014-14-254-f0bb6ab09716a0754e79ede6b4edeb67
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/rendiconto-2025-allegato-sub-c-102015-14-254-fc96dc43d35a763a7c2ef9b5d64e4915
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/relazionerendiconto-2024-pdf-95023-14-254-50434a8afbfcfff89271360e7f4beae6
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/stampa-conto-del-bilancio-gestione-delle-entrate-14042025-173152-pdf-95024-14-254-0f8c88a76a65188b39809282d0daf6a9
+        declared_format: PDF
+      - url: https://www.comune.balmuccia.vc.it/it-it/download/stampa-conto-del-bilancio-gestione-delle-spese-14042025-173104-pdf-95025-14-254-962b2c919f469df7325c3a4e1609b029
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

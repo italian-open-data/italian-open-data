@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ribordone"
+landing_page: https://www.comune.ribordone.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/delibera-num-7-allegato3-piao-26-28-pdf-485939-31-1107-8661b1b7264d58c66e784f07aebb4ba5
+        declared_format: PDF
+      - url: https://www.comune.ribordone.to.it/it-it/download/delibera-num-7-delibera-originale-pdf-p7m-485940-31-1107-aa47d2ead2b7519db49255c3a602a989
+        declared_format: null
+      - url: https://www.comune.ribordone.to.it/it-it/download/delibera-num-7-allegato3-piao-26-28-pdf-498507-31-1107-d7548f3c46079140b3f6ca1034a7067b
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/delibera-di-approvazione-429680-31-1107-62afb2ffdadc30a6a0660efd95563716
+        declared_format: null
+      - url: https://www.comune.ribordone.to.it/it-it/download/delibera-di-approvazione-429687-31-1107-bc749802abe43c2609855242205908df
+        declared_format: PDF
+      - url: https://www.comune.ribordone.to.it/it-it/download/piao-2025-2027-429684-31-1107-e3f53f541dda2a8786600018d00ea64f
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ribordone.to.it/it-it/download/delibera-di-approvazione-370901-31-1107-e1c686e7680614dddd8afec5b91cc669
+        declared_format: PDF
+      - url: https://www.comune.ribordone.to.it/it-it/download/piao-370902-31-1107-87dff0670761a57112dd5f9b58433de0
+        declared_format: PDF
+      - url: https://www.comune.ribordone.to.it/it-it/download/piano-triennale-di-prevenzione-della-corruzione-e-programma-triennale-per-la-trasparenza-e-l-integ-370904-31-1107-c2429db6fea46444b291d6a66151590f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

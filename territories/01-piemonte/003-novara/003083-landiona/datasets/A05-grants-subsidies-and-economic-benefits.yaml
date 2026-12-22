@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
 # Field reference: CONTRIBUTING.md
 expected: A05
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Landiona"
+landing_page: https://www.comune.landiona.no.it/it-it/amministrazione/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.landiona.no.it/it-it/amministrazione/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione
+        declared_format: HTML
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.landiona.no.it/it-it/amministrazione/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione
+        declared_format: HTML
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.landiona.no.it/it-it/amministrazione/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione
+        declared_format: HTML
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. These publications name the people who received the money: only the section page is linked here, never the files. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

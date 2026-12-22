@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelnuovo Belbo"
+landing_page: https://amministrazionetrasparente.comune.castelnuovobelbo.at.it/Menu?IDDettaglio=323734
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.castelnuovobelbo.at.it/portals/20021/SiscomArchivio/8/PIAO_2026_2028_Castelnuovo_Belbo_principale%201.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.castelnuovobelbo.at.it/portals/20021/SiscomArchivio/8/Castelnuovo_Belbo_capacita_assunzionale_2026.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.castelnuovobelbo.at.it/portals/20021/SiscomArchivio/8/Castelnuovo_Belbo_obblighi_pubblicazione.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.castelnuovobelbo.at.it/portals/20021/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027%20Castelnuovo%20B.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.castelnuovobelbo.at.it/portals/20021/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027%20Castelnuovo%20B.docx
+        declared_format: DOCX
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.castelnuovobelbo.at.it/portals/20021/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202024-2026%20Castelnuovo%20B.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.castelnuovobelbo.at.it/portals/20021/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202024-2026%20CastelnuovoB.docx
+        declared_format: DOCX
+      - url: https://amministrazionetrasparente.comune.castelnuovobelbo.at.it/portals/20021/SiscomArchivio/8/Castelnuovo%20B%20DGC%2030%20del%2017_07_24%20ApprPIAO24_26.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

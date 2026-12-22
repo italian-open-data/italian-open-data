@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelnuovo Nigra"
+landing_page: https://comune.castelnuovonigra.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.castelnuovonigra.to.it/it-it/download/tavole-pai-pdf-277902-31-962-acd154f20ace36042b380631d3eec7b2
+        declared_format: PDF
+      - url: https://comune.castelnuovonigra.to.it/it-it/download/tavola-3-3-jpg-277903-31-962-defd2cdb07201a1f01b21626491093a6
+        declared_format: null
+      - url: https://comune.castelnuovonigra.to.it/it-it/download/tavola-3-2-jpg-277904-31-962-18b4b326c6d262116d5f6709b5d40df8
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

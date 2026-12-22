@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rocca Canavese"
+landing_page: https://www.comune.roccacanavese.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/delibera-approvazione-piao-2026-2028-481138-31-1116-f355d27ec4302e450e1cfb7fa33f1e52
+        declared_format: PDF
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/piao-2026-2028-481139-31-1116-83da5610bc6994e356b2a785973ccf94
+        declared_format: PDF
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/delibera-approvazione-piao-2026-2028-481136-31-1116-b7b73bc5af6a5a2b0feb0424f4345322
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/delibera-approvazione-piao-2025-2027-422640-31-1116-3b5572eff850f693cc18e51dacf85420
+        declared_format: PDF
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/piao-2025-2027-422641-31-1116-eb25c11e37baef83153a9113e904f5a3
+        declared_format: PDF
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/delibera-approvazione-piao-2025-2027-422633-31-1116-917da9f7b95eb39d6dfb1731fe618bbe
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/piao-2024-2026-447277-31-1116-40dbbb7bb485997599bf2bed8ec2ea80
+        declared_format: PDF
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/delibera-di-approvazione-piao-2024-2026-367863-31-1116-21a4ab6f9986ca15d2202c6e2bc04590
+        declared_format: PDF
+      - url: https://www.comune.roccacanavese.to.it/it-it/download/piao-2024-2026-367864-31-1116-6faf62858c5b3f8a85651c9339ef9525
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

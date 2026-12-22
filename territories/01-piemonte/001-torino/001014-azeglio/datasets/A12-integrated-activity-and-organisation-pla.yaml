@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Azeglio"
+landing_page: https://www.comune.azeglio.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.azeglio.to.it/it-it/download/allegato-1-a-p-i-a-o-2026-2028-489043-31-909-ef0afb4f61d300e65a7be7706f87d4bd
+        declared_format: PDF
+      - url: https://www.comune.azeglio.to.it/it-it/download/allegato-2-3-sottosezione-rischi-corruttivi-e-trasparenza-489044-31-909-4aac16900097ea210d89585b6598804b
+        declared_format: PDF
+      - url: https://www.comune.azeglio.to.it/it-it/download/allegato-2-3-1-mappatura-dei-processi-a-rischio-489045-31-909-420be49cb400c264546528319b3359c7
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.azeglio.to.it/it-it/download/allegato-1-a-p-i-a-o-2025-2027-448907-31-909-18e74e149eca71a0375d04a9007cc6e4
+        declared_format: PDF
+      - url: https://www.comune.azeglio.to.it/it-it/download/allegato-2-3-sottosezione-rischi-corruttivie-trasparenza-430759-31-909-86ad65ba5cdab42d9e361d73bd5215da
+        declared_format: PDF
+      - url: https://www.comune.azeglio.to.it/it-it/download/allegato-2-3-1-mappatura-dei-processi-a-rischio-430760-31-909-519f49ba8cd06327faf83a0bb4faf680
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.azeglio.to.it/it-it/download/deliberazione-g-c-n-13-del-26-03-2024-375008-31-909-ab6771711f21d05e1560a93e3c9d0526
+        declared_format: PDF
+      - url: https://www.comune.azeglio.to.it/it-it/download/p-i-a-o-2024-2026-448712-31-909-4430f27f9e504da619d2d158e54fb1b8
+        declared_format: PDF
+      - url: https://www.comune.azeglio.to.it/it-it/download/p-i-a-o-allegato-2-3-sottosezione-rischi-corruttivi-e-trasparenza-375009-31-909-b0ae220082750cdc217f179a979fceb5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

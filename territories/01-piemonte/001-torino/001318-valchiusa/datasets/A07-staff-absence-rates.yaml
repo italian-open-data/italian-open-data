@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valchiusa"
+landing_page: https://www.comune.valchiusa.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.valchiusa.to.it/it-it/download/tassi-di-assenza-del-personale-2-trimestre-2026-514700-31-1350-686eb1f6c878f1fb44ad44d5ce9975e8
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.valchiusa.to.it/it-it/download/tassi-di-assenza-del-personale-1-trimestre-2026-514695-31-1350-2e8fe68fa8bbd86f847307518655c46b
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.valchiusa.to.it/it-it/download/tassi-assenza-amministrativo-4-trim-2025-pdf-483434-31-1350-8718b98bde41175170397335f38735f2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

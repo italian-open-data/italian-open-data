@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colleretto Giacosa"
+landing_page: https://www.comune.collerettogiacosa.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/tassi-di-assenza-2025-467631-31-987-ee4aad65a8dda654f9587ab11e8c7adb
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/tassi-di-assenza-2024-467629-31-987-bf9e507d7dbd006f55ff90915ab61578
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.collerettogiacosa.to.it/it-it/download/tassi-di-assenza-2023-467628-31-987-b0bd6246aea02f05e1f8aeff13de9e13
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

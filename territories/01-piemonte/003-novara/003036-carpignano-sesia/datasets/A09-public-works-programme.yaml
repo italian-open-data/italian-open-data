@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carpignano Sesia"
+landing_page: https://www.comune.carpignanosesia.no.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/d-c-c-n-4-2025-442197-31-18-9fa3688736901e9673bb678e32a0430b
+        declared_format: PDF
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/programma-triennale-dei-lavori-pubblici-2025-2027-442200-31-18-f10315eb0f16652adad7efed908fabaf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/nota-di-aggiornamento-al-d-u-p-2024-2026-442217-31-18-5568d16350617c441bfb023b1cea17c4
+        declared_format: PDF
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/programma-triennale-ll-pp-2024-2026-364600-31-18-7e8826ed888d2ec58c333c1e5e986485
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/d-c-c-53-2023-442223-31-18-c9897b957609d8be2ead346c863324ff
+        declared_format: PDF
+      - url: https://www.comune.carpignanosesia.no.it/it-it/download/programma-triennale-ll-pp-2023-2025-324409-31-18-a2bf2c0f392c89d2d2a600fd676fd5b4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

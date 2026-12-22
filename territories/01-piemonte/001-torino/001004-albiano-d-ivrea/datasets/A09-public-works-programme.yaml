@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albiano d'Ivrea"
+landing_page: https://www.comune.albianodivrea.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/dup-2026-2028-pdf-456491-31-899-0c4426d85dbd08bdc3dfaed0a2002300
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/piano-triennale-2026-2028-456517-31-899-a767e59e9d5421f5a6e526112310bec9
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/dup-2025-2027-pdf-456492-31-899-ecfc2b10ed39ea87a47573d0d6b3452d
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/dup2025-2027-aggiornamento-pdf-456493-31-899-f63d359ecdd138838089351ad710b4aa
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/piano-triennale-2025-2027-456518-31-899-2d6a06a3a16faa12764fb87be7a43b61
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/dup-2024-2026-aggiornato-366355-31-899-ba2f8f8dec7dc9634099cd1df355c189
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/gc-2024-00078-pdf-415819-31-899-0783512fb9fe01be97a4eee332825cb6
+        declared_format: PDF
+      - url: https://www.comune.albianodivrea.to.it/it-it/download/capitolato-speciale-appalto-415845-31-899-5937df3f2ea783c1f615874be1587003
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

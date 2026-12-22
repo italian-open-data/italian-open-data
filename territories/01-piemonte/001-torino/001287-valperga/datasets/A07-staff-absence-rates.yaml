@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valperga"
+landing_page: https://www.comune.valperga.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/aprile-2026-504335-31-1182-259360443b5fdbaac0c2649ebb9a95e0
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/maggio-2026-504336-31-1182-19ab3e68fc89e4614abb213aa247a9d2
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/gennaio-2026-486644-31-1182-61368729eb1a4e73d08a0155805a80a5
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/febbraio-2026-486645-31-1182-262e7366c5d7d076e9d30ce96cf8bdab
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/marzo-2026-486646-31-1182-41e1d2f52f614e3263009f96d25846e3
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.valperga.to.it/it-it/download/dicembre-2025-471719-31-1182-65a86003e10d57ea919ee103588f20a2
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/novembre-2025-469028-31-1182-3851b2ae0119299f09cf63a9b0c4097f
+        declared_format: PDF
+      - url: https://www.comune.valperga.to.it/it-it/download/ottobre-2025-469027-31-1182-f334212ca7934373323a3472a74d295a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

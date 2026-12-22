@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bussoleno"
+landing_page: https://www.comune.bussoleno.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/dotazione-organica-441770-31-939-74f411b5c315a17b98ef3a3aeeea5580
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/dotazione-organica-441435-31-939-5249a068bc6dd214182abb3782cf71bc
+        declared_format: PDF
+      - url: https://www.comune.bussoleno.to.it/it-it/download/conto-annuale-447135-31-939-02f0db75290d18f7b59b5b3d4cceed7a
+        declared_format: PDF
+      - url: https://www.comune.bussoleno.to.it/it-it/download/costo-del-personale-conto-annuale-2024-447144-31-939-0f486d949616ff6f0673d41febddf47d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bussoleno.to.it/it-it/download/conto-annuale-447136-31-939-794fd2bb666730977dd187998132f10c
+        declared_format: PDF
+      - url: https://www.comune.bussoleno.to.it/it-it/download/costo-del-personale-conto-annuale-2023-447145-31-939-e5bfb713e26884c9adea5727192e470c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

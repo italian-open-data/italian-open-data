@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Forno Canavese"
+landing_page: https://www.comune.fornocanavese.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/delibera-di-approvazione-n-20-del-30-03-2026-485121-31-1002-06b8430ab7d422e515ae22edbf4d359e
+        declared_format: PDF
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/piao-2026-2028-485120-31-1002-84d0d3a3fba10c73937cf0fca4f5547d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/piano-integrato-di-attivita-e-di-organizzazione-2025-2027-431189-31-1002-d38216dfe327d08cc088a2ece6118356
+        declared_format: PDF
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/prima-modifica-del-piano-integrato-di-attivita-e-organizzazione-2025-2027-sezione-3-3-436527-31-1002-4397efe2db78f0a291eb614794c41516
+        declared_format: PDF
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/allegato-modificato-sezione-3-3-436528-31-1002-288e96260b8a3f9520ceeb1064335a30
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/p-i-a-o-piano-integrato-di-attivita-e-organizzazione-2024-2026-417544-31-1002-030d47e1bb51a9ce95d6defeb0f9ab00
+        declared_format: PDF
+      - url: https://www.comune.fornocanavese.to.it/it-it/download/p-i-a-o-piano-integrato-di-attivita-e-organizzazione-2024-2026-366163-31-1002-f11f42cac196f3f58ae1fe77a8be2b7e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

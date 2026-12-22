@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pila"
+landing_page: https://www.comune.pila.vc.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/dcc-n-13-2024-402266-31-299-9559d1e99e4ae20301594188f251b679
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/piano-triennale-opere-pubbliche-2023-2025-304539-31-299-e997933d1b7532d99adc3276e5ba4de2
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pila.vc.it/it-it/download/piano-triennale-opere-pubbliche-2022-2024-245147-31-299-689d6b4221e447d2c66e1e748d3d8070
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

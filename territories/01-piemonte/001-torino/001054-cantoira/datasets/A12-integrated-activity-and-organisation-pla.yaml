@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cantoira"
+landing_page: https://www.comune.cantoira.to.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cantoira.to.it/it-it/download/delibera-giunta-n-27-2026-pdf-488132-31-949-128b97c1414fb5f0171e92a99843693b
+        declared_format: PDF
+      - url: https://www.comune.cantoira.to.it/it-it/download/piao-cantoira-2026-2028-pdf-488133-31-949-80f922604dce4f2ec84b26954c4a3319
+        declared_format: PDF
+      - url: https://www.comune.cantoira.to.it/it-it/download/piao-cantoira-2026-2028-pdf-488130-31-949-2c41672a580c0b7ea5429b62f36af11f
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cantoira.to.it/it-it/download/delibera-giunta-33-2024-397776-31-949-324e8fe106d03e5ea3c7a467c9de78a6
+        declared_format: PDF
+      - url: https://www.comune.cantoira.to.it/it-it/download/piao-anno-2024-2026-397773-31-949-0ca0f503e68c25557cfbbb5cd911aa04
+        declared_format: PDF
+      - url: https://www.comune.cantoira.to.it/it-it/download/delibera-giunta-33-2024-397768-31-949-eda0f7560bcefd22e1d7bbdeebdbd0cc
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cantoira.to.it/it-it/download/aggiornamento-piano-delle-performance-piao-anno-2023-360002-31-949-4e4467fca89e6796fcc5f6b09425cfc2
+        declared_format: PDF
+      - url: https://www.comune.cantoira.to.it/it-it/download/gc-2023-00069-a1-360003-31-949-df7e301fde2ba493e341214ed5a47cd1
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

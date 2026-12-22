@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carema"
+landing_page: https://www.comune.carema.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.carema.to.it/it-it/download/allegato-1-allegato-i-piano-della-performance-2024-2026-pdf-371360-31-952-1f4ab4730dc67722b80357772de4c90d
+        declared_format: PDF
+      - url: https://www.comune.carema.to.it/it-it/download/allegato-2-allegato-ii-mappatura-dei-processi-pdf-371361-31-952-4a44788981b4f87d961ca3dd54aa834a
+        declared_format: PDF
+      - url: https://www.comune.carema.to.it/it-it/download/allegato-3-allegato-iii-misure-di-prevenzione-pdf-371362-31-952-59aa417c31e3404f1b11a20213825052
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.carema.to.it/it-it/download/deliberazione-di-g-c-di-adozione-del-piao-2023-2025-341433-31-952-b7c7f23180d6830ae68365dff49f0905
+        declared_format: PDF
+      - url: https://www.comune.carema.to.it/it-it/download/piano-della-performance-allegato-i-al-piao-2023-2025-387251-31-952-b6f0c7453aa47d6f2a51a145b65dba21
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

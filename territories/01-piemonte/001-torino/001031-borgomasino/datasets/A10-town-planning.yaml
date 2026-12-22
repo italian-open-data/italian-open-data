@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgomasino"
+landing_page: https://www.comune.borgomasino.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.borgomasino.to.it/it-it/download/geologico-allegato-1-tav-carta-geologica-geomorfologica-pdf-68-1188283819-102-926-9e214f8da9f73e61fae92efba78ee054
+        declared_format: PDF
+      - url: https://www.comune.borgomasino.to.it/it-it/download/geologico-allegato-2-tav-dinamica-fluviale-reticolo-idrograf-pdf-68-1296432659-102-926-c020ee8dafe6abbc98236837660712d9
+        declared_format: PDF
+      - url: https://www.comune.borgomasino.to.it/it-it/download/geologico-allegato-3-tav-geoidrologica-pdf-68-1025461777-102-926-a5be74afb77326af33898e0ee63cdbf8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
