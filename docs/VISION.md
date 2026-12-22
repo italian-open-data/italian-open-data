@@ -341,8 +341,8 @@ and the player explores it, understands it and pushes for it to grow.
 - **How applications receive the data** (to decide in each):
   - they read the published files at every update, with a run of their own on GitHub Actions;
   - or the index notifies them at every update (a `repository_dispatch` event).
-- **Their database**: SQLite or DuckDB files built from the index's files, which stay static and need no
-  server; a database on a server only if an application really needs one.
+- **Their database**: the SQLite file the index will publish ([STORAGE.md](STORAGE.md), decided on 2026-12-22), or one
+  built from it, which need no server; a database on a server only if an application really needs one.
 - **The licence** (CC BY 4.0) follows the data: applications cite the index and the original sources.
 
 Consequence for the list: idea 1 (API and complete files) is the contract between the index and everything

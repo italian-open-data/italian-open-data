@@ -1,0 +1,202 @@
+# Archiviazione
+
+*Decisa il 2026-12-22. Non ancora costruita: fino al passaggio (passo 4 qui sotto) la fonte sono i file nel
+repository.*
+*[English](../STORAGE.md)*
+
+Come l'indice conserva i suoi dati: traguardo 2 della [roadmap](ROADMAP.md).
+
+## La decisione
+
+| Che cosa | Dove | Chi lo scrive |
+|---|---|---|
+| **Dati raccolti**: censimento, scoperte, schede, link, punteggi, storia | Un database **SQLite**, pubblicato su **GitHub Releases** | Solo l'aggiornamento (`update.yml`) |
+| **Codice, catalogo, correzioni** delle persone | File di testo in git | Le persone, con una pull request |
+| **Sito, file CSV, un JSON per comune** | Costruiti dal database a ogni aggiornamento | Nessuno a mano |
+
+Tutti leggono gli stessi dati: la pagina GitHub, il portale, l'API REST, il gioco. Il database non viene mai salvato
+in git.
+
+### Perché
+
+Misurato il 2026-12-22:
+
+- 212.799 schede YAML su 236.790 (90%) sono modelli vuoti; 63 sono state verificate da una persona.
+- Il 99,4% degli indirizzi nelle schede è anche in `discoveries/`.
+- Un aggiornamento aggiunge circa 4 MB alla storia git anche quando cambia poco: in uno sono cambiate 34 schede, ma
+  sono state riscritte tutte le 7.893 pagine dei comuni, quasi sempre per la data.
+- Il 21 e 22 dicembre la storia è cresciuta di 56–61 MB al giorno, compressi.
+
+### Perché il database non sta in git
+
+GitHub rifiuta i file oltre 100 MB, e git terrebbe ogni versione per sempre. Una release accetta file fino a 2 GB,
+senza limiti di spazio totale o di traffico, e le versioni vecchie si possono cancellare.
+
+### A che cosa rinunciamo
+
+- **La storia riga per riga in git.** La sostituisce la tabella `change`.
+- **Modificare direttamente una scheda.** Una persona scrive invece una correzione (sotto).
+- **Le pagine dei comuni su GitHub.** Le avrà il sito (traguardo 3).
+
+## L'aggiornamento
+
+1. Scarica l'ultimo database; ne controlla lo SHA-256 e la versione dello schema.
+2. Carica da git il catalogo e le correzioni.
+3. Censisce, scopre, controlla i link: solo ciò che è scaduto, come oggi. Scrive solo le righe cambiate.
+4. Calcola i punteggi.
+5. Controlla il database (sotto), poi lo pubblica.
+6. Costruisce e pubblica il sito, i CSV e i JSON.
+
+Due aggiornamenti non girano mai insieme: lo impedisce già il gruppo `concurrency` del workflow.
+
+**Un giro può durare più di 4 ore**, quindi pubblica anche dopo ogni passo lungo (censimento, scoperta, link). Un giro
+che si ferma perde solo il passo in cui era.
+
+### Controlli prima di pubblicare
+
+Se uno fallisce, la pubblicazione si ferma, la versione precedente resta l'ultima e si apre una segnalazione:
+
+- `PRAGMA integrity_check` e `PRAGMA foreign_key_check` non trovano niente;
+- non manca nessun comune;
+- schede, documenti e link non sono calati di più del 5% rispetto alla versione precedente. Una persona può permettere
+  un calo maggiore, per un giro avviato a mano.
+
+Il 5% è un valore di partenza, da regolare durante la prova.
+
+### Release e copie
+
+- Ogni versione è una nuova release, `data-AAAAMMGG-HHMM`. Resta una bozza finché tutti i file non sono caricati, e
+  solo allora diventa l'ultima: nessuno scarica una versione a metà.
+- L'ultima versione ha sempre lo stesso indirizzo:
+  `https://github.com/italian-open-data/italian-open-data/releases/latest/download/italian-open-data.sqlite.gz`
+- File: `italian-open-data.sqlite.gz`, `municipalities.csv.gz`, `scores.csv.gz`, `documents.csv.gz`, `SHA256SUMS`.
+- Si tengono: tutte le versioni degli ultimi 2 giorni, una al giorno per 30 giorni, una al mese per sempre. Le altre si
+  cancellano insieme al loro tag.
+- Le release del codice, se ce ne saranno, non vanno segnate come ultime.
+
+GitHub spegne i workflow programmati di un repository pubblico dopo 60 giorni senza attività. Quando l'aggiornamento
+non salverà più dati in git, servirà un'altra attività: basta un breve riassunto mensile salvato in git
+(`history/2026-12.md`), che è anche una storia leggibile da chiunque.
+
+## Le correzioni
+
+Un file per comune, solo per i comuni che ne hanno una: `corrections/071020.yaml`. Il programma non scrive mai questi
+file, quindi una pull request non va mai in conflitto con un aggiornamento.
+
+```yaml
+istat_code: "071020"
+municipality:                    # solo i campi da correggere
+  services:
+    urban_public_transport: true
+datasets:
+  A01:                           # la scheda intera, con i campi di schema/dataset.schema.json
+    status: published
+    landing_page: https://www.example.it/bilanci
+    editions:
+      - period: "2026"
+        distributions:
+          - url: https://www.example.it/bilancio-2026.csv
+            declared_format: CSV
+    curation:
+      verified_by: "@nome-su-github"
+      verified_on: 2026-12-22
+      notes: null
+```
+
+- **Una correzione vince** su ciò che ha trovato il programma, e sostituisce la scheda intera di quel dato, come fa
+  oggi una scheda verificata.
+- **Non nasconde le novità.** Se il programma trova un periodo più recente, la correzione resta e finisce nell'elenco
+  delle schede da rivedere.
+- **Togliendola**, la scheda torna al programma dall'aggiornamento successivo.
+
+Le prime correzioni sono le 63 schede verificate a dicembre (Foggia, Cerignola, Stornara) e i campi scritti a mano nei
+`municipality.yaml` degli stessi tre comuni.
+
+## Dati personali
+
+Le regole non cambiano: nessun dato personale, mai l'albo pretorio, mai copie dei file dei comuni. Un database con una
+storia e copie datate ne richiede altre tre:
+
+- `change` non contiene mai titoli o nomi di file, solo codici, date, esiti e il numero dell'indirizzo.
+- Se dei dati personali entrano per errore, si cancellano le righe, si riscrive il file (`VACUUM`) e si corregge o si
+  cancella **ogni copia pubblicata che li contiene**, comprese quelle mensili.
+- Ciò che è stato tolto non deve tornare alla lettura successiva: prima si corregge il filtro che l'ha lasciato passare.
+
+## Lo schema
+
+Il codice SQL completo è in [STORAGE.md](../STORAGE.md#the-schema). È la versione 1. I nomi sono in inglese, i codici
+sono testo (`071020` conserva lo zero), le date sono ISO 8601 in UTC, gli elenchi sono JSON.
+
+| Tabella | Che cosa contiene |
+|---|---|
+| `meta`, `run` | La versione di schema, metodo e catalogo; gli aggiornamenti fatti |
+| `region`, `province`, `municipality` | I luoghi, con popolazione, sito e servizi |
+| `dataset` | Una copia del catalogo dei 30 dati attesi |
+| `survey` | L'ultimo censimento di ogni comune: piattaforma, e se un programma può leggerla |
+| `discovery`, `finding` | L'ultima scoperta di ogni comune, e com'è andata per ogni dato |
+| `edition`, `publication`, `document` | I periodi trovati, le pubblicazioni e i loro file |
+| `url` | Ogni indirizzo, scritto una volta sola |
+| `record`, `record_file` | Le schede: ciò che dice l'indice, correzioni comprese, e i file da controllare |
+| `link` | L'ultimo controllo di ogni link |
+| `score`, `municipality_score` | I punteggi, ricalcolati a ogni aggiornamento |
+| `score_history`, `change` | La storia: solo ciò che è cambiato |
+
+Un dato senza riga in `record` è ancora da verificare: i modelli vuoti spariscono. Ogni controllo aggiorna
+`link.last_checked_at`; `change` riceve una riga solo quando cambia l'esito o il contenuto.
+
+### Versioni dello schema
+
+Le tabelle e le colonne sono il contratto pubblico (vedi *Decisione: l'indice resta indipendente* in
+[VISIONE.md](VISIONE.md)).
+
+- `PRAGMA user_version` contiene il numero. Un programma che legge il database lo controlla, e si ferma se non lo
+  conosce.
+- Una tabella o una colonna nuova non cambia il numero: le colonne si leggono per nome, mai per posizione con
+  `SELECT *`.
+- Togliere o rinominare qualcosa, o cambiarne il significato, alza il numero e viene annunciato prima.
+
+## Il peso
+
+Lo schema è stato provato il 2026-12-22 con tutti i dati del repository: ogni campo dei file che sostituisce ha un
+posto o si calcola dagli altri, e i controlli di integrità passano.
+
+| | Database | Compresso |
+|---|---|---|
+| Oggi: 2.174 comuni scoperti, 280.061 file elencati | 210 MB | 30 MB |
+| 5.000 comuni (proiezione) | circa 450 MB | circa 65 MB |
+| Tutti i 7.893 (proiezione) | circa 700 MB | circa 105 MB |
+
+Le proiezioni suppongono che i prossimi comuni pubblichino quanto quelli già letti. Quasi metà del peso sono gli
+indirizzi. Registrare solo i cambiamenti tiene piccola la storia: gli 83.390 controlli della prima settimana danno 365
+righe di `change`, perché la maggior parte dei link è stata controllata una volta sola; 107.768 righe di storia dei
+punteggi diventano 32.513.
+
+## Chi legge che cosa
+
+- **Il sito** si costruisce dal database: statistiche, classifiche, una pagina per comune, un piccolo indice per la
+  ricerca.
+- **Il browser** non può leggere direttamente i file di una release (GitHub non lo permette agli altri siti), quindi
+  ciò che serve alle pagine e al gioco si pubblica con il sito: `api/v1/comuni/071020.json`.
+- **L'API REST** scarica il database sul proprio server e lo apre in sola lettura.
+- **Le persone** aprono i CSV in un foglio di calcolo, o il database con qualsiasi programma per SQLite.
+
+I siti GitHub Pages arrivano a 1 GB, e il 21 dicembre il sito era di 279 MB: i JSON vanno misurati prima di aggiungerli.
+
+## I passi
+
+| # | Passo | Fatto quando | Stato |
+|---|---|---|---|
+| 1 | Questo documento | È unito a `main` | in corso |
+| 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | da fare |
+| 3 | Confrontare il database con i file, a ogni aggiornamento | Una settimana senza differenze in conteggi, schede, link e punteggi | da fare |
+| 4 | Il passaggio: l'aggiornamento scrive nel database; sito e punteggi lo leggono; le correzioni si leggono da `corrections/` | Il sito è uguale prima e dopo | da fare |
+| 5 | Pulizia: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` e `survey/latest.json` escono da git | L'aggiornamento non salva più dati in git | da fare |
+
+- Durante i passi 1–3 si può lavorare agli adattatori. Il passo 4 tocca lo stesso codice (caricare, applicare,
+  controllare), quindi in quel momento nessun altro dovrebbe modificarlo.
+- Prima del passo 5 i file vecchi si salvano una volta in una release: il passaggio si può annullare.
+- `survey/provinces-to-add.txt`, la coda, resta in git: la scrivono le persone.
+- Il README principale oggi elenca tutti i comuni: diventa breve, e la classifica resta sul sito.
+- La storia git già scritta non si riduce. Riscriverla non è previsto: romperebbe ogni clone e ogni link.
+- `Microsoft.Data.Sqlite`, la libreria da usare, si dichiara compatibile con Native AOT: da provare per prima cosa nel
+  passo 2.

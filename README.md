@@ -7988,6 +7988,7 @@ municipalities (province and region from the ISTAT list); from then on the updat
 were never read, run after run until they are all read.
 
 - [Roadmap](docs/ROADMAP.md): the milestones, from collecting the data to the game and the portal
+- [Storage](docs/STORAGE.md): how the data will be kept, one SQLite database for everyone (decided, not built yet)
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)
 - [Open points](docs/OPEN-POINTS.md): questions put aside for later
