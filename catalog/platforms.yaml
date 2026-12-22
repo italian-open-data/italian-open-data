@@ -20,7 +20,7 @@
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
 # Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
-version: "0.9"
+version: "0.10"
 platforms:
   # --- Amministrazione Trasparente ---
   - id: comweb
@@ -34,6 +34,7 @@ platforms:
     match_html:
       - '/it-it/amministrazione-trasparente/bilanci/'
       - '/it-it/amministrazione/amministrazione-trasparente/bilanci/'
+      - '/it-it/amministrazione-trasparente/personale/tassi-di-assenza'
     seen_in: Lessolo, Campertogno, Nibbiola, Rocchetta Ligure, Ceretto Lomellina
 
   - id: halley
@@ -342,6 +343,40 @@ platforms:
     seen_in: Castenaso, Campo nell'Elba, Olbia
 
   # --- Institutional websites ---
+  - id: diaphanum
+    name: Diaphanum (diaphanum.it)
+    kind: transparency
+    # at<comune>.diaphanum.it: the lists can be read, but the files open only through /at-doc-pdf, which robots.txt
+    # forbids. Closed, no adapter.
+    adapter: none
+    match_host: ['\.diaphanum\.it$']
+    seen_in: Bogogno, Diano Marina, Finale Ligure
+
+  - id: portaletrasparenza
+    name: Portale Trasparenza (portaletrasparenza.net)
+    kind: transparency
+    # <comune>.portaletrasparenza.net sends programs to google.com, robots.txt included. Closed, no adapter.
+    adapter: none
+    match_host: ['\.portaletrasparenza\.net$']
+    seen_in: San Sperate, Montecalvo Irpino, Lessona
+
+  - id: urbi
+    name: URBI (PA Digitale)
+    kind: transparency
+    # cloud.urbi.it and asp.urbi.it: robots.txt forbids everything. Closed, no adapter.
+    adapter: none
+    match_host: ['(^|\.)urbi\.it$']
+    seen_in: Lesa, Grosio, Cernusco sul Naviglio, Jenne
+
+  - id: section-index
+    name: The municipality's own site (sections of the law, no known vendor)
+    kind: transparency
+    # Not a vendor: pages of no platform above that list the sections of the law on their own site. The adapter knows
+    # nothing of how they are made: what a section adds to the index is its content.
+    adapter: available
+    match_sections: true
+    seen_in: Torino, Livorno, Novi Ligure, Dicomano
+
   - id: halley
     name: Halley Informatica (hosted website)
     kind: website

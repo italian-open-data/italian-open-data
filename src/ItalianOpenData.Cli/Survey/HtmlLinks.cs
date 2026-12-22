@@ -23,7 +23,8 @@ public static partial class HtmlLinks
     [GeneratedRegex(@"\b(?:title|aria-label)\s*=\s*[""']([^""']*)[""']", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex TitleRegex();
 
-    [GeneratedRegex(@"<(script|style)\b.*?</\1\s*>", RegexOptions.IgnoreCase | RegexOptions.Singleline | RegexOptions.CultureInvariant)]
+    /// <summary>Comments too, whichever starts first: a script half inside a comment would take the page with it.</summary>
+    [GeneratedRegex(@"<!--.*?-->|<(script|style)\b.*?</\1\s*>", RegexOptions.IgnoreCase | RegexOptions.Singleline | RegexOptions.CultureInvariant)]
     private static partial Regex ScriptRegex();
 
     [GeneratedRegex(@"<[^>]+>", RegexOptions.CultureInvariant)]
@@ -138,6 +139,22 @@ public static partial class HtmlLinks
 
         return links.FirstOrDefault(l => TransparencyHrefRegex().IsMatch(l.Url.AbsoluteUri) && NotSelf(l)).Url;
     }
+
+    /// <summary>A link whose text says "Amministrazione trasparente".</summary>
+    public static bool IsTransparency(HtmlLink link) => TransparencyTextRegex().IsMatch(link.Text);
+
+    /// <summary>Whether two hosts are the same site: with and without "www." they are.</summary>
+    public static bool SameSite(string a, string b) => string.Equals(WithoutWww(a), WithoutWww(b), StringComparison.OrdinalIgnoreCase);
+
+    private static string WithoutWww(string host) => host.StartsWith("www.", StringComparison.OrdinalIgnoreCase) ? host[4..] : host;
+
+    /// <summary>A button that shares the page on a social network: its address holds the page's own, "trasparenza" included.</summary>
+    public static bool IsShare(HtmlLink link) => IsShare(link.Url);
+
+    public static bool IsShare(Uri url) => ShareRegex().IsMatch(url.Host);
+
+    [GeneratedRegex(@"(?:^|\.)(?:facebook|twitter|x|whatsapp|telegram|t|linkedin|pinterest|instagram)\.(?:com|me|org)$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex ShareRegex();
 
     /// <summary>A link to the albo pretorio (by its address or its text): the project never reads it.</summary>
     public static bool IsAlboPretorio(HtmlLink link) =>

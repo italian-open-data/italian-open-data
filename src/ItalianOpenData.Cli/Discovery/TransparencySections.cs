@@ -147,8 +147,63 @@ public static partial class SectionNames
             sb.Append(char.IsLetterOrDigit(folded) ? folded : ' ');
         }
 
-        return string.Join(' ', sb.ToString().Split(' ', StringSplitOptions.RemoveEmptyEntries));
+        return OwnerRegex().Replace(string.Join(' ', sb.ToString().Split(' ', StringSplitOptions.RemoveEmptyEntries)), string.Empty);
     }
+
+    /// <summary>
+    /// Whether a (normalised) name is that of a section of the law, main or not: inside a section, a link so named is the
+    /// menu of the portal and leads to another section.
+    /// </summary>
+    public static bool IsOfTheLaw(string normalized) => OfTheLaw.Contains(normalized);
+
+    /// <summary>Allegato 1 of D.Lgs. 33/2013, first and second level.</summary>
+    private static readonly HashSet<string> OfTheLaw = new(new[]
+    {
+        "Disposizioni generali", "Piano triennale per la prevenzione della corruzione e della trasparenza", "Atti generali", "Oneri informativi per cittadini e imprese",
+        "Organizzazione", "Titolari di incarichi politici, di amministrazione, di direzione o di governo", "Sanzioni per mancata comunicazione dei dati",
+        "Rendiconti gruppi consiliari regionali/provinciali", "Articolazione degli uffici", "Telefono e posta elettronica",
+        "Consulenti e collaboratori", "Titolari di incarichi di collaborazione o consulenza",
+        "Personale", "Titolari di incarichi dirigenziali amministrativi di vertice", "Titolari di incarichi dirigenziali (dirigenti non generali)", "Titolari di incarichi dirigenziali",
+        "Dirigenti cessati", "Posizioni organizzative", "Dotazione organica", "Personale non a tempo indeterminato", "Tassi di assenza",
+        "Incarichi conferiti e autorizzati ai dipendenti (dirigenti e non dirigenti)", "Incarichi conferiti e autorizzati ai dipendenti", "Contrattazione collettiva", "Contrattazione integrativa", "OIV",
+        "Bandi di concorso",
+        "Performance", "Sistema di misurazione e valutazione della Performance", "Piano della Performance", "Relazione sulla Performance", "Ammontare complessivo dei premi", "Dati relativi ai premi",
+        "Enti controllati", "Enti pubblici vigilati", "Società partecipate", "Enti di diritto privato controllati", "Rappresentazione grafica",
+        "Attività e procedimenti", "Tipologie di procedimento", "Dichiarazioni sostitutive e acquisizione d'ufficio dei dati",
+        "Provvedimenti", "Provvedimenti organi indirizzo politico", "Provvedimenti dirigenti amministrativi", "Provvedimenti dirigenti", "Controlli sulle imprese",
+        "Bandi di gara e contratti",
+        "Sovvenzioni, contributi, sussidi, vantaggi economici", "Criteri e modalità", "Atti di concessione",
+        "Bilanci", "Bilancio preventivo e consuntivo", "Piano degli indicatori e dei risultati attesi di bilancio",
+        "Beni immobili e gestione patrimonio", "Patrimonio immobiliare", "Canoni di locazione o affitto",
+        "Controlli e rilievi sull'amministrazione", "Organismi indipendenti di valutazione, nuclei di valutazione o altri organismi con funzioni analoghe",
+        "Organi di revisione amministrativa e contabile", "Corte dei conti",
+        "Servizi erogati", "Carta dei servizi e standard di qualità", "Class action", "Costi contabilizzati", "Liste di attesa", "Servizi in rete",
+        "Pagamenti dell'amministrazione", "Dati sui pagamenti", "Dati sui pagamenti del servizio sanitario nazionale", "Indicatore di tempestività dei pagamenti", "IBAN e pagamenti informatici",
+        "Opere pubbliche", "Nuclei di valutazione e verifica degli investimenti pubblici", "Atti di programmazione delle opere pubbliche", "Tempi costi e indicatori di realizzazione delle opere pubbliche",
+        "Pianificazione e governo del territorio", "Informazioni ambientali", "Strutture sanitarie private accreditate", "Interventi straordinari e di emergenza",
+        "Altri contenuti", "Prevenzione della Corruzione", "Accesso civico", "Accessibilità e Catalogo dei dati, metadati e banche dati", "Dati ulteriori",
+    }.Select(Normalize), StringComparer.Ordinal);
+
+    /// <summary>
+    /// The name of a section as its address spells it: "/amm-trasparente/tassi-di-assenza/" is "tassi di assenza". For
+    /// portals that write a description, or a count, inside the link.
+    /// </summary>
+    public static string FromAddress(Uri url)
+    {
+        var last = Uri.UnescapeDataString(url.AbsolutePath.TrimEnd('/').Split('/')[^1]);
+        return ApostropheRegex().Replace(Normalize(SlugTailRegex().Replace(last, string.Empty)), "$1 $2");
+    }
+
+    /// <summary>The extension and the number that tells two pages of the same name apart ("bilanci-11", "bilanci.html").</summary>
+    [GeneratedRegex(@"(?:\.\w{3,5})?$|-\d+(?:\.\w{3,5})?$")]
+    private static partial Regex SlugTailRegex();
+
+    /// <summary>"Personale del Comune di Esempio", on the site of a union.</summary>
+    [GeneratedRegex(@"(?<=\w) (?:del )?comune di [\w ]+$")]
+    private static partial Regex OwnerRegex();
+
+    [GeneratedRegex(@"\b(dell|sull)(amministrazione)\b")]
+    private static partial Regex ApostropheRegex();
 
     /// <summary>Accented letters as their base letter (InvariantGlobalization: no Unicode normalisation data).</summary>
     private static char Fold(char c) => c switch

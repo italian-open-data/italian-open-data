@@ -14,6 +14,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 | 3 | La pagina GitHub: ogni dato leggibile subito, a ogni aggiornamento | in parte fatto |
 | 4 | Il gioco: il comune come una città da gestire | idea |
 | 5 | Il portale: i dati mostrati nel modo consueto | idea |
+| — | Chiedere a fornitori e comuni di aprire quello che è chiuso | dopo 1 e 3 |
 | — | Trasversale: API REST e infrastruttura | da decidere |
 
 ## 1. Raccogliere i dati, sempre
@@ -70,6 +71,15 @@ periodicamente e, per gli autobus, in tempo reale.
 
 La vista consueta dei dati, per chi non vuole un gioco: cercare un comune, vederne i dati e il punteggio. Per
 ultimo o in parallelo al traguardo 4. Costa meno del gioco e può condividerne file e componenti.
+
+## Chiedere i dati che sono chiusi
+
+Alcuni fornitori chiudono i dati di tutti i loro comuni con una riga (L190, trasparenzaPA.it, Diaphanum, URBI, OpenCity
+dietro Bunny Shield): basterebbe una modifica ciascuno per aprirli. Scriveremo a loro e ai comuni **dopo** aver finito i
+censimenti e reso presentabile la pagina GitHub (traguardo 3), così che la richiesta mostri a che cosa servono i dati.
+Non prima, e non durante le feste.
+
+- **Già pronto:** l'elenco di chi deve agire e perché (i motivi sul sito; il punto 23 e altri in PUNTI-APERTI.md).
 
 ## Trasversale: API REST e infrastruttura
 

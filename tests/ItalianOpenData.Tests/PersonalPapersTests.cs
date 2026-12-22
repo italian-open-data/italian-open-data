@@ -10,6 +10,13 @@ public class PersonalPapersTests
     [InlineData("Dichiarazione di insussistenza cause di incompatibilità", true)]
     [InlineData("Dichiarazione insussistenza debiti fuori bilancio 2024", false)]
     [InlineData("Graduatoria istruttore contabile cat C1", true)]
+    [InlineData("Decreto nomina Segretario reggente a scavalco dott.ssa Rossi Maria dal 15/05/2026", true)]
+    [InlineData("dott..ssa Rossi Maria dal 20/05/2025 al 18/07/2025", true)]
+    [InlineData("Variante chiesta dal Sig. Bianchi", true)]
+    [InlineData("Relazione geologica arch. Rossi", true)]
+    [InlineData("Approvazione del programma triennale dei lavori pubblici 2026-2028 e nomina del RUP", false)]
+    [InlineData("Denominazione e nominativi degli uffici", false)]
+    [InlineData("Dott. n. 5 del 2025", false)]
     [InlineData("Piano di Governo del Territorio", false)]
     public void Recognises_papers_about_one_person(string title, bool expected) => Assert.Equal(expected, PersonalPapers.Is(title));
 

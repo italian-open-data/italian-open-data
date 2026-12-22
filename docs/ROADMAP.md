@@ -14,6 +14,7 @@ index stays independent* in [VISION.md](VISION.md)).
 | 3 | The GitHub page: every piece of data readable at once, after every update | partly done |
 | 4 | The game: the municipality as a city to run | idea |
 | 5 | The portal: the data shown the ordinary way | idea |
+| — | Asking vendors and municipalities to open what is closed | after 1 and 3 |
 | — | Across all of them: REST API and hosting | to decide |
 
 ## 1. Collect the data, always
@@ -70,6 +71,15 @@ for buses, in real time.
 The ordinary view of the data, for citizens who do not want a game: search a municipality, see its datasets
 and its score. Last or in parallel with milestone 4. It is cheaper than the game and can share the same files
 and components.
+
+## Asking for the data that is closed
+
+Some vendors close the data of all their municipalities with one line (L190, trasparenzaPA.it, Diaphanum, URBI,
+OpenCity behind Bunny Shield): one change each would open them. We write to them and to the municipalities **after** the
+surveys are complete and the GitHub page (milestone 3) is presentable, so that the request shows what the data are for.
+Not before, and not during the holidays.
+
+- **Ready for it:** the list of who must act and why (the reasons on the site; points 23 and others in OPEN-POINTS.md).
 
 ## Across all of them: REST API and hosting
 

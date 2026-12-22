@@ -80,6 +80,10 @@ public interface ITransparencyAdapter
 
     Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken);
 
+    /// <summary>The same, for adapters that compare a section with the index of the portal.</summary>
+    Task<SectionListing> ReadSectionAsync(PoliteFetcher web, WebPage index, Uri sectionUrl, string html, CancellationToken cancellationToken) =>
+        ReadSectionAsync(web, sectionUrl, html, cancellationToken);
+
     /// <summary>Loads the documents of the given items when the listing does not carry them (no-op otherwise).</summary>
     Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken);
 }

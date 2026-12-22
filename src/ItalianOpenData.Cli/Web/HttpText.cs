@@ -43,4 +43,21 @@ public static class HttpText
         var bytes = await content.ReadAsByteArrayAsync(cancellationToken).ConfigureAwait(false);
         return EncodingOf(content.Headers.ContentType?.CharSet).GetString(bytes);
     }
+
+    /// <summary>
+    /// The format of a file served in the place of a page, from its declared type; null for anything that may be text
+    /// (some servers send CSV as Excel or as an unknown type).
+    /// </summary>
+    public static string? FileFormat(string? mediaType) => mediaType?.ToLowerInvariant() switch
+    {
+        "application/pdf" => "PDF",
+        "application/zip" or "application/x-zip-compressed" => "ZIP",
+        "application/pkcs7-mime" or "application/x-pkcs7-mime" => "P7M",
+        "application/msword" => "DOC",
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document" => "DOCX",
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" => "XLSX",
+        "application/vnd.oasis.opendocument.text" => "ODT",
+        "application/vnd.oasis.opendocument.spreadsheet" => "ODS",
+        _ => null,
+    };
 }

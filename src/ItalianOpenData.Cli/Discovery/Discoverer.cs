@@ -158,6 +158,7 @@ public sealed partial class Discoverer
             return result;
         }
 
+        run.Index = rootPage;
         foreach (var target in _sections.Targets)
         {
             var dataset = _catalog.Dataset(target.Dataset);
@@ -384,6 +385,9 @@ public sealed partial class Discoverer
 
         public ITransparencyAdapter Adapter => adapter;
 
+        /// <summary>The page the municipality's sections are listed on, set before any section is read.</summary>
+        public WebPage? Index { get; set; }
+
         public int TakeDocumentBudget(int wanted)
         {
             var granted = Math.Min(wanted, _documentBudget);
@@ -411,7 +415,7 @@ public sealed partial class Discoverer
 
             var page = await PageAsync(url, cancellationToken);
             var listing = page.Ok
-                ? await adapter.ReadSectionAsync(owner._web, page.FinalUrl!, page.Html!, cancellationToken)
+                ? await adapter.ReadSectionAsync(owner._web, Index!, page.FinalUrl!, page.Html!, cancellationToken)
                 : new SectionListing { Url = url, Recognised = false, Note = $"the section page could not be downloaded: {page.Problem}{(AsksForLogin(page.FinalUrl) ? " (it asks for a login)" : string.Empty)}" };
             _listings[url.AbsoluteUri] = listing;
             return listing;
@@ -452,7 +456,7 @@ public sealed partial class Discoverer
 
         private List<(string Text, Uri Url)> Links(WebPage page) =>
             (adapter.SectionLinks(page.Html!, page.FinalUrl!) ?? HtmlLinks.Anchors(page.Html!, page.FinalUrl!).Select(l => (l.Text, l.Url)))
-                .Where(l => string.Equals(l.Url.Host, page.FinalUrl!.Host, StringComparison.OrdinalIgnoreCase) || adapter.ReadsOffSite(l.Url))
+                .Where(l => HtmlLinks.SameSite(l.Url.Host, page.FinalUrl!.Host) || adapter.ReadsOffSite(l.Url))
                 .Select(l => (SectionNames.Normalize(l.Text), Clean(l.Url)))
                 .ToList();
 

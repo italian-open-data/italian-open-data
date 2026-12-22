@@ -28,6 +28,11 @@ public sealed record WebPage(bool Ok, Uri? FinalUrl, int? Status, string? Html, 
 
     /// <summary>Where a redirect the HTTP client did not follow leads (https to http, which .NET never follows by itself).</summary>
     public Uri? RedirectTo { get; init; }
+
+    /// <summary>"PDF", "ZIP"… when the address serves a file and not a page: nothing of it is read (<see cref="Html"/> is empty).</summary>
+    public string? FileFormat { get; init; }
+
+    public bool IsFile => FileFormat is not null;
 }
 
 /// <summary>
@@ -136,6 +141,11 @@ public sealed class PoliteFetcher
             if (!response.IsSuccessStatusCode)
             {
                 return new WebPage(false, final, status, null, $"HTTP {status}", server, robots);
+            }
+
+            if (HttpText.FileFormat(response.Content.Headers.ContentType?.MediaType) is { } format)
+            {
+                return new WebPage(true, final, status, string.Empty, null, server, robots) { FileFormat = format };
             }
 
             var html = await ReadTextAsync(response, timeout.Token);

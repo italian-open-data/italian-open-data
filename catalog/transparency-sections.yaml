@@ -33,7 +33,7 @@ datasets:
 
   - dataset: A04
     sections: ["Pagamenti dell'amministrazione > Indicatore di tempestività dei pagamenti"]
-    aliases: ["Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti"]
+    aliases: ["Indicatori di tempestività dei pagamenti", "Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti"]
     exclude: 'debiti commerciali|ammontare complessivo'
 
   - dataset: A05

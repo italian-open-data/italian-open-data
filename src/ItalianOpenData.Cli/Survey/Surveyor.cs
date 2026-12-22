@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using ItalianOpenData.Web;
 using ItalianOpenData.Yaml;
 
@@ -33,7 +34,7 @@ public sealed class SurveyOptions
 /// Visits each municipality's website, finds its "Amministrazione trasparente" and recognises the software
 /// platforms behind both. Two or three requests per municipality; robots.txt is respected.
 /// </summary>
-public sealed class Surveyor
+public sealed partial class Surveyor
 {
     private readonly HttpClient _client;
     private readonly PoliteFetcher _web;
@@ -230,6 +231,12 @@ public sealed class Surveyor
             page = await _web.GetBestAsync(transparency, tryRoot: false, cancellationToken);
         }
 
+        if (page.Ok && SearchEngineRegex().IsMatch(page.FinalUrl!.Host))
+        {
+            // Some portals answer programs with a redirect to Google: a closed door, not a page.
+            page = new WebPage(false, transparency, page.Status, null, $"anti-bot redirect to {page.FinalUrl.Host} instead of content", page.Server, page.Robots);
+        }
+
         entry.TransparencyHttpStatus = page.Status;
         var recognisedFromDns = false;
         if (page.Ok)
@@ -247,9 +254,21 @@ public sealed class Surveyor
                 }
             }
 
+            if (platform is null && IsLawIndex(page.Html!, page.FinalUrl!))
+            {
+                platform = _platforms.SectionIndex;
+
+                // A cover page shows some of the sections and links them all ("Visualizza tutte le sezioni").
+                if (AllSectionsLink(OwnLinks(PortalAnchors(page.Html!, page.FinalUrl!), page.FinalUrl!)) is { } all
+                    && await _web.GetBestAsync(all, tryRoot: false, cancellationToken) is { Ok: true } whole && IsLawIndex(whole.Html!, whole.FinalUrl!))
+                {
+                    entry.TransparencyUrl = whole.FinalUrl!.AbsoluteUri;
+                }
+            }
+
             if (platform is null)
             {
-                (platform, var deeper) = await LookDeeperAsync(page.FinalUrl!, page.Html!, cancellationToken);
+                (platform, var deeper) = await LookDeeperAsync(page.FinalUrl!, page.Html!, municipality.Name, cancellationToken);
                 if (deeper is not null)
                 {
                     entry.TransparencyUrl = deeper.AbsoluteUri;
@@ -296,13 +315,44 @@ public sealed class Surveyor
     }
 
     /// <summary>Whether a page links, on its own site, the sections every "Amministrazione trasparente" has.</summary>
-    internal static bool IsSectionIndex(string html, Uri url) =>
+    internal static bool IsSectionIndex(string html, Uri url) => SectionsLinked(html, url, SectionsOfEveryIndex) >= 3;
+
+    /// <summary>An index of the sections also when it lists only the main ones, with the subsections one level down.</summary>
+    internal static bool IsLawIndex(string html, Uri url) => IsSectionIndex(html, url) || SectionsLinked(html, url, MainSections) >= 5;
+
+    private static int SectionsLinked(string html, Uri url, HashSet<string> names) =>
         HtmlLinks.Anchors(html, url)
-            .Where(l => l.Url.Host == url.Host)
-            .Select(l => Discovery.SectionNames.Normalize(l.Text))
-            .Where(SectionsOfEveryIndex.Contains)
+            .Where(l => HtmlLinks.SameSite(l.Url.Host, url.Host))
+            .SelectMany(l => new[] { Discovery.SectionNames.Normalize(l.Text), Discovery.SectionNames.FromAddress(l.Url) })
+            .Where(names.Contains)
             .Distinct(StringComparer.Ordinal)
-            .Count() >= 3;
+            .Count();
+
+    /// <summary>
+    /// The page of the same site a presentation page leads to: the index itself ("Tutte le sezioni"), or, on the site of a
+    /// union, the page of this municipality and never that of another.
+    /// </summary>
+    internal static Uri? OwnIndexLink(IReadOnlyList<HtmlLink> links, Uri page, string municipality)
+    {
+        var own = OwnLinks(links, page);
+        var named = own.Select(l => l.Url).FirstOrDefault(u => links.Any(l => l.Url == u && HtmlLinks.IsTransparency(l) && l.Text.Trim().EndsWith(" " + municipality, StringComparison.OrdinalIgnoreCase)));
+        return named ?? AllSectionsLink(own) ?? own.Select(l => l.Url).FirstOrDefault(u => links.Any(l => l.Url == u && l.Text.Trim().Equals("Amministrazione trasparente", StringComparison.OrdinalIgnoreCase)));
+    }
+
+    private static Uri? AllSectionsLink(IEnumerable<(string Text, Uri Url)> links) =>
+        links.FirstOrDefault(l => l.Text.EndsWith("tutte le sezioni", StringComparison.Ordinal)).Url;
+
+    /// <summary>The links to other pages of the same site, their text normalised.</summary>
+    private static List<(string Text, Uri Url)> OwnLinks(IEnumerable<HtmlLink> links, Uri page) =>
+        links.Where(l => HtmlLinks.SameSite(l.Url.Host, page.Host) && l.Url.GetLeftPart(UriPartial.Query).TrimEnd('/') != page.GetLeftPart(UriPartial.Query).TrimEnd('/') && !HtmlLinks.IsAlboPretorio(l))
+            .Select(l => (Discovery.SectionNames.Normalize(l.Text), l.Url)).ToList();
+
+    private static readonly HashSet<string> MainSections = new(StringComparer.Ordinal)
+    {
+        "disposizioni generali", "organizzazione", "consulenti e collaboratori", "personale", "bandi di concorso", "performance", "enti controllati",
+        "sovvenzioni contributi sussidi vantaggi economici", "bilanci", "beni immobili e gestione patrimonio", "pagamenti dell amministrazione",
+        "opere pubbliche", "pianificazione e governo del territorio", "informazioni ambientali",
+    };
 
     private static readonly HashSet<string> SectionsOfEveryIndex = new(StringComparer.Ordinal)
     {
@@ -328,7 +378,7 @@ public sealed class Surveyor
             .OrderByDescending(x => (x.Link.Text + " " + x.Link.Url.AbsoluteUri).Contains("traspar", StringComparison.OrdinalIgnoreCase))
             .Select(x => (x.Link.Url, x.Platform!));
 
-    private async Task<(Platform? Platform, Uri? Url)> LookDeeperAsync(Uri pageUrl, string html, CancellationToken cancellationToken)
+    private async Task<(Platform? Platform, Uri? Url)> LookDeeperAsync(Uri pageUrl, string html, string municipality, CancellationToken cancellationToken)
     {
         var anchors = PortalAnchors(html, pageUrl);
 
@@ -340,8 +390,13 @@ public sealed class Surveyor
 
         var candidates = new List<Uri>();
         candidates.AddRange(HtmlLinks.Iframes(html, pageUrl));
+        if (OwnIndexLink(anchors, pageUrl, municipality) is { } own)
+        {
+            candidates.Add(own);
+        }
+
         var next = HtmlLinks.FindTransparencyLink(
-            anchors.Where(l => !string.Equals(l.Url.Host, pageUrl.Host, StringComparison.OrdinalIgnoreCase)).ToList(),
+            anchors.Where(l => !HtmlLinks.SameSite(l.Url.Host, pageUrl.Host) && !HtmlLinks.IsShare(l)).ToList(),
             pageUrl);
         if (next is not null)
         {
@@ -357,7 +412,18 @@ public sealed class Surveyor
             }
 
             var deeper = await _web.GetBestAsync(candidate, tryRoot: false, cancellationToken);
+            if (deeper.Ok && !IsLawIndex(deeper.Html!, deeper.FinalUrl!) && _platforms.Detect(PlatformKind.Transparency, deeper.FinalUrl, deeper.Html, deeper.Server) is null
+                && OwnIndexLink(PortalAnchors(deeper.Html!, deeper.FinalUrl!), deeper.FinalUrl!, municipality) is { } inside)
+            {
+                deeper = await _web.GetBestAsync(inside, tryRoot: false, cancellationToken); // the portal has a home page of its own
+            }
+
             var found = deeper.Ok ? _platforms.Detect(PlatformKind.Transparency, deeper.FinalUrl, deeper.Html, deeper.Server) : null;
+            if (found is null && deeper.Ok && IsLawIndex(deeper.Html!, deeper.FinalUrl!))
+            {
+                found = _platforms.SectionIndex;
+            }
+
             if (found is not null)
             {
                 return (found, deeper.FinalUrl);
@@ -366,6 +432,9 @@ public sealed class Surveyor
 
         return (null, null);
     }
+
+    [GeneratedRegex(@"^(?:www\.)?(?:google|bing)\.[a-z.]+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex SearchEngineRegex();
 
     /// <summary>CNAME targets and addresses for a host, through DNS-over-HTTPS; null if unavailable.</summary>
     private async Task<List<string>?> ResolveAsync(string host, CancellationToken cancellationToken)
