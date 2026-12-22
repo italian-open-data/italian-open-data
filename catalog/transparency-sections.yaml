@@ -20,12 +20,12 @@ datasets:
   - dataset: A01
     sections: ["Bilanci > Bilancio preventivo e consuntivo"]
     include: 'previsio|preventiv|\bdup\b|documento unico di programmazione'
-    exclude: 'rendicont|consuntiv|conto del bilancio|variazion|assestament|salvaguardia|riaccertament'
+    exclude: 'rendicont|consuntiv|conto del bilancio|variazion|assestament|salvaguardia|riaccertament|prelevament|fondo di riserva'
 
   - dataset: A02
     sections: ["Bilanci > Bilancio preventivo e consuntivo"]
     include: 'rendicont|consuntiv|conto del bilancio|conto economico|stato patrimoniale'
-    exclude: 'previsio|preventiv|riaccertament'
+    exclude: 'previsio|preventiv|riaccertament|^(?!.*(?:rendicont|conto del bilancio)).*consolidat'
 
   - dataset: A03
     sections: ["Pagamenti dell'amministrazione > Dati sui pagamenti"]
@@ -54,7 +54,7 @@ datasets:
   - dataset: A09
     sections: ["Opere pubbliche > Atti di programmazione delle opere pubbliche"]
     aliases: ["Programma triennale dei lavori pubblici", "Atti relativi alla programmazione di lavori, opere, servizi e forniture"]
-    exclude: 'servizi e forniture(?!.*lavori)'
+    exclude: 'servizi e forniture(?!.*lavori)|^(?!.*(?:lavori|opere)).*acquist\w* (?:di |dei )?beni e (?:di )?servizi'
 
   - dataset: A10
     sections: ["Pianificazione e governo del territorio"]

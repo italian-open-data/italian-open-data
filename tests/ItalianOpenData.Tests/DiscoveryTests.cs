@@ -87,6 +87,8 @@ public class TitleParserTests
     [InlineData("atto.pdf.p7m", "P7M")]
     [InlineData("https://x.it/download?id=3", null)]
     [InlineData("https://x.it/getfile.aspx?ref=12", null)]
+    [InlineData("https://x.it/Media/Delibera-n.-141-del-10.03.2026", null)]
+    [InlineData("https://x.it/Media/Scheda-norma-C.37", null)]
     public void Reads_formats(string name, string? expected)
     {
         Assert.Equal(expected, TitleParser.Format(name));

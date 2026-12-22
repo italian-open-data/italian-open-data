@@ -94,9 +94,9 @@ public static partial class TitleParser
         }
 
         var extension = file[(dot + 1)..].ToUpperInvariant();
-        if (extension.Length > 5 || !extension.All(char.IsLetterOrDigit) || WebPageExtensions.Contains(extension))
+        if (extension.Length > 5 || !extension.All(char.IsLetterOrDigit) || !extension.Any(char.IsLetter) || WebPageExtensions.Contains(extension))
         {
-            return null; // getfile.aspx?ref=12 says nothing about the file it serves
+            return null; // getfile.aspx?ref=12 says nothing about the file it serves; "Delibera-del-23.12.2024" has no extension
         }
 
         return extension;
