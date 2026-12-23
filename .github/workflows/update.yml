@@ -160,6 +160,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # The reports the program once wrote in every folder: the site has them now. Done here and not by a person, so
+          # that it never meets an update already running; from the second time there is nothing to remove.
+          git ls-files -z 'territories/README.md' 'territories/*/README.md' | xargs -0 -r git rm -q -f
           git add survey discoveries territories observations state scores README.md README.it.md
           if grep -q '^iod: work left for the next run' work.log; then
             echo "Work left: the next run continues it." >> "$GITHUB_STEP_SUMMARY"

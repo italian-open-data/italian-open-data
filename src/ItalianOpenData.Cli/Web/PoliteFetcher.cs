@@ -37,21 +37,25 @@ public sealed record WebPage(bool Ok, Uri? FinalUrl, int? Status, string? Html, 
 
 /// <summary>
 /// Downloads public HTML pages the polite way: robots.txt is read once per site and respected, requests to the
-/// same host are one at a time with a pause between them, anti-bot pages are reported, not bypassed.
+/// same host are one at a time with a pause between them, those to the same provider a few at a time, and a provider that
+/// asks to slow down is obeyed (<see cref="Web.Providers"/>); anti-bot pages are reported, not bypassed.
 /// Shared by the survey and the adapters.
 /// </summary>
 public sealed class PoliteFetcher
 {
     private readonly HttpClient _client;
     private readonly FetcherOptions _options;
-    private readonly ConcurrentDictionary<string, SemaphoreSlim> _hostGates = new(StringComparer.OrdinalIgnoreCase);
+    private readonly Providers _providers;
     private readonly ConcurrentDictionary<string, Task<RobotsInfo>> _robots = new(StringComparer.OrdinalIgnoreCase);
 
-    public PoliteFetcher(HttpClient client, FetcherOptions options)
+    public PoliteFetcher(HttpClient client, FetcherOptions options, Providers? providers = null)
     {
         _client = client;
         _options = options;
+        _providers = providers ?? new Providers();
     }
+
+    public Providers Providers => _providers;
 
     public HttpClient Client => _client;
 
@@ -118,10 +122,34 @@ public sealed class PoliteFetcher
             return new WebPage(false, url, null, null, "blocked by robots.txt", robots.Server, robots) { RobotsBlocked = true };
         }
 
-        var gate = _hostGates.GetOrAdd(url.Host, _ => new SemaphoreSlim(1));
-        await gate.WaitAsync(cancellationToken);
+        for (var attempt = 0; ; attempt++)
+        {
+            if (_providers.IsRefusing(url))
+            {
+                return new WebPage(false, url, 429, null, "HTTP 429 (the provider keeps asking to slow down: left for the next run)", robots.Server, robots);
+            }
+
+            var (page, slowDown, retryAfter) = await SendOnceAsync(url, make, robots, cancellationToken);
+            if (!slowDown || !_providers.SlowDown(url, attempt, retryAfter))
+            {
+                return page;
+            }
+
+            await _providers.PauseAsync(url, cancellationToken);
+        }
+    }
+
+    /// <summary>One request, in its turn; and whether the answer was to slow down.</summary>
+    private async Task<(WebPage Page, bool SlowDown, TimeSpan? RetryAfter)> SendOnceAsync(Uri url, Func<HttpRequestMessage> make, RobotsInfo robots, CancellationToken cancellationToken)
+    {
+        var turn = await _providers.EnterAsync(url, cancellationToken);
         try
         {
+            if (_providers.IsRefusing(url)) // it gave up while this request was waiting
+            {
+                return (new WebPage(false, url, 429, null, "HTTP 429 (the provider keeps asking to slow down: left for the next run)", robots.Server, robots), false, null);
+            }
+
             using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
             timeout.CancelAfter(_options.Timeout);
             using var request = make();
@@ -135,40 +163,43 @@ public sealed class PoliteFetcher
             if (status is 301 or 302 or 303 or 307 or 308 && response.Headers.Location is { } location
                 && Uri.TryCreate(final, location, out var target) && target.Scheme is "http" or "https")
             {
-                return new WebPage(false, final, status, null, $"HTTP {status} to {target.GetLeftPart(UriPartial.Path)} (not followed)", server, robots) { RedirectTo = target };
+                return Final(new WebPage(false, final, status, null, $"HTTP {status} to {target.GetLeftPart(UriPartial.Path)} (not followed)", server, robots) { RedirectTo = target });
             }
 
             if (!response.IsSuccessStatusCode)
             {
-                return new WebPage(false, final, status, null, $"HTTP {status}", server, robots);
+                var slowDown = Providers.AsksToSlowDown(response, out var retryAfter);
+                return (new WebPage(false, final, status, null, $"HTTP {status}", server, robots), slowDown, retryAfter);
             }
 
             if (HttpText.FileFormat(response.Content.Headers.ContentType?.MediaType) is { } format)
             {
-                return new WebPage(true, final, status, string.Empty, null, server, robots) { FileFormat = format };
+                return Final(new WebPage(true, final, status, string.Empty, null, server, robots) { FileFormat = format });
             }
 
             var html = await ReadTextAsync(response, timeout.Token);
-            return HtmlLinks.IsBotChallenge(html)
+            return Final(HtmlLinks.IsBotChallenge(html)
                 ? new WebPage(false, final, status, null, "anti-bot challenge page instead of content (retry later)", server, robots)
-                : new WebPage(true, final, status, html, null, server, robots);
+                : new WebPage(true, final, status, html, null, server, robots));
         }
         catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
         {
-            return new WebPage(false, url, null, null, $"no answer within {_options.Timeout.TotalSeconds:0} s", null, robots);
+            return Final(new WebPage(false, url, null, null, $"no answer within {_options.Timeout.TotalSeconds:0} s", null, robots));
         }
         catch (HttpRequestException ex)
         {
-            return new WebPage(false, url, null, null, Describe(ex), null, robots);
+            return Final(new WebPage(false, url, null, null, Describe(ex), null, robots));
         }
         catch (Exception ex) when (HttpText.IsUnreadable(ex))
         {
-            return new WebPage(false, url, null, null, HttpText.Unreadable(ex), null, robots);
+            return Final(new WebPage(false, url, null, null, HttpText.Unreadable(ex), null, robots));
         }
         finally
         {
-            _ = ReleaseLaterAsync(gate, robots.Rules.DelayAtLeast(_options.DelayPerHost));
+            turn.LeaveAfter(robots.Rules.DelayAtLeast(_options.DelayPerHost));
         }
+
+        static (WebPage, bool, TimeSpan?) Final(WebPage page) => (page, false, null);
     }
 
     public static string Describe(HttpRequestException ex)
@@ -185,18 +216,6 @@ public sealed class PoliteFetcher
 
     private static string? ServerHeader(HttpResponseMessage response) =>
         response.Headers.TryGetValues("Server", out var values) ? string.Join(' ', values) : null;
-
-    private static async Task ReleaseLaterAsync(SemaphoreSlim gate, TimeSpan delay)
-    {
-        try
-        {
-            await Task.Delay(delay);
-        }
-        finally
-        {
-            gate.Release();
-        }
-    }
 
     private async Task<string> ReadTextAsync(HttpResponseMessage response, CancellationToken cancellationToken)
     {

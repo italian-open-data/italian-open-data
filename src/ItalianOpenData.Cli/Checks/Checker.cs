@@ -3,6 +3,7 @@ using System.Net.Http.Headers;
 using System.Security.Cryptography;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Util;
+using ItalianOpenData.Web;
 using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Checks;
@@ -13,7 +14,8 @@ public sealed class CheckOptions
 
     public TimeSpan DelayPerHost { get; init; } = TimeSpan.FromSeconds(2);
 
-    public int MaxParallelHosts { get; init; } = 3;
+    /// <summary>Hosts visited at once, all providers together: how many of one provider is decided by <see cref="Providers"/>.</summary>
+    public int MaxParallelHosts { get; init; } = 12;
 
     public TimeSpan Timeout { get; init; } = TimeSpan.FromSeconds(30);
 
@@ -46,7 +48,13 @@ public sealed record FetchResult(
     string? ETag,
     DateTimeOffset? LastModified,
     string? FinalUrl,
-    string? Detail);
+    string? Detail)
+{
+    /// <summary>The server asked to slow down (HTTP 429, or 503 with a time to come back).</summary>
+    public bool SlowDown { get; init; }
+
+    public TimeSpan? RetryAfter { get; init; }
+}
 
 public sealed class CheckResult
 {
@@ -61,6 +69,9 @@ public sealed class CheckResult
     /// <summary>Links due in this run (all of them without rotation): more than <see cref="UrlsChecked"/> when the budget ran out.</summary>
     public int UrlsDue { get; init; }
 
+    /// <summary>Of the links due and not checked, those of providers that kept asking to slow down.</summary>
+    public int UrlsRefused { get; init; }
+
     public int UrlsChanged { get; init; }
 
     public IReadOnlyDictionary<Outcome, int> OutcomeCounts { get; init; } = new Dictionary<Outcome, int>();
@@ -68,7 +79,8 @@ public sealed class CheckResult
 
 /// <summary>
 /// Checks every URL referenced by the dataset records. Hosts are visited in parallel (a few at a time),
-/// but each host sees one request at a time with a pause in between, and its robots.txt is respected.
+/// but each host sees one request at a time with a pause in between, each provider a few (<see cref="Providers"/>), and
+/// robots.txt is respected. A provider that keeps asking to slow down is left for the next run.
 /// Files are only held in memory to compute their hash and inspect their content: nothing is saved.
 /// </summary>
 public sealed class Checker
@@ -77,9 +89,11 @@ public sealed class Checker
     private readonly CheckOptions _options;
     private readonly Func<DateTimeOffset> _clock;
     private readonly TextWriter _log;
+    private readonly Providers _providers;
 
-    public Checker(HttpMessageHandler handler, CheckOptions options, Func<DateTimeOffset> clock, TextWriter log)
+    public Checker(HttpMessageHandler handler, CheckOptions options, Func<DateTimeOffset> clock, TextWriter log, Providers? providers = null)
     {
+        _providers = providers ?? new Providers();
         _options = options;
         _clock = clock;
         _log = log;
@@ -135,28 +149,14 @@ public sealed class Checker
             .GroupBy(url => new Uri(url).GetLeftPart(UriPartial.Authority), StringComparer.OrdinalIgnoreCase)
             .ToList();
 
-        var results = new Dictionary<string, (FetchResult Fetch, Inspection? Inspection)>(StringComparer.Ordinal);
-        var gate = new SemaphoreSlim(Math.Max(1, _options.MaxParallelHosts));
-        var tasks = byHost.Select(async host =>
-        {
-            await gate.WaitAsync(cancellationToken).ConfigureAwait(false);
-            try
-            {
-                var hostResults = await CheckHostAsync(host.Key, host.ToList(), declared, previous, cancellationToken).ConfigureAwait(false);
-                lock (results)
-                {
-                    foreach (var (url, result) in hostResults)
-                    {
-                        results[url] = result;
-                    }
-                }
-            }
-            finally
-            {
-                gate.Release();
-            }
-        });
-        await Task.WhenAll(tasks).ConfigureAwait(false);
+        var checkedHosts = await LaneQueue.RunAsync(
+            byHost,
+            host => _providers.LanesAsync(new Uri(host.Key)),
+            Math.Max(1, _options.MaxParallelHosts),
+            host => CheckHostAsync(host.Key, host.ToList(), declared, previous, cancellationToken),
+            skip: host => _providers.IsRefusing(new Uri(host.Key)),
+            stop: Rotation.Stop(_options.Deadline, _clock)).ConfigureAwait(false);
+        var results = checkedHosts.SelectMany(r => r).ToDictionary(r => r.Url, r => r.Result, StringComparer.Ordinal);
 
         var state = BuildState(previous, results, declared.Keys.ToHashSet(StringComparer.Ordinal), startedAt, out var changed);
         var counts = results.Values
@@ -170,12 +170,13 @@ public sealed class Checker
             State = state,
             UrlsChecked = results.Count,
             UrlsDue = selected.Count,
+            UrlsRefused = selected.Count(url => !results.ContainsKey(url) && _providers.IsRefusing(new Uri(url))),
             UrlsChanged = changed,
             OutcomeCounts = counts,
         };
     }
 
-    private async Task<List<(string Url, (FetchResult, Inspection?) Result)>> CheckHostAsync(
+    private async Task<List<(string Url, (FetchResult Fetch, Inspection? Inspection) Result)>> CheckHostAsync(
         string authority,
         List<string> urls,
         IReadOnlyDictionary<string, string?> declared,
@@ -195,12 +196,12 @@ public sealed class Checker
         var stop = Rotation.Stop(_options.Deadline, _clock);
         foreach (var url in urls)
         {
-            if (stop())
+            var uri = new Uri(url);
+            if (stop() || _providers.IsRefusing(uri))
             {
-                break; // the time budget is spent: the rest of this host waits for the next run
+                break; // the time budget is spent, or the provider wants to be left in peace: the rest waits for the next run
             }
 
-            var uri = new Uri(url);
             if (!robots.IsAllowed(uri))
             {
                 _log.WriteLine($"  robots.txt disallows {url}");
@@ -268,8 +269,15 @@ public sealed class Checker
 
     private async Task<FetchResult> FetchWithRetriesAsync(Uri uri, UrlState? prior, CancellationToken cancellationToken)
     {
+        await _providers.PauseAsync(uri, cancellationToken).ConfigureAwait(false);
         var result = await FetchAsync(uri, prior, cancellationToken).ConfigureAwait(false);
-        foreach (var delay in _options.RetryDelays)
+        for (var attempt = 0; result.SlowDown && _providers.SlowDown(uri, attempt, result.RetryAfter); attempt++)
+        {
+            await _providers.PauseAsync(uri, cancellationToken).ConfigureAwait(false);
+            result = await FetchAsync(uri, prior, cancellationToken).ConfigureAwait(false);
+        }
+
+        foreach (var delay in result.SlowDown ? [] : _options.RetryDelays)
         {
             if (result.Outcome is not (Outcome.Timeout or Outcome.ServerError or Outcome.NetworkError))
             {
@@ -319,7 +327,8 @@ public sealed class Checker
 
             if (status is 429 or >= 500)
             {
-                return new FetchResult(Outcome.ServerError, status, null, contentType, null, null, finalUrl, response.ReasonPhrase);
+                var slowDown = Providers.AsksToSlowDown(response, out var retryAfter);
+                return new FetchResult(Outcome.ServerError, status, null, contentType, null, null, finalUrl, response.ReasonPhrase) { SlowDown = slowDown, RetryAfter = retryAfter };
             }
 
             if (status >= 400)

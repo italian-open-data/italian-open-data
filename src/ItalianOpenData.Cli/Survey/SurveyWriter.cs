@@ -96,38 +96,7 @@ public static class SurveyWriter
         sb.AppendLine();
         AppendPlatformTable(sb, all, Names(PlatformKind.Website), e => e.WebsitePlatform, showAdapter: true);
 
-        var todo = all.Where(e => e.Result != EnumText.ToSnake(SurveyClass.KnownPlatform)).ToList();
-        sb.AppendLine("## To study (unknown platform or problems)");
-        sb.AppendLine();
-        if (todo.Count == 0)
-        {
-            sb.AppendLine("Nothing: every surveyed municipality is on a known platform.");
-        }
-        else
-        {
-            sb.AppendLine("| ISTAT | Municipality | Result | Transparency page | Hint | Problem |");
-            sb.AppendLine("|---|---|---|---|---|---|");
-            foreach (var e in todo)
-            {
-                var hint = e.TransparencyPlatform is not null ? $"platform: {e.TransparencyPlatform}"
-                    : e.TransparencyGenerator ?? (e.TransparencyUrl is null ? null : HostOf(e.TransparencyUrl))
-                    ?? (e.WebsiteServer is null ? null : $"server: {e.WebsiteServer}");
-                sb.AppendLine(CultureInfo.InvariantCulture,
-                    $"| {e.IstatCode} | {e.Name} | {e.Result.Replace('_', ' ')} | {Link(e.TransparencyUrl)} | {Cell(hint)} | {Cell(e.Problem)} |");
-            }
-        }
-
-        sb.AppendLine();
-        sb.AppendLine("## All municipalities");
-        sb.AppendLine();
-        sb.AppendLine("| ISTAT | Municipality | Website | Website platform | Transparency platform | Adapter |");
-        sb.AppendLine("|---|---|---|---|---|---|");
-        foreach (var e in all)
-        {
-            sb.AppendLine(CultureInfo.InvariantCulture,
-                $"| {e.IstatCode} | {e.Name} | {Link(e.Website ?? e.WebsiteListed)} | {e.WebsitePlatform ?? "–"} | {e.TransparencyPlatform ?? "–"} | {e.Adapter ?? "–"} |");
-        }
-
+        sb.AppendLine("Municipality by municipality: [`latest.json`](latest.json), and the page \"Why not updated\" of the site for those that could not be read.");
         return sb.ToString();
     }
 
@@ -160,10 +129,4 @@ public static class SurveyWriter
 
     private static string Percent(int n, int total) =>
         total == 0 ? "–" : (100.0 * n / total).ToString("0", CultureInfo.InvariantCulture) + " %";
-
-    private static string HostOf(string url) => Uri.TryCreate(url, UriKind.Absolute, out var u) ? u.Host : url;
-
-    private static string Link(string? url) => url is null ? "–" : $"[{HostOf(url)}]({url.Replace(" ", "%20", StringComparison.Ordinal).Replace(")", "%29", StringComparison.Ordinal)})";
-
-    private static string Cell(string? text) => string.IsNullOrEmpty(text) ? "–" : text.Replace("|", "\\|", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal);
 }

@@ -7942,7 +7942,7 @@ In ordine alfabetico: comuni di dimensione diversa, e censiti in misura diversa,
 
 La provincia di Foggia, tutti i 61 comuni; **Foggia** (grande), **Cerignola** (medio) e
 **Stornara** (piccolo) sono stati censiti prima a mano.
-→ [Sfoglia i territori](territories/)
+→ [Sfoglia i comuni](https://italian-open-data.github.io/italian-open-data/it/municipalities/)
 
 ## Come funziona
 
@@ -7959,10 +7959,10 @@ territories/…/datasets/*.yaml         una scheda per dato (trovata da un progr
         │
         ▼
   iod check      ogni link almeno ogni 7 giorni: funziona? è cambiato? che formato ha davvero?
-  iod score · iod report · iod site
+  iod score · iod site
         │
         ▼
-scores/ · territories/…/README.md · GitHub Pages (inglese e italiano)
+scores/ · GitHub Pages (inglese e italiano)
 ```
 
 Una persona serve solo dove il programma si ferma: una piattaforma senza adattatore (scritto una
@@ -7997,14 +7997,11 @@ internazionale e permettere a chiunque di riusarlo o di contribuire. La document
 tradotta in italiano nella cartella [`docs/it/`](docs/it/):
 
 - [Roadmap](docs/it/ROADMAP.md): i traguardi, dalla raccolta dei dati al gioco e al portale
-- [Archiviazione](docs/it/ARCHIVIAZIONE.md): come saranno conservati i dati, un solo database SQLite per tutti (in costruzione)
+- [Archiviazione](docs/it/ARCHIVIAZIONE.md): come saranno conservati i dati, un solo database SQLite per tutti (in costruzione). L'ultima versione [si può già scaricare](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Piano d'azione](docs/it/PIANO.md)
 - [Metodologia del punteggio](docs/it/METODOLOGIA.md)
 - [Punti aperti](docs/it/PUNTI-APERTI.md): questioni messe da parte per più avanti
 - [Come contribuire](docs/it/CONTRIBUIRE.md): per censire un dato bastano un browser e un file YAML
-
-I report dei comuni sono in inglese, ma usano termini semplici e codici stabili (A01, B03…)
-che si ritrovano nel catalogo, dove ogni voce ha anche il titolo italiano (`title_it`).
 
 ## Licenze
 

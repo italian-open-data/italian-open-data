@@ -10,7 +10,8 @@ public sealed class SurveyOptions
 
     public TimeSpan Timeout { get; init; } = TimeSpan.FromSeconds(25);
 
-    public int MaxParallel { get; init; } = 4;
+    /// <summary>Municipalities visited at once, all providers together: how many of one provider is decided by <see cref="Web.Providers"/>.</summary>
+    public int MaxParallel { get; init; } = 16;
 
     /// <summary>Pages larger than this are cut: a home page never needs more.</summary>
     public int MaxPageBytes { get; init; } = 3 * 1024 * 1024;
@@ -50,7 +51,7 @@ public sealed partial class Surveyor
     private readonly TextWriter _log;
     private readonly Lock _logLock = new();
 
-    public Surveyor(HttpClient client, PlatformCatalog platforms, SurveyOptions options, Func<DateTimeOffset> clock, TextWriter log)
+    public Surveyor(HttpClient client, PlatformCatalog platforms, SurveyOptions options, Func<DateTimeOffset> clock, TextWriter log, Providers? providers = null)
     {
         _client = client;
         _web = new PoliteFetcher(client, new FetcherOptions
@@ -59,7 +60,7 @@ public sealed partial class Surveyor
             DelayPerHost = options.DelayPerHost,
             Timeout = options.Timeout,
             MaxPageBytes = options.MaxPageBytes,
-        });
+        }, providers);
         _platforms = platforms;
         _options = options;
         _clock = clock;
@@ -69,52 +70,43 @@ public sealed partial class Surveyor
     /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
     public async Task<IReadOnlyList<SurveyEntry>> RunAsync(IReadOnlyList<IpaMunicipality> municipalities, CancellationToken cancellationToken, Func<bool>? stop = null)
     {
-        using var gate = new SemaphoreSlim(_options.MaxParallel);
-        var tasks = municipalities.Select(async m =>
+        var entries = await LaneQueue.RunAsync(
+            municipalities,
+            m => HtmlLinks.NormalizeWebsite(m.Website) is { } url ? _web.Providers.LanesAsync(url) : Task.FromResult<IReadOnlyList<Lane>>([]),
+            _options.MaxParallel,
+            m => SurveyAndLogAsync(m, cancellationToken),
+            stop: stop);
+        return entries.OrderBy(e => e.IstatCode, StringComparer.Ordinal).ToList();
+    }
+
+    private async Task<SurveyEntry> SurveyAndLogAsync(IpaMunicipality m, CancellationToken cancellationToken)
+    {
+        SurveyEntry entry;
+        try
         {
-            await gate.WaitAsync(cancellationToken);
-            try
+            entry = await SurveyAsync(m, cancellationToken);
+        }
+        catch (Exception ex) when (ex is not OperationCanceledException || !cancellationToken.IsCancellationRequested)
+        {
+            // A fault of ours on one site must not lose the survey of all the others: recorded, tried again later.
+            entry = new SurveyEntry
             {
-                if (stop?.Invoke() == true)
-                {
-                    return null;
-                }
+                IstatCode = m.IstatCode,
+                Name = m.Name,
+                IpaCode = m.IpaCode,
+                WebsiteListed = m.Website,
+                SurveyedAt = _clock(),
+                Result = EnumText.ToSnake(SurveyClass.WebsiteUnreachable),
+                Problem = $"website: error of the survey itself ({ex.GetType().Name}: {ex.Message})",
+            };
+        }
 
-                SurveyEntry entry;
-                try
-                {
-                    entry = await SurveyAsync(m, cancellationToken);
-                }
-                catch (Exception ex) when (ex is not OperationCanceledException || !cancellationToken.IsCancellationRequested)
-                {
-                    // A fault of ours on one site must not lose the survey of all the others: recorded, tried again later.
-                    entry = new SurveyEntry
-                    {
-                        IstatCode = m.IstatCode,
-                        Name = m.Name,
-                        IpaCode = m.IpaCode,
-                        WebsiteListed = m.Website,
-                        SurveyedAt = _clock(),
-                        Result = EnumText.ToSnake(SurveyClass.WebsiteUnreachable),
-                        Problem = $"website: error of the survey itself ({ex.GetType().Name}: {ex.Message})",
-                    };
-                }
+        lock (_logLock)
+        {
+            _log.WriteLine($"  {entry.IstatCode} {entry.Name,-30} {entry.Result,-22} {entry.TransparencyPlatform ?? "-",-24} {entry.Problem}");
+        }
 
-                lock (_logLock)
-                {
-                    _log.WriteLine($"  {entry.IstatCode} {entry.Name,-30} {entry.Result,-22} {entry.TransparencyPlatform ?? "-",-24} {entry.Problem}");
-                }
-
-                return entry;
-            }
-            finally
-            {
-                gate.Release();
-            }
-        });
-
-        var entries = await Task.WhenAll(tasks);
-        return entries.OfType<SurveyEntry>().OrderBy(e => e.IstatCode, StringComparer.Ordinal).ToList();
+        return entry;
     }
 
     public async Task<SurveyEntry> SurveyAsync(IpaMunicipality municipality, CancellationToken cancellationToken)

@@ -1,0 +1,171 @@
+using System.Collections.Concurrent;
+using System.Net;
+using System.Net.Http.Headers;
+using ItalianOpenData.Checks;
+using ItalianOpenData.Web;
+
+namespace ItalianOpenData.Tests;
+
+public class ProvidersTests
+{
+    private static readonly TimeSpan[] NoPause = [TimeSpan.Zero, TimeSpan.Zero];
+
+    [Theory]
+    [InlineData("avigliana.trasparenza-valutazione-merito.it", "trasparenza-valutazione-merito.it")]
+    [InlineData("WWW.Comune.Cerignola.FG.it", "cerignola.fg.it")]
+    [InlineData("comune.cerignola.fg.it", "cerignola.fg.it")]
+    [InlineData("comune.foggia.it", "foggia.it")]
+    [InlineData("dati.salute.gov.it", "salute.gov.it")]
+    [InlineData("halleyweb.com", "halleyweb.com")]
+    [InlineData("localhost", "localhost")]
+    [InlineData("192.0.2.7", "192.0.2.7")]
+    public void The_domain_is_the_one_somebody_registered(string host, string domain) =>
+        Assert.Equal(domain, Providers.DomainOf(host));
+
+    [Fact]
+    public async Task Different_sites_on_one_server_share_a_queue()
+    {
+        var providers = new Providers(new ProviderOptions { Resolve = _ => Task.FromResult<string?>("192.0.2.7") });
+
+        var a = await providers.LanesAsync(new Uri("https://www.comune.a.to.it/x"));
+        var b = await providers.LanesAsync(new Uri("https://www.comune.b.pv.it/y"));
+
+        Assert.Equal([new Lane("host www.comune.a.to.it", 1), new Lane("domain a.to.it", 3), new Lane("server 192.0.2.7", 3)], a);
+        Assert.Equal(["server 192.0.2.7"], a.Intersect(b).Select(l => l.Key));
+    }
+
+    [Fact]
+    public async Task A_big_provider_never_takes_all_the_places_and_the_others_do_not_wait_for_it()
+    {
+        // 30 municipalities of one vendor come first, then 10 each on its own.
+        var items = Enumerable.Range(0, 30).Select(i => $"vendor {i}").Concat(Enumerable.Range(0, 10).Select(i => $"own {i}")).ToList();
+        var (now, most, mostVendor, vendor) = (0, 0, 0, 0);
+        var order = new ConcurrentQueue<string>();
+        var gate = new Lock();
+
+        var done = await LaneQueue.RunAsync(
+            items,
+            item => Task.FromResult<IReadOnlyList<Lane>>([new Lane(item.StartsWith("vendor", StringComparison.Ordinal) ? "vendor" : item, 3)]),
+            maxParallel: 8,
+            async item =>
+            {
+                var isVendor = item.StartsWith("vendor", StringComparison.Ordinal);
+                lock (gate)
+                {
+                    most = Math.Max(most, ++now);
+                    mostVendor = Math.Max(mostVendor, vendor += isVendor ? 1 : 0);
+                }
+
+                order.Enqueue(item);
+                await Task.Delay(20);
+                lock (gate)
+                {
+                    now--;
+                    vendor -= isVendor ? 1 : 0;
+                }
+
+                return item;
+            });
+
+        Assert.Equal(items.Order(), done.Order());
+        Assert.Equal(3, mostVendor);
+        Assert.Equal(8, most);
+        Assert.Equal(5, order.Take(8).Count(i => i.StartsWith("own", StringComparison.Ordinal)));
+    }
+
+    [Fact]
+    public async Task Once_the_time_is_spent_nothing_else_starts()
+    {
+        var started = 0;
+
+        var done = await LaneQueue.RunAsync(
+            Enumerable.Range(0, 10), _ => Task.FromResult<IReadOnlyList<Lane>>([]), 1, i => Task.FromResult(Interlocked.Increment(ref started)), stop: () => started >= 4);
+
+        Assert.Equal(4, done.Count);
+    }
+
+    /// <summary>Answers "too many requests" to the first requests of a domain (all of them when negative), and counts them.</summary>
+    private sealed class Busy(int refusals, TimeSpan? retryAfter = null) : HttpMessageHandler
+    {
+        private int _refusals = refusals;
+
+        public List<string> Requested { get; } = [];
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            lock (Requested)
+            {
+                if (request.RequestUri!.AbsolutePath == "/robots.txt")
+                {
+                    return Task.FromResult(new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request });
+                }
+
+                Requested.Add(request.RequestUri.AbsoluteUri);
+                var refused = request.RequestUri.Host.EndsWith("vendor.it", StringComparison.Ordinal) && _refusals-- != 0;
+                var response = new HttpResponseMessage(refused ? HttpStatusCode.TooManyRequests : HttpStatusCode.OK) { Content = new StringContent("a;b\n1;2\n"), RequestMessage = request };
+                response.Headers.RetryAfter = refused && retryAfter is { } wait ? new RetryConditionHeaderValue(wait) : null;
+                return Task.FromResult(response);
+            }
+        }
+    }
+
+    private static PoliteFetcher Fetcher(HttpMessageHandler server) =>
+        new(new HttpClient(server), new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }, new Providers(new ProviderOptions { Pauses = NoPause }));
+
+    [Fact]
+    public async Task A_request_is_tried_again_after_the_pause()
+    {
+        var server = new Busy(refusals: 2);
+
+        var page = await Fetcher(server).GetAsync(new Uri("https://a.vendor.it/"), CancellationToken.None);
+
+        Assert.True(page.Ok);
+        Assert.Equal(3, server.Requested.Count);
+    }
+
+    [Fact]
+    public async Task A_provider_that_insists_is_left_in_peace_and_the_others_are_not()
+    {
+        var server = new Busy(refusals: -1);
+        var web = Fetcher(server);
+
+        var first = await web.GetAsync(new Uri("https://a.vendor.it/"), CancellationToken.None);
+        var sibling = await web.GetAsync(new Uri("https://b.vendor.it/"), CancellationToken.None);
+        var other = await web.GetAsync(new Uri("https://www.comune.a.to.it/"), CancellationToken.None);
+
+        Assert.Equal((false, 429), (first.Ok, first.Status!.Value));
+        Assert.Equal((false, 429), (sibling.Ok, sibling.Status!.Value));
+        Assert.True(other.Ok);
+        Assert.Equal(["https://a.vendor.it/", "https://a.vendor.it/", "https://a.vendor.it/", "https://www.comune.a.to.it/"], server.Requested); // b was not even asked
+        Assert.Equal(Util.Reason.RateLimited, Util.Reasons.OfRequest(sibling.Status, sibling.Problem));
+    }
+
+    [Fact]
+    public async Task A_provider_that_asks_for_a_long_wait_is_left_at_once()
+    {
+        var server = new Busy(refusals: -1, TimeSpan.FromHours(1));
+
+        await Fetcher(server).GetAsync(new Uri("https://a.vendor.it/"), CancellationToken.None);
+
+        Assert.Single(server.Requested);
+    }
+
+    [Fact]
+    public async Task The_links_of_a_provider_that_insists_wait_for_the_next_run()
+    {
+        var server = new Busy(refusals: -1);
+        var record = Fixtures.Published(
+            "A02", null, false, ("2025", "https://a.vendor.it/1.csv", "CSV"), ("2025", "https://a.vendor.it/2.csv", "CSV"), ("2025", "https://b.vendor.it/3.csv", "CSV"), ("2025", "https://www.comune.a.to.it/4.csv", "CSV"));
+        var checker = new Checker(
+            server, new CheckOptions { DelayPerHost = TimeSpan.Zero, RetryDelays = [TimeSpan.Zero, TimeSpan.Zero], MaxParallelHosts = 1 },
+            () => new DateTimeOffset(2026, 12, 23, 0, 0, 0, TimeSpan.Zero), TextWriter.Null, new Providers(new ProviderOptions { Pauses = NoPause }));
+
+        var result = await checker.RunAsync(Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), record)), new StateFile(), CancellationToken.None);
+
+        // The one refused is remembered, so that next time the others come first; the rest was not touched.
+        Assert.Equal(["https://a.vendor.it/1.csv", "https://www.comune.a.to.it/4.csv"], result.State.Urls.Keys.Order());
+        Assert.Equal("rate_limited", result.State.Urls["https://a.vendor.it/1.csv"].Reason);
+        Assert.Equal((4, 2, 2), (result.UrlsDue, result.UrlsChecked, result.UrlsRefused));
+        Assert.Equal(3, server.Requested.Count(u => u.Contains("vendor", StringComparison.Ordinal)));
+    }
+}

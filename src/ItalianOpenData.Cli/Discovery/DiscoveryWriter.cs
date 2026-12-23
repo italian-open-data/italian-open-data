@@ -88,127 +88,39 @@ public static class DiscoveryWriter
         sb.AppendLine();
         sb.AppendLine(CultureInfo.InvariantCulture, $"Updated {file.UpdatedAt:yyyy-MM-dd HH:mm} UTC · {file.Municipalities.Count} municipalities · sections map v{file.SectionsVersion}");
         sb.AppendLine();
-        sb.AppendLine("What the platform adapters found, without any human help, in each municipality's *Amministrazione "
-            + "trasparente*. These are **proposals**: a person checks them before they become records.");
+        sb.AppendLine("What the platform adapters found, without any human help, in the *Amministrazione trasparente* of the "
+            + "municipalities. These are **proposals**: a person checks them before they become records. Municipality by municipality: "
+            + "[`latest/`](latest/), one file per province, and the page of each municipality on the site.");
         sb.AppendLine();
-        sb.AppendLine("Each cell shows the latest period found and the formats of its files. "
-            + "`∅` the section exists but is empty · `≠` it lists publications, none of this dataset · "
-            + "`?` the section page could not be read · `–` no section with that name · `(no period)` found, but the titles do not say the period · "
-            + "`*` one publication for the whole year where the dataset expects quarters.");
+        var read = file.Municipalities.Where(m => m.Problem is null).ToList();
+        var searches = read.SelectMany(m => m.Datasets).ToList();
+        var found = searches.Count(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found));
+        sb.AppendLine(CultureInfo.InvariantCulture, $"Municipalities read: **{read.Count}** of {file.Municipalities.Count} tried. Found: **{found}** of {searches.Count} dataset searches.");
         sb.AppendLine();
 
-        sb.Append("| Municipality |");
+        sb.AppendLine("## By dataset");
+        sb.AppendLine();
+        sb.AppendLine("| Dataset | Found | Section empty | No such publication | Section unreadable | No such section |");
+        sb.AppendLine("|---|---:|---:|---:|---:|---:|");
         foreach (var id in ids)
         {
-            sb.Append(' ').Append(id).Append(" |");
+            var outcomes = searches.Where(d => d.Dataset == id).CountBy(d => d.Outcome).ToDictionary(o => o.Key, o => o.Value, StringComparer.Ordinal);
+            var title = Escape(catalog.Dataset(id)?.TitleIt ?? catalog.Dataset(id)?.Title ?? string.Empty);
+            int Of(DiscoveryOutcome outcome) => outcomes.GetValueOrDefault(EnumText.ToSnake(outcome));
+            sb.AppendLine(CultureInfo.InvariantCulture, $"| {id} {title} | {Of(DiscoveryOutcome.Found)} | {Of(DiscoveryOutcome.SectionEmpty)} | {Of(DiscoveryOutcome.NoMatchingItems)} | {Of(DiscoveryOutcome.SectionUnreadable)} | {Of(DiscoveryOutcome.SectionNotFound)} |");
         }
 
         sb.AppendLine();
-        sb.Append("|---|").Append(string.Concat(Enumerable.Repeat("---|", ids.Count))).AppendLine();
-        foreach (var m in file.Municipalities)
+        sb.AppendLine("## By platform");
+        sb.AppendLine();
+        sb.AppendLine("| Platform | Municipalities tried | Not read at the last try |");
+        sb.AppendLine("|---|---:|---:|");
+        foreach (var platform in file.Municipalities.GroupBy(m => m.Platform, StringComparer.Ordinal).OrderByDescending(g => g.Count()).ThenBy(g => g.Key, StringComparer.Ordinal))
         {
-            sb.Append("| ").Append(m.Name).Append(" |");
-            if (m.Problem is not null)
-            {
-                sb.Append(' ').Append(Escape(m.Problem)).Append(" |").Append(string.Concat(Enumerable.Repeat(" |", Math.Max(0, ids.Count - 1)))).AppendLine();
-                continue;
-            }
-
-            foreach (var id in ids)
-            {
-                var d = m.Datasets.FirstOrDefault(x => x.Dataset == id);
-                sb.Append(' ').Append(d is null ? "" : Cell(d)).Append(" |");
-            }
-
-            sb.AppendLine();
-        }
-
-        sb.AppendLine();
-        var found = file.Municipalities.SelectMany(m => m.Datasets).Count(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found));
-        var total = file.Municipalities.Where(m => m.Problem is null).Sum(m => m.Datasets.Count);
-        sb.AppendLine(CultureInfo.InvariantCulture, $"Found: **{found}** of {total} dataset searches.");
-        sb.AppendLine();
-        sb.AppendLine("Datasets: " + string.Join(" · ", ids.Select(id => $"{id} {catalog.Dataset(id)?.TitleIt ?? catalog.Dataset(id)?.Title}")));
-        sb.AppendLine();
-
-        sb.AppendLine("## Details");
-        foreach (var m in file.Municipalities.Where(m => m.Problem is null))
-        {
-            sb.AppendLine();
-            sb.AppendLine(CultureInfo.InvariantCulture, $"### {m.Name} ({m.IstatCode})");
-            sb.AppendLine();
-            sb.AppendLine(CultureInfo.InvariantCulture, $"Platform `{m.Platform}` · [Amministrazione trasparente]({m.TransparencyUrl})");
-            sb.AppendLine();
-            foreach (var d in m.Datasets.Where(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found)))
-            {
-                var section = d.SectionUrls.FirstOrDefault();
-                sb.AppendLine(CultureInfo.InvariantCulture, $"- **{d.Dataset}** {catalog.Dataset(d.Dataset)?.TitleIt} ([section]({section}))");
-                foreach (var e in d.Editions)
-                {
-                    var period = e.WholeYear ? $"{e.Period} (whole year)" : e.Period;
-                    var missing = e.FilesNotLoaded > 0 ? $"; files of {e.FilesNotLoaded} publications not loaded (request budget)" : "";
-                    if (e.Withheld)
-                    {
-                        sb.AppendLine(CultureInfo.InvariantCulture, $"  - {period}: {e.ItemCount} publications (titles withheld: they name people){missing}");
-                        continue;
-                    }
-
-                    var docs = e.Items.SelectMany(i => i.Documents).ToList();
-                    var formats = string.Join(", ", docs.Select(x => x.Format ?? "?").Distinct());
-                    var titles = string.Join(" · ", e.Items.Select(i => i.Title).Distinct().Take(3));
-                    sb.AppendLine(CultureInfo.InvariantCulture, $"  - {period}: {Escape(titles)} — {docs.Count} files{(formats.Length > 0 ? $" ({formats})" : "")}{missing}");
-                }
-
-                if (d.WithoutPeriodWithheld > 0)
-                {
-                    sb.AppendLine(CultureInfo.InvariantCulture, $"  - {d.WithoutPeriodWithheld} publications without a period in the title (titles withheld: they name people)");
-                }
-
-                if (d.WithheldFormats.Count > 0)
-                {
-                    sb.AppendLine(CultureInfo.InvariantCulture, $"  - formats: {string.Join(", ", d.WithheldFormats)}");
-                }
-
-                if (d.WithoutPeriod.Count > 0)
-                {
-                    sb.AppendLine(CultureInfo.InvariantCulture, $"  - without a period in the title: {Escape(string.Join(" · ", d.WithoutPeriod.Take(3)))}{(d.WithoutPeriod.Count > 3 ? " …" : "")}");
-                }
-
-                if (d.Note is not null)
-                {
-                    sb.AppendLine(CultureInfo.InvariantCulture, $"  - note: {d.Note}");
-                }
-            }
+            sb.AppendLine(CultureInfo.InvariantCulture, $"| `{platform.Key}` | {platform.Count()} | {platform.Count(m => m.Problem is not null)} |");
         }
 
         return sb.ToString();
-    }
-
-    private static string Cell(DatasetDiscovery d)
-    {
-        if (d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found))
-        {
-            var latest = d.Editions.FirstOrDefault();
-            if (latest is null)
-            {
-                return "(no period)";
-            }
-
-            var formats = latest.Withheld
-                ? d.WithheldFormats.Where(f => f != "?")
-                : latest.Items.SelectMany(i => i.Documents).Select(x => x.Format).Where(f => f is not null).Distinct().Order(StringComparer.Ordinal)!;
-            var joined = string.Join("+", formats);
-            var period = latest.WholeYear ? $"{latest.Period}*" : latest.Period;
-            return joined.Length == 0 ? $"**{period}**" : $"**{period}** {joined}";
-        }
-
-        return d.Outcome switch
-        {
-            "section_empty" => "∅",
-            "no_matching_items" => "≠",
-            "section_unreadable" => "?",
-            _ => "–",
-        };
     }
 
     private static string Escape(string text) => text.Replace("|", "\\|", StringComparison.Ordinal);

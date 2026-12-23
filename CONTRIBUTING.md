@@ -74,7 +74,7 @@ using the schemas in `schema/`.
 - **Never** link or copy files with personal data beyond what the municipality itself publishes
   by law; never touch the *albo pretorio*.
 - Link the official source, not a copy on another website.
-- Do not edit generated files (`README.md` in the territories, `observations/`, `state/`, `scores/`).
+- Do not edit generated files (`observations/`, `state/`, `scores/`).
 
 ## Add a municipality
 
