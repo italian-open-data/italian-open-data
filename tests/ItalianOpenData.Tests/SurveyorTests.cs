@@ -1,6 +1,7 @@
 using System.Net;
 using System.Text;
 using ItalianOpenData.Survey;
+using ItalianOpenData.Web;
 using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Tests;
@@ -54,6 +55,27 @@ public class SurveyorTests
         var surveyor = new Surveyor(client, Catalog(), new SurveyOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero, DnsOverHttps = null, KnownTransparency = known is null ? [] : new Dictionary<string, Uri> { ["110099"] = new(known) } },
             () => new DateTimeOffset(2026, 12, 17, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
         return Assert.Single(await surveyor.RunAsync([new IpaMunicipality("110099", "Esempio", "c_x", Site)], CancellationToken.None));
+    }
+
+    private sealed class AlwaysBusy : HttpMessageHandler
+    {
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) =>
+            Task.FromResult(new HttpResponseMessage(request.RequestUri!.AbsolutePath == "/robots.txt" ? HttpStatusCode.NotFound : HttpStatusCode.TooManyRequests) { RequestMessage = request });
+    }
+
+    [Fact]
+    public async Task The_sites_of_a_provider_that_keeps_asking_to_slow_down_are_left_for_the_next_run()
+    {
+        using var client = new HttpClient(new AlwaysBusy());
+        var providers = new Providers(new ProviderOptions { Pauses = [TimeSpan.Zero] });
+        var surveyor = new Surveyor(client, Catalog(), new SurveyOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero, DnsOverHttps = null, MaxParallel = 1 },
+            () => new DateTimeOffset(2026, 12, 23, 0, 0, 0, TimeSpan.Zero), TextWriter.Null, providers);
+
+        var entries = await surveyor.RunAsync(
+            [new IpaMunicipality("110001", "Primo", "c_a", "https://primo.fornitore.it/"), new IpaMunicipality("110002", "Secondo", "c_b", "https://secondo.fornitore.it/")], CancellationToken.None);
+
+        // Only the one that was asked has a failure to remember.
+        Assert.Equal(["110001"], entries.Select(e => e.IstatCode));
     }
 
     [Fact]
