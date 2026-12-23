@@ -20,9 +20,19 @@
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
 # Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
-version: "0.10"
+version: "0.11"
 platforms:
   # --- Amministrazione Trasparente ---
+  - id: actagov
+    name: ActaGov / ActaCivic (ActaInfo)
+    kind: transparency
+    # <comune>.accessocivico.it, .entetrasparente.it, .accessopa.it: provinces of Teramo and Pescara above all. Every
+    # section has its list as JSON, one click from the page. First: its pages link the albo of other vendors (Halley).
+    adapter: available
+    match_host: ['(^|\.)(accessocivico|entetrasparente|accessopa)\.it$']
+    match_html: ['content="ActaGov"']
+    seen_in: Tortoreto, Roseto degli Abruzzi, Elice, Mosciano Sant'Angelo, Cepagatti
+
   - id: comweb
     name: ComWeb (epublic.it, Siscom)
     kind: transparency
@@ -153,6 +163,15 @@ platforms:
     match_html: ['openpa_bootstrapitalia']
     match_dns: ['^opencity[0-9a-z]*\.b-cdn\.net$']
     seen_in: Rovereto, Udine, Dro, Fusignano, Sorso; closed at Molfetta, Noci, Casamassima
+
+  - id: myportal-veneto
+    name: MyPortal (Veneto Region)
+    kind: transparency
+    # The section kept on the site itself, /amministrazionetrasparente: pages built by JavaScript, contents from the site's
+    # public API. No robots.txt. The version of Emilia-Romagna forbids /myportal/, where its contents are: closed.
+    adapter: available
+    match_html: ['<title>myPortal |']
+    seen_in: Treviso, Belluno, Bassano del Grappa, Thiene, Motta di Livenza, Corbola
 
   - id: dg-egov
     name: DG eGov PA

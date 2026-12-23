@@ -84,6 +84,9 @@ public interface ITransparencyAdapter
     /// </summary>
     Uri? OtherRoot(Uri transparencyUrl) => null;
 
+    /// <summary>The index, for a portal whose first page has no link a program can follow; the page itself for the others.</summary>
+    Task<WebPage> IndexAsync(PoliteFetcher web, WebPage root, CancellationToken cancellationToken) => Task.FromResult(root);
+
     Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken);
 
     /// <summary>The same, for adapters that compare a section with the index of the portal.</summary>

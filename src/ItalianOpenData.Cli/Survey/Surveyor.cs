@@ -185,8 +185,13 @@ public sealed partial class Surveyor
 
         // 2. The link to "Amministrazione trasparente"; failing that, any link to a known vendor's portal.
         var links = PortalAnchors(home.Html!, home.FinalUrl!);
-        var fromHome = HtmlLinks.FindTransparencyLink(links, home.FinalUrl!) ?? KnownPortalLinks(links).FirstOrDefault().Url;
         var known = _options.KnownTransparency.GetValueOrDefault(municipality.IstatCode);
+        var fromHome = HtmlLinks.FindTransparencyLink(links, home.FinalUrl!) ?? KnownPortalLinks(links).FirstOrDefault().Url;
+        if (fromHome is null && known is null)
+        {
+            fromHome = HtmlLinks.FindTransparencyLink(await ScriptHome.LinksAsync(_web, home.Html!, home.FinalUrl!, cancellationToken), home.FinalUrl!);
+        }
+
         if (known is not null && _platforms.IsVendorSite(known))
         {
             known = null;
@@ -204,6 +209,13 @@ public sealed partial class Surveyor
             {
                 transparency = own.FinalUrl!;
             }
+        }
+
+        if (transparency is null && ScriptHome.ContentAddress(home.Html!, home.FinalUrl!) is { } content && home.Robots?.Rules.IsAllowed(content) == false)
+        {
+            entry.Result = EnumText.ToSnake(SurveyClass.RobotsBlocked);
+            entry.Problem = $"website: robots.txt forbids automated access to the site's content ({content.AbsolutePath})";
+            return entry;
         }
 
         if (transparency is null)

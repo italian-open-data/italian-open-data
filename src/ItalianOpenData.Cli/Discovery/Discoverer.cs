@@ -166,6 +166,11 @@ public sealed partial class Discoverer
         var run = new Run(this, adapter);
         result.TransparencyUrl = root.AbsoluteUri;
         var rootPage = await run.PageAsync(root, cancellationToken);
+        if (rootPage.Ok)
+        {
+            rootPage = await adapter.IndexAsync(_web, rootPage, cancellationToken);
+        }
+
         if (!rootPage.Ok)
         {
             result.Problem = $"transparency root: {rootPage.Problem}{(AsksForLogin(rootPage.FinalUrl) ? " (it asks for a login)" : string.Empty)}";

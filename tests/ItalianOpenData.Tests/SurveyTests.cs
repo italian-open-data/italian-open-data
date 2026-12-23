@@ -206,6 +206,30 @@ public class HtmlLinksTests
         Assert.Equal("Amm. trasparente", links[1].Text);
     }
 
+    [Theory]
+    [InlineData("Amministrazione trasparente", "/web/albo/menu-trasparenza", false)]
+    [InlineData("Amministrazione Trasparente", "/home/albo-atti/Amministrazione-Trasparente-dal-08.08.2024.html", false)]
+    [InlineData("Albo pretorio e Amministrazione trasparente", "/amministrazione-trasparente", false)]
+    [InlineData("Albo e trasparenza", "/albo_online/trasparenza", true)]
+    [InlineData("Albo pretorio", "/trasparenza", true)]
+    [InlineData("Amministrazione trasparente", "/web/trasparenza/albo-pretorio", true)]
+    [InlineData("Atti", "/web/albo/menu-trasparenza", true)]
+    public void The_albo_pretorio_is_told_from_the_transparency_section_near_it(string text, string path, bool albo) =>
+        Assert.Equal(albo, HtmlLinks.IsAlboPretorio(new HtmlLink(text, new Uri(Home, path))));
+
+    [Theory]
+    [InlineData("Amministrazione trasparente fino al 30/06/2025", "Amministrazione trasparente dal 01/07/2025")]
+    [InlineData("Amministrazione trasparente", "Amministrazione Trasparente dal 01.12.2026")]
+    [InlineData("Amministrazione trasparente (archivio)", "Amministrazione trasparente del Comune, pagina principale")]
+    [InlineData("Amministrazione trasparente dal 2013 al 2020", "Amministrazione Trasparente NUOVO (dal 01-01-2020)")]
+    [InlineData("Amministrazione trasparente e altre informazioni", "Amministrazione trasparente")]
+    public void Of_two_transparency_links_the_current_one_is_chosen(string other, string current)
+    {
+        var links = HtmlLinks.Anchors($"""<a href="/old">{other}</a><a href="/now">{current}</a>""", Home);
+
+        Assert.Equal("/now", HtmlLinks.FindTransparencyLink(links, Home)?.AbsolutePath);
+    }
+
     [Fact]
     public void Finds_the_transparency_link_shortest_text_first_and_never_the_page_itself()
     {

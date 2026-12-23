@@ -14,6 +14,9 @@ public sealed class FetcherOptions
     /// <summary>Pages larger than this are cut. MyCity writes the whole index in every page: 3.3 MB before the attachments.</summary>
     public int MaxPageBytes { get; init; } = 6 * 1024 * 1024;
 
+    /// <summary>For the script of a site built by JavaScript, which holds its menus: up to 16 MB, about a tenth of it compressed.</summary>
+    public int MaxScriptBytes { get; init; } = 24 * 1024 * 1024;
+
     public required string UserAgent { get; init; }
 }
 
@@ -104,6 +107,10 @@ public sealed class PoliteFetcher
         return page;
     }
 
+    /// <summary>Downloads the text of a script, or the data, a page asks for: same rules as a page, with room for a larger one.</summary>
+    public Task<WebPage> GetScriptAsync(Uri url, CancellationToken cancellationToken) =>
+        SendAsync(url, () => new HttpRequestMessage(HttpMethod.Get, url) { Headers = { { "Accept", "application/json,*/*;q=0.8" } } }, cancellationToken, _options.MaxScriptBytes);
+
     /// <summary>
     /// Submits a page's public search form, as a person does with its button: same rules as <see cref="GetAsync"/>
     /// (robots.txt, one request at a time per host, the pause between requests). Only for forms that need no login.
@@ -114,7 +121,7 @@ public sealed class PoliteFetcher
         return SendAsync(url, () => new HttpRequestMessage(HttpMethod.Post, url) { Content = new FormUrlEncodedContent(body) }, cancellationToken);
     }
 
-    private async Task<WebPage> SendAsync(Uri url, Func<HttpRequestMessage> make, CancellationToken cancellationToken)
+    private async Task<WebPage> SendAsync(Uri url, Func<HttpRequestMessage> make, CancellationToken cancellationToken, int? maxBytes = null)
     {
         var robots = await _robots.GetOrAdd($"{url.Scheme}://{url.Authority}", _ => FetchRobotsAsync(url, cancellationToken));
         if (!robots.Rules.IsAllowed(url))
@@ -129,7 +136,7 @@ public sealed class PoliteFetcher
                 return new WebPage(false, url, 429, null, "HTTP 429 (the provider keeps asking to slow down: left for the next run)", robots.Server, robots);
             }
 
-            var (page, slowDown, retryAfter) = await SendOnceAsync(url, make, robots, cancellationToken);
+            var (page, slowDown, retryAfter) = await SendOnceAsync(url, make, robots, maxBytes ?? _options.MaxPageBytes, cancellationToken);
             if (!slowDown || !_providers.SlowDown(url, attempt, retryAfter))
             {
                 return page;
@@ -140,7 +147,7 @@ public sealed class PoliteFetcher
     }
 
     /// <summary>One request, in its turn; and whether the answer was to slow down.</summary>
-    private async Task<(WebPage Page, bool SlowDown, TimeSpan? RetryAfter)> SendOnceAsync(Uri url, Func<HttpRequestMessage> make, RobotsInfo robots, CancellationToken cancellationToken)
+    private async Task<(WebPage Page, bool SlowDown, TimeSpan? RetryAfter)> SendOnceAsync(Uri url, Func<HttpRequestMessage> make, RobotsInfo robots, int maxBytes, CancellationToken cancellationToken)
     {
         var turn = await _providers.EnterAsync(url, cancellationToken);
         try
@@ -154,7 +161,11 @@ public sealed class PoliteFetcher
             timeout.CancelAfter(_options.Timeout);
             using var request = make();
             request.Headers.TryAddWithoutValidation("User-Agent", _options.UserAgent);
-            request.Headers.TryAddWithoutValidation("Accept", "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5");
+            if (request.Headers.Accept.Count == 0)
+            {
+                request.Headers.TryAddWithoutValidation("Accept", "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5");
+            }
+
             request.Headers.TryAddWithoutValidation("Accept-Language", "it-IT,it;q=0.9");
             using var response = await _client.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token);
             var final = response.RequestMessage?.RequestUri ?? url;
@@ -177,7 +188,7 @@ public sealed class PoliteFetcher
                 return Final(new WebPage(true, final, status, string.Empty, null, server, robots) { FileFormat = format });
             }
 
-            var html = await ReadTextAsync(response, timeout.Token);
+            var html = await ReadTextAsync(response, maxBytes, timeout.Token);
             return Final(HtmlLinks.IsBotChallenge(html)
                 ? new WebPage(false, final, status, null, "anti-bot challenge page instead of content (retry later)", server, robots)
                 : new WebPage(true, final, status, html, null, server, robots));
@@ -217,10 +228,10 @@ public sealed class PoliteFetcher
     private static string? ServerHeader(HttpResponseMessage response) =>
         response.Headers.TryGetValues("Server", out var values) ? string.Join(' ', values) : null;
 
-    private async Task<string> ReadTextAsync(HttpResponseMessage response, CancellationToken cancellationToken)
+    private async Task<string> ReadTextAsync(HttpResponseMessage response, int maxBytes, CancellationToken cancellationToken)
     {
         await using var stream = await response.Content.ReadAsStreamAsync(cancellationToken);
-        var buffer = new byte[_options.MaxPageBytes];
+        var buffer = new byte[maxBytes];
         var total = 0;
         int read;
         while (total < buffer.Length && (read = await stream.ReadAsync(buffer.AsMemory(total), cancellationToken)) > 0)

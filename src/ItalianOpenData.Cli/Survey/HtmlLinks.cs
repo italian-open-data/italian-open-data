@@ -133,12 +133,22 @@ public static partial class HtmlLinks
         var byText = links.Where(l => TransparencyTextRegex().IsMatch(l.Text) && NotSelf(l)).ToList();
         if (byText.Count > 0)
         {
-            // Prefer a link that leaves the page's own site area less ambiguously: the shortest text is usually the menu entry.
-            return byText.OrderBy(l => l.Text.Length).First().Url;
+            // Two links when the municipality has changed portal: "dal 01.12.2026" is the current one, "fino al 30.11.2026" the
+            // archive. Otherwise the shortest text, usually the menu entry.
+            return byText.OrderBy(l => Age(l.Text)).ThenBy(l => l.Text.Length).First().Url;
         }
 
         return links.FirstOrDefault(l => TransparencyHrefRegex().IsMatch(l.Url.AbsoluteUri) && NotSelf(l)).Url;
     }
+
+    /// <summary>0 for the section "from" a date, 2 for the one "until" a date or an archive, 1 for the others.</summary>
+    private static int Age(string text) => ArchiveRegex().IsMatch(text) ? 2 : SinceRegex().IsMatch(text) ? 0 : 1;
+
+    [GeneratedRegex(@"\bfino\s+al\b|\barchivio\b|\bstoric[oa]\b|\bprecedente\b|\bvecchi[oa]\b|\bdal\b.*\d.*\bal\b.*\d|\bante\b|\bprima\s+del\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex ArchiveRegex();
+
+    [GeneratedRegex(@"\bdal(?:l'anno)?\s+(?:\d|[a-z]+\s+20\d\d)|\bnuov[oa]\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex SinceRegex();
 
     /// <summary>A link whose text says "Amministrazione trasparente".</summary>
     public static bool IsTransparency(HtmlLink link) => TransparencyTextRegex().IsMatch(link.Text);
@@ -156,9 +166,24 @@ public static partial class HtmlLinks
     [GeneratedRegex(@"(?:^|\.)(?:facebook|twitter|x|whatsapp|telegram|t|linkedin|pinterest|instagram)\.(?:com|me|org)$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex ShareRegex();
 
-    /// <summary>A link to the albo pretorio (by its address or its text): the project never reads it.</summary>
-    public static bool IsAlboPretorio(HtmlLink link) =>
-        AlboRegex().IsMatch(Uri.UnescapeDataString(link.Url.AbsolutePath)) || AlboRegex().IsMatch(link.Text);
+    /// <summary>
+    /// A link to the albo pretorio (by its address or its text): the project never reads it. An address that ends with the
+    /// transparency section is that section, even below a folder of the albo ("Amministrazione trasparente" →
+    /// <c>/web/albo/menu-trasparenza</c>) or named with it ("Albo pretorio e Amministrazione trasparente" →
+    /// <c>/amministrazione-trasparente</c>).
+    /// </summary>
+    public static bool IsAlboPretorio(HtmlLink link)
+    {
+        var path = Uri.UnescapeDataString(link.Url.AbsolutePath);
+        var (inPath, inText) = (AlboRegex().IsMatch(path), AlboRegex().IsMatch(link.Text));
+        var page = path.TrimEnd('/')[(path.TrimEnd('/').LastIndexOf('/') + 1)..];
+        if (AlboRegex().IsMatch(page) || !TransparencyHrefRegex().IsMatch(page))
+        {
+            return inPath || inText;
+        }
+
+        return inPath ? inText || !TransparencyTextRegex().IsMatch(link.Text) : inText && !page.StartsWith("amministrazione", StringComparison.OrdinalIgnoreCase);
+    }
 
     [GeneratedRegex(@"albo[\s_-]*(?:pretorio|on[\s_-]*line)|\balbo\b|/albo", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex AlboRegex();

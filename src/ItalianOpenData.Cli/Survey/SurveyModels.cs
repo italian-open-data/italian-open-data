@@ -142,9 +142,9 @@ public static class SurveyReasons
     public static Util.Attempt Attempt(this SurveyEntry entry) => new(entry.SurveyedAt, entry.ReasonOf(), entry.Failures);
 
     /// <summary>
-    /// The last attempt as the rotation sees it: none (due at once) when the catalog has changed since, for an unknown platform
-    /// and for one whose adapter then recognised nothing on the site (<paramref name="misread"/>): it may be another one.
+    /// The last attempt as the rotation sees it: none (due at once) when the catalog has changed since, for an unknown platform,
+    /// for a home page without the link and for a platform whose adapter then recognised nothing on the site (<paramref name="misread"/>): it may be another one.
     /// </summary>
     public static Util.Attempt? Attempt(this SurveyEntry entry, string platformsVersion, bool misread = false) =>
-        (misread || entry.ReasonOf() == Util.Reason.UnknownPlatform) && entry.PlatformsVersion != platformsVersion ? null : entry.Attempt();
+        (misread || entry.ReasonOf() is Util.Reason.UnknownPlatform or Util.Reason.NoTransparencyLink) && entry.PlatformsVersion != platformsVersion ? null : entry.Attempt();
 }

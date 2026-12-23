@@ -16,7 +16,7 @@ public class SurveyorTests
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
         {
             var response = pages.TryGetValue(request.RequestUri!.AbsoluteUri, out var html)
-                ? new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(html, Encoding.UTF8, "text/html") }
+                ? new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(html, Encoding.UTF8, request.RequestUri.AbsolutePath == "/robots.txt" ? "text/plain" : "text/html") }
                 : new HttpResponseMessage(HttpStatusCode.NotFound) { Content = new StringContent("not found") };
             response.RequestMessage = request;
             return Task.FromResult(response);
@@ -76,6 +76,71 @@ public class SurveyorTests
 
         // Only the one that was asked has a failure to remember.
         Assert.Equal(["110001"], entries.Select(e => e.IstatCode));
+    }
+
+    private const string Portal = "https://sol.example.net/portale/trasparenza/trasparenzaamministrativa.aspx";
+
+    private const string MyPortal = """<html><head><title>myPortal | Comune</title></head><body><script src="/build.js"></script></body></html>""";
+
+    [Fact]
+    public async Task The_link_of_a_myportal_site_is_read_from_its_script()
+    {
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = MyPortal,
+            [Site + "build.js"] = $$"""
+                x={items:[{dataElement:"other-link",url:"https://old.example.net/trasparenza",label:"Amministrazione trasparente"},
+                {dataElement:"other-link",url:"{{Portal}}",label:"Amministrazione Trasparente dal 01.12.2026"},{url:"/albo",label:"Albo pretorio"}]}
+                """.Replace("\n", string.Empty, StringComparison.Ordinal),
+            [Portal] = "<html><body>portale</body></html>",
+        });
+
+        Assert.Equal(("known_platform", "apkappa-hypersic", Portal), (entry.Result, entry.TransparencyPlatform, entry.TransparencyUrl));
+    }
+
+    [Theory]
+    [InlineData("""{"@id":"https:\u002F\u002Fwww.comune.esempio.bt.it\u002Fx","@type":"Document","title":"Altro"},{"@id":"https:\u002F\u002Fwww.comune.esempio.bt.it\u002Fat","@type":"Link","remoteUrl":"PORTAL","title":"Amministrazione Trasparente"}""")]
+    [InlineData("""{"text":{"data":"\u003Cli\u003E\u003Ca href=\"PORTAL\"\u003EAmministrazione trasparente (dal 9\u002F3\u002F26)\u003C\u002Fa\u003E\u003Ca href=\"https:\u002F\u002Fold.example.org\u002Ftrasparenza\"\u003EAmministrazione trasparente (fino al 8\u002F3\u002F26)\u003C\u002Fa\u003E"}}""")]
+    public async Task The_link_of_a_volto_site_is_read_from_the_data_in_the_page(string data)
+    {
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = $"<html><body><a href=\"/novita\">Novità</a><script>window.__data={data.Replace("PORTAL", Portal.Replace("/", "\\u002F", StringComparison.Ordinal), StringComparison.Ordinal)};</script></body></html>",
+            [Portal] = "<html><body>portale</body></html>",
+        });
+
+        Assert.Equal(("known_platform", Portal), (entry.Result, entry.TransparencyUrl));
+    }
+
+    [Theory]
+    [InlineData("https://login.comune.esempio.bt.it/backend/", "known_platform")]
+    [InlineData("https://elsewhere.example.org/backend/", "no_transparency_link")] // not the municipality's: not asked
+    public async Task The_link_of_an_actainfo_site_is_read_from_its_public_data(string backend, string expected)
+    {
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = """<html><body><div id="root"></div><script src="/env.js"></script></body></html>""",
+            [Site + "env.js"] = $$"""window.env = { AUTH_BACKEND_BASE_URL:   "{{backend}}" }""",
+            [backend + "api/organization/"] = $$"""[{"id":1,"amm_trasp_link":"{{Portal}}"}]""",
+            [Portal] = "<html><body>portale</body></html>",
+        });
+
+        Assert.Equal(expected, entry.Result);
+    }
+
+    [Theory]
+    [InlineData("""<script src="/x/myportal/cookie/cookieconsent-myportal-init.js"></script>""", "/myportal/", "robots_blocked")]
+    [InlineData("<kprt-root></kprt-root><script src=\"main.js\"></script>", "/kapi", "robots_blocked")]
+    [InlineData("<kprt-root></kprt-root><script src=\"main.js\"></script>", "/other", "no_transparency_link")]
+    public async Task A_site_whose_content_is_forbidden_is_closed_and_not_without_a_link(string body, string forbidden, string expected)
+    {
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = $"<html><body>{body}</body></html>",
+            [Site + "robots.txt"] = $"User-agent: *\nDisallow: {forbidden}\n",
+        });
+
+        Assert.Equal(expected, entry.Result);
     }
 
     [Fact]
