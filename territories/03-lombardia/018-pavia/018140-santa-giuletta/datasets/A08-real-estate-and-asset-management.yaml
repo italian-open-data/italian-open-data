@@ -3,14 +3,18 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Giuletta"
+landing_page: https://www.comune.santagiuletta.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/patrimonio-immobiliare-2018-pdf-337661-31-1685-b1447f11b6199f950fe85a39e3db5b19
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. 2 more publications whose title gives no period, e.g. 'Beni Ente'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

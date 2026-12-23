@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pralboino"
+landing_page: https://www.comune.pralboino.bs.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/1380/30442/1/e8dd168a7e38d10b3f83a5c5611928c8.PDF/file/29_Parametri_enti_strutturalmente_deficitari_2025.PDF
+        declared_format: PDF
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/1380/30442/1/9cc2a8b0b823a9d266f575d059d8815e.PDF/file/12_Elenco_analitico_delle_risorse_destinate_agli_investimenti_-_Allegato_a3_2025.PDF
+        declared_format: PDF
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/1380/30442/1/e62ee5df96640a3c35044beecfef3353.PDF/file/23_Conto_terzi_e_partite_di_giro_per_macroaggregati_2025.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/1327/29196/1/f8e47d534725d9988d8be355d5813341.pdf/file/attestazione%2Bdebiti%2Bfuori%2Bbilancio%2BEnrica%2BCosio.pdf
+        declared_format: PDF
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/1327/29196/1/22667531ef613435f67ff1b638f569bd.pdf/file/attestazione%2Bdebiti%2Bfuori%2Bbilancio%2B-%2BLuca%2BFacchetti.pdf
+        declared_format: PDF
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/1327/29196/1/47ed9d9c0e762661c77fdd70edcfb259.PDF/file/Delibera%2BCC%2B5%2Bdel%2B2025%2BApprovazione%2Brendiconto%2Bdella%2Bgestione%2Bper%2Bl%2527esercizio%2Bfinanziario%2B2024.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/1243/27258/2/8e98f559c42bc625eeddbf216b09c60e.PDF/file/INDICATORI%2BENTRATE%2BE%2BCAPACITA%2BRISCOSSIONE.PDF
+        declared_format: PDF
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/1243/27258/2/86b156719fe0358d7f26cf3a46a84547.PDF/file/INDICATORI%2BSPESE%2BE%2BCAPACITA%2BPAGAMENTO.PDF
+        declared_format: PDF
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/1243/27258/2/9c7326c4e20389da3db87cc24b15da62.PDF/file/PIANO%2BDEGLI%2BINDICATORI%2BSINTETICI.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

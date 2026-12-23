@@ -3,14 +3,24 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre Beretti e Castellaro"
+landing_page: https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/attestazione-444392-31-1297-44d769f52a71573a4b6851359d410450
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/griglia-di-rilevazione-245341-31-1297-dcf528bd125bfdef560e08c5dc17d2ff
+        declared_format: PDF
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/allegato-2-1-a-245342-31-1297-e7ef40d9c1ab055efaa999ca9a8fee6d
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

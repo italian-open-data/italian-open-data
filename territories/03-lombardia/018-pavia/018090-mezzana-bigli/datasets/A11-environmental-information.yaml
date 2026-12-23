@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzana Bigli"
+landing_page: https://www.comune.mezzanabigli.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/applicazione-delle-misure-di-biosicurezza-negli-allevamenti-avicoli-rurali-pdf-410663-31-1726-0381393ba718e6c5de830b13fa20dcf1
+        declared_format: PDF
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/comune-di-mezzana-bigli-monitoraggio-autoveicolare-pdf-410664-31-1726-67c306f62751fbb80347ea6544a4c2fa
+        declared_format: PDF
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/controlli-periodici-acque-fornite-al-consumo-umano-p7m-410662-31-1726-246da67ecc185c7ded8ad2c008ae0eb5
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

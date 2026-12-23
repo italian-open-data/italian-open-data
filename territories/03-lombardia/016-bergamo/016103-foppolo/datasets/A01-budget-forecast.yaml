@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Foppolo"
+landing_page: https://www.comune.foppolo.bg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.foppolo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/AVVISO-DI-DEPOSITO-BILANCIO-DI-PREVISIONE.pdf.p7m
+        declared_format: null
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.foppolo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/100363.pdf
+        declared_format: PDF
+      - url: https://www.comune.foppolo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/bilancio_prev._2017_riepilogo_generale_entrate_per_titoli.pdf
+        declared_format: PDF
+      - url: https://www.comune.foppolo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/bilancio_prev._2017_riepilogo_spese_per_titoli.pdf
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.foppolo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/documento_unico_di_programmazione_2016-2018.doc
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

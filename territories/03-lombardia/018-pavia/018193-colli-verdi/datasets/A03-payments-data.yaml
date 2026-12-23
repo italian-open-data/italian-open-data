@@ -3,14 +3,24 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colli Verdi"
+landing_page: https://www.comune.colliverdi.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/dati-sui-pagamenti-1-trim-2026-485166-31-1579-f46efa3ce2124594bf9b040c4d9db6ad
+        declared_format: CSV
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/indicatore-tempestivita-pagamenti-1-trim-2026-485173-31-1579-5330740fd6d81d901c58ef6d02264477
+        declared_format: XLS
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/dati-sui-pagamenti-anno-2025-496868-31-1579-70d3fe12ffe8f869c3061de11d167800
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

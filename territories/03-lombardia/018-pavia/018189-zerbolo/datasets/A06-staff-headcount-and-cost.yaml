@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zerbolo'"
+landing_page: https://www.comune.zerbolo.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.zerbolo.pv.it/it-it/download/regolamento-dei-procedimenti-disciplinari-pdf-21559-31-1219-aaf2c29eb993e2f4769e0f1d3fff5292
+        declared_format: PDF
+      - url: https://www.comune.zerbolo.pv.it/it-it/download/regolamento-di-organizzazione-degli-uffici-e-dei-servizi-pdf-21550-31-1219-90ec747565d627162eebb6cd44ff43d9
+        declared_format: PDF
+      - url: https://www.comune.zerbolo.pv.it/it-it/download/pianta-organica-pdf-21556-31-1219-9280aff8a5f480088c3e223e63ee0cd0
+        declared_format: PDF
+  - period: "2012"
+    distributions:
+      - url: https://www.comune.zerbolo.pv.it/it-it/download/gc-2012-00012-pdf-21386-31-1219-bcb671fe7c4c0e1b4456b3a5c28d893e
+        declared_format: PDF
+  - period: "2011"
+    distributions:
+      - url: https://www.comune.zerbolo.pv.it/it-it/download/cc-2011-00005-pdf-21551-31-1219-c9f30429209b9b566402717cb88e373a
+        declared_format: PDF
+      - url: https://www.comune.zerbolo.pv.it/it-it/download/gc-2011-00020-pdf-21555-31-1219-599c17d1e4962521f4812c9e527a7fd5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

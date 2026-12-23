@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montalto Pavese"
+landing_page: https://www.comune.montaltopavese.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/piano-triennale-di-fabbisogno-di-personale-2026-2028-468546-31-1586-5fe0db332db44bcbc5fdb5e21883dcd4
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/conto-annuale-del-personale-2025-lirio-518587-31-1586-3d83e4fe89522eaaceb766d56dc9ab13
+        declared_format: PDF
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/conto-annuale-del-personale-2025-montalto-pavese-518585-31-1586-34ded831b25d22cbfbf7c5dfef0f3046
+        declared_format: PDF
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/costo-del-personale-a-tempo-indeterminato-anno-2025-518589-31-1586-7baf470c5bdd70c3d85092d4bb8f01d6
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/conto-annuale-del-personale-2024-454778-31-1586-94e294fd5878bb1f7e89472c72d8653c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Dotazione organica al 31.12.2024'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

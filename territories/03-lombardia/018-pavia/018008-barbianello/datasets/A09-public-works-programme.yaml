@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barbianello"
+landing_page: https://www.comune.barbianello.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.barbianello.pv.it/it-it/download/delib-g-c-33-2025-458943-31-1247-04a7af5400257cf7ec3813c464166c5d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.barbianello.pv.it/it-it/download/delib-gc-26-2024-375443-31-1247-2dfbc058dc0ccea0c8e8bc72f5e2be8a
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.barbianello.pv.it/it-it/download/delib-c-c-31-2020-195749-31-1247-a9ffd6b84e34f9dcd86cc649f68049af
+        declared_format: PDF
+      - url: https://www.comune.barbianello.pv.it/it-it/download/trasmissione-dati-arera-195750-31-1247-290c3192d9e6e5757d308056d9707731
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

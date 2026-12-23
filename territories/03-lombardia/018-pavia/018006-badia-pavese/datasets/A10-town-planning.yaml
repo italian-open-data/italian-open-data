@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Badia Pavese"
+landing_page: https://www.comune.badiapavese.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/avviso-dove-e-pubblicato-il-pgt-pdf-340614-31-1560-ecba69c0de0f11cf072e8b438aa29e38
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/dichiarazione-di-sintesi-pdf-54197-122-1560-ba1d67bd27bacdcd792b0c896afb94a8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

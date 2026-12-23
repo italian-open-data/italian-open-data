@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponte San Pietro"
+landing_page: https://www.comune.pontesanpietro.bg.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PATRIMONIO-IMMOBILIARE-ANNO-2023/PATRIMONIO-IMMOBILIARE-AL-28.06.2023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PIANO-TRIENNALE-RAZIONALIZZAZIONE-IMMOBILI/DEL-CC-19_2022-RICOGNIZIONE-BENI-IMMOBILI-2022-2023-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PATRIMONIO-IMMOBILIARE-ANNO-2022/PIANO-RAZIONALIZZAZIONE-AL-01.11.2022.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PIANO-TRIENNALE-RAZIONALIZZAZIONE-IMMOBILI/DEL-CC-39_2021-RICOGNIZIONE-BENI-IMMOBILI-2021-2022-2023.PDF
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PIANO-TRIENNALE-RAZIONALIZZAZIONE-IMMOBILI/PIANO-ALIENAZIONI-2021.PDF
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PATRIMONIO-IMMOBILIARE-ANNO-2021/PATRIMONIO-IMMOBILIARE-AL-31.05.2021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'RICOGNIZIONE BENI IMMOBILI AL 31.10.2018'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

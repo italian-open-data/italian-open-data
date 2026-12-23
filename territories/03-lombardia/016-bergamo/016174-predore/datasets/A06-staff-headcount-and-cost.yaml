@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Predore"
+landing_page: https://www.comune.predore.bg.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=M4ID8ht1jzB7q%2f4lm8wE3S3drry4pKETOIIKeZrukQLaK1pPRX2MBQ%3d%3d
+        declared_format: CSV
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFpvJnft%2bjlgK5hJtY5bBMafwFrbY5DLNBNbqN2f3sV1Bt4t991xLin1PG0Jkx%2fPUGg%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqWhUOm6WKke7upG2Wkf113lUhQI7SRq2eyBA18f485KmXAbxbKBqlCK
+        declared_format: CSV
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqWYmY5sBRUXG5JX20EsBUyMZm7Sqm45XbA8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f96HOrPRzukKi0LjKAgcC0D1r2vCst6Ds3nJqUDUH%2fArK%2bouEoPra5jaaSPNLW0Ojx4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqWhUOm6WKke7upG2Wkf113lUhQI7SRq2ewM5qpSgW5aL3AbxbKBqlCK
+        declared_format: CSV
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqWYmY5sBRUXG5JX20EsBUyM7peu40ZVxxI8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=yz2FL%2bDrmEvIWxPOttZhHppgJjdQeBMRFwyyhz38Dn8%2f1Hi%2fdPKVaMnNACML3r1m
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Delibera n. 23/2019 - Approvazione del piano triennale dei fabbisogni di personale'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -6,9 +6,9 @@ ISTAT 016248 · Province of Bergamo · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 49.5 | 80 % | 33.3 % | 19 / 19 |
 
-Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 07:01 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,70 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A09 · Public works programme** — score 0, high priority
+- Publish "Public works programme" as CSV.
+
+**A03 · Payments data** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A05 · Grants, subsidies and economic benefits** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A11 · Environmental information** — score 0, medium priority
+- Publish "Environmental information" as CSV.
+
+**A10 · Town planning** — score 61.5, medium priority
+- Also publish it in a machine-readable format (SHP or GEOJSON).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 69, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A06 · Staff headcount and cost** — score 75, medium priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 40, low priority
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A07 · Staff absence rates** — score 68.3, low priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
 | A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | ZIP | 3 / 3 | 75 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2025-Q4 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-IMAGE | 3 / 3 | 69 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 75 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | 2025 | 2025 | PDF-TEXT | 5 / 5 | 75 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-TEXT | 1 / 1 | 68.3 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | PDF-TEXT | 2 / 2 | 61.5 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2022 | 2026 | PDF-TEXT | 1 / 1 | 40 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +101,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A01, A08, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

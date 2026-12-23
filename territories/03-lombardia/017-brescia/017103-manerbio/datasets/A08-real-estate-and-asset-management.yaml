@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Manerbio"
+landing_page: https://www.comune.manerbio.bs.it/Amministrazione-Trasparente/Beni-immobili-e-gestione-patrimonio/Patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1330/34308/4/f9dadd252a1802ee1da960e4d7bc4879.pdf/file/PAV%2B2025_variante1.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1330/34308/4/71c4e025df351fe204b29804de34a600.pdf/file/Piano%2BAlienazioni%2B2024%2Bcompleto.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1327/34182/3/bd17192f79cfa3bb31a981285c858e15.xlsx/file/Manerbio_trasparenza%2B2024_fabbricati.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1328/34224/3/ddb0db0b67ca42494b3bca26c5ac737f.xlsx/file/Manerbio_trasparenza%2B2024_terreni.xlsx
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1330/34308/4/45300ba8ea9aeac133916c0a01d45895.pdf/file/PAV_2023_Rettif.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1327/34182/3/48a6a89b33af8f966ad86b8cbaa43e26.xlsx/file/Manerbio_2023%2B%25281%2529.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1328/34224/3/8a30f9e69b50e42f55400ce66685a3ae.xlsx/file/Manerbio_2023.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Tabella beni confiscati'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

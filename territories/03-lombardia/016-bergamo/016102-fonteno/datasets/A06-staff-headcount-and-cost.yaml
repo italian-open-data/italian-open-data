@@ -3,14 +3,24 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fonteno"
+landing_page: https://www.comune.fonteno.bg.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zcuARX5p3ngDw%2foJxhReSNxDji9Chfvcp0bu46nnQ%2bvJzQAjC969Zg%3d%3d
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhPs16%2bMZh8yMlNN16hpqV0VENZ44QAbQpk%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nj%2fdW8ToWA4IhL100lu48aqhaTgjjdXac5mqJ1hr9gPJeI%2brrluPkWcrLsSiM%2bTkft4eF15Rg55qQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

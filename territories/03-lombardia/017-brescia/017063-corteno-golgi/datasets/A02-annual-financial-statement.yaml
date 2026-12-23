@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Corteno Golgi"
+landing_page: https://www.comune.corteno-golgi.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHhshs%2fouPiDaQm6vn%2feyBDSIGuJynvO5wVXYQtMMxnusUyihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=M4ID8ht1jzBzHLNesZKZ9XLifzmrqR3yRxHq9AnGZqU%3d
+        declared_format: XLS
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHjcmh%2f5wzi7dpp74TbVNxO0
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQeD5DJvEwK1gbJXELKCjj1peHhdeUYOeak%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQeCJIHjUC1hCF2Qh8e3TcK4
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQdEcz1a79T7HLhNRBBUXz7lZibgin6y6Yu2AAHu47Bij%2f1omrK1v3vO
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f83klAZBhJ4MUQk4VQPRiwoIGuJynvO5wWK0BhpUgiRSUyihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f%2fTfNlih282epp74TbVNxO0
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f%2fxzhLP0F%2bqsrBMIMTh%2fv%2f1sJeyN9jKuos5UwAvFwnshEE3oeDxL5Ma
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

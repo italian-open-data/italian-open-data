@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Verretto"
+landing_page: https://www.comune.verretto.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/allegato-1-322121-31-1278-435abde894836518b8660b092c29fedd
+        declared_format: XLSX
+      - url: https://www.comune.verretto.pv.it/it-it/download/allegato-2-322122-31-1278-bb408f882de7eb3ba74394aef3c500a8
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/allegato-3-322123-31-1278-db83dc838ef69a8981643ed780ddde5c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

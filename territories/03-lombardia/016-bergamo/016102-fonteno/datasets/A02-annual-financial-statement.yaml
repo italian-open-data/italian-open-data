@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fonteno"
+landing_page: https://www.comune.fonteno.bg.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFpDL3ZonvTBaICKGsDkWXsWIlrf3a%2bHgic%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQfZJ%2fOw5wF%2bUTKQ6behVtScmW3%2fKDd7GatBn6Cd9a3MzQGmEjFEC48Y
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f8Em9Fk0mrmX4CKGsDkWXsW%2bbNLKuLyoPo%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 37 more publications whose title gives no period, e.g. 'Delibera n. 3/2019 - Approvazione Rendiconto'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

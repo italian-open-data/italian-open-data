@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pinarolo Po"
+landing_page: https://www.comune.pinarolopo.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/pagamenti-1-trimestre-2026-487919-31-1266-963bc5255950efb76f1f321b6f50df3f
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/pagamenti-4-trimestre-2025-487918-31-1266-03ddc5d30758d02607ae32072b7dbbc8
+        declared_format: CSV
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/pagamenti-3-trimestre-2025-487917-31-1266-2361d06fdafb6617cffb7f45e0cdb1d6
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,24 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colli Verdi"
+landing_page: https://www.comune.colliverdi.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/p-i-a-o-2026-2028-e-allegati-489847-31-1579-75d1883dcfc46331f8de20c03ac03310
+        declared_format: PDF
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/conto-annuale-del-personale-anno-2026-506876-31-1579-8619fa91e1d65a2da2f6cf7cd1deff59
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/conto-annuale-del-personale-2024-x-2023-436659-31-1579-5f86c9474c2de5da6a6eccc34f783d8d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

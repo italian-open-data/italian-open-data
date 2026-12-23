@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Golferenzo"
+landing_page: https://www.comune.golferenzo.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/delibera-di-approvazione-del-piao-2026-2028-484007-31-1226-4d356adb259d298b94364bd8912db439
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/piao-2026-2028-484009-31-1226-b3330d9083e9c1a365a1987fe73948f1
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/delibera-di-approvazione-del-piao-2026-2028-484004-31-1226-1f041cc2621c08159de0685f45e99049
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/delibera-di-approvazione-del-piao-2025-2027-431432-31-1226-06f5af5072d26140944091323276b9bc
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/piao-2025-2027-431433-31-1226-8b2f334cb84faa922a9155e52bf0f7d3
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/delibera-di-approvazione-del-piao-2025-2027-431424-31-1226-eda54e9345e30947895f683db3c35717
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/delibera-di-approvazione-del-piao-2024-2026-372250-31-1226-eb21d40469d07115ab728f8373f91907
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/piao-2024-2026-372251-31-1226-ad36a2627c685c99f4c60312c80eee2d
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/delibera-di-approvazione-del-piao-2024-2026-372248-31-1226-e3e98c12aed6d430ee96426051a42e07
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

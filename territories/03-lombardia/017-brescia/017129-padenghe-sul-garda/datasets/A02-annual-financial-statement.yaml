@@ -3,14 +3,20 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Padenghe sul Garda"
+landing_page: https://comune.padenghesulgarda.bs.it/amministrazione-trasparente/sezioni/597499-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5134293/2025_ENTRATE_RENDICONTO.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5134297/2025_SPESE_RENDICONTO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: no file and no publication on the page. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

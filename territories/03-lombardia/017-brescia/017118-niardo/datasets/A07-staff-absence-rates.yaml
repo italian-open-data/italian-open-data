@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Niardo"
+landing_page: https://www.comune.niardo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.80
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nhWN%2bal1XYcV499vCEqy6uch54%2b9OCYmH53%2fyiYT1Tvaw%3d%3d
+        declared_format: XLSX
+  - period: "2026-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd19yJX9APT35ag0RdXCJ7YlqN%2b1ru8n6wLSZ%2bm1bq6%2bizg%3d%3d
+        declared_format: XLSX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHh0qlmB4gp2vRmu35Qv0mrgxs8SZckQqfD0isLa56Ou%2fg%3d%3d
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

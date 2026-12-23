@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nembro"
+landing_page: https://www.comune.nembro.bg.it/it/page/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comuni-servizi.it/nembro/www.comune.nembro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/bilancio-consuntivo/Bilancio-consuntivo-2024.xlsx
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://www.comuni-servizi.it/nembro/www.comune.nembro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/bilancio-consuntivo/CONSUNTIVO2023.xlsx
+        declared_format: XLSX
+  - period: "2022"
+    distributions:
+      - url: https://www.comuni-servizi.it/nembro/www.comune.nembro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/Bilancio-consuntivo/2022_Consuntivo.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

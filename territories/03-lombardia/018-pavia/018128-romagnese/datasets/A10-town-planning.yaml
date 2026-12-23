@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Romagnese"
+landing_page: https://www.comune.romagnese.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.romagnese.pv.it/it-it/download/carta-dei-servizi-pavia-acque-371599-31-1702-31b55fdf8e980a39840d3872f28e1830
+        declared_format: PDF
+      - url: https://www.comune.romagnese.pv.it/it-it/download/disciplina-delle-aree-intero-territorio-nord-371598-31-1702-7cb3203fcb249cabf1c9054a52a7a7bd
+        declared_format: PDF
+      - url: https://www.comune.romagnese.pv.it/it-it/download/disciplina-delle-aree-intero-territorio-centro-371595-31-1702-f85fbc833a58c995ed9861f53e7478e3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

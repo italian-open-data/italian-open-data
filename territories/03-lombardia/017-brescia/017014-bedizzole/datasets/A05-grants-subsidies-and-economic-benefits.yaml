@@ -3,14 +3,14 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
 # Field reference: CONTRIBUTING.md
 expected: A05
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Bedizzole"
+landing_page: https://trasparenza.comune.bedizzole.bs.it/pagina48_atti-di-concessione.html
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "The section exists in 'Amministrazione trasparente' (platform isweb) but lists no publication. Adapter note: the section only links elsewhere: eu-central-1.protection.sophos.com, albo.studiok.it. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

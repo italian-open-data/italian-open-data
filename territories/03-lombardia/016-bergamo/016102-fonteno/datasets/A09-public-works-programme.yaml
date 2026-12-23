@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fonteno"
+landing_page: https://www.comune.fonteno.bg.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nhujyYI6lxXByFLy3TBqIOVp1VEmgHAkfabPbGOBBkhvw%3d%3d
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nhujyYI6lxXB5zI3hzeGoi%2b2G%2f1CkyQNui3lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nh4EHbKrT095I1UznxhwqYKuTVhogt%2bg9hVB9a%2fIUxn9KIqM%2bqT%2bw6AJbIN0RcMk5VDzX5fqvPZcxDWeOEAG0KZ
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'allegato Piano Triennale Opere Pubbliche'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

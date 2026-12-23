@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lograto"
+landing_page: https://www.comune.lograto.bs.it/Amministrazione-Trasparente/Bandi-di-gara-e-contratti/Contratti-con-bandi-e-avvisi-pubblicati-dopo-il-1-gennaio-2024/Programma-triennale-dei-lavori-pubblici
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1941/46215/3/8f8007da27d9639ddb8dadf98489809b.pdf/file/Deliberazione%2Bn.%2B48%2Bdel%2B19.12.2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1941/46215/3/6b54c764f90cf09d9b10c1ad4c50f824.p7m/file/allegato%2Ba.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1943/46259/1/15c929e776eb87526a213f2b6cd877a9.pdf/file/Deliberazione%2Bn.%2B48%2Bdel%2B19.12.2024.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1015/23224/1/ab376fa4bfaa319dfab19c3d9adc2018.pdf/file/allegato%2Ba.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1015/23224/1/d5460db102bebba6fe38a3f2cef98ae3.pdf/file/programmazione_triennale_opere_pubbliche_2021-2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1015/23224/1/bd0de1e676435938f494345c6f0b530c.pdf/file/programmazione%2Btriennale%2Bopere%2Bpubbliche%2B2022-2024.pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1014/23182/1/a5fbb9af1950418c7e3f84a87220d45a.pdf/file/programmazione_triennale_opere_pubbliche_2018-2020.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1014/23182/1/839472011e86634147a98d26151b78cf.pdf/file/programmazione_triennale_opere_pubbliche_2017-2019.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1014/23182/1/bcb22e530779c73c6833203cb2980fca.pdf/file/programmazione_triennale_opere_pubbliche_2019-2021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Monitoraggio programma triennale ed opere pubbliche'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

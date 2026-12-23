@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Capo di Ponte"
+landing_page: https://www.comune.capo-di-ponte.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.80
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3njx0%2b9rP6AJpBmu35Qv0mrgB6dWBM3%2fPUFMooQigZHQoQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd19i8xTzOoID8rfb%2fmb077d0wK9%2fg71USwg%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksEReva8C6phdGabfb%2fmb077d0wK9%2fg71USwg%3d
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLMPcQOMYnoaVY5jZ922ox1rslcQsoKOPWl4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4ytHT81RcTbDtadU93RdBqtB7%2bPu6bbtzrJzQAjC969Zg%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fXERmEq3HAt2I5jZ922ox1rslcQsoKOPWl4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcZxEtGsrpRQcY5jZ922ox1raaSPNLW0Ojx4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ITT090%2fgq15h2M5WrgTqtA0RdXCJ7Ylq3DHBJm9MWCI8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=Hjp855dJLLBLon%2b2RPJQYY5jZ922ox1raaSPNLW0Ojx4eF15Rg55qQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

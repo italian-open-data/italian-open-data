@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Menconico"
+landing_page: https://www.comune.menconico.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/allegato-a-367921-31-1588-17dd9aa22785aa8880bb29db1d480db4
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/pdf-parte-terza-7z-304397-31-1588-cf51c5f9108677c63aa7164a6ca63094
+        declared_format: null
+      - url: https://www.comune.menconico.pv.it/it-it/download/pdf-parte-prima-7z-304398-31-1588-2f72e96252d8d50a2ca69fee2e141679
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/delibera-di-giunta-n-62-2022-367920-31-1588-100266556a89a4fa7c44c71175a2dd32
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

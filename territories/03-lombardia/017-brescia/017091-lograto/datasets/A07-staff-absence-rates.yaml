@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lograto"
+landing_page: https://www.comune.lograto.bs.it/Amministrazione-Trasparente/Personale/Tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/2158/52500/4/3c7ce76140959a6fcef9c749e2c96cbe.pdf/file/tassi%2Bassenze-presenze%2Bluglio-agosto-settembre%2B%2B2026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/2158/52500/4/826da6fe1dd364f4b7b1474e64e3c452.xls/file/I%2BTrim.%2B2026.xls
+        declared_format: XLS
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/2158/52500/4/52af6a0a6b3bccce2a354458f3f7db43.xls/file/tasso-di-assenza-2026.xls
+        declared_format: XLS
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1697/40771/8/b17d3c886ed64517272525060f331175.xls/file/Copia%2Bdi%2Btasso-di-assenza-2025%2B-%2Briepilogativo.xls
+        declared_format: XLS
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1697/40771/8/6201beab6a922f625093071fae17f8d1.xls/file/tasso-di-assenza-2025.xls
+        declared_format: XLS
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1697/40771/8/d53360cd3d85c16166d38c0f6a43ba94.xls/file/tasso-di-assenza-2025%2B%25281%2529.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

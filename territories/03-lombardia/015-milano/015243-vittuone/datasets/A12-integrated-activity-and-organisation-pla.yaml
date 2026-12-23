@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vittuone"
+landing_page: https://comune.vittuone.mi.it/amministrazione-trasparente/sezioni/603907-prevenzione-corruzione
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4962296/delibera-GC-27-del-26-02-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4962347/PIAO-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4962307/PIAO-2026-2028---ALLEGATO-1---I-RISCHIO-E-PROCESSI-MAPPATI.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4469159/Piao-2025-2027-Vittuone-%282%29.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4469164/ALLEGATO-3-PIAO-2025-2027-REGISTRO-DEI-RISCHI-E-DELLE-MISURE.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4469163/ALLEGATO-4-PIAO-2025-2027--ELENCO-DEI-RESPONSABILI-DELLA-TRASMISSIONE-E-DELLA-PUBBLICAZIONE-%282%29.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3731611/ALLEGATO-1-PIAO-2024-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3731612/ALLEGATO-2-PIAO-2024-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3731613/ALLEGATO-3-RESPONSABILI-PUBBLICAZIONE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

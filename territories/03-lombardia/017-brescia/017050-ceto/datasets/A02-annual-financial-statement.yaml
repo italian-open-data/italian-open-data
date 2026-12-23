@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceto"
+landing_page: https://www.comune.ceto.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERdACZdrvvqMjyxmx6%2fbmhYz%2fc2Li%2bZfO1u3lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERcOadfzNRgq%2bTv1JYmlEPjcnPbYEiD7G6d7V1r56N8WqzKFk0850Z9It5YReb4bBfk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT94vc%2bEZX0g0NEjDsSKi3EIEnfjA%2f6nXYivQJS5KZHlsGUzWD%2f%2funnll
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhMJJI34LGFOpm%2f4cxQ1x4efHkuvfWeLwTI%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT96Q1wS902DXvnWoEW5SLYRUpp1hmcyhnn%2bzSCzkFrgJpfYycdij5GcCQCer3Z%2bgFJcmwtCEOLYRksnNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT972Yiv3Kf94AMtdUwL0yRHL2s9AaMund4I%2fL4IqJjBkqXuQbotJVsNU
+        declared_format: XLS
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f9HFZ4135OprW%2f4cxQ1x4efRo6ge8gpFVrXPVrk%2bjLEXHh4XXlGDnmp
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT95lPsvDf9fDLMtdUwL0yRHL2s9AaMund4I%2fL4IqJjBkqXuQbotJVsNU
+        declared_format: XLS
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT96cu7k62MwwwgZXouQ28Tn%2b9%2f47SkcOFiCkbviAuuHFjaHBnmzRN%2b1h
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

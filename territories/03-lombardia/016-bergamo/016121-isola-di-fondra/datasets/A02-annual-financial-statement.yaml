@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Isola di Fondra"
+landing_page: https://www.comune.isoladifondra.bg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.isoladifondra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/QUADRO-GENERALE-RIASSUNTIVO-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladifondra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Relazione-Revisore-dei-Conti-Rendiconto-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladifondra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Relazione-illustrativa-Sindaco-conto-consuntivo-2025-allegato-A.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.isoladifondra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/C000002.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladifondra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/06-QUADRO-GENERALE-RIASSUNTIVO-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladifondra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Relazione-Revisore-Rendiconto_2024_fir.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.isoladifondra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Deliebra-CC-2-2024-Consuntivo-2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladifondra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Relazione-illustrativa-Sindaco-conto-consuntivo-2023-allegato-A.pdf
+        declared_format: PDF
+      - url: https://www.comune.isoladifondra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/PARERE-2-RELAZIONE-RENDICONTO-2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Consuntivo entrata'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

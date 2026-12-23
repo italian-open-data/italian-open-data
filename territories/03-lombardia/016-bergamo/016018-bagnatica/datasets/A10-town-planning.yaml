@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bagnatica"
+landing_page: https://comune.bagnatica.bg.it/trasparenza/pianificazione-e-governo-del-territorio/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.bagnatica.bg.it/wp-content/uploads/2026/01/Allegato-A-21_01_2026.pdf
+        declared_format: PDF
+      - url: https://comune.bagnatica.bg.it/wp-content/uploads/2025/10/Domanda.pdf
+        declared_format: PDF
+      - url: https://comune.bagnatica.bg.it/wp-content/uploads/2024/05/tav-S5-Verifica-del-bilancio-ecologico.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

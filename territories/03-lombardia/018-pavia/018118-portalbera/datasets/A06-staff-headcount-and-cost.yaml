@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portalbera"
+landing_page: https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-483725-31-1322-74677b5e19f1159c341dc042325fb507
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/piao-2025-2027-424907-31-1322-f98c1d3f22a0d3e32b325aec60e1f47e
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-367095-31-1322-02b8e84afd22de9fbe3de2eb5cf435de
+        declared_format: DOCX
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-367094-31-1322-2af77282ddb29e8ef01083758889a764
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/parere-367096-31-1322-cd622acf07a45678142ba2f208b28c92
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

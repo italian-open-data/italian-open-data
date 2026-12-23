@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Truccazzano"
+landing_page: https://www.comune.truccazzano.mi.it/trasparenza/pianificazione-e-governo-del-territorio/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.truccazzano.mi.it/amm-trasparente/programma-integrato-di-intervento-albione-con-i-contenuti-del-cd-predisposto-sul-pii-albione/
+        declared_format: ZIP
+      - url: https://www.comune.truccazzano.mi.it/amm-trasparente/piano-di-governo-del-territorio-con-i-contenuti-dei-due-cd-predisposti-sul-pgt1-e-pgt-2/
+        declared_format: ZIP
+      - url: https://www.comune.truccazzano.mi.it/wp-content/uploads/2023/05/Delibera-Consiglio-Comunale-n-12-del-24-03-2023-Verifica-quantit%C3%A0-qualit%C3%A0-prezzi-aree-residenza-attivit%C3%A0-produttive-terziarie-Truccazzano.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: 2 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

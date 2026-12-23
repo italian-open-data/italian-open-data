@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Confienza"
+landing_page: https://www.comune.confienza.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/delibera-n-29-del-28-11-2025-468986-31-1216-5356257328d7c7ac6c8cb6a7d3082cde
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/schede-468987-31-1216-7986e0115b2c787b8b57db8e8104fee2
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/delibera-approvazione-218003-31-1216-e5308fe419d35d1a7fbc14383052c3ee
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/piano-triennale-opere-pubbliche-2021-2023-218002-31-1216-ff60b8430dfea8abc59ed950e5516a67
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'delibera n. 29 del 04-06-2024 · Intervento per efficientamento energetico dell'Asilo Comunale ubicato in Piazza Repubblica n. 6 mediante la sostituzione dei serramenti esterni - CUP: C64D23000840006. Approvazione progetto esecutivo.'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

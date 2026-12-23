@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Brusaporto"
+landing_page: https://www.comune.brusaporto.bg.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-delle-amministrazioni-aggiudicatrici-e-degli-enti-aggiudicatori-distintamente-per-ogni-procedura/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.brusaporto.bg.it/export/sites/default/amministrazione-trasparente/.galleries/old-ammtra/documenti/amministrazione-trasparente/opere-pubbliche/48760_Programma-triennale-opere-pubbliche-2026_2028-2.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.brusaporto.bg.it/export/sites/default/amministrazione-trasparente/.galleries/old-ammtra/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/Allegati/Piano-2019-2020-2021-modificato-con-delibera-di-Consiglio-Comunale-n.-15CC2019.pdf
+        declared_format: PDF
+      - url: https://www.comune.brusaporto.bg.it/export/sites/default/amministrazione-trasparente/.galleries/old-ammtra/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/Allegati/Piano-2019-2020-2021-approvato-con-delibera-di-Consiglio-Comunale-n.-7CC2019.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.brusaporto.bg.it/export/sites/default/amministrazione-trasparente/.galleries/old-ammtra/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/Allegati/delibera-piano-trienn2018-2020.pdf
+        declared_format: PDF
+      - url: https://www.comune.brusaporto.bg.it/export/sites/default/amministrazione-trasparente/.galleries/old-ammtra/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/Allegati/delibera-37-cc-del-2018.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Avviso di deposito'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponte Nizza"
+landing_page: https://www.comune.pontenizza.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/avviso-variante-pgt-351012-31-1692-ad731e6044e8ea7f63bcd093a0faf3c9
+        declared_format: PDF
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/adozione-pl-351013-31-1692-69f37432c1bd35c96e2bec263b1f6a79
+        declared_format: PDF
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/05-relazione-pdf-55268-122-1692-bd8335321340eb844b66ebeaff5c44de
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

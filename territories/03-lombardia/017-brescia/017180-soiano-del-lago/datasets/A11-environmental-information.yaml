@@ -3,14 +3,18 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Soiano del Lago"
+landing_page: https://www.comune.soianodellago.bs.it/amministrazione-trasparente/sezioni/696578-informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4843367/Informazioni-Ambientali.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: no file and no publication on the page. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

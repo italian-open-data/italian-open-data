@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monticelli Pavese"
+landing_page: https://www.comune.monticellipavese.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/conto-del-patrimonio-2023-413547-31-1674-4e6ec64c608710895f49ff751d33e5b2
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/indagine-civica-307411-31-1674-030bcf82304ae2e46f5c7017e4f1ad44
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'Patrimonio al 31.12.2018'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

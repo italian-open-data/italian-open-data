@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colli Verdi"
+landing_page: https://www.comune.colliverdi.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/indicatore-tempestivita-pagamenti-2-trim-2026-503292-31-1579-5ae40b771f568926e30a310cf309daaa
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/indicatore-tempestivita-pagamenti-1-trim-2026-503293-31-1579-33e74b45702b4145cc66f657f51b427b
+        declared_format: XLS
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-3-trim-2025-459896-31-1579-afaa94a2888d3742e2f32883db0e99e2
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

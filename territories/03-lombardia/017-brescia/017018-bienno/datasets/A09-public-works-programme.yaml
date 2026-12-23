@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bienno"
+landing_page: https://www.comune.bienno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc%2fUmJlUFPrbNt5m%2bv%2f2fmj5bfAxOFiQk588bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqWu6OaIVm1RG7qMWsiRZeTnp%2fpdGNv%2bMgZpPB1twf2YH4i3aron%2fjxAiaPsbLKSN4trx24oZVNFpw%3d%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQeZvs7MzIdtQFqdtPMqONwJkYE%2bT8hLyrg6QisDUELHnTVG0gK5D5t4I0TWmotuSNE%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bw1wma1DTw4oXA2rr4UDjAdbyg1ZSNkLYhQd5Kzmygo8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=jpB0kD0wWtasNUy%2bZGRAEC6YvjBfAKCyaOZ9%2bRXWXjZBBsD2Uv3HLA%3d%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bw1wma1DTw4oXA2rr4UDjM%2bIee4WbisbYhQd5Kzmygo8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsHOTsWR3HlSLl2LDTydxEOtPG0Jkx%2fPUGg%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsHdXOpwHST21PqkHXzAyV6pR%2fWTQVslwiI%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'CONTRIBUTO REGIONALE PER PRONTO INTERVENTO'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Redavalle"
+landing_page: https://www.comune.redavalle.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Redavalle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Redavalle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Redavalle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/cc-2025-00007-pdf-94318-14-1684-7c1466ffdac9c3effb4b500b23637eb8
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Redavalle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Redavalle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/cc-2024-00002-pdf-94316-14-1684-4cb32799be8d86cf3154d638975fa52b
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/cc-2024-00046-pdf-94317-14-1684-4ac6d7a948d1eed38b68c000c914a11f
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Redavalle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

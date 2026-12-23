@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arena Po"
+landing_page: https://www.comune.arenapo.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/avviso-deposito-adozione-var-pgt-pdf-520527-31-1325-5cb95bff59243719e3655f1ccb6dadb6
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/dcc-25-del-28-09-2026-adozione-var-pgt-pdf-520526-31-1325-40cad63bdc1d56fb4d6225c0a55ca515
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/ap-fascicolo-n-nta-pdf-520546-31-1325-e0c00729fa53f802053816845e3da4bc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

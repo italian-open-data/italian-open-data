@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portalbera"
+landing_page: https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/determina-394512-31-1322-c69e4cd1b1e98538ff6be13968c401c7
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-394513-31-1322-7b162302f9aab6d51b39b789bd309fd9
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-1-394514-31-1322-6332e6a7681cb2f33a7074325565c806
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

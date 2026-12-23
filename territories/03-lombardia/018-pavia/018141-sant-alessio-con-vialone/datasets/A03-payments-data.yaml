@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sant' Alessio con Vialone"
+landing_page: https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/primo-trimestre-2026-486700-31-1239-39231762f9f2467243770d48fee3d1d3
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/art-4-bis-pagamenti-dal-01-01-2021-al-30-09-2029-terzo-trimestre-521349-31-1239-72a71139262decde7bca06e2a7a37e9a
+        declared_format: CSV
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/secondo-trimestre-513527-31-1239-83b7427d87988bbd9d7d59db5663d219
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'art 4 bis pagamenti dal 01/01/2021 al 26/10/026'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

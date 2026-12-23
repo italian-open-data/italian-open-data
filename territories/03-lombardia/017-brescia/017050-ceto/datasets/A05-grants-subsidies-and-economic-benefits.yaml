@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
 # Field reference: CONTRIBUTING.md
 expected: A05
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceto"
+landing_page: https://www.comune.ceto.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.C0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ceto.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.C0.20
+        declared_format: HTML
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ceto.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.C0.20
+        declared_format: HTML
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ceto.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.C0.20
+        declared_format: HTML
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. These publications name the people who received the money: only the section page is linked here, never the files. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

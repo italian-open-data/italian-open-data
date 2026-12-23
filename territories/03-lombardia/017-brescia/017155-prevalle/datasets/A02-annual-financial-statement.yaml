@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Prevalle"
+landing_page: https://www.comune.prevalle.bs.it/amministrazione-trasparente/sezioni/597072-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4598585/3_CONTO-DEL-BILANCIO-_2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4598584/conto-del-bilancio-2023.zip
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3190689/all-RENDICONTO-GESTIONE-2022-DEL-CONSIGLIO-20_2023.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

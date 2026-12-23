@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pizzale"
+landing_page: https://www.comune.pizzale.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.pizzale.pv.it/it-it/download/norme-attuative-ret-idrico-minore-pdf-42926-122-1446-78bd7ac4e91b8dd6f326aa74fdb15a87
+        declared_format: PDF
+      - url: https://comune.pizzale.pv.it/it-it/download/norme-attuative-del-reticolo-idrico-minore-109311-9-1446-c7fadcb53c3c3af973a62627ea13fa34
+        declared_format: PDF
+      - url: https://comune.pizzale.pv.it/it-it/download/reticolo-idrico-minore-tav-1-corografia-generale-109312-9-1446-ce779da145b58d75aaf393dc10a68d1b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

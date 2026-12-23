@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sulzano"
+landing_page: https://www.comune.sulzano.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd197%2bPBtQy5Vjh5ss0rGG03e9NWdkEJXo0i1Kjvs61Gn%2bt4t991xLin1PG0Jkx%2fPUGg%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2b1LBasfRODIZayKb%2bO%2fbqPKkbjjzzkCuFQrb11IZKc3S%2bQutXPhFnh8ixpP2c4mX8cGijpoy2yAg%3d%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT9IQQmSqB1FA14NbXcBpP3cqNXCspLp9NWdkEJXo0hOIvjLrYMSoj8yvBMmfW0WuskJPMrwEl4%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT9IQQmSqB0cjRfbIAGo0yrSMNq2cl%2f7%2fdyo1cKykun01Z2QQlejSE4i%2bMutgxKi7oWI5T%2bCrSJ4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhPit4zl6TD91a%2fbr6zJvKgnQPby32xB9566vmTjtawINXh4XXlGDnmp
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhPit4zl6TD91a%2fbr6zJvKgnQPby32xB95729j%2befGDURzxtCZMfz1Bo
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

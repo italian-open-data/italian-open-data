@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre Beretti e Castellaro"
+landing_page: https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/delibera-g-c-n-21-del-15-04-2023-ricognizione-eccedenze-di-personale-ai-sensi-degli-artt-6-e-395844-31-1297-524ae018feb39a0cf143874cb5d0d694
+        declared_format: PDF
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/conto-annuale-del-personale-439293-31-1297-8af84c77134373360366eed01ed353c4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

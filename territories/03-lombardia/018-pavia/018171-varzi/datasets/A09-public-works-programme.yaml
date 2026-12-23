@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Varzi"
+landing_page: https://trasparenza.comune.varzi.pv.it/?page_id=501
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2025/08/Dlg_Delibera_17-09-2021_n-87.pdf
+        declared_format: PDF
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2025/08/dlg_Delibera_N%C2%B017_02-03-2021.pdf
+        declared_format: PDF
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2025/08/dlc_Delibera_30-03-2021_N-11.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2025/08/PROGRAMMA-TRIENNALE-OOPP-2023-25-COMUNE-DI-VARZI-PV.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2025/08/Delibera-GC-106_1-4-10-2022-Adozione-Programma-Triennale-OOPP-2023-25-Comune-di-Varzi-PV.pdf
+        declared_format: PDF
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2025/08/MODIFICA-PIANO-TRIENNALE-OOPP-APPROVATO-2022-24-COMUNE-DI-VARZI-PV.pdf
+        declared_format: PDF
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2025/08/Deliberazione-GC-92-%E2%80%93-13-09-2022-Modifica-Piano-Triennale-OOPP-Approvato.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

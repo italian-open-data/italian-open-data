@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lodrino"
+landing_page: https://www.comune.lodrino.bs.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1042/20943/19/b6b56a73f6155692084134773cacbc11.pdf/file/MANDATI%2B2%2BTRIM.%2B2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1042/20943/19/ae2ac9af576b77ff83b5b38301674d0e.pdf/file/ITP%2B2%2BTRIM.%2B2026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1042/20943/19/1ca3a914088c63576168f95a0826966a.pdf/file/ITP%2B1%2BTRIM.%2B2026%2B-%2BRGS.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1042/20943/19/cffab14e9844ec59b48c81da45b7cfbb.pdf/file/ITP%2B1%2BTRIM.%2B2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1042/20943/19/f3633fd0b54f95d857e8942eb484691d.pdf/file/STOCK%2BDEBITO%2B1%2BTRIM.%2B2026%2B-%2BRGS.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1042/20943/19/f60e7a470d9764d03f99946751b9e329.pdf/file/MANDATI%2BPAGAMENTO%2B3%2BTRIM.%2B2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Accedi al template'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

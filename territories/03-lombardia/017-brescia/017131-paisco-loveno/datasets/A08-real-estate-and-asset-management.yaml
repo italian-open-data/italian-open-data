@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Paisco Loveno"
+landing_page: https://www.comune.paisco-loveno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.E0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f%2fNy7OFVZwfKS6DWSSKtmCqR9MxbpeiIE%2bAzRz4JEVPsgu8xuUw6%2bU7d211UkLf9K23lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f%2fNy7OFVZwfKS6DWSSKtmCqMydJxRpYQ3bzq77f04Az4O38%2b18M4vuX2%2fxBVaauX7scjFNsMr40yQ%3d%3d
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=Sx3ARD0Mrmqfd2nungtNy8tmSwREBsgXVK3HIvyGL6F4eF15Rg55qQ%3d%3d
+        declared_format: XLS
+  - period: "2017"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=35BsULvtffvsNszvg1zapduZkvWb%2f1DxwxuHOl2N3fpEA3V8R6f%2fMg%3d%3d
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

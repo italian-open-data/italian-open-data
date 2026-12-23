@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Corana"
+landing_page: https://www.comune.corana.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.corana.pv.it/it-it/download/elenco-strade-di-proprieta-percorribili-per-veicoli-eccezionali-e-trasporti-in-condizioni-di-eccezio-314011-31-1679-bfd8c3d86667352cb6bdc2c799416b5c
+        declared_format: PDF
+      - url: https://www.comune.corana.pv.it/it-it/download/f0-pgt-elenco-elaborati-osservazioni-pdf-52650-122-1679-903c8b381996144d3855d7799f3e20e0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

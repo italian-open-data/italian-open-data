@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Irma"
+landing_page: https://www.comune.irma.bs.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1285/32046/1/b0cc270f1f7245f1e1e6a3a081714899.pdf/file/III%2BTRIMESTRE%2B2026%2BINDICATORE%2BDI%2BTEMPESTIVITA%2527%2BDEI%2BPAGAMENTI.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1285/32046/1/740592f27638027f14c0441bb95a41aa.pdf/file/III%2BTRIMESTRE%2B2026%2BINDICATORE%2BDI%2BTEMPESTIVITA%2527%2BDEI%2BPAGAMENTI_signed.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1267/31516/4/ba1dc3c4bf9f30b7a1796d61097a566f.pdf/file/II%2Btrimestre%2B2026_indice%2Btempestivit%25C3%25A0%2Bpagamenti.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1267/31516/4/a6fc4ecc770ab0e05c75ad8f73ad670a.pdf/file/II%2Btrimestre%2B2026_indice%2Btempestivit%25C3%25A0%2Bpagamenti_signed.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1270/31609/1/02379dfceb6440cddec96b122d6cfe57.pdf/file/I%2BTRIMESTRE%2B2026_INDICATORE%2BDI%2BTEMPESTIVITA%2527%2BDEI%2BPAGAMENTI.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1270/31609/1/bbfdebb074cafc4145896a0ddca9f228.pdf/file/I%2BTRIMESTRE%2B2026_INDICATORE%2BDI%2BTEMPESTIVITA%2527%2BDEI%2BPAGAMENTI_signed.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

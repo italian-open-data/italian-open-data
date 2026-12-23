@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Nembro"
+landing_page: https://www.comune.nembro.bg.it/it/page/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://cloud.municipiumapp.it/s3/4596/allegati/amministrazione-trasparente/personale/dotazione-organica/2026_04_23_pianta-organica.xls
+        declared_format: XLS
+      - url: https://cloud.municipiumapp.it/s3/4596/allegati/amministrazione-trasparente/personale/dotazione-organica/2026-03-16_calcolofabbisogno_2026.xlsx
+        declared_format: XLSX
+      - url: https://cloud.municipiumapp.it/s3/4596/allegati/amministrazione-trasparente/personale/dotazione-organica/piao_2026_2028_comune-di-nembro.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comuni-servizi.it/nembro/www.comune.nembro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/disposizioni-generali/atti-generali/PIAO_2025-2027/PIAO-2025-2027AGG_GIUGNO_2025Comune-d.pdf
+        declared_format: PDF
+      - url: https://www.comuni-servizi.it/nembro/www.comune.nembro.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/disposizioni-generali/atti-generali/PIAO_2025-2027/DELIBERA_Num_126_Delibera-copia-uso-amministrativo.1008.de.pdf
+        declared_format: PDF
+      - url: https://www.comuni-servizi.it/nembro/www.comune.nembro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/dotazione-organica/Conto-annuale-del-personale/PianoAssunzionaleTriennio2025-2.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comuni-servizi.it/nembro/www.comune.nembro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/posizioni-organizzative/Allegati/PO_2024_.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'Dotazione organica'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

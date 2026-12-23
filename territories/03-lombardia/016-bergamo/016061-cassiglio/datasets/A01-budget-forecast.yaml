@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cassiglio"
+landing_page: https://www.comune.cassiglio.bg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.cassiglio.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/COMPOSIZIONE-PER-MISSIONI-E-PROGRAMMI-DEL-FONDO-PLURIENNALE-VINCOLATO-2021.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.cassiglio.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/pagamenti-dellamministrazione/Parere-revisore-al-Bilancio-di-previsione-2020-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.cassiglio.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/pagamenti-dellamministrazione/Nota-aggiornamento-DUPS-2020-2022-Cassiglio.pdf
+        declared_format: PDF
+      - url: https://www.comune.cassiglio.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/pagamenti-dellamministrazione/COMPOSIZIONE-PER-MISSIONI-E-PROGRAMMI-DEL-FONDO-PLURIENNALE-VINCOLATO-2020.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 2 periods are listed. 21 more publications whose title gives no period, e.g. 'PROSPETTO DIMOSTRATIVO DEL RISPETTO DEI VINCOLI DI INDEBITAMENTO DEGLI ENTI LOCALI · Bilancio preventivo'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

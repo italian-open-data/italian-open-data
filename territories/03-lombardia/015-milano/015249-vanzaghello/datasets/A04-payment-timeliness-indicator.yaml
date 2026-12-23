@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vanzaghello"
+landing_page: https://vanzaghello.patisweb.it/page/159/indicatore-di-tempestivita-dei-pagamenti.html
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://vanzaghello.patisweb.it/media/vanzaghello/file_archive/utente657/Da%20Pubblicare%20-%20Indicatori%20di%20Pagamento/INDICATORI%20SI%20PAGAMENTO/2026/Indicatore%20di%20tempestivit%C3%A0%20dei%20pagamenti-%201%C2%B0%20trimestre%202026.csv
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://vanzaghello.patisweb.it/media/vanzaghello/file_archive/utente657/Da%20Pubblicare%20-%20Indicatori%20di%20Pagamento/INDICATORI%20SI%20PAGAMENTO/2025/Indicatore%20di%20tempestivit%C3%A0%20dei%20pagamenti%20-%204%C2%B0%20trimestre%202025.csv
+        declared_format: CSV
+  - period: "2025-Q3"
+    distributions:
+      - url: https://vanzaghello.patisweb.it/media/vanzaghello/file_archive/utente657/Da%20Pubblicare%20-%20Indicatori%20di%20Pagamento/INDICATORI%20SI%20PAGAMENTO/2025/Indicatore%20di%20tempestivit%C3%A0%20dei%20pagamenti-%203%C2%B0%20trimestre%202025.csv
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform isweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

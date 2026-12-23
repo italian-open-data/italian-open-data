@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Menconico"
+landing_page: https://www.comune.menconico.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/certificazione-tempi-pagamento-dpcm-22-09-14-iv-trim-2025-pdf-480176-31-1588-4ec2c8e2305c3d3a496af90f804e2b66
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/certificazione-tempi-pagamento-dpcm-22-09-14-iii-trim-2025-pdf-480175-31-1588-893f81033b581661538309469dc6e22e
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/certificazione-tempi-pagamento-dpcm-22-09-14-ii-trim-2025-pdf-480174-31-1588-39de6d5e92400fd2cc8497fa5ae27cbc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

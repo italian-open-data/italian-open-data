@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzoldo"
+landing_page: https://www.comune.mezzoldo.bg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mezzoldo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/PARERE-REVISORE-2026_2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mezzoldo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/D.C.-14_2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzoldo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Bilancio-2025-2027-I-parte.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzoldo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Bilancio-2025-2027-II-parte.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mezzoldo.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Deliberazione-C.C.-n.-19-del-23.12.2023-DUPS.pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 6 more publications whose title gives no period, e.g. 'Bilancio di previsione I parte'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

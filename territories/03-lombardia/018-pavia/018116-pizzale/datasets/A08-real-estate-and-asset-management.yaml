@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pizzale"
+landing_page: https://www.comune.pizzale.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pizzale.pv.it/it-it/download/patrimonio-immobiliare-2024-382726-31-1446-f68b8f95b0f7793327e86eddaf0a2adc
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pizzale.pv.it/it-it/download/patrimonio-immobiliare-2023-382727-31-1446-c49c4d5df2a74cc13b76303ad6bde980
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pizzale.pv.it/it-it/download/patrimonio-immobiliare-2022-382729-31-1446-588c11bd0b41a664aa55eaf1fdac8a43
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Aggiornamento al 31/3/2017 · Patrimonio immobiliare'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

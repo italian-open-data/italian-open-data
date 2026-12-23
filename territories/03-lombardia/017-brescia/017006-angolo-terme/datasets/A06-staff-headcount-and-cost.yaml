@@ -3,14 +3,18 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Angolo Terme"
+landing_page: https://www.comune.angolo-terme.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsEfaXzDku67kR1BI%2f89hroT92UzYhkW6qRs0SWyqbk6g4KJmk3HIxum3UUmGo%2fGkoA%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

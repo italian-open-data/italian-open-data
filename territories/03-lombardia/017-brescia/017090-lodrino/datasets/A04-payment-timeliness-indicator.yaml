@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lodrino"
+landing_page: https://www.comune.lodrino.bs.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1045/20989/16/905ee7763593c9178b6359781f8fbef9.csv/file/REPORT%2BITP%2B-%2BFatture%2BIncluse%2B%2528con%2Bvariazioni%2529%2B-%2B2026-1.csv
+        declared_format: CSV
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1045/20989/16/0b755dd061bca54130271301176c0fa7.csv/file/REPORT%2BITP%2B-%2BFatture%2BNon%2BIncluse%2B%2528pagate%2529%2B-%2B2026-1.csv
+        declared_format: CSV
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1045/20989/16/3233b5e8f096c70322689c8415a5b94a.csv/file/REPORT%2BITP%2B-%2BFatture%2BIncluse%2B-%2B2026-1.csv
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1045/20989/16/daf14c9c21b61ed99063a58f0cd45ada.pdf/file/ITP%2B2%2BTRIM.%2B2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1045/20989/16/75d2b023b47cbcf451696824a64f5a84.xlsx/file/EXPORT_TEMPI_PONDERATI_2026_II_Trim_C_E652.xlsx
+        declared_format: XLSX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1045/20989/16/2d2e5015ba4c4f88b1e261bb03414fa5.pdf/file/ITP%2B1%2BTRIM.%2B2026%2B-%2BRGS.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1045/20989/16/fbc1c6398ad6845bd13ce1744bc1c42c.pdf/file/ITP%2B1%2BTRIM.%2B2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1045/20989/16/f0fda25fcdc5047684c2c7510da2d292.xlsx/file/EXPORT_TEMPI_PONDERATI_2026_I_Trim_C_E652.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

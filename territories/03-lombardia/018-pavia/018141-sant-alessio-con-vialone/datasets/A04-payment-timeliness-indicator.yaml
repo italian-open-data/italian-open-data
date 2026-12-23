@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sant' Alessio con Vialone"
+landing_page: https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/indicatore-tempestivita-pagamenti-3-trimestre-2026-518481-31-1239-12ef49a48c1f8656dc8b71dac457c9da
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/tempi-medi-pagamento-3-trimestre-2026-518482-31-1239-b295b0ec75e232367601e6aedba65e14
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/tempi-medi-pagamenti-e-debito-scaduto-2-trimestre-2026-513548-31-1239-9a856b5277f4ab386d04a910b7ff3992
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/indicatore-tempestivita-pagamenti-e-debito-scaduto-1-trimestre-2026-486818-31-1239-3175204672fad9ba58159f5c28124c00
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

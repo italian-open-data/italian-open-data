@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gravellona Lomellina"
+landing_page: https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/conto-del-bilancio-riepilogo-generale-delle-entrate-102173-14-1224-6b766f3d91797f1d508e26019e4c43c1
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/conto-del-bilancio-riepilogo-generale-delle-spese-102174-14-1224-ba9fd0f5592390282d6e1db1ffc9fe29
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/conto-del-bilancio-gestione-delle-entrate-102175-14-1224-115edf8d0da31b031c4e2ad04eb07088
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/conto-del-bilancio-entrata-90596-14-1224-ac05f28769745b9846547c7d6dcd43c8
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/conto-del-bilancio-spesa-90597-14-1224-21b89dcb02ce2d951028dfa6909cba28
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/conto-del-patrimonio-90599-14-1224-52723d4ac52222af1d470af32940de30
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/relazione-del-revisore-del-conto-82406-14-1224-18d14677d162549882d924302286b81b
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/relazione-della-giunta-comunale-82407-14-1224-da36bd23118f81a93d6a521a40d6f9f8
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/risultato-di-amministrazione-82408-14-1224-78c1acb288fbb997588bb979534c1b5c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

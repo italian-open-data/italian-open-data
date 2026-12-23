@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frascarolo"
+landing_page: https://www.comune.frascarolo.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/pagamenti-siope-1-trim-2026-489434-31-1296-6466f03540a6a5e31c8f9a6fd1ba8d60
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/pagamenti-siope-4-trim-2025-489443-31-1296-b816101efbe61d464dd819d7f7a21dbd
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/pagamenti-siope-3-trim-2025-489440-31-1296-5dd5cbaeefa115776a79cd9b0791cf42
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

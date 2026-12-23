@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Canneto Pavese"
+landing_page: https://www.comune.cannetopavese.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/pagamenti2025-comune-di-canneto-pavese-csv-526950-31-1570-9351f959ff0b035a2615bb1b72bfbf0b
+        declared_format: CSV
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/pagamenti2025-comune-di-canneto-pavese-csv-526952-31-1570-7f52f3334770be3abe51740fb57f955f
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/pagamenti2024-comune-di-canneto-pavese-csv-526949-31-1570-b20356b7e7bb613a831a5f7e8e8dc582
+        declared_format: CSV
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/pagamenti-anno-2023-396659-31-1570-408993c6fe195f3a0498fc2b807892ea
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

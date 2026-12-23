@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Confienza"
+landing_page: https://www.comune.confienza.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/conto-annuale-del-personale-anno-2025-513062-31-1216-ceaa36abf1819c4d2999cc1b935ecaf5
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/costo-personale-a-tempo-indeterminato-2025-525330-31-1216-fcd41e82782cb2afc97e053a120a3de0
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/conto-annuale-del-personale-anno-2024-467505-31-1216-ed17afc6de4e624141942d2ade025bb1
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/costo-personale-a-tempo-indeterminato-2024-467509-31-1216-896430f42d4ee3ed65191d3b5f82f71b
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/conto-annuale-del-personale-anno-2023-467201-31-1216-a2c3350f0c8ddbd086ca4e61fb4c53b5
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/conto-annuale-del-personale-anno-2023-467204-31-1216-50d9c5ee98442349355b5dc649ed6ef8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

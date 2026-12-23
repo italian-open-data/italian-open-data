@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Verretto"
+landing_page: https://www.comune.verretto.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/allegato-a-484704-31-1278-931fc4c8d86bb62b669a89e3be934ea8
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/allegato-b-484705-31-1278-ee4da584db9fff9e85eca14e66276d90
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/allegato-c-484706-31-1278-b7e90fee3b01a56549f25d932651f4f5
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/delibera-di-giunta-comunale-480792-31-1278-cf3276134cabad0d6215a7986fdb3410
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/piano-degli-obiettivi-480795-31-1278-c1a026ccad5bc1e49a0671e35253962d
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/piao-2025-2027-480793-31-1278-a5517d2a209a642dcca280100e36fc55
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/delibera-di-giunta-comunale-375565-31-1278-7416425cb0bcfabbe2e1cfc41ae5b3de
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/piao-2024-2026-375566-31-1278-3e9d1f0ae25dda4d1d4ac0f537f7680a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

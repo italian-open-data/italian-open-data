@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Zenone al Po"
+landing_page: https://www.comune.sanzenonealpo.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/avviso-pubblicazione-pgt-302955-31-1584-3b0c69566d2e987ba949f76f200df7df
+        declared_format: DOC
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/dp01-sz-quadro-programmatico-pdf-53147-122-1584-a29a11a12fd1cde430b99d6a84081765
+        declared_format: PDF
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/dp01-sz-quadro-programmatico-pdf-410-713757129-102-1584-0b2ab2ae6efe0e0e7c25c1e2195944f4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

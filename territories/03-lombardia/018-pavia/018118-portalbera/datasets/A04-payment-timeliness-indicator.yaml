@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portalbera"
+landing_page: https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-492216-31-1322-80c7c181bbf147b585b53e5ef216f660
+        declared_format: null
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-480103-31-1322-aab2e7fa5df2ee29bcb8d856a6cb5667
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-2-480104-31-1322-77b3c3179ec372ddd1dbda955c427899
+        declared_format: null
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-459835-31-1322-cb212c9790c28647793f9277cc3ce833
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-2-459836-31-1322-635876ad21ec2791a56d4399395b563c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

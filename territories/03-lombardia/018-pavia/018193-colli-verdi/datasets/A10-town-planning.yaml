@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colli Verdi"
+landing_page: https://www.comune.colliverdi.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/dt-2019-00259-00119-300187-31-1579-3776702eb4287ade9608e8ff49e86371
+        declared_format: PDF
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/all-alla-determina-individuzione-strade-e-percorribilita-300186-31-1579-00c23d59b76caa662cf70b4cfa2aa9e2
+        declared_format: PDF
+      - url: https://www.comune.colliverdi.pv.it/it-it/download/dt-2019-00259-a1-300185-31-1579-44698bfd0a798bf98fbd696d203a4a35
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

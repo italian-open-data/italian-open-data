@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Liscate"
 landing_page: https://www.comune.liscate.mi.it/trasparenza/opere-pubbliche-opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2019/03/SCHEDE-POP-2022_2024-LISCATE.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2022/10/Delibera-di-Giunta-n.-39-del-2-09-2022-Approvazione-schema-atto-di-cessione-impianti-illuminazione-pubblica-di-Enel-Sole-srl-nel-territorio-del-comune.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2022/10/all.1.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2019/03/oopp_12018_2020.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2019/03/scheda1_quadro_risorse_disponibili.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2019/03/scheda2_articolazione_copertura_finanziaria.pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2019/03/2017-2019-POP_schema.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-23
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

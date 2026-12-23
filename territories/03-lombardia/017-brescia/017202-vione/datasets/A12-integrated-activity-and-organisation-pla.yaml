@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vione"
+landing_page: https://www.comune.vione.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=wocj7uiLwIvSAKXT19xBXNoRJXbI%2bZLxkSgnJW8T%2frNMrUGjw%2fQWYo5h046O5osqa8duKGVTRac%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=wocj7uiLwIvPJR6CkvS8Omdzwxl16KAjUF46qhH%2f1tU%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=wocj7uiLwIsK%2f2ZIS9D4i9oRJXbI%2bZLxkSgnJW8T%2frNMrUGjw%2fQWYo5h046O5osqa8duKGVTRac%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fUQw6pLl2hVStoRJXbI%2bZLxrk7blX1RJWpIPWyQ03%2bv9TBPOYLcdo7HSlH9%2bEGWjtRcnh4%2bvh20bg%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fUoPEut2NnxbfoBoAsHo07uENZ44QAbQpk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fVfNYsoqkW2etoRJXbI%2bZLxrk7blX1RJWpIPWyQ03%2bv9TBPOYLcdo7HSlH9%2bEGWjtRcnh4%2bvh20bg%3d%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLO5uqbXqy%2fmMN4TbM7deWsI4UfMjr%2bcU90ZTqVXFkP2Lwu%2bgInr%2fkfNxtG8ywGWqhsH1eog94Z4xK5fwTHM3aAMHrNQRVO94%2ftGii2u2M0S0jxtCZMfz1Bo
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcbyeFxvuqGE7xw4xB04%2fbwxqY1OjeEJTG4wOxLtU8MUJDLYmLEu4Lmz17Aad4O6%2b%2fs8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=AM1faliv1%2fLIdmYtCLmWGY4Pwy7QLMxWP06W%2fBF0una19l1Hz%2fueyVqdQZkobDXu%2fDSISwMWpNce2Inc0DLZuB40AUzUGAdv%2buKVCgYE5Yh4eF15Rg55qQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Adapter note: 4 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

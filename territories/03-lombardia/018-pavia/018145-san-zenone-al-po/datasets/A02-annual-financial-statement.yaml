@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Zenone al Po"
+landing_page: https://www.comune.sanzenonealpo.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/delibera-di-consiglio-comunale-di-approvazione-rendiconto-di-gestione-2025-107110-14-1584-dae65c9ee2b384625c1d86614afb58ea
+        declared_format: PDF
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/relazione-al-rendiconto-2025-107111-14-1584-2bdbc2b6996b67edceac2f1c0de92855
+        declared_format: PDF
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/rendiconto-di-gestione-anno-2025-107112-14-1584-7f2296389ac4b311f286a1f0c3dc5537
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/conto-del-bilancio-2024-91965-14-1584-f8420a93fa693da2b1ac32f0104710bb
+        declared_format: ZIP
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/allegato-2-art-8-c-1dl24042014-n-66-96833-14-1584-752e181849360d4eec4e6537b8616e97
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

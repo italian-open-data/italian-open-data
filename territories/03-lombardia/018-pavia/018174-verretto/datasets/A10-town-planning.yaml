@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Verretto"
+landing_page: https://www.comune.verretto.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/procedimento-amministrativo-pdf-17414-122-1278-b78e2ff8acd57ae3c5105e4929038567
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/procedimento-amministrativo-pdf-17415-122-1278-2f2c7ed5b1c1cb85f655b14a97e9e443
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/azzonamento-definitivo-2000-28836-9-1278-847fef35c83485966e7a500439e0468c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

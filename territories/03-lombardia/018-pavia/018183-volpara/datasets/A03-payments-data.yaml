@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Volpara"
+landing_page: https://www.comune.volpara.pv.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.volpara.pv.it/it-it/download/flussi-di-cassa-3-trimestre-2026-pdf-526585-31-1227-6beacdf829dd958d0f76ce8f260cdc00
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.volpara.pv.it/it-it/download/flussi-di-cassa-2-trimestre-2026-pdf-526586-31-1227-72d1e10d8788efc72c45c238d1365ee1
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.volpara.pv.it/it-it/download/flussi-di-cassa-1-trimestre-2026-526103-31-1227-54f9ce60342184a1ee734d6fbf4f6f4c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ono San Pietro"
+landing_page: https://www.comune.ono-san-pietro.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3njXrzfZyLwsn%2b9sBKcfBN2ICyIJWzhxcG0YWhuf82hVJUQDdXxHp%2f8y
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd19w39k7fFLCQBEEP19sJMGnGa7flC%2fSauBsuSoN3fAIcVVq3h8GMFNY
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERce9XHbH3%2fevCcn9vfj6WjyGa7flC%2fSauBsuSoN3fAIcVVq3h8GMFNY
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

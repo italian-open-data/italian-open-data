@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponte San Pietro"
+landing_page: https://www.comune.pontesanpietro.bg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/.galleries/documenti/consiglio/delibera-originale-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/.galleries/documenti/consiglio/Allegato-A-Conto-di-bilancio-2024_compressed.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/.galleries/documenti/consiglio/Prot_Arr-0007364-del-21-03-2025-Documento-25_03_12-Relazione_rendiconto_2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/anno-2024/Delibera-CC-approvazione-Rendiconto-2023.PDF
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/anno-2024/Allegato-a-a-delibera-CC-approvazione-Rendiconto-2023.PDF
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/anno-2024/Allegato-b-a-delibera-CC-approvazione-Rendiconto-2023.PDF
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/RENDICONTAZIONE-CONTRIBUTO-5-PER-MILLE-IRPEF/Rendiconto-e-relazione-5-per-mille-attribuzione-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/CONTO-DI-BILANCIO-2022/SPESA-CONTO-DI-BILANCIO-2022-DL.66-2014.xlsx
+        declared_format: XLSX
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/CONTO-DI-BILANCIO-2022/ENTRATA-CONTO-DI-BILANCIO-2022-DL.66-2014.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Allegato B) Nota integrativa · Bilancio consuntivo'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

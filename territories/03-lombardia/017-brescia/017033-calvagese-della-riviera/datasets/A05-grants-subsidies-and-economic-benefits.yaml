@@ -3,14 +3,14 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
 # Field reference: CONTRIBUTING.md
 expected: A05
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Calvagese della Riviera"
+landing_page: https://calvagesedellariviera.maggiolicloud.it/atti/AmministrazioneTrasparente.aspx?tipo=0001&LoadFromMenu=S
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "The section exists in 'Amministrazione trasparente' (platform maggioli-sipal) but lists no publication. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

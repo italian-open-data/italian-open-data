@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Romagnese"
+landing_page: https://www.comune.romagnese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.romagnese.pv.it/it-it/download/monitoraggio-mop-per-ente27062023114815876-371589-31-1702-155ae38e80168c66ea83be32524cf50e
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.romagnese.pv.it/it-it/download/programma-triennale-opere-pubbliche-2023-2025-371840-31-1702-0521e8f713714dd2ec8bf5b8279c0dbb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Trezzo Sull'Adda"
+landing_page: https://www.comune.trezzosulladda.mi.it/amministrazione/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.trezzosulladda.mi.it/sites/default/files/2026-05/pagamenti_prmio_trimestre_2026.xlsx
+        declared_format: XLSX
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.trezzosulladda.mi.it/sites/default/files/2026-05/pagamenti_quarto_trimestre_2025.xlsx
+        declared_format: XLSX
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.trezzosulladda.mi.it/sites/default/files/2026-05/pagamenti_terzo_trimestre_2025.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

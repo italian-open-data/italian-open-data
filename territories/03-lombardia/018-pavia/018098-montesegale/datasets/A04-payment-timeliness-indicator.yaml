@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montesegale"
+landing_page: https://www.comune.montesegale.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.montesegale.pv.it/it-it/download/3-trimestre-2026-519990-31-1581-6eeee80bc4bbf070fc34ae87f8957f50
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.montesegale.pv.it/it-it/download/1-semestre-2026-504804-31-1581-59ed77bcf7a79512066fdaadd18d2fba
+        declared_format: PDF
+      - url: https://www.comune.montesegale.pv.it/it-it/download/2-semestre-2026-504807-31-1581-25cfc7265cf8a9fa766b9a65663dea01
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.montesegale.pv.it/it-it/download/vi-trimestre-472604-31-1581-520395779dece116b3539ab99a9ee94a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

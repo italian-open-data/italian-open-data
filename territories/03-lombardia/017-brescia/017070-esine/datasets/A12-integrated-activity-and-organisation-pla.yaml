@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Esine"
+landing_page: https://comune.esine.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHiQpvR1kDiGTImj7GyykjeLt%2fPIDnzkEtKaqESndUSf%2fzxtCZMfz1Bo
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHh%2bfBUoQmTKbgISsqlObuIMNUbSArkPm3gMibcLbA4C6Zs9sY4EGSG%2f
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHhB8QRBFnkhaMTDbdb9SY1t8X25SbJ794fO%2fNaZPG%2f1kkMXSqL%2b8mkbOVcY5h7rXQeswN5UH8e6aK7ETgKM2yUVWDx511P7KKQ%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHhB8QRBFnkhaMTDbdb9SY1tu6A8Yas9VE0C7KoJmeRQuSobK4kwHQm5yc0AIwvevWY%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHgPCxrD9EX4KRdXJEkBES8nXbUp3r%2bGhSJ1LdTBUY050OL8xBJVQT93t5YReb4bBfk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHj6nIrA6Mz4Kmbhq3r5Jv%2fBMKf0nGvboRk4JjvYub%2bnjLgHYBg4QcH7eFAS04R1MRR4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHhE9pc8sBTIVLhOwkyfA%2f078X25SbJ794fO%2fNaZPG%2f1kkMXSqL%2b8mkbOVcY5h7rXQeswN5UH8e6aB%2b1tDGV6WVTWDx511P7KKQ%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'DELIBERA DI GIUNTA COMUNALE PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (PIAO) 20242026 DEL COMUNE DI ESINE - ESAME ED APPROVAZIONE MODIFICHE · Accessibilità e Catalogo dei dati, metadati e banche dati'. Adapter note: 4 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

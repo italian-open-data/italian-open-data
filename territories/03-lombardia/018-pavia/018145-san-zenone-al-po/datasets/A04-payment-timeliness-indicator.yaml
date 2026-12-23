@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Zenone al Po"
+landing_page: https://www.comune.sanzenonealpo.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/importi-scaduti-non-pagati-505806-31-1584-ce5ef5901444b65dae44efd8bec5e27b
+        declared_format: XLSX
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/itp-anno-2025-505816-31-1584-6fd7d8a9f1cc019f4fa5654651657fed
+        declared_format: null
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/tempestivita-dei-pagamenti-505803-31-1584-2ab6bc1100d393ddd5e1c2e61c155832
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/fatture-e-pagamenti-437488-31-1584-b6726bd9af6070858e18f0db5c4df9e6
+        declared_format: PDF
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/tempi-annuale-di-pagamento-375082-31-1584-1f4e05044fbfe5ec4b31ebf94a5c07ee
+        declared_format: PDF
+  - period: "2023-Q1"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/indicatore-tempi-pagamento-annuale-pdf-317562-31-1584-860e203be360b7250372113248258439
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

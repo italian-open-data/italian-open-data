@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sale Marasino"
+landing_page: https://www.comune.sale-marasino.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLO78zyxGAqXDLjnlylSEVJKt5YReb4bBfk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLMLH698rU%2bmLije3x0VOCctmkGYW6fgMGmJfFKeL9NmcjkVSPC%2feY9l94vDc9v%2bY2S3lhF5vhsF%2bQ%3d%3d
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcZ%2bjNtIvksVy8AISN7QsKlRa06SMh8r2Dz7ctzgjECg5eFjVNpYTlsP
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQc1c8Hrn9Gdl4huaxjvI4oVEzTFFau7WzEvLc8VboFZNzxtCZMfz1Bo
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsHVS15kfMZJ%2bF2LDTydxEOtPG0Jkx%2fPUGg%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDq8FgVyVMB8dSe9wzkgdarqAUWjFPoh18gASzrkUxtX77VLTbYa6PrzSDToWQkXKaw%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sale Marasino"
+landing_page: https://www.comune.sale-marasino.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksEReh3f7sg4e68mKAGpu%2fKaQ1QGVFojOGqHI%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhNVWzLnbD7i%2biE1OMHw9ht9PG0Jkx%2fPUGg%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wMI%2fdwppdQZg%2blrhhUvEeUJ704VaXorjyHOYzZ6GRPCtw%3d%3d
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Adapter note: 10 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

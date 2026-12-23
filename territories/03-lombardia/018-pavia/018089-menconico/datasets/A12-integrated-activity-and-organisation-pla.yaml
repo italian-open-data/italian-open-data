@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Menconico"
+landing_page: https://www.comune.menconico.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/piano-degli-obiettivi-2023-2025-355942-31-1588-3ad156f8f190c944a6053fd23fa85ac4
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/piao-2023-2025-355941-31-1588-682122d5ebbe2e45c411b237cd777ede
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/ptpct-2023-355944-31-1588-5ad082bd3a7379d8ec202283a8354394
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2022-2024-pdf-304202-31-1588-9b7f12c963fe302961d198606b23f6bd
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/gc-2022-00061-delibera-pdf-304203-31-1588-56c60235d0805057a5c42aa2f1c77710
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/allegato-1-pdf-304204-31-1588-c0fdf541c8a5c7b2d35b09453bed8448
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

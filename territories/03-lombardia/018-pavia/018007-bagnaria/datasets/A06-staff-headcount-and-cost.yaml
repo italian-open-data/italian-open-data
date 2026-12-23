@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bagnaria"
+landing_page: https://www.comune.bagnaria.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/piao-2025-2027-474917-31-1561-c8bc9ac0a7fad8c00b63211eb7753886
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/piao-2024-2026-474899-31-1561-ded69bdeeb19c365300234494573f022
+        declared_format: PDF
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/modello-2024-c-660-1-raln-pdf-512696-31-1561-9bb0c0cfb8b1a9c9bae8ccad2c6d134f
+        declared_format: PDF
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/spese-del-personale-a-tempo-indeterminato-2024-xlsx-512880-31-1561-6bd32123a770d861cad19442b96e37ae
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/piano-triennale-dei-fabbisogni-del-personale-2023-2025-335583-31-1561-02ec765aabb9baf9d7421e81453c5ea1
+        declared_format: PDF
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/piao-2023-2025-335567-31-1561-45ab60238dddf8d5b240274c2845299d
+        declared_format: PDF
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/modello-2023-c-660-1-raln-pdf-409282-31-1561-538b4ce127d95e3f15d50d0b2ffa80ce
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

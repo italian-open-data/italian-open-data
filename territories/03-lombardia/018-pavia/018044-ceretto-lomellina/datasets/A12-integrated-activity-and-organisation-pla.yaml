@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceretto Lomellina"
+landing_page: https://www.comune.cerettolomellina.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/p-i-a-o-2026-2028-471319-31-1249-e8393c97675ca861baff2f422eb85efd
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/p-i-a-o-2026-2028-471318-31-1249-08e549ff1ea0eb31d96a60e6a8bbe9f0
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/piao-2025-2027-427781-31-1249-904566021aeeb99b121c80e8516b45cd
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/piao-2025-2027-427777-31-1249-73140a62a90b8ea1b73c2661e8d376ab
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/delibera-gc-9-del-15-04-2024-427778-31-1249-12801a56e61c3c627e0f9113ae7f4a6d
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/piao-2024-2026-427780-31-1249-3c31dd4f631880d96cd98ee65ee52934
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/delibera-gc-9-del-15-04-2024-427775-31-1249-20f3d4f5d6165427a43f41330bc5381e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

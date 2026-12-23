@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Badia Pavese"
+landing_page: https://www.comune.badiapavese.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/indicatori-tempestivita-pagamenti-annuali-2024-i-413729-31-1560-5f7ba4e66d814b713a6dad27671fa85b
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/indicatori-tempestivita-pagamenti-annuali-2024-ii-413730-31-1560-3be606a7b1f6bc8a4ca157c7d679f3cc
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/indicatori-tempestivita-pagamenti-annuali-2024-iii-413731-31-1560-b647460302ed60500a414a53229e5f52
+        declared_format: PDF
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/anno-2022-tempestivita-dei-pagamenti-pdf-340553-31-1560-a2176ecf70e4c5491544211474e0496c
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/indicatori-tempestivita-dei-pagamenti-2022-413817-31-1560-6b4bedbdd4b8bb4b2764bf843a67bd18
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/indicatori-tempestivita-dei-pagamenti-2022-ii-413819-31-1560-d6daa950b0d31a392344a072385c9ab8
+        declared_format: PDF
+  - period: "2021-Q4"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/indicatori-tempestivita-dei-pagamenti-2021-ii-413826-31-1560-7c8907a2407a38f5a99f3bae4e3b3780
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/indicatori-tempestivita-dei-pagamenti-2021-iii-413827-31-1560-aacf884578e3d6146bca64b3f3141a0f
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/indicatori-tempestivita-dei-pagamenti-2021-iv-413828-31-1560-79a73e53159761fcec7e80cce3367c13
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

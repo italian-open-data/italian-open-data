@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Concesio"
+landing_page: https://concesio.trasparenza.apps.ckube.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc%2fwDKFd%2f1CXBjgZfbwZ%2fBKQ4kQV6mGto7k%3d
+        declared_format: XML
+  - period: "2022"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc9fhOEvq6rXrg6pCqTC0NCN4kQV6mGto7k%3d
+        declared_format: XML
+  - period: "2021"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc9fhOEvq6rXrgcPIDoKHuVF4kQV6mGto7k%3d
+        declared_format: XML
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

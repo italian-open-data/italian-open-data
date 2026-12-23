@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Golferenzo"
+landing_page: https://www.comune.golferenzo.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/conto-del-patrimonio-anno-2024-443758-31-1226-0500f3560c4f6c22ad83d871866d7314
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/conto-del-patrimonio-anno-2023-412990-31-1226-cd895b287cc6fc96c520ddd8d8e5a7d3
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/conto-del-patrimonio-anno-2022-412991-31-1226-0624ccce899b12a86b726857f0758117
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 6 more publications whose title gives no period, e.g. 'Visure catastali al 31.12.2019 · Patrimonio immobiliare'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cedegolo"
+landing_page: https://www.comune.cedegolo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQf1Lb6cMPx%2fe7MyI56eGpsdAfwLRRsJi4RE5HDVf7MLO5xWx8m2Op7A
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQe6P%2by9wkEbRyCJAmmFQKIeE0G9SDIRYZ4BOazfKr6zTCed13dQF6g6itAYaVIIkUlMooQigZHQoQ%3d%3d
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQehuQSSvHVn8rMyI56eGpsdAfwLRRsJi4RE5HDVf7MLOxyMU2wyvjTJ
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQdLAnq6k%2brrJCCJAmmFQKIeE0G9SDIRYZ4BOazfKr6zTCed13dQF6g6jxfM1gQiDmZMooQigZHQoQ%3d%3d
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQd4QUN4SH8K%2bDw092H6TkVB2AO1yJ4UqmG%2fSWvAyZvbAcARHreSmS0p
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQfs2nEQe7%2bERAH8C0UbCYuEUKAscY%2fIEUdOrKPkAtANfkwXBa%2bha7i50mbZGIRwXxN4eF15Rg55qQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

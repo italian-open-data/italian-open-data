@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bienno"
+landing_page: https://www.comune.bienno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yz2FL%2bDrmEtRa7WScCDHwftw5Cgfkpz9PPIPs%2bLG0gct3a68uKShE0ndLxv6UwJKQQbA9lL9xyw%3d
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=9X%2fcDRbLaPTol8UmEQUmlAa1MfRECfwO9j8oxmJXOi3%2fTSQZo7qYGF1rvEyd4RG%2fM5i3V775zVa3lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=UX019zL7D4XAWrGtWaW1Trs6x3r%2fH85fo8ehUjE%2fl4WoQqgwsAbYkTNeOAX0kg5L8132jHnlq14%3d
+        declared_format: null
+  - period: "2021"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=cWtMUoKB9JL0%2b9B7sOo%2bxg0aChxzvwRdo7PpVDa4511NaT1bo5QDNdDbuiD86%2fvL
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=rUifC7rnz0ila3huMQZeLmQen%2fUWNudAMX%2f4dm8w7cNc45fbD5iCpkhC1SiJEgtfLd2uvLikoRM%2b0sMtcbiVBg%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

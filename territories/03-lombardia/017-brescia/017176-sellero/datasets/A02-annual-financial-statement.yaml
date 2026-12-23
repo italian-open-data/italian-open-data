@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sellero"
+landing_page: https://www.comune.sellero.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fVlZ%2f92M7IUtVayPZY45r657iTkZQC0SpXL%2bBAkclVGusrWENqm3DyR
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fX13UdcrL6KrvAWBP0%2fCqWTaw9xrU01VTQKw2rCPj3KNMnNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fVQhST2exSpW985Yr89aRX7
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wPgXgbFxMPEjFayPZY45r65q9R88xdnysE8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wNsBK2dXCAludvnn%2b0I5a6I3DlydAVzFhLTsje1N4BjGjxtCZMfz1Bo
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wNC7OPR900rObc29qcL%2b397Xap6al9VbXI%3d
+        declared_format: ZIP
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ZPuKnMj0WV72tibSnkmyPkAnq92foBSXQXFM%2fgOVK07JzQAjC969Zg%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yz2FL%2bDrmEsIZXGGdKrbnHJOIv08Ecisaw9xrU01VTSZ%2b%2blFoW500snNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yz2FL%2bDrmEuVgCZj0wX1ikhk0yA3%2b3qf
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

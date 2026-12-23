@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casanova Lonati"
+landing_page: https://www.comune.casanovalonati.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/pagamenti-3-trimestre-2026-comune-di-casanova-lonati-526990-31-1571-3030d8e51db44c8725776e7945d7f471
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/pagamenti-2-trimestre-2026-comune-di-casanova-lonati-526989-31-1571-a30b241e16a29db09ff564c9e5484048
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/pagamenti-1-trimestre-2026-comune-di-casanova-lonati-526988-31-1571-a903cb0937cf9e83578f33fe337fbbd3
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

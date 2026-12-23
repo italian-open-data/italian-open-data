@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Calvagese della Riviera"
+landing_page: https://calvagesedellariviera.maggiolicloud.it/atti/AmministrazioneTrasparente.aspx?tipo=8080&LoadFromMenu=S
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://calvagesedellariviera.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9a_bbw2fg5lGwxdRGubWMV-p9HI_SRKiPQ
+        declared_format: null
+      - url: https://calvagesedellariviera.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9eUPcMSd_Db25R5SHSfjlkL07Z2Unw9ykP3nGzl9PvZt
+        declared_format: PDF
+      - url: https://calvagesedellariviera.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9a_bbw2fg5lGVxsS9OoWEgYopRP0X-WX0Q
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-sipal); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

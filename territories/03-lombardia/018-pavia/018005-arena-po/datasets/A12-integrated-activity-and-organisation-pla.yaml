@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arena Po"
+landing_page: https://www.comune.arenapo.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2026-2028-485203-31-1325-02ed28a6005b26ec889a7014843564eb
+        declared_format: ZIP
+      - url: https://www.comune.arenapo.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2026-2028-485202-31-1325-3d4013a3af4db93efee03ac46e14a600
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/delibera-di-giunta-comunale-di-approvazione-piano-integrato-di-attivita-e-organizzazione-piao-428696-31-1325-30b59281bb226fa7d02a35ab99fd5735
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2025-2027-428695-31-1325-07003927098cc66ad7b4f05082b6c5d6
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/schede-obiettivi-dipendenti-anno-2025-428697-31-1325-1c7ce81f43bb131f03d5db7ac6f59017
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/delibera-di-giunta-comunale-n-28-del-165-aprile-2024-di-approvazione-del-piao-2024-2026-378301-31-1325-fa3083c488c9322ca92764ce0ec13f59
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2024-2026-378302-31-1325-61848206811be9af82bd55f37097191d
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/schede-obiettivi-area-finanziaria-personale-demografico-378311-31-1325-dc474c6ae41e1257dbc776706b5e21ff
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

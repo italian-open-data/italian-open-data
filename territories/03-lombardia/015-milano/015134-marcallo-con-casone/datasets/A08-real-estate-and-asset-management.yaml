@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Marcallo con Casone"
 landing_page: https://comune.marcalloconcasone.mi.it/trasparenza/patrimonio-immobiliare/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.marcalloconcasone.mi.it/wp-content/uploads/2025/04/FABBRICATIrev01_784_14840.pdf
+        declared_format: PDF
+      - url: https://comune.marcalloconcasone.mi.it/wp-content/uploads/2025/04/TERRENI_784_12511.pdf
+        declared_format: PDF
+      - url: https://comune.marcalloconcasone.mi.it/wp-content/uploads/2025/04/STRADECOMUNALI_784_12512.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://comune.marcalloconcasone.mi.it/wp-content/uploads/2021/12/elenco_ex_art.48_co3_lett-c_COMPILATO.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-23
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gandellino"
+landing_page: https://www.comune.gandellino.bg.it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.gandellino.bg.it/sites/default/files/2026-08/aa20251217102424418z._schema_di_bilancio_-_parte_entrata_-_riepilogo_titoli_0.pdf
+        declared_format: PDF
+      - url: https://www.comune.gandellino.bg.it/sites/default/files/2026-08/ba20251217102424464z._schema_di_bilancio_-_parte_entrata_-_riepilogo_per_tipologia_0.pdf
+        declared_format: PDF
+      - url: https://www.comune.gandellino.bg.it/sites/default/files/2026-08/ca20251217102424511z._schema_di_bilancio_-_parte_uscita_-_riepilogo_per_titoli_0.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gandellino.bg.it/sites/default/files/2025-12/1_-_schema_di_bilancio_-_parte_entrata_-_riepilogo_per_titolia20250203134910216z.pdf
+        declared_format: PDF
+      - url: https://www.comune.gandellino.bg.it/sites/default/files/2025-12/2_-_schema_di_bilancio_-_parte_entrata_-_riepilogo_per_tipologiaa20250203134910263z.pdf
+        declared_format: PDF
+      - url: https://www.comune.gandellino.bg.it/sites/default/files/2025-12/3_-_schema_di_bilancio_-_parte_uscita_-_riepilogo_per_titolia20250203134910466z.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gandellino.bg.it/sites/default/files/2025-05/1a20240311113956016z._schema_di_bilancio_-_parte_entrata-_riepilogo_per_titoli.pdf
+        declared_format: PDF
+      - url: https://www.comune.gandellino.bg.it/sites/default/files/2025-05/2a20240311113956110z._schema_di_bilancio_-_parte_entrata-_riepilogo_per_tipologia.pdf
+        declared_format: PDF
+      - url: https://www.comune.gandellino.bg.it/sites/default/files/2025-05/3a20240311113956172z._schema_di_bilancio_-_parte_uscita-_riepilogo_per_titoli.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

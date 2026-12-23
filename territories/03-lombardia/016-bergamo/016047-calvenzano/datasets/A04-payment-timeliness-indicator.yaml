@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Calvenzano"
+landing_page: https://comune.calvenzano.bg.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://comune.calvenzano.bg.it/wp-content/uploads/2022/12/ANNO-2025.pdf
+        declared_format: PDF
+  - period: "2022-Q3"
+    distributions:
+      - url: https://comune.calvenzano.bg.it/wp-content/uploads/2022/12/ammontare-dei-debiti-al-31.12.2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

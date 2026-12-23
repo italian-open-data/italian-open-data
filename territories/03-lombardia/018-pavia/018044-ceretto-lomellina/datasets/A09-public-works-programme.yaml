@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceretto Lomellina"
+landing_page: https://www.comune.cerettolomellina.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/piano-triennale-opere-pubbliche-triennio-2015-2017-78900-31-1249-4ffeb010e0c19379291d723c31e8c3c5
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/piano-triennale-opere-pubbliche-triennio-2014-2016-78795-31-1249-e7be7a1cd065c96a58ff96bfa21995d5
+        declared_format: PDF
+  - period: "2013"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/piano-triennale-opere-pubbliche-triennio-2013-2015-78787-31-1249-fa5aaf80d459e77d87f7ec20b699a552
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

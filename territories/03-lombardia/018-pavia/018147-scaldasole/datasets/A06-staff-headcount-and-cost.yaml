@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Scaldasole"
+landing_page: https://www.comune.scaldasole.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.scaldasole.pv.it/it-it/download/deliberazione-115866-31-1231-5a0a8dbd0e9e47bdc2d13e3096856a38
+        declared_format: PDF
+      - url: https://www.comune.scaldasole.pv.it/it-it/download/dotazione-organica-115867-31-1231-5ee4e5e79749416ae65fc95a278080b2
+        declared_format: PDF
+      - url: https://www.comune.scaldasole.pv.it/it-it/download/organigramma-115868-31-1231-c0128922092a68985cb4e92c395fa570
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.scaldasole.pv.it/it-it/download/conto-annuale-anno-2017-113595-31-1231-a4486f7cf678a99248077767c6908f0f
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.scaldasole.pv.it/it-it/download/regolamento-organizzazione-2015-pdf-43860-31-1231-5c48b7308ba495eb18823937e4ea526d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

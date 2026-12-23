@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cerveno"
+landing_page: https://www.comune.cerveno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=wocj7uiLwIsrcv%2bxQetZxE4A%2fVOvCcf9cEjs1Gcyfx0%3d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=wocj7uiLwIvabS8mQ8rtsE4A%2fVOvCcf9cEjs1Gcyfx0%3d
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fUH9Zdq8kUiElNN16hpqV0VoqKITBdHk5U%3d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fXSE4I3%2fNvdVlNN16hpqV0VoqKITBdHk5U%3d
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wOjmdGJ9bVJtF3DSH5N7efcAkcz1HHkJVHVrFdE%2bRgvnw%3d%3d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wMK2xfIZJh8yF3DSH5N7efcAkcz1HHkJVHVrFdE%2bRgvnw%3d%3d
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,8 +3,8 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
 # Field reference: CONTRIBUTING.md
 expected: A05
-status: to_verify
-holder: null
+status: missing
+holder: "Comune di Liscate"
 landing_page: https://www.comune.liscate.mi.it/trasparenza/sovvenzioni/atti-di-concessione/
 license: null
 documented: false
@@ -13,4 +13,4 @@ other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-23
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
+  notes: "The section exists in 'Amministrazione trasparente' (platform section-index) but lists no publication. Adapter note: no file and no publication on the page. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

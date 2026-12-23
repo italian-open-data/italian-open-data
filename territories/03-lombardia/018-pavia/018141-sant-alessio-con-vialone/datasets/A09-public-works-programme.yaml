@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sant' Alessio con Vialone"
+landing_page: https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/dups-2027-2029-pdf-504776-31-1239-7853547bfe1c41ea6b19c9cbfbb17d9a
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/triennale-opere-pubbliche2026-2028-510063-31-1239-bcf47dd1cde06e00367dbb195ba67aa9
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/dups-2026-2028-pdf-504770-31-1239-a0080fd3c41aa57dbb998d38e31d0fba
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/dup-2025-2027-510130-31-1239-14e2251d6961edb416bb935d350c7999
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/dups-2025-2027-pdf-504769-31-1239-0919b3bb94c30a096f374e3a221be10b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Liscate"
 landing_page: https://www.comune.liscate.mi.it/trasparenza/pianificazione-e-governo-del-territorio/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2023/05/Delibera-di-Giunta-n_31-del-02_05_2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2023/05/Pubblicazione-Delibera-di-Giunta-n_31-del-02_05_2023-pdf.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2023/05/All.i-bozza-convenzione-02-rev-14_04_2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-23
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: 6 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

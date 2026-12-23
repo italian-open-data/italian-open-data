@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Manerbio"
+landing_page: https://www.comune.manerbio.bs.it/Amministrazione-Trasparente/Opere-pubbliche/Atti-di-programmazione-delle-opere-pubbliche
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2877/70263/1/80b505e56c6537dd3d77ff32034e4628.pdf/file/Elenco%2BApprovato.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2804/68783/2/84e297311652b268910352cc08517805.pdf/file/Schede%2Btriennale%2B2027.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2185/56406/2/3592f2cd7696fa80f3fb606f65affd16.pdf/file/report-file-3020041809723329320.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1558/41755/1/143038a3128bb8b43c4ceec1aacb6432.pdf/file/Triennale_LL.PP.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

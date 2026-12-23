@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zeme"
+landing_page: https://www.comune.zeme.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.zeme.pv.it/it-it/download/entrate-110475-14-1377-8900156f7b0728f42c72eacae4e663c4
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/riepilogo-generale-delle-entrate-110476-14-1377-abffa9cc5fed1ac8934f47e30cbe9414
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/spese-110477-14-1377-bfb0ddbf6d1a88bf2fc2fcc877f54c10
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.zeme.pv.it/it-it/download/conto-consuntivo-2024-gestione-entrate-98027-14-1377-03661c1099b7ffd85e3cd76833db6653
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/conto-consuntivo-2024-riepilogo-entrate-98028-14-1377-a969ef2e028f43327239708fe05e7e39
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/conto-consuntivo-2024-gestione-spese-98029-14-1377-e8ff305cff1cecda6303830dabaac5be
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

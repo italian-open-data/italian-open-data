@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fiorano Al Serio"
+landing_page: https://www.comune.fioranoalserio.bg.it/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.fioranoalserio.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/DELIBERA-FLUSSI-MODELLO.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.fioranoalserio.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/pagamenti_01072024_31122024.xls
+        declared_format: XLS
+      - url: https://www.comune.fioranoalserio.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/pagamenti_01012024_30062024.xls
+        declared_format: XLS
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.fioranoalserio.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/pagamenti_01072023_31122023.xls
+        declared_format: XLS
+      - url: https://www.comune.fioranoalserio.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/pagamenti_01012023_30062023.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

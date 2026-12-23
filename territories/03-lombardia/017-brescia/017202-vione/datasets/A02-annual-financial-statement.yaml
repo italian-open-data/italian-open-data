@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vione"
+landing_page: https://www.comune.vione.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yz2FL%2bDrmEuMEJHOmugKZwc%2fGdpdD8tMfPO31H62Ic8ZTqVXFkP2Ly5b2gDyU%2bMTIGuJynvO5wWPF8zWBCIOZkyihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yz2FL%2bDrmEugyxjkkhq9CP%2byf0WkxTO3VIjz%2b%2bMVTCnW4IZ4ImlVm8NYLUVuksR4otPCsfg3Xdp4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=iES7uLqczJTfLLjhX6hy6FY50sWaIAI50QOZa5KLmaM2yF2K8Q1vjOG5U9lwU8NxGU6lVxZD9i%2b8OvCu2mXlgyBricp7zucFLON26o3QPztMooQigZHQoQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=iES7uLqczJSjseYdz2XwUJpv7S14b90dyqodLHaL0QpxQlZ6lkW%2bbbeWEXm%2bGwX5
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=iES7uLqczJREcz1a79T7HP7%2fdGS0Jy6yyqodLHaL0QpxQlZ6lkW%2bbbeWEXm%2bGwX5
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=iES7uLqczJTfLLjhX6hy6OBLCoe7lg2NMb%2fHjIXkVVIyESSr01yzqBjooESo4GQ8249oN4iyAiPVIbpJkVymY%2bb3ZNR1fYdgEfqpe19uFLV4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=iES7uLqczJSCJIHjUC1hCMJiYyZbbayHEvNSb63ZuotMooQigZHQoQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=iES7uLqczJREcz1a79T7HP7%2fdGS0Jy6yZZzL3NhN9beL06H7B4phwreWEXm%2bGwX5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

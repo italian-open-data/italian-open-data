@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monno"
+landing_page: https://www.comune.monno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4yQuVnBYlg0wHwtLY9toZgpBzcPy%2f6jHelMooQigZHQoQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDpJVrFkMVvnZ6ZiGYuiTfc1iqc7fPaHuRvyScnVLc7QUDpjzHDIO8HzTKKEIoGR0KE%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDq%2fyt%2bs%2bpgzkWNU8oY1evAwfkGnk6DDpzLfI8Axmz54Lx6BmcNuerV2PtLDLXG4lQY%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

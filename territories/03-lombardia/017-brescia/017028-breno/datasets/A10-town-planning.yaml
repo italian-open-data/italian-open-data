@@ -3,14 +3,18 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Breno"
+landing_page: https://www.comune.breno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=%2b1zddZJm52SsuJ%2f49AGlUlpNka07INUqk5dCRvYTuiDhDdK%2bW32Rjr1VuQzV2QDZgeAfd0CBmyZHw106pTgg6kq5ZhHF8A5T%2fhtXcgPYHR8%2bIfmwnoGq6KGUCjRppnRsxzSHFO1PoWLUEbRB40l7mckfET2%2bsl0v%2fLeLFPqs79w8bQmTH89QaA%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

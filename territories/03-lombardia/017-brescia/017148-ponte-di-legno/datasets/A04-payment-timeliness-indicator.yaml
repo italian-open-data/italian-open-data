@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponte di Legno"
+landing_page: https://www.comune.ponte-di-legno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.30
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLMpK25gNf1yLj1Mu71XPt35YB4YfeGI6dgvYFt76Pe%2bPPbeOpA%2b94FmWrlijhzCZ7o3GZ8Bh5hs5g%3d%3d
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLMpK25gNf1yLj1Mu71XPt35YB4YfeGI6diXkh2ajQwYtfbeOpA%2b94FmWrlijhzCZ7o3GZ8Bh5hs5g%3d%3d
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLMpK25gNf1yLj1Mu71XPt35YB4YfeGI6dgnn0o95%2bvWn%2fbeOpA%2b94FmWrlijhzCZ7o3GZ8Bh5hs5g%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

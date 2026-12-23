@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cividate Camuno"
+landing_page: https://www.comune.cividate-camuno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=wocj7uiLwItts5R08GL4%2bt04YEMfFaMrQysVjujEfZUUf9aZogV%2fzkyihCKBkdCh
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bw1wma1DTw4N7JnkXoO1cakveBamr%2foVMH5l74o0qDND8aNy73k5oDxtCZMfz1Bo
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bw1wma1DTw4N7JnkXoO1ceJ7S%2fPizt5fMH5l74o0qDPxR7YHEiCJSjxtCZMfz1Bo
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'SEZIONE 1 SCHEDA ANAGRAFICA PIAO 26-28'. Adapter note: 3 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

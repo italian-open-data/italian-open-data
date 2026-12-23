@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cevo"
+landing_page: https://www.comune.cevo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.E0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://voli.dati.ckube.it/modules/ta/immobili/csv.aspx?res=124
+        declared_format: CSV
+  - period: "2019"
+    distributions:
+      - url: https://voli.dati.ckube.it/modules/ta/immobili/csv.aspx?res=124
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

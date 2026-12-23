@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre de' Negri"
+landing_page: https://www.comune.torredenegri.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/doc231026-23102026081133-pdf-521154-31-1398-89bc41da93ad359152c209a89362ad7c
+        declared_format: PDF
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/avviso-di-avvio-del-procedimento-473397-31-1398-0d485f442a3699aca2a76f1ba95220c9
+        declared_format: PDF
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/torre-de-negri-revisione-pgt-2026-vas-scoping-pdf-501408-31-1398-d2acddc07a698fb6dd3495bd162df320
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

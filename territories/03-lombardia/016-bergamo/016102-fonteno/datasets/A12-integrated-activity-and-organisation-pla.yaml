@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fonteno"
+landing_page: https://www.comune.fonteno.bg.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=M4ID8ht1jzCP1OIQOB6A0H10YPZ8dIoOXNefwTQM2ZU%3d
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=M4ID8ht1jzC6HFSxz010miK1am9liuzeTjvv2pET2shAsqZ053taJf5YsO4Me2eT
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=M4ID8ht1jzDary%2fxNC4uisnNACML3r1m
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhMrcv%2bxQetZxFNN16hpqV0VENZ44QAbQpk%3d
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhPabS8mQ8rtsFNN16hpqV0VENZ44QAbQpk%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDqhVcHhrGtQFhmJ5NrJnz1FAEbM%2fQDullKOfObthVPn9ldwu4zNG%2bRjPG0Jkx%2fPUGg%3d
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'PIAO 23/25'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

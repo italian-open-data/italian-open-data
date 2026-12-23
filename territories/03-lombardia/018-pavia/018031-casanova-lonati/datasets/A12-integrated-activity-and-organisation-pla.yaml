@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casanova Lonati"
+landing_page: https://www.comune.casanovalonati.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/allegato-obblighi-di-pubblicazione-2026-2028-481758-31-1571-f812f2b97f5cff6b222bc7ef85150696
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/delibera-gc-20-2026-approvazione-piao-481759-31-1571-80713ea6afca6582509c76ebfd83a684
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/piao-piano-integrato-di-attivita-e-organizzazione-triennio-2026-2028-481756-31-1571-3803ce43c6487624863b9f86339f5b84
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/delibera-della-giunta-comunale-13-2025-approvazione-piao-triennio-2025-2027-512341-31-1571-064795218fbeecc6b0f9d717580693dc
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/parere-organo-di-revisione-piao-per-il-triennio-2025-2027-512342-31-1571-7dbaa441f58d1e789b30064e6520e430
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/piao-per-il-triennio-2025-2027-512343-31-1571-d36d00bacd95b3b3b9dbcf7c632a83cf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/delibera-giunta-comunale-13-2024-approvazione-piao-triennio-2024-2026-512333-31-1571-3276a3577be6c80ec0bfe9f7c0d6254b
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/parere-revisore-del-conto-piao-2024-2026-512339-31-1571-36cf8d160ade88ddfe5622cd176267b7
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/piao-triennio-2024-2026-512336-31-1571-a55ca688ce464e1cc7394acc862c2147
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

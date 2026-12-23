@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Zenone al Po"
+landing_page: https://www.comune.sanzenonealpo.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/spese-personale-a-tempo-indeterminato-ultimo-triennio-465323-31-1584-8bec4fc7713ace876dd7f9e238776c50
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/conto-annuale-del-personale-465316-31-1584-d42182aa0a636fd19c2450253c5f59ba
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/conto-annuale-436091-31-1584-d68d562ed60be4422bde12d0b42348dc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'organigramma · organigramma dell'ente'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

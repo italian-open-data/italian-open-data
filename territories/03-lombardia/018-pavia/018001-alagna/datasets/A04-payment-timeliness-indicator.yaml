@@ -3,14 +3,24 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alagna"
+landing_page: https://www.comune.alagna.pv.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.alagna.pv.it/it-it/download/itp-2-trim-26-506550-31-1242-714c888f0f2a3c911593a0715a22935a
+        declared_format: null
+      - url: https://www.comune.alagna.pv.it/it-it/download/indicatore-506549-31-1242-33edca7a22e7137ab5efd586821d83ca
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.alagna.pv.it/it-it/download/itp-1-trim-26-506551-31-1242-e28bc3a34b41075768bc5287744d241d
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

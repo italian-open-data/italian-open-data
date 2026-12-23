@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Robbio"
+landing_page: https://www.comune.robbio.pv.it/trasparenza/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2026/06/PIAO-ROBBIO-2026-2028-1.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2026/06/Delibera-45-2026-approvazione-PIAO-1-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/Delibera-32-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/PIAO-ROBBIO-2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2025/10/2024_C_6032_1_RALN_T12.pdf
+        declared_format: PDF
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2025/10/2024_C_6032_1_RALN_T13.pdf
+        declared_format: PDF
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2025/10/2024_C_6032_1_RALN_T14.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-wpgov-trasparenza); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

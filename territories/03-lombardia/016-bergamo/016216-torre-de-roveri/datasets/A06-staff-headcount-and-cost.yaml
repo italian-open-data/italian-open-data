@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre de' Roveri"
+landing_page: https://www.comune.torrederoveri.bg.it/amministrazione-trasparente/personale/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.torrederoveri.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti-amm-tra/personale/Del-GC-50_25.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.torrederoveri.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti-amm-tra/personale/Del-GC-51_24.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.torrederoveri.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti-amm-tra/personale/Programma-triennale-fabbisogno-personale/Del-GC-51_23.pdf
+        declared_format: PDF
+      - url: https://www.comune.torrederoveri.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/disposizioni-generali/PIAO-2024-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Allegati alla Del GC 51_24'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

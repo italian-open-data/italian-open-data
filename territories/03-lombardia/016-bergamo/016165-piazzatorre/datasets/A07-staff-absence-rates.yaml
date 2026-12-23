@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piazzatorre"
+landing_page: https://www.comune.piazzatorre.bg.it/amministrazione-trasparente/personale/tassi-di-assenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.piazzatorre.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Tassi_presenza_assenza_personale-OTTOBRE.pdf
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.piazzatorre.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Tassi_presenza_assenza_personale-LUGLIO-26.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzatorre.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Tassi_presenza_assenza_personale-AGOSTO-26.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzatorre.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Tassi_presenza_assenza_personale-SETTEMBRE-26.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.piazzatorre.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Tassi_presenza_assenza_personale-APRILE-26.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzatorre.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Tassi_presenza_assenza_personale-MAGGIO-26.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzatorre.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Tassi_presenza_assenza_personale-GIUGNO-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

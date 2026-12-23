@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cedegolo"
+landing_page: https://www.comune.cedegolo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ld7UUN%2fgYrWK8XcU6kkIPA5p9eCNSRPP2%2fmh35ilYiRBBsD2Uv3HLA%3d%3d
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=qb0yYHnBPoeSbPwc37uXmA5p9eCNSRPPW5GfbFEbqq6%2fa%2bO0O6rhWA%3d%3d
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=rUifC7rnz0iOlFUbWRDlZDqz%2fSm08%2fgLFcy0AlmMkEThYYUvbPKLr6UGFfRr34dneHhdeUYOeak%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Contratto di appalto lavori di “Completamento sostituzione barriere stradali in Via Dosina” CUP: F87H19004700005 – CIG: 8483739AE3 · Contratti - dati aggiornati fino al 01/01/2024 (sezione obsoleta a seguito dell'entrata in vigore del d.lgs. 36/2023)'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sedriano"
+landing_page: https://dgegovpa.it/Sedriano/AmministrazioneTrasparente/Bilanci/BilancioPreventivoConsuntivo.aspx
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2466
+        declared_format: PDF
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2467
+        declared_format: XLS
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2468
+        declared_format: XLS
+  - period: "2025"
+    distributions:
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2469
+        declared_format: PDF
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2470
+        declared_format: XLS
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2471
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2230
+        declared_format: PDF
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2231
+        declared_format: PDF
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2232
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform dg-egov); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

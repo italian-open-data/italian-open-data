@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Manerbio"
+landing_page: https://www.comune.manerbio.bs.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2782/68361/1/aafa40a5f7895ecd0ff94ea4e7c6baa8.csv/file/Indicatore_Tempestivit%25C3%25A0_dei_Pagamenti_3%255Etrim%2B2026_art9_DPCM_22_%2B09_2014.csv
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2606/64792/1/ba1c35bf3734b65ea4c6892a2a63cbd6.csv/file/Indicatore_Tempestivit%25C3%25A0_dei_Pagamenti_2%255Etrim%2B2026_art9_DPCM_22_%2B09_2014.csv
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2471/62045/1/801b7179342c7a94020063e8cf69ccc4.csv/file/Indicatore_Tempestivit%25C3%25A0_dei_Pagamenti_1%255Etrim%2B2026_art9_DPCM_22_%2B09_2014.csv
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

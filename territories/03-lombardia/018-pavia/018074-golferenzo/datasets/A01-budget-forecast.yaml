@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Golferenzo"
+landing_page: https://www.comune.golferenzo.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/documento-unico-di-programmazione-2027-2029-110515-14-1226-96427a6c2508f499a15191dd46f36b29
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/bilancio-2026-2028-in-formato-tabellare-aperto-97456-14-1226-ae4b6cd3d103cc6e161bd5e6c765e9bb
+        declared_format: XLS
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/nota-integrativa-al-bilancio-2026-97457-14-1226-045e5a706f06b95839b62845a3e4492f
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/documento-unico-di-programmazione-semplificato-2026-2028-95761-14-1226-0a563a3fd7cf399f583785ab78af75f3
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/bilancio-di-previsione-2025-2027-in-formato-tabellare-aperto-87199-14-1226-82a6d5d9034bf29f0e991c36d92daa6a
+        declared_format: XLS
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/nota-integrativa-al-bilancio-2025-87201-14-1226-09f7f9c90d4b7eeb5dd681dabe31bfbc
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/documento-unico-di-programmazione-semplificato-2025-2027-86053-14-1226-a179d7be97addfce63e5f3892dae2234
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

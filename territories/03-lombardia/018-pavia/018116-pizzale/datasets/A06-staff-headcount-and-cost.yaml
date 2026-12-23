@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pizzale"
+landing_page: https://www.comune.pizzale.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.pizzale.pv.it/it-it/download/conto-del-personale-anno-2014-194294-31-1446-9c49e103a7c88d34b172a570c513a4da
+        declared_format: PDF
+  - period: "2012"
+    distributions:
+      - url: https://www.comune.pizzale.pv.it/it-it/download/conto-annuale-del-personale-2012-194259-31-1446-51112b9899ec4f621c62b63cd5c47aae
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

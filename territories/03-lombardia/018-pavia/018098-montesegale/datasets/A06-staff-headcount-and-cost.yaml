@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montesegale"
+landing_page: https://www.comune.montesegale.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montesegale.pv.it/it-it/download/dup-2024-2026-353165-31-1581-483ead1de60421d9965170583f490250
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.montesegale.pv.it/it-it/download/piao-2023-361940-31-1581-ca876ea1c6ccc0de8b6669c6fa8e69dd
+        declared_format: PDF
+      - url: https://www.comune.montesegale.pv.it/it-it/download/dup-2023-2025-339614-31-1581-8cf94f960e4a9fed9237b0363181b6b0
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.montesegale.pv.it/it-it/download/dup-2022-2024-339615-31-1581-21d234f5139176ae5bdd06c12ec7aa66
+        declared_format: PDF
+      - url: https://www.comune.montesegale.pv.it/it-it/download/piao-2022-2024-360437-31-1581-061b8ccebc75f919dd9171f3c1faf155
+        declared_format: PDF
+      - url: https://www.comune.montesegale.pv.it/it-it/download/piao-2022-2024-approvazione-360436-31-1581-38573a3fa037282c6c05763361574566
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Conservazione Documentale · Manuale della Conservazione Documentale · Link per consultazione PIAO'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

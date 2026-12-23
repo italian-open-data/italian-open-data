@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casanova Lonati"
+landing_page: https://www.comune.casanovalonati.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/conto-annuale-del-personale-anno-2024-476280-31-1571-f24996321c954924fcfe0c78ad6a71c8
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/costo-personale-a-tempo-indeterminato-tabelle-conto-annuale-2024-476288-31-1571-4f9c7a97f710b09967fbcb59db1267a1
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/conto-annuale-del-personale-anno-2023-476279-31-1571-fcd478b9a6994d923a83cf655c8e688f
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/costo-personale-a-tempo-indeterminato-tabelle-conto-annuale-2023-476286-31-1571-a8ae6e019cf24322c1a66ce865651899
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/piao-2022-2024-casanova-lonati-pdf-342308-31-1571-93cb3424dd43be362274befb4b970a96
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/tabelle-conto-annuale-personale-anno-2022-468367-31-1571-8c1d348a83d4971e1a3f7fe6fc292ca5
+        declared_format: PDF
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/costo-personale-a-tempo-indeterminato-tabelle-conto-annuale-2022-476285-31-1571-623085f8df4fd62583d0de91f1423134
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

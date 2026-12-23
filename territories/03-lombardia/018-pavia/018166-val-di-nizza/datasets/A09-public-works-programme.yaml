@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Val di Nizza"
+landing_page: https://www.comune.valdinizza.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/programma-triennale-dei-lavori-pubblici-2025-2027-406911-31-1704-2fc64bdc6b34b00653118ec6b77b738f
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/acquisti-e-servizi-202-2022-361464-31-1704-acc3ce47df96233cc9d692760a884648
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/piano-triennale-oo-pp-2021-361456-31-1704-d8c327455a3343d72571599544ff719f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

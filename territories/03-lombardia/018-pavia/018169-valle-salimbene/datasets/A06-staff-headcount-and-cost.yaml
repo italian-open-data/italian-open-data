@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valle Salimbene"
+landing_page: https://www.comune.vallesalimbene.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/conto-annuale-anno-2024-dati-2023-pdf-445240-31-1537-73806f8200a9d39b4211226800011441
+        declared_format: PDF
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/costo-personale-indet-2024-dati-2023-pdf-445242-31-1537-a2d452cf778fac89f3fe7b5878f74074
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/conto-annuale-del-personale-2023-405208-31-1537-a612f39aba20a62a25ddef5b0aa6b652
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/conto-annuale-personale-2016-341086-31-1537-5986294512e4109167e13e285213d85f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

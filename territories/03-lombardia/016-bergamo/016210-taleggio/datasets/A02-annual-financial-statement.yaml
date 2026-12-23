@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Taleggio"
+landing_page: https://comune.taleggio.bg.it/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.taleggio.bg.it/wp-content/uploads/2026/05/Parere_rendiconto_2025_firmato.pdf
+        declared_format: PDF
+      - url: https://comune.taleggio.bg.it/wp-content/uploads/2026/05/D000000206_023000_CN_206.pdf
+        declared_format: PDF
+      - url: https://comune.taleggio.bg.it/wp-content/uploads/2026/05/D000000201_015000_GN_201.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.taleggio.bg.it/wp-content/uploads/2025/05/DELIBERA-C.C.-N.-2.pdf
+        declared_format: PDF
+      - url: https://comune.taleggio.bg.it/wp-content/uploads/2025/05/PARERE-REVISORE.pdf
+        declared_format: PDF
+      - url: https://comune.taleggio.bg.it/wp-content/uploads/2025/05/contobilancio-1.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://comune.taleggio.bg.it/wp-content/uploads/2025/05/risposta-istruttoria_corte_conti.pdf.p7m
+        declared_format: null
+      - url: https://comune.taleggio.bg.it/wp-content/uploads/2025/05/DELIBERA-C.C.-N.-4.pdf
+        declared_format: PDF
+      - url: https://comune.taleggio.bg.it/wp-content/uploads/2025/05/Taleggio_2021-2022-2023_signed_Marcato.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

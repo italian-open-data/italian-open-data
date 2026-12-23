@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montecalvo Versiggia"
+landing_page: https://www.comune.montecalvo.pv.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/bilancio-2025-2027-87210-14-1221-9d6d66750e86900053042e93bea6ea97
+        declared_format: PDF
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/nota-integrativa-al-bilancio-2025-87211-14-1221-37fc99a7ffb9e43016acfce634c9a1df
+        declared_format: PDF
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/bilancio-2025-2027-in-formato-tabellare-aperto-87212-14-1221-a82c9508cb4770c5e4a5d225008ab8e8
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/bilancio-2024-2026-82267-14-1221-daa45c921a6f11ec3246ced195f732a1
+        declared_format: PDF
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/nota-integrativa-al-bilancio-2024-82269-14-1221-3f72dbcb80450a4ab18f2858d256adcb
+        declared_format: PDF
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/bilancio-2024-2026-in-formato-tabellare-aperto-82270-14-1221-9e3999818062c711a82b1c7582dedfde
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sellero"
+landing_page: https://www.comune.sellero.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc8hX7ysSOaA7TnZQCQ9xHOQHra76o9qzHTMohlNuFAkFSwy3nwJpCCM
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc%2bhIES%2fxxeiez9kVyqXGkr8bZOo9amm%2fM1K9mbtJl64BjQHMlMGoOgIaXBBiWkZFOuoH56a%2fjW0CzEcNWkoQIMWX%2ffAPQANJ55EnDnU24wntjEORrJ3ZEMYogn2Zmhp%2fwEUf9aZogV%2fzkyihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHhIxgSSg5t3HZ8gfvGO8geWSrIJj2OP81Hb2zIZGvpaswBDvTyk7zS1pi0%2fLaOiq%2fiz15STj2%2fdSPuduWVa8lCpeHhdeUYOeak%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhOjiMyjGYhO5DnZQCQ9xHOQHra76o9qzHRKUf34QZaO1FyeHj6%2bHbRu
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhM2PAbtIgzyJm2U2c0NH3h0a7aq6Oxpl3o%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bslii%2botdpz4%2b2pDW9AZLTB%2bZe%2bKNKgzQ%2fGjcu95OaA8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bslii%2botdpxb2fF4cKzvGPU34%2fV9aw65YPVNBs1xpBE%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Adapter note: 3 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

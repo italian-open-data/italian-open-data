@@ -6,9 +6,9 @@ ISTAT 018123 · Province of Pavia · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 26.7 % | 0 / 44 |
 
-Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 07:01 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,20 +16,117 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-06).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A03 · Payments data** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A05 · Grants, subsidies and economic benefits** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-11).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-07).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A07 · Staff absence rates** — score 0, low priority
+- None of the links works: fix or replace them.
+- Publish the 2026-Q3 edition (due since 2026-12).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/DUP-2024_2026.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/Bilancio_Previsione_Completo-2024_2026.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/DUP-2025_2027.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/Bilancio_Previsione_Complet-2025.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/DUP-2026_2028.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/DUP-2026_2028-Nota-Agg_.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/Bilancio_Previsione_2026-Complet.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/CONTO-DEL-BILANCIO-2021.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/CONTO-ECONOMICO-2021.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/Rendiconto-Spese-2022-sintetico.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/Rendiconto-Entrate-2022-sintetico.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/CONTO-ECONOMICO-31_12_2022.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/04/CONTO-DI-BILANCIO_2025-completo-1.pdf> | timeout | 2026-12-23 |
+| A03 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/10/estrazione-dati-sui-pagamenti-secondo-trimestre-.xls> | timeout | 2026-12-23 |
+| A03 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/10/etrazione-dati-sui-pagamenti-secondo-trimestre.pdf> | timeout | 2026-12-23 |
+| A03 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/10/estrazione-dei-pagamenti-secondo-trimestre.pdf> | timeout | 2026-12-23 |
+| A03 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/10/estrazione-dati-sui-pagamenti-terzo-trimestre.xls> | timeout | 2026-12-23 |
+| A03 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/10/estrazione-dati-sui-pagamenti-terzo-trimestre.pdf> | timeout | 2026-12-23 |
+| A03 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/10/estrazione-dei-pagamenti-terzo-trimestre.pdf> | timeout | 2026-12-23 |
+| A03 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/10/estrazione-dei-pagamenti-quarto-trimestre.pdf> | timeout | 2026-12-23 |
+| A04 | <https://www.comune.robbio.pv.it/wp-content/uploads/2024/05/Tempestivita-1_2024.pdf> | timeout | 2026-12-23 |
+| A04 | <https://www.comune.robbio.pv.it/wp-content/uploads/2024/08/Tempestivita-2-trim-24.pdf> | timeout | 2026-12-23 |
+| A04 | <https://www.comune.robbio.pv.it/wp-content/uploads/2024/10/Tempestivita-3_2024.pdf> | timeout | 2026-12-23 |
+| A04 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/07/tempestivita-2_2025.pdf> | timeout | 2026-12-23 |
+| A04 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/02/tempestivita-4_2024.pdf> | timeout | 2026-12-23 |
+| A04 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/02/tempestivita-annuale-PCC.pdf> | timeout | 2026-12-23 |
+| A04 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/10/TEMPESTIVITA-2-TRIMESTRE.pdf> | timeout | 2026-12-23 |
+| A04 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/10/tempestivita-dei-pagamenti-terzo-trimestre.pdf> | timeout | 2026-12-23 |
+| A05 | <https://www.comune.robbio.pv.it/trasparenza/atti-di-concessione/> | timeout | 2026-12-23 |
+| A06 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/10/2024_C_6032_1_RALN_T12.pdf> | not_checked | – |
+| A06 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/10/2024_C_6032_1_RALN_T13.pdf> | not_checked | – |
+| A06 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/10/2024_C_6032_1_RALN_T14.pdf> | not_checked | – |
+| A06 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/06/Delibera-45-2026-approvazione-PIAO-1-1.pdf> | not_checked | – |
+| A06 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/Delibera-32-2025.pdf> | not_checked | – |
+| A06 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/PIAO-ROBBIO-2025-2027.pdf> | not_checked | – |
+| A06 | <https://www.comune.robbio.pv.it/wp-content/uploads/2026/06/PIAO-ROBBIO-2026-2028-1.pdf> | not_checked | – |
+| A07 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/1%C2%B0-trim-2023PDFA987342.pdf> | not_checked | – |
+| A07 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/2%C2%B0-trim-2023PDFA987352.pdf> | not_checked | – |
+| A07 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/3%C2%B0-trim-2023PDFA987368.pdf> | not_checked | – |
+| A07 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/1%C2%B0-trim-2024PDFA987397.pdf> | not_checked | – |
+| A07 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/2%C2%B0-trim-2024PDFA987416.pdf> | not_checked | – |
+| A07 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/3%C2%B0-trim-2024PDFA987423.pdf> | not_checked | – |
+| A07 | <https://www.comune.robbio.pv.it/wp-content/uploads/2025/05/1%C2%B0-trim-2025PDFA987464.pdf> | not_checked | – |
+| A08 | <https://www.comune.robbio.pv.it/wp-content/uploads/2021/05/Canoni-di-locazione.xlsx> | not_checked | – |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 8 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
@@ -55,5 +152,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+22 datasets still have to be researched: A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

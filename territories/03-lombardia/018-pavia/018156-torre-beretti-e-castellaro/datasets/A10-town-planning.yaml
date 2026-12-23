@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre Beretti e Castellaro"
+landing_page: https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/2013a-pgt-torre-prps-nta-pdf-445762-31-1297-50049a7aa1fa8a737ee299b9d085dcb3
+        declared_format: PDF
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/201-3a-pgt-torre-pr01-10000-pdf-445756-31-1297-35d3409a782edbcd8eb523a1aa92e4d2
+        declared_format: PDF
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/2013a-pgt-torre-pr02-a2000-pdf-445757-31-1297-6c97653adcf690d6643ae26d6f3a4d14
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

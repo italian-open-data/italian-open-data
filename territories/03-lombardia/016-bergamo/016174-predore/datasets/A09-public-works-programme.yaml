@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Predore"
+landing_page: https://www.comune.predore.bg.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=30bYWz0AS%2bia9FCfsJYJfYCzA8AlhlS6
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=30bYWz0AS%2bjOGHSnui2U8q24MMsFwS%2fB
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=30bYWz0AS%2bjOGHSnui2U8thl3lTal8rQPG0Jkx%2fPUGg%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. 3 more publications whose title gives no period, e.g. 'Tabella progetti PNRR digitale · Elenco progetti PNRR digitale · Informazioni sulle singole procedure in formato tabellare'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Marcallo con Casone"
 landing_page: https://comune.marcalloconcasone.mi.it/trasparenza/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.marcalloconcasone.mi.it/wp-content/uploads/2024/10/modello_2024_C_4081_1_RALN.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://comune.marcalloconcasone.mi.it/wp-content/uploads/2025/03/modello_2023_C_4081_1_RALN_284_29.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://comune.marcalloconcasone.mi.it/wp-content/uploads/2025/03/modello_2022_C_4081_1_RALN_282_29.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-23
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

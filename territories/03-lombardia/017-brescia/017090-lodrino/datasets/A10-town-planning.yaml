@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lodrino"
+landing_page: https://www.comune.lodrino.bs.it/Amministrazione-Trasparente/Pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1091/21737/7/08deac201f793c1617de6cd26b516798.pdf/file/AVVISO-ADOZIONE-ALLEGATO-ENERGETICO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1091/21737/7/1f7d10af5efbeeea027a1f0c222c4457.pdf/file/AVVISO%2BADOZIONE%2BPDR%2BE%2BPDS%2BDEL%2BPGT%2BVIGENTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1091/21737/7/ab45240b328ff2d0f4cc82fc22c0350c.pdf/file/APPROVAZIONE%2BELENCO%2BSTRADE%2BDI%2BCOMPETENZA%2BPERCORRIBILI%2BPER%2BVEICOLI%2BECCEZIONALI%2BE%2BTRASPORTI%2BIN%2BCONDIZIONI%2BDI%2BECCEZIONALITA%2527.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

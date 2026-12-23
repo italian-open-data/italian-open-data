@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Frascarolo"
+landing_page: https://www.comune.frascarolo.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/bilancio-di-previsione-2026-2028-97914-14-1296-b1083c30733b30dad39ea609ad10e678
+        declared_format: PDF
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/parere-revisore-97916-14-1296-13a099b683d4beadc08a827a0475bc54
+        declared_format: PDF
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/dups-2026-2028-97917-14-1296-96c42570064cdf3d28866281701c4a01
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/bilancio-di-previsione-2025-2027-87734-14-1296-7109b30d26cfcb2676da4d0f1d32d358
+        declared_format: PDF
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/dups-nota-di-aggiornamento-2025-2027-87735-14-1296-7f86c90eb24177dab406cf287a747311
+        declared_format: PDF
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/parere-revisore-bilancio-di-previsione-2025-2027-87736-14-1296-ae6c7c98c83b3458da299eea2f4f9900
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/bilancio-di-previsione-2024-2026-79195-14-1296-6b80b6486ac201c78d977d634b6a1a26
+        declared_format: PDF
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/nota-di-aggiornamento-dup-2024-2026-79197-14-1296-393457a7abc6b4c39b8fd470557d3db9
+        declared_format: PDF
+      - url: https://www.comune.frascarolo.pv.it/it-it/download/delibera-83926-14-1296-313bcc740f8f7cc4f6185e29728081fb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

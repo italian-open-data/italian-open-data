@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Verrua Po"
+landing_page: https://www.comune.verruapo.pv.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.verruapo.pv.it/it-it/download/tassi-di-assenza-e-presenza-mese-di-ottobre-2026-526064-31-1236-3078b82e6abe3cf7e63b88859f0b8a20
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.verruapo.pv.it/it-it/download/tassi-di-assenza-e-presenza-mese-di-agosto-2026-514875-31-1236-e539a587f5ce48bf376ab7885e3bf798
+        declared_format: PDF
+      - url: https://www.comune.verruapo.pv.it/it-it/download/tassi-di-assenza-e-presenza-mese-di-settembre-2026-526062-31-1236-0194634d3e8a67cbeb6746e51fc82156
+        declared_format: PDF
+      - url: https://www.comune.verruapo.pv.it/it-it/download/tassi-di-assenza-e-presenza-mese-di-aprile-504025-31-1236-c5427f2bac458bc3010d1311e81c22b5
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.verruapo.pv.it/it-it/download/tassi-di-assenza-e-presenza-mese-di-giugno-2026-504029-31-1236-30fa15d99c61c75368a8031e52a887ea
+        declared_format: PDF
+      - url: https://www.comune.verruapo.pv.it/it-it/download/tassi-di-assenza-e-presenza-mese-di-maggio-2026-504028-31-1236-e4e1dbbd57f980ea99273b24819c9559
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

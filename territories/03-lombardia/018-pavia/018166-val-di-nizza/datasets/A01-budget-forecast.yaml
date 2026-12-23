@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Val di Nizza"
+landing_page: https://www.comune.valdinizza.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Val%20di%20Nizza/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Val%20di%20Nizza/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202026.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Val%20di%20Nizza/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202027.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/allegato-n-2-a-105734-14-1704-f48d7ded532c2a4a698bec9da9aa82a7
+        declared_format: PDF
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/allegato-n-2-b-105735-14-1704-42a432f27bc62fc5246a18df735f66d4
+        declared_format: PDF
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/allegato-n-2-c-105736-14-1704-90c8cae220350d541d5914ecc34f06bf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Val%20di%20Nizza/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Val%20di%20Nizza/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202024.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Val%20di%20Nizza/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202025.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Varzi"
+landing_page: https://trasparenza.comune.varzi.pv.it/?page_id=493
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2026/10/Indicatore-di-tempestivita-dei-pagamenti-III-Trimestre-2026-VARZI.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2026/07/Indicatore-di-tempestivita-dei-pagamenti-II-Trimestre-2026-VARZI.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://trasparenza.comune.varzi.pv.it/wp-content/uploads/2026/04/Indicatore-di-tempestivita-dei-pagamenti-I-Trimestre-2026-VARZI.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

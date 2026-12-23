@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Breno"
+landing_page: https://www.comune.breno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHij6j12qFqO4t838Wj0xQkQ%2bECw%2f1jXTP6b5PdnzofFjzEaanFDLFnPPG0Jkx%2fPUGg%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHgC09Ai1nUH%2btCOYDMMYxpX5oIPrjFexPC6v91MndETf3mxDciP4M9G2XGQNA4M4Al4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=5JjrKz23K4SmobmUqVhs8tgOdM10A25jI12UJIWqLJfuLkcbWywEYEuw8qk2ur2AnPxvKRPN6uvJzQAjC969Zg%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

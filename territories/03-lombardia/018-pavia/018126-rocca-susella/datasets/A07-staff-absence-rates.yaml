@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rocca Susella"
+landing_page: https://www.comune.roccasusella.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2017-Q2"
+    distributions:
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/aprile-2017-pdf-295756-31-1583-c704f633079bbc9a5f61c32851898cff
+        declared_format: PDF
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/maggio-2017-pdf-295757-31-1583-8d51b021134eaa8f4d14af05dad21c2a
+        declared_format: PDF
+  - period: "2017-Q1"
+    distributions:
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/gennaio-2017-pdf-295753-31-1583-b261919736ed46cafafcfff648462349
+        declared_format: PDF
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/febbraio-2017-pdf-295754-31-1583-210204754aaeac272042c76ea3ebf0e0
+        declared_format: PDF
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/marzo-2017-pdf-295755-31-1583-775b1a470e801cfdb4def32e83098161
+        declared_format: PDF
+  - period: "2016-Q4"
+    distributions:
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/ottobre-2016-pdf-295729-31-1583-da86f9c4ed8b7bc1d15864ebd71da980
+        declared_format: PDF
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/novembre-2016-pdf-295730-31-1583-ccb0e172545a6a74614161399aad4c63
+        declared_format: PDF
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/dicembre-2016-pdf-295731-31-1583-a996bfeb480176edaf6a87e066592f3b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

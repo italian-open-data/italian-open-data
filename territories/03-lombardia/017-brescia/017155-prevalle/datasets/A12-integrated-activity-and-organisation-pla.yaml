@@ -3,14 +3,18 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Prevalle"
+landing_page: https://www.comune.prevalle.bs.it/amministrazione-trasparente/sezioni/597126-prevenzione-corruzione
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3187091/ALLEGATO-2_Piano-Rischi-Corruttivi-e-Trasparenza-_sottosez-2_3-PIAO-23-2025-Prevalle.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'link al “Portale PIAO” · Piano triennale della prevenzione della corruzione e della trasparenza'. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

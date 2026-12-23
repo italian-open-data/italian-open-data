@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bedizzole"
+landing_page: https://trasparenza.comune.bedizzole.bs.it/pagina743_informazioni-ambientali.html
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.comune.bedizzole.bs.it/archiviofile/bedizzole/Informazioni%20ambientali/PEF%202026-2029/dlc_00008_16-04-2026.pdf
+        declared_format: PDF
+      - url: https://trasparenza.comune.bedizzole.bs.it/archiviofile/bedizzole/Informazioni%20ambientali/PEF%202026-2029/TABELLA%20PEF.pdf
+        declared_format: PDF
+      - url: https://trasparenza.comune.bedizzole.bs.it/archiviofile/bedizzole/Informazioni%20ambientali/PEF%202026-2029/Relazione_di_accompagnamento%202026-2029.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform isweb); the latest 1 periods are listed. Adapter note: the section only links elsewhere: www.ats-brescia.it, www.a2acicloidrico.it, www.provincia.brescia.it. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

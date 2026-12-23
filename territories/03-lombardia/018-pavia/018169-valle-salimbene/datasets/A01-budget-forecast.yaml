@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valle Salimbene"
+landing_page: https://www.comune.vallesalimbene.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/bp-2026-2028-spese-tabellare-aperto-110574-14-1537-05e9fc4fb7c747608549d45ab44b6f67
+        declared_format: CSV
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/bilancio-di-previsione-2026-2028-106571-14-1537-d3fab177561aa2badf712f07b7113863
+        declared_format: PDF
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/bp-2026-2028-entrate-tabellare-aperto-110573-14-1537-77da5cf2f49e322179026397a1c29ab0
+        declared_format: CSV
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/consuntivo-2025-entrate-tabellare-aperto-110567-14-1537-b57fc3ec9ddb5a4c2fd6a6cc8917e91c
+        declared_format: CSV
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/consuntivo-2025-spese-tabellare-aperto-110568-14-1537-7d79d4789714908f26157f03266a6da6
+        declared_format: CSV
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/bp-2025-2027-entrate-tabellare-aperto-110565-14-1537-57c817c832fd0650bac13d25c6fea294
+        declared_format: CSV
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/bilancio-di-previsione-2024-2026-79759-14-1537-c28ac5ebe191ab93eecbc815f1257455
+        declared_format: PDF
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/imu-aliquote-2024-84614-14-1537-c5d522a89b5a6f591abfde2793882363
+        declared_format: PDF
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/bp-2024-2026-entrate-tebellare-aperto-110569-14-1537-7406506bc4f0da2fa3871560ad4c46e7
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

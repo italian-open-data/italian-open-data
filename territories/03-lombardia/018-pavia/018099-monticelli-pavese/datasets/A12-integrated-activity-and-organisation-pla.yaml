@@ -3,14 +3,20 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monticelli Pavese"
+landing_page: https://www.comune.monticellipavese.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2022-2024-413194-31-1674-66f05f651f18b7795b13969670f84cb6
+        declared_format: PDF
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/piao-307164-31-1674-cc3e65b348a87d6289448ac5a5fdcfd3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Zenone al Po"
+landing_page: https://www.comune.sanzenonealpo.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/tassi-assenza-ultimo-triennio-465337-31-1584-af2c4670d2f0235c5cb333ff036637a7
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/giorni-medi-di-assenza-436139-31-1584-fbf777742435e751e9584f1a4f100b0a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

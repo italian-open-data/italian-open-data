@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Maria della Versa"
+landing_page: https://www.comune.santa-maria-della-versa.pv.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/schema-di-bilancio-2026-2028-97594-14-1340-6f9fce831282ac103fd8a672383a8045
+        declared_format: PDF
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/nota-integrativa-2026-2028-97595-14-1340-29e55da51bdc42702159f63a3db34558
+        declared_format: PDF
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/piano-degli-indicatori-di-bilancio-97596-14-1340-f098182067db93e6a59b444905bb0f51
+        declared_format: XLS
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/schema-di-bilancio-2025-2027-87334-14-1340-1e8e19339f51c4593fc1ea28529085df
+        declared_format: PDF
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/nota-integrativa-2025-2027-87335-14-1340-4fd37ff79e024d431b028e69bacafe76
+        declared_format: PDF
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/piano-degli-indicatori-di-bilancio-87079-14-1340-f0f8a25e5d8a4d5534adcd6afc8fbc87
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/schema-di-bilancio-2024-2026-80093-14-1340-5fec8658b2892e84b4bf62350f76600c
+        declared_format: PDF
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/nota-integrativa-2024-2026-80094-14-1340-9b01be5164fec0c8831f5a021f9477d0
+        declared_format: PDF
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/piano-degli-indicatori-di-bilancio-2024-79383-14-1340-36cc279a488816cb6ce7ffd7f4ba680e
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

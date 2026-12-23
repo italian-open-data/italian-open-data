@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Brusaporto"
+landing_page: https://www.comune.brusaporto.bg.it/amministrazione-trasparente/personale/tassi-di-assenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020-Q4"
+    distributions:
+      - url: https://www.comune.brusaporto.bg.it/export/sites/default/amministrazione-trasparente/.galleries/old-ammtra/personale/tassi-di-assenza/2020/1931_Tassi-di-assenza-anno-2020.xls
+        declared_format: XLS
+  - period: "2019-Q4"
+    distributions:
+      - url: https://www.comune.brusaporto.bg.it/export/sites/default/amministrazione-trasparente/.galleries/old-ammtra/personale/tassi-di-assenza/2019/1931_Tassi-di-assenza-anno-2019.xls
+        declared_format: XLS
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.brusaporto.bg.it/export/sites/default/amministrazione-trasparente/.galleries/old-ammtra/personale/tassi-di-assenza/2018/Tassi-di-assenza-anno-2018-2.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

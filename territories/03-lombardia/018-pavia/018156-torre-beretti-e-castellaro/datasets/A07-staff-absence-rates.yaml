@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre Beretti e Castellaro"
+landing_page: https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2013-Q4"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/02-febbraio-245125-31-1297-85dfde1e6fb3c320a1ce5544c918a3c2
+        declared_format: DOCX
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/03-marzo-245124-31-1297-a6aed369c9b186ae1937c096f14b3b91
+        declared_format: DOCX
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/05-maggio-245123-31-1297-d9ab8f9fcddc4771f0975816d109c471
+        declared_format: DOCX
+  - period: "2013-Q1"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/01-gennaio-245126-31-1297-115ba90ea0563b2013bd391cbe158a2e
+        declared_format: DOCX
+  - period: "2012-Q4"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/01-gennaio-245108-31-1297-067b95bf7b72f00551bfdfbe5deea9da
+        declared_format: DOCX
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/02-febbraio-245109-31-1297-01412e5babbbdc5f997ccec4d559c7d1
+        declared_format: DOCX
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/03-marzo-245110-31-1297-3f1883797bcbaf16bbdd6cb492133ec5
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

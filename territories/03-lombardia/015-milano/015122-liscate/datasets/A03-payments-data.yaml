@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Liscate"
 landing_page: https://www.comune.liscate.mi.it/trasparenza/pagamenti-dellamministrazione/dati-sui-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2026/04/Totale-debito-residuo-commerciale-3-TRIM-2026-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2026/04/DADI-SUI-PAGAMENTI-3-TRIM-2026.xlsx
+        declared_format: XLSX
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2026/04/INDICATORE-TEMPESTIVITA-DEI-PAGAMENTI-2%C2%B0-TRIMESTRE-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2026/04/DATI-SUI-PAGAMENTI-2-TRIM-2026.xlsx
+        declared_format: XLSX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2026/04/indicatore-tempestiviat%C3%A0-dei-pagamenti-1-trim-2026-pcc.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2026/04/DATI-SUI-PAGAMENTI-1-TRIM-2026.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-23
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

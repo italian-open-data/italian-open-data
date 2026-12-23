@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceto"
+landing_page: https://www.comune.ceto.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=M4ID8ht1jzDcilGjt25Ahkm3S%2bJoV5ARtAP%2buCYjzp2UjOLZsBirvJn6bVurr6LO
+        declared_format: XLSX
+  - period: "2026-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2blTatQqlaDr%2be2zgZ5pMaB3gHudEupzHdqzkaoMXj52EQDdXxHp%2f8y
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERcuFxH%2bdAJY6mV5XJccnNpaK%2bh1chrsTDahdyCOJ6y0%2fEQDdXxHp%2f8y
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Paisco Loveno"
+landing_page: https://www.comune.paisco-loveno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsFvab%2fQytHfF5Wld%2fZPsr4BwK9%2fg71USwg%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsFYgnMSd4y95J1xVFOHZ0ClDp8009FktC88bQmTH89QaA%3d%3d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQc6uN8gVZBSbQH8C0UbCYuERORw1X%2bzCzucVsfJtjqewA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcW%2fY7vht2XortK6gkwWW%2f7rbVmDwcAQ%2bBhz2lPwOoMb0yihCKBkdCh
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQc6uN8gVZBSbQH8C0UbCYuERORw1X%2bzCzscjFNsMr40yQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcW%2fY7vht2XovuQ5pp1ANi7rbVmDwcAQ%2bBhz2lPwOoMb0yihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=%2boRMhQbj%2fDP%2fznRCALSU6nWQf%2bo6%2fRxUSFrfsxBos28eS699Z4vBMg%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

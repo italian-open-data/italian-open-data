@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Badia Pavese"
+landing_page: https://www.comune.badiapavese.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/allegato-a-modello-richiesta-avviso-manifestazione-di-interesse-doc-340962-31-1560-2a03857e7cf5b0a23de929767d349c06
+        declared_format: DOC
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/allegato-b-dichiarazione-insussistenza-cause-di-esclusione-avviso-manifestazione-di-interesse-do-340963-31-1560-58203325e9cccf9c134b792b22f3bebd
+        declared_format: DOCX
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/avviso-di-manifestazione-di-interesse-di-cui-all-art-66-del-d-lgs-50-2016-per-procedura-negoziata-ar-340959-31-1560-f46606f8e3b4092cdfa49129a6c55a0d
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/schema-di-convenzione-per-lo-svolgimento-del-servizio-di-tesoreria-comunale-pdf-340957-31-1560-eb126414e4dc1c8bf5edfc0038a7055d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

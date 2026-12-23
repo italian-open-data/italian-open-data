@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marcheno"
+landing_page: https://comune.marcheno.bs.it/amministrazione-trasparente/sezioni/3667156-tassi-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5444814/tassi_di_assenza_2025.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5444817/ASSENZE-per-sito.2024.xlsx
+        declared_format: XLSX
+  - period: "2023-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5444829/assenze-2023.12.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 2 more publications whose title gives no period, e.g. 'S9553233339339.pdf'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

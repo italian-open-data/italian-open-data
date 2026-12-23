@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cava Manara"
+landing_page: https://www.comune.cavamanara.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/pagamenti-1-trimestre-2026-497505-31-1243-cad7ac7a6ad1c5465d20c3dff894f1fe
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/pagamenti-4-trimestre-2025-497432-31-1243-6921ebb98568c97c83e6524fb885cf51
+        declared_format: CSV
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/pagamenti-3-trimestre-2025-497430-31-1243-bc2054a0a9031b7cc62e79fe2cd00ee5
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

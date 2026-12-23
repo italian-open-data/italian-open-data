@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ossimo"
+landing_page: https://www.comune.ossimo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.30
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ciqP6qOi8pjgr3JMG8zfyjniUPsp%2f1pek%2bEisEEfQ93UAq7uSr%2bZPzxtCZMfz1Bo
+        declared_format: PDF
+  - period: "2022-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ciqP6qOi8pjgr3JMG8zfyjniUPsp%2f1pek%2bEisEEfQ92kLdjWWlPwYTxtCZMfz1Bo
+        declared_format: PDF
+  - period: "2021-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ciqP6qOi8pjgr3JMG8zfyjniUPsp%2f1pek%2bEisEEfQ93YSlpUDdIUeTxtCZMfz1Bo
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

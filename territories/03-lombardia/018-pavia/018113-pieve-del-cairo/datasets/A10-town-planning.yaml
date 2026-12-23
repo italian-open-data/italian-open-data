@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pieve del Cairo"
+landing_page: https://www.comune.pievedelcairo.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/2014-pgt-pievedelcairo-controdeduzioni-pdf-51423-122-1590-e09d6b6f988a733f532b36be6c85ddb6
+        declared_format: PDF
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/2014-pgt-pievedelcairo-controdeduzioni-139241-9-1590-355dec118975af12e0e80631070bc8b4
+        declared_format: PDF
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/2014-pgt-pievedelcairo-dp0a-relazione-139242-9-1590-4149433c583ba898455df837c32ecdac
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

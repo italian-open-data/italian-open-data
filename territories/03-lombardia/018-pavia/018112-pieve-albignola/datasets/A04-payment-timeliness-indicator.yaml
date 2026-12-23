@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pieve Albignola"
+landing_page: https://www.comune.pievealbignola.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/tempestivita-pagamenti-iii-trimestre-pdf-519677-31-1711-c4d46b709a6651349ce4ebc36a697d74
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/indice-tempestivita-pagamenti-ii-trimestre-2026-505365-31-1711-2544312521f0a62d4795fb4b37569ffb
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/tempestivita-pagamenti-1-trimestre-2026-pdf-487111-31-1711-8b39c2d7517cd33a70eaa9565b9179c5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

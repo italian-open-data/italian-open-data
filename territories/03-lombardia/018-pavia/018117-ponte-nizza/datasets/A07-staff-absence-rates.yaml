@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponte Nizza"
+landing_page: https://www.comune.pontenizza.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2015-Q4"
+    distributions:
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/assenze-anno-2015-350512-31-1692-896248846372963cb76b3af6798b06bb
+        declared_format: PDF
+  - period: "2014-Q4"
+    distributions:
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/assenze-2014-01-350584-31-1692-b53ee609ad7074c05fab4d1fba370673
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

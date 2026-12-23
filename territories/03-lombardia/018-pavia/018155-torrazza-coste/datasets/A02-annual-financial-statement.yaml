@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torrazza Coste"
+landing_page: https://www.comune.torrazzacoste.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torrazza%20Coste/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato2%20-%20Rendiconto%20dcpm%20del%2024.04.2014%20(Formato%20.xls).XLS
+        declared_format: XLS
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torrazza%20Coste/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato4%20-%20Rendiconto%20dcpm%20del%2022.09.2014%20(Formato%20.xls).XLS
+        declared_format: XLS
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torrazza%20Coste/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-D.C.%208%20APPROVAZIONE%20RENDICONTO%202025.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torrazza%20Coste/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-ALLEGATI%20STAMPE%201.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torrazza%20Coste/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-ALLEGATI%20STAMPE%202.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Torrazza%20Coste/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato2%20-%20Rendiconto%20dcpm%20del%2024.04.2014%20(Formato%20.xls).XLS
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Val di Nizza"
+landing_page: https://www.comune.valdinizza.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/autorizzazione-paessagistica-semplificata-n-01-2019-363621-31-1704-38b88f5779fca6f26f5e7cf424c4d866
+        declared_format: PDF
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/autorizzazione-paessagistica-semplificata-n-02-2019-363622-31-1704-0be67c311b5544ce9e8d012b9b0239b4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marcheno"
+landing_page: https://comune.marcheno.bs.it/amministrazione-trasparente/sezioni/3667232-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5445405/DELIBERA-CC-14-DEL-29-04-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5445408/ALLEGATO-A-CORRETTO.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5445410/ALLEGATO-B--PARERE-REVISORE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5445418/RELAZIONE_REND._2023_MARCHENO_ori.stamped.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5445423/allegato-A.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5445427/DELIBERA-CC-8-DEL-18-04-2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5445437/ENTRATE.csv
+        declared_format: CSV
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5445439/SPESE.csv
+        declared_format: CSV
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5445442/DELIBERA-CC-8-DEL-18-04-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

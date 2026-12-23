@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monno"
+landing_page: https://www.comune.monno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=%2b1zddZJm52SbkPV2VWusj1sGuGauxVl7ctOMGPePO5tDKxWO6MR9lbhWtNLJqlv5f758%2b4NkAdo%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=%2b1zddZJm52RD2YM78V8XBTHdaeNo8vCdeAkLWzGsyQGKMqCq4QfijcVct4pq%2bm7xtEWSylW7B3A%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=%2b1zddZJm52RD2YM78V8XBRNcS%2fbTDVb%2bZl%2bENax33V5Np%2b%2f3X591Kh%2fwMk55ADA3ziNZaiJMiIsWhTZ%2fSgQkc0yihCKBkdCh
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2uriyTrcP5ysMbZqopGUOF5UIlrf3a%2bHgic%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 2 periods are listed. Adapter note: 4 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

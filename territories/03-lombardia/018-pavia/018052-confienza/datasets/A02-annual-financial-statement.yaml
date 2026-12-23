@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Confienza"
+landing_page: https://www.comune.confienza.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/rendiconto-2025-variazione-allegati-110453-14-1216-f563a429ad48329e429db53f3817fe18
+        declared_format: ZIP
+      - url: https://www.comune.confienza.pv.it/it-it/download/rendiconto-2025-allegati-108513-14-1216-aedb2a63bcbef82924e8842e34e65ac6
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/rendiconto-2024-allegati-95016-14-1216-420d29893d22d5408f90cc93640eba90
+        declared_format: ZIP
+      - url: https://www.comune.confienza.pv.it/it-it/download/relazione-al-rendiconto-95017-14-1216-7c73598586907cb70860c15ed083e7a2
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/conto-consuntivo-2023-84853-14-1216-c819d0571b9f2aba0680209505460880
+        declared_format: ZIP
+      - url: https://www.comune.confienza.pv.it/it-it/download/relazione-al-rendiconto-84854-14-1216-4bcd89e0124de72b05c9073eef16ee32
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

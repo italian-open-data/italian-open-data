@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rodengo Saiano"
+landing_page: https://www.comune.rodengo-saiano.bs.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1898/50271/1/119b9572c3cc420c2147233512e7b68d.pdf/file/bilancio%2Bdi%2Bprevisione%2B2026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1898/50271/1/5e6f6037b3c80fc36131ccad0a2421b6.pdf/file/Documento%2BUnico%2Bdi%2BProgrammazione.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1363/36308/3/84249686da0184fd69e4ebd0aaad8c05.pdf/file/Nota%252BIntegrativa%252B.pdf
+        declared_format: PDF
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1363/36308/3/f38a62f11a6324e6c408c4603b5c22e4.pdf/file/Documento%252Bunico%252Bdi%252BProgrammazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1363/36308/3/ca15514d4c92b5b273226f5008307e5a.pdf/file/Bilancio%252Bdi%252Bprevisione%252B2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1023/26541/1/d9e9abc3ca5b28d2cccc0f3562daf0f4.pdf/file/nota%252Bintegrativa.pdf
+        declared_format: PDF
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1023/26541/1/0bc5be50f0426c4d29d8ffd0d465ca53.pdf/file/documento%252Bunico%252Bdi%252Bprogrammazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1023/26541/1/c674c0f80ffcbeef30d8ab59802ca702.pdf/file/bilancio%252Bprevisione.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: no file on the page, which sends to another site, not read: developers.italia.it; 11 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

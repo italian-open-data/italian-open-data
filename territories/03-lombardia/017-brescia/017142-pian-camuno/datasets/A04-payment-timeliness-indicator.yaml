@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pian Camuno"
+landing_page: https://www.comune.piancamuno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.30
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3niApOUx7kQA1Nvc2N7pejC5Ijxyz44yf5NSYDpLr%2bNKJLGhbq43HRBEwK9%2fg71USwg%3d
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2b0gmonfuqGNrcg3h6ScmQqiI5a49jTE6qPBb1Uq1zPimoGHMy0VJkVc4zjbZHeu7E%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2b0gmonfuqGNrcg3h6ScmQqiI5a49jTE6qPBb1Uq1zPimoGHMy0VJkV0f09w1Zt5nc%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2bQyzOoKmBduBxjA%2fO225DvxJa9MWNBu5H7ANGCmODekA%3d%3d
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHgvyc747wGvgbcg3h6ScmQqiI5a49jTE6qHg%2bslbH9owm6i5%2b5FElNId%2f8omE9U72s%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHiqYsIj3JfwMdGziI8Yl%2bjIDBzzx%2f2YDtsGQlSx4bSbXnD0k%2bPNmzuWt5YReb4bBfk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERdR0a4nmQQkaJtdTdZzyJZIhrSQrqX6UuuKv%2foCdQu%2bFnMQ%2fhxdTAUdTKKEIoGR0KE%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

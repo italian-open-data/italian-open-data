@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Concesio"
+landing_page: https://concesio.trasparenza.apps.ckube.it/Pages/amministrazione_trasparente_v3_0/?code=AT.E0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHhAjsErSb%2b3cl6EOX9KqTF4seCrcp4irWTrs3XzTtxeYI3lQYh15U1BK1JPlYQM3uY%3d
+        declared_format: ZIP
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=U1vHVSksERcM56a60CIr1QzTrpsZFXBIFkaFBl%2fs2g3dVw8awJGG%2fytST5WEDN7m
+        declared_format: null
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=U1vHVSksERcM56a60CIr1fA3VPooq%2fr5trnW%2f4%2bVQPhxQwImav75TaoCaqsp8Ru4LPom1Lhn4sOiMJnX9OK%2b0Z3svMJwB1M%2bTKKEIoGR0KE%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=wocj7uiLwItOzdL8QOoKB8Y6Og%2bZsf9E6H6zqi3aWyZ2LNsN4GLFXHzfJa1z4HSjoQuWckzFPqWFxNF9maPFaQHsWrYOsQ5Y9cGdyMavMxsqMVaT5z62AXJXWafx3o6tHanwfWn7JNM%3d
+        declared_format: ZIP
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=wocj7uiLwIsNg1KYTLlYJTT7ZGP7U37vUWQwJElZfLbFDNrXIUV7uy%2bFFKSB5qH%2fJzhTaWqm%2fGuvqGLnS%2bt%2bnTgIweCpJWkUArUIfOL1%2fRjuAyAETNJFAw%3d%3d
+        declared_format: ZIP
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=wocj7uiLwItwY8Jip3JeMZd55u3wMVWQ6gvzpy6WRJJHG4PHs0OGW59V06at1hHMp5o6CkDqEamY4zTnJ3oorM6W8gJ5TVStdLQ%2f1ysNkxBKVTJ%2bX78ouu4DIARM0kUD
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=wocj7uiLwItK%2fFrHpaq9vdfbmrufSZRZJnxPpkiXc%2f1ohRo0rZ6%2bMYkkpDz%2bbRHgBBVdaXrFM9dqGmF%2bnRiuRWN5qEwTVsRDsllDjkeJngjMbcouSBKbm2TYjzm0aGs1U99bFVGMNg8%3d
+        declared_format: ZIP
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=wocj7uiLwItwY8Jip3JeMZd55u3wMVWQ6gvzpy6WRJJHG4PHs0OGW59V06at1hHMp5o6CkDqEamY4zTnJ3oorM6W8gJ5TVStDpMHieYu5vl9yn8f%2bG%2bCypl4tcj%2bUOgW
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 10 more publications whose title gives no period, e.g. 'Patrimonio immobiliare_ edifici comunali al 31.12.2025'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,24 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lumezzane"
+landing_page: https://lumezzane.maggiolicloud.it/atti/AmministrazioneTrasparente.aspx?tipo=8062&LoadFromMenu=S
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2jWWHQix3oejHnSLBHOZGNzfpi6jElYx0
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9WXphHwc5RUx5Xv9cDTkTkewrBnhmYX1cTkMMj9iA0vf
+        declared_format: PDF
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2jWWHQix3oehyQ51Sync39HLCGg66tAsp
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-sipal); the latest 2 periods are listed. 2 more publications whose title gives no period, e.g. 'Elenco beni immobili confiscati'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

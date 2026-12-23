@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Selvino"
+landing_page: https://www.comune.selvino.bg.it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.selvino.bg.it/sites/default/files/2026-02/p.i.a.o_2.pdf
+        declared_format: PDF
+      - url: https://www.comune.selvino.bg.it/sites/default/files/2026-02/delibera_g.c_2.pdf
+        declared_format: PDF
+      - url: https://www.comune.selvino.bg.it/sites/default/files/2026-02/p.i.a.o_3.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.selvino.bg.it/sites/default/files/2025-10/piao_2025-2027_2.pdf
+        declared_format: PDF
+      - url: https://www.comune.selvino.bg.it/sites/default/files/2025-10/deliberazione_g.c._30-2025_2.pdf
+        declared_format: PDF
+      - url: https://www.comune.selvino.bg.it/sites/default/files/2026-01/p.i.a.o._2025-2027_modifica_2.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.selvino.bg.it/sites/default/files/2024-07/p.i.a.o_2.pdf
+        declared_format: PDF
+      - url: https://www.comune.selvino.bg.it/sites/default/files/2024-07/deliberazione_g.c._18_3.pdf
+        declared_format: PDF
+      - url: https://www.comune.selvino.bg.it/sites/default/files/2024-07/p.i.a.o_6.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: no file on the page, which sends to another site, not read: www.comunediselvino.it. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

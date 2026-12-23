@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lenna"
+landing_page: https://www.comune.lenna.bg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lenna.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/DELIBERA-CC-APPROVAZIONE-RENDICONTO-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.lenna.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/Relazione-Organo-di-Revisione-Rendiconto-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.lenna.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/Relazione_Rendiconto_2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lenna.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/Relazione-Rendiconto-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.lenna.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Delibera-10_2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.lenna.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/DELIBERA-C.-C.-12_2023-APPROVAZIONE-RENDICONTO-2022.pdf
+        declared_format: PDF
+      - url: https://www.comune.lenna.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/Verbale-n.-5-parere-rendiconto-2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 12 more publications whose title gives no period, e.g. 'Risultato di amministrazione · Bilancio consuntivo'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

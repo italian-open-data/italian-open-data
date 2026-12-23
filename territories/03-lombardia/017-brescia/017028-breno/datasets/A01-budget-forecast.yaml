@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Breno"
+landing_page: https://www.comune.breno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLO%2bAFgUwj7%2b3pscWOqnoFvDDKdTvqYDlAzUMJ0EY6V5oA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLMU66htW46FZiCGG3iNWmu1YBwekiPd3T9rx24oZVNFpw%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLOarWiwrimXDFdFIvs6tf0EbuRahSaI%2fTSZ%2bm1bq6%2bizg%3d%3d
+        declared_format: XLSX
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bw1wma1DTw7y9vxuQptkEVkzyyBqT%2fitnSdaJyUifgXfz4%2bY4MtBxjVG0gK5D5t4YIPPi88%2bEMWtbtNcX84C7XpCr8fNbYhqPG0Jkx%2fPUGg%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bw1wma1DTw4HNPFlpLrpNBnpbfKhlUO%2fcfnIKgarpZEbcNZaXxXRzw%3d%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bw1wma1DTw6bOgKJzmCfOEVH6iaNzuiV7Po3IBM%2bGjCZ%2bm1bq6%2bizg%3d%3d
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=AM1faliv1%2fLyL9bL%2ffLlKrllnB635PUfidF361xX8Nc3bUY6K6GS7ZspMsm0h1mbEiaJSq2s23yXv7UjTzBVaMT%2f7g92xz%2fudevIsZfVTiYz8cOoLJNDDdDbuiD86%2fvL
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=AM1faliv1%2fKK5X4OU9UN0%2fngJDpbZgAUFg0i2mAVkJ1rnxsQ7vCPQZvC0KdA0AoIhAGPuDy2PmABjBy7sAxeUMlwAK9j5VgFHtz2ldq5sk5o%2f%2bBxchtIE8nNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd19Iepbz0%2b22BdUk5%2fTQJLdX9IrC2uejrv4%3d
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cevo"
+landing_page: https://www.comune.cevo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4xYYrQfnsvfc6BgzvIX2FgD2yo7u5wBoO3jqX8q9dMeTiwy3nwJpCCM
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4xYYrQfnsvfc6BgzvIX2FgDAmYdsEUTpJso3Sfz3uFiukaKLa7YzRLSPG0Jkx%2fPUGg%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqX7n%2bKHN6k13A6YtN4kLki%2b9IrC2uejrv4%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4w44IZ0wF%2fssX0ZaM5vz4DBh9gY02JcBRUoNS%2b4TGKgE1M94Jr2wI1kFEnkB1BD2Skewj9V%2bsenZ0yihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4w44IZ0wF%2fssX0ZaM5vz4DBh9gY02JcBRXN136CxjInw10G6nBtXSQGaszLpij4Tn8FElXgTjWNjYGu2FL6i8nQI0TWmotuSNE%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqX7n%2bKHN6k13NFuzftJontT9IrC2uejrv4%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4zkh06DXNqlV28UhpJFzpUfHq8NvsjsbSQ5w3o4N7hw5QGuXDXRrfwmTKKEIoGR0KE%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4zgi5cwagKN3W0Bf1w86PxyHq%2fCyix%2bLSJU1vWqeAPjG8TPCgc6Eoehyc0AIwvevWY%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

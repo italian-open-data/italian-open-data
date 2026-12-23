@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Robecco Pavese"
+landing_page: https://www.comune.robeccopavese.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.robeccopavese.pv.it/it-it/download/piao-comune-robecco-definitivo-pdf-421543-31-1585-b016a2daaa3076c24ce5d9901b7ead46
+        declared_format: PDF
+      - url: https://www.comune.robeccopavese.pv.it/it-it/download/piano-triennale-anticorruzione-2025-2027-robecco-pavese-docx-421544-31-1585-1c211787d9d7d4e46615040551c089d4
+        declared_format: DOCX
+      - url: https://www.comune.robeccopavese.pv.it/it-it/download/obiettivi-2025-robecco-xlsx-421546-31-1585-08b70941e9b31fae99fc53cd9fe8775f
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.robeccopavese.pv.it/it-it/download/conto-annuale-2024-453177-31-1585-74b12aa78ae623ee8656537af3f52407
+        declared_format: PDF
+      - url: https://www.comune.robeccopavese.pv.it/it-it/download/relazione-allegata-442458-31-1585-3636640053cf25e3f6474a6017e3025e
+        declared_format: PDF
+      - url: https://www.comune.robeccopavese.pv.it/it-it/download/costo-del-personale-507916-31-1585-057e50685ecd7d16665b91a8b818bea5
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.robeccopavese.pv.it/it-it/download/conto-annuale-del-personale-435392-31-1585-ae9eda95f75a5c8b6a48415ac2225b5f
+        declared_format: PDF
+      - url: https://www.comune.robeccopavese.pv.it/it-it/download/relazione-allegata-435391-31-1585-9a0f52a24f860490ba4f648b9e4caf6b
+        declared_format: PDF
+      - url: https://www.comune.robeccopavese.pv.it/it-it/download/costo-del-personale-445010-31-1585-875060c0419ee06fd0c5adc8c88890d0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

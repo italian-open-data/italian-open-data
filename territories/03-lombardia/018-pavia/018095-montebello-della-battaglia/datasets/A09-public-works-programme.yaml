@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montebello della Battaglia"
+landing_page: https://www.comune.montebellodellabattaglia.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/delibera-consiglio-comunale-n-24-del-16-12-2024-439743-31-1712-6e79190747a7a3c12630a14f9e9c2cb4
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/piano-triennale-oo-pp-2024-2026-439744-31-1712-cb93dd28fecf1cb1cd47334a4938662e
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/adozione-programma-triennale-lavori-gc-2023-00022-pdf-439785-31-1712-5d87e656378aad0fc246527dfcfe5284
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/allegato-1-gc-2023-00022-a2-pdf-439786-31-1712-839d1fdb121abf52ab55a746deb0a826
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/allegato-2-gc-2023-00022-a3-pdf-439788-31-1712-8cc65a8ba6bb64994d3ac82c35d981b9
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/adozione-programma-triennale-lavori-gc-2022-00018-pdf-439772-31-1712-6a53d74058ed3df7b87903b9cac19abe
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/allegato-1-gc-2022-00018-a1-pdf-439774-31-1712-523e61ea92896a10a8bcd1ac37c146e0
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/allegto-2-gc-2022-00018-a2-pdf-439775-31-1712-201d6fbc78268ea887d107aed41868c9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

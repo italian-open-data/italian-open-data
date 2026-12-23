@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gravellona Lomellina"
+landing_page: https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/classificazione-acustica-gravellona-lomellina-pdf-26218-31-1224-caad5bae84172f9def10208f4e8ad6b8
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/regolamento-acustico-gravellona-lomellina-pdf-26219-31-1224-87b18925dbffd44c422d422ea1e879ac
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/aree-per-spettacoli-temporanei-dbf-26220-31-1224-b4a68d1bb6d8f9f9a5c2b3ffe01d4b0d
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

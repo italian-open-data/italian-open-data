@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-23T03:38:55+00:00",
+  "generated_at": "2026-12-23T07:01:11+00:00",
   "reference_date": "2026-12-23",
-  "links_checked_at": "2026-12-23T03:39:06+00:00",
+  "links_checked_at": "2026-12-23T07:01:19+00:00",
   "municipalities": [
     {
       "istat_code": "046001",
@@ -7511,23 +7511,23 @@
       "directory": "territories/09-toscana/046-lucca/046013-forte-dei-marmi",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
+        "scope": "website",
         "reason": "refused",
-        "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:33:13+00:00"
+        "problem": "website: HTTP 403",
+        "surveyed_at": "2026-12-23T04:53:59+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7800,14 +7800,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/09-toscana/046-lucca/046013-forte-dei-marmi/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B02",
@@ -7817,14 +7820,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/09-toscana/046-lucca/046013-forte-dei-marmi/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B03",
@@ -7834,8 +7840,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -7843,7 +7850,9 @@
           "available_anywhere": false,
           "record_file": "territories/09-toscana/046-lucca/046013-forte-dei-marmi/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B04",
@@ -7853,14 +7862,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/09-toscana/046-lucca/046013-forte-dei-marmi/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B05",
@@ -7870,14 +7882,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/09-toscana/046-lucca/046013-forte-dei-marmi/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B06",
@@ -7887,14 +7902,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/09-toscana/046-lucca/046013-forte-dei-marmi/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B07",
@@ -7904,14 +7922,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/09-toscana/046-lucca/046013-forte-dei-marmi/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B08",
@@ -7921,14 +7942,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/09-toscana/046-lucca/046013-forte-dei-marmi/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "B09",
@@ -7938,14 +7962,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/09-toscana/046-lucca/046013-forte-dei-marmi/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)."
+          ]
         },
         {
           "id": "C01",
@@ -13201,7 +13228,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:33:13+00:00"
+        "surveyed_at": "2026-12-23T04:54:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,

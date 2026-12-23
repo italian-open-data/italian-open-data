@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lodrino"
+landing_page: https://www.comune.lodrino.bs.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1354/28570/1/62360d3fde388f97e5aa75f2ccd17860.xls/file/ALLEGATO%2BTRASPARENZA%2B2026%2BENTRATE.xls
+        declared_format: XLS
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1354/28570/1/17f947f73e71a2fbc4dc99379cfb2095.pdf/file/ALLEGATO%2BTRASPARENZA%2BENTRATE.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1354/28570/1/ffd256c0c0392251766ee9d268f0114c.xls/file/ALLEGATO%2BTRASPARENZA%2BSPESE%2B2026.xls
+        declared_format: XLS
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1424/30281/1/82063aac64a3f85efcc47dc10ba5c947.xls/file/ENTRATE%2BBILPREV.%2B2025.xls
+        declared_format: XLS
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1424/30281/1/9f44d64cc301bd72d5d13f916d1ec1b3.xls/file/SPESE%2BBILPREV.%2B2025.xls
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1423/30238/1/1ce59ab2272487d31f5c2b142104d436.xls/file/ENTRATE%2BBILPREV.%2B2024.xls
+        declared_format: XLS
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1423/30238/1/4d1db2f96c7978f4e3bc14963821778f.xls/file/SPESE%2BBILPREV.%2B2024.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

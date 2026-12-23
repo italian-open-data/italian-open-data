@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cividate Camuno"
+landing_page: https://www.comune.cividate-camuno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFp%2f3O66PF976rllnB635PUfidF361xX8NfW3MTAjnIADHBI7NRnMn8d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFqcTRAh0cRH%2fRPdfs0XKm%2b%2bAzB%2bcvT3u7ltdTSM4Rk6bcTF8A1mhn2fLlxEmUKaR2meYRh63T7jwyzQR4UPNEtxCGJThpoWFQtxPAiPtU57xP5YsO4Me2eT
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFqcTRAh0cRH%2fRPdfs0XKm%2b%2bAzB%2bcvT3u7ltdTSM4Rk6bcTF8A1mhn2fLlxEmUKaR2meYRh63T7jw%2fKNrq5j2EmHkUbc4yerq0t%2fapg0fSNLfGPjD8yQkEAW8VpIZTyJZLU%2b0sMtcbiVBg%3d%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcnMeTNRpBCMOa9WN7Ma2Pc7pMnG9ODn7SRVuHTef7xrA%3d%3d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQeVR5ByXHsPd1z8gnTvUXOTHsI%2fVfrHp2dMooQigZHQoQ%3d%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wNkn0%2fYC5G4J6o8vX3VkqRQw%2fJpOD%2fXodYctGfngDtz5Vmc3rGLPi0a
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wOwZ3PQUHqotZhQbIaDDSF%2bVM7MP3gV2knIb%2bg0Rx9HQMVY%2b7vhuV%2blQ248L3tdVjxzChDs3%2bkhkHOM422R3rux
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wNPY%2bQgFjmT03kQF6e2VzLMeKgeW%2ftRqItMooQigZHQoQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

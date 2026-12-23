@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portalbera"
+landing_page: https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/tassi-presenza-e-assenza-aprile-2026-pdf-492791-31-1322-8009525c8a0c19eedef33765864b5e2a
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/tassi-presenza-e-assenza-gennaio-2026-pdf-492788-31-1322-fdf71600e64218ff5702ed0b960639fd
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/febbraio-2026-pdf-492789-31-1322-5cecb944a4b188eb1a293516b26a4e7b
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/tassi-presenza-e-assenza-marzo-2026-pdf-492790-31-1322-a06654e632989d4977308463e7310259
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-463058-31-1322-f1bbf60699b0029e0454bffe2594eeaa
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-463063-31-1322-d67214596cfe70cc09dd781daa9b670d
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-463068-31-1322-b015bc429650096724545c0d43f84495
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

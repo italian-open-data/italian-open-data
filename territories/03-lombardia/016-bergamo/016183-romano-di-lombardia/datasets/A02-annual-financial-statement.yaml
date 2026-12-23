@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Romano di Lombardia"
+landing_page: https://www.comune.romano.bg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.romano.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/27_2026-n.08-Verbale-del-30.03.2026-Relazione-Revisori-Rendiconto-2025-Romano-di-Lombardia-def-signed.pdf-def_signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.romano.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/2026-n.17-Rel_Collegio_Bil_Consolidato_2025.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.romano.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/2_indicatori_rendiconto_2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.romano.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/3_prospetto_dimostrativo_risultato_amministrazione2025.PDF
+        declared_format: PDF
+      - url: https://www.comune.romano.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/19_Relazione_Giunta_Rendiconto2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.romano.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/2_indicatori_rendiconto2024.PDF
+        declared_format: PDF
+      - url: https://www.comune.romano.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/3_prospetto-dimostrativo-risultato-amministrazione2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.romano.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/4_Relazione-finale-Giunta-gestione-2024.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 8 more publications whose title gives no period, e.g. 'Conto Immobili patrimonio · Bilancio consuntivo'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

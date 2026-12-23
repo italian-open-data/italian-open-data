@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arena Po"
+landing_page: https://www.comune.arenapo.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/stato-patrimoniale-attivo-e-passivo-anno-2023-383112-31-1325-6d38b66727f85f42e0ecd012a8aba51e
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/stato-patrimoniale-attivo-e-passivo-anno-2022-386085-31-1325-90ff21a44751c698e0a1965a4c28079e
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/stato-patrimoniale-attivo-e-passivo-anno-2021-386122-31-1325-2d4fdfbe66e404cffd0c720e078dd547
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sannazzaro De' Burgondi"
+landing_page: https://www.comune.sannazzarodeburgondi.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/01-bilancio-entrate-2027-110791-14-1361-ff6884caa1a56c605d8184083f8962f2
+        declared_format: PDF
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/02-bilancio-spese-2027-110792-14-1361-a3e371a6374392cad3933f71aa5d8b35
+        declared_format: PDF
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/03-bilancio-entrate-riepilogo-titoli-2027-110793-14-1361-f95ea37afb410fa372685fd1375a4810
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/01-bilancio-entrate-2026-97333-14-1361-4b0a8bb63c2e9a0c26b8dfe54d94c35d
+        declared_format: PDF
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/02-bilancio-spese-2026-97334-14-1361-b36df95cc01210c3938da475f11f8bf4
+        declared_format: PDF
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/03-bilancio-entrate-riepilogo-titoli-2026-97335-14-1361-2137aa3ef8fe5ba445ce5f2ee772f734
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/01-bilancio-entrate-2025-87473-14-1361-f29040227817d0784c419e7be5abe2df
+        declared_format: PDF
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/02-bilancio-spese-2025-87474-14-1361-38cdb85bc20aa04fe9405654aaf9e0e3
+        declared_format: PDF
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/03-bilancio-entrate-riepilogo-titoli-2025-87475-14-1361-9b78e3623eb675e503eb7500f11e4503
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

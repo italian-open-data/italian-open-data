@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Giuletta"
+landing_page: https://www.comune.santagiuletta.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/piao-2026-2028-486966-31-1685-d84254b80062f92adfe4ade0b5118d45
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/piao-2025-2027-435939-31-1685-9a225a9a77f29604375910b0dac8cd1a
+        declared_format: PDF
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/piano-performance-2025-435941-31-1685-e90abf68c33d0cd949da33d6be9056dd
+        declared_format: PDF
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/parere-revisore-435940-31-1685-48b700f95367bb5f649957d740bc44cc
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/piao-2024-2026-375930-31-1685-9c64928e8160537167454624b12d28a9
+        declared_format: PDF
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/delibera-approvazione-piao-2024-2026-375931-31-1685-3b64717836cc63c9e92c480d9c8ca6c3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

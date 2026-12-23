@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sedriano"
+landing_page: https://dgegovpa.it/Sedriano/AmministrazioneTrasparente/Pagamenti/IndicatoreTempestivitaPagamenti.aspx
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=42572
+        declared_format: PDF
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=42571
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=32550
+        declared_format: PDF
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=32549
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2529
+        declared_format: PDF
+      - url: https://dgegovpa.it/Sedriano/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=2528
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform dg-egov); the latest 3 periods are listed. Adapter note: only 12 detail pages read (6 left). Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

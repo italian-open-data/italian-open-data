@@ -3,14 +3,22 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vanzaghello"
+landing_page: https://vanzaghello.patisweb.it/page/21/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza.html
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://vanzaghello.patisweb.it/media/vanzaghello/file_archive/utente657/Piani%20triennali%20PTPCT/G.C.%209%20del%2004.02.2025%20-%20Conferma%20sottosezione%20rischi%20corruttivi.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://vanzaghello.patisweb.it/media/vanzaghello/file_archive/utente657/Piani%20triennali%20PTPCT/Sottosezione%20PIAO%202024-2026.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform isweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

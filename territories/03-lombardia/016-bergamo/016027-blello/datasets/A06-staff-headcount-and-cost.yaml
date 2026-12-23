@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Blello"
+landing_page: https://www.comune.blello.bg.it/amministrazione-trasparente/personale/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.blello.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Blello-conto-annuale-2017.pdf
+        declared_format: PDF
+      - url: https://www.comune.blello.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/personale/Blello-relazione-al-conto-annuale-2017.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

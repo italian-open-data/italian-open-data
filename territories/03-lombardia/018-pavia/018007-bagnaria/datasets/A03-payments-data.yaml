@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bagnaria"
+landing_page: https://www.comune.bagnaria.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/pagamenti-3-trimestre-2026-519666-31-1561-df2ff2b0e47b29ddddfd0b421f8aab5e
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/pagamenti-2-trimestre-2026-504500-31-1561-287bf5296457d983731288acc47a2a83
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/pagamenti-1-trimestre-2026-504499-31-1561-74d1d20e7f9ec286797ccfdce4d5af53
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Redavalle"
+landing_page: https://www.comune.redavalle.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/link-bollettini-qualita-dell-aria-440094-31-1684-5308e2bb34f3bbad5faa4177313e49df
+        declared_format: DOCX
+      - url: https://www.comune.redavalle.pv.it/it-it/download/controllo-periodico-acque-del-03-gennaio-2019-pdf-319351-31-1684-0d6c9f29e7b2e5e77825b7be542ffea7
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/controllo-periodico-acque-del-13-dicembre-2019-pdf-319349-31-1684-5411a10e0212b0fb960dc1d7e3154494
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

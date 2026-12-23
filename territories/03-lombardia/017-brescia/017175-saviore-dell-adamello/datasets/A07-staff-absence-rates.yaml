@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saviore dell'Adamello"
+landing_page: https://www.comune.saviore-delladamello.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.80
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3ngQpagq4m15AOEbaiY7%2bxQ7%2f8muW2DwrqQ%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2bxcwWikFOFoYYnGWiVKXgNeHhdeUYOeak%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2fM7oQ5KLi8UYYnGWiVKXgNeHhdeUYOeak%3d
+        declared_format: XLSX
+  - period: "2025-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLOQ05e%2fpy2%2fgXSYEgEaTHHg%2f8muW2DwrqQ%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4y9Lmie58iYznSYEgEaTHHg%2f8muW2DwrqQ%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fVAXeM9vvRIkO2YZ2gMPZt%2feHhdeUYOeak%3d
+        declared_format: XLSX
+  - period: "2024-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcbBpNXnWykQOJ94O2ELxAxr%2f8muW2DwrqQ%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ITT090%2fgq14xWAj79Y%2bl%2f594O2ELxAxr%2f8muW2DwrqQ%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=Hjp855dJLLAn4iVTJOtutZ94O2ELxAxr%2f8muW2DwrqQ%3d
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

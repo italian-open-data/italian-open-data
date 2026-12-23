@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponte San Pietro"
+landing_page: https://www.comune.pontesanpietro.bg.it/amministrazione-trasparente/informazioni-ambientali/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/SCIA_IMPIANTO-LINKEM_VIA_ADAMELLO_1/Altri-allegati3.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/SCIA_IMPIANTO-LINKEM_VIA_ADAMELLO_1/2934TELRADCOM-SCIA.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/SCIA-IMPIANTO-TRC-WIND3-VIA-MATTEOTTI-4/WIND3-comunicazione-arpa-Via-Matteotti.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

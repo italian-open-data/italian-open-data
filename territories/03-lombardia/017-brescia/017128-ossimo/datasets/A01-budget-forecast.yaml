@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ossimo"
+landing_page: https://www.comune.ossimo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT94os6Jx55Od5M%2fgZqlR877ak7sbQIG3pcOk1g5rZld7GVBeOqoR%2f9bV
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT97QpjVQjePPxHSsAptonHBbUWDCJrMcQ008bQmTH89QaA%3d%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqX7P9Lv36uPItbJU%2bH9cIdfRN0xLtXKfoTiq0UaS4mB41TOzD94FdpJoWOXNMMki463lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqXNZPlwXKfjrHSsAptonHBbLy3PFW6BWTc8bQmTH89QaA%3d%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqXmLQYvkY%2bwvCEUmuYQ4J2KRN0xLtXKfoTiq0UaS4mB41TOzD94FdpJlzy0WOcZkGy3lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqXNZPlwXKfjrBM0xRWru1sxHkuvfWeLwTI%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

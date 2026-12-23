@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Confienza"
+landing_page: https://www.comune.confienza.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/pgt-pdf-3111-122-1216-f2102992754af1efc3be2244c588f0fd
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/avvio-del-procedimento-relativo-alla-redazione-degli-atti-di-variante-al-vigente-piano-di-governo-de-59323-9-1216-ea378900d36bafd1cf03e284486dcc67
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/avviso-di-deposito-rapporto-preliminare-63213-9-1216-873900778681d3f8d6c60d888b8d974e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

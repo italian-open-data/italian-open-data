@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Darfo Boario Terme"
+landing_page: https://darfo.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLOojbyZTaJkmrllnB635PUfidF361xX8NfW3MTAjnIADPzbzU8L9GUn
+        declared_format: CSV
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=jpB0kD0wWtZ5iodsk8IQo5lUwtwF4R8Ti8ZrOV7gFaFNCNyZ%2fNRT4cBk3OBNyJeoUWDCJrMcQ008bQmTH89QaA%3d%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQfNsvrwfNBVErllnB635PUfidF361xX8NelbrNcoZZoQEcfXvvJKk%2fi
+        declared_format: CSV
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fX%2fe1S2mECqiZlUwtwF4R8Ti8ZrOV7gFaFNCNyZ%2fNRT4cBk3OBNyJeo5MTeHhjp8D88bQmTH89QaA%3d%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQdn4RWcybEEfzaYDdYeRsVNJx6qKRR5LjH%2fqEqdyeQq7GzP34puCZeut5YReb4bBfk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2upq3S6tlF7LwGzP34puCZeut5YReb4bBfk%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

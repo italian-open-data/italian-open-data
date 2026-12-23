@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ossimo"
+landing_page: https://www.comune.ossimo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=cemYN89zcxadUGZxW%2bHs6%2bkYlTlutgxXK3AfZ5xYtMAc61Y0LGkWihxHsDDWWb9lkc5%2fXbLhS9U%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=cemYN89zcxadUGZxW%2bHs6%2fEhr3Knmv0E3mqYV%2bUi2uW%2fSzpk2TKlb4X%2b0JPjKAxOHEewMNZZv2WRzn9dsuFL1Q%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=cemYN89zcxadUGZxW%2bHs63NTnO41wM6c3mqYV%2bUi2uW%2fSzpk2TKlb4X%2b0JPjKAxOHEewMNZZv2WRzn9dsuFL1Q%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

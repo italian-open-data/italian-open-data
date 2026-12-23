@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre Beretti e Castellaro"
+landing_page: https://comune.torreberettiecastellaro.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/bilancio-2026-2028-98231-14-1297-3522454e37095cd804a03061793eac98
+        declared_format: PDF
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/dups-98232-14-1297-a12702e5bb319eb9cd2f075b1f343d40
+        declared_format: PDF
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/parere-revisore-bilancio-98233-14-1297-d75dc7eb667c99c226795cbe2824f73d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/delibera-bilancio-di-previsione-2025-2027-e-dup-93029-14-1297-c0ab37b13d0b25d655cc131f4bac0da3
+        declared_format: PDF
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/parere-revisore-bilancio-di-previsione-2025-2027-93036-14-1297-354f5da9684a9801e53fa22dac1ba1b9
+        declared_format: PDF
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/parere-revisore-nota-di-aggiornamento-dup-2025-2027-93037-14-1297-fc7f4ce9d0fa5b689796f0f383cecf71
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/bilancio-di-previsione-2024-2026-85303-14-1297-34a4c5ec08c338d31b76582bda9ae1cc
+        declared_format: PDF
+      - url: https://comune.torreberettiecastellaro.pv.it/it-it/download/dups-2024-2026-85304-14-1297-2b260fd69a0d051237cd4abc97cc3461
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

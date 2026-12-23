@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gambarana"
+landing_page: https://www.comune.gambarana.pv.it/m-amministrazione/m-pubblicazioni/amministrazionetrasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.gambarana.pv.it/m-amministrazione/m-pubblicazioni/amministrazionetrasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti/585-indicatore-tempestivita-pagamenti-2-trimestre-2024/file
+        declared_format: null
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.gambarana.pv.it/m-amministrazione/m-pubblicazioni/amministrazionetrasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti/586-indicatore-tempestivita-pagamenti-2-trimestre-2024-1/file
+        declared_format: null
+  - period: "2024-Q1"
+    distributions:
+      - url: https://www.comune.gambarana.pv.it/m-amministrazione/m-pubblicazioni/amministrazionetrasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti/584-indicatore-tempestivita-pagamenti-1-trimestre-2024/file
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

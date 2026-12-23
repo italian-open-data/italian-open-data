@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Costa de' Nobili"
+landing_page: https://www.comune.costadenobili.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/calendario-2025-costa-dei-nobili-rev-1-pdf-285767-31-1580-517a51fc585a5c72daed3837e82d1566
+        declared_format: PDF
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/ordinanza-n-3-2018-pdf-285766-31-1580-2ccf66c0185c4756fcaae6b8d531f9cf
+        declared_format: PDF
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/skm-c250i26081307370-pdf-508532-31-1580-8518ee866f55353ae75fd817501feb6b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

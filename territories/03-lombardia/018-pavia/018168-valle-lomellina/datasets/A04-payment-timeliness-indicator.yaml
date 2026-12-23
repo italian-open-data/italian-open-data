@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valle Lomellina"
+landing_page: https://www.comune.vallelomellina.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-3-trimestre-519572-31-1505-86a8219b08e98fd99d717003605098c6
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-2-trimestre-505677-31-1505-05581ed22c27b4d895613fa5871d769a
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-1-trimestre-486949-31-1505-3d9b8c22f0977f2e7bb8f539581ecb98
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

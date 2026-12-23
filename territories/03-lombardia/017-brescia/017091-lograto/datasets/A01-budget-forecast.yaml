@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lograto"
+landing_page: https://www.comune.lograto.bs.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/2047/49680/1/6083b380b09ee8c5f494df01e8038220.pdf/file/1.%2BBilancio%2B2026-2028%2Bentrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/2047/49680/1/7c270763e0371ce289d76202b75a3fe3.pdf/file/2.%2BBilancio%2B2026-2028%2Bspese.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/2047/49680/1/ebe1f318f1e9805ee4e48476641e254b.pdf/file/CC%2B23%2Bdata%2B22-07-2025%2BDUP%2B2026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1612/38974/3/cacec66e6b644c7e89b47ee5a6237654.pdf/file/1.%2BBilancio%2B2025-2027%2Bentrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1612/38974/3/f2ffccfa0f2c0b84578ed7bfa61d2bd8.pdf/file/2.%2BBilancio%2B2025-2027%2Bspese%2B%25283%2529.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1612/38974/3/f41af6237c902f82deb5127b5d6143c5.pdf/file/CC%2B32%2Bdata%2B30-07-2024%2BDUP%2B2025-2027%2B%25284%2529.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/974/21537/5/e9165dc53ab0aa199057a7bdc9ff3930.pdf/file/1.%2BBilancio%2B2024-2026%2Bentrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/974/21537/5/a0add74bf02d9db7c8bfde4a5aa109da.pdf/file/2.%2BBilancio%2B2024-2026%2Bspese.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/974/21537/5/b993bedb4f023be1d842449b45b0ea19.pdf/file/CC%2B20%2Bdata%2B25-7-2023%2BDUP%2B2024-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

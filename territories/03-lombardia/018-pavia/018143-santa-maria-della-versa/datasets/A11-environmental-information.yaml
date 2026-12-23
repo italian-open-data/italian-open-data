@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Maria della Versa"
+landing_page: https://www.comune.santa-maria-della-versa.pv.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/qualita-dell-acqua-135507-31-1340-7b53cdfe225950be7442e405f7fe9d05
+        declared_format: PDF
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/qualita-dell-aria-135508-31-1340-427f402496301aa856be905778691241
+        declared_format: PDF
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/raccolta-rifiuti-anno-2018-135503-31-1340-6c524130021fdf13b515588875d77503
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

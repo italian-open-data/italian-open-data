@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arena Po"
+landing_page: https://www.comune.arenapo.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/delibera-cc-n-38-del-22-12-2025-di-approvazione-del-bilancio-di-previsione-2026-2028-98787-14-1325-5dd6a9037cec86dd8c6cd2de037c0182
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/parere-dell-organo-di-revisione-sul-bilancio-di-previsione-2026-2028-98788-14-1325-bd7f1396bf9f489fcb7540b1c86f8d2a
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-finanziario-armonizzato-2026-2028-98790-14-1325-8e2b3c97d87c260b35c5bfe594298f4d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/delibera-consiglio-comunale-n-41-del-27-12-2024-di-approvazione-del-bilancio-di-previsione-2025-202-88187-14-1325-248a5680e13224e33774868f8f42d168
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/bilancio-di-previsione-finanziario-armonizzato-2025-2027-88792-14-1325-5582e2f0326e9f8425dbd0c2bfa7b56c
+        declared_format: ZIP
+      - url: https://www.comune.arenapo.pv.it/it-it/download/parere-dell-organo-di-revisione-sul-bilancio-di-previsione-2025-2027-e-documenti-allegati-88793-14-1325-56fd1c942997e4bf23dcb1145e571cfa
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-finanziario-armonizzato-2024-2026-79470-14-1325-d36f70d3b98f4aed14a2bfa8bc6334f6
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/relazione-dell-organo-di-revisione-al-bilancio-di-previsione-2024-2026-79471-14-1325-c8000137ab7d9d45a1ed17100aeaa2bc
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/bilancio-di-previsione-finanziario-armonizzato-2024-2026-84824-14-1325-5a37f465cd6cdf2203223578048d8ca6
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

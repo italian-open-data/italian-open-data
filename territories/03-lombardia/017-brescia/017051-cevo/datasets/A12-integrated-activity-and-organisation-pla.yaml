@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cevo"
+landing_page: https://www.comune.cevo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERdy5h%2fWJS5FDwvpSJUKfQwdMf9RWlSmDMz2wzRhRBXA0omj7GyykjeLa8duKGVTRac%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERe3r%2fI2Ue0RM4mj7GyykjeLa8duKGVTRac%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERdy5h%2fWJS5FD%2fj403ibykfAw2o5GWrASS69akEgw8Yb5LHRY4xvunUk
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fVM8Y3MOJpyozYW2450WPTleEQo54zF%2b0P65DfYtrQmYZRa218BwWtdeHhdeUYOeak%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fVM8Y3MOJpyo4Y%2bPV8A5x68TKdHC9ksdNUrUk%2bVhAze5g%3d%3d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fVM8Y3MOJpyo%2fxhj9VBq6UmkFpPtsJCJA27dwK7T%2b8grA%3d%3d
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f9jSos2MU%2fnJSb1rpOP%2bFA%2bizbarV7PaKZMPIy6rdDH8oe2au9SjwKLbJB19ZB0osvyN5hA7sfuzNGBrjzkizMW
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f9jSos2MU%2fnJUDTYHrZcez6a%2bSflrBHsX2e4%2bK8CnxDY1oF87RGTs%2fkyzeHc7QtuC8eS699Z4vBMg%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bslii%2botdpwGNhz2n6Q%2fDpp%2bqwKA9H%2bOMf9RWlSmDMz2wzRhRBXA0nMKEOzf6SGQc4zjbZHeu7E%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Adapter note: 3 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

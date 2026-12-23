@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valle Lomellina"
+landing_page: https://www.comune.vallelomellina.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/pdr-assetto-esistente-463035-31-1505-89a7693e6639fd541bf7992e76aebf49
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/pdr-assetto-esistente-463036-31-1505-ff60a3ce6ff0bd4e1d002a236b4ec60f
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/pdr-assetto-esistente-463037-31-1505-82d3327b16f60fc8599aa570eb6810c9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

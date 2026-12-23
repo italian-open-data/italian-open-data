@@ -3,14 +3,24 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cecima"
+landing_page: https://www.comune.cecima.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.cecima.pv.it/it-it/download/gc-2016-00056-346009-31-1691-3e4d24740ae362a01662e3b52d7874fd
+        declared_format: PDF
+      - url: https://www.comune.cecima.pv.it/it-it/download/gc-2016-00056-a1-346008-31-1691-4e26fd8def0901cfede973178f0ba9bb
+        declared_format: PDF
+  - period: "2011"
+    distributions:
+      - url: https://www.comune.cecima.pv.it/it-it/download/d-g-09-2011-346007-31-1691-7479ea9a0122f74632209506f5910932
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

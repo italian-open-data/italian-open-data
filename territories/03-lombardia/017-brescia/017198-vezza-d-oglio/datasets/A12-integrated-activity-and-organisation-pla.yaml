@@ -3,14 +3,22 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vezza d'Oglio"
+landing_page: https://www.comune.vezza-d-oglio.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQfIyASBl7Yj2Javqg%2fTA3SuP8yILXe2XhrP%2bz5ivTBxZEEGwPZS%2fccs
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcpaoLd4gyq0CluRuz20agfHhcHcJZ%2fByKJ2U0k6c7Uedim8hZWZK61EurWQvx61%2fpcfkUg8BNMsggh7WeXEcw4NxmfAYeYbOY%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcpaoLd4gyq0N%2fRNnAaSePZjEucMYSNEP894hWUsDDSJ6k9iaEUppzLMkXDgxH8o9iB0ykAMNNZRGsIYZXPvvNzPG0Jkx%2fPUGg%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Adapter note: 4 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

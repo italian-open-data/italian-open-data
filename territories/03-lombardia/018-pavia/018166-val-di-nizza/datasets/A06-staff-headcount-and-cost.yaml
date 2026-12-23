@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Val di Nizza"
+landing_page: https://www.comune.valdinizza.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/allegato-c-362629-31-1704-6500c78a8c3bdc3eb3a908373bbf8c47
+        declared_format: PDF
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/allegato-b-362628-31-1704-d2a17f4f854a76679a3c3461ffd2cbee
+        declared_format: PDF
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/all-a-piano-fabbisogno-362627-31-1704-96f545fa97b2eb9c9971b9c4027fc6a7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arena Po"
+landing_page: https://www.comune.arenapo.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/delibera-consiglio-comunale-n-14-del-10-06-2026-di-rettifica-al-rendiconto-2025-107082-14-1325-57e0e9e2ebb8f2f983cfbe6d57dc0711
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/riaccertamento-ordinario-dei-residui-attivi-e-passivi-al-31-12-2025-gc-n-22-del-28-03-2026-101911-14-1325-fa69952822b562fcc7fdb86f6458b547
+        declared_format: ZIP
+      - url: https://www.comune.arenapo.pv.it/it-it/download/approvazione-della-relazione-illustrativa-dei-dati-consuntivi-della-gestione-2025-e-dello-schema-di-101912-14-1325-e86947d14ecf5a5868ef1280bd82b394
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/delibera-consiglio-comunale-n-12-del-26-04-2025-di-approvazione-del-rendiconto-2024-90888-14-1325-5c170f0bf743942ef36a8c7f6038d0b1
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/relazione-del-revisore-dei-conti-al-rendiconto-della-gestione-esercizio-2024-90889-14-1325-695280c109ab7897377b2ec606f73aab
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/consuntivo-della-gestione-dell-esercizio-finanziario-2024-90890-14-1325-5d0d78f5fdbf3b715c94f7f5600ac10f
+        declared_format: ZIP
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/delibera-gc-73-del-31-10-2023-di-esercizio-della-facolta-di-redigere-la-contabilita-economico-patrim-78673-14-1325-f6bc890be77d0c967d20c83df56d7dd8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

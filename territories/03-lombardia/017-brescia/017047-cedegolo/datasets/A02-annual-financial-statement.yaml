@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cedegolo"
+landing_page: https://www.comune.cedegolo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHiFYT2fiWx05kmvpqUxSPzLmkGYW6fgMGkiWt%2fdr4eCJw%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHiFYT2fiWx05k1OOL2xPFIEuNJ699wm5bxHR7S4XF5zSlX7EuE%2fEjxDslcQsoKOPWl4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHgvXslvHW5gISaOQrqhfbtOi94faRwcucT1KfKB2A3tM0hTZoyGx9FeIlrf3a%2bHgic%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQehuQSSvHVn8i9e47FHz6NnmkGYW6fgMGnK1hDaptw8kQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQehuQSSvHVn8k1OOL2xPFIEuNJ699wm5bxHR7S4XF5zSlX7EuE%2fEjxDaaSPNLW0Ojx4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQflWftk9%2f4XlHJNEXT8z9hLi94faRwcucT1KfKB2A3tM0hTZoyGx9FeytYQ2qbcPJE%3d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZca0vBpjgbxilF9RKEDXkd4MMMN6%2bWAGqoEv7q7Xcn4fItnfUsvV5cToz%2b3Eb8b9GhScVsfJtjqewA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZca0vBpjgbxilJtVBgfc88uDS%2fpoKP6A6kOMoHIITEoSnHiRGMuV6JfBYKiJI3XKqpN%2bcmRAN7oIdfmzSyri8qD6
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZca0vBpjgbxilJtVBgfc88uDiA%2fYNup8pWUm0jZ2s8Wb1g3YCRwsjK2xt5YReb4bBfk%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Conto economico e del patrimonio al 31/12/2021'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

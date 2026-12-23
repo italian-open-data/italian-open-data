@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Malonno"
+landing_page: https://www.comune.malonno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.30
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nizwysMbOeDDSKP9sGPrHrsmw%2bqj0Kno60NEoJ5zGcvb1H19sxdA7JxnZDS0i3157h4eF15Rg55qQ%3d%3d
+        declared_format: DOC
+  - period: "2026-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2byUjv%2bgqIkRwPOwoJlfw1chcNuKSJtuQZ6rT41InmU6Ynu6v52TdH8cYu8y0xrH%2f8%3d
+        declared_format: DOC
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2byUjv%2bgqIkRyMXrxPtm6ZDwSnw239qyaoQ0a3hEZYL1AVSehvudKtMiGh7G7WOJVM%3d
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 5 more publications whose title gives no period, e.g. 'AMMONTARE DEBITI E NUMERO IMPRESE CREDITRICI AL 31.12.2025 · AMMONTARE DEBITI ED IMPRESE CREDITRICI'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
