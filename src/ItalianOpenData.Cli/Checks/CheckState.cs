@@ -42,7 +42,7 @@ public static class OutcomeExtensions
         Outcome.Ok or Outcome.NotModified or Outcome.TooLarge => Reason.Ok, // too large is our limit, not the site's fault
         Outcome.BlockedByRobots => Reason.RobotsTxt,
         Outcome.BrokenLink => Reasons.OfRequest(httpStatus, null),
-        Outcome.ServerError => Reason.ServerError,
+        Outcome.ServerError => Reasons.OfRequest(httpStatus ?? 500, null), // 429 is one of these
         Outcome.Corrupted => Reason.Unreadable,
         _ => Reason.Unreachable,
     };

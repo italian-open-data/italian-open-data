@@ -79,10 +79,8 @@ italian-open-data/
 ├── catalog/
 │   └── expected.yaml
 ├── territories/
-│   ├── README.md                                  GENERATED overview
 │   └── 16-puglia/071-foggia/071020-cerignola/
 │       ├── municipality.yaml
-│       ├── README.md                              GENERATED report
 │       └── datasets/A01-budget-forecast.yaml …    one file per catalog entry
 ├── observations/2026/12/19.csv                    GENERATED, append-only, one file per day
 ├── state/latest/0.json … f.json                   GENERATED, rewritten (URLs in 16 parts)
@@ -95,8 +93,6 @@ italian-open-data/
 Folder names carry the ISTAT codes (`16-puglia/071-foggia/071020-cerignola`), so they stay
 unambiguous and sort naturally. Every municipality has **one file per catalog entry, even when
 the data is missing**: the file means "we looked for it". `iod scaffold <istat>` creates them.
-
-The generated `README.md` files make the archive **browsable directly on GitHub**.
 
 ### 5.2 Two kinds of time
 
@@ -241,7 +237,6 @@ C# on **.NET 10 (LTS)**, published with **Native AOT** as a single `linux-x64` b
 | `iod scaffold <istat>` | creates a `to_verify` record for each missing catalog entry |
 | `iod check` | checks every link, appends to the log, updates the state |
 | `iod score` | computes the scores and their history |
-| `iod report` | writes the README of every municipality and the overview |
 | `iod site` | builds the statistics site into `site/` |
 | `iod run` | all of the above, in order |
 | `iod survey` | recognises the platforms of municipalities (`--province 071`, `--istat 071020`); writes `survey/` |
@@ -265,18 +260,20 @@ changes: the workflow caches the binary.
 | `site.yml` | every push to `main` that changes code or data + manual start | `iod site` → publish the site, from the data already in the repository (no request to municipal websites) |
 
 Politeness towards public servers: a `User-Agent` naming the project and linking the repository;
-`robots.txt` respected; at most **one request every 2 seconds per host**, at most 3 hosts in
-parallel; conditional requests; files held in memory only to compute the hash.
+`robots.txt` respected; at most **one request every 2 seconds per host**, at most **3 at once to the
+same provider** (same domain, or same server: hundreds of municipal sites can be one machine); a provider that answers
+"too many requests" (429) is left in peace for 30 seconds, then 2 minutes, or as long as it asks, and if it insists its
+sites wait for the next scheduled run (they do not start another one at once); conditional requests; files held in memory only to compute the hash.
 
 **Rotation.** No run reads the whole index. Each step takes what was refreshed longest ago (what was never read
 comes first), leaves out what was refreshed within its `--max-age` except a daily share (all items divided by the
 days of `--max-age`, so that items read on the same day drift apart), and starts nothing new once its `--budget`
 is spent; what is left comes first the next night. Every municipality is surveyed and rediscovered at least every
 30 days, every link checked at least every 7, as long as the budgets suffice: if they do not, the cycle gets
-longer, never the run. The limit is the shared hosts, not the number of municipalities: one request every
-2 seconds per host, and many municipalities on the same platform share a host (in the province of Foggia, 59 % of
-the links are on one Parsec host). Splitting the work into parallel jobs by region would not help: they would hit
-the same hosts at the same time.
+longer, never the run. The limit is the shared providers, not the number of municipalities, so there is a queue for
+each: 16 municipalities are read at once (12 hosts for the links), and when the first in line belongs to a provider
+that already has its 3, the next one that can start goes first. Splitting the work into parallel jobs by region would
+not help: they would hit the same providers at the same time, without knowing of each other.
 
 If a municipal site blocks GitHub's servers, it counts as closed to automated clients (method v0.2): we do
 not read it from another network. `iod check --only <istat>` is for trying a municipality locally, not for

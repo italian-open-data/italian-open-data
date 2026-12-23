@@ -59,16 +59,17 @@ public class ReadmeStatsTests
         Assert.Contains("| Datasets researched | **15** of 20 (75 %) |", block, StringComparison.Ordinal);
         Assert.Contains("| Links checked | 8, working **75 %** |", block, StringComparison.Ordinal);
         Assert.Contains("**33.3 %**", block, StringComparison.Ordinal);
-        Assert.True(block.IndexOf("Foggia", StringComparison.Ordinal) < block.IndexOf("Stornara", StringComparison.Ordinal), "best score first");
         Assert.Contains("(https://example.github.io/iod/)", block, StringComparison.Ordinal);
+        Assert.Contains("(https://example.github.io/iod/municipalities/)", block, StringComparison.Ordinal);
+        Assert.DoesNotContain("Foggia", block, StringComparison.Ordinal); // only aggregates: thousands of rows nobody can read
     }
 
     [Fact]
     public void Writes_figures_in_italian_with_decimal_comma()
     {
         var block = ReadmeStats.Block(Sample(), null, null, "it");
-        Assert.Contains("| Foggia | 61,5 | 75 | 66,7 % |", block, StringComparison.Ordinal);
         Assert.Contains("**33,3 %**", block, StringComparison.Ordinal);
         Assert.Contains("site/it/index.html", block, StringComparison.Ordinal);
+        Assert.Contains("(site/it/rankings.html)", block, StringComparison.Ordinal);
     }
 }

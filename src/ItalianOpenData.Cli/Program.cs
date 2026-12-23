@@ -4,7 +4,6 @@ using ItalianOpenData;
 using ItalianOpenData.Checks;
 using ItalianOpenData.Database;
 using ItalianOpenData.Loading;
-using ItalianOpenData.Report;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Site;
 using ItalianOpenData.Discovery;
@@ -24,7 +23,6 @@ const string Usage = """
       scaffold <istat-code>  Create a 'to_verify' record for every catalog entry a municipality lacks
       check                  Check every link; append to observations/ and update state/latest/
       score                  Compute scores/latest/ (one file per province) and scores/history/ (one per day)
-      report                 Write the README.md of every municipality and territories/README.md
       site                   Build the statistics site into site/
       run                    validate, check, score, report and site, in this order
       database               Build the SQLite database of the index from the files of the repository, into
@@ -143,9 +141,6 @@ try
                 return 0;
             }
 
-        case "report":
-            return Report() ? 0 : 3;
-
         case "site":
             return Site() ? 0 : 3;
 
@@ -158,7 +153,7 @@ try
 
                 var checkedOk = await Check(repository!);
                 Score(repository!);
-                var ok = Report() && Site();
+                var ok = Site();
                 return checkedOk && ok ? 0 : 3;
             }
 
@@ -279,18 +274,14 @@ async Task<bool> Check(Repository repository)
         + (checkOptions.MaxAge is { } age ? $"; rotation: only the links due (checked over {age.TotalDays:0} days ago, or failed and due for a retry)" : "")
         + (checkOptions.Deadline is { } end ? $"; budget until {end:HH:mm} UTC" : ""));
 
-    var checker = new Checker(handler, checkOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out);
+    var checker = new Checker(handler, checkOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out, WebProviders());
     var result = await checker.RunAsync(repository, previous, CancellationToken.None);
     result.State.Save(statePath);
     var log = result.Targets.Count == 0 ? null : ObservationLog.Append(root, result, previous, repository.Catalog.Version);
 
     var summary = string.Join(", ", result.OutcomeCounts.OrderBy(c => c.Key).Select(c => $"{c.Value} {EnumText.ToSnake(c.Key)}"));
     Console.WriteLine($"check: {result.UrlsChecked} links checked ({(summary.Length == 0 ? "none" : summary)}); {result.UrlsChanged} changed since last run");
-    if (result.UrlsChecked < result.UrlsDue)
-    {
-        Console.WriteLine($"check: time budget spent: {result.UrlsDue - result.UrlsChecked} links due are left for the next run");
-        Console.WriteLine(WorkLeft());
-    }
+    ReportLeft("check", "links", result.UrlsDue - result.UrlsChecked, result.UrlsRefused);
     if (log is not null)
     {
         Console.WriteLine($"check: observations appended to {RepoPaths.Relative(root, log)}");
@@ -384,7 +375,7 @@ async Task<int> RunSurvey()
         KnownTransparency = KnownTransparency(),
         OwnIndex = ownIndex,
     };
-    var surveyor = new Surveyor(client, platforms, surveyOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out);
+    var surveyor = new Surveyor(client, platforms, surveyOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out, WebProviders());
     var entries = await surveyor.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
     if (entries.Count < selected.Count)
     {
@@ -471,7 +462,7 @@ async Task<int> RunDiscover()
         UserAgent = userAgent,
         DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
         Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
-    });
+    }, WebProviders());
     var discoverer = new Discoverer(
         web,
         [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new WordPressPagesAdapter("wordpress-wpgov-trasparenza"), new AsmenetAdapter(), new OpenCityAdapter(), new ComWebAdapter(), new HalleyAdapter(), new OpenWebAdapter(), new IswebAdapter(),
@@ -510,11 +501,8 @@ async Task<int> RunDiscover()
     }
 
     var results = await discoverer.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
-    if (results.Count < selected.Count)
-    {
-        Console.WriteLine($"discover: time budget spent after {results.Count} municipalities: the other {selected.Count - results.Count} come first next time");
-        Console.WriteLine(WorkLeft());
-    }
+    var done = results.Select(r => r.IstatCode).ToHashSet(StringComparer.Ordinal);
+    ReportLeft("discover", "municipalities", selected.Count - results.Count, selected.Count(e => !done.Contains(e.IstatCode) && web.Providers.IsRefusing(new Uri(e.TransparencyUrl!))));
     var merged = DiscoveryWriter.Merge(DiscoveryWriter.Load(root), results, sections.Version, now);
     DiscoveryWriter.Save(root, merged);
     DiscoveryWriter.WriteReport(root, merged, repository.Catalog);
@@ -624,18 +612,29 @@ void Score(Repository repository)
     }
 }
 
-bool Report()
+// Says what a step did not reach. Only the work the time was not enough for starts another run at once: a provider that asks to
+// slow down would answer the same, run after run, so its sites wait for the schedule.
+void ReportLeft(string step, string what, int left, int refused)
 {
-    var scores = ScoreWriter.ReadLatest(root);
-    if (scores is null)
+    if (refused > 0)
     {
-        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found: run 'iod score' first");
-        return false;
+        Console.WriteLine($"{step}: {refused} {what} left in peace: their provider keeps answering \"too many requests\"");
     }
 
-    var written = ReportGenerator.Write(root, scores);
-    Console.WriteLine($"report: {written.Count} files written");
-    return true;
+    if (left > refused)
+    {
+        Console.WriteLine($"{step}: time budget spent: the other {left - refused} {what} due come first next time");
+        Console.WriteLine(WorkLeft());
+    }
+}
+
+// Who answers behind each address: a few requests at once to the same vendor, many to different ones.
+Providers WebProviders()
+{
+    // Each question to the DNS keeps a thread busy until it is answered.
+    ThreadPool.GetMinThreads(out var workers, out var ports);
+    ThreadPool.SetMinThreads(Math.Max(workers, 64), ports);
+    return new Providers(new ProviderOptions { Resolve = Providers.ResolveAsync });
 }
 
 int RunDatabase()

@@ -86,6 +86,35 @@ public class DiscovererTests
         return (Assert.Single(results), server);
     }
 
+    /// <summary>Lets the first requests through, then answers "too many requests" to all.</summary>
+    private sealed class Tired(HttpMessageHandler portal, int patience) : DelegatingHandler(portal)
+    {
+        private int _patience = patience;
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) =>
+            request.RequestUri!.AbsolutePath == "/robots.txt" || _patience-- > 0
+                ? base.SendAsync(request, cancellationToken)
+                : Task.FromResult(new HttpResponseMessage(System.Net.HttpStatusCode.TooManyRequests) { RequestMessage = request });
+    }
+
+    [Fact]
+    public async Task A_provider_that_stops_halfway_does_not_leave_a_reading_that_looks_complete()
+    {
+        using var client = new HttpClient(new Tired(new FakePortal(Portal()), patience: 1));
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }, new Providers(new ProviderOptions { Pauses = [TimeSpan.Zero] }));
+        var discoverer = new Discoverer(web, [new HypersicAdapter()], Sections(), Fixtures.Catalog(), new DiscoveryOptions { MaxParallel = 1 }, () => default, TextWriter.Null);
+        SurveyEntry Entry(string istat) => new() { IstatCode = istat, Name = "Esempio", Result = "known_platform", TransparencyPlatform = "apkappa-hypersic", TransparencyUrl = Base + "trasparenzaamministrativa.aspx" };
+
+        var results = await discoverer.RunAsync([Entry("071098"), Entry("071099")], CancellationToken.None);
+
+        // The first is tried again later as any failure; the second was not asked at all, and is still due.
+        var result = Assert.Single(results);
+        Assert.Equal("071098", result.IstatCode);
+        Assert.Contains("HTTP 429", result.Problem, StringComparison.Ordinal);
+        Assert.Empty(result.Datasets);
+        Assert.Equal(Util.Reason.RateLimited, MunicipalityDiscovery.ReasonOf(result.Problem));
+    }
+
     [Fact]
     public async Task Reads_periods_from_file_names_when_the_title_has_none()
     {

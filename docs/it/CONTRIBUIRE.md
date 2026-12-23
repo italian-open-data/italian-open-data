@@ -75,7 +75,7 @@ usando gli schemi nella cartella `schema/`.
 - **Mai** collegare o copiare file con dati personali oltre a quanto il comune pubblica per legge;
   mai toccare l'albo pretorio.
 - Collega la fonte ufficiale, non una copia su un altro sito.
-- Non modificare i file generati (`README.md` dei territori, `observations/`, `state/`, `scores/`).
+- Non modificare i file generati (`observations/`, `state/`, `scores/`).
 
 ## Aggiungere un comune
 

@@ -21,7 +21,8 @@ public sealed class DiscoveryOptions
     /// <summary>Publications without a period in the title whose files are opened to find the periods in their names.</summary>
     public int MaxUnperiodisedItems { get; init; } = 3;
 
-    public int MaxParallel { get; init; } = 4;
+    /// <summary>Municipalities read at once, all providers together: how many of one provider is decided by <see cref="Web.Providers"/>.</summary>
+    public int MaxParallel { get; init; } = 16;
 }
 
 /// <summary>
@@ -77,55 +78,49 @@ public sealed partial class Discoverer
 
     private const string NotFound = "HTTP 404";
 
+    /// <summary>Reads many municipalities at once, few of each provider. Those of a provider that keeps asking to slow down are left for the next run.</summary>
     /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
     public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null)
     {
-        using var gate = new SemaphoreSlim(_options.MaxParallel);
-        var tasks = entries.Select(async entry =>
+        static Uri? Address(SurveyEntry entry) => Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) ? url : null;
+        var results = await LaneQueue.RunAsync(
+            entries,
+            entry => Address(entry) is { } url ? _web.Providers.LanesAsync(url) : Task.FromResult<IReadOnlyList<Lane>>([]),
+            _options.MaxParallel,
+            entry => DiscoverAndLogAsync(entry, cancellationToken),
+            skip: entry => Address(entry) is { } url && _web.Providers.IsRefusing(url),
+            stop);
+        return results.OrderBy(r => r.IstatCode, StringComparer.Ordinal).ToList();
+    }
+
+    private async Task<MunicipalityDiscovery> DiscoverAndLogAsync(SurveyEntry entry, CancellationToken cancellationToken)
+    {
+        MunicipalityDiscovery result;
+        try
         {
-            await gate.WaitAsync(cancellationToken);
-            try
+            result = await DiscoverAsync(entry, cancellationToken);
+        }
+        catch (Exception ex) when (ex is not OperationCanceledException || !cancellationToken.IsCancellationRequested)
+        {
+            // One municipality that fails in a way nobody foresaw is that municipality's failure: the run goes on.
+            result = new MunicipalityDiscovery
             {
-                if (stop?.Invoke() == true)
-                {
-                    return null;
-                }
+                IstatCode = entry.IstatCode,
+                Name = entry.Name,
+                Platform = entry.TransparencyPlatform ?? "?",
+                TransparencyUrl = entry.TransparencyUrl,
+                DiscoveredAt = _clock(),
+                Problem = $"error of the discovery itself: {ex.GetType().Name}: {ex.Message}",
+            };
+        }
 
-                MunicipalityDiscovery result;
-                try
-                {
-                    result = await DiscoverAsync(entry, cancellationToken);
-                }
-                catch (Exception ex) when (ex is not OperationCanceledException || !cancellationToken.IsCancellationRequested)
-                {
-                    // One municipality that fails in a way nobody foresaw is that municipality's failure: the run goes on.
-                    result = new MunicipalityDiscovery
-                    {
-                        IstatCode = entry.IstatCode,
-                        Name = entry.Name,
-                        Platform = entry.TransparencyPlatform ?? "?",
-                        TransparencyUrl = entry.TransparencyUrl,
-                        DiscoveredAt = _clock(),
-                        Problem = $"error of the discovery itself: {ex.GetType().Name}: {ex.Message}",
-                    };
-                }
+        lock (_logLock)
+        {
+            var found = result.Datasets.Count(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found));
+            _log.WriteLine($"  {result.IstatCode} {result.Name,-30} {found,2}/{result.Datasets.Count} datasets found {result.Problem}");
+        }
 
-                lock (_logLock)
-                {
-                    var found = result.Datasets.Count(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found));
-                    _log.WriteLine($"  {result.IstatCode} {result.Name,-30} {found,2}/{result.Datasets.Count} datasets found {result.Problem}");
-                }
-
-                return result;
-            }
-            finally
-            {
-                gate.Release();
-            }
-        });
-
-        var results = await Task.WhenAll(tasks);
-        return results.OfType<MunicipalityDiscovery>().OrderBy(r => r.IstatCode, StringComparer.Ordinal).ToList();
+        return result;
     }
 
     public async Task<MunicipalityDiscovery> DiscoverAsync(SurveyEntry entry, CancellationToken cancellationToken)
@@ -187,6 +182,14 @@ public sealed partial class Discoverer
             }
 
             result.Datasets.Add(await DiscoverDatasetAsync(run, rootPage, target, dataset, cancellationToken));
+        }
+
+        // The provider stopped answering halfway: what was not read would look like something missing.
+        if (_web.Providers.IsRefusing(root))
+        {
+            result.Datasets.Clear();
+            result.Problem = "transparency section: HTTP 429 while reading it (the provider keeps asking to slow down); try again later";
+            return;
         }
 
         // A portal always has some of these sections: when not one is recognised, the page was most

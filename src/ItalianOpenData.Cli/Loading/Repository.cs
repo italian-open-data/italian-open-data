@@ -46,7 +46,6 @@ public static class RepoPaths
     public const string DatabaseDir = "database";
     public const string MunicipalityFile = "municipality.yaml";
     public const string DatasetsDir = "datasets";
-    public const string ReportFile = "README.md";
 
     /// <summary>Walks up from <paramref name="start"/> looking for the folder that contains the catalog.</summary>
     public static string? FindRoot(string start)

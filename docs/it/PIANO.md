@@ -81,10 +81,8 @@ italian-open-data/
 ├── catalog/
 │   └── expected.yaml
 ├── territories/
-│   ├── README.md                                  GENERATO: panoramica
 │   └── 16-puglia/071-foggia/071020-cerignola/
 │       ├── municipality.yaml
-│       ├── README.md                              GENERATO: report del comune
 │       └── datasets/A01-budget-forecast.yaml …    un file per ogni voce del catalogo
 ├── observations/2026/12/19.csv                    GENERATO, solo aggiunte, un file per giorno
 ├── state/latest/0.json … f.json                   GENERATO, riscritto (URL in 16 parti)
@@ -97,8 +95,6 @@ italian-open-data/
 I nomi delle cartelle contengono i codici ISTAT (`16-puglia/071-foggia/071020-cerignola`): sono
 univoci e si ordinano da soli. Ogni comune ha **un file per ogni voce del catalogo, anche quando il
 dato manca**: il file significa "l'abbiamo cercato". Li crea `iod scaffold <istat>`.
-
-I `README.md` generati rendono l'archivio **consultabile direttamente su GitHub**.
 
 ### 5.2 Due tipi di tempo
 
@@ -250,7 +246,6 @@ C# su **.NET 10 (LTS)**, pubblicato con **Native AOT** come binario unico `linux
 | `iod scaffold <istat>` | crea una scheda `to_verify` per ogni voce del catalogo mancante |
 | `iod check` | controlla ogni link, aggiunge al registro, aggiorna lo stato |
 | `iod score` | calcola i punteggi e il loro storico |
-| `iod report` | scrive il README di ogni comune e la panoramica |
 | `iod site` | genera il sito delle statistiche in `site/` |
 | `iod run` | tutto quanto sopra, in ordine |
 | `iod survey` | riconosce le piattaforme dei comuni (`--province 071`, `--istat 071020`); scrive `survey/` |
@@ -275,18 +270,21 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 | `site.yml` | a ogni push su `main` che cambia codice o dati + avvio manuale | `iod site` → pubblica il sito, dai dati già nel repository (nessuna richiesta ai siti dei comuni) |
 
 Cortesia verso i server della PA: `User-Agent` che nomina il progetto e il link al repository;
-rispetto di `robots.txt`; al massimo **una richiesta ogni 2 secondi per sito**, al massimo 3 siti
-in parallelo; richieste condizionali; file tenuti in memoria solo per calcolare l'hash.
+rispetto di `robots.txt`; al massimo **una richiesta ogni 2 secondi per sito**, al massimo **3 insieme
+allo stesso fornitore** (stesso dominio, o stesso server: centinaia di siti comunali possono essere una macchina sola);
+un fornitore che risponde "troppe richieste" (429) viene lasciato in pace per 30 secondi, poi 2 minuti, o quanto
+chiede, e se insiste i suoi siti aspettano il prossimo giro programmato (non ne fanno partire un altro subito); richieste condizionali; file tenuti in memoria solo per
+calcolare l'hash.
 
 **Rotazione.** Nessun giro legge tutto l'indice. Ogni passo prende ciò che è stato aggiornato da più tempo (ciò
 che non è mai stato letto viene prima), lascia fuori ciò che è stato aggiornato entro il suo `--max-age` tranne una
 quota giornaliera (tutti gli elementi divisi per i giorni di `--max-age`, così che quelli letti nello stesso giorno
 si distanzino), e non comincia niente di nuovo quando il suo `--budget` è finito; ciò che resta viene per primo la
 notte dopo. Ogni comune viene censito e riletto almeno ogni 30 giorni, ogni link controllato almeno ogni 7, finché
-i budget bastano: se non bastano si allunga il ciclo, mai il giro. Il limite sono i server condivisi, non il numero
-dei comuni: una richiesta ogni 2 secondi per server, e molti comuni sulla stessa piattaforma condividono un server
-(in provincia di Foggia il 59 % dei link è su un solo server Parsec). Dividere il lavoro in giri paralleli per
-regione non aiuterebbe: colpirebbero gli stessi server nello stesso momento.
+i budget bastano: se non bastano si allunga il ciclo, mai il giro. Il limite sono i fornitori condivisi, non il numero
+dei comuni, quindi c'è una coda per ognuno: si leggono 16 comuni insieme (12 siti per i link), e quando il primo della
+fila è di un fornitore che ha già i suoi 3, passa avanti il primo che può partire. Dividere il lavoro in giri paralleli
+per regione non aiuterebbe: colpirebbero gli stessi fornitori nello stesso momento, senza sapere l'uno dell'altro.
 
 Se un sito comunale blocca i server di GitHub, conta come chiuso agli accessi automatici (metodo v0.2): non lo
 leggiamo da un'altra rete. `iod check --only <istat>` serve a provare un comune in locale, non ad aggirare un

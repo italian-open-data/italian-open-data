@@ -7942,7 +7942,7 @@ In alphabetical order: municipalities of different size, and with different shar
 
 The province of Foggia (Puglia), all 61 municipalities; **Foggia** (large), **Cerignola** (medium)
 and **Stornara** (small) were researched by hand first.
-→ [Browse the territories](territories/)
+→ [Browse the municipalities](https://italian-open-data.github.io/italian-open-data/municipalities/)
 
 ## How it works
 
@@ -7959,10 +7959,10 @@ territories/…/datasets/*.yaml         one record per dataset (found by a progr
         │
         ▼
   iod check      each link at least every 7 days: does it work, did it change, what format is it really
-  iod score · iod report · iod site
+  iod score · iod site
         │
         ▼
-scores/ · territories/…/README.md · GitHub Pages (English and Italian)
+scores/ · GitHub Pages (English and Italian)
 ```
 
 A person is needed only where the program stops: a platform with no adapter yet (written once, it
@@ -7988,7 +7988,7 @@ municipalities (province and region from the ISTAT list); from then on the updat
 were never read, run after run until they are all read.
 
 - [Roadmap](docs/ROADMAP.md): the milestones, from collecting the data to the game and the portal
-- [Storage](docs/STORAGE.md): how the data will be kept, one SQLite database for everyone (being built)
+- [Storage](docs/STORAGE.md): how the data will be kept, one SQLite database for everyone (being built). The latest version is already [here to download](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)
 - [Open points](docs/OPEN-POINTS.md): questions put aside for later
@@ -8002,8 +8002,8 @@ A single binary written in C# (.NET 10, Native AOT):
 |---|---|
 | `iod validate` | check the catalog and every record (errors with file, line and column) |
 | `iod scaffold <istat>` | create the records to research for a municipality |
-| `iod check` | check every link politely (robots.txt, 2 s between requests to the same host) |
-| `iod score` · `iod report` · `iod site` | compute scores, write reports, build the statistics site |
+| `iod check` | check every link politely (robots.txt, 2 s between requests to the same host, few at once to the same provider) |
+| `iod score` · `iod site` | compute scores, build the statistics site |
 | `iod run` | all of the above |
 | `iod database` | build the SQLite database into `database/`, never committed ([how the data is stored](docs/STORAGE.md)) |
 | `iod discover [--province <code>]` | for municipalities on a platform with an adapter, find the editions of each dataset in their *Amministrazione trasparente* ([results](discoveries/README.md)) |
