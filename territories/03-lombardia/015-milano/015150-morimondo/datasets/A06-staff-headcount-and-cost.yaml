@@ -3,14 +3,22 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Morimondo"
+landing_page: https://www.comune.morimondo.mi.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.morimondo.mi.it/it-it/download/giunta-comunale-2025-00015-435093-31-1519-2fd91d0b1260bd47180ac9c7d1053e8e
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/piao-2025-2027-435092-31-1519-e6989c8ccdbc0a6f4434ecc7a7ded7f5
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/obiettivi-di-settore-2025-435091-31-1519-2038062be0eae149fc70d553725bcd26
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

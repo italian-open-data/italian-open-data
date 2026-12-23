@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Origgio"
+landing_page: https://comune.origgio.va.it/trasparenza/informazioni-ambientali/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/Report-Sintetico-ComunaleANNO2021.pdf
+        declared_format: PDF
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/dlc_00010_22-04-2022.pdf.p7m
+        declared_format: null
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/dlc_00010_22-04-2022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

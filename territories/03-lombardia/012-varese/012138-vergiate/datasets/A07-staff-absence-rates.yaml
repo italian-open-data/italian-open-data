@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vergiate"
+landing_page: https://sportellotelematico.comune.vergiate.va.it/amministrazione-trasparente/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/Atti/Tassi_di_assenza_ottobre-2026.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/Atti/Tassi_di_assenza_novembre-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/Atti/Tassi_di_assenza_luglio-2026.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/Atti/Tassi_di_assenza_agosto-2026.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/Atti/Tassi_di_assenza_settembre-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/Atti/Tassi_di_assenza_aprile-2026.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/Atti/Tassi_di_assenza_maggio-2026.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/Atti/Tassi_di_assenza_giugno-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Adapter note: 7 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

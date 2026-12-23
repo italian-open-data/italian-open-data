@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Morimondo"
+landing_page: https://www.comune.morimondo.mi.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.morimondo.mi.it/it-it/download/gc-2026-00009-pdf-478444-31-1519-f6e04c029488ec5b2f409e2414f237f9
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/mappatura-dei-processi-pdf-478445-31-1519-bdc51a8da6401cf489ca6bd57f67fabd
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/tabella-valutazione-rischio-pdf-478446-31-1519-d709bc4345087cb071aacfc51adee488
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.morimondo.mi.it/it-it/download/giunta-comunale-2025-00015-435108-31-1519-7061c301e7c95b6394e0d4014fa69196
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/piao-2025-2027-435102-31-1519-5a6567b29039415faf444dc9397bca18
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/obiettivi-di-settore-2025-435104-31-1519-c5685e6caf9499e4e91189d91611c3a9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

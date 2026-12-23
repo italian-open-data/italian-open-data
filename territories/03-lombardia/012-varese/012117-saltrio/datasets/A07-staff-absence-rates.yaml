@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saltrio"
+landing_page: https://comune.saltrio.va.it/amministrazione-trasparente/sezioni/3481479-personale/contenuti/3485134-tassi-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5366675/TASSI--ASSENZA-3%C2%B0-TRIMESTRE-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5176030/Dati%20relativi%20ai%20tassi%20di%20assenza%20e%20presenza%20%20-%202%C2%B0%20trimestre%202026TRIMESTRE%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5005838/Dati-relativa-ai-tassi-di-assenza-e-presenza-del-personale-dipendente---1%C2%B0-trimestre-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

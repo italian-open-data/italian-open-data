@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Legnano"
+landing_page: https://comune.legnano.mi.it/amministrazione-trasparente/sezioni/1702197-tassi-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5471064/10_Tassi-presenza-assenza---Ottobre-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5278305/7_Tassi-presenza-assenza---Luglio-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5357882/8_Tassi-presenza-assenza---Agosto-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5411857/9_Tassi-presenza-assenza---Settembre-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5129813/4_Tassi-presenza-assenza---Aprile-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5179471/5_Tassi-presenza-assenza---Maggio-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5224390/6_Tassi-presenza-assenza---Giugno-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

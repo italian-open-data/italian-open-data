@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Porto Valtravaglia"
+landing_page: https://comune.portovaltravaglia.va.it/amministrazione-trasparente/sezioni/2481535-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5049315/Relazione%20sulla%20gestione%20esercizio%20finanziario%202025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4459277/Elenco%20crediti%20inesigibili.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4459281/Elenco%20residui%20attivi%20e%20passivi.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4459287/Prospetto%20dati%20siope.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3768752/Relazione%20sulla%20gestione%20dell%27esercizio%20finanziario%202023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

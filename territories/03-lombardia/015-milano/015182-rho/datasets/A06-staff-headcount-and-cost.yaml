@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rho"
+landing_page: https://www.comune.rho.mi.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.rho.mi.it/it-it/download/all-3-organizzazione-e-capitale-umano-486490-31-1365-44264c8ee744503a9b775bfcf7955d0f
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/deliberazione-di-giunta-comunale-n-68-2026-486479-31-1365-adc5c6b37d3b33a79ca236f4f1895cf0
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/piao-rho-2026-2028-486486-31-1365-6e7cab87b9f9f487d48f9631ffbff4b1
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.rho.mi.it/it-it/download/delibera-n-71-2025-433668-31-1365-a0405bc28f1994b1631a56af5727ecbd
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/piao-rho-2025-2027-433669-31-1365-dfa66988c1ddaf08badbfab75b7a587f
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/all-3-organizzazione-e-capitale-umano-433670-31-1365-3cfee9393b42cc859c068d182e463b4a
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rho.mi.it/it-it/download/delibera-n-58-2024-pdf-373712-31-1365-b6acbcdf94979474b5f170dd845524f9
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/piao-2024-2026-pdf-373715-31-1365-b11edf69c3e8cc07df3a7aaff3f25018
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/all-4-organizzazione-e-capitale-umano-pdf-373714-31-1365-6bdf08ee4c403aaabd72bda6ea33855e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

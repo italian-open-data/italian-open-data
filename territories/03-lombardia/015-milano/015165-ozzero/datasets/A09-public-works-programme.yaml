@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ozzero"
+landing_page: https://www.comune.ozzero.mi.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/adozione-dello-schema-del-programma-triennale-dei-lavori-pubblici-2027-2029-e-dell-elenco-annuale-de-523535-31-1522-2953f9b55526d53872ad0311209d61e2
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/adozione-dello-schema-del-programma-triennale-dei-lavori-pubblici-2027-2029-e-dell-elenco-annuale-de-523537-31-1522-7f8aeb84616ee25a69c176a53fb10339
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/approvazione-del-programma-triennale-degli-acquisti-di-beni-e-servizi-2026-2028-e-dell-elenco-annual-518852-31-1522-08345d4022763711b2b4d9e2e9b47c23
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/approvazione-del-programma-triennale-dei-lavori-pubblici-2026-2028-e-dell-elenco-annuale-dei-lavori-518849-31-1522-df96b2bbfeac466e21f37b984a5e1d28
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/adozione-dello-schema-del-programma-triennale-dei-lavori-pubblici-2026-2028-e-dell-elenco-annuale-de-452296-31-1522-26003404204f60e01c136b72b9d19bc2
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/approvazione-del-programma-triennale-dei-lavori-pubblici-2025-2027-e-dell-elenco-annuale-dei-lavori-416375-31-1522-ff86d6afa027f0003f53fada991bd994
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/approvazione-del-programma-triennale-dei-lavori-pubblici-2025-2027-e-dell-elenco-annuale-dei-lavori-416378-31-1522-c0351465b2193100483c02b9dfbb9af4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

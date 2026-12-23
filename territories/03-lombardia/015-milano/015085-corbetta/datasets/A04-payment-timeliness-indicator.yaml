@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Corbetta"
+landing_page: https://comune.corbetta.mi.it/amministrazione-trasparente/sezioni/608352-indicatore-tempestivita-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5079469/Indicatore-tempestivit%C3%A0-pagamenti-1%5E-trimestre-2026.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4909574/Indicatore-tempestivit%C3%A0-dei-pagamenti-4%5E-trimestre-2025.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4803782/Indicatore%20tempestivit%C3%A0%20dei%20pagamenti%20-%203%20trimestre%202025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

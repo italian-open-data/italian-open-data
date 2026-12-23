@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T23:44:24+00:00",
-  "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T23:44:34+00:00",
+  "generated_at": "2026-12-23T03:38:55+00:00",
+  "reference_date": "2026-12-23",
+  "links_checked_at": "2026-12-23T03:39:06+00:00",
   "municipalities": [
     {
       "istat_code": "004001",
@@ -8782,22 +8782,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004011-barbaresco",
-      "publication_index": 14.2,
-      "coverage_index": 27.3,
+      "publication_index": 26,
+      "coverage_index": 45.5,
       "census_progress": 36.7,
       "categories": {
-        "A": 14.2,
+        "A": 26,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 3,
-      "missing": 8,
+      "published": 5,
+      "missing": 6,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 8,
-      "links_working": 8,
+      "links_total": 20,
+      "links_working": 20,
       "datasets": [
         {
           "id": "A01",
@@ -8807,18 +8807,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004011-barbaresco/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -8829,18 +8856,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004011-barbaresco/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -14310,22 +14364,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004017-bellino",
-      "publication_index": 44.8,
-      "coverage_index": 70,
-      "census_progress": 33.3,
+      "publication_index": 51.1,
+      "coverage_index": 75,
+      "census_progress": 40,
       "categories": {
-        "A": 44.8,
+        "A": 51.1,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 7,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 31,
-      "links_working": 31,
+      "links_total": 46,
+      "links_working": 46,
       "datasets": [
         {
           "id": "A01",
@@ -14335,16 +14389,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004017-bellino/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -14354,16 +14437,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004017-bellino/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -26185,22 +26297,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004030-briaglia",
-      "publication_index": 31,
-      "coverage_index": 55.6,
-      "census_progress": 30,
+      "publication_index": 49.7,
+      "coverage_index": 75,
+      "census_progress": 26.7,
       "categories": {
-        "A": 31,
+        "A": 49.7,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
-      "missing": 4,
+      "published": 6,
+      "missing": 2,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 22,
       "unreadable": 0,
-      "links_total": 13,
-      "links_working": 13,
+      "links_total": 22,
+      "links_working": 22,
       "datasets": [
         {
           "id": "A01",
@@ -26210,18 +26322,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004030-briaglia/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -26232,9 +26370,8 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "to_verify",
           "counts_for_publication_index": true,
-          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -26242,9 +26379,7 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/004-cuneo/004030-briaglia/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
-          ]
+          "actions": []
         },
         {
           "id": "A03",
@@ -41511,22 +41646,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004049-castelletto-stura",
-      "publication_index": 47.5,
-      "coverage_index": 80,
-      "census_progress": 33.3,
+      "publication_index": 50.4,
+      "coverage_index": 81.8,
+      "census_progress": 36.7,
       "categories": {
-        "A": 47.5,
+        "A": 50.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 2,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 27,
-      "links_working": 27,
+      "links_total": 36,
+      "links_working": 36,
       "datasets": [
         {
           "id": "A01",
@@ -41536,16 +41671,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2027",
+          "latest_available_period": "2027",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004049-castelletto-stura/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -97213,22 +97377,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004113-magliano-alfieri",
-      "publication_index": 57.8,
-      "coverage_index": 90,
-      "census_progress": 33.3,
+      "publication_index": 61.2,
+      "coverage_index": 91.7,
+      "census_progress": 40,
       "categories": {
-        "A": 57.8,
+        "A": 61.2,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 11,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 35,
-      "links_working": 35,
+      "links_total": 50,
+      "links_working": 50,
       "datasets": [
         {
           "id": "A01",
@@ -97238,16 +97402,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004113-magliano-alfieri/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -97257,16 +97450,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004113-magliano-alfieri/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -104253,22 +104475,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004121-martiniana-po",
-      "publication_index": 27.5,
-      "coverage_index": 60,
+      "publication_index": 43.8,
+      "coverage_index": 80,
       "census_progress": 33.3,
       "categories": {
-        "A": 27.5,
+        "A": 43.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
-      "missing": 4,
+      "published": 8,
+      "missing": 2,
       "not_applicable": 0,
       "to_verify": 20,
       "unreadable": 0,
-      "links_total": 16,
-      "links_working": 16,
+      "links_total": 31,
+      "links_working": 31,
       "datasets": [
         {
           "id": "A01",
@@ -104278,18 +104500,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 58.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 12,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004121-martiniana-po/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -104300,18 +104549,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004121-martiniana-po/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -105012,22 +105287,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004122-melle",
-      "publication_index": 64.5,
+      "publication_index": 69.8,
       "coverage_index": 100,
-      "census_progress": 30,
+      "census_progress": 33.3,
       "categories": {
-        "A": 64.5,
+        "A": 69.8,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 10,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 20,
       "unreadable": 0,
-      "links_total": 30,
-      "links_working": 30,
+      "links_total": 44,
+      "links_working": 44,
       "datasets": [
         {
           "id": "A01",
@@ -105039,7 +105314,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 40,
+          "score": 75,
           "availability": {
             "points": 30,
             "max": 30
@@ -105049,31 +105324,30 @@
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2019",
-          "latest_available_period": "2019",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 1,
-          "links_working": 1,
+          "links_total": 9,
+          "links_working": 9,
           "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004122-melle/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
             "Also publish it in a machine-readable format (CSV).",
-            "Publish the 2026 edition (due since 2026-05).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
           ]
@@ -105086,16 +105360,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004122-melle/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -165324,22 +165627,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004192-roccavione",
-      "publication_index": 52.5,
-      "coverage_index": 90.9,
-      "census_progress": 36.7,
+      "publication_index": 58.5,
+      "coverage_index": 91.7,
+      "census_progress": 40,
       "categories": {
-        "A": 52.5,
+        "A": 58.5,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
+      "published": 11,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 47,
-      "links_working": 45,
+      "links_total": 61,
+      "links_working": 59,
       "datasets": [
         {
           "id": "A01",
@@ -165351,7 +165654,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 40,
+          "score": 75,
           "availability": {
             "points": 30,
             "max": 30
@@ -165361,31 +165664,30 @@
             "max": 25
           },
           "timeliness": {
-            "points": 0,
+            "points": 25,
             "max": 25
           },
           "completeness": {
-            "points": 0,
+            "points": 10,
             "max": 10
           },
           "license": {
             "points": 2,
             "max": 10
           },
-          "latest_listed_period": "2017",
-          "latest_available_period": "2017",
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "best_format": "HTML",
+          "best_format": "PDF-TEXT",
           "format_class": "document",
-          "links_total": 1,
-          "links_working": 1,
+          "links_total": 9,
+          "links_working": 9,
           "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004192-roccavione/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
             "Also publish it in a machine-readable format (CSV).",
-            "Publish the 2026 edition (due since 2026-05).",
             "Declare an explicit open license (e.g. CC BY 4.0).",
             "Describe the content and the date of the last update on the landing page."
           ]
@@ -165398,16 +165700,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004192-roccavione/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -170165,22 +170496,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004197-rossana",
-      "publication_index": 24,
-      "coverage_index": 54.5,
+      "publication_index": 40.9,
+      "coverage_index": 72.7,
       "census_progress": 36.7,
       "categories": {
-        "A": 24,
+        "A": 40.9,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
-      "missing": 5,
+      "published": 8,
+      "missing": 3,
       "not_applicable": 0,
       "to_verify": 19,
       "unreadable": 0,
-      "links_total": 17,
-      "links_working": 16,
+      "links_total": 32,
+      "links_working": 31,
       "datasets": [
         {
           "id": "A01",
@@ -170190,18 +170521,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004197-rossana/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -170212,18 +170569,44 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "missing",
+          "status": "published",
           "counts_for_publication_index": true,
-          "score": 0,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004197-rossana/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
           ]
         },
         {
@@ -173976,7 +174359,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-22T07:58:59+00:00"
+        "surveyed_at": "2026-12-23T01:09:48+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -181239,7 +181622,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-22T07:58:59+00:00"
+        "surveyed_at": "2026-12-23T01:09:48+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -191116,22 +191499,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004222-sommariva-del-bosco",
-      "publication_index": 41.4,
-      "coverage_index": 72.7,
-      "census_progress": 36.7,
+      "publication_index": 42,
+      "coverage_index": 75,
+      "census_progress": 40,
       "categories": {
-        "A": 41.4,
+        "A": 42,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 8,
+      "published": 9,
       "missing": 3,
       "not_applicable": 0,
-      "to_verify": 19,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 27,
-      "links_working": 27,
+      "links_total": 34,
+      "links_working": 34,
       "datasets": [
         {
           "id": "A01",
@@ -191143,7 +191526,7 @@
           "holder": "municipality",
           "status": "published",
           "counts_for_publication_index": true,
-          "score": 71.7,
+          "score": 75,
           "availability": {
             "points": 30,
             "max": 30
@@ -191157,7 +191540,7 @@
             "max": 25
           },
           "completeness": {
-            "points": 6.7,
+            "points": 10,
             "max": 10
           },
           "license": {
@@ -191170,8 +191553,8 @@
           "expected_latest_due_date": "2026-05-01",
           "best_format": "ZIP",
           "format_class": "document",
-          "links_total": 6,
-          "links_working": 6,
+          "links_total": 7,
+          "links_working": 7,
           "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004222-sommariva-del-bosco/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
@@ -191189,16 +191572,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2023",
+          "latest_available_period": "2023",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004222-sommariva-del-bosco/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -198116,22 +198529,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/004-cuneo/004230-treiso",
-      "publication_index": 63.5,
-      "coverage_index": 85.7,
-      "census_progress": 23.3,
+      "publication_index": 66.3,
+      "coverage_index": 88.9,
+      "census_progress": 30,
       "categories": {
-        "A": 63.5,
+        "A": 66.3,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 6,
+      "published": 8,
       "missing": 1,
       "not_applicable": 0,
-      "to_verify": 23,
+      "to_verify": 21,
       "unreadable": 0,
-      "links_total": 28,
-      "links_working": 28,
+      "links_total": 43,
+      "links_working": 43,
       "datasets": [
         {
           "id": "A01",
@@ -198141,16 +198554,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004230-treiso/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -198160,16 +198602,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/004-cuneo/004230-treiso/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -206446,7 +206917,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-22T07:59:00+00:00"
+        "surveyed_at": "2026-12-23T01:09:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -213448,7 +213919,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Authentication failed, see inner exception.)",
-        "surveyed_at": "2026-12-22T07:59:00+00:00"
+        "surveyed_at": "2026-12-23T01:09:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,

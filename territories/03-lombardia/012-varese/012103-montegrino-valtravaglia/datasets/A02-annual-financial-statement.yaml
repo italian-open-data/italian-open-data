@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montegrino Valtravaglia"
+landing_page: https://atr.demosdata.it/012103/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Montegrino%20Valtravaglia/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Gestione%20delle%20Entrate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Montegrino%20Valtravaglia/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Gestione%20delle%20Spese.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Montegrino%20Valtravaglia/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Quadro%20Generale%20Riassuntivo.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: no file on the page, which sends to another site, not read: www.servizipubblicaamministrazione.it. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T23:44:24+00:00",
-  "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T23:44:34+00:00",
+  "generated_at": "2026-12-23T03:38:55+00:00",
+  "reference_date": "2026-12-23",
+  "links_checked_at": "2026-12-23T03:39:06+00:00",
   "municipalities": [
     {
       "istat_code": "006001",
@@ -3731,22 +3731,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006005-alice-bel-colle",
-      "publication_index": 64.2,
+      "publication_index": 66.4,
       "coverage_index": 100,
-      "census_progress": 30,
+      "census_progress": 36.7,
       "categories": {
-        "A": 64.2,
+        "A": 66.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 9,
+      "published": 11,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
-      "links_total": 39,
-      "links_working": 39,
+      "links_total": 54,
+      "links_working": 54,
       "datasets": [
         {
           "id": "A01",
@@ -3756,16 +3756,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006005-alice-bel-colle/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -3775,16 +3804,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006005-alice-bel-colle/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -7680,7 +7738,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T07:59:30+00:00"
+        "surveyed_at": "2026-12-23T01:10:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11610,7 +11668,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-22T07:59:31+00:00"
+        "surveyed_at": "2026-12-23T01:10:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13255,22 +13313,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006018-borghetto-di-borbera",
-      "publication_index": 58.3,
+      "publication_index": 61.6,
       "coverage_index": 100,
-      "census_progress": 33.3,
+      "census_progress": 40,
       "categories": {
-        "A": 58.3,
+        "A": 61.6,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 10,
+      "published": 12,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 32,
-      "links_working": 32,
+      "links_total": 47,
+      "links_working": 47,
       "datasets": [
         {
           "id": "A01",
@@ -13280,16 +13338,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 75,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 10,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2026",
+          "latest_available_period": "2026",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 9,
+          "links_working": 9,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006018-borghetto-di-borbera/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -13299,16 +13386,45 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 71.7,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 25,
+            "max": 25
+          },
+          "completeness": {
+            "points": 6.7,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2025",
+          "latest_available_period": "2025",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006018-borghetto-di-borbera/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -21849,7 +21965,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T07:59:32+00:00"
+        "surveyed_at": "2026-12-23T01:10:13+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24133,7 +24249,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-22T07:59:34+00:00"
+        "surveyed_at": "2026-12-23T01:10:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30110,7 +30226,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T07:59:34+00:00"
+        "surveyed_at": "2026-12-23T01:10:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -48956,7 +49072,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
-        "surveyed_at": "2026-12-22T07:59:49+00:00"
+        "surveyed_at": "2026-12-23T01:10:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -56685,7 +56801,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T07:59:51+00:00"
+        "surveyed_at": "2026-12-23T01:10:27+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -63300,7 +63416,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:00:06+00:00"
+        "surveyed_at": "2026-12-23T01:10:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -67482,7 +67598,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:00:40+00:00"
+        "surveyed_at": "2026-12-23T01:11:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -77134,7 +77250,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:01:17+00:00"
+        "surveyed_at": "2026-12-23T01:11:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -77744,7 +77860,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:01:20+00:00"
+        "surveyed_at": "2026-12-23T01:11:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -78354,7 +78470,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:01:25+00:00"
+        "surveyed_at": "2026-12-23T01:12:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -82555,7 +82671,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:01:36+00:00"
+        "surveyed_at": "2026-12-23T01:12:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -84279,22 +84395,22 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006110-morbello",
-      "publication_index": 28.4,
-      "coverage_index": 50,
-      "census_progress": 33.3,
+      "publication_index": 31.4,
+      "coverage_index": 58.3,
+      "census_progress": 40,
       "categories": {
-        "A": 28.4,
+        "A": 31.4,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
-      "published": 5,
+      "published": 7,
       "missing": 5,
       "not_applicable": 0,
-      "to_verify": 20,
+      "to_verify": 18,
       "unreadable": 0,
-      "links_total": 11,
-      "links_working": 11,
+      "links_total": 20,
+      "links_working": 20,
       "datasets": [
         {
           "id": "A01",
@@ -84304,16 +84420,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 43.3,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 3.3,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2024",
+          "latest_available_period": "2024",
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 6,
+          "links_working": 6,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006110-morbello/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2026 edition (due since 2026-05).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A02",
@@ -84323,16 +84469,46 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "published",
           "counts_for_publication_index": true,
+          "score": 40,
+          "availability": {
+            "points": 30,
+            "max": 30
+          },
+          "format": {
+            "points": 8,
+            "max": 25
+          },
+          "timeliness": {
+            "points": 0,
+            "max": 25
+          },
+          "completeness": {
+            "points": 0,
+            "max": 10
+          },
+          "license": {
+            "points": 2,
+            "max": 10
+          },
+          "latest_listed_period": "2022",
+          "latest_available_period": "2022",
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
-          "links_total": 0,
-          "links_working": 0,
-          "available_anywhere": false,
+          "best_format": "PDF-TEXT",
+          "format_class": "document",
+          "links_total": 3,
+          "links_working": 3,
+          "available_anywhere": true,
           "record_file": "territories/01-piemonte/006-alessandria/006110-morbello/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Also publish it in a machine-readable format (CSV).",
+            "Publish the 2025 edition (due since 2026-06).",
+            "Declare an explicit open license (e.g. CC BY 4.0).",
+            "Describe the content and the date of the last update on the landing page."
+          ]
         },
         {
           "id": "A03",
@@ -107811,7 +107987,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:01:39+00:00"
+        "surveyed_at": "2026-12-23T01:12:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -108421,7 +108597,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:01:56+00:00"
+        "surveyed_at": "2026-12-23T01:12:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -113535,19 +113711,19 @@
       "region": "Piemonte",
       "size_class": "small",
       "directory": "territories/01-piemonte/006-alessandria/006149-rosignano-monferrato",
-      "publication_index": 43,
-      "coverage_index": 77.8,
-      "census_progress": 30,
+      "publication_index": 32.7,
+      "coverage_index": 63.6,
+      "census_progress": 36.7,
       "categories": {
-        "A": 43,
+        "A": 32.7,
         "B": null,
         "C": null
       },
       "datasets_total": 30,
       "published": 7,
-      "missing": 2,
+      "missing": 4,
       "not_applicable": 0,
-      "to_verify": 21,
+      "to_verify": 19,
       "unreadable": 0,
       "links_total": 20,
       "links_working": 20,
@@ -113560,8 +113736,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-05-01",
           "links_total": 0,
@@ -113569,7 +113746,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006149-rosignano-monferrato/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Budget forecast\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A02",
@@ -113579,8 +113758,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "missing",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2025",
           "expected_latest_due_date": "2026-06-01",
           "links_total": 0,
@@ -113588,7 +113768,9 @@
           "available_anywhere": false,
           "record_file": "territories/01-piemonte/006-alessandria/006149-rosignano-monferrato/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Publish \u0022Annual financial statement\u0022 as CSV or XLSX."
+          ]
         },
         {
           "id": "A03",
@@ -117932,7 +118114,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:01:58+00:00"
+        "surveyed_at": "2026-12-23T01:12:34+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -123219,7 +123401,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-22T08:02:15+00:00"
+        "surveyed_at": "2026-12-23T01:12:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -145139,7 +145321,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:02:16+00:00"
+        "surveyed_at": "2026-12-23T01:12:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -148508,7 +148690,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-22T08:02:22+00:00"
+        "surveyed_at": "2026-12-23T01:12:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,

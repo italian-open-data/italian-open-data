@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T21:38:40+00:00",
+  "updated_at": "2026-12-23T01:33:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -6063,25 +6063,766 @@
       "name": "Alice Bel Colle",
       "platform": "comweb",
       "transparency_url": "https://www.comune.alicebelcolle.al.it/it-it/amministrazione/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T21:58:23+00:00",
+      "discovered_at": "2026-12-23T02:53:03+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "http://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20di%20Alice%20Bel%20Colle"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF",
+                      "name": "Allegato a) Risultato presunto di amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202026.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202027.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2027.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202028.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2028.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202026.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202027.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2027.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202028.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2028.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20d)%20Limiti%20di%20indebitamento%20Enti%20Locali.PDF",
+                      "name": "Allegato d) Limiti di indebitamento Enti Locali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20G%20-%20Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato G - Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato1%20-%20Bilancio%20d.m.%20del%2029.04.2016%20(Formato%20.xls).XLS",
+                      "name": "Allegato1 - Bilancio d.m. del 29.04.2016 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato4%20-%20Bilancio%20dcpm%20del%2022.09.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato4 - Bilancio dcpm del 22.09.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Entrate.PDF",
+                      "name": "Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Equilibri%20di%20Bilancio.PDF",
+                      "name": "Equilibri di Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Riepilogo%20Generale%20delle%20Spese%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale delle Spese per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Riepilogo%20Generale%20Entrate%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale Entrate per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Spese%20per%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Spese per Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Spese.PDF",
+                      "name": "Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF",
+                      "name": "Allegato a) Risultato presunto di amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202025.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202026.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202027.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2027.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202025.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202026.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202027.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2027.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20d)%20Limiti%20di%20indebitamento%20Enti%20Locali.PDF",
+                      "name": "Allegato d) Limiti di indebitamento Enti Locali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20G%20-%20Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato G - Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-D.U.P.%20Documento%20Unico%20di%20Programmazione.PDF",
+                      "name": "D.U.P. Documento Unico di Programmazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Entrate.PDF",
+                      "name": "Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Equilibri%20di%20Bilancio.PDF",
+                      "name": "Equilibri di Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Riepilogo%20Generale%20delle%20Spese%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale delle Spese per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Riepilogo%20Generale%20Entrate%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale Entrate per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Spese%20per%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Spese per Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Spese.PDF",
+                      "name": "Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF",
+                      "name": "Allegato a) Risultato presunto di amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202024.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2024.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202025.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202026.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202024.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2024.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202025.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202026.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20d)%20Limiti%20di%20indebitamento%20Enti%20Locali.PDF",
+                      "name": "Allegato d) Limiti di indebitamento Enti Locali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20G%20-%20Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato G - Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-D.U.P.%20Documento%20Unico%20di%20Programmazione.PDF",
+                      "name": "D.U.P. Documento Unico di Programmazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Entrate.PDF",
+                      "name": "Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Equilibri%20di%20Bilancio.PDF",
+                      "name": "Equilibri di Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20delle%20Spese%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale delle Spese per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20Entrate%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale Entrate per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Spese%20per%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Spese per Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Spese.PDF",
+                      "name": "Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "http://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20di%20Alice%20Bel%20Colle"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF",
+                      "name": "Allegato A - Prospetto Dimostrativo del Risultato di Amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20B%20-%20Composizione%20per%20Missioni%20e%20Programmi%20del%20Fondo%20Pluriennale%20Vincolato%20dell\u0027Esercizio%202025.PDF",
+                      "name": "Allegato B - Composizione per Missioni e Programmi del Fondo Pluriennale Vincolato dell\u0027Esercizio 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20C%20-%20Composizione%20dell\u0027Accantonamento%20al%20Fondo%20Crediti%20di%20Dubbia%20Esigibilita%20e%20al%20Fondo%20Svalutazione%20Crediti.PDF",
+                      "name": "Allegato C - Composizione dell\u0027Accantonamento al Fondo Crediti di Dubbia Esigibilita e al Fondo Svalutazione Crediti.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20D%20-%20Prospetto%20delle%20Entrate%20di%20Bilancio%20per%20Titoli,%20Tipologie%20e%20Categorie.PDF",
+                      "name": "Allegato D - Prospetto delle Entrate di Bilancio per Titoli, Tipologie e Categorie.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Riepilogo%20Spese%20per%20Titoli%20e%20Macroaggregati%20-%20Impegni.PDF",
+                      "name": "Allegato E - Riepilogo Spese per Titoli e Macroaggregati - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Pagamenti%20Competenza.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Pagamenti Competenza.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Pagamenti%20Residuo.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Pagamenti Residuo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Pagamenti%20Competenza.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Pagamenti Competenza.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Pagamenti%20Residuo.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Pagamenti Residuo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20per%20Rimborso%20di%20Prestiti%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese per Rimborso di Prestiti - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20per%20Servizi%20per%20Conto%20Terzi%20e%20Partite%20di%20Giro%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese per Servizi per Conto Terzi e Partite di Giro - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20F%20-%20Accertamenti%20Assunti%20nell\u0027Esercizio%20di%20Riferimento%20e%20negli%20Esercizi%20Precedenti%20imputati%20agli%20Anni%20Successivi.PDF",
+                      "name": "Allegato F - Accertamenti Assunti nell\u0027Esercizio di Riferimento e negli Esercizi Precedenti imputati agli Anni Successivi.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20G%20-%20Impegni%20Assunti%20nell\u0027Esercizio%20di%20Riferimento%20e%20negli%20Esercizi%20Precedenti%20imputati%20agli%20Anni%20Successivi.PDF",
+                      "name": "Allegato G - Impegni Assunti nell\u0027Esercizio di Riferimento e negli Esercizi Precedenti imputati agli Anni Successivi.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20J%20-%20Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Allegato J - Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20K%20-%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Allegato K - Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20L%20-Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato L -Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato2%20-%20Rendiconto%20dcpm%20del%2024.04.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato2 - Rendiconto dcpm del 24.04.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato4%20-%20Rendiconto%20dcpm%20del%2022.09.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato4 - Rendiconto dcpm del 22.09.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Gestione%20delle%20Entrate.PDF",
+                      "name": "Gestione delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Gestione%20delle%20Spese.PDF",
+                      "name": "Gestione delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Riepilogo%20Generale%20delle%20Entrate.PDF",
+                      "name": "Riepilogo Generale delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Riepilogo%20Generale%20delle%20Spese.PDF",
+                      "name": "Riepilogo Generale delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Stampa%20Conto%20del%20Bilancio%20P.E.G.%20-%20Entrata.PDF",
+                      "name": "Stampa Conto del Bilancio P.E.G. - Entrata.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Stampa%20Conto%20del%20Bilancio%20P.E.G.%20-%20Spesa.PDF",
+                      "name": "Stampa Conto del Bilancio P.E.G. - Spesa.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Stato%20Patrimoniale%20-%20Attivo.PDF",
+                      "name": "Stato Patrimoniale - Attivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Stato%20Patrimoniale%20-%20Passivo.PDF",
+                      "name": "Stato Patrimoniale - Passivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Verifica%20Equilibri.PDF",
+                      "name": "Verifica Equilibri.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF",
+                      "name": "Allegato A - Prospetto Dimostrativo del Risultato di Amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20B%20-%20Composizione%20per%20Missioni%20e%20Programmi%20del%20Fondo%20Pluriennale%20Vincolato%20dell\u0027Esercizio%202024.PDF",
+                      "name": "Allegato B - Composizione per Missioni e Programmi del Fondo Pluriennale Vincolato dell\u0027Esercizio 2024.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20C%20-%20Composizione%20dell\u0027Accantonamento%20al%20Fondo%20Crediti%20di%20Dubbia%20Esigibilita%20e%20al%20Fondo%20Svalutazione%20Crediti.PDF",
+                      "name": "Allegato C - Composizione dell\u0027Accantonamento al Fondo Crediti di Dubbia Esigibilita e al Fondo Svalutazione Crediti.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20D%20-%20Prospetto%20delle%20Entrate%20di%20Bilancio%20per%20Titoli,%20Tipologie%20e%20Categorie.PDF",
+                      "name": "Allegato D - Prospetto delle Entrate di Bilancio per Titoli, Tipologie e Categorie.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Riepilogo%20Spese%20per%20Titoli%20e%20Macroaggregati%20-%20Impegni.PDF",
+                      "name": "Allegato E - Riepilogo Spese per Titoli e Macroaggregati - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Pagamenti%20Competenza.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Pagamenti Competenza.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Pagamenti%20Residuo.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Pagamenti Residuo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Pagamenti%20Competenza.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Pagamenti Competenza.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Pagamenti%20Residuo.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Pagamenti Residuo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20per%20Rimborso%20di%20Prestiti%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese per Rimborso di Prestiti - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20per%20Servizi%20per%20Conto%20Terzi%20e%20Partite%20di%20Giro%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese per Servizi per Conto Terzi e Partite di Giro - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20F%20-%20Accertamenti%20Assunti%20nell\u0027Esercizio%20di%20Riferimento%20e%20negli%20Esercizi%20Precedenti%20imputati%20agli%20Anni%20Successivi.PDF",
+                      "name": "Allegato F - Accertamenti Assunti nell\u0027Esercizio di Riferimento e negli Esercizi Precedenti imputati agli Anni Successivi.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20G%20-%20Impegni%20Assunti%20nell\u0027Esercizio%20di%20Riferimento%20e%20negli%20Esercizi%20Precedenti%20imputati%20agli%20Anni%20Successivi.PDF",
+                      "name": "Allegato G - Impegni Assunti nell\u0027Esercizio di Riferimento e negli Esercizi Precedenti imputati agli Anni Successivi.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20J%20-%20Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Allegato J - Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20K%20-%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Allegato K - Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20L%20-Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato L -Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Gestione%20delle%20Entrate.PDF",
+                      "name": "Gestione delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Gestione%20delle%20Spese.PDF",
+                      "name": "Gestione delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Riepilogo%20Generale%20delle%20Entrate.PDF",
+                      "name": "Riepilogo Generale delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Riepilogo%20Generale%20delle%20Spese.PDF",
+                      "name": "Riepilogo Generale delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Stampa%20Conto%20del%20Bilancio%20P.E.G.%20-%20Entrata.PDF",
+                      "name": "Stampa Conto del Bilancio P.E.G. - Entrata.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Stampa%20Conto%20del%20Bilancio%20P.E.G.%20-%20Spesa.PDF",
+                      "name": "Stampa Conto del Bilancio P.E.G. - Spesa.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Stato%20Patrimoniale%20-%20Attivo.PDF",
+                      "name": "Stato Patrimoniale - Attivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Stato%20Patrimoniale%20-%20Passivo.PDF",
+                      "name": "Stato Patrimoniale - Passivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Alice%20Bel%20Colle/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Verifica%20Equilibri.PDF",
+                      "name": "Verifica Equilibri.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -13451,25 +14192,821 @@
       "name": "Borghetto di Borbera",
       "platform": "comweb",
       "transparency_url": "https://www.comune.borghettodiborbera.al.it/it-it/amministrazione/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T22:01:10+00:00",
+      "discovered_at": "2026-12-23T02:53:38+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "http://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20di%20Borghetto%20di%20Borbera"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF",
+                      "name": "Allegato a) Risultato presunto di amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202026.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202027.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2027.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202028.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2028.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202026.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202027.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2027.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202028.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2028.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20d)%20Limiti%20di%20indebitamento%20Enti%20Locali.PDF",
+                      "name": "Allegato d) Limiti di indebitamento Enti Locali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20G%20-%20Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato G - Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato1%20-%20Bilancio%20d.m.%20del%2029.04.2016%20(Formato%20.xls).XLS",
+                      "name": "Allegato1 - Bilancio d.m. del 29.04.2016 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato4%20-%20Bilancio%20dcpm%20del%2022.09.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato4 - Bilancio dcpm del 22.09.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-D.U.P.%20Documento%20Unico%20di%20Programmazione.PDF",
+                      "name": "D.U.P. Documento Unico di Programmazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Entrate.PDF",
+                      "name": "Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Equilibri%20di%20Bilancio.PDF",
+                      "name": "Equilibri di Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Nota%20Integrativa%20al%20Bilancio.PDF",
+                      "name": "Nota Integrativa al Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Riepilogo%20Generale%20delle%20Spese%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale delle Spese per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Riepilogo%20Generale%20Entrate%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale Entrate per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Spese%20per%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Spese per Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Spese.PDF",
+                      "name": "Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF",
+                      "name": "Allegato a) Risultato presunto di amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202025.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202026.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202027.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2027.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202025.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202026.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202027.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2027.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20d)%20Limiti%20di%20indebitamento%20Enti%20Locali.PDF",
+                      "name": "Allegato d) Limiti di indebitamento Enti Locali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20G%20-%20Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato G - Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato1%20-%20Bilancio%20d.m.%20del%2029.04.2016%20(Formato%20.xls).XLS",
+                      "name": "Allegato1 - Bilancio d.m. del 29.04.2016 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato4%20-%20Bilancio%20dcpm%20del%2022.09.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato4 - Bilancio dcpm del 22.09.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-D.U.P.%20Documento%20Unico%20di%20Programmazione.PDF",
+                      "name": "D.U.P. Documento Unico di Programmazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Entrate.PDF",
+                      "name": "Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Equilibri%20di%20Bilancio.PDF",
+                      "name": "Equilibri di Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Nota%20Integrativa%20al%20Bilancio.PDF",
+                      "name": "Nota Integrativa al Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Riepilogo%20Generale%20delle%20Spese%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale delle Spese per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Riepilogo%20Generale%20Entrate%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale Entrate per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Spese%20per%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Spese per Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Spese.PDF",
+                      "name": "Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF",
+                      "name": "Allegato a) Risultato presunto di amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202024.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2024.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202025.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202026.PDF",
+                      "name": "Allegato b) Fondo pluriennale vincolato 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202024.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2024.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202025.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202026.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20d)%20Limiti%20di%20indebitamento%20Enti%20Locali.PDF",
+                      "name": "Allegato d) Limiti di indebitamento Enti Locali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20G%20-%20Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato G - Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato1%20-%20Bilancio%20d.m.%20del%2029.04.2016%20(Formato%20.xls).XLS",
+                      "name": "Allegato1 - Bilancio d.m. del 29.04.2016 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato4%20-%20Bilancio%20dcpm%20del%2022.09.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato4 - Bilancio dcpm del 22.09.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-D.U.P.%20Documento%20Unico%20di%20Programmazione.PDF",
+                      "name": "D.U.P. Documento Unico di Programmazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Entrate.PDF",
+                      "name": "Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Equilibri%20di%20Bilancio.PDF",
+                      "name": "Equilibri di Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Nota%20di%20Aggiornamento%20D.U.P.%20Documento%20Unico%20di%20Programmazione.PDF",
+                      "name": "Nota di Aggiornamento D.U.P. Documento Unico di Programmazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Nota%20Integrativa%20al%20Bilancio.PDF",
+                      "name": "Nota Integrativa al Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20delle%20Spese%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale delle Spese per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20Entrate%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale Entrate per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Spese%20per%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Spese per Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Spese.PDF",
+                      "name": "Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "http://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20di%20Borghetto%20di%20Borbera"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF",
+                      "name": "Allegato A - Prospetto Dimostrativo del Risultato di Amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20B%20-%20Composizione%20per%20Missioni%20e%20Programmi%20del%20Fondo%20Pluriennale%20Vincolato%20dell\u0027Esercizio%202025.PDF",
+                      "name": "Allegato B - Composizione per Missioni e Programmi del Fondo Pluriennale Vincolato dell\u0027Esercizio 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20C%20-%20Composizione%20dell\u0027Accantonamento%20al%20Fondo%20Crediti%20di%20Dubbia%20Esigibilita%20e%20al%20Fondo%20Svalutazione%20Crediti.PDF",
+                      "name": "Allegato C - Composizione dell\u0027Accantonamento al Fondo Crediti di Dubbia Esigibilita e al Fondo Svalutazione Crediti.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20D%20-%20Prospetto%20delle%20Entrate%20di%20Bilancio%20per%20Titoli,%20Tipologie%20e%20Categorie.PDF",
+                      "name": "Allegato D - Prospetto delle Entrate di Bilancio per Titoli, Tipologie e Categorie.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Riepilogo%20Spese%20per%20Titoli%20e%20Macroaggregati%20-%20Impegni.PDF",
+                      "name": "Allegato E - Riepilogo Spese per Titoli e Macroaggregati - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Pagamenti%20Competenza.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Pagamenti Competenza.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Pagamenti%20Residuo.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Pagamenti Residuo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Pagamenti%20Competenza.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Pagamenti Competenza.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Pagamenti%20Residuo.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Pagamenti Residuo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20per%20Rimborso%20di%20Prestiti%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese per Rimborso di Prestiti - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20per%20Servizi%20per%20Conto%20Terzi%20e%20Partite%20di%20Giro%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese per Servizi per Conto Terzi e Partite di Giro - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20F%20-%20Accertamenti%20Assunti%20nell\u0027Esercizio%20di%20Riferimento%20e%20negli%20Esercizi%20Precedenti%20imputati%20agli%20Anni%20Successivi.PDF",
+                      "name": "Allegato F - Accertamenti Assunti nell\u0027Esercizio di Riferimento e negli Esercizi Precedenti imputati agli Anni Successivi.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20G%20-%20Impegni%20Assunti%20nell\u0027Esercizio%20di%20Riferimento%20e%20negli%20Esercizi%20Precedenti%20imputati%20agli%20Anni%20Successivi.PDF",
+                      "name": "Allegato G - Impegni Assunti nell\u0027Esercizio di Riferimento e negli Esercizi Precedenti imputati agli Anni Successivi.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20J%20-%20Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Allegato J - Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20K%20-%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Allegato K - Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20L%20-Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato L -Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato2%20-%20Rendiconto%20dcpm%20del%2024.04.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato2 - Rendiconto dcpm del 24.04.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato4%20-%20Rendiconto%20dcpm%20del%2022.09.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato4 - Rendiconto dcpm del 22.09.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Gestione%20delle%20Entrate.PDF",
+                      "name": "Gestione delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Gestione%20delle%20Spese.PDF",
+                      "name": "Gestione delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Riepilogo%20Generale%20delle%20Entrate.PDF",
+                      "name": "Riepilogo Generale delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Riepilogo%20Generale%20delle%20Spese.PDF",
+                      "name": "Riepilogo Generale delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Stampa%20Conto%20del%20Bilancio%20P.E.G.%20-%20Entrata.PDF",
+                      "name": "Stampa Conto del Bilancio P.E.G. - Entrata.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Stampa%20Conto%20del%20Bilancio%20P.E.G.%20-%20Spesa.PDF",
+                      "name": "Stampa Conto del Bilancio P.E.G. - Spesa.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Stato%20Patrimoniale%20-%20Attivo.PDF",
+                      "name": "Stato Patrimoniale - Attivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Stato%20Patrimoniale%20-%20Passivo.PDF",
+                      "name": "Stato Patrimoniale - Passivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Verifica%20Equilibri.PDF",
+                      "name": "Verifica Equilibri.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF",
+                      "name": "Allegato A - Prospetto Dimostrativo del Risultato di Amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A3%20-%20Elenco%20Analitico%20Risorse%20Destinate.PDF",
+                      "name": "Allegato A3 - Elenco Analitico Risorse Destinate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20B%20-%20Composizione%20per%20Missioni%20e%20Programmi%20del%20Fondo%20Pluriennale%20Vincolato%20dell\u0027Esercizio%202024.PDF",
+                      "name": "Allegato B - Composizione per Missioni e Programmi del Fondo Pluriennale Vincolato dell\u0027Esercizio 2024.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20C%20-%20Composizione%20dell\u0027Accantonamento%20al%20Fondo%20Crediti%20di%20Dubbia%20Esigibilita%20e%20al%20Fondo%20Svalutazione%20Crediti.PDF",
+                      "name": "Allegato C - Composizione dell\u0027Accantonamento al Fondo Crediti di Dubbia Esigibilita e al Fondo Svalutazione Crediti.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20D%20-%20Prospetto%20delle%20Entrate%20di%20Bilancio%20per%20Titoli,%20Tipologie%20e%20Categorie.PDF",
+                      "name": "Allegato D - Prospetto delle Entrate di Bilancio per Titoli, Tipologie e Categorie.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Riepilogo%20Spese%20per%20Titoli%20e%20Macroaggregati%20-%20Impegni.PDF",
+                      "name": "Allegato E - Riepilogo Spese per Titoli e Macroaggregati - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Pagamenti%20Competenza.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Pagamenti Competenza.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Capitale%20e%20Incremento%20Attivita%20Finanziarie%20-%20Pagamenti%20Residuo.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Capitale e Incremento Attivita Finanziarie - Pagamenti Residuo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Pagamenti%20Competenza.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Pagamenti Competenza.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20Correnti%20-%20Pagamenti%20Residuo.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese Correnti - Pagamenti Residuo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20per%20Rimborso%20di%20Prestiti%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese per Rimborso di Prestiti - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20E%20-%20Spese%20per%20Missioni,%20Programmi%20e%20Macroaggregati%20-%20Spese%20per%20Servizi%20per%20Conto%20Terzi%20e%20Partite%20di%20Giro%20-%20Impegni.PDF",
+                      "name": "Allegato E - Spese per Missioni, Programmi e Macroaggregati - Spese per Servizi per Conto Terzi e Partite di Giro - Impegni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20F%20-%20Accertamenti%20Assunti%20nell\u0027Esercizio%20di%20Riferimento%20e%20negli%20Esercizi%20Precedenti%20imputati%20agli%20Anni%20Successivi.PDF",
+                      "name": "Allegato F - Accertamenti Assunti nell\u0027Esercizio di Riferimento e negli Esercizi Precedenti imputati agli Anni Successivi.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20G%20-%20Impegni%20Assunti%20nell\u0027Esercizio%20di%20Riferimento%20e%20negli%20Esercizi%20Precedenti%20imputati%20agli%20Anni%20Successivi.PDF",
+                      "name": "Allegato G - Impegni Assunti nell\u0027Esercizio di Riferimento e negli Esercizi Precedenti imputati agli Anni Successivi.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20J%20-%20Utilizzo%20di%20Contributi%20e%20Trasferimenti%20da%20parte%20di%20Organismi%20Comunitari%20e%20Internazionali.PDF",
+                      "name": "Allegato J - Utilizzo di Contributi e Trasferimenti da parte di Organismi Comunitari e Internazionali.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20K%20-%20Funzioni%20Delegate%20dalle%20Regioni.PDF",
+                      "name": "Allegato K - Funzioni Delegate dalle Regioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20L%20-Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato L -Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato2%20-%20Rendiconto%20dcpm%20del%2024.04.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato2 - Rendiconto dcpm del 24.04.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato4%20-%20Rendiconto%20dcpm%20del%2022.09.2014%20(Formato%20.xls).XLS",
+                      "name": "Allegato4 - Rendiconto dcpm del 22.09.2014 (Formato .xls).XLS",
+                      "format": "XLS"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Gestione%20delle%20Entrate.PDF",
+                      "name": "Gestione delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Gestione%20delle%20Spese.PDF",
+                      "name": "Gestione delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Riepilogo%20Generale%20delle%20Entrate.PDF",
+                      "name": "Riepilogo Generale delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Riepilogo%20Generale%20delle%20Spese.PDF",
+                      "name": "Riepilogo Generale delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Stampa%20Conto%20del%20Bilancio%20P.E.G.%20-%20Entrata.PDF",
+                      "name": "Stampa Conto del Bilancio P.E.G. - Entrata.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Stampa%20Conto%20del%20Bilancio%20P.E.G.%20-%20Spesa.PDF",
+                      "name": "Stampa Conto del Bilancio P.E.G. - Spesa.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Stato%20Patrimoniale%20-%20Attivo.PDF",
+                      "name": "Stato Patrimoniale - Attivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Stato%20Patrimoniale%20-%20Passivo.PDF",
+                      "name": "Stato Patrimoniale - Passivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Borghetto%20di%20Borbera/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Verifica%20Equilibri.PDF",
+                      "name": "Verifica Equilibri.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -36393,10 +37930,10 @@
       "name": "Castelnuovo Bormida",
       "platform": "comweb",
       "transparency_url": "https://www.comune.castelnuovobormida.al.it/it-it/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T22:09:25+00:00",
+      "discovered_at": "2026-12-23T02:54:50+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -47545,10 +49082,10 @@
       "name": "Costa Vescovato",
       "platform": "comweb",
       "transparency_url": "https://www.comune.costavescovato.al.it/it-it/amministrazione/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T22:12:00+00:00",
+      "discovered_at": "2026-12-23T02:55:20+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
@@ -87077,25 +88614,248 @@
       "name": "Morbello",
       "platform": "comweb",
       "transparency_url": "https://www.comune.morbello.al.it/it-it/amministrazione/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T22:21:32+00:00",
+      "discovered_at": "2026-12-23T02:55:58+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "http://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20di%20Morbello"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF",
+                      "name": "Allegato a) Risultato presunto di amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202024.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2024.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202025.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2025.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20c)%20Fondo%20crediti%20di%20dubbia%20esigibilita%202026.PDF",
+                      "name": "Allegato c) Fondo crediti di dubbia esigibilita 2026.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Entrate.PDF",
+                      "name": "Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20delle%20Spese%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale delle Spese per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20Entrate%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale Entrate per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Spese.PDF",
+                      "name": "Spese.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2023",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF",
+                      "name": "Allegato a) Risultato presunto di amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Entrate.PDF",
+                      "name": "Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Equilibri%20di%20Bilancio.PDF",
+                      "name": "Equilibri di Bilancio.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Riepilogo%20Generale%20delle%20Spese%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale delle Spese per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Riepilogo%20Generale%20Entrate%20per%20Titoli.PDF",
+                      "name": "Riepilogo Generale Entrate per Titoli.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Spese.PDF",
+                      "name": "Spese.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "http://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20di%20Morbello"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto 2022",
+                  "documents": [
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF",
+                      "name": "Allegato A - Prospetto Dimostrativo del Risultato di Amministrazione.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF",
+                      "name": "Allegato A1 - Elenco Analitico Risorse Accantonate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF",
+                      "name": "Allegato A2 - Elenco Analitico Risorse Vincolate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Allegato%20L%20-Tabella%20Parametri%20Obiettivi%20per%20i%20Comuni.PDF",
+                      "name": "Allegato L -Tabella Parametri Obiettivi per i Comuni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Gestione%20delle%20Entrate.PDF",
+                      "name": "Gestione delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Gestione%20delle%20Spese.PDF",
+                      "name": "Gestione delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Quadro%20Generale%20Riassuntivo.PDF",
+                      "name": "Quadro Generale Riassuntivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Riepilogo%20Generale%20delle%20Entrate.PDF",
+                      "name": "Riepilogo Generale delle Entrate.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF",
+                      "name": "Riepilogo Generale delle Spese per Missioni.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Riepilogo%20Generale%20delle%20Spese.PDF",
+                      "name": "Riepilogo Generale delle Spese.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Stato%20Patrimoniale%20-%20Attivo.PDF",
+                      "name": "Stato Patrimoniale - Attivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Stato%20Patrimoniale%20-%20Passivo.PDF",
+                      "name": "Stato Patrimoniale - Passivo.PDF",
+                      "format": "PDF"
+                    },
+                    {
+                      "url": "https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Morbello/2022/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2022-Verifica%20Equilibri.PDF",
+                      "name": "Verifica Equilibri.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
@@ -116166,28 +117926,34 @@
       "name": "Rosignano Monferrato",
       "platform": "comweb",
       "transparency_url": "https://www.comune.rosignanomonferrato.al.it/it-it/amministrazione/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T22:34:45+00:00",
+      "discovered_at": "2026-12-23T02:56:38+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20di%20Rosignano%20Monferrato"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "the budget portal lists no year"
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_empty",
+          "section_urls": [
+            "http://www.servizipubblicaamministrazione.it/cms/pubblicazioni/Home/tabid/21138/Default.aspx?Ente=Comune%20di%20Rosignano%20Monferrato"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "the budget portal lists no year"
         },
         {
           "dataset": "A03",
@@ -145142,10 +146908,10 @@
       "name": "Villalvernia",
       "platform": "comweb",
       "transparency_url": "https://www.comune.villalvernia.al.it/it-it/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T22:41:37+00:00",
+      "discovered_at": "2026-12-23T02:56:55+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 1,
+      "reader_version": 2,
       "datasets": [
         {
           "dataset": "A01",

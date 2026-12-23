@@ -6,9 +6,9 @@ ISTAT 002003 · Province of Vercelli · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 44.6 | 66.7 % | 30 % | 22 / 22 |
+| 44.6 | 66.7 % | 30 % | 26 / 26 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -61,7 +61,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2027 | 2026 | PDF-TEXT | 3 / 3 | 71.7 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2027 | 2026 | PDF-TEXT | 7 / 7 | 71.7 |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2025-Q4 | 2026-Q3 | XLSX | 3 / 3 | 50 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2026-Q3 | 2026-Q3 | PDF-IMAGE | 3 / 3 | 69 |

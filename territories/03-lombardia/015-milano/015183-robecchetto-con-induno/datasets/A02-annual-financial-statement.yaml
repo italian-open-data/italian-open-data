@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Robecchetto con Induno"
+landing_page: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/Menu?IDDettaglio=354502
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/01rendicontodellagestione2025-gestioneentrate.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/02rendicontodellagestione2025-riepilogogeneraledelleentratepertitolo.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/03rendicontodellagestione2025-gestionedellespese.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/01rendicontodellagestione2024-gestioneentrate.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/02rendicontodellagestione2024-riepilogogeneraledelleentratepertitolo.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/03rendicontodellagestione2024-gestionedellespese.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/01rendicontodellagestione2023-gestioneentrate.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/02rendicontodellagestione2023-riepilogogeneraledelleentratepertitolo.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/03rendicontodellagestione2023-gestionedellespese.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

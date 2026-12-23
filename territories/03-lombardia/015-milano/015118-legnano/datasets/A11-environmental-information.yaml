@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Legnano"
+landing_page: https://comune.legnano.mi.it/amministrazione-trasparente/sezioni/1702317-informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4592156/Convenzione-CFO-2024-2025-N.-REG.-INT.-3895-DEL-19.01.2024.pdf.p7m.p7m
+        declared_format: null
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4592157/Del.-GC-433-22.12.2023.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4592158/Integrazione-Convenzione-CFO-2024-2025-N.-REG.-INT.-4333-DEL-18.12.2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

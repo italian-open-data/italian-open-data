@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saltrio"
+landing_page: https://comune.saltrio.va.it/amministrazione-trasparente/sezioni/3481479-personale/contenuti/3485122-dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5260937/PIAO%202026/2028%20approvato%20con%20Delibera%20GC%20n.%2024%20del%2028.03.2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5261390/Dotazione%20organica%20personale%20in%20servizio%20anno%202026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5238881/Conto-annuale-2025-SALTRIO.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5260737/Modifica%20sez.%203.3%20PIAO%202025/2027%20approvato%20con%20Delibera%20GC.%20n.%2060%20del%2025.09.2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5260727/PIAO%202025/2027%20approvato%20con%20Delibera%20GC%20n.%206%20del%2016.01.2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5238875/Conto%20annuale%202024%20SALTRIO.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4797799/Modifica%20fabbisogno%20personale%202024/2026%20approvato%20con%20Delibera%20GC%20n.%2078%20del%2014.11.2024.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5260558/PIAO%202024/2026%20approvato%20con%20Delibera%20GC%20n.%201%20del%2011.01.2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

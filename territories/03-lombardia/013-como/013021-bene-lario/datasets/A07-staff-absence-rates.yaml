@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bene Lario"
+landing_page: https://www.comune.benelario.co.it/trasparenza/tassi-di-assenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018-Q3"
+    distributions:
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Personale/Assenze/luglio_2018.pdf
+        declared_format: PDF
+  - period: "2018-Q2"
+    distributions:
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Personale/Assenze/APRILE_2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Personale/Assenze/MAGGIO_2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Personale/Assenze/GIUGNO_2018.pdf
+        declared_format: PDF
+  - period: "2018-Q1"
+    distributions:
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Personale/Assenze/GENNAIO_2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Personale/Assenze/FEBBRAIO_2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Personale/Assenze/marzo_2018.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

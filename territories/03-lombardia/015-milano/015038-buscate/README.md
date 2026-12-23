@@ -6,18 +6,15 @@ ISTAT 015038 · Province of Milano · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 33.3 % | 0 / 28 |
+| 18.3 | 18.2 % | 36.7 % | 15 / 42 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
-
-**A01 · Budget forecast** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A05 · Grants, subsidies and economic benefits** — score 0, high priority
 - None of the links works: fix or replace them.
@@ -27,6 +24,16 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC �
 
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 71.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -54,7 +61,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/Bilancio_2017-2019.pdf> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/indicatoretempestivitpagamenti2020.pdf> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/indicatoretempestivitpagamentiprimotrimestre2021.pdf> | blocked_by_robots | 2026-12-20 |
 | A04 | <https://www.comune.buscate.mi.it/portals/2097/SiscomArchivio/8/CERTIFICAZIONETEMPIDIPAGAMENTOPRIMOESECONDOTRIMESTRE2023.pdf> | blocked_by_robots | 2026-12-20 |
@@ -88,8 +94,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 6 | 71.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
@@ -121,5 +127,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC �
 
 ## Not researched yet
 
-20 datasets still have to be researched: A02, A03, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A03, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

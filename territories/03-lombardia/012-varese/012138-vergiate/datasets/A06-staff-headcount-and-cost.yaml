@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vergiate"
+landing_page: https://sportellotelematico.comune.vergiate.va.it/amministrazione-trasparente/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-04/Del_G_C_27_2026.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-04/PIAO%202026_2028.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-04/performance%202026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://sportellotelematico.comune.vergiate.va.it/file/294536/download?token=qbUrGkun&destination=/admin/content/files
+        declared_format: null
+      - url: https://sportellotelematico.comune.vergiate.va.it/file/294539/download?token=wo-LEq4X&destination=/admin/content/files
+        declared_format: null
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2025-03/Del_G_C_17_2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://sportellotelematico.comune.vergiate.va.it/file/261573/download?token=kZ5BKHsJ&destination=/admin/content/files
+        declared_format: null
+      - url: https://sportellotelematico.comune.vergiate.va.it/file/261574/download?token=1a63UH6v&destination=/admin/content/files
+        declared_format: null
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2024-06/Del_G_C_10_2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vergiate"
+landing_page: https://sportellotelematico.comune.vergiate.va.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://sportellotelematico.comune.vergiate.va.it/amministrazione-trasparente/amministrazione-trasparente
+        declared_format: HTML
+      - url: https://sportellotelematico.comune.vergiate.va.it/file/276263/download?token=3uX7zfeg&destination=/admin/content/files
+        declared_format: null
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/Atti/Regolamento%20Locale%20di%20Igiene%20Tipo%20agg_Titolo%20III%20DGR_1989_4_45266-1.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: 12 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

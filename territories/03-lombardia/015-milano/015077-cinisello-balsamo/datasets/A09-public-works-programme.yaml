@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cinisello Balsamo"
+landing_page: https://www.comune.cinisello-balsamo.mi.it/spip.php?rubrique2189
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/cc_2026_7_approvazione_nadup.pdf?75879/4ac00975a98fa8c63ba54371931087d0c47bbb929ab9e92d79811933d9dfe2fd
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/cc_2026_8_approvazione_bilancio_2026-2028-2.pdf?75878/f76dee8916894256e339cbd9feb72ae77a2b1f32b060038648e228ae83b4a191
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/pop_2026-2028_rev._al_05.02.2026-2.pdf?75877/24d117d694da9e89a67fce26d708ea34fa82ffcf5f1afdb8624f1267b8ef4469
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/allegato_9___piano_triennale_opere_pubbliche__2025_2027.pdf?72643/d7ecc132c6d28b13a810c1a93380cffa1886791b55c3868f1b87e719c6333271
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/cc_2025_8.odt.pdf?72638/ef97aead6fc35a62a0679394cd8f3833219abb61dab47a55b6212be31c2a7852
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/cc_2025_7.odt.pdf?72637/b7392c01fce92fbce359fde99ffa6b69b8bf71b9a07608dd687446723dc998ac
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/pop_2024-2026_aggiornato_al_07.10.2024.pdf?72636/e80bbc9e1d4ad550b98cd78e29d1faa70ce054fb98f2a0662d88e0141132c9c3
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/pop_2024-2026_emendato.pdf?69335/f20d24588d51a0eaba16f0595eac537d5852909eed8c05df4330f93b63ec7bbe
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/cc_2024_17_approvaz._bilancio_2024-2026_e_allegati-2.pdf?69334/8e2c78d555adf7055060a5d3a316f7ae57845b9b0d3610eff78606952670b51f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 5 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

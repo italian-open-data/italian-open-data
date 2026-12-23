@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Corbetta"
+landing_page: https://comune.corbetta.mi.it/amministrazione-trasparente/sezioni/608420-pianificazione-governo-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5495945/DELIBERA-ADOZIONE_N-225_17-12-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5495946/Relazione-Tecnica.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5495939/Bozza-Convenzione-Urbanistica---ATU11.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

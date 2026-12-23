@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Busto Garolfo"
+landing_page: https://www.comune.bustogarolfo.mi.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/anac-2-trim-2025-ods-455209-31-1354-8ad0b26174963cb7482544f27ab57858
+        declared_format: ODS
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/anac-3-trim-2025-ods-462982-31-1354-48a5a0fd3948c8a8965430a0ebd64acf
+        declared_format: ODS
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/anac-4-trimestre-2025-474659-31-1354-6b6e5d397a0b2465197be7b4138ecce9
+        declared_format: XLSX
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/anac-1-trim-2024-373650-31-1354-57135d9bd0b12deb20895df3e761c4a5
+        declared_format: ODS
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/anac-2024072311144973-ods-400691-31-1354-6a59e5371f2b201705efa18eabdfe2bd
+        declared_format: ODS
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/anac-2024101408234364-ods-407794-31-1354-be016c0d5af5686e0115240012ac69ac
+        declared_format: ODS
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/anac-2023042010503150-ods-311514-31-1354-c3cd7c97fa8435127c528e7b9c20d5cd
+        declared_format: ODS
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/anac-2023071711472325-ods-332652-31-1354-d898a6ddce5878ef81010fc6d6d08d04
+        declared_format: ODS
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/anac-2023101313332442-ods-346106-31-1354-55dbcd4fd54b163b9c14a436b6a2af39
+        declared_format: ODS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'ANAC_2025041515411164.ods · Pagamenti per categoria di spesa'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

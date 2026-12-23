@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saltrio"
+landing_page: https://comune.saltrio.va.it/amministrazione-trasparente/sezioni/3481548-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5268969/2%5E%20Modifica%20al%20Programma%20Triennale%202026%20-%202028%20ed%20Elenco%20annuale%202026%20delle%20Opere%20Pubbliche.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5268934/1%5E%20Modifica%20al%20Programma%20Triennale%202026%20-%202028%20ed%20Elenco%20annuale%202026%20delle%20Opere%20Pubbliche.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5268923/PROGRAMMA%20TRIENNALE%202026%20-2028%20ed%20elenco%20annuale%202026%20delle%20Opere%20Pubbliche.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4799535/1%5E%20Modifica%20al%20Programma%20Triennale%202025%20-%202027%20ed%20Elenco%20annuale%202025%20delle%20Opere%20Pubbliche.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4799539/PROGRAMMA%20TRIENNALE%202025%20-%202027%20ed%20elenco%20annuale%202025%20delle%20Opere%20Pubbliche.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4799542/Adozione%20PROGRAMMA%20TRIENNALE%202025%20-%202027%20ed%20elenco%20annuale%20delle%20Opere%20Pubbliche.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4799545/4%5E%20Modifica%20al%20Programma%20Triennale%202024%20-%202026%20ed%20Elenco%20annuale%202024%20delle%20Opere%20Pubbliche.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4799552/3%5E%20Modifica%20al%20Programma%20Triennale%202024%20-%202026%20ed%20Elenco%20annuale%202024%20delle%20Opere%20Pubbliche.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4799558/2%5E%20Modifica%20al%20Programma%20Triennale%202024%20-%202026%20ed%20Elenco%20annuale%202024%20delle%20Opere%20Pubbliche.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 20 more publications whose title gives no period, e.g. 'deliberazione del Consiglio Comunale n. 12 del 11.06.2026.pdf'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

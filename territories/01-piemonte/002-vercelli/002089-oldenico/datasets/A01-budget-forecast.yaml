@@ -17,14 +17,22 @@ editions:
         declared_format: PDF
   - period: "2026"
     distributions:
-      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5299329/DUP-2026_2028---Nota-di-aggiornamento.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Oldenico/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Oldenico/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Oldenico/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
         declared_format: PDF
   - period: "2025"
     distributions:
-      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5299328/DUP-2025_2027.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Oldenico/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Oldenico/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Oldenico/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-22
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

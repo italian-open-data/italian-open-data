@@ -6,9 +6,9 @@ ISTAT 015183 · Province of Milano · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 4.4 | 8.3 % | 40 % | 1 / 48 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,24 +16,115 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A03 · Payments data** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A09 · Public works programme** — score 0, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A05 · Grants, subsidies and economic benefits** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-03).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A04 · Payment timeliness indicator** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A06 · Staff headcount and cost** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A08 · Real estate and asset management** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A10 · Town planning** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A11 · Environmental information** — score 0, medium priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A07 · Staff absence rates** — score 0, low priority
+- Publish "Staff absence rates" as CSV.
+
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/BILANCIO_2024_2026_DATI_PREVISIONALI.xls> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/01bilanciodiprevisione20242026entrate.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/02bilanciodiprevisione20242026uscite.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/BILANCIO_2025_2027_DATI_PREVISIONALI.xls> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/01bilanciodiprevisione20252027entrate.PDF> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/02bilanciodiprevisione20252027uscite.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/15bilanciodiprevisione20262028indicianaliticispese.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/01bilanciodiprevisione20262028entrate.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/02bilanciodiprevisione20262028spese.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/01rendicontodellagestione2023-gestioneentrate.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/02rendicontodellagestione2023-riepilogogeneraledelleentratepertitolo.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/03rendicontodellagestione2023-gestionedellespese.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/01rendicontodellagestione2024-gestioneentrate.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/02rendicontodellagestione2024-riepilogogeneraledelleentratepertitolo.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/03rendicontodellagestione2024-gestionedellespese.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/01rendicontodellagestione2025-gestioneentrate.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/02rendicontodellagestione2025-riepilogogeneraledelleentratepertitolo.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/03rendicontodellagestione2025-gestionedellespese.pdf> | blocked_by_robots | 2026-12-23 |
+| A03 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/datisuipagamentipermacroaggregatianno2021.pdf> | blocked_by_robots | 2026-12-23 |
+| A04 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/indicatorepagamentiIVtrimestre2023.pdf> | blocked_by_robots | 2026-12-23 |
+| A04 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/indicatorepagamenti1trimestre2024.pdf> | blocked_by_robots | 2026-12-23 |
+| A04 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/indicatorepagamentianno2025_001.pdf> | blocked_by_robots | 2026-12-23 |
+| A06 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Gc%2038-2021%20modifica%20fabbisogno%20del%20personale%202021-2023.pdf> | blocked_by_robots | 2026-12-23 |
+| A06 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/contodelpersonale2024.pdf> | blocked_by_robots | 2026-12-23 |
+| A06 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/PIAO2025-2027-Personale.pdf> | blocked_by_robots | 2026-12-23 |
+| A08 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/elenco%20immobili%202020.pdf> | blocked_by_robots | 2026-12-23 |
+| A08 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Delibera3del17gennaio2024.pdf> | blocked_by_robots | 2026-12-23 |
+| A08 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Decreto_Destinazione_Robecchetto_con_Induno_signed.pdf> | blocked_by_robots | 2026-12-23 |
+| A08 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/DecretoDestinazione_Robecchetto_con_IndunoRETTIFICA_signed.pdf> | blocked_by_robots | 2026-12-23 |
+| A08 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/ANBSC-2025-0020146-cambio_duso_Robecchetto_con_Induno_Firmato.pdf> | blocked_by_robots | 2026-12-23 |
+| A08 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Delibera11del20marzo2025.PDF> | blocked_by_robots | 2026-12-23 |
+| A08 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Delibera12del27marzo2025.PDF> | blocked_by_robots | 2026-12-23 |
+| A09 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/GC%20n_24%20del%2020_10_2025%20senza%20allegati.pdf> | blocked_by_robots | 2026-12-23 |
+| A09 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/GC%20n_88%20del%205_11_2026%20senza%20allegati.pdf> | blocked_by_robots | 2026-12-23 |
+| A09 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Avviso%20di%20adozione%20schema%20di%20programma%20triennale%20lavori%20pubblici%202026-2027-2028%20prot_9725.pdf> | blocked_by_robots | 2026-12-23 |
+| A09 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Avviso%20di%20adozione%20schema%20di%20programma%20triennale%20lavori%20pubblici%202026-2027-2028.pdf.p7m> | blocked_by_robots | 2026-12-23 |
+| A09 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Avviso%20di%20adozione%20schema%20di%20programma%20triennale%20lavori%20pubblici%202027-2028-2029.pdf.p7m> | blocked_by_robots | 2026-12-23 |
+| A10 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/ConvocazioneConferenzaServizi_002.pdf> | blocked_by_robots | 2026-12-23 |
+| A10 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/AvvioProcedimentoVASprot12201.pdf> | blocked_by_robots | 2026-12-23 |
+| A10 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Avvisodeposito.pdf> | blocked_by_robots | 2026-12-23 |
+| A11 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Misureincidentisullambienteerelativeanalisidiimpatto.pdf> | blocked_by_robots | 2026-12-23 |
+| A11 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Fattoriinquinanti.pdf> | blocked_by_robots | 2026-12-23 |
+| A11 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/cartadeiservizi-serviziorifiuti.pdf> | blocked_by_robots | 2026-12-23 |
+| A12 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/PIAO2024-2026.pdf> | blocked_by_robots | 2026-12-23 |
+| A12 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/PIAO2024-2026-sezione23.pdf> | blocked_by_robots | 2026-12-23 |
+| A12 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/AllA-Obiettivigestionali.pdf> | blocked_by_robots | 2026-12-23 |
+| A12 | <https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/AllA-Obiettivistrategici.pdf> | blocked_by_robots | 2026-12-23 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
-| A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | to verify | – | 2025 | – | – | – |
-| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | to verify | – | 2026-Q3 | – | – | – |
-| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | to verify | – | 2026 | – | – | – |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | to verify | – | – | – | – | – |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | to verify | – | – | – | – | – |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 1 | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
+| A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2022 | 2025 | HTML | 1 / 1 | 40 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
+| A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -55,5 +146,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Legnano"
+landing_page: https://comune.legnano.mi.it/amministrazione-trasparente/sezioni/1702314-pianificazione-governo-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4646169/CC_5_2025.p7m
+        declared_format: null
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4646215/CC_19_2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4646216/13_rel_AGG_PGTU_LEGNANO_ELAB_ID_ADOZ_CC_IST_09_21.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

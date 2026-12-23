@@ -6,21 +6,15 @@ ISTAT 001093 · Province of Torino · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 45.7 | 81.8 % | 36.7 % | 33 / 33 |
+| 63.3 | 100 % | 36.7 % | 48 / 48 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
-
-**A01 · Budget forecast** — score 0, high priority
-- Publish "Budget forecast" as CSV or XLSX.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Publish "Annual financial statement" as CSV or XLSX.
 
 **A03 · Payments data** — score 40, high priority
 - Also publish it in a machine-readable format (CSV).
@@ -34,6 +28,16 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC �
 - Describe the content and the date of the last update on the landing page.
 
 **A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 71.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
 - Also publish it in a machine-readable format (CSV).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
@@ -73,8 +77,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 6 | 71.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | 2025-Q4 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | 2025-Q4 | 2026-Q3 | PDF-TEXT | 3 / 3 | 40 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |

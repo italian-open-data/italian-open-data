@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rho"
+landing_page: https://www.comune.rho.mi.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.rho.mi.it/it-it/download/deliberazione-di-giunta-comunale-n-68-2026-486477-31-1365-9735de31f6e31622cd0aaa1a4adff83d
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/piao-rho-2026-2028-486478-31-1365-e8d05ff6667caa8c3e7c3cf0ae8b4125
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/deliberazione-giunta-comunale-n-68-2026-486465-31-1365-980686eeb5c46247a4e2166dd4f9a79d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.rho.mi.it/it-it/download/delibera-n-71-2025-433654-31-1365-77beb34a1812881f0568647a3a5278dd
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/piao-rho-2025-2027-433655-31-1365-23599910c1e25012a8332ddf639ce709
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/all-2-1-specifiche-organizzative-433657-31-1365-142e78c1f0e469a61562bf6281b0c323
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rho.mi.it/it-it/download/delibera-n-58-2024-pdf-373641-31-1365-ff38bf488cc7fe30ee72909e9e84fcdb
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/piao-2024-2026-pdf-373724-31-1365-3ad34bae136a53297bd193992aace91d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

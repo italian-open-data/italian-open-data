@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ozzero"
+landing_page: https://www.comune.ozzero.mi.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/tassi-assenza-presenza-2026-luglio-2026-pdf-519605-31-1522-d5ae1e8a82020e1d77ad263279a91267
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/tassi-assenza-presenza-2026-agosto-2026-pdf-519606-31-1522-04b30d142972b1898a796a2afe8513cf
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/tassi-assenza-presenza-2026-sett-2026-pdf-519607-31-1522-80ddfdf6c832200aadd0fde3f043e14b
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/tassi-assenza-giugno-2026-pdf-506504-31-1522-c42d35d6db8eb23e7ad8c625514b5b0b
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/tassi-assenza-presenza-maggio-2026-pdf-499000-31-1522-a83d1686e9f344d1dd74384dfd6a86d6
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/tassi-assenza-presenza-aprile-2026-pdf-498999-31-1522-e43386480f3c1139f6bd5d7248735534
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/tassi-assenza-presenza-febbraio-2026-pdf-484114-31-1522-5bbcb77c21e05b900e4d8d40d24b1a19
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/tassi-assenza-presenza-gennaio-2026-pdf-484113-31-1522-5eb4063859dbc49ef00838aa8454b554
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

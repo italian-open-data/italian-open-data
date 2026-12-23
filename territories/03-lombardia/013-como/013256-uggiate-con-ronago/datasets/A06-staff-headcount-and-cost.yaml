@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Uggiate con Ronago"
+landing_page: https://comune.uggiateconronago.co.it/amministrazione-trasparente/sezioni/2639594-dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5024708/d000000477_018000_ogn_477.pdf.p7m
+        declared_format: null
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5024709/P000000488_009000_PIAO_2026_2028_Allegato_delibera_GC_50_2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4549788/uggg000039_signed.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4549789/P.I.A.O.-2025-2027.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4549791/VERBALE-N.7---PARERE-AL-PIANO-DEI-FABBISOGNI-DI-PERSONALE-25-27.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5311595/p.i.a.o.-2024-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5283087/modello_2024_C_15439_1_RALN-%283%29.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5284459/rptgestpeg_spe-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

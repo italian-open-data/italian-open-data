@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Porto Valtravaglia"
+landing_page: https://comune.portovaltravaglia.va.it/amministrazione-trasparente/sezioni/2481541-patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4273645/PIANO-DELLE-ALIENAZIONI-E-DELLE-VALORIZZAZIONI-ANNO-2025-27.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4692802/BeniImmobili-Fabbricati_CF-00309350122_Anno-2024-%281%29.xlsx
+        declared_format: XLSX
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4692804/BeniImmobili-Terreni_CF-00309350122_Anno-2024-%281%29.xlsx
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4120074/BeniImmobili-Fabbricati_CF-00309350122_Anno-2023-%281%29.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4120075/BeniImmobili-Terreni_CF-00309350122_Anno-2023-%281%29.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4120076/MonitoraggioCensimento_CF-00309350122_Anno-2023-%281%29.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

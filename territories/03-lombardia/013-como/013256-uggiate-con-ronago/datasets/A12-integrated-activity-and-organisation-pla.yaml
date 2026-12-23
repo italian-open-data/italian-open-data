@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Uggiate con Ronago"
+landing_page: https://comune.uggiateconronago.co.it/amministrazione-trasparente/sezioni/2639741-prevenzione-corruzione
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5024716/d000000477_018000_ogn_477.pdf.p7m
+        declared_format: null
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5024717/P000000488_009000_PIAO_2026_2028_Allegato_delibera_GC_50_2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5024710/d000000477_018000_ogn_477.pdf.p7m
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4549798/uggg000039_signed.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4549800/P.I.A.O.-2025-2027.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4549801/VERBALE-N.7---PARERE-AL-PIANO-DEI-FABBISOGNI-DI-PERSONALE-25-27.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

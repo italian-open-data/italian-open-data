@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Novate Milanese"
+landing_page: https://comune.novate-milanese.mi.it/amministrazione-trasparente/sezioni/2519918-indicatore-tempestivita-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5039524/I-trimestre-26.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5218569/II-trimestre-26.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5402599/III-trimestre-26.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4905956/Tempi-Medi-di-Pagamento-IV-trim-2025-.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4526519/Tempi-Medi-di-Pagamento-I-trimestre-25.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4679569/Tempi-Medi-di-Pagamento-II-trimestre-25.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3862987/Tempi-Medi-di-Pagamento-I-trimestre-24.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4045468/Tempi-Medi-di-Pagamento-II-trimestre-24.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4240501/Tempi-Medi-di-Pagamento-III-trimestre-24-.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

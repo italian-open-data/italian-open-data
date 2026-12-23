@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Uggiate con Ronago"
+landing_page: https://comune.uggiateconronago.co.it/amministrazione-trasparente/sezioni/2639676-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5060934/SPESE-DI-RAPPRESENTANZA-2025-signed_signed_signed.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5060927/P000000489_015000_ALLEGATICONSIGLIO.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4542853/c000005_signed.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4542858/stampe-definitive-rendiconto-%282%29.zip
+        declared_format: ZIP
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4549133/Spese-Rappresentanza-2024_signed_signed.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'delibera di CC · Bilancio consuntivo'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

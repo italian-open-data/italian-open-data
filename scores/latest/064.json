@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T23:44:24+00:00",
-  "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T23:44:34+00:00",
+  "generated_at": "2026-12-23T03:38:55+00:00",
+  "reference_date": "2026-12-23",
+  "links_checked_at": "2026-12-23T03:39:06+00:00",
   "municipalities": [
     {
       "istat_code": "064001",
@@ -61034,9 +61034,9 @@
       "unreadable": 21,
       "access": {
         "scope": "website",
-        "reason": "unreachable",
-        "problem": "website: TLS/certificate error (Received an unexpected EOF or 0 bytes from the transport stream.)",
-        "surveyed_at": "2026-12-22T16:55:09+00:00"
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-23T01:09:23+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -61060,7 +61060,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61082,7 +61082,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61104,7 +61104,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61126,7 +61126,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61148,7 +61148,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61170,7 +61170,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61192,7 +61192,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61214,7 +61214,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61236,7 +61236,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61256,7 +61256,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61276,7 +61276,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61298,7 +61298,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61318,7 +61318,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61338,7 +61338,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61360,7 +61360,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61380,7 +61380,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61400,7 +61400,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61420,7 +61420,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61440,7 +61440,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61460,7 +61460,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -61480,7 +61480,7 @@
           "record_file": "territories/15-campania/064-avellino/064100-sirignano/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {

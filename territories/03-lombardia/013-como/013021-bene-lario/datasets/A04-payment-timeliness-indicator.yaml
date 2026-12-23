@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bene Lario"
+landing_page: https://www.comune.benelario.co.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Pagamenti/Allegati/indicatore_tempestivita_pagamenti_trimestrale_al_03_4_2018.pdf
+        declared_format: PDF
+  - period: "2017-Q4"
+    distributions:
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Pagamenti/Allegati/indicatore_tempestivita_pagamenti_ott_dic_2017.pdf
+        declared_format: PDF
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Pagamenti/Allegati/INDICATORE_TEMPESTIVITA_PAGAMENTI_1_APR_30_GIU_2017.pdf
+        declared_format: PDF
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Pagamenti/Allegati/INDICATORE_TEMPESTIVITA_PAGAMENTI_TRIM_GEN_MAR_2017.pdf
+        declared_format: PDF
+  - period: "2016-Q4"
+    distributions:
+      - url: https://www.comune.benelario.co.it/images/files/Amministrazione_trasparente/Pagamenti/Allegati/INDICATORE_ANNUALE_PAGAMENTI_ANNO_2016.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 8 more publications whose title gives no period, e.g. 'tempestivita_pagamenti_01_0tt_16_al_30_dic_16.pdf'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

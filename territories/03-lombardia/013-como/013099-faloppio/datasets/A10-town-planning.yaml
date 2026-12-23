@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Faloppio"
+landing_page: https://www.comune.faloppio.co.it/amministrazione-trasparente/sezioni/606602-pianificazione-governo-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5198085/p000002724_013000_visuramapp.705.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5198084/Delibera-di-Giunta-n.-32-del-25_05_2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5198083/P000002724_024000_A-PdRFilatoio-SchemadiConvenzioneRev.01.docx
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: no file and no publication on the page; 1 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

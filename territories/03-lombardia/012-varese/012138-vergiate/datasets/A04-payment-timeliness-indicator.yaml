@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vergiate"
+landing_page: https://sportellotelematico.comune.vergiate.va.it/amministrazione-trasparente/indicatore-di-tempestivit%C3%A0-dei-pagamenti-0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-10/Indicatore%20tempestivit%C3%A0%20dei%20pagamenti%203%20trimestre%202026..pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-10/Grafico%20tempi%20medi%20di%20pagamento%203%20trimestre%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-08/Indicatore%20tempestivit%C3%A0%20dei%20pagamenti%202%20trimestre%202026.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-08/Grafico%20tempi%20medi%20di%20pagamento%202%20trimestre%202026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-05/Indicatore%20tempestivit%C3%A0%20dei%20pagamenti%201%20trimestre%202026.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-05/Grafico%20tempi%20medi%20di%20pagamento%201%20trimestre%202026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 8 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

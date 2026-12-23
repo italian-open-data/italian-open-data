@@ -17,14 +17,14 @@ editions:
     distributions:
       - url: https://www.comune.condove.to.it/it-it/download/programma-triennale-lavori-pubblici-2021-2023-ed-elenco-annuale-lavori-pubblici-2021-206159-31-988-6df348634e53f1678f60368c3c2f156f
         declared_format: PDF
-  - period: "2020"
-    distributions:
       - url: https://www.comune.condove.to.it/it-it/download/g-c-129-2020-programma-triennale-dei-lavori-pubblici-2021-2023-e-del-programma-biennale-degli-acq-207270-31-988-d7a2fc54ed0408f0a279704a756f0269
         declared_format: PDF
+  - period: "2020"
+    distributions:
       - url: https://www.comune.condove.to.it/it-it/download/programma-triennale-dei-lavori-pubblici-anni-2020-2022-ed-elenco-annuale-dei-lavori-pubblici-anno-2-207380-31-988-429d6151de82d4ae5f57495c0c4c0bbd
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-22
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

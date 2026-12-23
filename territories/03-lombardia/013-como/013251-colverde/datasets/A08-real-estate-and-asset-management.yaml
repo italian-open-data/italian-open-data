@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colverde"
+landing_page: https://www.comune.colverde.co.it/amministrazione-trasparente/sezioni/1889254-patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3891607/BeniImmobili-Fabbricati_CF-03507580136_Anno-2022.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3891605/BeniImmobili-Terreni_CF-03507580136_Anno-2022.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3891614/BeniImmobili-Fabbricati_CF-03507580136_Anno-2021.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3891615/BeniImmobili-Terreni_CF-03507580136_Anno-2021.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3891628/BeniImmobili-Fabbricati_CF-03507580136_Anno-2020.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3891631/BeniImmobili-Terreni_CF-03507580136_Anno-2020.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T23:44:24+00:00",
-  "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T23:44:34+00:00",
+  "generated_at": "2026-12-23T03:38:55+00:00",
+  "reference_date": "2026-12-23",
+  "links_checked_at": "2026-12-23T03:39:06+00:00",
   "municipalities": [
     {
       "istat_code": "007001",
@@ -30,7 +30,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:02:22+00:00"
+        "surveyed_at": "2026-12-23T01:12:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1527,7 +1527,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:02:32+00:00"
+        "surveyed_at": "2026-12-23T01:13:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2137,7 +2137,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:02:49+00:00"
+        "surveyed_at": "2026-12-23T01:13:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2731,23 +2731,23 @@
       "directory": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:02:52+00:00"
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-23T01:13:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2771,7 +2771,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2793,7 +2793,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2815,7 +2815,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2837,7 +2837,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2859,7 +2859,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2881,7 +2881,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2903,7 +2903,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2925,7 +2925,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2947,7 +2947,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2967,7 +2967,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -2987,7 +2987,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -3009,7 +3009,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -3020,14 +3020,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -3037,14 +3040,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -3054,8 +3060,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -3063,7 +3070,9 @@
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -3073,14 +3082,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -3090,14 +3102,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -3107,14 +3122,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -3124,14 +3142,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -3141,14 +3162,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -3158,14 +3182,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007005-arvier/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",
@@ -3357,7 +3384,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:03:06+00:00"
+        "surveyed_at": "2026-12-23T01:13:30+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -3967,7 +3994,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:03:21+00:00"
+        "surveyed_at": "2026-12-23T01:13:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -4577,7 +4604,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:03:38+00:00"
+        "surveyed_at": "2026-12-23T01:13:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -5214,7 +5241,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:03:55+00:00"
+        "surveyed_at": "2026-12-23T01:14:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -5824,7 +5851,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:04:08+00:00"
+        "surveyed_at": "2026-12-23T01:14:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -6434,7 +6461,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:04:12+00:00"
+        "surveyed_at": "2026-12-23T01:14:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7071,7 +7098,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:04:42+00:00"
+        "surveyed_at": "2026-12-23T01:15:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -7681,7 +7708,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:05:03+00:00"
+        "surveyed_at": "2026-12-23T01:15:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8291,7 +8318,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:05:20+00:00"
+        "surveyed_at": "2026-12-23T01:15:39+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8901,7 +8928,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:05:54+00:00"
+        "surveyed_at": "2026-12-23T01:15:57+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10357,7 +10384,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:06:45+00:00"
+        "surveyed_at": "2026-12-23T01:17:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10994,7 +11021,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:07:02+00:00"
+        "surveyed_at": "2026-12-23T01:17:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11604,7 +11631,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:07:15+00:00"
+        "surveyed_at": "2026-12-23T01:17:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12241,7 +12268,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: The response ended prematurely. (ResponseEnded)",
-        "surveyed_at": "2026-12-22T08:07:19+00:00"
+        "surveyed_at": "2026-12-23T01:17:38+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12878,7 +12905,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:07:24+00:00"
+        "surveyed_at": "2026-12-23T01:17:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13515,7 +13542,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:07:36+00:00"
+        "surveyed_at": "2026-12-23T01:17:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -14152,7 +14179,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:07:46+00:00"
+        "surveyed_at": "2026-12-23T01:18:05+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -14773,23 +14800,23 @@
       "directory": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:07:54+00:00"
+        "scope": "website",
+        "reason": "anti_bot",
+        "problem": "website: anti-bot challenge page instead of content (retry later)",
+        "surveyed_at": "2026-12-23T01:18:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -14813,7 +14840,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -14835,7 +14862,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -14857,7 +14884,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -14879,7 +14906,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -14901,7 +14928,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -14923,7 +14950,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -14945,7 +14972,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -14967,7 +14994,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -14989,7 +15016,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -15009,7 +15036,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -15029,7 +15056,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -15051,7 +15078,7 @@
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Serve the pages to automated clients too, without an anti-bot challenge."
           ]
         },
         {
@@ -15062,14 +15089,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B02",
@@ -15079,14 +15109,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B03",
@@ -15096,8 +15129,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -15105,7 +15139,9 @@
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B04",
@@ -15115,14 +15151,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B05",
@@ -15132,14 +15171,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B06",
@@ -15149,14 +15191,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B07",
@@ -15166,14 +15211,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B08",
@@ -15183,14 +15231,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "B09",
@@ -15200,14 +15251,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/02-valle-d-aosta/007-valle-d-aosta/007024-doues/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Serve the pages to automated clients too, without an anti-bot challenge."
+          ]
         },
         {
           "id": "C01",
@@ -15399,7 +15453,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:08:06+00:00"
+        "surveyed_at": "2026-12-23T01:18:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16036,7 +16090,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:08:10+00:00"
+        "surveyed_at": "2026-12-23T01:18:26+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -16646,7 +16700,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:08:16+00:00"
+        "surveyed_at": "2026-12-23T01:18:29+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18131,7 +18185,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:08:27+00:00"
+        "surveyed_at": "2026-12-23T01:18:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18741,7 +18795,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:08:36+00:00"
+        "surveyed_at": "2026-12-23T01:18:46+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19378,7 +19432,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:08:46+00:00"
+        "surveyed_at": "2026-12-23T01:19:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21819,7 +21873,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:09:07+00:00"
+        "surveyed_at": "2026-12-23T01:19:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -22429,7 +22483,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:09:16+00:00"
+        "surveyed_at": "2026-12-23T01:19:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -23066,7 +23120,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:09:18+00:00"
+        "surveyed_at": "2026-12-23T01:19:30+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -23676,7 +23730,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:09:35+00:00"
+        "surveyed_at": "2026-12-23T01:19:37+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24286,7 +24340,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:09:47+00:00"
+        "surveyed_at": "2026-12-23T01:19:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25751,7 +25805,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:09:52+00:00"
+        "surveyed_at": "2026-12-23T01:19:54+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -26361,7 +26415,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:10:09+00:00"
+        "surveyed_at": "2026-12-23T01:20:11+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -26971,7 +27025,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:10:17+00:00"
+        "surveyed_at": "2026-12-23T01:20:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27581,7 +27635,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:10:43+00:00"
+        "surveyed_at": "2026-12-23T01:20:45+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28218,7 +28272,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:11:00+00:00"
+        "surveyed_at": "2026-12-23T01:21:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28855,7 +28909,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:11:13+00:00"
+        "surveyed_at": "2026-12-23T01:21:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29492,7 +29546,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:11:30+00:00"
+        "surveyed_at": "2026-12-23T01:21:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30102,7 +30156,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:11:34+00:00"
+        "surveyed_at": "2026-12-23T01:21:37+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -30712,7 +30766,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:11:44+00:00"
+        "surveyed_at": "2026-12-23T01:21:46+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -31322,7 +31376,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:11:51+00:00"
+        "surveyed_at": "2026-12-23T01:21:53+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -31959,7 +32013,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:12:08+00:00"
+        "surveyed_at": "2026-12-23T01:22:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -32569,7 +32623,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:12:21+00:00"
+        "surveyed_at": "2026-12-23T01:22:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33179,7 +33233,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:12:25+00:00"
+        "surveyed_at": "2026-12-23T01:22:27+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33816,7 +33870,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:12:56+00:00"
+        "surveyed_at": "2026-12-23T01:22:58+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34453,7 +34507,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:12:59+00:00"
+        "surveyed_at": "2026-12-23T01:23:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -35090,7 +35144,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:13:16+00:00"
+        "surveyed_at": "2026-12-23T01:23:18+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -35700,7 +35754,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:13:26+00:00"
+        "surveyed_at": "2026-12-23T01:23:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36310,7 +36364,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:13:29+00:00"
+        "surveyed_at": "2026-12-23T01:23:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36920,7 +36974,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:13:33+00:00"
+        "surveyed_at": "2026-12-23T01:23:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -37530,7 +37584,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:13:50+00:00"
+        "surveyed_at": "2026-12-23T01:23:53+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -38167,7 +38221,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:14:07+00:00"
+        "surveyed_at": "2026-12-23T01:24:10+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -38804,7 +38858,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:14:20+00:00"
+        "surveyed_at": "2026-12-23T01:24:23+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -39441,7 +39495,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:14:37+00:00"
+        "surveyed_at": "2026-12-23T01:24:40+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -40051,7 +40105,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:14:41+00:00"
+        "surveyed_at": "2026-12-23T01:24:43+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -40688,7 +40742,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:14:51+00:00"
+        "surveyed_at": "2026-12-23T01:24:53+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -41298,7 +41352,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:14:58+00:00"
+        "surveyed_at": "2026-12-23T01:25:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -41908,7 +41962,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:15:11+00:00"
+        "surveyed_at": "2026-12-23T01:25:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -43426,7 +43480,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:15:41+00:00"
+        "surveyed_at": "2026-12-23T01:25:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -44063,7 +44117,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:15:49+00:00"
+        "surveyed_at": "2026-12-23T01:25:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -44700,7 +44754,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:16:06+00:00"
+        "surveyed_at": "2026-12-23T01:26:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -45337,7 +45391,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:16:12+00:00"
+        "surveyed_at": "2026-12-23T01:26:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -45974,7 +46028,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:16:19+00:00"
+        "surveyed_at": "2026-12-23T01:26:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -46611,7 +46665,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:16:23+00:00"
+        "surveyed_at": "2026-12-23T01:26:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -47248,7 +47302,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:16:36+00:00"
+        "surveyed_at": "2026-12-23T01:26:38+00:00"
       },
       "links_total": 0,
       "links_working": 0,

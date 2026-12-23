@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bene Lario"
+landing_page: https://www.comune.benelario.co.it/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.benelario.co.it/images/doc07429020210306103106.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.benelario.co.it/images/BOLANCIO_DI_PREVISIONE_2020.pdf
+        declared_format: PDF
+      - url: https://www.comune.benelario.co.it/images/dup_202020212022.zip
+        declared_format: ZIP
+      - url: https://www.comune.benelario.co.it/images/DUP_SEMPLIFICATO2020.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.benelario.co.it/images/DELIBERA_GC_N._109_2019_AGGIORNAMENTO_SUP_2020_2022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

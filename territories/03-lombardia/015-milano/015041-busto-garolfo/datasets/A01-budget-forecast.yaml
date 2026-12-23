@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Busto Garolfo"
+landing_page: https://www.comune.bustogarolfo.mi.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/dup-2027-2029-presentazione-e-approvazione-108840-14-1354-c241c5309b827bd42acf4b977e0b81d8
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/bilancio-in-breve-107320-14-1354-653f1ee46d91cad9b0458b4248b5cd06
+        declared_format: DOCX
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/delibera-di-approvazione-ed-allegati-107318-14-1354-45599c51d546e3f4d2090dc0f3e1ac17
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/approvazione-bilancio-di-previsione-2025-2027-88508-14-1354-15434c3d79805bd24f8f1c73301a2a24
+        declared_format: PDF
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/delibera-aggiornamento-dup-2025-2027-pdf-88509-14-1354-11dc71eb297781d9b10f131ee9c2cce4
+        declared_format: PDF
+      - url: https://bo-bdap.rgs.mef.gov.it/BOE/OpenDocument/1911161205/OpenDocument/opendoc/openDocument.faces?logonSuccessful=true&shareId=1
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

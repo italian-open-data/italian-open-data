@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tirano"
+landing_page: https://www.comune.tirano.so.it/it/page/documenti-servizi-finanziari
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/Amministrazione%20trasparente/bilanci/conto-del-bilancio-2021-completo.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/Amministrazione%20trasparente/bilanci/conto-economico-2020.pdf
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/Amministrazione%20trasparente/bilanci/conto-del-bilancio-2019.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/Amministrazione%20trasparente/bilanci/consuntivo-2019-piano-finanziario-uscite.csv
+        declared_format: CSV
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/Amministrazione%20trasparente/bilanci/consuntivo-2019-piano-finanziario-entrate.csv
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 29 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

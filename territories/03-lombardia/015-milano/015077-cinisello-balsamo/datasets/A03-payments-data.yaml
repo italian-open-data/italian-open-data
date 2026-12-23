@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cinisello Balsamo"
+landing_page: https://www.comune.cinisello-balsamo.mi.it/spip.php?rubrique3649
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/mandati_iii_trim.pdf?93825/b3ad8103ecd75346177d0bff3b01499c9a5dda45015a0880c2e8484b1c555f51
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/mandati_ii_trimestre.pdf?77180/16df915b93c3b966dd31dfbe6d133a9af7b1d01402f66793bb09987b10221e98
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/mandati_i_trimestre.pdf?76357/8ab7d3aeb01218e1b24518953c8bd50b55f215c8beb9bf9d486390b043c4f8d2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

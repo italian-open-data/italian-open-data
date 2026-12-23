@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Tirano"
+landing_page: https://www.comune.tirano.so.it/it/page/documenti-servizi-finanziari
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/amministrazione-trasparente/bilanci/bilancio-di-previsione-2026-2028-completo.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/amministrazione-trasparente/bilanci/nota-di-aggiornamento-dup-2026-2028.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/amministrazione-trasparente/bilanci/piano-indicatori/piano-degli-indicatori-bilancio-di-previsione-esercizi-2026-2027-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/amministrazione-trasparente/bilanci/bilancio-di-previsione-2025-2027-completo.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/amministrazione-trasparente/bilanci/piano-degli-indicatori-2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/bilancio-2024-2026.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7253/allegati/amministrazione-trasparente/bilanci/piano-degli-indicatori-bilancio-di-previsione-eserizi-2024-2025-2026.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Parere revisore preventivo 19-21-2'. Adapter note: 29 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T23:44:24+00:00",
-  "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T23:44:34+00:00",
+  "generated_at": "2026-12-23T03:38:55+00:00",
+  "reference_date": "2026-12-23",
+  "links_checked_at": "2026-12-23T03:39:06+00:00",
   "municipalities": [
     {
       "istat_code": "114001",
@@ -6560,7 +6560,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:18:05+00:00"
+        "surveyed_at": "2026-12-23T00:56:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10142,7 +10142,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:18:05+00:00"
+        "surveyed_at": "2026-12-23T00:56:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10752,7 +10752,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-22T00:18:14+00:00"
+        "surveyed_at": "2026-12-23T00:56:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11389,7 +11389,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:18:15+00:00"
+        "surveyed_at": "2026-12-23T00:56:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13812,7 +13812,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:18:21+00:00"
+        "surveyed_at": "2026-12-23T00:56:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18318,7 +18318,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:18:34+00:00"
+        "surveyed_at": "2026-12-23T00:56:29+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18928,7 +18928,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:18:38+00:00"
+        "surveyed_at": "2026-12-23T00:56:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20088,23 +20088,23 @@
       "directory": "territories/20-sardegna/114-nuoro/114033-oniferi",
       "publication_index": 0,
       "coverage_index": 0,
-      "census_progress": 40,
+      "census_progress": 70,
       "categories": {
         "A": 0,
-        "B": null,
+        "B": 0,
         "C": null
       },
       "datasets_total": 30,
       "published": 0,
       "missing": 0,
       "not_applicable": 0,
-      "to_verify": 18,
-      "unreadable": 12,
+      "to_verify": 9,
+      "unreadable": 21,
       "access": {
-        "scope": "transparency",
-        "reason": "rate_limited",
-        "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:19:04+00:00"
+        "scope": "website",
+        "reason": "unreachable",
+        "problem": "website: Unable to read data from the transport connection: Connection reset by peer.",
+        "surveyed_at": "2026-12-23T00:57:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20377,14 +20377,17 @@
           "priority": "high",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/114-nuoro/114033-oniferi/datasets/B01-urban-public-transport-timetables-and-st.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B02",
@@ -20394,14 +20397,17 @@
           "priority": "medium",
           "frequency": "continuous",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/114-nuoro/114033-oniferi/datasets/B02-urban-public-transport-real-time-positio.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B03",
@@ -20411,8 +20417,9 @@
           "priority": "high",
           "frequency": "annual",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "expected_latest_period": "2026",
           "expected_latest_due_date": "2026-02-01",
           "links_total": 0,
@@ -20420,7 +20427,9 @@
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/114-nuoro/114033-oniferi/datasets/B03-waste-collection-calendar-and-zones.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B04",
@@ -20430,14 +20439,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/114-nuoro/114033-oniferi/datasets/B04-municipal-facilities-offices-sports-faci.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B05",
@@ -20447,14 +20459,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/114-nuoro/114033-oniferi/datasets/B05-parking-limited-traffic-zones-and-disabl.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B06",
@@ -20464,14 +20479,17 @@
           "priority": "medium",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/114-nuoro/114033-oniferi/datasets/B06-public-defibrillators-aed.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B07",
@@ -20481,14 +20499,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/114-nuoro/114033-oniferi/datasets/B07-events-and-culture.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B08",
@@ -20498,14 +20519,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/114-nuoro/114033-oniferi/datasets/B08-public-wi-fi-hotspots.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "B09",
@@ -20515,14 +20539,17 @@
           "priority": "low",
           "frequency": "current",
           "holder": "municipality",
-          "status": "to_verify",
+          "status": "unreadable",
           "counts_for_publication_index": true,
+          "score": 0,
           "links_total": 0,
           "links_working": 0,
           "available_anywhere": false,
           "record_file": "territories/20-sardegna/114-nuoro/114033-oniferi/datasets/B09-markets-and-fairs.yaml",
           "link_problems": [],
-          "actions": []
+          "actions": [
+            "Make the site reachable by automated clients: the server refuses or drops their connections."
+          ]
         },
         {
           "id": "C01",
@@ -20714,7 +20741,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:19:35+00:00"
+        "surveyed_at": "2026-12-23T00:57:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -23093,7 +23120,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:19:51+00:00"
+        "surveyed_at": "2026-12-23T00:57:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24977,7 +25004,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:20:05+00:00"
+        "surveyed_at": "2026-12-23T00:57:31+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -26251,7 +26278,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:20:07+00:00"
+        "surveyed_at": "2026-12-23T00:57:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28064,7 +28091,7 @@
         "scope": "transparency",
         "reason": "rate_limited",
         "problem": "transparency page: HTTP 429 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:20:35+00:00"
+        "surveyed_at": "2026-12-23T00:58:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28674,7 +28701,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:20:36+00:00"
+        "surveyed_at": "2026-12-23T00:58:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29850,7 +29877,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:20:53+00:00"
+        "surveyed_at": "2026-12-23T00:58:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -31321,8 +31348,8 @@
       "access": {
         "scope": "website",
         "reason": "unreachable",
-        "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch, RemoteCertificateChainErrors)",
-        "surveyed_at": "2026-12-22T00:21:06+00:00"
+        "problem": "website: no answer within 25 s",
+        "surveyed_at": "2026-12-23T00:58:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,

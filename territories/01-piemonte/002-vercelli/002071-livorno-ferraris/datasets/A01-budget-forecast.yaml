@@ -9,16 +9,32 @@ landing_page: https://www.comune.livornoferraris.vc.it/it-it/amministrazione-tra
 license: null
 documented: false
 editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Livorno%20Ferraris/2027/BILANCIO%20PREVENTIVO/BilancioPreventivo-2027-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Livorno%20Ferraris/2027/BILANCIO%20PREVENTIVO/BilancioPreventivo-2027-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Livorno%20Ferraris/2027/BILANCIO%20PREVENTIVO/BilancioPreventivo-2027-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Livorno%20Ferraris/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Livorno%20Ferraris/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Livorno%20Ferraris/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
   - period: "2025"
     distributions:
       - url: https://www.comune.livornoferraris.vc.it/it-it/download/documento-unico-di-programmazione-semplificato-2025-2027-85867-14-289-91ee2fd1744e6761ad900fe95a1020ab
         declared_format: PDF
-  - period: "2017"
-    distributions:
-      - url: https://www.comune.livornoferraris.vc.it/it-it/download/bilancio-di-previsione-2017-2019-26306-14-289-f04c07b8e640c6e473187aba6cef7ae3
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Livorno%20Ferraris/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Livorno%20Ferraris/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-22
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

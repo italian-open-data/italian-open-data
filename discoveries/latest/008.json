@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T21:38:40+00:00",
+  "updated_at": "2026-12-23T01:33:00+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -24633,137 +24633,478 @@
     {
       "istat_code": "008053",
       "name": "San Biagio della Cima",
-      "platform": "wordpress-agid",
+      "platform": "section-index",
       "transparency_url": "https://comune.sanbiagiodellacima.im.it/trasparenza/",
-      "discovered_at": "2026-12-22T22:58:07+00:00",
+      "discovered_at": "2026-12-23T02:57:22+00:00",
       "reason": "ok",
       "failures": 0,
-      "reader_version": 4,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DUP_2026_2028.pdf",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2023/04/DUP_2026_2028.pdf",
+                      "name": "DUP_2026_2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio-previsione-2026.2028.pdf",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2023/04/Bilancio-previsione-2026.2028.pdf",
+                      "name": "Bilancio-previsione-2026.2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024/2026",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/BILANCIODIPREVISIONE20242026_001.pdf",
+                      "name": "Bilancio di previsione 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PARERE-REVISORE-DUP.pdf",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2023/04/PARERE-REVISORE-DUP.pdf",
+                      "name": "PARERE-REVISORE-DUP.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Relazione al rendiconto della gestione \u2013 Esercizio 2024",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2025/05/RELAZIONEGIUNTARENDICONTO.pdf",
+                      "name": "Relazione al rendiconto della gestione \u2013 Esercizio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto del bilancio \u2013 Anno 2024 \u2013 Riepilogo generale delle entrate",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2025/05/RIEP-ENTRATE2024.pdf",
+                      "name": "Conto del bilancio \u2013 Anno 2024 \u2013 Riepilogo generale delle entrate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto del bilancio \u2013 Anno 2024 \u2013 Riepilogo generale delle spese",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2025/05/RIEP-USCITE-2024.pdf",
+                      "name": "Conto del bilancio \u2013 Anno 2024 \u2013 Riepilogo generale delle spese",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Relazione rendiconto 2020",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/Relazione-Rendiconto-2020-San-Biagio.pdf",
+                      "name": "Relazione rendiconto 2020",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/pagamenti-dellamministrazione/dati-sui-pagamenti/"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/pagamenti-dellamministrazione/indicatori-di-tempestivita-dei-pagamenti/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Certificazione Tempi Pagamento 2025",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2023/04/CertificazioneTempiPagamentoDcpm22-9-14-ANNO-2025.xls",
+                      "name": "Certificazione Tempi Pagamento 2025",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Certificazione tempi pagamento 2024",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2025/01/CertificazioneTempiPagamentoDcpm22-9-14-ANNO-2024.xls",
+                      "name": "Certificazione tempi pagamento 2024",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Certificazione tempi pagamento 2023",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/CertificazioneTempiPagamentoDcpm22-9-14_004-2.xls",
+                      "name": "Certificazione tempi pagamento 2023",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/sanzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione/",
             "https://comune.sanbiagiodellacima.im.it/trasparenza/atti-di-concessione/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "without_period_withheld": 1,
+          "withheld_formats": [
+            "PDF"
+          ],
+          "note": "no file on the page, which sends to another site, not read: www.servizipubblicaamministrazione.it"
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/personale/dotazione-organica/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto-annuale-2025.pdf",
+                  "published_on": "2026-08-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2023/04/conto-annuale-2025.pdf",
+                      "name": "conto-annuale-2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/personale/tassi-di-assenza/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZE COMUNE DI SAN BIAGIO DELLA CIMA",
+                  "published_on": "2026-08-28",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2023/04/TASSI-DI-ASSENZE-COMUNE-DI-SAN-BIAGIO-DELLA-CIMA.pdf",
+                      "name": "TASSI DI ASSENZE COMUNE DI SAN BIAGIO DELLA CIMA",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/beni-immobili-e-gestione-del-patrimonio/patrimonio-immobiliare/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Fabbricati e Terreni",
+                  "published_on": "2024-07-01",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/BENIIMMOBILIEPATRIMONIO.pdf",
+                      "name": "Fabbricati e Terreni",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano triennale opere pubbliche 2026/2028",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/PROGRAMMAZIONE-TRIENNALE-DEI-LAVORI-PUBBLICI-DUP-2026-2028.pdf",
+                      "name": "Piano triennale opere pubbliche 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Comunicazione prevista dall\u2019art. 5 del DM 10/01/2019",
+                  "published_on": "2019-01-10",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/1670-1.pdf",
+                      "name": "Comunicazione prevista dall\u2019art. 5 del DM 10/01/2019",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma Triennale delle Opere Pubbliche 2023/2025",
+                  "published_on": "2026-08-18",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/PROGRAMMA-TRIENNALE-DELLE-OPERE-PUBBLICHE-2023-2025.pdf",
+                      "name": "Programma Triennale delle Opere Pubbliche 2023/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/pianificazione-e-governo-del-territorio/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PRG",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/PRG_SanBiagioDellaCima.pdf",
+                      "name": "PRG",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PRG Cartografia",
+                  "published_on": "2024-07-01",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/NormativaPRG2014appprovazioneaprile20141.pdf",
+                      "name": "PRG Cartografia",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/informazioni-ambientali/"
           ],
@@ -24771,20 +25112,50 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "note": "no file and no publication on the page"
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://comune.sanbiagiodellacima.im.it/trasparenza/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/",
             "https://comune.sanbiagiodellacima.im.it/trasparenza/altri-contenuti/prevenzione-della-corruzione/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O.-2026.2028-DELIBERA-GC-2026-00020",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/P.I.A.O.-2026.2028-DELIBERA-GC-2026-00020.pdf",
+                      "name": "P.I.A.O.-2026.2028-DELIBERA-GC-2026-00020",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P.I.A.O.-2026.2028",
+                  "published_on": "2026-04-14",
+                  "documents": [
+                    {
+                      "url": "https://comune.sanbiagiodellacima.im.it/wp-content/uploads/2024/07/P.I.A.O.-2026.2028.pdf",
+                      "name": "P.I.A.O.-2026.2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "not a WordPress page, a category of posts or a list of cards"
+          "withheld_formats": []
         }
       ]
     },

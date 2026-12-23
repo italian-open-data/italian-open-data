@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Busto Garolfo"
+landing_page: https://www.comune.bustogarolfo.mi.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-3-trimestre-2026-522776-31-1354-c24760942ac4e055691a8e114a664716
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/indicatore-tempestivita-dei-pagamenti-del-2-trimestre-504597-31-1354-c0c09fc3b627a936b65c5ecbf77fbb64
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/tempi-pagamento-i-trim-2026-486530-31-1354-3bbd3caa21c23a25037f028668c5cae3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

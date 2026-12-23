@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Faloppio"
+landing_page: https://www.comune.faloppio.co.it/amministrazione-trasparente/sezioni/3570801-pagamenti-effettuati-amministrazione
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5392614/2026---Terzo-trimestre.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5392613/2026---Secondo-trimestre.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5039430/2026%20-%20Primo%20trimestre.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

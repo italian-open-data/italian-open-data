@@ -5,12 +5,12 @@
 expected: A06
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://atr.demosdata.it/012103/personale/dotazione-organica
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: no file and no publication on the page. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

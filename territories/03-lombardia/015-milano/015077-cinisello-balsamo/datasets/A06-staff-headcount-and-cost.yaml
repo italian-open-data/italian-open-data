@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cinisello Balsamo"
+landing_page: https://www.comune.cinisello-balsamo.mi.it/spip.php?rubrique2104
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/2025_tabella_12_conto_annuale_oneri_stipendiali.pdf?93898/02f0512d37950c357cf0e6ee5f1ef339a65889a52fba05833fc4b6298081154d
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/2025_tabella_13_conto_annuale_indennita_e_trattamento_accessorio.pdf?93899/3f6269aca5251570127f33ab7fd7cc4848f4584c0879ae4d7282a18250a561da
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/2025_tabella_14_conto_annuale_altri_oneri.pdf?93900/108bf6f3831268d5239526e1287ea4067c8d3ca7ebdcdec02d325c39c8f7820c
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/2024_tabella_12_conto_annuale_oneri_stipendiali.pdf?74374/196707402ee8ca4ab1ffc7c3b3c61922f1a02194a19975ed272e9da646602afc
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/2024_tabella_13_conto_annuale_indennita_e_trattamento_accessorio.pdf?74373/f4ad2abbc0a6d0b90895779a9ca1bd17b484fc817175333d15c96e441f4bc378
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/2024_tabella_14_conto_annuale_altri_oneri.pdf?74372/2d988b43a39b6228690c7ee109a8ce322a5c93161a2a3ca264040387223b005d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/2023_tabella_14_conto_annuale_altri_oneri.pdf?72599/c91e7b27fb03629c7d49495272bf4f8c237a8f86e6671057e02b4d9e5893805d
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/2023_tabella_13_conto_annuale_indennita_e_trattamento_accessorio.pdf?72598/c028b388d1cee5cf6ef1bf22f932ac7efaf9e1bc3c72b6e41f58390ad1a5607a
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/2023_tabella_12_conto_annuale_oneri_stipendiali.pdf?72597/deeb84798a02ed7747642dec189428d2df66aea8c9202cbd7552e0aeff2093ca
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 14 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

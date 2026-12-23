@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rho"
+landing_page: https://www.comune.rho.mi.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.rho.mi.it/it-it/download/legge-regionale-11-maggio-2001-93230-9-1365-a5551d635903d1e3f3896b3ea19f3a73
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/avviso-istanza-nuova-antenna-di-telefonia-in-via-bettinetti-n-40-167773-9-1365-c605e67c5726a1450934cd7a5e55a451
+        declared_format: PDF
+      - url: https://www.comune.rho.mi.it/it-it/download/avviso-istanza-nuova-antenna-di-telefonia-in-via-tommaso-grossi-n-13-167774-9-1365-0bbac7e9bfa28156ebf78c65b45e1a16
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

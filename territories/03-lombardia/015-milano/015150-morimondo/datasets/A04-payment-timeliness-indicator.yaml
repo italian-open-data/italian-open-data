@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Morimondo"
+landing_page: https://www.comune.morimondo.mi.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q2"
+    distributions:
+      - url: https://www.comune.morimondo.mi.it/it-it/download/indicatoretrimtempestivitapagamenti-ii-trimestre-pdf-330083-31-1519-fa278c3a6b895fb27139d01d1ef078e0
+        declared_format: PDF
+  - period: "2023-Q1"
+    distributions:
+      - url: https://www.comune.morimondo.mi.it/it-it/download/indicatoretrimtempestivitapagamenti-i-trimestre-pdf-330081-31-1519-89423a3aa6dd7d067567b5f42d0f6af8
+        declared_format: PDF
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.morimondo.mi.it/it-it/download/indicatoretrimtempestivitapagamenti-iv-trimestre-307101-31-1519-2e9c093872604090952a3f99be9d46b6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

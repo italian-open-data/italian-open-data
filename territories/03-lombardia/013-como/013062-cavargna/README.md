@@ -6,9 +6,9 @@ ISTAT 013062 · Province of Como · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| – | – | 0 % | 0 / 0 |
+| 0 | 0 % | 6.7 % | 0 / 9 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,14 +16,40 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC �
 
 ## What is missing and how to fix it
 
-Nothing to report yet: no dataset of this municipality has been researched.
+**A01 · Budget forecast** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A02 · Annual financial statement** — score 0, high priority
+- None of the links works: fix or replace them.
+- Publish the 2025 edition (due since 2026-06).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A01 | <https://www.comune.cavargna.co.it/wp-content/uploads/2020/04/Cavargna-Documento-Unico-di-Programmazione-2025-2027.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.cavargna.co.it/wp-content/uploads/2020/04/BILANCIO-PREVISIONE-2025-2027.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.cavargna.co.it/wp-content/uploads/2020/04/Cavargna-Documento-Unico-di-Programmazione-2026-2028.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.cavargna.co.it/wp-content/uploads/2020/04/BILANCIO-PREVISIONE-2026-2028.pdf> | timeout | 2026-12-23 |
+| A01 | <https://www.comune.cavargna.co.it/wp-content/uploads/2020/04/DUP_2027-2029.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.cavargna.co.it/wp-content/uploads/2020/04/rendiconto-2023.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.cavargna.co.it/wp-content/uploads/2020/04/DELIBERA-RENDICONTO-2023.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.cavargna.co.it/wp-content/uploads/2020/04/DELIBERA-RENDICONTO-2024.pdf> | timeout | 2026-12-23 |
+| A02 | <https://www.comune.cavargna.co.it/wp-content/uploads/2020/04/rendiconto-2024.pdf> | timeout | 2026-12-23 |
+
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | to verify | – | 2026 | – | – | – |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 5 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | to verify | – | 2025 | – | – | – |
@@ -55,5 +81,5 @@ Nothing to report yet: no dataset of this municipality has been researched.
 
 ## Not researched yet
 
-30 datasets still have to be researched: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+28 datasets still have to be researched: A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

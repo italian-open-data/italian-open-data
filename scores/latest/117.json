@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T23:44:24+00:00",
-  "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T23:44:34+00:00",
+  "generated_at": "2026-12-23T03:38:55+00:00",
+  "reference_date": "2026-12-23",
+  "links_checked_at": "2026-12-23T03:39:06+00:00",
   "municipalities": [
     {
       "istat_code": "117001",
@@ -812,7 +812,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:24:23+00:00"
+        "surveyed_at": "2026-12-23T01:01:22+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1449,7 +1449,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:24:25+00:00"
+        "surveyed_at": "2026-12-23T01:01:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -2652,7 +2652,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:24:27+00:00"
+        "surveyed_at": "2026-12-23T01:01:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -3262,7 +3262,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:24:31+00:00"
+        "surveyed_at": "2026-12-23T01:01:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8172,7 +8172,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:24:53+00:00"
+        "surveyed_at": "2026-12-23T01:01:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -8782,7 +8782,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:24:55+00:00"
+        "surveyed_at": "2026-12-23T01:02:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -9419,7 +9419,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:24:58+00:00"
+        "surveyed_at": "2026-12-23T01:02:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -10945,7 +10945,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: NotTimeValid)",
-        "surveyed_at": "2026-12-22T00:25:01+00:00"
+        "surveyed_at": "2026-12-23T01:02:20+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -11582,7 +11582,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:25:02+00:00"
+        "surveyed_at": "2026-12-23T01:02:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12219,7 +12219,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:25:13+00:00"
+        "surveyed_at": "2026-12-23T01:02:21+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13393,9 +13393,9 @@
       "unreadable": 12,
       "access": {
         "scope": "transparency",
-        "reason": "unreachable",
-        "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:25:26+00:00"
+        "reason": "robots_txt",
+        "problem": "transparency page: robots.txt forbids automated access",
+        "surveyed_at": "2026-12-23T01:02:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -13419,7 +13419,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A01-budget-forecast.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13441,7 +13441,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A02-annual-financial-statement.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13463,7 +13463,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A03-payments-data.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13485,7 +13485,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A04-payment-timeliness-indicator.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13507,7 +13507,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A05-grants-subsidies-and-economic-benefits.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13529,7 +13529,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A06-staff-headcount-and-cost.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13551,7 +13551,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A07-staff-absence-rates.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13573,7 +13573,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A08-real-estate-and-asset-management.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13595,7 +13595,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A09-public-works-programme.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13615,7 +13615,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A10-town-planning.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13635,7 +13635,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A11-environmental-information.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -13657,7 +13657,7 @@
           "record_file": "territories/20-sardegna/117-medio-campidano/117020-setzu/datasets/A12-integrated-activity-and-organisation-pla.yaml",
           "link_problems": [],
           "actions": [
-            "Make the site reachable by automated clients: the server refuses or drops their connections."
+            "Allow automated clients in robots.txt: data that a program cannot read cannot be reused."
           ]
         },
         {
@@ -14005,7 +14005,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:25:28+00:00"
+        "surveyed_at": "2026-12-23T01:02:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -15208,7 +15208,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T00:25:34+00:00"
+        "surveyed_at": "2026-12-23T01:02:53+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -17587,7 +17587,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T00:25:44+00:00"
+        "surveyed_at": "2026-12-23T01:02:54+00:00"
       },
       "links_total": 0,
       "links_working": 0,

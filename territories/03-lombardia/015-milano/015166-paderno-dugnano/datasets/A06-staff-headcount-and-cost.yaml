@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Paderno Dugnano"
+landing_page: https://dgegovpa.it/Paderno/amministrazionetrasparente/Personale/DotazioneOrganica.aspx
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://dgegovpa.it/Paderno/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=16044
+        declared_format: PDF
+      - url: https://dgegovpa.it/Paderno/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=16045
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://dgegovpa.it/Paderno/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=5408
+        declared_format: PDF
+      - url: https://dgegovpa.it/Paderno/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=5409
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://dgegovpa.it/Paderno/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=4934
+        declared_format: PDF
+      - url: https://dgegovpa.it/Paderno/amministrazionetrasparente/AllegatoTrasparenza.aspx?id=4935
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform dg-egov); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Origgio"
+landing_page: https://comune.origgio.va.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/AVVIODELPROCEDIMENTOESPROPRIOCICLABILIVASCA.pdf.p7m
+        declared_format: null
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/AVVIODELPROCEDIMENTOESPROPRIOCICLABILIVASCA.pdf
+        declared_format: PDF
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/ComunicazioneavvenutaappPFTE_pistavaileEuropa_pubblica_utilita.pdf.p7m
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/ottobre2022Avvisopubblicopernegozidivicinato_signed.pdf
+        declared_format: PDF
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/ottobre2022modulodomandapernegozidivicinato.pdf
+        declared_format: PDF
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/AVVISOPUBBLICOprot.nr_.6150-idel29-04-2022.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/ORDINANZASINDACON.81del19.11.2021.pdf
+        declared_format: PDF
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/nov2021Avvisopubblicopernegozidivicinato.pdf
+        declared_format: PDF
+      - url: https://comune.origgio.va.it/wp-content/uploads/sites/112/2025/03/nov2021modulodomandapernegozidivicinato.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

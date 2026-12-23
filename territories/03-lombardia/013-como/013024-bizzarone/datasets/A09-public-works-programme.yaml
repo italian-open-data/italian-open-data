@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bizzarone"
+landing_page: https://comune.bizzarone.co.it/amministrazione-trasparente/sezioni/606290-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4897122/DUP2026-2028AGGIORNAMENTO.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4897125/Parere_n._21_DUPS_2026_2028_-signed.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5121620/dup-2025_2027.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4561217/decreto-3_2025-Individuazione-Responsabile-Servizio-Finanziario.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5121582/P000000074_002000_All.-1-mappatura-dei-processi-.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5121581/P000000074_003000_All.-2-Analisi-dei-rischi.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5121580/dgc-5_2026-Piano-prevenzione-corruzione-conferma-2024-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 33 more publications whose title gives no period, e.g. 'RIFERIMENTI NORMATIVI REGIONALI · Riferimenti normativi su organizzazione e attività'. Adapter note: 165 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

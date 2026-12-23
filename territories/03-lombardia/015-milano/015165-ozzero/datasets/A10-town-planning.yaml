@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ozzero"
+landing_page: https://www.comune.ozzero.mi.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/aggiornamento-sezione-pgt-in-tabella-496944-31-1522-9e4fd7d270ffc662d353611b900e0a7b
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/ambiti-rigenerazione-urbana-462102-31-1522-65fcd59ba425c499e43c57dbc5f6ae6f
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/approvazione-definitiva-variante-al-piano-dei-servizi-del-pgt-zip-309614-31-1522-69a303e0b4f9c57f2e0ee359183593d7
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

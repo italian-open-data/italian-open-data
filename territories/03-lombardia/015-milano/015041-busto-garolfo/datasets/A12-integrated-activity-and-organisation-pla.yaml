@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Busto Garolfo"
+landing_page: https://www.comune.bustogarolfo.mi.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/modifica-allegati-2-e-6-del-piano-integrato-di-attivita-e-organizzazione-2026-2027-2028-528424-31-1354-966216e42f972bc2e32acb0ba73633cb
+        declared_format: PDF
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/piao-piano-integrato-di-attivita-e-organizzazione-2026-2027-2028-annualita-2026-483514-31-1354-72dfeb273df4b3f6e1bb804feb1317f1
+        declared_format: PDF
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/modifica-allegati-2-e-6-del-piano-integrato-di-attivita-e-organizzazione-2026-2027-2028-528423-31-1354-e1750413357e7d4d1674e714cd4017c6
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/piao-piano-integrato-di-attivita-e-organizazione-2025-2027-432638-31-1354-576df7cd2726f3009db6935ab9db4fda
+        declared_format: PDF
+      - url: https://www.comune.bustogarolfo.mi.it/it-it/download/piao-piano-integrato-di-attivita-e-organizazione-2025-2027-432637-31-1354-608b9d15498d6fd97ce334e2465112e9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

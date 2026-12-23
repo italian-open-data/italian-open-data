@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Robecchetto con Induno"
+landing_page: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/Menu?IDDettaglio=354569
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Avviso%20di%20adozione%20schema%20di%20programma%20triennale%20lavori%20pubblici%202027-2028-2029.pdf.p7m
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/GC%20n_88%20del%205_11_2026%20senza%20allegati.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Avviso%20di%20adozione%20schema%20di%20programma%20triennale%20lavori%20pubblici%202026-2027-2028%20prot_9725.pdf
+        declared_format: PDF
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/Avviso%20di%20adozione%20schema%20di%20programma%20triennale%20lavori%20pubblici%202026-2027-2028.pdf.p7m
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://amministrazionetrasparente.comune.robecchetto-con-induno.mi.it/portals/20068/SiscomArchivio/8/GC%20n_24%20del%2020_10_2025%20senza%20allegati.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 64 more publications whose title gives no period, e.g. 'Allegato 1 - programmazione beni e servizi'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Porto Valtravaglia"
+landing_page: https://comune.portovaltravaglia.va.it/amministrazione-trasparente/sezioni/2481565-dati-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5372075/Pagamenti%203%C2%B0%20TRIMESTRE%202026.xls
+        declared_format: XLS
+  - period: "2026-Q2"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5210812/Pagamenti%202%C2%B0%20TRIMESTRE%202026.xls
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5037391/Pagamenti%201%C2%B0%20TRIMESTRE%202026.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Link alla Banca Dati Utilizzo Soldi Pubblici'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

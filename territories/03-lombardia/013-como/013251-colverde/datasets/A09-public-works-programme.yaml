@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Colverde"
+landing_page: https://www.comune.colverde.co.it/amministrazione-trasparente/sezioni/1889289-atti-programmazione-opere-pubbliche
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5432688/triennale_lavori_2027_2029.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5432686/triennale_servizi_forniture_2027_2029.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5432677/DG-105---20.12.2025-DUP-2026-2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5432678/DUP-2026-2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5432675/01_Triennale_LAVORI_report-file-8503166476844643358.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5391819/ATTESTAZIONE_2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4833304/Delibera-G.C.-73_2025.p7m
+        declared_format: null
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4833305/SCHEDE-OO.PP..pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'allegato deliberagc15 17032021.pdf'. Adapter note: no file and no publication on the page. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

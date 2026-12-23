@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bizzarone"
+landing_page: https://comune.bizzarone.co.it/amministrazione-trasparente/sezioni/606239-dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5075044/P000000097_006000_Allegato-1%29-Performance.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5075043/D000000087_023000_OGN_87.pdf.p7m
+        declared_format: null
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5075042/P000000097_014000_PA_97.pdf.p7m
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4763495/MODIFICA-AL_piao2025_2027-DGC-44_2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4482975/piao-2025_2027.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4482979/DGC-16-DEL-31032025-PIAO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 2 periods are listed. 34 more publications whose title gives no period, e.g. 'MACROSTRUTTURA ORGANIZZATIVA'. Adapter note: 165 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

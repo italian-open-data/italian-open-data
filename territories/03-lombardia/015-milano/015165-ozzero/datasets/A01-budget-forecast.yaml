@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ozzero"
+landing_page: https://www.comune.ozzero.mi.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/documento-unico-di-programmazione-dup-2027-2029-presentazione-al-consiglio-comunale-109635-14-1522-f4a35a81f3c7be97352462f45bbc16e9
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/approvazione-documento-unico-di-programmazione-d-u-p-triennio-2027-2029-gia-presentato-in-consig-109636-14-1522-e6efa032c178e80cdde66bfcdc34f8b5
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/documento-unico-di-programmazione-dup-2026-2028-approvazione-nota-di-aggiornamento-97709-14-1522-2771a919de6ef34b9427e894096fe28f
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/delibera-cc-n-43-del-23-12-2025-approvazione-bilancio-di-previsione-pluriennale-2026-2028-97712-14-1522-1583bb2c67f29de6f7325924c0b269dd
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/entrate-pdf-97713-14-1522-04b5dc7db49a19775cd7e378aee99cf5
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/delibera-cc-n-25-del-30-07-2024-dup-2025-2027-pdf-85710-14-1522-347143580ad3b13f7331ec90b9c3cb51
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/dup-2025-2027-approvazione-nota-di-aggiornamento-87398-14-1522-8100fa6ec407af3207d7493a65ed0c3b
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/delibera-cc-n-46-del-21-12-2024-approvazione-bilancio-di-previsione-2025-2027-87399-14-1522-43b681ae85936115514c75e9e0882133
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

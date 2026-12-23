@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vergiate"
+landing_page: https://sportellotelematico.comune.vergiate.va.it/amministrazione-trasparente/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-04/PIAO%202026_2028.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-04/schede%20di%20sintesi%20PIAO%202026_2028.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2026-04/elenco_obblighi_pubblicazione.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2025-03/PIAO%202025_2027.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2025-03/schede%20di%20sintesi%20PIAO%202025.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2025-06/allegato_Del_G_C_51_2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2024-06/PIAO%202024_2026.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2024-06/schede%20di%20sintesi%20PIAO%202024.pdf
+        declared_format: PDF
+      - url: https://storage.googleapis.com/stu-vergiate-public-prod/2024-06/allegato%20Del_G_C_65_2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 4 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

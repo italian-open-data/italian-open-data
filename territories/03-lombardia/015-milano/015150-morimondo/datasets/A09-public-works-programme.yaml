@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Morimondo"
+landing_page: https://www.comune.morimondo.mi.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.morimondo.mi.it/it-it/download/cc-2023-00007-programma-triennale-2023-2025-lavori-pubblici-pdf-325176-31-1519-3d1f81a9e404bd3cd6351b72b1a49ecd
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/a-piano-triennale-2023-2025-pdf-325177-31-1519-66507327ff1930ab0a3ffb6dd923cb58
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/d-piano-triennale-2023-2025-pdf-325178-31-1519-68d60e41bd2a92de4c7496fff1ccfe0b
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.morimondo.mi.it/it-it/download/gc-2022-00010-programma-triennale-opere-pubbliche-pdf-325164-31-1519-e268d564ffee7b111a54d9e5b23902b4
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/piano-triennale-2022-2024-scheda-a-pdf-325165-31-1519-b72a53010188492c647e53369cdbf66a
+        declared_format: PDF
+      - url: https://www.comune.morimondo.mi.it/it-it/download/piano-triennale-2022-2024-scheda-d-pdf-325166-31-1519-b02998a04f43289ef342ba23fa3c443b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'Banner PSR-FEASR.pdf · PROGETTO INTEGRATO D'AREA (PIA) L'AGRICOLTURA DEI MONACI - Operazione 7.5.01 Incentivi per lo sviluppo di infrastrutture e di servizi turistici locali'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

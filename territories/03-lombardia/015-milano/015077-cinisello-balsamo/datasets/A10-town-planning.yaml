@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cinisello Balsamo"
+landing_page: https://www.comune.cinisello-balsamo.mi.it/spip.php?rubrique2146
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/tabella_oneri.pdf?93772/b5a223d129e6ca6b53a553d78e1de0a8fb0081013d6a09ef0fab7eedc38545bb
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/tabella_costo-2.pdf?93771/de5c1fd6c5257e36f3acaf8aefd66d562eed636b81cde60ba8e28723ff704485
+        declared_format: PDF
+      - url: https://www.comune.cinisello-balsamo.mi.it/IMG/xlsx/calcolo_costo_di_costruzione_cinisello_balsamo.xlsx?93773/a5a8d8be44023f7e605aa1306650971d9e48af3b756bd5de1b99d186fb9277ce
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: 7 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

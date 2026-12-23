@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ozzero"
+landing_page: https://www.comune.ozzero.mi.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-anno-2025-474859-31-1522-cdedca28e35ca149ac3d49a0fdee7921
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/indicatore-ritardo-dei-pagamenti-e-tempi-medi-di-pagamento-anno-2025-pdf-474795-31-1522-265d9479728b049c8ac95a87e458feb4
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.ozzero.mi.it/it-it/download/indicatore-tempestivita-dei-pagamenti-anno-2024-pdf-421957-31-1522-facbc79de467a3a0e106e03ba8f1ed1f
+        declared_format: PDF
+      - url: https://www.comune.ozzero.mi.it/it-it/download/indicatore-ritardo-dei-pagamenti-e-tempi-medi-di-pagamento-anno-2024-pdf-421971-31-1522-e5ea44d7ecf0c97cbf9d43ce0a5e355a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 11 more publications whose title gives no period, e.g. 'doc12654420261008111646.pdf · Indicatore tempestività pagamenti dal 01.07.2026 al 30.09.2026 · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

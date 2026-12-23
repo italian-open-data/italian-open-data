@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Corbetta"
+landing_page: https://comune.corbetta.mi.it/amministrazione-trasparente/sezioni/608377-prevenzione-corruzione
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4956422/P000014534_002000_P000013535_010000_AllegatoA_mappaturaprocessiecatalogorischi_2023-2025%281%29.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4956421/P000014534_005000_P000013535_013000_AllegatoC1_IndividuazioneprincipaliMisureperAreadiRischio_2023-2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4956420/SEZIONE-ANTICORRUZIONE-E-TRASPARENZA.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4405639/Sottosezione-Rischi-corruttivi-e-trasparenza-PIAO-2025-2027.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4405640/Allegato-A---Mappatura-dei-processi-e-catalogo-dei-rischi.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4405633/Allegato-B---Analisi-dei-rischi.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/2071269/Sottosezione%20Rischi%20corruttivi%20e%20trasparenza%20PIAO%202023-2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/2071264/Allegato%20A%20-%20Mappatura%20processi%20e%20catalogo%20rischi%202023-2025.xls
+        declared_format: XLS
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/2071263/Allegato%20B%20-%20Analisi%20dei%20rischi%202023-2025.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

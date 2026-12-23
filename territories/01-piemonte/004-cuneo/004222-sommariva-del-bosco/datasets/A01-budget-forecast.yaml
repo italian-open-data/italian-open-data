@@ -21,14 +21,16 @@ editions:
         declared_format: PDF
       - url: https://www.comune.sommarivadelbosco.cn.it/cgi-bin/trasparenza/0325202510295_SOMMARIVA_DEL_BOSCO.PDF
         declared_format: PDF
-  - period: "2023"
+  - period: "2024"
     distributions:
-      - url: https://www.comune.sommarivadelbosco.cn.it/cgi-bin/trasparenza/06122023153720_SOMMARIVA_DEL_BOSCO.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Sommariva%20del%20Bosco/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
         declared_format: PDF
-      - url: https://www.comune.sommarivadelbosco.cn.it/cgi-bin/trasparenza/01202023112223_SOMMARIVA_DEL_BOSCO.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Sommariva%20del%20Bosco/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Sommariva%20del%20Bosco/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-22
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
