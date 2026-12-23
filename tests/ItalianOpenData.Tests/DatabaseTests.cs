@@ -72,7 +72,7 @@ public sealed class DatabaseTests : IDisposable
     [Fact]
     public void Only_changes_of_a_link_become_history()
     {
-        var log = Write("observations.csv", string.Join(',', ObservationLog.Header) + "\n"
+        var log = Write("observations.csv", "checked_at,istat_code,expected_id,period,url,outcome,problem,http_status,detected_format,bytes,sha256,content_changed,last_modified,etag,catalog_version" + "\n"
             + Observation("2026-12-18T00:00:00Z", Budget, "ok", "aa")
             + Observation("2026-12-19T00:00:00Z", Budget, "not_modified", "")   // the same content
             + Observation("2026-12-20T00:00:00Z", Budget, "ok", "bb")          // new content
@@ -144,18 +144,18 @@ public sealed class DatabaseTests : IDisposable
     }
 
     [Theory]
-    [InlineData("UPDATE document SET name = 'altro'", "discovery 071020: datasets[0].editions[0].items[0].documents[0].name is \"Bilancio 2026\" in the files, \"altro\" in the database")]
-    [InlineData("DELETE FROM document", "discovery 071020: datasets[0].editions[0].items[0].documents is 1 items in the files, 0 items in the database")]
-    [InlineData("UPDATE edition SET position = 1 - position", "discovery 071020: datasets[0].editions[0].period is \"2026\" in the files, \"2025\" in the database")]
-    [InlineData("UPDATE municipality SET name = 'Altro'", "municipality 071020: name is \"Cerignola\" in the files, \"Altro\" in the database")]
-    [InlineData("UPDATE municipality_score SET links_total = 9", "municipality score 071020: links_total is 1 in the files, 9 in the database")]
-    [InlineData("UPDATE score SET status = 'missing' WHERE dataset_id = 'A01'", "score 071020 A01: status is \"published\" in the files, \"missing\" in the database")]
-    [InlineData("UPDATE survey SET website_dns = NULL", "survey 071020: website_dns is [] in the files, absent in the database")]
+    [InlineData("UPDATE document SET name = 'altro'", "discovery 071020: datasets[0].editions[0].items[0].documents[0].name is \"Bilancio 2026\", but \"altro\" in the database")]
+    [InlineData("DELETE FROM document", "discovery 071020: datasets[0].editions[0].items[0].documents is 1 items, but 0 items in the database")]
+    [InlineData("UPDATE edition SET position = 1 - position", "discovery 071020: datasets[0].editions[0].period is \"2026\", but \"2025\" in the database")]
+    [InlineData("UPDATE municipality SET name = 'Altro'", "municipality 071020: name is \"Cerignola\", but \"Altro\" in the database")]
+    [InlineData("UPDATE municipality_score SET links_total = 9", "municipality score 071020: links_total is 1, but 9 in the database")]
+    [InlineData("UPDATE score SET status = 'missing' WHERE dataset_id = 'A01'", "score 071020 A01: status is \"published\", but \"missing\" in the database")]
+    [InlineData("UPDATE survey SET website_dns = NULL", "survey 071020: website_dns is [], but absent in the database")]
     [InlineData("UPDATE record_file SET status = 'missing'", "score computed from the database, 071020: ")]
-    [InlineData("DELETE FROM score_history", "score history 071020 2026-12-20: coverage_index is 10 in the files, absent in the database")]
-    [InlineData("DELETE FROM record", "record 071020 A01: only in the files")]
+    [InlineData("DELETE FROM score_history", "score history 071020 2026-12-20: coverage_index is 10, but absent in the database")]
+    [InlineData("DELETE FROM record", "record 071020 A01: missing from the database")]
     [InlineData("UPDATE meta SET value = '2020-01-01T00:00:00Z' WHERE key = 'discoveries_updated_at'", "discoveries: updated_at is ")]
-    public void What_the_database_does_not_hold_as_the_files_is_found(string change, string expected)
+    public void What_the_database_does_not_hold_as_it_was_given_is_found(string change, string expected)
     {
         var discovery = Discovery(Item("Bilancio 2026", Budget));
         discovery.Datasets[0].Editions.Add(new DiscoveredEdition { Period = "2025", ItemCount = 1, Items = [Item("Bilancio 2025", "https://example.it/2025.pdf")] });
@@ -183,7 +183,7 @@ public sealed class DatabaseTests : IDisposable
         sources.Links.Urls[Budget].Sha256 = null;
         Build(sources);
 
-        var site = SiteSources.FromDatabase(CatalogRoot(), DatabasePath, new Yaml.Diagnostics());
+        var site = SiteSources.FromIndex(IndexData.Load(CatalogAlone(), DatabasePath, new Yaml.Diagnostics())!);
 
         var score = Assert.Single(site.Scores.Municipalities);
         Assert.Equal((new DateOnly(2026, 12, 22), Now), (site.Scores.ReferenceDate, site.Scores.GeneratedAt));
@@ -206,8 +206,13 @@ public sealed class DatabaseTests : IDisposable
         Assert.Contains("schema version 99", Assert.Throws<InvalidDataException>(() => DatabaseReader.Open(DatabasePath)).Message, StringComparison.Ordinal);
     }
 
-    /// <summary>The repository these tests are in, for its catalog.</summary>
-    private static string CatalogRoot() => RepoPaths.FindRoot(AppContext.BaseDirectory)!;
+    /// <summary>A folder with the catalog of the repository and nothing else.</summary>
+    private string CatalogAlone()
+    {
+        Directory.CreateDirectory(Path.Combine(_folder, "catalog"));
+        File.Copy(Path.Combine(RepoPaths.FindRoot(AppContext.BaseDirectory)!, RepoPaths.CatalogFile), Path.Combine(_folder, RepoPaths.CatalogFile));
+        return _folder;
+    }
 
     [Fact]
     public void A_version_with_the_same_data_or_a_little_less_can_be_published()

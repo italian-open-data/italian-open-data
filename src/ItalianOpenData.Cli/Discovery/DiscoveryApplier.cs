@@ -1,5 +1,4 @@
 using System.Globalization;
-using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using ItalianOpenData.Loading;
@@ -13,10 +12,8 @@ namespace ItalianOpenData.Discovery;
 public sealed record PopulationFigure(int Value, int Year, string Source);
 
 /// <summary>
-/// Turns discoveries into records: creates the municipality folder if needed and writes one record per dataset
-/// of the transparency map. Records written here say <c>verified_by: iod-discover</c>: a person reviews them
-/// (in a pull request) and then puts their own name there. A record a person has already verified is never
-/// overwritten.
+/// Turns discoveries into records, one per dataset of the transparency map. They are the program's own
+/// (<c>verified_by: iod-discover</c>), and it may write them again; a record of a person, from <c>corrections/</c>, never.
 /// </summary>
 public static partial class DiscoveryApplier
 {
@@ -32,58 +29,36 @@ public static partial class DiscoveryApplier
         "XLSX", "XLS", "ODS", "PDF", "HTML", "DOCX", "DOC", "ODT", "ZIP",
     };
 
+    /// <param name="Written">How many records are new or different.</param>
+    /// <param name="Kept">How many records of people were left alone.</param>
     /// <param name="Held">Machine records kept because the new reading found less than they list: a page that failed for
     /// a moment must not undo what an earlier reading found. A person decides.</param>
     /// <param name="NewerThanReviewed">Records reviewed by a person (never rewritten) for which a newer period was found.</param>
-    public sealed record Result(
-        List<string> CreatedMunicipalities,
-        List<string> WrittenRecords,
-        List<string> KeptRecords,
-        List<string> Skipped,
-        List<string> Held,
-        List<string> NewerThanReviewed);
+    public sealed record Result(Repository Repository, int Written, int Kept, List<string> Skipped, List<string> Held, List<string> NewerThanReviewed);
 
-    public static async Task<Result> ApplyAsync(
-        Repository repository,
-        DiscoveryFile discoveries,
-        SurveyFile survey,
-        TransparencySections sections,
-        Func<string, Task<PopulationFigure?>> population,
-        Func<string, Task<Areas?>> areas,
-        DateOnly today)
+    public static Result Apply(Repository repository, IEnumerable<MunicipalityDiscovery> discoveries, TransparencySections sections)
     {
-        var result = new Result([], [], [], [], [], []);
-        foreach (var discovery in discoveries.Municipalities)
+        var municipalities = repository.Municipalities.ToList();
+        var position = municipalities.Select((m, i) => (m.Info.IstatCode, i)).ToDictionary(m => m.IstatCode, m => m.i, StringComparer.Ordinal);
+        var (written, kept) = (0, 0);
+        var (skipped, held, newerThanReviewed) = (new List<string>(), new List<string>(), new List<string>());
+        foreach (var discovery in discoveries)
         {
             if (discovery.Problem is not null || discovery.Datasets.Count == 0)
             {
-                result.Skipped.Add($"{discovery.IstatCode} {discovery.Name}: {discovery.Problem ?? "nothing discovered"}");
+                skipped.Add($"{discovery.IstatCode} {discovery.Name}: {discovery.Problem ?? "nothing discovered"}");
                 continue;
             }
 
-            var existing = repository.Municipalities.FirstOrDefault(m => m.Info.IstatCode == discovery.IstatCode);
-            string directory;
-            if (existing is null)
+            if (!position.TryGetValue(discovery.IstatCode, out var index))
             {
-                if (await PlaceAsync(repository, discovery.IstatCode, discovery.Name, areas) is not var (folder, place))
-                {
-                    result.Skipped.Add($"{discovery.IstatCode} {discovery.Name}: its province is not in the ISTAT list, so its folder and province details are unknown");
-                    continue;
-                }
-
-                directory = folder;
-                Directory.CreateDirectory(Path.Combine(directory, RepoPaths.DatasetsDir));
-                var entry = survey.Municipalities.FirstOrDefault(e => e.IstatCode == discovery.IstatCode);
-                var yaml = MunicipalityYaml(discovery, entry, place, await population(discovery.IstatCode), today);
-                File.WriteAllText(Path.Combine(directory, RepoPaths.MunicipalityFile), yaml, new UTF8Encoding(false));
-                result.CreatedMunicipalities.Add(RepoPaths.Relative(repository.Root, directory));
-            }
-            else
-            {
-                directory = existing.Directory;
-                discovery.Name = existing.Info.Name; // the record's name is the reviewed one, not the survey's
+                skipped.Add($"{discovery.IstatCode} {discovery.Name}: the municipality is not in the index");
+                continue;
             }
 
+            var municipality = municipalities[index];
+            var records = new Dictionary<string, DatasetRecord>(municipality.Datasets, StringComparer.Ordinal);
+            var before = written;
             foreach (var found in discovery.Datasets)
             {
                 var expected = repository.Catalog.Dataset(found.Dataset);
@@ -93,14 +68,15 @@ public static partial class DiscoveryApplier
                     continue;
                 }
 
-                var current = existing?.Datasets.GetValueOrDefault(found.Dataset);
+                var name = $"{municipality.Info.IstatCode} {municipality.Info.Name}, {expected.Id}";
+                var current = records.GetValueOrDefault(found.Dataset);
                 var latestFound = LatestPeriod(expected, target, found, DateOnly.FromDateTime(discovery.DiscoveredAt.UtcDateTime));
                 if (current is not null && !MayReplace(current))
                 {
-                    result.KeptRecords.Add(current.File);
+                    kept++;
                     if (latestFound is { } newer && LatestPeriod(current) is { } listed && newer.CompareTo(listed) > 0)
                     {
-                        result.NewerThanReviewed.Add($"{current.File}: {newer} found, the record lists up to {listed}");
+                        newerThanReviewed.Add($"{name}: {newer} found, the record lists up to {listed}");
                     }
 
                     continue;
@@ -108,82 +84,102 @@ public static partial class DiscoveryApplier
 
                 if (current is not null && Shrinks(current, latestFound) is { } why)
                 {
-                    result.Held.Add($"{current.File}: {why}");
+                    held.Add($"{name}: {why}");
                     continue;
                 }
 
-                var path = current is not null
-                    ? Path.Combine(repository.Root, current.File)
-                    : Path.Combine(directory, RepoPaths.DatasetsDir, $"{expected.Id}-{Scaffold.Slug(expected.Title)}.yaml");
-                var yaml = RecordYaml(expected, target, discovery, found, today);
-                if (File.Exists(path) && SameButForDates(File.ReadAllText(path), yaml))
+                var record = Record(expected, target, municipality.Info, discovery, found);
+                if (current is not null && SameButForDates(current, record))
                 {
                     continue; // the same proposal found again: keep the date it was first made
                 }
 
-                File.WriteAllText(path, yaml, new UTF8Encoding(false));
-                result.WrittenRecords.Add(RepoPaths.Relative(repository.Root, path));
+                records[found.Dataset] = record;
+                written++;
+            }
+
+            if (written > before)
+            {
+                municipalities[index] = municipality.With(records.Values);
             }
         }
 
-        return result;
+        return new Result(
+            new Repository { Root = repository.Root, Catalog = repository.Catalog, Municipalities = municipalities }, written, kept, skipped, held, newerThanReviewed);
     }
 
     /// <summary>
-    /// Creates the folder of every surveyed municipality that has none yet, so that it is scored too: a municipality
-    /// whose site is closed to automated clients scores 0 rather than being left out (method v0.2). Its records are
-    /// created afterwards by <see cref="Scaffold"/>, as 'to_verify'.
+    /// The surveyed municipalities the index does not have yet, so that they are scored too: a municipality whose site is
+    /// closed to automated clients scores 0 rather than being left out (method v0.2). They have no record yet: every
+    /// dataset is still to verify. One whose province nobody knows is left out, and named in <paramref name="unknown"/>.
     /// </summary>
-    public static async Task<List<string>> CreateSurveyedAsync(
+    public static async Task<List<MunicipalityEntry>> NewMunicipalitiesAsync(
         Repository repository,
         IEnumerable<SurveyEntry> entries,
         Func<string, Task<PopulationFigure?>> population,
         Func<string, Task<Areas?>> areas,
-        DateOnly today)
+        List<string> unknown)
     {
-        var created = new List<string>();
-        foreach (var entry in entries)
+        var known = repository.Municipalities.Select(m => m.Info.IstatCode).ToHashSet(StringComparer.Ordinal);
+        var created = new List<MunicipalityEntry>();
+        foreach (var entry in entries.Where(e => known.Add(e.IstatCode)))
         {
-            if (repository.Municipalities.Any(m => m.Info.IstatCode == entry.IstatCode))
+            // The names of the areas as the index already writes them; from the ISTAT list for a province just added.
+            var sibling = repository.Municipalities.FirstOrDefault(m => m.Info.Province.IstatCode == entry.IstatCode[..3])?.Info;
+            var place = sibling is not null ? new Areas(sibling.Province, sibling.Region) : await areas(entry.IstatCode[..3]);
+            if (place is null)
             {
+                unknown.Add($"{entry.IstatCode} {entry.Name}");
                 continue;
             }
 
-            if (await PlaceAsync(repository, entry.IstatCode, entry.Name, areas) is not var (directory, place))
+            var info = NewMunicipality(entry, place, await population(entry.IstatCode));
+            created.Add(new MunicipalityEntry
             {
-                continue;
-            }
-
-            if (Directory.Exists(directory))
-            {
-                continue;
-            }
-
-            Directory.CreateDirectory(Path.Combine(directory, RepoPaths.DatasetsDir));
-            var stub = new MunicipalityDiscovery { IstatCode = entry.IstatCode, Name = entry.Name, Platform = entry.TransparencyPlatform ?? "unknown", TransparencyUrl = entry.TransparencyUrl };
-            var yaml = MunicipalityYaml(stub, entry, place, await population(entry.IstatCode), today)
-                .Replace("# Created by `iod apply`", "# Created by `iod apply` from the survey", StringComparison.Ordinal);
-            File.WriteAllText(Path.Combine(directory, RepoPaths.MunicipalityFile), yaml, new UTF8Encoding(false));
-            created.Add(RepoPaths.Relative(repository.Root, directory));
+                Info = info,
+                RelativeDirectory = RepoPaths.MunicipalityFolder(info.IstatCode, info.Name, info.Province, info.Region),
+                Datasets = new Dictionary<string, DatasetRecord>(StringComparer.Ordinal),
+            });
         }
 
         return created;
     }
 
+    /// <summary>The website comes from IndicePA (AgID), the population from ISTAT; unknown, the municipality counts as small.</summary>
+    internal static Municipality NewMunicipality(SurveyEntry entry, Areas place, PopulationFigure? population) => new()
+    {
+        IstatCode = entry.IstatCode,
+        Name = entry.Name,
+        Province = place.Province,
+        Region = place.Region,
+        SizeClass = population switch { { Value: > 100_000 } => SizeClass.Large, { Value: >= 10_000 } => SizeClass.Medium, _ => SizeClass.Small },
+        Population = population is null ? null : new Population(population.Value, population.Year, population.Source),
+        Website = Usable(entry.Website ?? HtmlLinks.NormalizeWebsite(entry.WebsiteListed)?.AbsoluteUri),
+        TransparencySection = Usable(entry.TransparencyUrl),
+        Services = new Dictionary<string, bool?>(StringComparer.Ordinal) { ["urban_public_transport"] = null }, // not checked yet
+    };
+
+    /// <summary>Only a usable address: IndicePA holds typos ("www://…").</summary>
+    private static string? Usable(string? url) => url is not null && RepositoryLoader.IsHttpUrl(url) ? url : null;
+
     /// <summary>
     /// True when two records differ only in the date of the proposal (<c>verified_on</c> and "Proposed by iod discover
-    /// on …"), so that finding the same thing again changes no file. Any other date, such as a publication's, counts.
+    /// on …"), so that finding the same thing again changes nothing.
     /// </summary>
-    internal static bool SameButForDates(string a, string b) =>
-        ProposalDateRegex().Replace(a.ReplaceLineEndings("\n"), "$1DATE") == ProposalDateRegex().Replace(b.ReplaceLineEndings("\n"), "$1DATE");
+    internal static bool SameButForDates(DatasetRecord a, DatasetRecord b) =>
+        (a.Status, a.Holder, a.LandingPage, a.License, a.Documented, a.Curation?.VerifiedBy, Undated(a)) == (b.Status, b.Holder, b.LandingPage, b.License, b.Documented, b.Curation?.VerifiedBy, Undated(b))
+        && a.OtherSources.SequenceEqual(b.OtherSources)
+        && a.Editions.Count == b.Editions.Count
+        && a.Editions.Zip(b.Editions).All(e => e.First.Period == e.Second.Period && e.First.Status == e.Second.Status && e.First.Distributions.SequenceEqual(e.Second.Distributions));
+
+    private static string? Undated(DatasetRecord record) => record.Curation?.Notes is { } notes ? ProposalDateRegex().Replace(notes, "$1DATE") : null;
 
     [GeneratedRegex(@"\bal\s+(?<day>\d{1,2})[./\-_](?<month>\d{1,2})[./\-_](?<year>20\d{2})\b", RegexOptions.IgnoreCase)]
     private static partial Regex QuarterEndRegex();
 
-    [GeneratedRegex(@"(verified_on: |Proposed by iod discover on )\d{4}-\d{2}-\d{2}")]
+    [GeneratedRegex(@"(Proposed by iod discover on )\d{4}-\d{2}-\d{2}")]
     private static partial Regex ProposalDateRegex();
 
-    /// <summary>Only empty records and records the machine itself proposed may be rewritten.</summary>
     /// <summary>The latest period the discovery found for the dataset, as the record would list it.</summary>
     internal static Period? LatestPeriod(ExpectedDataset expected, SectionTarget target, DatasetDiscovery found, DateOnly asOf)
     {
@@ -232,82 +228,25 @@ public static partial class DiscoveryApplier
             : null;
     }
 
+    /// <summary>Only empty records and records the machine itself proposed may be rewritten.</summary>
     internal static bool MayReplace(DatasetRecord record) =>
         record.Curation?.VerifiedBy == MachineCurator
         || (record.Curation?.VerifiedBy is null && record.Status == DatasetStatus.ToVerify);
 
-    /// <summary>
-    /// Where a new municipality's folder goes, and its province and region: copied from a municipality of the same
-    /// province when the index has one, otherwise from the ISTAT list (a province just added).
-    /// </summary>
-    internal static async Task<(string Directory, Areas Areas)?> PlaceAsync(Repository repository, string istatCode, string name, Func<string, Task<Areas?>> areas)
-    {
-        var folder = $"{istatCode}-{Scaffold.Slug(name)}";
-        var sibling = repository.Municipalities.FirstOrDefault(m => m.Info.Province.IstatCode == istatCode[..3]);
-        if (sibling is not null)
-        {
-            return (Path.Combine(Path.GetDirectoryName(sibling.Directory)!, folder), new Areas(sibling.Info.Province, sibling.Info.Region));
-        }
-
-        if (await areas(istatCode[..3]) is not { } found)
-        {
-            return null;
-        }
-
-        // The region's folder may exist already, for another of its provinces.
-        var territories = Path.Combine(repository.Root, RepoPaths.TerritoriesDir);
-        var region = repository.Municipalities
-            .Where(m => m.Info.Region.IstatCode == found.Region.IstatCode)
-            .Select(m => Path.GetDirectoryName(Path.GetDirectoryName(m.Directory))!)
-            .FirstOrDefault()
-            ?? Path.Combine(territories, $"{found.Region.IstatCode}-{Scaffold.AreaSlug(found.Region.Name)}");
-        return (Path.Combine(region, $"{found.Province.IstatCode}-{Scaffold.AreaSlug(found.Province.Name)}", folder), found);
-    }
-
-    internal static string MunicipalityYaml(MunicipalityDiscovery discovery, SurveyEntry? entry, Areas areas, PopulationFigure? population, DateOnly today)
-    {
-        var size = population is null ? "small" : population.Value > 100_000 ? "large" : population.Value >= 10_000 ? "medium" : "small";
-        var b = new StringBuilder();
-        b.Append("# yaml-language-server: $schema=../../../../schema/municipality.schema.json\n");
-        b.Append(CultureInfo.InvariantCulture, $"# Created by `iod apply` on {today:yyyy-MM-dd}; website from IndicePA (AgID), population from ISTAT.\n");
-        b.Append(CultureInfo.InvariantCulture, $"istat_code: \"{discovery.IstatCode}\"\n");
-        b.Append(CultureInfo.InvariantCulture, $"name: {Quote(discovery.Name)}\n");
-        b.Append("province:\n");
-        b.Append(CultureInfo.InvariantCulture, $"  istat_code: \"{areas.Province.IstatCode}\"\n");
-        b.Append(CultureInfo.InvariantCulture, $"  name: {Quote(areas.Province.Name)}\n");
-        b.Append(CultureInfo.InvariantCulture, $"  code: {(areas.Province.Code is null ? "null" : Quote(areas.Province.Code))}\n");
-        b.Append("region:\n");
-        b.Append(CultureInfo.InvariantCulture, $"  istat_code: \"{areas.Region.IstatCode}\"\n");
-        b.Append(CultureInfo.InvariantCulture, $"  name: {Quote(areas.Region.Name)}\n");
-        b.Append(CultureInfo.InvariantCulture, $"size_class: {size}");
-        b.Append(population is null ? "           # population unknown: check it\n" : "\n");
-        b.Append(population is null
-            ? "population: null\n"
-            : string.Create(CultureInfo.InvariantCulture, $"population: {{ value: {population.Value}, year: {population.Year}, source: {Quote(population.Source)} }}\n"));
-        // Only a usable address: IndicePA holds typos ("www://…") that would make the whole record invalid.
-        b.Append(CultureInfo.InvariantCulture, $"website: {Url(entry?.Website ?? HtmlLinks.NormalizeWebsite(entry?.WebsiteListed)?.AbsoluteUri)}\n");
-        b.Append(CultureInfo.InvariantCulture, $"transparency_section: {Url(discovery.TransparencyUrl)}\n");
-        b.Append("open_data_portal: null\n");
-        b.Append("federated_catalogs: []\n");
-        b.Append("services:\n");
-        b.Append("  urban_public_transport: null   # not checked yet\n");
-        return b.ToString();
-    }
-
-    internal static string RecordYaml(ExpectedDataset expected, SectionTarget target, MunicipalityDiscovery municipality, DatasetDiscovery found, DateOnly today)
+    internal static DatasetRecord Record(ExpectedDataset expected, SectionTarget target, Municipality municipality, MunicipalityDiscovery discovery, DatasetDiscovery found)
     {
         // The date of the discovery, not of this run: applying the same discoveries again changes nothing.
-        today = DateOnly.FromDateTime(municipality.DiscoveredAt.UtcDateTime);
+        var today = DateOnly.FromDateTime(discovery.DiscoveredAt.UtcDateTime);
         var kind = expected.Frequency.ExpectedPeriodKind() ?? PeriodKind.Current;
         var editions = Editions(found, kind, target.PersonalData, today).ToList();
         var outcome = found.Outcome;
-        var section = found.SectionUrls.FirstOrDefault();
-        string status;
+        var section = Usable(found.SectionUrls.FirstOrDefault());
+        DatasetStatus status;
         var notes = new List<string>();
-        if (outcome == "found" && editions.Count > 0)
+        if (outcome == "found" && editions.Count > 0 && !(target.PersonalData && section is null))
         {
-            status = "published";
-            notes.Add($"Found automatically in the section of 'Amministrazione trasparente' (platform {municipality.Platform}); the latest {editions.Count} periods are listed.");
+            status = DatasetStatus.Published;
+            notes.Add($"Found automatically in the section of 'Amministrazione trasparente' (platform {discovery.Platform}); the latest {editions.Count} periods are listed.");
             if (target.PersonalData)
             {
                 notes.Add("These publications name the people who received the money: only the section page is linked here, never the files.");
@@ -325,12 +264,12 @@ public static partial class DiscoveryApplier
         }
         else if (outcome == "section_empty")
         {
-            status = "missing";
-            notes.Add($"The section exists in 'Amministrazione trasparente' (platform {municipality.Platform}) but lists no publication.");
+            status = DatasetStatus.Missing;
+            notes.Add($"The section exists in 'Amministrazione trasparente' (platform {discovery.Platform}) but lists no publication.");
         }
         else
         {
-            status = "to_verify";
+            status = DatasetStatus.ToVerify;
             notes.Add(outcome switch
             {
                 "found" when found.Editions.Count > 0 => $"Publications found (latest: {found.Editions[0].Period}), but no file or page of theirs has an address a program can read.",
@@ -350,45 +289,20 @@ public static partial class DiscoveryApplier
 
         notes.Add($"Proposed by iod discover on {today:yyyy-MM-dd}: not reviewed by a person yet.");
 
-        var b = new StringBuilder();
-        b.Append("# yaml-language-server: $schema=../../../../../schema/dataset.schema.json\n");
-        b.Append(CultureInfo.InvariantCulture, $"# {expected.Id} · {expected.Title}");
-        b.Append(expected.TitleIt is null ? "\n" : $" ({expected.TitleIt})\n");
-        b.Append(CultureInfo.InvariantCulture, $"# Frequency: {EnumText.ToSnake(expected.Frequency)} · priority: {EnumText.ToSnake(expected.Priority)}");
-        b.Append(expected.LegalBasis is null ? "\n" : $" · legal basis: {expected.LegalBasis}\n");
-        b.Append("# Field reference: CONTRIBUTING.md\n");
-        b.Append(CultureInfo.InvariantCulture, $"expected: {expected.Id}\n");
-        b.Append(CultureInfo.InvariantCulture, $"status: {status}\n");
-        b.Append(CultureInfo.InvariantCulture, $"holder: {(status == "to_verify" ? "null" : Quote($"Comune di {municipality.Name}"))}\n");
-        b.Append(CultureInfo.InvariantCulture, $"landing_page: {Url(section)}\n");
-        b.Append("license: null\n");
-        b.Append("documented: false\n");
-        if (status == "published")
+        return new DatasetRecord
         {
-            b.Append("editions:\n");
-            foreach (var (period, urls) in editions)
+            Expected = expected.Id,
+            Status = status,
+            Holder = status == DatasetStatus.ToVerify ? null : $"Comune di {municipality.Name}",
+            LandingPage = section,
+            Editions = status != DatasetStatus.Published ? [] : editions.Select(e => new Edition
             {
-                b.Append(CultureInfo.InvariantCulture, $"  - period: \"{period}\"\n");
-                b.Append("    distributions:\n");
-                var listed = target.PersonalData ? [(section!, (string?)"HTML")] : urls;
-                foreach (var (url, format) in listed)
-                {
-                    b.Append(CultureInfo.InvariantCulture, $"      - url: {Url(url)}\n");
-                    b.Append(CultureInfo.InvariantCulture, $"        declared_format: {format ?? "null"}\n");
-                }
-            }
-        }
-        else
-        {
-            b.Append("editions: []\n");
-        }
-
-        b.Append("other_sources: []\n");
-        b.Append("curation:\n");
-        b.Append(CultureInfo.InvariantCulture, $"  verified_by: {MachineCurator}\n");
-        b.Append(CultureInfo.InvariantCulture, $"  verified_on: {today:yyyy-MM-dd}\n");
-        b.Append(CultureInfo.InvariantCulture, $"  notes: {Quote(string.Join(" ", notes))}\n");
-        return b.ToString();
+                Period = Period.TryParse(e.Period, out var period) ? period : throw new InvalidDataException($"'{e.Period}' is not a period"),
+                Distributions = target.PersonalData ? [new Distribution(section!, "HTML")] : e.Files.Select(f => new Distribution(f.Url, f.Format)).ToList(),
+            }).ToList(),
+            Curation = new Curation(MachineCurator, today, string.Join(" ", notes).Replace("\n", " ", StringComparison.Ordinal)),
+            File = $"{municipality.IstatCode}/{expected.Id}",
+        };
     }
 
     /// <summary>
@@ -481,6 +395,7 @@ public static partial class DiscoveryApplier
         foreach (var (period, documents) in byPeriod.OrderByDescending(p => p.Key).Take(3))
         {
             var files = documents
+                .Where(d => RepositoryLoader.IsHttpUrl(d.Url))
                 .DistinctBy(d => d.Url)
                 .Take(MaxDistributionsPerEdition)
                 .Select(d => (d.Url, d.Format is not null && RecordFormats.Contains(d.Format) ? d.Format : null))
@@ -553,9 +468,4 @@ public static partial class DiscoveryApplier
         var estimate = root.TryGetProperty("_stima", out var stima) && stima.ValueKind == JsonValueKind.True;
         return new PopulationFigure(value, year, estimate ? "ISTAT (estimate, via Cruscotto Italia)" : "ISTAT (via Cruscotto Italia)");
     }
-
-    private static string Url(string? url) => url is null ? "null" : url.Contains(' ', StringComparison.Ordinal) || url.Contains('#', StringComparison.Ordinal) ? Quote(url) : url;
-
-    private static string Quote(string text) =>
-        "\"" + text.Replace("\\", "\\\\", StringComparison.Ordinal).Replace("\"", "\\\"", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal) + "\"";
 }

@@ -11,7 +11,7 @@ using Microsoft.Data.Sqlite;
 
 namespace ItalianOpenData.Database;
 
-/// <summary>Everything the database is built from: what the files of the repository hold.</summary>
+/// <summary>Everything the database is built from: what the program knows (<see cref="IndexData"/>), or what the files of the repository hold.</summary>
 public sealed class DatabaseSources
 {
     public required Repository Repository { get; init; }
@@ -23,6 +23,19 @@ public sealed class DatabaseSources
     public required StateFile Links { get; init; }
 
     public required ScoresFile Scores { get; init; }
+
+    /// <summary>The history so far, already in the program's memory. Without it, it is made from the two lists of files below.</summary>
+    public ScoreHistory? History { get; init; }
+
+    public IReadOnlyList<ChangeRow> Changes { get; init; } = [];
+
+    public IReadOnlyList<RunRow> Runs { get; init; } = [];
+
+    /// <summary>The hash of the catalog and of the corrections (<see cref="IndexData.InputsKey"/>).</summary>
+    public string? Inputs { get; init; }
+
+    /// <summary>Only some municipalities (<see cref="IndexData.ExcerptKey"/>).</summary>
+    public bool Excerpt { get; init; }
 
     /// <summary>The daily files of the score history, oldest first.</summary>
     public IReadOnlyList<string> ScoreHistoryFiles { get; init; } = [];
@@ -43,7 +56,7 @@ public sealed class DatabaseSources
             Discoveries = DiscoveryWriter.Load(repository.Root), // without the papers about one person
             Links = StateFile.Load(Path.Combine(repository.Root, RepoPaths.StateFile)),
             Scores = scores,
-            ScoreHistoryFiles = ScoreWriter.HistoryFiles(repository.Root),
+            ScoreHistoryFiles = ScoreFiles.HistoryFiles(repository.Root),
             // Ordinal order is the order of time: "2026/12.csv", the old monthly file, comes before "2026/12/20.csv".
             ObservationFiles = Directory.Exists(observations)
                 ? Directory.EnumerateFiles(observations, "*.csv", SearchOption.AllDirectories)
@@ -59,8 +72,7 @@ public sealed class DatabaseSources
 public sealed record DatabaseResult(IReadOnlyDictionary<string, long> Rows, IReadOnlyList<string> LeftOut);
 
 /// <summary>
-/// Builds the SQLite database of the index from the files of the repository (docs/STORAGE.md, step 2). The files stay
-/// the source: the database is built whole, every time, and nothing reads it yet.
+/// Writes the SQLite database of the index (docs/STORAGE.md). It is built whole, every time, and read back to check it.
 /// </summary>
 public static class DatabaseBuilder
 {
@@ -184,8 +196,18 @@ public static class DatabaseBuilder
             WriteRecords(Table, sources.Repository, urls);
             WriteLinks(Table, sources.Links, urls, leftOut);
             WriteScores(Table, sources.Scores, known, leftOut);
-            WriteScoreHistory(Table, sources.ScoreHistoryFiles, known);
-            WriteChanges(Table, sources.ObservationFiles, known, datasets, urls);
+            WriteRuns(Table("run", "id", "started_at", "finished_at", "source_commit"), sources.Runs);
+            if (sources.History is { } history)
+            {
+                WriteScoreHistory(Table, history, known);
+                WriteChanges(Table, sources.Changes, known, datasets, urls);
+            }
+            else
+            {
+                WriteScoreHistory(Table, sources.ScoreHistoryFiles, known);
+                WriteChanges(Table, sources.ObservationFiles, known, datasets, urls);
+            }
+
             transaction.Commit();
             return new DatabaseResult(tables.ToDictionary(t => t.Table, t => t.Count, StringComparer.Ordinal), leftOut);
         }
@@ -220,6 +242,8 @@ public static class DatabaseBuilder
         Add("discoveries_updated_at", Time(sources.Discoveries.UpdatedAt));
         Add("links_updated_at", Time(sources.Links.UpdatedAt));
         Add("license", "CC BY 4.0");
+        Add(IndexData.InputsKey, sources.Inputs);
+        Add(IndexData.ExcerptKey, sources.Excerpt ? "yes" : null);
 
         static string? Time(DateTimeOffset? time) => time?.UtcDateTime.ToString("yyyy-MM-ddTHH:mm:ssZ", CultureInfo.InvariantCulture);
     }
@@ -341,9 +365,9 @@ public static class DatabaseBuilder
             {
                 // The program always signs. A record without a signature is a person's who forgot it: the program never
                 // replaces it (DiscoveryApplier.MayReplace), and must not take it for its own.
-                var program = r.Curation?.VerifiedBy == DiscoveryApplier.MachineCurator;
+                var program = Origin(r) == "program";
                 record.Add(
-                    m.Info.IstatCode, r.Expected, program ? "program" : "person", EnumText.ToSnake(r.Status), r.Holder, r.LandingPage, r.License, r.Documented,
+                    m.Info.IstatCode, r.Expected, Origin(r), EnumText.ToSnake(r.Status), r.Holder, r.LandingPage, r.License, r.Documented,
                     program ? null : r.Curation?.VerifiedBy, r.Curation?.VerifiedOn, r.Curation?.Notes);
                 var position = 0;
                 foreach (var e in r.Editions)
@@ -378,7 +402,10 @@ public static class DatabaseBuilder
         return records.Concat(found).ToHashSet(StringComparer.Ordinal);
     }
 
-    /// <summary>A record nobody has filled in yet, as `iod scaffold` writes it: in the database it has no row.</summary>
+    /// <summary>Who answers for a record: the program, which may replace it, or a person.</summary>
+    public static string Origin(DatasetRecord r) => r.Curation?.VerifiedBy == DiscoveryApplier.MachineCurator ? "program" : "person";
+
+    /// <summary>A record nobody has filled in yet: in the database it has no row.</summary>
     public static bool IsTemplate(DatasetRecord r) =>
         r is { Status: DatasetStatus.ToVerify, Holder: null, LandingPage: null, License: null, Documented: false, Editions.Count: 0, OtherSources.Count: 0 }
         && r.Curation is null or { VerifiedBy: null, VerifiedOn: null, Notes: null };
@@ -404,6 +431,14 @@ public static class DatabaseBuilder
         }
 
         Note(leftOut, missing, "links that no record or discovery lists any more");
+    }
+
+    private static void WriteRuns(Rows run, IReadOnlyList<RunRow> runs)
+    {
+        foreach (var r in runs.OrderBy(r => r.Id))
+        {
+            run.Add(r.Id, r.StartedAt, r.FinishedAt, r.SourceCommit);
+        }
     }
 
     private static void WriteScores(TableFactory table, ScoresFile scores, HashSet<string> known, List<string> leftOut)
@@ -436,6 +471,18 @@ public static class DatabaseBuilder
         }
 
         Note(leftOut, missing, "scores of municipalities without a folder");
+    }
+
+    private static void WriteScoreHistory(TableFactory table, ScoreHistory scores, HashSet<string> known)
+    {
+        var history = table("score_history", "istat_code", "metric", "date", "method_version", "value");
+        foreach (var ((istat, method, metric), points) in scores.Values.Where(v => known.Contains(v.Key.IstatCode)))
+        {
+            foreach (var (date, value) in points)
+            {
+                history.Add(istat, metric, date, method, value);
+            }
+        }
     }
 
     /// <summary>
@@ -476,6 +523,24 @@ public static class DatabaseBuilder
         }
     }
 
+    /// <summary>The changes of an address that nothing lists any more go with it (see <see cref="WriteLinks"/>).</summary>
+    private static void WriteChanges(TableFactory table, IReadOnlyList<ChangeRow> changes, HashSet<string> known, HashSet<string> datasets, UrlTable urls)
+    {
+        var change = table("change", "run_id", "at", "entity", "istat_code", "dataset_id", "url_id", "field", "old_value", "new_value");
+        foreach (var c in changes)
+        {
+            var url = c.Url is null ? null : urls.Find(c.Url);
+            if (c.Url is not null && url is null)
+            {
+                continue;
+            }
+
+            change.Add(
+                c.RunId, c.At, c.Entity, c.IstatCode is not null && known.Contains(c.IstatCode) ? c.IstatCode : null,
+                c.DatasetId is not null && datasets.Contains(c.DatasetId) ? c.DatasetId : null, url, c.Field, c.OldValue, c.NewValue);
+        }
+    }
+
     /// <summary>
     /// The link checks of the past, reduced to what changed: a different outcome, or a different content. Until the
     /// switch they are the only changes known; "run" stays empty for the same reason.
@@ -502,7 +567,7 @@ public static class DatabaseBuilder
                 }
 
                 // "Not modified" is a link that works, whose content is the one seen before.
-                var now = (Outcome: r[outcome] == EnumText.ToSnake(Outcome.NotModified) ? EnumText.ToSnake(Outcome.Ok) : r[outcome], Sha256: r[sha256].Length == 0 ? null : r[sha256]);
+                var now = (Outcome: ChangeLog.WorkingOutcome(r[outcome]), Sha256: r[sha256].Length == 0 ? null : r[sha256]);
                 if (last.TryGetValue(id, out var before))
                 {
                     void Add(string field, string old, string value) => change.Add(

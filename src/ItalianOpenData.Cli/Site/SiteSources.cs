@@ -11,8 +11,8 @@ using ItalianOpenData.Yaml;
 namespace ItalianOpenData.Site;
 
 /// <summary>
-/// What the site is built from: the files of the repository, or the database (docs/STORAGE.md, step 4). The pages are the
-/// same from either; the catalogs come from git in both cases.
+/// What the site is built from: what the index knows (its database, with the corrections) or, for comparison, the files the
+/// repository kept before the database (docs/STORAGE.md).
 /// </summary>
 public sealed class SiteSources
 {
@@ -32,7 +32,7 @@ public sealed class SiteSources
     /// <summary>Null when there are no scores yet.</summary>
     public static SiteSources? FromFiles(string root, Diagnostics diagnostics)
     {
-        if (ScoreWriter.ReadLatest(root) is not { } scores)
+        if (ScoreFiles.ReadLatest(root) is not { } scores)
         {
             return null;
         }
@@ -61,34 +61,20 @@ public sealed class SiteSources
         };
     }
 
-    /// <summary>Everything from the database, the scores computed again from what it holds, on the date it was scored.</summary>
-    public static SiteSources FromDatabase(string root, string path, Diagnostics diagnostics)
+    /// <summary>The scores are computed again from what the index knows, on the date it was last scored.</summary>
+    public static SiteSources FromIndex(IndexData index) => new()
     {
-        if (!File.Exists(path))
-        {
-            throw new FileNotFoundException($"there is no database {path}", path);
-        }
-
-        var catalog = RepositoryLoader.LoadCatalog(root, diagnostics) ?? throw new InvalidDataException($"{RepoPaths.CatalogFile} cannot be read: run 'iod validate'");
-        using var connection = DatabaseReader.Open(path);
-        var repository = DatabaseReader.Repository(connection, catalog);
-        var survey = DatabaseReader.Survey(connection);
-        var links = DatabaseReader.Links(connection);
-        var (date, time) = DatabaseReader.ScoredOn(connection);
-        return new SiteSources
-        {
-            Scores = Scorer.Score(repository, links, date, time, survey.Municipalities),
-            Repository = repository,
-            State = links,
-            Survey = survey,
-            Discoveries = DatabaseReader.Discoveries(connection),
-            History = () => FromHistoryTable(path),
-        };
-    }
+        Scores = Scorer.Score(index.Repository, index.Links, index.ScoredOn.Date, index.ScoredOn.Time, index.Survey.Municipalities),
+        Repository = index.Repository,
+        State = index.Links,
+        Survey = index.Survey,
+        Discoveries = index.Discoveries,
+        History = () => Points(index.History),
+    };
 
     private static IEnumerable<HistoryPoint> FromHistoryFiles(string root, string method)
     {
-        foreach (var row in ScoreWriter.HistoryFiles(root).SelectMany(f => Csv.Parse(File.ReadAllText(f)).Skip(1)))
+        foreach (var row in ScoreFiles.HistoryFiles(root).SelectMany(f => Csv.Parse(File.ReadAllText(f)).Skip(1)))
         {
             if (row.Length >= 5 && row[2] == method && row[3] == "publication_index" &&
                 DateOnly.TryParseExact(row[0], "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var date) &&
@@ -99,14 +85,11 @@ public sealed class SiteSources
         }
     }
 
-    /// <summary>The table has a row only when a value changes: the days between are not drawn as points.</summary>
-    private static List<HistoryPoint> FromHistoryTable(string path)
-    {
-        using var connection = DatabaseReader.Open(path);
-        return DatabaseReader.ScoreHistory(connection)
+    /// <summary>The history has a value only when it changes: the days between are not drawn as points.</summary>
+    private static List<HistoryPoint> Points(ScoreHistory history) =>
+        history.Values
             .Where(h => h.Key.Method == Scorer.MethodVersion && h.Key.Metric == "publication_index")
             .SelectMany(h => h.Value.Where(v => v.Value is not null).Select(v => new HistoryPoint(DateOnly.ParseExact(v.Date, "yyyy-MM-dd", CultureInfo.InvariantCulture), h.Key.IstatCode, v.Value!.Value)))
             .OrderBy(p => p.Date).ThenBy(p => p.IstatCode, StringComparer.Ordinal)
             .ToList();
-    }
 }

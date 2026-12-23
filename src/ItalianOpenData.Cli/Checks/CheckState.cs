@@ -129,25 +129,4 @@ public sealed class StateFile
 
         return state;
     }
-
-    /// <summary>The URLs split in 16 parts by a hash of the URL, each with the file's header.</summary>
-    public IEnumerable<KeyValuePair<string, StateFile>> Parts()
-    {
-        var parts = new SortedDictionary<string, StateFile>(StringComparer.Ordinal);
-        for (var i = 0; i < 16; i++)
-        {
-            parts[i.ToString("x", CultureInfo.InvariantCulture)] = new StateFile { SchemaVersion = SchemaVersion, UpdatedAt = UpdatedAt };
-        }
-
-        foreach (var (url, value) in Urls)
-        {
-            parts[JsonShards.HashKey(url)].Urls[url] = value;
-        }
-
-        return parts;
-    }
-
-    /// <summary>Writes the parts; one where only the time would change is left as it was.</summary>
-    public void Save(string path) =>
-        JsonShards.Write(path, Parts(), AppJsonContext.Default.StateFile, (s => s.UpdatedAt, (s, t) => s.UpdatedAt = t));
 }

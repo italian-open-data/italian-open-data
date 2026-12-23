@@ -1,5 +1,5 @@
-# Rebuilds and publishes the statistics site when code or data change on main, from what is already
-# in the repository: no request to municipal websites (that is the job of update.yml).
+# Rebuilds and publishes the statistics site when code, catalog or corrections change on main, from the latest version
+# of the database: no request to municipal websites (that is the job of update.yml).
 name: Publish site
 
 on:
@@ -9,11 +9,6 @@ on:
       - "src/**"
       - "catalog/**"
       - "corrections/**"
-      - "territories/**"
-      - "survey/**"
-      - "discoveries/**"
-      - "scores/**"
-      - "state/**"
   workflow_dispatch:
 
 permissions:
@@ -49,6 +44,11 @@ jobs:
       - if: steps.binary.outputs.cache-hit != 'true'
         name: Build the iod binary (Native AOT)
         run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
+
+      - name: Download the database
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts/download-database.sh
 
       - name: Build the site
         run: ./out/iod site

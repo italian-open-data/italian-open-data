@@ -236,7 +236,6 @@ public static partial class RepositoryLoader
         return new MunicipalityEntry
         {
             Info = municipality,
-            Directory = directory,
             RelativeDirectory = relativeDirectory,
             Datasets = datasets,
         };

@@ -16,14 +16,15 @@ public sealed class MunicipalityEntry
 {
     public required Municipality Info { get; init; }
 
-    /// <summary>Absolute path of the municipality folder.</summary>
-    public required string Directory { get; init; }
-
     /// <summary>Repository-relative path of the municipality folder, with forward slashes.</summary>
     public required string RelativeDirectory { get; init; }
 
     /// <summary>Dataset records by catalog id.</summary>
     public required IReadOnlyDictionary<string, DatasetRecord> Datasets { get; init; }
+
+    /// <summary>The same municipality with these records instead of its own.</summary>
+    public MunicipalityEntry With(IEnumerable<DatasetRecord> records) =>
+        new() { Info = Info, RelativeDirectory = RelativeDirectory, Datasets = records.ToDictionary(r => r.Expected, StringComparer.Ordinal) };
 }
 
 public static class RepoPaths
@@ -60,6 +61,10 @@ public static class RepoPaths
 
         return null;
     }
+
+    /// <summary>The folder of a municipality in the files of the repository: it follows from codes and names.</summary>
+    public static string MunicipalityFolder(string istatCode, string name, AreaRef province, AreaRef region) =>
+        $"{TerritoriesDir}/{region.IstatCode}-{Slugs.OfArea(region.Name)}/{province.IstatCode}-{Slugs.OfArea(province.Name)}/{istatCode}-{Slugs.Of(name)}";
 
     public static string Relative(string root, string path) =>
         Path.GetRelativePath(root, path).Replace('\\', '/');

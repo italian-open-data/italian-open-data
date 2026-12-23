@@ -7,15 +7,18 @@
 #                       doubling at every new failure; 6 hours for an anti-bot page or an access denied;
 #                       1 day for an address not found. robots.txt is read again only when the item gets old.
 #
+# It works on the database of the index, not on files of the repository (docs/STORAGE.md): it downloads the latest
+# version, and publishes a new one after each long step, so that a run that stops loses only the step it was in.
+#
 #   survey    the platform of each municipality, and whether a program may read the site
 #   discover  new editions in "Amministrazione trasparente", for municipalities on a platform with an adapter
 #   apply     the findings into records; records reviewed by a person are never rewritten, and a reading that
 #             finds less than an earlier one is held (both listed in one issue, "Records to review")
-#   run       the links due; then score, report and the site
+#   run       the links due; then the scores and the site
 #
 # Each step has a time budget: it starts nothing new once it is spent and saves what it did. A run that stops on
 # its budget leaves work for the next one, which GitHub keeps waiting (concurrency below) and starts as soon as
-# this one ends. A run that finds nothing due ends in a couple of minutes and commits nothing. So the index is
+# this one ends. A run that finds nothing due ends in a couple of minutes and publishes nothing. So the index is
 # always being read while there is work, and rests when there is none.
 #
 # Why each item is not up to date (and who must act) is on the site: reasons.html.
@@ -72,10 +75,10 @@ jobs:
       run:
         shell: bash # with pipefail: "iod … | tee" fails when iod fails
     outputs:
-      changed: ${{ steps.commit.outputs.changed }}
+      changed: ${{ steps.publish.outputs.changed }}
     steps:
       # The latest commit of the branch, not the one of the event: a run that waited in the queue would otherwise
-      # read stale data, and its commit would conflict with the run before it.
+      # miss the corrections merged meanwhile, and its commit would conflict with the run before it.
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref }}
@@ -98,6 +101,14 @@ jobs:
       - if: steps.binary.outputs.cache-hit != 'true'
         name: Build the iod binary (Native AOT)
         run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
+
+      - name: Download the database
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          .github/scripts/download-database.sh
+          # Every command of this run writes in the same row of the table "run".
+          echo "RUN=--run $GITHUB_RUN_ID --commit $(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       # Provinces to add are surveyed whole; their municipalities, never read, then come first in every other step.
       # They come from the "province" input or from survey/provinces-to-add.txt, which survives a run that GitHub
@@ -125,7 +136,7 @@ jobs:
                 left="$left $code"
                 continue
               fi
-              if ./out/iod survey --province "$code" | tee -a work.log; then
+              if ./out/iod survey --province "$code" $RUN | tee -a work.log; then
                 :
               else
                 echo "::error::the survey of province $code failed: the next run tries it again"
@@ -141,47 +152,86 @@ jobs:
               echo "iod: work left for the next run" >> work.log
             fi
           else
-            ./out/iod survey --max-age 30 --budget 45 | tee -a work.log
+            ./out/iod survey --max-age 30 --budget 45 $RUN | tee -a work.log
           fi
 
+      # Only from main, here and below: a run started by hand on another branch tries the whole update and publishes nothing.
+      # If a partial version cannot be published, the work goes on: the last step publishes it all, or says why not.
+      - name: Publish the survey
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALLOW_DROPS: ${{ inputs.allow_drops }}
+        run: .github/scripts/publish-database.sh partial
+
       - name: Discover the publications
-        run: ./out/iod discover --max-age 30 --budget 120 | tee -a work.log
+        run: ./out/iod discover --max-age 30 --budget 120 $RUN | tee -a work.log
 
       - name: Apply the findings
         run: |
-          ./out/iod apply | tee apply.log
+          ./out/iod apply $RUN | tee apply.log
           grep -E '^apply: (held|newer edition)' apply.log > to-review.txt || true
 
-      - name: Validate, check, score, report and build the site
-        run: ./out/iod run --max-age 7 --budget 120 | tee -a work.log
+      - name: Publish the findings
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALLOW_DROPS: ${{ inputs.allow_drops }}
+        run: .github/scripts/publish-database.sh partial
 
-      - name: Commit the results
-        id: commit
+      - name: Check the links, compute the scores and build the site
+        run: ./out/iod run --max-age 7 --budget 120 $RUN | tee -a work.log
+
+      - name: Publish the database
+        id: publish
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALLOW_DROPS: ${{ inputs.allow_drops }}
+        run: |
+          .github/scripts/publish-database.sh
+          if [ -f database/tags ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Database published: $(tail -n 1 database/tags)." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      # What a check refused to publish, for a person to look at.
+      - name: Keep the database that was not published
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: database-not-published
+          path: database/italian-open-data.sqlite
+          if-no-files-found: ignore
+          retention-days: 7
+
+      # The figures of the main page, the two short reports and the queue of the provinces: the data are in the database.
+      # These commits also keep the schedule alive, which GitHub turns off after 60 days without any.
+      - name: Commit the figures
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # The reports the program once wrote in every folder: the site has them now. Done here and not by a person, so
-          # that it never meets an update already running; from the second time there is nothing to remove.
-          git ls-files -z 'territories/README.md' 'territories/*/README.md' | xargs -0 -r git rm -q -f
-          git add survey discoveries territories observations state scores README.md README.it.md
-          if grep -q '^iod: work left for the next run' work.log; then
-            echo "Work left: the next run continues it." >> "$GITHUB_STEP_SUMMARY"
-          else
-            echo "Nothing left to do until something is due again." >> "$GITHUB_STEP_SUMMARY"
+          git add README.md README.it.md survey/README.md discoveries/README.md
+          if [ -f survey/provinces-to-add.txt ]; then
+            git add survey/provinces-to-add.txt
           fi
           if git diff --cached --quiet; then
-            echo "Nothing changed." | tee -a "$GITHUB_STEP_SUMMARY"
-            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m "Update $(date -u '+%F %H:%M') UTC"
           git pull --rebase
           git push
-          echo "changed=true" >> "$GITHUB_OUTPUT"
 
       # One issue, kept up to date, rather than one a run: the same held record is found again at every run
       # until a person looks at it. The issue is edited only when the list changes.
       - name: List the records a person should look at
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -200,7 +250,7 @@ jobs:
             exit 0
           fi
           {
-            echo "The update left these records as they were. Look at each and update it by hand:"
+            echo "The update left these records as they were. Look at each and, if it is wrong, write what you found in \`corrections/<ISTAT code>.yaml\` (see [CONTRIBUTING.md]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/main/CONTRIBUTING.md)):"
             echo
             echo "- **held**: the new reading found less than the record lists (a page that failed for a moment, or a section that moved);"
             echo "- **newer edition**: a record reviewed by a person, for which a newer period is now published."
@@ -218,11 +268,13 @@ jobs:
           fi
 
       - name: Start the next run if work is left
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
           CHAIN: ${{ inputs.chain || '0' }}
         run: |
           if ! grep -q '^iod: work left for the next run' work.log; then
+            echo "Nothing left to do until something is due again." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           if [ "$CHAIN" -ge 24 ]; then
@@ -233,7 +285,7 @@ jobs:
             -f ref="$GITHUB_REF_NAME" -f "inputs[province]=" -f "inputs[chain]=$((CHAIN + 1))"
           echo "Next run started (number $((CHAIN + 1)) in a row)." | tee -a "$GITHUB_STEP_SUMMARY"
 
-      - if: steps.commit.outputs.changed == 'true' || (github.event_name == 'workflow_dispatch' && inputs.chain == '0')
+      - if: steps.publish.outputs.changed == 'true' || (github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.chain == '0')
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
@@ -241,7 +293,7 @@ jobs:
   # The site is published only when something changed (or on a start by hand, to publish it anew).
   deploy:
     needs: update
-    if: needs.update.outputs.changed == 'true' || (github.event_name == 'workflow_dispatch' && inputs.chain == '0')
+    if: needs.update.outputs.changed == 'true' || (github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.chain == '0')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -250,51 +302,8 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v5
 
-  # The same data as an SQLite database, on GitHub Releases (docs/STORAGE.md, step 2). A job of its own, after the
-  # commit: if it fails, what was collected is already saved and the site is published all the same.
-  database:
-    needs: update
-    if: github.ref == 'refs/heads/main' && (needs.update.outputs.changed == 'true' || (github.event_name == 'workflow_dispatch' && inputs.chain == '0'))
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    permissions:
-      contents: write
-    steps:
-      # The latest commit of the branch: the one the update has just made.
-      - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.ref }}
-
-      - name: Restore the iod binary
-        id: binary
-        uses: actions/cache@v6
-        with:
-          path: |
-            out/iod
-            out/libe_sqlite3.so
-          key: iod-${{ runner.os }}-${{ hashFiles('src/**', 'global.json', 'Directory.Build.props') }}
-
-      - if: steps.binary.outputs.cache-hit != 'true'
-        uses: actions/setup-dotnet@v6
-        with:
-          global-json-file: global.json
-
-      - if: steps.binary.outputs.cache-hit != 'true'
-        name: Build the iod binary (Native AOT)
-        run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
-
-      - name: Build the database and publish it
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ALLOW_DROPS: ${{ inputs.allow_drops }}
-        run: .github/scripts/publish-database.sh
-
-      # On the data just collected: the proof that the site can be built from the database alone (docs/STORAGE.md, step 4).
-      - name: Check that the site from the database is the same
-        run: .github/scripts/compare-site.sh
-
   report-failure:
-    needs: [update, database]
+    needs: [update, deploy]
     if: failure()
     runs-on: ubuntu-latest
     steps:
@@ -303,12 +312,12 @@ jobs:
       - name: Open or update an issue
         env:
           GH_TOKEN: ${{ github.token }}
-          DATABASE: ${{ needs.database.result }}
+          DEPLOY: ${{ needs.deploy.result }}
         run: |
           title="Update failed"
-          what="The update failed"
-          if [ "$DATABASE" = failure ]; then
-            what="The data were collected and saved, but the database was not published, or the site built from it is not the same"
+          what="The update failed (what it had published before stays; a version that a check refused is among the files of the run for 7 days)"
+          if [ "$DEPLOY" = failure ]; then
+            what="The database was published, but the site was not"
           fi
           link="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number,title \

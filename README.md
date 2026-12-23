@@ -7955,14 +7955,14 @@ EVERY 2 HOURS, only what is due: never read first, then what got old, then failu
   iod apply      new editions into the records; a reading that finds less is held for a person
         │
         ▼
-territories/…/datasets/*.yaml         one record per dataset, found by the program; what people check is in corrections/ and wins
+the database                          one record per dataset, found by the program; what people check is in corrections/ and wins
         │
         ▼
   iod check      each link at least every 7 days: does it work, did it change, what format is it really
   iod score · iod site
         │
         ▼
-scores/ · GitHub Pages (English and Italian)
+GitHub Releases (the database) · GitHub Pages (English and Italian)
 ```
 
 A person is needed only where the program stops: a platform with no adapter yet (written once, it
@@ -7970,7 +7970,7 @@ reads every municipality on that platform), a dataset the adapter did not recogn
 the records the program proposed. Records reviewed by a person are never rewritten by a program.
 
 Each step has a time budget: it starts nothing new once it is spent, and the run starts the next one itself,
-which continues at once (the schedule every 2 hours is the fallback: GitHub starts scheduled runs late when busy). A run that finds nothing due ends in a couple of minutes and commits nothing. So no
+which continues at once (the schedule every 2 hours is the fallback: GitHub starts scheduled runs late when busy). A run that finds nothing due ends in a couple of minutes and publishes nothing. So no
 run gets near GitHub's time limit, however many municipalities there are: work is read as soon as it is due.
 
 A failure is tried again after a wait that depends on its reason: 1 hour for a server that did not answer
@@ -7988,7 +7988,7 @@ municipalities (province and region from the ISTAT list); from then on the updat
 were never read, run after run until they are all read.
 
 - [Roadmap](docs/ROADMAP.md): the milestones, from collecting the data to the game and the portal
-- [Storage](docs/STORAGE.md): how the data will be kept, one SQLite database for everyone (being built). The latest version is already [here to download](https://github.com/italian-open-data/italian-open-data/releases/latest)
+- [Storage](docs/STORAGE.md): how the data are kept, one SQLite database for everyone. The latest version is [here to download](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)
 - [Open points](docs/OPEN-POINTS.md): questions put aside for later
@@ -8000,14 +8000,13 @@ A single binary written in C# (.NET 10, Native AOT):
 
 | Command | |
 |---|---|
-| `iod validate` | check the catalog and every record (errors with file, line and column) |
-| `iod scaffold <istat>` | create the records to research for a municipality |
+| `iod validate` | check the catalogs and the corrections (errors with file, line and column) |
 | `iod check` | check every link politely (robots.txt, 2 s between requests to the same host, few at once to the same provider) |
 | `iod score` · `iod site` | compute scores, build the statistics site |
-| `iod run` | all of the above |
-| `iod database` | build the SQLite database into `database/`, never committed ([how the data is stored](docs/STORAGE.md)) |
+| `iod run` | check, score and site, in this order |
+| `iod extract` · `iod compare` | copy a few municipalities to a small database, to try something; compare two databases |
 | `iod discover [--province <code>]` | for municipalities on a platform with an adapter, find the editions of each dataset in their *Amministrazione trasparente* ([results](discoveries/README.md)) |
-| `iod apply` | turn the discoveries into records marked `verified_by: iod-discover`, to be reviewed by a person; records a person has verified are never touched, and a reading that finds less than the record lists is held |
+| `iod apply` | turn the discoveries into records marked `verified_by: iod-discover`, to be reviewed by a person; what people wrote in `corrections/` is never touched, and a reading that finds less than the record lists is held |
 | `iod survey [--province <code>]` | recognise the software platform of every municipality's website and *Amministrazione trasparente*, and whether a program may read them; with no option, every province already in the index ([results](survey/README.md)) |
 
 ## Licenses

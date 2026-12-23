@@ -39,25 +39,28 @@ senza limiti di spazio totale o di traffico, e le versioni vecchie si possono ca
 
 ## L'aggiornamento
 
-1. Scarica l'ultimo database; ne controlla lo SHA-256 e la versione dello schema.
-2. Carica da git il catalogo e le correzioni.
-3. Censisce, scopre, controlla i link: solo ciò che è scaduto, come oggi. Scrive solo le righe cambiate.
-4. Calcola i punteggi.
-5. Controlla il database (sotto), poi lo pubblica.
-6. Costruisce e pubblica il sito e i JSON.
+1. Scarica l'ultimo database; controlla il suo SHA-256 e la versione dello schema.
+2. Censimento, scoperta, schede, controllo dei link: solo ciò che è dovuto. Ogni comando legge tutto il database, con il
+   catalogo e le correzioni da git; aggiunge ciò che ha imparato; ricalcola i punteggi; scrive i cambiamenti in
+   `change`; e sostituisce il file con uno nuovo, riletto e controllato. Ci mette circa 30 secondi, e ogni versione
+   salvata è completa.
+3. Confronta la versione nuova con quella pubblicata (sotto), poi la pubblica.
+4. Costruisce e pubblica il sito.
 
 Due aggiornamenti non girano mai insieme: lo impedisce già il gruppo `concurrency` del workflow.
 
 **Un giro può durare più di 4 ore**, quindi pubblica anche dopo ogni passo lungo (censimento, scoperta, link). Un giro
-che si ferma perde solo il passo in cui era.
+che si ferma perde solo il passo in cui era; uno che finisce cancella le sue versioni parziali. Una versione rifiutata da
+un controllo resta tra i file del giro per 7 giorni.
 
 ### Controlli prima di pubblicare
 
 Se uno fallisce, la pubblicazione si ferma, la versione precedente resta l'ultima e si apre una segnalazione:
 
 - `PRAGMA integrity_check` e `PRAGMA foreign_key_check` non trovano niente;
-- fino al passaggio (passo 4), il database riletto è uguale ai file, campo per campo: comuni, schede, ricognizione,
-  ricerche, link, punteggi e il loro storico. Anche i punteggi ricalcolati dal database sono gli stessi;
+- il database riletto è uguale a ciò che il programma aveva in memoria, campo per campo: comuni, schede, censimento,
+  scoperte, link, punteggi e il loro storico. Anche i punteggi ricalcolati dal database sono gli stessi;
+- nessun altro ha pubblicato una versione nel frattempo;
 - non manca nessun comune, e la versione dello schema è la stessa;
 - schede, documenti e link non sono calati di più del 5% rispetto alla versione precedente. Una persona può permettere
   un calo maggiore, per un giro avviato a mano (*Actions → Update → Run workflow*, "allow_drops").
@@ -75,9 +78,8 @@ Il 5% è un valore di partenza, da regolare durante la prova.
   cancellano insieme al loro tag.
 - Le release del codice, se ce ne saranno, non vanno segnate come ultime.
 
-GitHub spegne i workflow programmati di un repository pubblico dopo 60 giorni senza attività. Quando l'aggiornamento
-non salverà più dati in git, servirà un'altra attività: basta un breve riassunto mensile salvato in git
-(`history/2026-12.md`), che è anche una storia leggibile da chiunque.
+GitHub spegne i workflow programmati di un repository pubblico dopo 60 giorni senza attività. L'aggiornamento salva
+ancora in git pochi numeri (la pagina principale, due brevi rapporti): conta come attività.
 
 ## Le correzioni
 
@@ -108,7 +110,8 @@ datasets:
   oggi una scheda verificata.
 - **Non nasconde le novità.** Se il programma trova un periodo più recente, la correzione resta e finisce nell'elenco
   delle schede da rivedere.
-- **Togliendola**, la scheda torna al programma dall'aggiornamento successivo.
+- **Togliendola**, la scheda torna al programma dall'aggiornamento successivo. Un campo del comune tiene il valore che
+  aveva, finché non lo cambia il programma o un'altra correzione.
 
 Le prime correzioni sono le 63 schede verificate a dicembre (Foggia, Cerignola, Stornara) e i campi scritti a mano sugli
 stessi tre comuni.
@@ -149,7 +152,17 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `score_history`, `change` | La storia: solo ciò che è cambiato |
 
 Un dato senza riga in `record` è ancora da verificare: i modelli vuoti spariscono. Ogni controllo aggiorna
-`link.last_checked_at`; `change` riceve una riga solo quando cambia l'esito o il contenuto.
+`link.last_checked_at`; `change` riceve una riga solo quando qualcosa è diverso:
+
+| `entity` | `field` | Quando |
+|---|---|---|
+| `survey` | `result`, `transparency_platform` | Dal secondo censimento di un comune |
+| `edition` | `period` | Un periodo comparso o sparito tra due letture riuscite entrambe |
+| `record` | `status`, `period` (l'ultimo), `origin` | Una scheda che compare ha solo lo stato |
+| `link` | `outcome`, `sha256` | Dal secondo controllo di un link; il contenuto solo quando si conoscono tutti e due |
+
+Una riga appartiene a un aggiornamento, in `run`; quelle di prima del passaggio non ne hanno. Un aggiornamento senza
+`finished_at` si è fermato a metà: ciò che aveva pubblicato resta.
 
 ### Versioni dello schema
 
@@ -164,7 +177,7 @@ Le tabelle e le colonne sono il contratto pubblico (vedi *Decisione: l'indice re
 
 ## Il peso
 
-Misurato il 2026-12-22 con `iod database`, su tutti i dati del repository. Ci mette circa 30 secondi.
+Misurato il 2026-12-22 su tutti i dati del repository. Ci mette circa 30 secondi.
 
 | | Database | Compresso |
 |---|---|---|
@@ -193,21 +206,15 @@ I siti GitHub Pages arrivano a 1 GB, e il 21 dicembre il sito era di 279 MB: i J
 | # | Passo | Fatto quando | Stato |
 |---|---|---|---|
 | 1 | Questo documento | È unito a `main` | fatto, 2026-12-22 |
-| 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | in corso dal 2026-12-22 |
-| 3 | Confrontare il database con i file, a ogni aggiornamento | Una settimana senza differenze in conteggi, schede, link e punteggi | in corso dal 2026-12-22 |
-| 4 | Il passaggio: l'aggiornamento scrive nel database; sito e punteggi lo leggono; le correzioni si leggono da `corrections/` | Il sito è uguale prima e dopo | fatte due parti di tre (sotto) |
+| 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | fatto, 2026-12-22 (settimana abbreviata) |
+| 3 | Confrontare il database con i file, a ogni aggiornamento | Una settimana senza differenze in conteggi, schede, link e punteggi | fatto, 2026-12-23 (settimana abbreviata) |
+| 4 | Il passaggio: l'aggiornamento scrive nel database; sito e punteggi lo leggono; le correzioni si leggono da `corrections/` | Il sito è uguale prima e dopo | fatto, 2026-12-23 |
 | 5 | Pulizia: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` e `survey/latest.json` escono da git | L'aggiornamento non salva più dati in git | da fare |
 
-Il passo 4 si fa in tre parti:
+Il passo 4 è stato fatto in tre parti: il sito e i suoi punteggi dal database, uguale su tutti i 15.803 file a quello
+costruito dai file; le correzioni in file propri; la raccolta che scrive nel database. Prima dell'ultima, tutte le 29.592
+schede del programma sono state rifatte dalle scoperte dal vecchio programma e dal nuovo, ed erano uguali.
 
-1. **Il sito e i suoi punteggi dal database** (`iod site --database <file>`). Dopo ogni aggiornamento, e a ogni modifica
-   del codice, il sito si costruisce due volte, dai file e dal database, e ogni pagina deve essere uguale. Quello
-   pubblicato è ancora quello dai file: cambia con la terza parte.
-2. **Le correzioni** in file propri, `corrections/<istat>.yaml`.
-3. **La raccolta scrive nel database**, che diventa la fonte.
-
-- Durante i passi 1–3 si può lavorare agli adattatori. Il passo 4 tocca lo stesso codice (caricare, applicare,
-  controllare), quindi in quel momento nessun altro dovrebbe modificarlo.
 - Prima del passo 5 i file vecchi si salvano una volta in una release: il passaggio si può annullare.
 - `survey/provinces-to-add.txt`, la coda, resta in git: la scrivono le persone.
 - Il README principale oggi elenca tutti i comuni: diventa breve, e la classifica resta sul sito.

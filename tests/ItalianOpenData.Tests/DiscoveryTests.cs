@@ -391,12 +391,22 @@ public class ParsecFileUrlTests
     }
 
     [Fact]
-    public void Finding_the_same_thing_again_changes_no_record_but_a_new_publication_date_does()
+    public void Finding_the_same_thing_again_changes_no_record_but_a_new_file_does()
     {
-        const string before = "curation:\n  verified_on: 2026-12-16\n  notes: \"Proposed by iod discover on 2026-12-16: not reviewed\"\nissued: 2026-10-22\n";
-        Assert.True(DiscoveryApplier.SameButForDates(before, before.Replace("2026-12-16", "2026-12-17")));
-        Assert.False(DiscoveryApplier.SameButForDates(before, before.Replace("2026-10-22", "2026-11-30")));
+        var before = Record("2026-12-16", "https://e.org/a.pdf");
+        Assert.True(DiscoveryApplier.SameButForDates(before, Record("2026-12-17", "https://e.org/a.pdf")));
+        Assert.False(DiscoveryApplier.SameButForDates(before, Record("2026-12-17", "https://e.org/b.pdf")));
+
+        static DatasetRecord Record(string date, string url) => new()
+        {
+            Expected = "A01",
+            Status = DatasetStatus.Published,
+            File = "071020/A01",
+            Editions = [new Edition { Period = new Period(PeriodKind.Year, 2026, 0), Distributions = [new Distribution(url, "PDF")] }],
+            Curation = new Curation(DiscoveryApplier.MachineCurator, DateOnly.ParseExact(date, "yyyy-MM-dd", CultureInfo.InvariantCulture), $"Found. Proposed by iod discover on {date}: not reviewed by a person yet."),
+        };
     }
+
     [Theory]
     [InlineData("2027", null)] // a new edition: the record is rewritten
     [InlineData("2026", null)] // the same: rewritten (or left alone when only dates differ)

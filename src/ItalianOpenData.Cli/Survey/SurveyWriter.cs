@@ -44,14 +44,6 @@ public static class SurveyWriter
         };
     }
 
-    public static void Save(string root, SurveyFile file)
-    {
-        var path = Path.Combine(root, LatestFile);
-        Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-        var json = JsonSerializer.Serialize(file, AppJsonContext.Default.SurveyFile);
-        File.WriteAllText(path, json + "\n", new UTF8Encoding(false));
-    }
-
     public static string WriteReport(string root, SurveyFile file, PlatformCatalog platforms)
     {
         var path = Path.Combine(root, ReportFile);

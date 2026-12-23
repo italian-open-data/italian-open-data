@@ -198,31 +198,4 @@ public class CheckerTests
         var result = await Run(server, editions: ("2024", "https://e.org/24.csv", "CSV"));
         Assert.Equal("network_error", result.State.Urls["https://e.org/24.csv"].Outcome);
     }
-
-    [Fact]
-    public async Task Observation_log_gets_one_row_per_reference()
-    {
-        var root = Path.Combine(Path.GetTempPath(), "iod-test-" + Guid.NewGuid().ToString("N"));
-        try
-        {
-            var server = new FakeServer(_ => Text("a;b\n1;2\n"));
-            var result = await Run(server, editions: [("2024", "https://e.org/24.csv", "CSV"), ("2025", "https://e.org/25.csv", "CSV")]);
-
-            var path = ObservationLog.Append(root, result, new StateFile(), "0.1");
-            ObservationLog.Append(root, result, new StateFile(), "0.1");
-
-            Assert.EndsWith(Path.Combine("observations", "2026", "12", "21.csv"), path, StringComparison.Ordinal);
-            var rows = ItalianOpenData.Util.Csv.Parse(File.ReadAllText(path));
-            Assert.Equal(ObservationLog.Header, rows[0]);
-            Assert.Equal(5, rows.Count); // header written once, 2 rows per run
-            Assert.Equal("2026-12-21T03:17:00Z", rows[1][0]);
-        }
-        finally
-        {
-            if (Directory.Exists(root))
-            {
-                Directory.Delete(root, recursive: true);
-            }
-        }
-    }
 }

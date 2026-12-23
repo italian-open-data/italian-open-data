@@ -79,21 +79,16 @@ italian-open-data/
 ├── catalog/
 │   └── expected.yaml
 ├── corrections/071020.yaml …                       what people have checked: it wins over the program
-├── territories/
-│   └── 16-puglia/071-foggia/071020-cerignola/
-│       ├── municipality.yaml
-│       └── datasets/A01-budget-forecast.yaml …    one file per catalog entry
-├── observations/2026/12/19.csv                    GENERATED, append-only, one file per day
-├── state/latest/0.json … f.json                   GENERATED, rewritten (URLs in 16 parts)
-├── scores/latest/072.json · scores/history/2026-12-19.csv   GENERATED (one per province · one per day)
+├── survey/provinces-to-add.txt                    the queue of the provinces to add
 ├── src/ItalianOpenData.Cli/                       the `iod` tool (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
 └── .github/workflows/ci.yml · update.yml · site.yml
 ```
 
-Folder names carry the ISTAT codes (`16-puglia/071-foggia/071020-cerignola`), so they stay
-unambiguous and sort naturally. Every municipality has **one file per catalog entry, even when
-the data is missing**: the file means "we looked for it". `iod scaffold <istat>` creates them.
+What the program collects is not in git: it is in one SQLite database, published on GitHub Releases at every update.
+Its tables, and why, are in [STORAGE.md](STORAGE.md). (The folders `territories/`, `discoveries/`, `scores/`, `state/`
+and `observations/` are the old form of the same data: no longer read, they will leave the repository.) A dataset with
+no record is still to be looked for.
 
 ### 5.2 Two kinds of time
 
@@ -102,8 +97,8 @@ Every piece of information has two different dates, kept apart:
 1. **Reference period**: the time the data refers to (2024 budget, Q3 2026 payments). It goes
    **inside** the dataset record, as a list of `editions` (`"2024"`, `"2024-S1"`, `"2024-Q3"`,
    `"2024-11"`, `current`).
-2. **Check date**: when we looked and what we found. It goes in the **observation log**, split by
-   day (`observations/2026/12/19.csv`) so files stay small.
+2. **Check date**: when we looked and what we found. It goes in the database: the last
+   check of each link, and a row in `change` every time something turned out different.
 
 ### 5.3 Copying data (exception)
 
@@ -145,7 +140,7 @@ clean file is under 50 MB. The pilot aims for **zero or one** copy.
    `available` in `catalog/platforms.yaml`. The survey prefers the transparency address a record
    already holds, and never takes the albo pretorio for the transparency section. Together they found
    an edition for 183 of 240 dataset searches (20 municipalities) with no human help; on Foggia, where the pilot was
-   researched by hand, they find 11 of the 12 datasets the pilot found. Their output is a list of proposals (`discoveries/`);
+   researched by hand, they find 11 of the 12 datasets the pilot found. Their output is a list of proposals;
    **`iod apply`** writes them as records signed `verified_by: iod-discover`, so that anyone can tell
    a machine proposal from a record a person has checked. A person reviews them and puts their own
    name there; `iod apply` never overwrites a record a person has verified. For datasets whose publications name people (grants, A05) only
@@ -212,8 +207,8 @@ Alongside it, pages that make everything we hold readable without opening JSON o
 - **rankings**: the category A score of the municipalities fully researched, one ranking per size
   class, where the points are lost, formats and the good examples (rules in
   [METHODOLOGY.md](METHODOLOGY.md#rankings));
-- **the platform survey** (`survey/latest.json`), with a filter;
-- **the discoveries** (`discoveries/latest/`, one file per province): the latest period found for every dataset, and the
+- **the platform survey**, with a filter;
+- **the discoveries**: the latest period found for every dataset, and the
   details; titles of publications that name people are never shown, only their number;
 - **broken links**: every link that failed at the last check, with since when.
 
@@ -234,15 +229,15 @@ C# on **.NET 10 (LTS)**, published with **Native AOT** as a single `linux-x64` b
 
 | Command | What it does |
 |---|---|
-| `iod validate` | checks catalog, municipalities and records; errors with file, line and column |
-| `iod scaffold <istat>` | creates a `to_verify` record for each missing catalog entry |
-| `iod check` | checks every link, appends to the log, updates the state |
+| `iod validate` | checks the catalogs and the corrections; errors with file, line and column |
+| `iod check` | checks every link |
 | `iod score` | computes the scores and their history |
 | `iod site` | builds the statistics site into `site/` |
-| `iod run` | all of the above, in order |
-| `iod survey` | recognises the platforms of municipalities (`--province 071`, `--istat 071020`); writes `survey/` |
-| `iod discover` | reads the transparency sections of municipalities with an adapter; writes proposals to `discoveries/` |
-| `iod apply` | turns the proposals into records (`verified_by: iod-discover`), creating new municipalities' folders; never touches records verified by a person |
+| `iod run` | check, score and site, in order |
+| `iod survey` | recognises the platforms of municipalities (`--province 071`, `--istat 071020`), and adds to the index the municipalities it lacks |
+| `iod discover` | reads the transparency sections of municipalities with an adapter and keeps what it finds as proposals |
+| `iod apply` | turns the proposals into records (`verified_by: iod-discover`); never touches what people wrote in `corrections/` |
+| `iod extract` · `iod compare` | copies a few municipalities to a small database, to try something; compares two databases |
 
 AOT-safe libraries only: YamlDotNet's node model (no reflection), `System.Text.Json` source
 generation, the built-in `HttpClient`. AOT and trimming warnings fail the build.
@@ -256,9 +251,9 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → commit and publish the site only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
-| `ci.yml` | every push and pull request | tests, AOT build, `iod validate` |
-| `site.yml` | every push to `main` that changes code or data + manual start | `iod site` → publish the site, from the data already in the repository (no request to municipal websites) |
+| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
+| `ci.yml` | every push and pull request | tests, AOT build, `iod validate`, and a try on the published database |
+| `site.yml` | every push to `main` that changes code, catalog or corrections + manual start | `iod site` → publish the site, from the latest database (no request to municipal websites) |
 
 Politeness towards public servers: a `User-Agent` naming the project and linking the repository;
 `robots.txt` respected; at most **one request every 2 seconds per host**, at most **3 at once to the

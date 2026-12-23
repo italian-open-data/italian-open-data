@@ -1,3 +1,5 @@
+using ItalianOpenData.Loading;
+
 namespace ItalianOpenData.Survey;
 
 /// <summary>
@@ -33,7 +35,7 @@ public static class OfficialAddress
 
         if (province is not null)
         {
-            var hyphens = Scaffold.AreaSlug(name);
+            var hyphens = Slugs.OfArea(name);
             foreach (var host in new[] { hyphens.Replace("-", string.Empty, StringComparison.Ordinal), hyphens }.Distinct().Select(n => $"comune.{n}.{province.ToLowerInvariant()}.it"))
             {
                 others.Add(new Uri($"https://www.{host}/"));

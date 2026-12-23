@@ -33,13 +33,13 @@ commits what changed. Data with errors and gaps is fine, as long as every gap sa
 
 How to keep the collections so they are easy to get and explore.
 
-- **Today:** YAML records (236,790 files, about 200 MB of content that take 1.1 GB on disk) and JSON split by province.
-  The git history grows with every update.
+- **Before:** YAML records (236,790 files, about 200 MB of content that take 1.1 GB on disk) and JSON split by province.
+  The git history grew with every update.
 - **Decided on 2026-12-22:** one **SQLite database** is the source of the collected data. The update writes it and
   publishes it on GitHub Releases, never in git. Code, catalog and people's corrections stay in git as text. The site
   and one JSON per municipality are built from the database. The design, the schema and the steps are in
   [STORAGE.md](STORAGE.md).
-- **Left:** build the database next to today's files, compare the two, switch, clean up.
+- **Done:** the update works on the database and publishes it (2026-12-23). **Left:** take the old files out of git.
 - **Done when:** the update commits no data, and the site, scores and downloads come from the database.
 
 ## 3. The GitHub page
