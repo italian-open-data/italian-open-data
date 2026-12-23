@@ -15,4 +15,4 @@ transparency_section: https://stornara.trasparenza-valutazione-merito.it/web/tra
 open_data_portal: null
 federated_catalogs: []
 services:
-  urban_public_transport: false   # verified 2026-12-16: no urban bus service
+  urban_public_transport: null   # not checked by the program

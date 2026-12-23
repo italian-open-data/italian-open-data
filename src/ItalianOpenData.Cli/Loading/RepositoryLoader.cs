@@ -47,7 +47,7 @@ public static partial class RepositoryLoader
             }
         }
 
-        return new Repository { Root = root, Catalog = catalog, Municipalities = municipalities };
+        return new Repository { Root = root, Catalog = catalog, Municipalities = Corrections.Apply(root, catalog, municipalities, diagnostics) };
     }
 
     internal static Catalog? LoadCatalog(string root, Diagnostics diagnostics)
@@ -180,29 +180,11 @@ public static partial class RepositoryLoader
         var province = ParseArea(map.Map("province", required: true), withCode: true);
         var region = ParseArea(map.Map("region", required: true), withCode: false);
         var sizeClass = map.Enum<SizeClass>("size_class", required: true);
-        var populationMap = map.Map("population");
-        Population? population = null;
-        if (populationMap is not null)
-        {
-            var value = populationMap.Int("value", required: true);
-            var year = populationMap.Int("year", required: true);
-            var source = populationMap.String("source");
-            populationMap.ReportUnknownKeys();
-            if (value is not null && year is not null)
-            {
-                population = new Population(value.Value, year.Value, source);
-            }
-        }
-
+        var population = ParsePopulation(map);
         var website = Url(map, "website");
         var transparency = Url(map, "transparency_section");
         var portal = Url(map, "open_data_portal");
-        var federated = map.StringList("federated_catalogs");
-        foreach (var url in federated.Where(u => !IsHttpUrl(u)))
-        {
-            map.Error(map.MarkOf("federated_catalogs"), $"'{url}' is not a valid http(s) URL");
-        }
-
+        var federated = ParseFederated(map);
         var services = map.BoolMap("services");
         map.ReportUnknownKeys();
 
@@ -260,6 +242,31 @@ public static partial class RepositoryLoader
         };
     }
 
+    internal static Population? ParsePopulation(YamlMap map)
+    {
+        if (map.Map("population") is not { } population)
+        {
+            return null;
+        }
+
+        var value = population.Int("value", required: true);
+        var year = population.Int("year", required: true);
+        var source = population.String("source");
+        population.ReportUnknownKeys();
+        return value is null || year is null ? null : new Population(value.Value, year.Value, source);
+    }
+
+    internal static IReadOnlyList<string> ParseFederated(YamlMap map)
+    {
+        var federated = map.StringList("federated_catalogs");
+        foreach (var url in federated.Where(u => !IsHttpUrl(u)))
+        {
+            map.Error(map.MarkOf("federated_catalogs"), $"'{url}' is not a valid http(s) URL");
+        }
+
+        return federated;
+    }
+
     private static Dictionary<string, DatasetRecord> LoadDatasets(
         string root, string municipalityDirectory, Municipality municipality, Catalog catalog, Diagnostics diagnostics)
     {
@@ -304,9 +311,10 @@ public static partial class RepositoryLoader
         return map is null ? null : ParseDataset(map, relativeFile, municipality, catalog);
     }
 
-    internal static DatasetRecord? ParseDataset(YamlMap map, string relativeFile, Municipality municipality, Catalog catalog)
+    /// <param name="correctedId">In a correction, the dataset it is written under: there is no "expected" field, and the file has another name.</param>
+    internal static DatasetRecord? ParseDataset(YamlMap map, string relativeFile, Municipality municipality, Catalog catalog, string? correctedId = null)
     {
-        var expectedId = map.String("expected", required: true);
+        var expectedId = correctedId ?? map.String("expected", required: true);
         var status = map.Enum<DatasetStatus>("status", required: true);
         var holder = map.String("holder");
         var landingPage = Url(map, "landing_page");
@@ -318,7 +326,7 @@ public static partial class RepositoryLoader
             map.Error(map.MarkOf("expected"), $"'{expectedId}' is not in the catalog");
         }
 
-        if (expectedId is not null)
+        if (expectedId is not null && correctedId is null)
         {
             var fileName = Path.GetFileNameWithoutExtension(relativeFile);
             if (fileName != expectedId && !fileName.StartsWith(expectedId + "-", StringComparison.Ordinal))
@@ -397,7 +405,7 @@ public static partial class RepositoryLoader
                 var known = municipality.Services.TryGetValue(flag, out var applies);
                 if (known && applies == false && status != DatasetStatus.NotApplicable)
                 {
-                    map.Warning(map.MarkOf("status"), $"municipality.yaml says '{flag}: false', so this dataset is treated as not_applicable");
+                    map.Warning(map.MarkOf("status"), $"the municipality has '{flag}: false', so this dataset is treated as not_applicable");
                 }
             }
             else if (status == DatasetStatus.NotApplicable)
@@ -417,7 +425,7 @@ public static partial class RepositoryLoader
             Editions = editions,
             OtherSources = otherSources,
             Curation = curation,
-            File = relativeFile,
+            File = correctedId is null ? relativeFile : $"{relativeFile} {correctedId}",
         };
     }
 
@@ -497,7 +505,7 @@ public static partial class RepositoryLoader
         return istat is null || name is null ? null : new AreaRef(istat, name, code);
     }
 
-    private static string? Url(YamlMap map, string key, bool required = false)
+    internal static string? Url(YamlMap map, string key, bool required = false)
     {
         var value = map.String(key, required);
         if (value is not null && !IsHttpUrl(value))

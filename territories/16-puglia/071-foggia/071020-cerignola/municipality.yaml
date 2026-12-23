@@ -15,4 +15,4 @@ transparency_section: https://cerignola.halleyweb.it/zf/index.php/trasparenza  #
 open_data_portal: null
 federated_catalogs: []
 services:
-  urban_public_transport: true
+  urban_public_transport: null   # not checked by the program

@@ -84,7 +84,7 @@ public static class DatabaseReader
                 Editions = Editions(listed.Where(f => f.Publisher is null)),
                 OtherSources = listed.Where(f => f.Publisher is not null).Select(f => new OtherSource(f.Publisher!, f.Url!, f.Format)).ToList(),
                 Curation = new Curation(verifiedBy, verifiedOn, r.TextOrNull(10)),
-                File = $"{istat}/{id}",
+                File = r.Text(2) == "program" ? $"{istat}/{id}" : $"{Corrections.Folder}/{istat}.yaml {id}",
             };
         }
 

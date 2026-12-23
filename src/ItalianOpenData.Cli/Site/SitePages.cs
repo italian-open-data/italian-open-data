@@ -142,8 +142,8 @@ public static class SitePages
         {
             b.Append(CultureInfo.InvariantCulture, $"<section class=\"card\"><p><span class=\"badge st-machine\">{L.T("to review", "da rivedere")}</span> ");
             b.Append(L.T(
-                $"{machine} records of this municipality were found automatically by the platform adapters and have not been reviewed by a person yet. They are marked below; reviewing one means opening its links, checking the periods and putting your name in <span class=\"mono\">verified_by</span>.</p></section>",
-                $"{machine} schede di questo comune sono state trovate in automatico dagli adattatori e non sono ancora state riviste da una persona. Sono segnate qui sotto; rivederne una vuol dire aprirne i link, controllare i periodi e mettere il proprio nome in <span class=\"mono\">verified_by</span>.</p></section>"));
+                $"{machine} records of this municipality were found automatically by the platform adapters and have not been reviewed by a person yet. They are marked below; reviewing one means opening its links, checking the periods and writing it, with your name, in <span class=\"mono\">corrections/{E(m.IstatCode)}.yaml</span>.</p></section>",
+                $"{machine} schede di questo comune sono state trovate in automatico dagli adattatori e non sono ancora state riviste da una persona. Sono segnate qui sotto; rivederne una vuol dire aprirne i link, controllare i periodi e scriverla, con il proprio nome, in <span class=\"mono\">corrections/{E(m.IstatCode)}.yaml</span>.</p></section>"));
         }
 
         // What to fix, as in the municipality's README

@@ -7955,7 +7955,7 @@ EVERY 2 HOURS, only what is due: never read first, then what got old, then failu
   iod apply      new editions into the records; a reading that finds less is held for a person
         │
         ▼
-territories/…/datasets/*.yaml         one record per dataset (found by a program or by a person)
+territories/…/datasets/*.yaml         one record per dataset, found by the program; what people check is in corrections/ and wins
         │
         ▼
   iod check      each link at least every 7 days: does it work, did it change, what format is it really

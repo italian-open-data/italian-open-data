@@ -1,0 +1,428 @@
+# yaml-language-server: $schema=../schema/corrections.schema.json
+# Foggia: what people have checked. It wins over what the program finds (CONTRIBUTING.md).
+istat_code: "071024"
+municipality:
+  website: https://www.comune.foggia.it
+  transparency_section: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativa.aspx?P=6700
+  services:
+    urban_public_transport: true
+datasets:
+  A01:  # Budget forecast (Bilancio di previsione)
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=384
+    license: null
+    documented: true
+    editions:
+      - period: "2026"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=14074
+            declared_format: ZIP
+      - period: "2025"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=8236
+            declared_format: PDF
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=8237
+            declared_format: PDF
+      - period: "2024"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=4476
+            declared_format: PDF
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=4477
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Budgets 2020-2022 to 2026-2028 are online. 2026-2028 is a single ZIP; 2025 and 2024 as revenue and expenditure PDFs. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A02:  # Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=384
+    license: null
+    documented: true
+    editions:
+      - period: "2025"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=15523
+            declared_format: ZIP
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=15520
+            declared_format: PDF
+      - period: "2024"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=8481
+            declared_format: PDF
+      - period: "2023"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=4895
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Financial statements 2020-2025 online; 2025 approved by DCC 74 of 22/06/2026. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A03:  # Payments data (Dati sui pagamenti)
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=401
+    license: null
+    documented: true
+    editions:
+      - period: "2026-Q3"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=16467
+            declared_format: PDF
+      - period: "2026-Q2"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=15517
+            declared_format: PDF
+      - period: "2026-Q1"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=15516
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Quarterly payments data up to 2026-Q3 (published 07/10/2026), PDF only. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A04:  # Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=405
+    license: null
+    documented: true
+    editions:
+      - period: "2026-Q3"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=16466
+            declared_format: PDF
+      - period: "2026-Q2"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=15515
+            declared_format: PDF
+      - period: "2026-Q1"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=13891
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Quarterly and annual indicators from 2016 to 2026-Q3, PDF only. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A05:  # Grants, subsidies and economic benefits (Sovvenzioni, contributi, sussidi e vantaggi economici)
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=381
+    license: null
+    documented: true
+    editions:
+      - period: "2026"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=15868
+            declared_format: PDF
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=16890
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        'Atti di concessione' holds only two 2026 determinations (school textbooks, youth council), PDF; no register of beneficiaries in tabular form and nothing for earlier years. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A06:  # Staff headcount and cost (Dotazione organica e costo del personale)
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=317
+    license: null
+    documented: true
+    editions:
+      - period: "2025"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=14756
+            declared_format: PDF
+      - period: "2024"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=10883
+            declared_format: PDF
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=9260
+            declared_format: PDF
+      - period: "2023"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=6129
+            declared_format: PDF
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=9259
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Conto annuale tables (staff establishment) 2020-2024 and permanent staff cost 2022-2025, PDF. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A07:  # Staff absence rates (Tassi di assenza del personale)
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=322
+    license: null
+    documented: true
+    editions:
+      - period: "2026-Q3"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=16426
+            declared_format: PDF
+      - period: "2026-Q2"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=16425
+            declared_format: PDF
+      - period: "2026-Q1"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=13961
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Monthly rates for 2023-2024, quarterly from 2025, up to 2026-Q3. PDF only. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A08:  # Real estate and asset management (Beni immobili e gestione del patrimonio)
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=387
+    license: null
+    documented: true
+    editions:
+      - period: "2025"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=14741
+            declared_format: ODS
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=14742
+            declared_format: ODS
+      - period: "2024"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=6783
+            declared_format: ODS
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=6780
+            declared_format: ODS
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Lists of municipal buildings and land as ODS spreadsheets (as of 31/12/2025 and 30/11/2024); also lists of assets confiscated from organised crime. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A09:  # Public works programme (Opere pubbliche (programma triennale))
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=410
+    license: null
+    documented: true
+    editions:
+      - period: "2026"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=13884
+            declared_format: PDF
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=13883
+            declared_format: PDF
+      - period: "2025"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=7605
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Three-year public works programme 2026-2028 (standard ministerial schedules, PDF) and 2025-2027 with its updates. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A10:  # Town planning (Pianificazione e governo del territorio)
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=412
+    license: null
+    documented: true
+    editions:
+      - period: "current"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=539
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        PRG (general town plan) documents and maps, the coastal plan (PCT, 2025) and the urban mobility plan, PDF only; no GIS layers (SHP/GeoJSON). Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A11:  # Environmental information (Informazioni ambientali)
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=439
+    license: null
+    documented: true
+    editions:
+      - period: "current"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=503
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Only 'Misure incidenti sull'ambiente' has content (e.g. the 2013 acoustic zoning plan, PDF); 'Stato dell'ambiente', 'Fattori inquinanti' and the other sub-sections are empty. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  A12:  # Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/trasparenzaamministrativadocs.aspx?CP=332
+    license: null
+    documented: true
+    editions:
+      - period: "2026"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=16415
+            declared_format: ZIP
+      - period: "2025"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=8555
+            declared_format: PDF
+      - period: "2024"
+        distributions:
+          - url: https://portalehypersic.comune.foggia.it/cmsfoggia/portale/trasparenza/getfile.aspx?ref=5458
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        PIAO 2024-2026, 2025-2027 and 2026-2028 (the latter as ZIP, published 01/10/2026), in 'Performance > Piano della Performance'. Section page describes the content and shows a last-update date per item (documented: true). The portal offers a CSV/XML export of the section's item list, not of the data itself.
+  B01:  # Urban public transport timetables and stops (Trasporto pubblico urbano - orari e fermate)
+    status: published
+    holder: ATAF S.p.A.
+    landing_page: https://www.ataf.fg.it/?page_id=1064
+    license: null
+    documented: false
+    editions:
+      - period: "current"
+        distributions:
+          - url: https://www.ataf.fg.it/wp-content/uploads/2026/08/ORARIO_2_aggiornato_7_settembre_2026.pdf
+            declared_format: PDF
+          - url: https://www.ataf.fg.it/wp-content/uploads/2026/07/RETE-SCOLASTICA-2026-2027.pdf
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Urban buses run by ATAF S.p.A. (municipal company). Timetables and network maps are PDF (winter timetable updated 7 September 2026); stop times only through a web app (ssl.autoroute.it). No GTFS found on the ATAF site, dati.puglia.it or dati.gov.it.
+  B02:  # Urban public transport real-time positions (Trasporto pubblico urbano - posizioni in tempo reale)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        ATAF shows bus positions in a web app ('Dov'è il mio bus', ssl.autoroute.it) but publishes no open real-time feed (GTFS-RT or API).
+  B03:  # Waste collection calendar and zones (Raccolta rifiuti - calendario e zone)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Waste collection is run by AMIU Puglia. The ARERA transparency page (infoserviziorifiuti.it/puglia-foggia) links a 'raccolta e trasporto' PDF on globaluserfiles.com and the AMIU page amiupuglia.it/foggia/servizi/servizi-di-spazzamento-e-raccolta/; neither could be opened from the census environment. The municipal website's calendar page says 'Il Servizio non è disponibile'.
+  B04:  # Municipal facilities (offices, sports facilities, libraries) (Strutture comunali (uffici, impianti sportivi, biblioteche))
+    status: published
+    holder: Comune di Foggia
+    landing_page: https://www.comune.foggia.it/it/point-of-interests
+    license: null
+    documented: false
+    editions:
+      - period: "current"
+        distributions:
+          - url: https://www.comune.foggia.it/it/point-of-interests
+            declared_format: HTML
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        The 'Luoghi' page lists about 17 places, mostly cultural (palaces, museums, parks, auditoriums); no sports facilities, schools or offices. HTML only.
+  B05:  # Parking, limited traffic zones and disabled parking spaces (Parcheggi, ZTL e stalli per disabili)
+    status: published
+    holder: GPS - Foggia Parcheggi / ATAF S.p.A.
+    landing_page: https://foggiaparcheggi.it/tariffe-e-orari/
+    license: null
+    documented: false
+    editions:
+      - period: "current"
+        distributions:
+          - url: https://foggiaparcheggi.it/tariffe-e-orari/
+            declared_format: HTML
+          - url: https://www.ataf.fg.it/wp-content/uploads/2023/07/PLANIMETRIA-ZONE-SOSTA-RESIDENTI-1.pdf
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Paid parking is run by GPS (Foggia Parcheggi) and ATAF: rates and hours as a web page, residents' parking zones as a 2023 PDF map. No machine-readable data on parking areas or ZTL.
+  B06:  # Public defibrillators (AED) (Defibrillatori (DAE) pubblici)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No list of defibrillators found on the municipal website (Luoghi, Servizi). The site search needs JavaScript, so this check is not exhaustive.
+  B07:  # Events and culture (Eventi e cultura)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        The events page says 'In questo momento non sono previsti eventi' and the events RSS feed (/it/eventi/feed) has no items, although the news section announces Christmas events.
+  B08:  # Public Wi-Fi hotspots (Wi-Fi pubblico)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No public Wi-Fi information found on the municipal website. The site search needs JavaScript, so this check is not exhaustive.
+  B09:  # Markets and fairs (Mercati e fiere)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No markets or fairs information found on the municipal website (Luoghi, Imprese e Commercio). The site search needs JavaScript, so this check is not exhaustive.

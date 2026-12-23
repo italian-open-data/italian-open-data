@@ -35,7 +35,7 @@
 | `to_verify` | non ancora cercato | no, ma abbassa l'avanzamento del censimento |
 | `unreadable` | non censito perché il sito è chiuso ai client automatici (vedi sotto) | sì, con 0 punti |
 
-Se `municipality.yaml` imposta un servizio a `false` (es. `urban_public_transport: false`), i dati
+Se il comune ha un servizio impostato a `false` (es. `urban_public_transport: false`), i dati
 che ne dipendono sono `not_applicable` qualunque cosa dica la scheda.
 
 ### Siti chiusi ai client automatici

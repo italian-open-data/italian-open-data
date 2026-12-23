@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Italian Open Data - corrections",
+  "description": "What people have checked about one municipality: corrections/<istat code>.yaml. It wins over what the program finds; the program never writes it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "istat_code"
+  ],
+  "properties": {
+    "istat_code": {
+      "type": "string",
+      "pattern": "^[0-9]{6}$",
+      "description": "6-digit ISTAT code, in quotes."
+    },
+    "municipality": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Only the fields to correct.",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "$ref": "municipality.schema.json#/properties/name"
+        },
+        "size_class": {
+          "$ref": "municipality.schema.json#/properties/size_class"
+        },
+        "population": {
+          "$ref": "municipality.schema.json#/properties/population"
+        },
+        "website": {
+          "$ref": "municipality.schema.json#/properties/website"
+        },
+        "transparency_section": {
+          "$ref": "municipality.schema.json#/properties/transparency_section"
+        },
+        "open_data_portal": {
+          "$ref": "municipality.schema.json#/properties/open_data_portal"
+        },
+        "federated_catalogs": {
+          "$ref": "municipality.schema.json#/properties/federated_catalogs"
+        },
+        "services": {
+          "$ref": "municipality.schema.json#/properties/services"
+        }
+      }
+    },
+    "datasets": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "By catalog id (catalog/expected.yaml). Each replaces the whole record of that dataset.",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[A-Z][0-9]{2}$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "curation"
+          ],
+          "properties": {
+            "status": {
+              "$ref": "dataset.schema.json#/properties/status"
+            },
+            "holder": {
+              "$ref": "dataset.schema.json#/properties/holder"
+            },
+            "landing_page": {
+              "$ref": "dataset.schema.json#/properties/landing_page"
+            },
+            "license": {
+              "$ref": "dataset.schema.json#/properties/license"
+            },
+            "documented": {
+              "$ref": "dataset.schema.json#/properties/documented"
+            },
+            "editions": {
+              "$ref": "dataset.schema.json#/properties/editions"
+            },
+            "other_sources": {
+              "$ref": "dataset.schema.json#/properties/other_sources"
+            },
+            "curation": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "verified_by": {
+                  "type": "string",
+                  "description": "GitHub handle of who checked it."
+                },
+                "verified_on": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "notes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "verified_by",
+                "verified_on"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
