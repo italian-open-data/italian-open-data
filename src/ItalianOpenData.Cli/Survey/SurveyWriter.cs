@@ -75,7 +75,7 @@ public static class SurveyWriter
         sb.AppendLine();
         AppendPlatformTable(sb, all, Names(PlatformKind.Website), e => e.WebsitePlatform, showAdapter: true);
 
-        sb.AppendLine("Municipality by municipality: [`latest.json`](latest.json), and the page \"Why not updated\" of the site for those that could not be read.");
+        sb.AppendLine("Municipality by municipality: the [database](../docs/STORAGE.md), and the page \"Why not updated\" of the site for those that could not be read.");
         return sb.ToString();
     }
 
