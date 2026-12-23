@@ -45,6 +45,11 @@ public class SurveyorTests
                 adapter: available
                 match_html: ['IsWeb, il cms', '/page/130/bilancio-preventivo-e-consuntivo']
                 vendor_host: ['^(www\.)?isweb\.it$']
+              - id: plone-volto
+                name: Plone with Volto
+                kind: transparency
+                adapter: available
+                match_volto: true
             """), PlatformCatalog.FileName, new Diagnostics());
         return PlatformCatalog.Parse(map!)!;
     }
@@ -154,6 +159,22 @@ public class SurveyorTests
         });
 
         Assert.Equal(("unknown_platform", (string?)null), (entry.Result, entry.TransparencyPlatform));
+    }
+
+    [Theory]
+    [InlineData("""{"@type":"Link","@id":"https://www.comune.esempio.it/at/x","getRemoteUrl":"https://sol.example.net/portale/trasparenza/trasparenzaamministrativa.aspx","title":"Amministrazione trasparente"}""", "apkappa-hypersic", Portal)]
+    [InlineData("""{"@id":"/at/1","title":"Organizzazione"},{"@id":"/at/2","title":"Personale"},{"@id":"/at/3","title":"Performance"},{"@id":"/at/4","title":"Bilanci"},{"@id":"/at/5","title":"Opere pubbliche"}""", "plone-volto", Site + "at")]
+    [InlineData("""{"@id":"/at/1","title":"Bilanci"}""", null, Site + "at")]
+    public async Task A_page_made_with_volto_is_known_by_what_the_site_says_it_contains(string contents, string? platform, string address)
+    {
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = "<html><body><a href='/at'>Amministrazione trasparente</a></body></html>",
+            [Site + "at"] = "<html><body><div id='main'></div><script>window.__data={};</script></body></html>",
+            [Site + "++api++/at/@search?path.depth=2&b_size=300&metadata_fields=getRemoteUrl"] = "{\"items\":[" + contents + "],\"items_total\":1}",
+        });
+
+        Assert.Equal((platform, address), (entry.TransparencyPlatform, entry.TransparencyUrl));
     }
 
     [Fact]

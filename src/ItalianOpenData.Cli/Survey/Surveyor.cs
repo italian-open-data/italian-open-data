@@ -287,6 +287,20 @@ public sealed partial class Surveyor
                 }
             }
 
+            if (platform is null && await ScriptHome.VoltoContentsAsync(_web, page.Html!, page.FinalUrl!, cancellationToken) is { Count: > 0 } contents)
+            {
+                // The page shows by JavaScript what it has: the sections, or a link to the portal.
+                if (KnownPortalLinks(contents.Where(l => HtmlLinks.IsTransparency(l) && !HtmlLinks.IsPast(l))).FirstOrDefault() is { Url: not null } portal)
+                {
+                    platform = portal.Platform;
+                    entry.TransparencyUrl = portal.Url.AbsoluteUri;
+                }
+                else if (SectionsLinked(contents, page.FinalUrl!, MainSections) >= 5)
+                {
+                    platform = _platforms.Volto;
+                }
+            }
+
             if (platform is null)
             {
                 (platform, var deeper) = await LookDeeperAsync(page.FinalUrl!, page.Html!, municipality.Name, cancellationToken);
@@ -341,8 +355,10 @@ public sealed partial class Surveyor
     /// <summary>An index of the sections also when it lists only the main ones, with the subsections one level down.</summary>
     internal static bool IsLawIndex(string html, Uri url) => IsSectionIndex(html, url) || SectionsLinked(html, url, MainSections) >= 5;
 
-    private static int SectionsLinked(string html, Uri url, HashSet<string> names) =>
-        HtmlLinks.Anchors(html, url)
+    private static int SectionsLinked(string html, Uri url, HashSet<string> names) => SectionsLinked(HtmlLinks.Anchors(html, url), url, names);
+
+    private static int SectionsLinked(IEnumerable<HtmlLink> links, Uri url, HashSet<string> names) =>
+        links
             .Where(l => HtmlLinks.SameSite(l.Url.Host, url.Host))
             .SelectMany(l => new[] { Discovery.SectionNames.Normalize(l.Text), Discovery.SectionNames.FromAddress(l.Url) })
             .Where(names.Contains)

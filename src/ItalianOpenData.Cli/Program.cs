@@ -464,7 +464,7 @@ async Task<int> RunDiscover()
     }, WebProviders());
     var discoverer = new Discoverer(
         web,
-        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new WordPressPagesAdapter("wordpress-wpgov-trasparenza"), new AsmenetAdapter(), new OpenCityAdapter(), new MyPortalAdapter(), new ActaGovAdapter(), new ComWebAdapter(), new HalleyAdapter(), new OpenWebAdapter(), new IswebAdapter(),
+        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new WordPressPagesAdapter("wordpress-wpgov-trasparenza"), new AsmenetAdapter(), new OpenCityAdapter(), new MyPortalAdapter(), new ActaGovAdapter(), new PloneAdapter(), new ComWebAdapter(), new HalleyAdapter(), new OpenWebAdapter(), new IswebAdapter(),
             new ContrasparenzaAdapter(), new DgEgovAdapter(), new SipalAdapter(), new Pa33Adapter(), new OnlinePaAdapter(), new GvccAdapter(),
             new SectionPagesAdapter(SectionPagesAdapter.MyCity), new SectionPagesAdapter(SectionPagesAdapter.ComuneFacile), new SectionPagesAdapter(SectionPagesAdapter.Cic), new SectionPagesAdapter(SectionPagesAdapter.Csc), new SectionPagesAdapter(SectionPagesAdapter.TrasparenzaPa), new SectionPagesAdapter(SectionPagesAdapter.Mem),
             new SectionIndexAdapter()],

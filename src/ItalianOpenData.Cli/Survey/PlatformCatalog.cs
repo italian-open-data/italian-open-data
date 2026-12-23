@@ -50,6 +50,9 @@ public sealed class Platform
     /// </summary>
     public bool MatchSections { get; init; }
 
+    /// <summary>A site made with Volto, whose data list the sections of the law or some of them.</summary>
+    public bool MatchVolto { get; init; }
+
     /// <summary>The vendor's own site, linked as a credit at the foot of its portals: never a municipality's section.</summary>
     public IReadOnlyList<Regex> VendorHost { get; init; } = [];
 
@@ -94,6 +97,9 @@ public sealed class PlatformCatalog
     /// <summary>The platform of the pages that are an index of the sections, whoever made them; null if the catalogue has none.</summary>
     public Platform? SectionIndex => Platforms.FirstOrDefault(p => p.MatchSections);
 
+    /// <summary>The platform of the sections kept on a site made with Volto; null if the catalogue has none.</summary>
+    public Platform? Volto => Platforms.FirstOrDefault(p => p.MatchVolto);
+
     /// <summary>Like <see cref="Detect"/> but only from the address, for pages that cannot be downloaded.</summary>
     public Platform? DetectByHost(PlatformKind kind, Uri uri) =>
         Platforms.FirstOrDefault(p => p.Kind == kind && p.MatchesHost(uri));
@@ -131,6 +137,7 @@ public sealed class PlatformCatalog
             var link = item.StringList("match_link");
             var vendor = Patterns(item, "vendor_host");
             var sections = item.Bool("match_sections") ?? false;
+            var volto = item.Bool("match_volto") ?? false;
             item.String("seen_in");
             item.ReportUnknownKeys();
 
@@ -145,9 +152,9 @@ public sealed class PlatformCatalog
                 item.Error(item.MarkOf("id"), $"duplicate platform id '{id}' for kind {EnumText.ToSnake(kind.Value)}");
             }
 
-            if (hosts.Count == 0 && html.Count == 0 && servers.Count == 0 && robots.Count == 0 && dns.Count == 0 && link.Count == 0 && !sections)
+            if (hosts.Count == 0 && html.Count == 0 && servers.Count == 0 && robots.Count == 0 && dns.Count == 0 && link.Count == 0 && !sections && !volto)
             {
-                item.Error($"platform '{id}' needs at least one of match_host, match_html, match_server, match_robots, match_dns, match_link, match_sections");
+                item.Error($"platform '{id}' needs at least one of match_host, match_html, match_server, match_robots, match_dns, match_link, match_sections, match_volto");
             }
 
             platforms.Add(new Platform
@@ -164,6 +171,7 @@ public sealed class PlatformCatalog
                 MatchLink = link,
                 VendorHost = vendor,
                 MatchSections = sections,
+                MatchVolto = volto,
             });
         }
 

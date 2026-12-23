@@ -96,6 +96,20 @@ public static partial class ScriptHome
         return links.Distinct().OrderBy(l => HtmlLinks.SameSite(l.Url.Host, page.Host) ? 1 : 0).ToList();
     }
 
+    /// <summary>What a page of a Volto site has below it, from the site's own data (Plone's API); empty for a site of another kind.</summary>
+    public static async Task<IReadOnlyList<HtmlLink>> VoltoContentsAsync(PoliteFetcher web, string html, Uri page, CancellationToken cancellationToken)
+    {
+        if (!html.Contains("window.__data", StringComparison.Ordinal))
+        {
+            return [];
+        }
+
+        var answer = await web.GetScriptAsync(Discovery.Adapters.PloneAdapter.Data(page, "/@search?path.depth=2&b_size=300&metadata_fields=getRemoteUrl"), cancellationToken);
+        return answer.Ok && Discovery.Adapters.PloneAdapter.Contents(answer.Html!) is { } contents
+            ? HtmlLinks.Anchors(Discovery.Adapters.PloneAdapter.Index(contents.Items), page)
+            : [];
+    }
+
     /// <summary>Characters an item of the data may take before its title.</summary>
     private const int MaxVoltoItem = 4000;
 
