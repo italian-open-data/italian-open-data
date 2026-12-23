@@ -211,6 +211,70 @@ public class SurveyorTests
         Assert.Equal(["https://comune.esempio.bt.it/"], OfficialAddress.Others(new Uri(Site), reachable: true, "Esempio", "BT").Select(u => u.AbsoluteUri));
     }
 
+    private const string Hypersic = "https://portale.example.it/portale/trasparenza/trasparenzaamministrativa.aspx";
+
+    private const string SomeLinks = """<a href="/a">Aree</a><a href="/b">Servizi</a><a href="/c">Novità</a><a href="/d">Eventi</a><a href="/e">Contatti</a>""";
+
+    [Theory]
+    [InlineData("""<a href="/amministrazione-trasparente/">Amministrazione trasparente</a><a href="{0}">Amministrazione trasparente del Comune</a>""")] // a page that is not there
+    [InlineData("""<a href="/vuota">Amministrazione trasparente</a><a href="{0}">Amministrazione trasparente del Comune</a>""")] // a page that says nothing
+    [InlineData("""<a href="/news/bussola-della-trasparenza">La Bussola</a><a href="/amministrazione-trasparente-esterna">Amministrazione trasparente (portale)</a>""")]
+    public async Task When_the_first_link_leads_nowhere_the_others_of_the_home_page_are_followed(string links)
+    {
+        var entry = await Survey(new()
+        {
+            [Site] = "<title>Comune di Esempio</title>" + links.Replace("{0}", Hypersic, StringComparison.Ordinal),
+            [Site + "vuota"] = "<p>Pagina in allestimento</p>",
+            [Site + "news/bussola-della-trasparenza"] = "<p>Che cos'è</p>",
+            [Site + "amministrazione-trasparente-esterna"] = $"""<a href="{Hypersic}">Vai</a>""",
+            [Hypersic] = "<p>portale</p>",
+        });
+        Assert.Equal(("known_platform", "apkappa-hypersic", Hypersic, null), (entry.Result, entry.TransparencyPlatform, entry.TransparencyUrl, entry.Problem));
+    }
+
+    [Fact]
+    public async Task An_archive_is_not_followed_when_the_first_link_leads_nowhere()
+    {
+        var entry = await Survey(new() { [Site] = $"""<title>Comune di Esempio</title><a href="/at">Amministrazione trasparente</a><a href="{Hypersic}">Amministrazione trasparente fino al 2022</a>""" });
+        Assert.Equal(("unknown_platform", Site + "at"), (entry.Result, entry.TransparencyUrl));
+    }
+
+    [Fact]
+    public async Task A_portal_that_forbids_programs_behind_the_municipalitys_page_is_closed_and_not_unknown()
+    {
+        const string portal = "https://albopretorio.example.it/esempio/AmministrazioneTrasparente/AmministrazioneTrasparente";
+        var entry = await Survey(new()
+        {
+            [Site] = """<title>Comune di Esempio</title><a href="/at">Amministrazione trasparente</a>""",
+            [Site + "at"] = $"""<a href="{portal}">Continua</a>""",
+            ["https://albopretorio.example.it/robots.txt"] = "User-agent: *\nDisallow: /",
+        });
+        Assert.Equal(("robots_blocked", portal), (entry.Result, entry.TransparencyUrl));
+    }
+
+    [Theory]
+    [InlineData("Grappoli di Sole", "no_transparency_link", null)]
+    [InlineData("Grappoli di Sole, su municipiodiesempio.it", "no_transparency_link", null)]
+    [InlineData("Benvenuti a ESEMPIO", "unknown_platform", Site + "trasparenza-affiliazioni")]
+    public async Task A_site_that_never_names_the_municipality_is_not_its_own(string title, string result, string? url)
+    {
+        var entry = await Survey(new() { [Site] = $"<title>{title}</title>{SomeLinks}<a href=\"/trasparenza-affiliazioni\">Trasparenza</a>", [Site + "trasparenza-affiliazioni"] = "<p>Compensi</p>" });
+        if (result == "no_transparency_link")
+        {
+            // The address reserved to the municipality is tried next: here nobody answers.
+            Assert.StartsWith("website: it never names the municipality", entry.Problem, StringComparison.Ordinal);
+        }
+
+        Assert.Equal((result, url), (entry.Result, entry.TransparencyUrl));
+    }
+
+    [Theory]
+    [InlineData("https://x.it/amministrazione-trasparente/altri-contenuti/pnrr", "https://x.it/amministrazione-trasparente")]
+    [InlineData("https://x.it/amministrazione-trasparente/", null)]
+    [InlineData("https://x.it/it/page/pnrr", null)]
+    public void The_section_is_above_a_page_deep_inside_it(string page, string? section) =>
+        Assert.Equal(section, HtmlLinks.SectionAbove(new Uri(page))?.AbsoluteUri);
+
     [Fact]
     public async Task A_page_that_only_points_to_the_portal_gives_way_to_the_portal()
     {

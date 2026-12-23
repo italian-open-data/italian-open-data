@@ -189,7 +189,20 @@ public sealed class Checker
 
         if (_options.RespectRobots)
         {
-            robots = await FetchRobotsAsync(authority, cancellationToken).ConfigureAwait(false);
+            var answer = await FetchRobotsAsync(authority, cancellationToken).ConfigureAwait(false);
+            if (answer is null)
+            {
+                await Task.Delay(_options.DelayPerHost, cancellationToken).ConfigureAwait(false);
+                answer = await FetchRobotsAsync(authority, cancellationToken).ConfigureAwait(false);
+            }
+
+            if (answer is null)
+            {
+                // The site may forbid what we cannot know it forbids: nothing is asked for, and the links are tried again later.
+                return urls.Select(url => (url, (new FetchResult(Outcome.NetworkError, null, null, null, null, null, null, "the site does not answer (nor does it say what programs may open)"), (Inspection?)null))).ToList();
+            }
+
+            robots = answer;
             first = false;
         }
 
@@ -244,7 +257,8 @@ public sealed class Checker
         return results;
     }
 
-    private async Task<RobotsTxt> FetchRobotsAsync(string authority, CancellationToken cancellationToken)
+    /// <summary>What the site allows; null when the connection failed.</summary>
+    private async Task<RobotsTxt?> FetchRobotsAsync(string authority, CancellationToken cancellationToken)
     {
         try
         {
@@ -262,8 +276,7 @@ public sealed class Checker
         }
         catch (Exception ex) when ((ex is HttpRequestException or TaskCanceledException || Web.HttpText.IsUnreadable(ex)) && !cancellationToken.IsCancellationRequested)
         {
-            // An unreachable or unreadable robots.txt does not block the check: the URLs themselves will report the failure.
-            return RobotsTxt.AllowAll;
+            return null;
         }
     }
 

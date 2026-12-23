@@ -21,7 +21,11 @@ public sealed class FetcherOptions
 }
 
 /// <summary>What robots.txt says for a site, plus what it reveals about the site (its text and Server header).</summary>
-public sealed record RobotsInfo(RobotsTxt Rules, string? Text, string? Server);
+public sealed record RobotsInfo(RobotsTxt Rules, string? Text, string? Server)
+{
+    /// <summary>Why robots.txt could not be asked for (the connection failed, twice): nothing of the site is read, since it may forbid it.</summary>
+    public string? Problem { get; init; }
+}
 
 /// <summary>The outcome of one page request.</summary>
 public sealed record WebPage(bool Ok, Uri? FinalUrl, int? Status, string? Html, string? Problem, string? Server = null, RobotsInfo? Robots = null)
@@ -123,10 +127,10 @@ public sealed class PoliteFetcher
 
     private async Task<WebPage> SendAsync(Uri url, Func<HttpRequestMessage> make, CancellationToken cancellationToken, int? maxBytes = null)
     {
-        var robots = await _robots.GetOrAdd($"{url.Scheme}://{url.Authority}", _ => FetchRobotsAsync(url, cancellationToken));
-        if (!robots.Rules.IsAllowed(url))
+        var robots = await RobotsAsync(url, cancellationToken);
+        if (Closed(url, robots) is { } closed)
         {
-            return new WebPage(false, url, null, null, "blocked by robots.txt", robots.Server, robots) { RobotsBlocked = true };
+            return closed;
         }
 
         for (var attempt = 0; ; attempt++)
@@ -145,6 +149,26 @@ public sealed class PoliteFetcher
             await _providers.PauseAsync(url, cancellationToken);
         }
     }
+
+    /// <summary>The robots.txt of a site, asked for once; again at the next page only when the connection failed.</summary>
+    private async Task<RobotsInfo> RobotsAsync(Uri url, CancellationToken cancellationToken)
+    {
+        var site = $"{url.Scheme}://{url.Authority}";
+        var asked = _robots.GetOrAdd(site, _ => FetchRobotsAsync(url, cancellationToken));
+        var robots = await asked;
+        if (robots.Problem is not null)
+        {
+            _robots.TryRemove(KeyValuePair.Create(site, asked));
+        }
+
+        return robots;
+    }
+
+    /// <summary>The page in place of one we may not ask for; null when we may.</summary>
+    private static WebPage? Closed(Uri url, RobotsInfo robots) =>
+        robots.Problem is not null ? new WebPage(false, url, null, null, robots.Problem, null, robots)
+        : !robots.Rules.IsAllowed(url) ? new WebPage(false, url, null, null, "blocked by robots.txt", robots.Server, robots) { RobotsBlocked = true }
+        : null;
 
     /// <summary>One request, in its turn; and whether the answer was to slow down.</summary>
     private async Task<(WebPage Page, bool SlowDown, TimeSpan? RetryAfter)> SendOnceAsync(Uri url, Func<HttpRequestMessage> make, RobotsInfo robots, int maxBytes, CancellationToken cancellationToken)
@@ -171,6 +195,11 @@ public sealed class PoliteFetcher
             var final = response.RequestMessage?.RequestUri ?? url;
             var status = (int)response.StatusCode;
             var server = ServerHeader(response);
+            if (!HtmlLinks.SameSite(final.Host, url.Host) && Closed(final, await RobotsAsync(final, cancellationToken)) is { } closed)
+            {
+                return Final(closed); // sent to another site, which has rules of its own: nothing of the answer is read
+            }
+
             if (status is 301 or 302 or 303 or 307 or 308 && response.Headers.Location is { } location
                 && Uri.TryCreate(final, location, out var target) && target.Scheme is "http" or "https")
             {
@@ -244,11 +273,23 @@ public sealed class PoliteFetcher
 
     private async Task<RobotsInfo> FetchRobotsAsync(Uri url, CancellationToken cancellationToken)
     {
+        var first = await FetchRobotsOnceAsync(url, TimeSpan.FromSeconds(10), cancellationToken);
+        if (first.Problem is null)
+        {
+            return first;
+        }
+
+        await Task.Delay(_options.DelayPerHost, cancellationToken);
+        return await FetchRobotsOnceAsync(url, _options.Timeout, cancellationToken);
+    }
+
+    private async Task<RobotsInfo> FetchRobotsOnceAsync(Uri url, TimeSpan wait, CancellationToken cancellationToken)
+    {
         var allowAll = new RobotsInfo(RobotsTxt.AllowAll, null, null);
         try
         {
             using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
-            timeout.CancelAfter(TimeSpan.FromSeconds(10));
+            timeout.CancelAfter(wait);
             using var request = new HttpRequestMessage(HttpMethod.Get, new Uri(url, "/robots.txt"));
             request.Headers.TryAddWithoutValidation("User-Agent", _options.UserAgent);
             using var response = await _client.SendAsync(request, timeout.Token);
@@ -263,9 +304,17 @@ public sealed class PoliteFetcher
             var text = await HttpText.ReadAsync(response.Content, timeout.Token);
             return new RobotsInfo(RobotsTxt.Parse(text, CheckOptions.ProductToken), text, server);
         }
-        catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException || HttpText.IsUnreadable(ex))
+        catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
         {
-            return allowAll;
+            return allowAll with { Problem = $"no answer within {wait.TotalSeconds:0} s" };
+        }
+        catch (HttpRequestException ex)
+        {
+            return allowAll with { Problem = Describe(ex) };
+        }
+        catch (Exception ex) when (HttpText.IsUnreadable(ex))
+        {
+            return allowAll with { Problem = HttpText.Unreadable(ex) };
         }
     }
 }

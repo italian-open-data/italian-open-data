@@ -5,7 +5,7 @@ namespace ItalianOpenData.Loading;
 /// <summary>Names as they are written in the folders of the repository: "Sant'Agata di Puglia" → "sant-agata-di-puglia".</summary>
 public static class Slugs
 {
-    public static string Of(string title)
+    public static string Of(string title, int length = 40)
     {
         var b = new StringBuilder();
         foreach (var c in title.ToLowerInvariant())
@@ -23,7 +23,7 @@ public static class Slugs
                 b.Append('-');
             }
 
-            if (b.Length >= 40)
+            if (b.Length >= length)
             {
                 break;
             }

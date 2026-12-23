@@ -260,9 +260,76 @@ public sealed partial class Surveyor
             return entry;
         }
 
+        await RecogniseAsync(entry, transparency, known, fromHome, municipality, cancellationToken);
+        if (entry.Result != EnumText.ToSnake(SurveyClass.UnknownPlatform) || (known is not null && entry.Problem is null && !HtmlLinks.SameSite(known.Host, home.FinalUrl!.Host)))
+        {
+            return entry; // recognised, or the portal in the record, which answers: only its maker is unknown
+        }
+
+        // 4. That link leads nowhere we know: the home page often has another one, in the footer or in the menu.
+        foreach (var other in OtherLinks(links, home.FinalUrl!, [transparency, new Uri(entry.TransparencyUrl!)]).Take(MaxOtherLinks))
+        {
+            var found = new SurveyEntry { IstatCode = entry.IstatCode, Name = entry.Name, IpaCode = entry.IpaCode, Result = entry.Result };
+            await RecogniseAsync(found, other, null, null, municipality, cancellationToken);
+            if (found.Result != EnumText.ToSnake(SurveyClass.UnknownPlatform))
+            {
+                entry.TakeSection(found);
+                return entry;
+            }
+        }
+
+        if (links.Count >= MinLinksOfASite && !Names(home.Html!, municipality.Name))
+        {
+            // The domain expired and somebody else bought it (Carinola): nothing on it is the municipality's.
+            entry.TakeSection(new SurveyEntry
+            {
+                IstatCode = entry.IstatCode, Name = entry.Name, IpaCode = entry.IpaCode, Result = EnumText.ToSnake(SurveyClass.NoTransparencyLink),
+                Problem = "website: it never names the municipality (the address may have passed to somebody else)",
+            });
+        }
+
+        return entry;
+    }
+
+    /// <summary>Other links of the home page followed when the first leads to nothing known.</summary>
+    private const int MaxOtherLinks = 3;
+
+    /// <summary>Links below which a home page may be only the shell of a site built by JavaScript, which names nobody.</summary>
+    private const int MinLinksOfASite = 5;
+
+    /// <summary>
+    /// The links a home page has to "Amministrazione trasparente" besides those already followed: the portals known by their
+    /// address first, then those a link of another kind leads to (a page of the portal), and at last the page above one deep inside the section ("…/amministrazione-trasparente/altri-contenuti/…").
+    /// </summary>
+    internal IReadOnlyList<Uri> OtherLinks(IReadOnlyList<HtmlLink> links, Uri home, IReadOnlyList<Uri> followed)
+    {
+        var others = links
+            .Where(l => HtmlLinks.IsTransparencySection(l) && !HtmlLinks.IsAlboPretorio(l) && !HtmlLinks.IsShare(l) && !HtmlLinks.IsArchive(l))
+            .OrderBy(HtmlLinks.Age)
+            .ThenBy(l => _platforms.DetectByLink(PlatformKind.Transparency, l.Url) is null)
+            .Select(l => l.Url);
+        var portals = KnownPortalLinks(links.Where(l => !HtmlLinks.IsPast(l))).Select(p => p.Url).Where(u => u.AbsoluteUri.Contains("trasparen", StringComparison.OrdinalIgnoreCase));
+        return others.Concat(portals).Concat(followed.Select(HtmlLinks.SectionAbove).OfType<Uri>())
+            .Where(u => !HtmlLinks.SamePage(u, home) && !followed.Any(f => HtmlLinks.SamePage(u, f)))
+            .DistinctBy(u => u.GetLeftPart(UriPartial.Query).TrimEnd('/'), StringComparer.OrdinalIgnoreCase)
+            .ToList();
+    }
+
+    /// <summary>Whether a page says, to who reads it, at least one of the words that make the name of the municipality. Its addresses do not count: an expired domain keeps the name.</summary>
+    internal static bool Names(string html, string municipality)
+    {
+        var text = $"-{Loading.Slugs.Of(HtmlLinks.VisibleText(html), int.MaxValue)}-";
+        var words = Loading.Slugs.Of(municipality).Split('-', StringSplitOptions.RemoveEmptyEntries);
+        var telling = words.Where(w => w.Length >= 4).ToArray();
+        return (telling.Length > 0 ? telling : words).Any(w => text.Contains($"-{w}-", StringComparison.Ordinal));
+    }
+
+    /// <summary>What the page a link leads to is: written in the entry with the address, the platform and the result.</summary>
+    private async Task RecogniseAsync(SurveyEntry entry, Uri transparency, Uri? known, Uri? fromHome, IpaMunicipality municipality, CancellationToken cancellationToken)
+    {
         entry.TransparencyUrl = transparency.AbsoluteUri;
 
-        // 3. Recognise the transparency platform: from the address, then from the page, then one level deeper
+        // Recognise the transparency platform: from the address, then from the page, then one level deeper
         //    (sites often have their own page that links or embeds the vendor's portal).
         var platform = _platforms.DetectByLink(PlatformKind.Transparency, transparency);
         var page = await _web.GetBestAsync(transparency, tryRoot: false, cancellationToken);
@@ -283,6 +350,7 @@ public sealed partial class Surveyor
 
         entry.TransparencyHttpStatus = page.Status;
         var recognisedFromDns = false;
+        var closedPortal = false;
         if (page.Ok)
         {
             entry.TransparencyUrl = page.FinalUrl!.AbsoluteUri;
@@ -336,7 +404,7 @@ public sealed partial class Surveyor
 
             if (platform is null)
             {
-                (platform, var deeper) = await LookDeeperAsync(page.FinalUrl!, page.Html!, municipality.Name, cancellationToken);
+                (platform, var deeper, closedPortal) = await LookDeeperAsync(page.FinalUrl!, page.Html!, municipality.Name, cancellationToken);
                 if (deeper is not null)
                 {
                     entry.TransparencyUrl = deeper.AbsoluteUri;
@@ -349,7 +417,9 @@ public sealed partial class Surveyor
         }
         else
         {
-            platform ??= _platforms.DetectByFingerprint(PlatformKind.Transparency, null, page.Server, null);
+            // The municipality's page may send to the portal, which then does not answer: its address says whose it is.
+            platform ??= (page.FinalUrl is { } sentTo ? _platforms.DetectByLink(PlatformKind.Transparency, sentTo) : null)
+                ?? _platforms.DetectByFingerprint(PlatformKind.Transparency, null, page.Server, null);
             if (platform is null)
             {
                 // As for websites: the DNS answer is public, and often names the vendor of a portal that refuses us.
@@ -363,7 +433,7 @@ public sealed partial class Surveyor
         }
 
         SetTransparencyPlatform(entry, platform);
-        if (page.RobotsBlocked)
+        if (page.RobotsBlocked || closedPortal)
         {
             entry.Result = EnumText.ToSnake(SurveyClass.RobotsBlocked);
             entry.Problem = "transparency page: robots.txt forbids automated access";
@@ -378,8 +448,6 @@ public sealed partial class Surveyor
             entry.Result = EnumText.ToSnake(SurveyClass.UnknownPlatform);
             entry.Problem = page.Ok ? null : $"transparency page: {page.Problem}";
         }
-
-        return entry;
     }
 
     /// <summary>Whether a page links, on its own site, the sections every "Amministrazione trasparente" has.</summary>
@@ -449,14 +517,14 @@ public sealed partial class Surveyor
             .ThenByDescending(x => (x.Link.Text + " " + x.Link.Url.AbsoluteUri).Contains("traspar", StringComparison.OrdinalIgnoreCase))
             .Select(x => (x.Link.Url, x.Platform!));
 
-    private async Task<(Platform? Platform, Uri? Url)> LookDeeperAsync(Uri pageUrl, string html, string municipality, CancellationToken cancellationToken)
+    private async Task<(Platform? Platform, Uri? Url, bool Closed)> LookDeeperAsync(Uri pageUrl, string html, string municipality, CancellationToken cancellationToken)
     {
         var anchors = PortalAnchors(html, pageUrl);
 
         // A link to a known vendor's portal settles it without another request, unless it is the archive of an old one.
         foreach (var (url, platform) in KnownPortalLinks(anchors.Where(l => !HtmlLinks.IsPast(l))))
         {
-            return (platform, url);
+            return (platform, url, false);
         }
 
         var candidates = new List<Uri>();
@@ -474,15 +542,21 @@ public sealed partial class Surveyor
             candidates.Add(next);
         }
 
+        Uri? closed = null;
         foreach (var candidate in candidates.Take(3))
         {
             var byHost = _platforms.DetectByHost(PlatformKind.Transparency, candidate);
             if (byHost is not null)
             {
-                return (byHost, candidate);
+                return (byHost, candidate, false);
             }
 
             var deeper = await _web.GetBestAsync(candidate, tryRoot: false, cancellationToken);
+            if (deeper.RobotsBlocked && candidate == next)
+            {
+                closed = candidate; // the section is there, on a portal that forbids programs
+            }
+
             if (deeper.Ok && !IsLawIndex(deeper.Html!, deeper.FinalUrl!) && _platforms.Detect(PlatformKind.Transparency, deeper.FinalUrl, deeper.Html, deeper.Server) is null
                 && OwnIndexLink(PortalAnchors(deeper.Html!, deeper.FinalUrl!), deeper.FinalUrl!, municipality) is { } inside)
             {
@@ -497,11 +571,11 @@ public sealed partial class Surveyor
 
             if (found is not null)
             {
-                return (found, deeper.FinalUrl);
+                return (found, deeper.FinalUrl, false);
             }
         }
 
-        return (null, null);
+        return (null, closed, closed is not null);
     }
 
     [GeneratedRegex(@"^(?:www\.)?(?:google|bing)\.[a-z.]+$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]

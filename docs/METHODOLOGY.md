@@ -41,6 +41,8 @@ datasets that depend on it are `not_applicable` whatever their record says.
 
 The [survey](../survey/README.md) opens the home page and the "Amministrazione trasparente" section of
 every municipality, as a polite program would: it reads robots.txt first and never gets around it.
+If the connection fails while asking for robots.txt, nothing of the site is read until a later try; a page that
+sends to another site is read only if that site's robots.txt allows it too.
 When it finds the **website** closed (robots.txt forbids it, an anti-bot page, a server that refuses or
 drops the connection), every category A and B dataset nobody has researched is `unreadable`; when only
 the **transparency section** is closed, the category A ones are. Records a person researched keep
