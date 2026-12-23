@@ -1,4 +1,4 @@
-# Runs on every push and pull request: tests, a Native AOT build and the validation of all records.
+# Runs on every push and pull request: tests, a Native AOT build and the validation of the catalogs and the corrections.
 # A pull request with a malformed record cannot be merged without a red check.
 name: CI
 
@@ -27,7 +27,7 @@ jobs:
       - name: Native AOT build
         run: dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
 
-      - name: Validate catalog and records
+      - name: Validate the catalogs and the corrections
         run: ./out/iod validate
 
       # With the AOT binary and all the data: SQLite's native library is there, the corrections fit the index, the database

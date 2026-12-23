@@ -39,7 +39,6 @@ internal static class Fixtures
     public static MunicipalityEntry Entry(Municipality municipality, params DatasetRecord[] records) => new()
     {
         Info = municipality,
-        RelativeDirectory = "territories/16-puglia/071-foggia/071020-cerignola",
         Datasets = records.ToDictionary(r => r.Expected),
     };
 
@@ -56,7 +55,7 @@ internal static class Fixtures
         Status = DatasetStatus.Published,
         License = license,
         Documented = documented,
-        File = $"territories/16-puglia/071-foggia/071020-cerignola/datasets/{id}-x.yaml",
+        File = $"corrections/071020.yaml {id}",
         Editions = editions
             .GroupBy(e => e.Period)
             .Select(g =>
@@ -71,7 +70,7 @@ internal static class Fixtures
     {
         Expected = id,
         Status = status,
-        File = $"territories/16-puglia/071-foggia/071020-cerignola/datasets/{id}-x.yaml",
+        File = $"corrections/071020.yaml {id}",
         OtherSources = others,
     };
 

@@ -23,7 +23,7 @@ public enum SurveyClass
     WebsiteUnreachable,
 }
 
-/// <summary>survey/latest.json</summary>
+/// <summary>The last survey of every municipality; the site publishes it as survey.json.</summary>
 public sealed class SurveyFile
 {
     public int SchemaVersion { get; set; } = 1;

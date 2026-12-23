@@ -1,6 +1,6 @@
 # Storage
 
-*Decided on 2026-12-22, in use since 2026-12-23. The old files are still in the repository, no longer read, until step 5 below.*
+*Decided on 2026-12-22, in use since 2026-12-23.*
 *[Italiano](it/ARCHIVIAZIONE.md)*
 
 How the index keeps its data: milestone 2 of the [roadmap](ROADMAP.md).
@@ -205,13 +205,14 @@ are added.
 | 2 | The update also builds the database from today's files and publishes it. Nothing else changes | A week of updates publishes it without failures | done, 2026-12-22 (the week was cut short) |
 | 3 | Compare the database with the files, at every update | A week with no difference in counts, records, links and scores | done, 2026-12-23 (the week was cut short) |
 | 4 | The switch: the update writes to the database; site and scores read it; corrections are read from `corrections/` | The site is the same before and after | done, 2026-12-23 |
-| 5 | Clean up: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` and `survey/latest.json` leave git | The update commits no data | to do |
+| 5 | Clean up: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` and `survey/latest.json` leave git | The update commits no data | done, 2026-12-23 |
 
 Step 4 was done in three parts: the site and its scores from the database, equal on all its 15,803 files to the one from
 the files; the corrections in files of their own; the collection that writes to the database. Before the last one, all the
 29,592 records of the program were made again from the discoveries by the old program and by the new one, and were equal.
 
-- Before step 5 the old files are saved once in a release: the switch can be undone.
+- The old files, as they were at the switch, stay in the git history: [commit `8db200a123`](https://github.com/italian-open-data/italian-open-data/tree/8db200a1234f69d2607ab927a9769428b2b9d680). The program of that commit
+  can still read them, and build the database from them (`iod import`): the switch can be undone.
 - `survey/provinces-to-add.txt`, the queue, stays in git: people write it.
 - The main README lists every municipality today: it becomes short, and the ranking stays on the site.
 - The git history already written does not shrink. Rewriting it is not planned: it would break every clone and link.

@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Net;
 using System.Text;
 using System.Text.Json;
+using ItalianOpenData.Database;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
@@ -92,8 +93,9 @@ public static class SiteGenerator
     }
 
     /// <summary>A folder of the repository, as a link when its address is known.</summary>
-    internal static string Repo(string? repositoryUrl, string folder) =>
-        repositoryUrl is null ? $"<code>{folder}/</code>" : $"<a href=\"{E(repositoryUrl)}/tree/main/{folder}\"><code>{folder}/</code></a>";
+    /// <summary>A link to the latest version of the database, on GitHub Releases (docs/STORAGE.md).</summary>
+    internal static string DatabaseLink(string? repositoryUrl) =>
+        repositoryUrl is null ? $"<code>{DatabaseBuilder.FileName}</code>" : $"<a href=\"{E(repositoryUrl)}/releases/latest/download/{DatabaseBuilder.FileName}.gz\">{DatabaseBuilder.FileName}.gz</a>";
 
     public static string Page(Aggregates a, string? repositoryUrl, Catalog? catalog = null)
     {
@@ -214,14 +216,11 @@ public static class SiteGenerator
         // Data and footer
         b.Append($"<section class=\"card\"><h2>{L.T("Download the data", "Scarica i dati")}</h2><p>{L.T("Everything on this page is open data (CC BY 4.0):", "Tutto ciò che è in questa pagina è un dato aperto (CC BY 4.0):")}</p><ul>");
         b.Append($"<li><a href=\"{data}aggregates.json\">aggregates.json</a> — {L.T("the statistics on this page", "le statistiche di questa pagina")}</li>");
-        b.Append($"<li>{Repo(repositoryUrl, "scores/latest")} — {L.T("every score, dataset by dataset, with the actions that would raise it; one file per province, by its ISTAT code", "ogni punteggio, dato per dato, con le azioni che lo alzerebbero; un file per provincia, col suo codice ISTAT")}</li>");
-        b.Append($"<li>{Repo(repositoryUrl, "scores/history")} — {L.T("every index over time, one file per day", "ogni indice nel tempo, un file per giorno")}</li>");
-        b.Append($"<li>{Repo(repositoryUrl, "state/latest")} — {L.T("the last check of every link: outcome, format found, size, since when it fails", "l'ultimo controllo di ogni link: esito, formato trovato, dimensione, da quando non funziona")}</li>");
+        b.Append($"<li>{DatabaseLink(repositoryUrl)} — {L.T("the whole index, for any SQLite program: records, scores and their history, the last check of every link, what was found in every section", "tutto l'indice, per qualsiasi programma per SQLite: schede, punteggi e la loro storia, l'ultimo controllo di ogni link, cosa è stato trovato in ogni sezione")}</li>");
         b.Append($"<li><a href=\"{data}survey.json\">survey.json</a> — {L.T("the platform of every municipality", "la piattaforma di ogni comune")} (<a href=\"survey.html\">{L.T("as a page", "come pagina")}</a>)</li>");
-        b.Append($"<li>{Repo(repositoryUrl, "discoveries/latest")} — {L.T("what the adapters found, one file per province", "cosa hanno trovato gli adattatori, un file per provincia")} (<a href=\"discoveries.html\">{L.T("as a page", "come pagina")}</a>)</li>");
         if (repositoryUrl is not null)
         {
-            b.Append($"<li><a href=\"{E(repositoryUrl)}\">{L.T("The repository", "Il repository")}</a> — {L.T("catalog, records, the full log of observations and the source code", "catalogo, schede, il registro completo delle osservazioni e il codice sorgente")}</li>");
+            b.Append($"<li><a href=\"{E(repositoryUrl)}\">{L.T("The repository", "Il repository")}</a> — {L.T("the catalog, the corrections of people and the source code", "il catalogo, le correzioni delle persone e il codice sorgente")}</li>");
         }
 
         b.Append("</ul></section>");
@@ -242,7 +241,7 @@ public static class SiteGenerator
         var ordered = a.MunicipalityScores.OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList();
         if (ordered.Count > Series.Length)
         {
-            b.Append($"<p class=\"empty\">{L.T("Too many municipalities for one chart: the history is in the repository, one file per day (scores/history/).", "Troppi comuni per un solo grafico: la storia è nel repository, un file per giorno (scores/history/).")}</p>");
+            b.Append($"<p class=\"empty\">{L.T("Too many municipalities for one chart: the history is in the database (table score_history).", "Troppi comuni per un solo grafico: la storia è nel database (tabella score_history).")}</p>");
             return;
         }
 

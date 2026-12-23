@@ -101,7 +101,7 @@ public sealed class UrlState
     public string? Detail { get; set; }
 }
 
-/// <summary>state/latest.json: the last known state of every URL. Rebuilt from scratch at every run.</summary>
+/// <summary>The last known state of every URL.</summary>
 public sealed class StateFile
 {
     public int SchemaVersion { get; set; } = 1;
@@ -109,24 +109,4 @@ public sealed class StateFile
     public DateTimeOffset? UpdatedAt { get; set; }
 
     public SortedDictionary<string, UrlState> Urls { get; set; } = new(StringComparer.Ordinal);
-
-    /// <summary>
-    /// Read from the parts in state/latest/ (<paramref name="path"/> without ".json"), the URLs spread over 16 files
-    /// by a hash; the single file while there are no parts.
-    /// </summary>
-    public static StateFile Load(string path)
-    {
-        var parts = JsonShards.Read(path, AppJsonContext.Default.StateFile);
-        var state = new StateFile { UpdatedAt = parts.Max(p => p.UpdatedAt) };
-        foreach (var part in parts)
-        {
-            state.SchemaVersion = part.SchemaVersion;
-            foreach (var (url, value) in part.Urls)
-            {
-                state.Urls[url] = value;
-            }
-        }
-
-        return state;
-    }
 }

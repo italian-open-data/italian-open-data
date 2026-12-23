@@ -9,34 +9,7 @@ namespace ItalianOpenData.Discovery;
 
 public static class DiscoveryWriter
 {
-    public const string LatestFile = "discoveries/latest.json";
     public const string ReportFile = "discoveries/README.md";
-
-    /// <summary>Read from discoveries/latest/, one file per province (see JsonShards).</summary>
-    public static DiscoveryFile Load(string root)
-    {
-        var parts = JsonShards.Read(Path.Combine(root, LatestFile), AppJsonContext.Default.DiscoveryFile);
-        if (parts.Count == 0)
-        {
-            return new DiscoveryFile();
-        }
-
-        foreach (var municipality in parts.SelectMany(p => p.Municipalities))
-        {
-            PersonalPapers.RemoveFrom(municipality);
-        }
-
-        var newest = parts.MaxBy(p => p.UpdatedAt)!;
-        return new DiscoveryFile
-        {
-            SchemaVersion = newest.SchemaVersion,
-            UpdatedAt = newest.UpdatedAt,
-            SectionsVersion = newest.SectionsVersion,
-            Municipalities = parts.SelectMany(p => p.Municipalities).OrderBy(m => m.IstatCode, StringComparer.Ordinal).ToList(),
-        };
-    }
-
-    public static bool Exists(string root) => JsonShards.Exists(Path.Combine(root, LatestFile));
 
     /// <summary>Replaces the entries of the municipalities just discovered and keeps the others.</summary>
     public static DiscoveryFile Merge(DiscoveryFile previous, IReadOnlyList<MunicipalityDiscovery> results, string sectionsVersion, DateTimeOffset now)

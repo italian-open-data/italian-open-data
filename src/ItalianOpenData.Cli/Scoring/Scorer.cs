@@ -58,7 +58,6 @@ public static class Scorer
             Province = municipality.Info.Province.Name,
             Region = municipality.Info.Region.Name,
             SizeClass = EnumText.ToSnake(municipality.Info.SizeClass),
-            Directory = municipality.RelativeDirectory,
             Datasets = datasets,
             DatasetsTotal = datasets.Count,
             Published = datasets.Count(d => d.Status == "published"),

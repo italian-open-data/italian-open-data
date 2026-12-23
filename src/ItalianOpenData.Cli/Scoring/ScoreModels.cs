@@ -1,6 +1,6 @@
 namespace ItalianOpenData.Scoring;
 
-/// <summary>scores/latest.json</summary>
+/// <summary>The scores of every municipality on a date.</summary>
 public sealed class ScoresFile
 {
     public required string MethodVersion { get; init; }
@@ -29,9 +29,6 @@ public sealed class MunicipalityScore
     public required string Region { get; init; }
 
     public required string SizeClass { get; init; }
-
-    /// <summary>Repository-relative folder of the municipality.</summary>
-    public required string Directory { get; init; }
 
     /// <summary>0–100: how well the municipality publishes the data it is responsible for. Null if nothing is assessed yet.</summary>
     public double? PublicationIndex { get; set; }

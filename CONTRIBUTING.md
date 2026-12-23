@@ -96,8 +96,7 @@ using the schemas in `schema/`.
 - **Never** link or copy files with personal data beyond what the municipality itself publishes
   by law; never touch the *albo pretorio*.
 - Link the official source, not a copy on another website.
-- Do not edit `territories/`, `survey/latest.json`, `discoveries/`, `observations/`, `state/` and `scores/`: they are the old form of the data,
-  no longer read, and will leave the repository.
+- Do not edit `survey/README.md`, `discoveries/README.md` and the figures of the main page: the update writes them.
 
 ## Teach the survey a new platform
 

@@ -15,7 +15,6 @@ public class SitePagesTests
         Province = "Foggia",
         Region = "Puglia",
         SizeClass = "small",
-        Directory = $"territories/16-puglia/071-foggia/{istat}-x",
         Datasets = datasets.ToList(),
         LinksTotal = 2,
         LinksWorking = 1,

@@ -35,6 +35,7 @@ public sealed class IndexDataTests : IDisposable
                 Survey = new SurveyFile { Municipalities = [Survey("siscom")] },
                 Discoveries = new DiscoveryFile { Municipalities = [Discovery("2026")] },
                 Links = links,
+                History = new ScoreHistory(),
                 Scores = new ScoresFile { MethodVersion = Scorer.MethodVersion, CatalogVersion = "test", GeneratedAt = Now, ReferenceDate = Today, Municipalities = [] },
             },
             DatabasePath,
@@ -155,7 +156,7 @@ public sealed class IndexDataTests : IDisposable
             history.Add(new ScoresFile
             {
                 MethodVersion = "0.2", CatalogVersion = "test", GeneratedAt = Now, ReferenceDate = new DateOnly(2026, 12, day),
-                Municipalities = [new MunicipalityScore { IstatCode = "071020", Name = "", Province = "", Region = "", SizeClass = "", Directory = "", Datasets = [], PublicationIndex = value }],
+                Municipalities = [new MunicipalityScore { IstatCode = "071020", Name = "", Province = "", Region = "", SizeClass = "", Datasets = [], PublicationIndex = value }],
             });
         }
 
@@ -169,7 +170,7 @@ public sealed class IndexDataTests : IDisposable
         history.Add(new ScoresFile
         {
             MethodVersion = "0.2", CatalogVersion = "test", GeneratedAt = Now, ReferenceDate = new DateOnly(2026, 12, 21),
-            Municipalities = [new MunicipalityScore { IstatCode = "071020", Name = "", Province = "", Region = "", SizeClass = "", Directory = "", Datasets = [], CoverageIndex = 10 }],
+            Municipalities = [new MunicipalityScore { IstatCode = "071020", Name = "", Province = "", Region = "", SizeClass = "", Datasets = [], CoverageIndex = 10 }],
         });
 
         Assert.Equal([("2026-12-20", 10)], history.Values[("071020", "0.2", "coverage_index")]);
@@ -214,7 +215,7 @@ public sealed class IndexDataTests : IDisposable
             _ => Task.FromResult<PopulationFigure?>(new PopulationFigure(12_000, 2026, "ISTAT")), _ => Task.FromResult<Areas?>(null), unknown));
 
         Assert.Equal(("Deliceto", "Foggia", "Puglia", SizeClass.Medium), (added.Info.Name, added.Info.Province.Name, added.Info.Region.Name, added.Info.SizeClass));
-        Assert.Equal((null, "https://d.example.it/at", "territories/16-puglia/071-foggia/071021-deliceto"), (added.Info.Website, added.Info.TransparencySection, added.RelativeDirectory));
+        Assert.Equal((null, "https://d.example.it/at"), (added.Info.Website, added.Info.TransparencySection));
         Assert.Empty(added.Datasets);
         Assert.Equal(["999001 Nowhere"], unknown);
     }

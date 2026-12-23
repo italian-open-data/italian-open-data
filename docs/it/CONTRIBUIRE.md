@@ -97,8 +97,7 @@ usando gli schemi nella cartella `schema/`.
 - **Mai** collegare o copiare file con dati personali oltre a quanto il comune pubblica per legge;
   mai toccare l'albo pretorio.
 - Collega la fonte ufficiale, non una copia su un altro sito.
-- Non modificare `territories/`, `survey/latest.json`, `discoveries/`, `observations/`, `state/` e `scores/`: sono la vecchia forma dei dati, che
-  nessuno legge più, e usciranno dal repository.
+- Non modificare `survey/README.md`, `discoveries/README.md` e i numeri della pagina principale: li scrive l'aggiornamento.
 
 ## Insegnare al censimento una nuova piattaforma
 

@@ -210,7 +210,7 @@ public static class RankingsPage
             b.Append("</tbody></table></div></section>");
         }
 
-        b.Append(CultureInfo.InvariantCulture, $"<section class=\"card\"><h2>{L.T("Download", "Scarica")}</h2><p>{L.T("The numbers on this page come from", "I numeri di questa pagina vengono da")} {SiteGenerator.Repo(input.RepositoryUrl, "scores/latest")}, {L.T("which holds every score dataset by dataset, with the actions that would raise it, one file per province.", "che contiene ogni punteggio dato per dato, con le azioni che lo alzerebbero, un file per provincia.")}</p></section>");
+        b.Append(CultureInfo.InvariantCulture, $"<section class=\"card\"><h2>{L.T("Download", "Scarica")}</h2><p>{L.T("The numbers on this page come from", "I numeri di questa pagina vengono da")} {SiteGenerator.DatabaseLink(input.RepositoryUrl)}, {L.T("which holds every score dataset by dataset, with the actions that would raise it (table score).", "che contiene ogni punteggio dato per dato, con le azioni che lo alzerebbero (tabella score).")}</p></section>");
         SiteLayout.Close(b);
         return b.ToString();
     }
