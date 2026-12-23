@@ -86,6 +86,35 @@ public class DiscovererTests
         return (Assert.Single(results), server);
     }
 
+    /// <summary>Lets the first requests through, then answers "too many requests" to all.</summary>
+    private sealed class Tired(HttpMessageHandler portal, int patience) : DelegatingHandler(portal)
+    {
+        private int _patience = patience;
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) =>
+            request.RequestUri!.AbsolutePath == "/robots.txt" || _patience-- > 0
+                ? base.SendAsync(request, cancellationToken)
+                : Task.FromResult(new HttpResponseMessage(System.Net.HttpStatusCode.TooManyRequests) { RequestMessage = request });
+    }
+
+    [Fact]
+    public async Task A_provider_that_stops_halfway_does_not_leave_a_reading_that_looks_complete()
+    {
+        using var client = new HttpClient(new Tired(new FakePortal(Portal()), patience: 1));
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }, new Providers(new ProviderOptions { Pauses = [TimeSpan.Zero] }));
+        var discoverer = new Discoverer(web, [new HypersicAdapter()], Sections(), Fixtures.Catalog(), new DiscoveryOptions { MaxParallel = 1 }, () => default, TextWriter.Null);
+        SurveyEntry Entry(string istat) => new() { IstatCode = istat, Name = "Esempio", Result = "known_platform", TransparencyPlatform = "apkappa-hypersic", TransparencyUrl = Base + "trasparenzaamministrativa.aspx" };
+
+        var results = await discoverer.RunAsync([Entry("071098"), Entry("071099")], CancellationToken.None);
+
+        // The first is tried again later as any failure; the second was not asked at all, and is still due.
+        var result = Assert.Single(results);
+        Assert.Equal("071098", result.IstatCode);
+        Assert.Contains("HTTP 429", result.Problem, StringComparison.Ordinal);
+        Assert.Empty(result.Datasets);
+        Assert.Equal(Util.Reason.RateLimited, MunicipalityDiscovery.ReasonOf(result.Problem));
+    }
+
     [Fact]
     public async Task Reads_periods_from_file_names_when_the_title_has_none()
     {
@@ -95,6 +124,65 @@ public class DiscovererTests
         Assert.Equal(["2026-Q2", "2026-Q1"], a07.Editions.Select(e => e.Period));
         Assert.Equal(Base + "getfile.aspx?ref=2", Assert.Single(a07.Editions[0].Items.SelectMany(i => i.Documents)).Url);
         Assert.Empty(a07.WithoutPeriod);
+    }
+
+    [Theory]
+    [InlineData(null)] // the first address is not found
+    [InlineData("<html><body><a href=\"/x\">Servizi online</a></body></html>")] // it is another page of the portal
+    public async Task The_other_address_of_the_index_is_read_when_the_first_shows_no_section(string? first)
+    {
+        var pages = Portal();
+        var index = pages[Base + "trasparenzaamministrativa.aspx"];
+        pages.Remove(Base + "trasparenzaamministrativa.aspx");
+        pages[Base + "indice.aspx"] = index;
+        if (first is not null)
+        {
+            pages[Base + "trasparenzaamministrativa.aspx"] = first;
+        }
+
+        var (result, _) = await Discover(pages: pages, adapter: new TwoRoots());
+
+        Assert.Null(result.Problem);
+        Assert.Equal(Base + "indice.aspx", result.TransparencyUrl);
+        Assert.Equal("found", Assert.Single(result.Datasets).Outcome);
+    }
+
+    [Fact]
+    public async Task When_neither_address_shows_a_section_the_problem_of_the_first_is_told()
+    {
+        var pages = Portal();
+        pages.Remove(Base + "trasparenzaamministrativa.aspx");
+
+        var (result, _) = await Discover(pages: pages, adapter: new TwoRoots());
+
+        Assert.Contains("HTTP 404", result.Problem, StringComparison.Ordinal);
+        Assert.Equal(Base + "trasparenzaamministrativa.aspx", result.TransparencyUrl);
+    }
+
+    [Fact]
+    public void Platforms_say_the_other_address_of_their_index()
+    {
+        Assert.Equal("https://x.example.it/web/trasparenza/menu-trasparenza", new JCityGovAdapter().OtherRoot(new Uri("https://x.example.it/"))?.AbsoluteUri);
+        Assert.Equal("https://s.example.net/cmsx/portale/trasparenza/trasparenzaamministrativa.aspx", new HypersicAdapter().OtherRoot(new Uri("https://s.example.net/cmsx/listaservizi.aspx?U=1"))?.AbsoluteUri);
+        Assert.Null(new HypersicAdapter().OtherRoot(new Uri("https://s.example.net/portale/x.aspx")));
+    }
+
+    /// <summary>Hypersic's reading, with a second address for the index.</summary>
+    private sealed class TwoRoots : ITransparencyAdapter
+    {
+        private readonly HypersicAdapter _reader = new();
+
+        public string PlatformId => _reader.PlatformId;
+
+        public Uri Root(Uri transparencyUrl) => transparencyUrl;
+
+        public Uri? OtherRoot(Uri transparencyUrl) => new(transparencyUrl, "indice.aspx");
+
+        public Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken) =>
+            _reader.ReadSectionAsync(web, sectionUrl, html, cancellationToken);
+
+        public Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken) =>
+            _reader.LoadDocumentsAsync(web, listing, items, cancellationToken);
     }
 
     /// <summary>Every section lists one file of its own and one all sections share, twice.</summary>
@@ -210,11 +298,14 @@ public class DiscovererTests
         Assert.True(discoverer.ReaderImproved(Previous("wordpress-agid", "section_unreadable", 1)));
         Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "section_unreadable", new WordPressPagesAdapter().ReaderVersion))); // already read by this version
         Assert.False(discoverer.ReaderImproved(Previous("wordpress-agid", "found", 1)));              // nothing to gain: its turn as usual
-        Assert.False(discoverer.ReaderImproved(Previous("apkappa-hypersic", "section_unreadable", 1))); // that adapter did not change
+        Assert.False(discoverer.ReaderImproved(Previous("apkappa-hypersic", "section_unreadable", new HypersicAdapter().ReaderVersion))); // that adapter did not change since
 
         var noneRecognised = Previous("maggioli-jcitygov", "section_not_found", 1);
         noneRecognised.Problem = "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later";
         Assert.True(discoverer.ReaderImproved(noneRecognised)); // a whole portal not recognised, and the adapter changed since
+
+        noneRecognised.Problem = "transparency root: HTTP 404";
+        Assert.True(discoverer.ReaderImproved(noneRecognised)); // the index may be at the other address
 
         Assert.True(discoverer.ReaderImproved(Previous("siscom", "section_empty", 4)));   // a budget the budget portal may fill
         Assert.False(discoverer.ReaderImproved(Previous("siscom", "section_empty", new SiscomAdapter().ReaderVersion)));

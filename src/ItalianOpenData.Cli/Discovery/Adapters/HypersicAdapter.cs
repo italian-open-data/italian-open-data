@@ -24,7 +24,18 @@ public sealed partial class HypersicAdapter : ITransparencyAdapter
 {
     public string PlatformId => "apkappa-hypersic";
 
+    /// <summary>2: the index of the sections, when the municipality's site links another page of the portal.</summary>
+    public int ReaderVersion => 2;
+
     public Uri Root(Uri transparencyUrl) => transparencyUrl;
+
+    /// <summary>The survey may have found the portal's list of services or a single register: the index has one address on every portal.</summary>
+    public Uri? OtherRoot(Uri transparencyUrl) =>
+        PortalRegex().Match(transparencyUrl.AbsolutePath) is { Success: true } m ? new Uri(transparencyUrl, $"{m.Value}portale/trasparenza/trasparenzaamministrativa.aspx") : null;
+
+    /// <summary>The folder of a municipality's portal on the shared servers.</summary>
+    [GeneratedRegex(@"^/cms[^/]+/", RegexOptions.IgnoreCase)]
+    private static partial Regex PortalRegex();
 
     /// <summary>Subsections read at most per section: municipalities add their own third level ("Conto annuale del personale").</summary>
     public const int MaxSubsections = 12;

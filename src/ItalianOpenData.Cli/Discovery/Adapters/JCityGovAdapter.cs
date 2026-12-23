@@ -27,11 +27,14 @@ public sealed partial class JCityGovAdapter : ITransparencyAdapter
 {
     public string PlatformId => "maggioli-jcitygov";
 
-    /// <summary>2: newer menus that link the grids only through data-mainurl.</summary>
-    public int ReaderVersion => 2;
+    /// <summary>2: newer menus that link the grids only through data-mainurl. 3: portals whose index is the page of the menu.</summary>
+    public int ReaderVersion => 3;
 
     /// <summary>The survey may have found any page of the portal (even the albo pretorio): start from the index.</summary>
     public Uri Root(Uri transparencyUrl) => new($"https://{transparencyUrl.Authority}/web/trasparenza/trasparenza");
+
+    /// <summary>Some portals (Chivasso, Pinerolo) have only the page of the menu.</summary>
+    public Uri? OtherRoot(Uri transparencyUrl) => new($"https://{transparencyUrl.Authority}/web/trasparenza/menu-trasparenza");
 
     public async Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken)
     {

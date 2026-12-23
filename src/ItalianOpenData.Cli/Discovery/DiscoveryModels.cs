@@ -78,6 +78,12 @@ public interface ITransparencyAdapter
     /// <summary>The page to start from, given the transparency address found by the survey.</summary>
     Uri Root(Uri transparencyUrl);
 
+    /// <summary>
+    /// Where the index may be when <see cref="Root"/> is not found or shows none of the sections: the other address the
+    /// platform gives it. Null when there is none.
+    /// </summary>
+    Uri? OtherRoot(Uri transparencyUrl) => null;
+
     Task<SectionListing> ReadSectionAsync(PoliteFetcher web, Uri sectionUrl, string html, CancellationToken cancellationToken);
 
     /// <summary>The same, for adapters that compare a section with the index of the portal.</summary>
