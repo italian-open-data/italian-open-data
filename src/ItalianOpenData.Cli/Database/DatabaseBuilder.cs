@@ -213,6 +213,7 @@ public static class DatabaseBuilder
         Add("catalog_version", sources.Repository.Catalog.Version);
         Add("method_version", sources.Scores.MethodVersion);
         Add("reference_date", sources.Scores.ReferenceDate.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
+        Add("scores_updated_at", Time(sources.Scores.GeneratedAt));
         Add("platforms_version", sources.Survey.PlatformsVersion);
         Add("sections_version", sources.Discoveries.SectionsVersion);
         Add("survey_updated_at", Time(sources.Survey.UpdatedAt));
@@ -364,6 +365,17 @@ public static class DatabaseBuilder
                 }
             }
         }
+    }
+
+    /// <summary>The addresses of the files that records and discoveries list: a link to any other stays out of the database, and of the site.</summary>
+    public static HashSet<string> ListedUrls(Repository repository, DiscoveryFile? discoveries)
+    {
+        var known = repository.Municipalities.Select(m => m.Info.IstatCode).ToHashSet(StringComparer.Ordinal);
+        var records = repository.Municipalities.SelectMany(m => m.Datasets.Values)
+            .SelectMany(r => r.Editions.SelectMany(e => e.Distributions).Select(d => d.Url).Concat(r.OtherSources.Select(s => s.Url)));
+        var found = (discoveries?.Municipalities ?? []).Where(m => known.Contains(m.IstatCode))
+            .SelectMany(m => m.Datasets).SelectMany(d => d.Editions).SelectMany(e => e.Items).SelectMany(i => i.Documents).Select(d => d.Url);
+        return records.Concat(found).ToHashSet(StringComparer.Ordinal);
     }
 
     /// <summary>A record nobody has filled in yet, as `iod scaffold` writes it: in the database it has no row.</summary>

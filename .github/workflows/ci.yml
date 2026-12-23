@@ -31,5 +31,6 @@ jobs:
         run: ./out/iod validate
 
       # With the AOT binary and all the data: SQLite's native library is there, and the files fit the schema.
-      - name: Build the database
-        run: ./out/iod database
+      # The site built from the database must be the one built from the files, page by page (docs/STORAGE.md, step 4).
+      - name: Build the database, and the site from it
+        run: .github/scripts/compare-site.sh

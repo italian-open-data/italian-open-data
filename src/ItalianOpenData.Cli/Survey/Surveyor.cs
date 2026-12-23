@@ -75,7 +75,8 @@ public sealed partial class Surveyor
             m => HtmlLinks.NormalizeWebsite(m.Website) is { } url ? _web.Providers.LanesAsync(url) : Task.FromResult<IReadOnlyList<Lane>>([]),
             _options.MaxParallel,
             m => SurveyAndLogAsync(m, cancellationToken),
-            stop: stop);
+            skip: m => HtmlLinks.NormalizeWebsite(m.Website) is { } url && _web.Providers.IsRefusing(url),
+            stop);
         return entries.OrderBy(e => e.IstatCode, StringComparer.Ordinal).ToList();
     }
 

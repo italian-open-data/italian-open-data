@@ -192,8 +192,16 @@ are added.
 | 1 | This document | Merged | done, 2026-12-22 |
 | 2 | The update also builds the database from today's files and publishes it. Nothing else changes | A week of updates publishes it without failures | in progress since 2026-12-22 |
 | 3 | Compare the database with the files, at every update | A week with no difference in counts, records, links and scores | in progress since 2026-12-22 |
-| 4 | The switch: the update writes to the database; site and scores read it; corrections are read from `corrections/` | The site is the same before and after | to do |
+| 4 | The switch: the update writes to the database; site and scores read it; corrections are read from `corrections/` | The site is the same before and after | first part of three done (below) |
 | 5 | Clean up: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` and `survey/latest.json` leave git | The update commits no data | to do |
+
+Step 4 is done in three parts:
+
+1. **The site and its scores from the database** (`iod site --database <file>`). After every update, and at every change
+   of the code, the site is built twice, from the files and from the database, and every page must be the same. The site
+   published is still the one from the files: it changes with the third part.
+2. **The corrections** in files of their own, `corrections/<istat>.yaml`.
+3. **The collection writes to the database**, which becomes the source.
 
 - The adapters can be worked on during steps 1–3. Step 4 touches the same code (loading, applying, checking), so nobody
   else should be changing it then.

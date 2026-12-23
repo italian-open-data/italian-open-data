@@ -289,6 +289,10 @@ jobs:
           ALLOW_DROPS: ${{ inputs.allow_drops }}
         run: .github/scripts/publish-database.sh
 
+      # On the data just collected: the proof that the site can be built from the database alone (docs/STORAGE.md, step 4).
+      - name: Check that the site from the database is the same
+        run: .github/scripts/compare-site.sh
+
   report-failure:
     needs: [update, database]
     if: failure()
@@ -304,7 +308,7 @@ jobs:
           title="Update failed"
           what="The update failed"
           if [ "$DATABASE" = failure ]; then
-            what="The data were collected and saved, but the database was not published"
+            what="The data were collected and saved, but the database was not published, or the site built from it is not the same"
           fi
           link="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number,title \

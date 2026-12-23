@@ -57,7 +57,8 @@ public sealed class Aggregates
 
     public List<HistoryPoint> PublicationIndexHistory { get; init; } = [];
 
-    public static Aggregates Compute(string root, ScoresFile scores, StateFile state)
+    /// <param name="history">The publication index of each municipality over time; asked for only when the chart is drawn.</param>
+    public static Aggregates Compute(ScoresFile scores, StateFile state, Func<IEnumerable<HistoryPoint>>? history = null)
     {
         var all = scores.Municipalities.SelectMany(m => m.Datasets).ToList();
         var researched = scores.Municipalities.Sum(m => m.DatasetsTotal - m.ToVerify);
@@ -106,18 +107,9 @@ public sealed class Aggregates
             m.IstatCode, m.Name, m.Province, m.SizeClass, m.PublicationIndex, m.CoverageIndex, m.CensusProgress, m.LinksWorking, m.LinksTotal, m.Access)));
 
         // The trend chart is drawn only for a few municipalities: past that, the history is not read at all.
-        var historyFiles = scores.Municipalities.Count <= MaxTrendMunicipalities ? ScoreWriter.HistoryFiles(root) : [];
-        foreach (var historyPath in historyFiles)
+        if (scores.Municipalities.Count <= MaxTrendMunicipalities && history is not null)
         {
-            foreach (var row in Csv.Parse(File.ReadAllText(historyPath)).Skip(1))
-            {
-                if (row.Length >= 5 && row[2] == scores.MethodVersion && row[3] == "publication_index" &&
-                    DateOnly.TryParseExact(row[0], "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var date) &&
-                    double.TryParse(row[4], NumberStyles.Float, CultureInfo.InvariantCulture, out var value))
-                {
-                    aggregates.PublicationIndexHistory.Add(new HistoryPoint(date, row[1], value));
-                }
-            }
+            aggregates.PublicationIndexHistory.AddRange(history());
         }
 
         return aggregates;
