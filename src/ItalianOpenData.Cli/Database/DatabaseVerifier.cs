@@ -63,9 +63,7 @@ public static class DatabaseVerifier
             Part(async differences =>
             {
                 // Only the links of what the files list: the others are left out on purpose.
-                var listed = files.Municipalities.SelectMany(m => m.Datasets.Values).SelectMany(r => r.Editions.SelectMany(e => e.Distributions).Select(d => d.Url).Concat(r.OtherSources.Select(s => s.Url)))
-                    .Concat(sources.Discoveries.Municipalities.Where(m => known.Contains(m.IstatCode)).SelectMany(m => m.Datasets).SelectMany(d => d.Editions).SelectMany(e => e.Items).SelectMany(i => i.Documents).Select(d => d.Url))
-                    .ToHashSet(StringComparer.Ordinal);
+                var listed = DatabaseBuilder.ListedUrls(files, sources.Discoveries);
                 var database = await links;
                 Same(differences, "links", "updated_at", sources.Links.UpdatedAt, database.UpdatedAt);
                 Compare(differences, "link", sources.Links.Urls.Values.Where(l => listed.Contains(l.Url)).Select(l => (l.Url, l)), database.Urls.Values.Select(l => (l.Url, l)), AppJsonContext.Default.UrlState);
@@ -95,7 +93,7 @@ public static class DatabaseVerifier
                 Compare(
                     differences, "score computed from the database,",
                     (await fromFiles).Municipalities.Select(m => (m.IstatCode, m)), fromDatabase.Municipalities.Select(m => (m.IstatCode, m)),
-                    AppJsonContext.Default.MunicipalityScore, "record_file", "directory");
+                    AppJsonContext.Default.MunicipalityScore, "record_file");
             }),
             Part(async differences => CompareHistory(differences, sources, await Read(DatabaseReader.ScoreHistory), known)),
         ];

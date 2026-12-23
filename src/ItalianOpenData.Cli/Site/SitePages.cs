@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Net;
 using System.Text;
 using ItalianOpenData.Checks;
+using ItalianOpenData.Database;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
@@ -171,7 +172,7 @@ public static class SitePages
         b.Append($"<section class=\"card\"><h2>{L.T("Datasets", "Dati")}</h2><p class=\"note\">{L.T("Open a dataset to see its editions, the files and the result of the last check of each link.", "Apri un dato per vederne le edizioni, i file e l'esito dell'ultimo controllo di ogni link.")}</p>");
         foreach (var d in m.Datasets)
         {
-            var record = entry?.Datasets.GetValueOrDefault(d.Id);
+            var record = entry?.Datasets.GetValueOrDefault(d.Id) is { } r && !DatabaseBuilder.IsTemplate(r) ? r : null; // nobody has filled a template in
             var byMachine = record?.Curation?.VerifiedBy == DiscoveryApplier.MachineCurator;
             b.Append(CultureInfo.InvariantCulture, $"<details><summary><b>{E(d.Id)}</b> {E(Title(d))}{StatusBadge(d.Status)}");
             if (byMachine)

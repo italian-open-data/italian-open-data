@@ -24,7 +24,7 @@ const string Usage = """
       check                  Check every link; append to observations/ and update state/latest/
       score                  Compute scores/latest/ (one file per province) and scores/history/ (one per day)
       site                   Build the statistics site into site/
-      run                    validate, check, score, report and site, in this order
+      run                    validate, check, score and site, in this order
       database               Build the SQLite database of the index from the files of the repository, into
                              database/ (never committed: docs/STORAGE.md)
       expired                Of the release tags given on the standard input, one per line, print the versions
@@ -53,6 +53,7 @@ const string Usage = """
       --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
       --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
                          (discover and apply with neither: every surveyed municipality)
+      --database <file>  site: build it from this database instead of the files of the repository
       --out <dir>        database: the folder to write (default: database/ in the repository)
       --commit <id>      database: the commit the files come from, to write in the database
       --previous <file>  database: the last version published; fail if a municipality is missing, or if
@@ -86,7 +87,7 @@ for (var i = 1; i < args.Length; i++)
     }
 }
 
-string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit", "previous", "allow-drops"];
+string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit", "previous", "allow-drops", "database"];
 foreach (var key in options.Keys.Where(k => !known.Contains(k)))
 {
     return UsageError($"unknown option --{key}");
@@ -375,13 +376,11 @@ async Task<int> RunSurvey()
         KnownTransparency = KnownTransparency(),
         OwnIndex = ownIndex,
     };
-    var surveyor = new Surveyor(client, platforms, surveyOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out, WebProviders());
+    var web = WebProviders();
+    var surveyor = new Surveyor(client, platforms, surveyOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out, web);
     var entries = await surveyor.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
-    if (entries.Count < selected.Count)
-    {
-        Console.WriteLine($"survey: time budget spent after {entries.Count} municipalities: the other {selected.Count - entries.Count} come first next time");
-        Console.WriteLine(WorkLeft());
-    }
+    var done = entries.Select(e => e.IstatCode).ToHashSet(StringComparer.Ordinal);
+    ReportLeft("survey", "municipalities", selected.Count - entries.Count, selected.Count(m => !done.Contains(m.IstatCode) && HtmlLinks.NormalizeWebsite(m.Website) is { } url && web.IsRefusing(url)));
 
     var merged = SurveyWriter.Merge(SurveyWriter.Load(root), entries, platforms, now);
     SurveyWriter.Save(root, merged);
@@ -699,31 +698,29 @@ int RunDatabase()
 
 bool Site()
 {
-    var scores = ScoreWriter.ReadLatest(root);
-    if (scores is null)
+    // The pages also show the records, the survey and the discoveries; problems in them are reported by `validate`.
+    var quiet = new Diagnostics();
+    var source = options.TryGetValue("database", out var file) ? SiteSources.FromDatabase(root, file, quiet) : SiteSources.FromFiles(root, quiet);
+    if (source is null)
     {
         Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found: run 'iod score' first");
         return false;
     }
 
-    var state = StateFile.Load(Path.Combine(root, RepoPaths.StateFile));
-    var aggregates = Aggregates.Compute(root, scores, state);
-    // The pages also show the records, the survey and the discoveries; problems in them are reported by `validate`.
-    var quiet = new Diagnostics();
-    var survey = File.Exists(Path.Combine(root, SurveyWriter.LatestFile)) ? SurveyWriter.Load(root) : null;
+    var aggregates = Aggregates.Compute(source.Scores, source.State, source.History);
     var input = new SitePages.Inputs(
-        scores,
-        RepositoryLoader.Load(root, quiet),
-        state,
-        survey,
-        DiscoveryWriter.Exists(root) ? DiscoveryWriter.Load(root) : null,
+        source.Scores,
+        source.Repository,
+        source.State,
+        source.Survey,
+        source.Discoveries,
         File.Exists(Path.Combine(root, PlatformCatalog.FileName)) ? PlatformCatalog.Load(root, quiet) : null,
         RepositoryUrl());
     var written = SiteGenerator.Write(root, aggregates, input);
-    Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
+    Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/{(file is null ? "" : $", from {file}")}");
 
     // The same figures, in short, on the repository's main page (README.md and README.it.md).
-    var readmes = ReadmeStats.Update(root, aggregates, survey, ReadmeStats.SiteUrl());
+    var readmes = ReadmeStats.Update(root, aggregates, source.Survey, ReadmeStats.SiteUrl());
     Console.WriteLine(readmes.Count == 0 ? "site: README figures unchanged" : $"site: figures updated in {string.Join(", ", readmes)}");
     return true;
 }

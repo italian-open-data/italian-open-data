@@ -12,9 +12,8 @@ using Microsoft.Data.Sqlite;
 namespace ItalianOpenData.Database;
 
 /// <summary>
-/// Reads the database back into the objects the program works with, the same it reads from the files today. For now it
-/// serves to prove that the database holds what the files hold (<see cref="DatabaseVerifier"/>); after the switch
-/// (docs/STORAGE.md, step 4) the program will start from here.
+/// Reads the database back into the objects the program works with, the same it reads from the files: to prove that
+/// the database holds what the files hold (<see cref="DatabaseVerifier"/>), and to build the site (<see cref="Site.SiteSources"/>).
 /// </summary>
 public static class DatabaseReader
 {
@@ -25,9 +24,28 @@ public static class DatabaseReader
         return command.ExecuteScalar() as string;
     }
 
+    /// <summary>Opens a database to read it; stops if its schema is not the one this program knows.</summary>
+    public static SqliteConnection Open(string path)
+    {
+        var connection = DatabaseBuilder.Open(path);
+        using var command = new SqliteCommand("PRAGMA user_version", connection);
+        if ((long)command.ExecuteScalar()! is var version && version != DatabaseBuilder.SchemaVersion)
+        {
+            connection.Dispose();
+            throw new InvalidDataException($"{path} has schema version {version}: this program reads version {DatabaseBuilder.SchemaVersion}");
+        }
+
+        return connection;
+    }
+
+    /// <summary>The date the scores refer to, and when they were computed.</summary>
+    public static (DateOnly Date, DateTimeOffset Time) ScoredOn(SqliteConnection connection) =>
+        (DateOnly.ParseExact(Meta(connection, "reference_date") ?? throw new InvalidDataException("the database does not say the date of its scores"), "yyyy-MM-dd", CultureInfo.InvariantCulture),
+            Time(Meta(connection, "scores_updated_at") ?? Meta(connection, "built_at")) ?? default);
+
     /// <summary>
     /// The municipalities and their records. The catalog comes from git. A dataset still to verify has no record: the
-    /// scorer treats the two alike. Folders and files are those of the repository, which the database does not know.
+    /// scorer treats the two alike. The folder in the repository follows from codes and names, as when it was created.
     /// </summary>
     public static Repository Repository(SqliteConnection connection, Catalog catalog)
     {
@@ -93,7 +111,7 @@ public static class DatabaseReader
                     Services = r.Flags(15),
                 },
                 Directory = r.Text(0),
-                RelativeDirectory = r.Text(0),
+                RelativeDirectory = $"{RepoPaths.TerritoriesDir}/{r.Text(5)}-{Scaffold.AreaSlug(r.Text(6))}/{r.Text(2)}-{Scaffold.AreaSlug(r.Text(3))}/{r.Text(0)}-{Scaffold.Slug(r.Text(1))}",
                 Datasets = records.GetValueOrDefault(r.Text(0)) ?? [],
             })
             .ToList();

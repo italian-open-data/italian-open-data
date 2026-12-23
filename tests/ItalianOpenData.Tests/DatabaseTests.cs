@@ -4,6 +4,7 @@ using ItalianOpenData.Discovery;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
+using ItalianOpenData.Site;
 using ItalianOpenData.Survey;
 using Microsoft.Data.Sqlite;
 
@@ -173,6 +174,40 @@ public sealed class DatabaseTests : IDisposable
 
         Assert.Contains(DatabaseVerifier.Differences(DatabasePath, sources), d => d.StartsWith(expected, StringComparison.Ordinal));
     }
+
+    [Fact]
+    public void The_site_from_the_database_has_the_scores_the_links_and_the_address_of_the_folder()
+    {
+        var history = Write("2026.csv", "date,istat_code,method_version,metric,value\n2026-12-20,071020,0.2,publication_index,10\n2026-12-21,071020,0.2,publication_index,10\n2026-12-22,071020,0.2,publication_index,12.5\n");
+        var sources = Sources([Fixtures.Published("A01", null, false, ("2026", Budget, "PDF"))], links: Fixtures.State((Budget, "ok", "PDF-TEXT")), history: [history]);
+        sources.Links.Urls[Budget].Sha256 = null;
+        Build(sources);
+
+        var site = SiteSources.FromDatabase(CatalogRoot(), DatabasePath, new Yaml.Diagnostics());
+
+        var score = Assert.Single(site.Scores.Municipalities);
+        Assert.Equal((new DateOnly(2026, 12, 22), Now), (site.Scores.ReferenceDate, site.Scores.GeneratedAt));
+        Assert.Equal((1, 1), (score.LinksTotal, score.LinksWorking));
+        Assert.Equal("territories/16-puglia/071-foggia/071020-cerignola", score.Directory);
+        Assert.Equal([10, 12.5], site.History().Select(p => p.Value));
+        Assert.Equal([Budget], DatabaseBuilder.ListedUrls(site.Repository!, site.Discoveries));
+    }
+
+    [Fact]
+    public void A_database_of_another_version_is_not_read()
+    {
+        Build(Sources([]));
+        using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
+        using (var command = new SqliteCommand("PRAGMA user_version = 99", connection))
+        {
+            command.ExecuteNonQuery();
+        }
+
+        Assert.Contains("schema version 99", Assert.Throws<InvalidDataException>(() => DatabaseReader.Open(DatabasePath)).Message, StringComparison.Ordinal);
+    }
+
+    /// <summary>The repository these tests are in, for its catalog.</summary>
+    private static string CatalogRoot() => RepoPaths.FindRoot(AppContext.BaseDirectory)!;
 
     [Fact]
     public void A_version_with_the_same_data_or_a_little_less_can_be_published()
