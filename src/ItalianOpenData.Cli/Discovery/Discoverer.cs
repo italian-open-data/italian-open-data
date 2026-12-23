@@ -62,17 +62,20 @@ public sealed partial class Discoverer
     public bool HasAdapter(string? platform) => platform is not null && _adapters.ContainsKey(platform);
 
     /// <summary>
-    /// True when a discovery left sections unreadable, or recognised none of them, or left a dataset the adapter now says
-    /// it may read better, and the platform's adapter has learnt to read more since.
+    /// True when a discovery left sections unreadable, or did not find their index, or recognised none of them, or left a
+    /// dataset the adapter now says it may read better, and the platform's adapter has learnt to read more since.
     /// </summary>
     public bool ReaderImproved(MunicipalityDiscovery previous) =>
         _adapters.TryGetValue(previous.Platform, out var adapter)
         && previous.ReaderVersion < adapter.ReaderVersion
         && (previous.Datasets.Any(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable))
             || previous.Problem?.Contains(NoneRecognised, StringComparison.Ordinal) == true
+            || previous.Problem?.Contains(NotFound, StringComparison.Ordinal) == true
             || previous.Datasets.Any(adapter.ReadsMoreOf));
 
     private const string NoneRecognised = "none of the sections was recognised";
+
+    private const string NotFound = "HTTP 404";
 
     /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
     public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null)
@@ -149,14 +152,29 @@ public sealed partial class Discoverer
         }
 
         result.ReaderVersion = adapter.ReaderVersion;
-        var run = new Run(this, adapter);
         var root = adapter.Root(transparency);
+        await ReadAsync(result, adapter, root, cancellationToken);
+        if ((result.Problem?.Contains(NotFound, StringComparison.Ordinal) == true || result.Problem?.Contains(NoneRecognised, StringComparison.Ordinal) == true)
+            && adapter.OtherRoot(transparency) is { } other && other != root)
+        {
+            var second = new MunicipalityDiscovery { IstatCode = result.IstatCode, Name = result.Name, Platform = result.Platform, DiscoveredAt = result.DiscoveredAt, ReaderVersion = result.ReaderVersion };
+            await ReadAsync(second, adapter, other, cancellationToken);
+            return second.Problem is null ? second : result;
+        }
+
+        return result;
+    }
+
+    /// <summary>Reads the sections from an index into a discovery, or says why it could not.</summary>
+    private async Task ReadAsync(MunicipalityDiscovery result, ITransparencyAdapter adapter, Uri root, CancellationToken cancellationToken)
+    {
+        var run = new Run(this, adapter);
         result.TransparencyUrl = root.AbsoluteUri;
         var rootPage = await run.PageAsync(root, cancellationToken);
         if (!rootPage.Ok)
         {
             result.Problem = $"transparency root: {rootPage.Problem}{(AsksForLogin(rootPage.FinalUrl) ? " (it asks for a login)" : string.Empty)}";
-            return result;
+            return;
         }
 
         run.Index = rootPage;
@@ -178,8 +196,6 @@ public sealed partial class Discoverer
         {
             result.Problem = $"transparency root: {NoneRecognised} on the page (it may have been served incomplete); try again later";
         }
-
-        return result;
     }
 
     /// <summary>True when a request ended on a login page (<c>/Login.aspx?ReturnUrl=…</c>): the section is closed to the public.</summary>
