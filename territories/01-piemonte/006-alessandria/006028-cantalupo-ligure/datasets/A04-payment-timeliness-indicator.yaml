@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cantalupo Ligure"
+landing_page: https://www.comune.cantalupoligure.al.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/itp-ii-trimestre-2026-502796-31-362-b24eb8e0d8d6c9a918b592feb46d74f4
+        declared_format: PDF
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/tempi-medi-di-pagamento-ii-trimestre-2026-502795-31-362-3032be58cad2937fbedecb07020cc9a7
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/itp-i-trimestre-2026-486031-31-362-ea8e20cb72ce8595cf2b3253eb74e877
+        declared_format: PDF
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/tempi-medi-di-pagamento-i-treimestre-2026-486032-31-362-7d1daec075ccc74a97ebb11f711f5649
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/indicatore-tempestivita-dei-pagamenti-iv-trimestre-2025-487022-31-362-e99103a4b5b3ad3cc1d30a6ec9871463
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

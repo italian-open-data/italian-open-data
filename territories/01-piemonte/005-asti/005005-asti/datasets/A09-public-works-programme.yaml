@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Asti"
+landing_page: https://trasparenza.comune.asti.it/opere-pubbliche/atti-programmazione-opere-pubbliche
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.comune.asti.it/media/1553/download
+        declared_format: PDF
+      - url: https://trasparenza.comune.asti.it/media/1293/download
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://trasparenza.comune.asti.it/media/946/download
+        declared_format: PDF
+      - url: https://trasparenza.comune.asti.it/media/1170/download
+        declared_format: PDF
+      - url: https://trasparenza.comune.asti.it/media/945/download
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://trasparenza.comune.asti.it/media/337/download
+        declared_format: PDF
+      - url: https://trasparenza.comune.asti.it/media/87/download
+        declared_format: PDF
+      - url: https://trasparenza.comune.asti.it/media/109/download
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 26 more publications whose title gives no period, e.g. 'DGC n. 290 DEL 23.07.2026_programma LLPP.pdf'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

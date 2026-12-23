@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Chamois"
+landing_page: https://www.comune.chamois.ao.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-7-del-04-febbraio-2026-approvazione-schema-di-bilancio-di-pr-99024-14-1232-cd0bc13b2981d190f30dcd8782112c08
+        declared_format: PDF
+      - url: https://www.comune.chamois.ao.it/it-it/download/deliberazione-del-consiglio-comunale-n-1-del-25-febbraio-2026-approvazione-bilancio-di-previsione-99376-14-1232-89a955870ec804d4cf73a020721462e8
+        declared_format: PDF
+      - url: https://www.comune.chamois.ao.it/it-it/download/entrate-peg-2026-2028-99379-14-1232-a2f7f4ae0e2109f003a4d2c4d5e6e9ba
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-7-del-22-gennaio-2025-variazione-di-bilancio-ex-art-175-c-88424-14-1232-a0248c4b653bf15c1dde6543dffb86e2
+        declared_format: PDF
+      - url: https://www.comune.chamois.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-12-del-05-febbraio-2025-approvazione-schema-di-bilancio-di-88791-14-1232-dfb897da40744e57e4e15f35725060e7
+        declared_format: PDF
+      - url: https://www.comune.chamois.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-18-del-19-febbraio-2025-piano-annuale-dei-flussi-di-cassa-d-88959-14-1232-283458670ef585290543940103f9a590
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/bilancio-previsionale-2024-2026-entrate-83100-14-1232-b923e4daf67e5347cb47f9b3d6613c35
+        declared_format: PDF
+      - url: https://www.comune.chamois.ao.it/it-it/download/bilancio-previsionale-2024-2026-spese-83101-14-1232-77408ad9e32d3c0dbdba9a08fed02085
+        declared_format: PDF
+      - url: https://www.comune.chamois.ao.it/it-it/download/dup-2024-2026-83102-14-1232-4462c19cdc2158c3f9c5362308c1c79f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

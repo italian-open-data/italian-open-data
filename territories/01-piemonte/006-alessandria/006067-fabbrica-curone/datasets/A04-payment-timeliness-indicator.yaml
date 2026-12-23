@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fabbrica Curone"
+landing_page: https://www.comune.fabbricacurone.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.fabbricacurone.al.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-anno-2025-dato-mef-477385-31-401-13093c209a273684b92df70aafbd87db
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.fabbricacurone.al.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-anno-2024-dato-mef-429350-31-401-a1cdc634b463a7233c44de81c6417cb0
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.fabbricacurone.al.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-anno-2023-dato-annuale-356604-31-401-6cd0d7500b870e6dbaf036d4fabc4a1c
+        declared_format: PDF
+      - url: https://www.comune.fabbricacurone.al.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-anno-2023-dato-mef-356594-31-401-586b46304c1b99c0935485666548d344
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

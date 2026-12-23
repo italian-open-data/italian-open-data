@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T19:29:16+00:00",
+  "generated_at": "2026-12-22T23:44:24+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T19:29:24+00:00",
+  "links_checked_at": "2026-12-22T23:44:34+00:00",
   "municipalities": [
     {
       "istat_code": "060001",
@@ -30,7 +30,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:32:49+00:00"
+        "surveyed_at": "2026-12-22T21:26:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -1395,7 +1395,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: Unable to read data from the transport connection: Connection reset by peer.",
-        "surveyed_at": "2026-12-22T12:27:52+00:00"
+        "surveyed_at": "2026-12-22T21:31:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -6581,7 +6581,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Cannot determine the frame size or a corrupted frame was received.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:32:49+00:00"
+        "surveyed_at": "2026-12-22T21:26:38+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12677,7 +12677,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:32:56+00:00"
+        "surveyed_at": "2026-12-22T21:26:42+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -17153,7 +17153,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Cannot determine the frame size or a corrupted frame was received.)",
-        "surveyed_at": "2026-12-21T20:32:57+00:00"
+        "surveyed_at": "2026-12-22T21:26:43+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -17790,7 +17790,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:32:59+00:00"
+        "surveyed_at": "2026-12-22T21:26:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19630,7 +19630,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T20:33:07+00:00"
+        "surveyed_at": "2026-12-22T21:26:54+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21090,7 +21090,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:33:07+00:00"
+        "surveyed_at": "2026-12-22T21:26:54+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21727,7 +21727,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:33:08+00:00"
+        "surveyed_at": "2026-12-22T21:27:00+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25883,7 +25883,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (The remote certificate is invalid because of errors in the certificate chain: UntrustedRoot)",
-        "surveyed_at": "2026-12-21T20:33:26+00:00"
+        "surveyed_at": "2026-12-22T21:27:12+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -26493,7 +26493,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:33:29+00:00"
+        "surveyed_at": "2026-12-22T21:27:15+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27103,7 +27103,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T20:33:31+00:00"
+        "surveyed_at": "2026-12-22T21:27:16+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28279,7 +28279,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:33:37+00:00"
+        "surveyed_at": "2026-12-22T21:27:24+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -35604,7 +35604,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:33:40+00:00"
+        "surveyed_at": "2026-12-22T21:27:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36241,7 +36241,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from DNS)",
-        "surveyed_at": "2026-12-21T20:34:00+00:00"
+        "surveyed_at": "2026-12-22T21:27:39+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -44365,7 +44365,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:34:02+00:00"
+        "surveyed_at": "2026-12-22T21:27:48+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -48268,7 +48268,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: the address does not exist (DNS)",
-        "surveyed_at": "2026-12-21T20:34:03+00:00"
+        "surveyed_at": "2026-12-22T21:27:48+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -49515,7 +49515,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Authentication failed, see inner exception.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:34:03+00:00"
+        "surveyed_at": "2026-12-22T21:27:48+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -50691,7 +50691,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "no usable website address in IndicePA",
-        "surveyed_at": "2026-12-21T20:34:07+00:00"
+        "surveyed_at": "2026-12-22T21:27:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -53867,7 +53867,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-21T20:34:11+00:00"
+        "surveyed_at": "2026-12-22T21:27:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -55331,7 +55331,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-21T20:34:11+00:00"
+        "surveyed_at": "2026-12-22T21:27:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,

@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carbonara Scrivia"
+landing_page: https://www.comune.carbonarascrivia.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/pagamenti-3-trim-2026-520716-31-364-7b801802dff4cfea0ae69eb384500db3
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/dati-in-formato-tabellare-520717-31-364-db27589a5572e8ae9c81eebc8eecefdc
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/pagamenti-2-trim-26-pdf-506106-31-364-2b638903ca2fa2162d6eb241f91e17b5
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/dati-in-formato-tabellare-506105-31-364-df923026f0c7aee7fc48ca834985d321
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/pagamenti-1-trim-26-pdf-485007-31-364-c0d6f4c217bbb442b59b6831e6c521a0
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/dati-in-formato-tabellare-506107-31-364-713e72c7e4699bcda2f6fb0cf0cd5b29
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 6 more publications whose title gives no period, e.g. 'rptpagamenti_tipo_spesa.pdf [.pdf 38,15 Kb - 13/01/2025 ]'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

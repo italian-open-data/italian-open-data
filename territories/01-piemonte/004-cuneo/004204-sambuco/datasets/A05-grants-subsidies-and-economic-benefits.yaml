@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, artt. 26-27
 # Field reference: CONTRIBUTING.md
 expected: A05
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sambuco"
+landing_page: https://www.comune.sambuco.cn.it/amministrazione-trasparente/sezioni/610529-atti-concessione
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sambuco.cn.it/amministrazione-trasparente/sezioni/610529-atti-concessione
+        declared_format: HTML
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sambuco.cn.it/amministrazione-trasparente/sezioni/610529-atti-concessione
+        declared_format: HTML
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.sambuco.cn.it/amministrazione-trasparente/sezioni/610529-atti-concessione
+        declared_format: HTML
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. These publications name the people who received the money: only the section page is linked here, never the files. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

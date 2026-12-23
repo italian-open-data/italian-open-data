@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Agrate Conturbia"
 landing_page: https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/dati-pagamenti-quarto-trimestre-pdf-507304-31-1-8b97bdbc47e89843902c71a7967906bc
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/en-us/download/dati-pagamenti-quarto-trimestre-pdf-507304-31-1-8b97bdbc47e89843902c71a7967906bc
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/de-de/download/dati-pagamenti-quarto-trimestre-pdf-507304-31-1-8b97bdbc47e89843902c71a7967906bc
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/dati-sui-pagamenti-pdf-460016-31-1-23a5cf5ea3f9204abf7405f3eac2bca3
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/en-us/download/dati-sui-pagamenti-pdf-460016-31-1-23a5cf5ea3f9204abf7405f3eac2bca3
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/de-de/download/dati-sui-pagamenti-pdf-460016-31-1-23a5cf5ea3f9204abf7405f3eac2bca3
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/dati-sui-pagamenti-ii-trim-2025-pdf-451546-31-1-03e2d1500807c890db8da5bbd5dbc065
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/en-us/download/dati-sui-pagamenti-ii-trim-2025-pdf-451546-31-1-03e2d1500807c890db8da5bbd5dbc065
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/de-de/download/dati-sui-pagamenti-ii-trim-2025-pdf-451546-31-1-03e2d1500807c890db8da5bbd5dbc065
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 8 more publications whose title gives no period, e.g. 'dati pagamenti primo trimestre.pdf'. Adapter note: 25 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

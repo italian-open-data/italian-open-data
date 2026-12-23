@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alassio"
+landing_page: https://www.comune.alassio.sv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/deliberazione-di-consiglio-comunale-n-4-del-26-03-2026-102109-14-1308-8358e6d082f8fabb9219b86e649a6fb0
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/01-conto-del-bilancio-2025-102110-14-1308-b15ce4d5b5f9bf2d70dff95d42dabe8f
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/02-rendiconto-2025-bdap-def-27-02-26-102111-14-1308-cf8d72609cc7d1949d8ec4af61e97dd6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/deliberazione-di-consiglio-comunale-n-17-del-27-03-2025-approvazione-rendiconto-2024-art-227-d-lg-90021-14-1308-e303948f1317a8a9cc87f2d4850dde81
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/01-conto-del-bilancio-2024-90022-14-1308-5d51c9cc9c5787a989928acb795da879
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/02-verifica-equilibri-risult-amm-all-a-1-a-2-a-3-24-90023-14-1308-bbe4fbb911d9f1d84c533c4608f7d0eb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

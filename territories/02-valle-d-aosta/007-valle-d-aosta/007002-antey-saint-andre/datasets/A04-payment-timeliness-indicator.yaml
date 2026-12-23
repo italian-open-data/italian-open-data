@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Antey-Saint-Andre'"
+landing_page: https://www.comune.antey-st-andre.ao.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/2-trimestre-2026-505838-31-1342-24d5c2637e32f0b8bd7813b2215bfe98
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/1-trimestre-2026-487532-31-1342-963e6e77770903387d1e365fe7d3ecf4
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/4-trimestre-2025-487531-31-1342-9b1df53e1fb27089d87873cd51640b4d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

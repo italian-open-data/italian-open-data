@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fontainemore"
+landing_page: https://www.comune.fontainemore.ao.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.fontainemore.ao.it/it-it/download/atti-di-governo-del-territorio-524678-31-1259-51213524084763ce51d68cb1d72b6abd
+        declared_format: XLS
+      - url: https://www.comune.fontainemore.ao.it/it-it/download/deliberazione-cc-n-2-del-26-02-2010-526237-31-1259-0ca630f9c9f8a0a3d6df1e41fc904d0c
+        declared_format: PDF
+      - url: https://www.comune.fontainemore.ao.it/it-it/download/deliberazione-cc-n-3-del-15-04-2011-526239-31-1259-063b9d16bdea286337da15e01501866b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

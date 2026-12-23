@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di La Magdeleine"
+landing_page: https://www.comune.la-magdeleine.ao.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.la-magdeleine.ao.it/it-it/download/norme-tecniche-di-attuazione-165376-9-1357-59e69d780d32dfcb6ab5f1bb5118a17e
+        declared_format: PDF
+      - url: https://www.comune.la-magdeleine.ao.it/it-it/download/relazione-illustrativa-165377-9-1357-dbfd9eda0ec2d60131e74d31dc5a47f2
+        declared_format: PDF
+      - url: https://www.comune.la-magdeleine.ao.it/it-it/download/tabelle-di-sottozona-165378-9-1357-e7e25bd54464b5a3b0f967029c819cf8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

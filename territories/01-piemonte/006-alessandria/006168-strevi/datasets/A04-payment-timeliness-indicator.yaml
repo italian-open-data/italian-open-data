@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Strevi"
+landing_page: https://www.comune.strevi.al.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.strevi.al.it/it-it/download/strevi-itp-iii-trimestre-docx-521429-31-502-41d4266870e8ce1a5086364fbe87414c
+        declared_format: DOCX
+      - url: https://www.comune.strevi.al.it/it-it/download/strevi-modello-imprese-creditri-e-debito-complessivo-docx-521434-31-502-ad0933056ac5ef41957c6409992cacab
+        declared_format: DOCX
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.strevi.al.it/it-it/download/strevi-itp-ii-trimestre-docx-506183-31-502-2ddee2c8114adc41108e022710c28cac
+        declared_format: DOCX
+      - url: https://www.comune.strevi.al.it/it-it/download/strevi-modello-imprese-creditri-e-debito-complessivo-docx-506184-31-502-2af5d97dea54e49ddb6f1b17f6ce6919
+        declared_format: DOCX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.strevi.al.it/it-it/download/strevi-itp-i-trimestre-docx-506122-31-502-d02d20d442ee8f7fa5562dbdfa389bbc
+        declared_format: DOCX
+      - url: https://www.comune.strevi.al.it/it-it/download/strevi-modello-imprese-creditri-e-debito-complessivo-docx-506123-31-502-d3370db51bf4be61843d96a2fe99c4a3
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

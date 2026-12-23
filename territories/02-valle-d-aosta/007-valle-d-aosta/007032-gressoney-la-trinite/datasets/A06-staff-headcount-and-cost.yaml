@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gressoney-la-trinite'"
+landing_page: https://www.comune.gressoneylatrinite.ao.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-9-del-19-01-2026-474347-31-1260-421d4b175da845e5c17725dce243b676
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/piao-2026-2028-474348-31-1260-50712ef5092d521d82f41ed13d4101b9
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/allegato-piao-2026-2028-474349-31-1260-eb9c5d39fb5e22c7fd505bec9f033ec8
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-5-del-22-01-2024-379765-31-1260-533a2723c3af4726b9d62e956be570eb
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/piao-2024-2026-379766-31-1260-c33c57bc17ada84fa840532fa247f509
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/conto-annuale-2024-457456-31-1260-509debc8802cf226a2e479345dc1bb6f
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/deliberazione-giunta-comunale-n-12-del-30-01-2023-293793-31-1260-36e3c6da755eab000c836f2aed4248d7
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-per-il-triennio-2023-2025-293795-31-1260-c987f7ec5d902b261738ea3591294459
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/conto-annuale-2023-457457-31-1260-b6341c3da14c2c49cfd06f812cbb2f48
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

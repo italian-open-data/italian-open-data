@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Galliate Lombardo"
+landing_page: https://www.comune.galliatelombardo.va.it/amministrazione-trasparente/sezioni/601616-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5083791/Delibera-CC-06_2026-Rendiconto-gestione-esercizio-2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4945550/Delibera-CC-06_2025-Rendiconto-gestione-esercizio-2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3872082/Delibera-CC-05_2024-Rendiconto-gestione-esercizio-2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Adapter note: 234 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villanova Monferrato"
+landing_page: https://www.comune.villanovamonferrato.al.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/individuazione-delle-zone-non-metanizzate-146343-31-519-b3665bfcc4a7daa9f59d63b86da284c3
+        declared_format: PDF
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/planimetria-zone-non-metanizzate-146344-31-519-6cd350bb90a37b844f6a2b1c60422c96
+        declared_format: PDF
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/regolamento-edilizio-2018-85938-9-519-359bf87612a91feff380f1d8fbb3f37b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

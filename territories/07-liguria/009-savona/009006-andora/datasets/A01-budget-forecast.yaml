@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Andora"
+landing_page: https://www.comune.andora.sv.it/it/page/bilancio-preventivo-e-consuntivo-4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/uffici/finanziari/1-bilancio_previsione_dpr118-2026-2028.pdf
+        declared_format: PDF
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/uffici/finanziari/2-nota-integrativa-al-bilancio-di-previsione-2026-2028-andora.pdf
+        declared_format: PDF
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/uffici/finanziari/documento-unico-di-programmazione-2026-2028-dup.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/uffici/finanziari/bilancio-previsione-2025-2027.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/uffici/finanziari/2025_andora_nota-integrativa.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/uffici/finanziari/documento-unico-di-programmazione-2025-2027-dup.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/uffici/finanziari/prot-2957-parere-n-_2_dup2024_2026.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/uffici/finanziari/bilancio-completo-2024.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/uffici/finanziari/dup2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Prospetto in materia di patto di stabilità ex art. 31 L. 183/2011 · Bilanci preventivi'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

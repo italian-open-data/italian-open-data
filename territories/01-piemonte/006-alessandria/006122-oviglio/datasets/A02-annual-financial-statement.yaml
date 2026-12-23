@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oviglio"
+landing_page: https://www.comune.oviglio.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/cc-2026-00006-pdf-104979-14-456-3d49f36356f2e61b88dffaba4b91df08
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-a-rendiconto-pdf-104980-14-456-31e89c812fc2e1176382579c56f743bd
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-b-relazione-sulla-gestione-2025-pdf-104981-14-456-811d09dfddab2327e1f405a4b90a39b2
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/delibera-cc-rendiconto-2024-92760-14-456-4d3c3cb94fbab4a8a6e2861e8f35aade
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-a-rendiconto-2024-92761-14-456-b48edc804006bab5c8cc192e47c9f362
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-b-relazione-sulla-gestione-2024-92762-14-456-7d787388f1b6009a74ce8810857b87d2
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/delibera-cc-rendiconto-2023-82012-14-456-37da0c4d6f2582d73572a19834e5be43
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-a-rendiconto-2023-82013-14-456-cf0016d82fff5e050cf26b8c57cf7167
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-b-relazione-sulla-gestione-2023-82014-14-456-28da418b4dc938ef1d1cfbdf380e7710
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

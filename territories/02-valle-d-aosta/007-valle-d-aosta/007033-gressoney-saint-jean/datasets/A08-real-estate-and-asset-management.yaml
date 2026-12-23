@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gressoney-Saint-Jean"
+landing_page: https://www.comune.gressoneystjean.ao.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gressoneystjean.ao.it/it-it/download/fabbricati-2025-504552-31-1218-48d375795c809aec58073a430cb48721
+        declared_format: PDF
+      - url: https://www.comune.gressoneystjean.ao.it/it-it/download/terreni-2025-504553-31-1218-da6535f452fcc79709b1d7dc659d26af
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gressoneystjean.ao.it/it-it/download/fabbricati-2024-454726-31-1218-1e78b5a6db29a2095da466c065929058
+        declared_format: PDF
+      - url: https://www.comune.gressoneystjean.ao.it/it-it/download/terreni-2024-454725-31-1218-880242dd44a5d6c238acdb1c50f290c8
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.gressoneystjean.ao.it/it-it/download/fabbricati-2023-383886-31-1218-b56e9ed0cb351b9212c4b340c2dc358a
+        declared_format: PDF
+      - url: https://www.comune.gressoneystjean.ao.it/it-it/download/terreni-2023-383887-31-1218-05c138f3a76f1e255783381066955bb2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Beni immobili - Uso pubblico per natura.xls · Beni immobili - uso pubblico per natura al 31.12.2012'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

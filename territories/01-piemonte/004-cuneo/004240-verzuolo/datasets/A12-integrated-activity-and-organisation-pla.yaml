@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Verzuolo"
+landing_page: https://www.comune.verzuolo.cn.it/servizi/amministrazione-trasparente-dett/1/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/interni_1
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/dbf64475-9a48-460a-81ee-1b24f61f035f_Piano%20Integrato%20di%20Attivit%C3%A0%20e%20Organizzazione%20(PIAO)%202026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/d26fb847-1939-46dc-878c-db3dbdf97ad7_Piano%20Integrato%20di%20Attivit%C3%A0%20e%20Organizzazione%20(PIAO)%202026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/09232025142731_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/09232025142419_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/09232025142439_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/09232025142047_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/0322202482027_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/04112024133021_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. Adapter note: 11 older or minor subsections not read; 5 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

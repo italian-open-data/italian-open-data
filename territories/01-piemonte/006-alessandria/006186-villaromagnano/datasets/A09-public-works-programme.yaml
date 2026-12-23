@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villaromagnano"
+landing_page: https://www.comune.villaromagnano.al.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/programma-biennale-311801-31-520-30cc2d7501900e649cbc7e5a419962fa
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/delibera-di-giunta-n-10-approvazione-dup-anni-2023-2025-e-aprovazione-degli-schemi-di-bilancio-e-305613-31-520-9a3c789b386638f9731752d5d66ce235
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/dups-2023-2025-305611-31-520-8e5ea903c7259327aa363fde09c2f522
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

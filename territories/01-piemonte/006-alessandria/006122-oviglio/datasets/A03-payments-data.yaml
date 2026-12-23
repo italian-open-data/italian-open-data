@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oviglio"
+landing_page: https://www.comune.oviglio.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/pagamenti-1-trim-2026-comune-di-oviglio-pdf-489451-31-456-27d15026e1a48d60ba6b2cc2f1f65068
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/pagamenti-4-trimestre-2025-474467-31-456-edb30b471a3f6462cb389a1b1603c379
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/pagamenti-3-trimestre-2025-463147-31-456-7412bd0c964a471cdc891a7536384ddb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

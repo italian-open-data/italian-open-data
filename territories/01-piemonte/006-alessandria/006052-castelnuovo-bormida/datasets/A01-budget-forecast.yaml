@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelnuovo Bormida"
+landing_page: https://www.comune.castelnuovobormida.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.castelnuovobormida.al.it/it-it/download/dup-2027-2029-524320-31-386-f73e7cea3c2432b198c8e2400ce045db
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.castelnuovobormida.al.it/it-it/download/dup-2026-2028-nota-di-aggiornamento-524313-31-386-f77326affec8c6801c2d72c08606adff
+        declared_format: PDF
+      - url: https://www.comune.castelnuovobormida.al.it/it-it/download/approvazione-piao-piano-integrato-di-attivita-e-organizzazione-2026-2028-art-6-d-l-9-giugno-2021-483311-31-386-c1c966b42299ef70ef77fc4c62d5e315
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castelnuovobormida.al.it/it-it/download/dgc-9-2025-approvazione-piao-2025-2027-524225-31-386-b122e4b872f23756fe3cd796ef4aabcf
+        declared_format: PDF
+      - url: https://www.comune.castelnuovobormida.al.it/it-it/download/piao-2025-2027-524226-31-386-c17aa1317772615054c7e0c5c46f1f84
+        declared_format: PDF
+      - url: https://www.comune.castelnuovobormida.al.it/it-it/download/piao-2025-2027-allegato-1-524227-31-386-2c722e25a1955a008fd4f7e8d02a1844
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'SINDACO DECRETO N. 3 DEL 22/10/2022 -NOMINA REFERENTE PORTALE PIAO GABUTTI GIUSEPPE PIETRO · Link per consultazione DUP'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

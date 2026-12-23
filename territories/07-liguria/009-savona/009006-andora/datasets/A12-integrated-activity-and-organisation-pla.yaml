@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Andora"
+landing_page: https://www.comune.andora.sv.it/it/page/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza-3
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/all-i-proposta-portatori-di-interessi-esterni.pdf
+        declared_format: PDF
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/all-l-proposta-portatori-di-interessi-interni.pdf
+        declared_format: PDF
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/amministrazione-trasparente/altri-contenuti/all-g-anticorruzione-26-28-definitiva.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/dlg_00212_13-11-2024.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/all-d-tabella-responsabili-periodo-2025-2026-2027.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/all-g-anticorruzione-2025-definiva.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/anticorruzione-2024-_-vers-15nov-2023_.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/piao-2024.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/all-c-obiettiopera2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 2 older or minor subsections not read; 15 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

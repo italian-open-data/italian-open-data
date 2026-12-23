@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carbonara Scrivia"
+landing_page: https://www.comune.carbonarascrivia.al.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/ccf29012014-0001-pdf-22086-31-364-1ecc82eb87c8466ffe59d82ba3d2da02
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/ccf29012014-pdf-22084-31-364-7ba1ae7c8f87ad2df40c50625247643e
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/prg-approvato-luglio-2012-2000-pdf-28637-31-364-19c3b233dbd032674bf5834c10c7df5b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

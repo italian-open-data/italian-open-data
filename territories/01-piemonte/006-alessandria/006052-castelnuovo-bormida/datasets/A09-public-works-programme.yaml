@@ -3,14 +3,14 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Castelnuovo Bormida"
+landing_page: https://www.comune.castelnuovobormida.al.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "The section exists in 'Amministrazione trasparente' (platform comweb) but lists no publication. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

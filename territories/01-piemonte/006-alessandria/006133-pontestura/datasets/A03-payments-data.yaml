@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pontestura"
+landing_page: https://www.comune.pontestura.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pontestura.al.it/it-it/download/3-trim-2026-pagamenti-comune-di-pontestura-519361-31-467-f60e0e65f5c9a22a0bf4e3b78a7fdfb8
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pontestura.al.it/it-it/download/2-trim-2026-pagamenti-comune-di-pontestura-519363-31-467-4fbc46a9dbf728d29b276a5c054610f3
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.pontestura.al.it/it-it/download/pubblicazione-pagamenti-art-4bis-comma-2-d-lgs-33-2013-delibera-anac-n-495-del-25-settembre-20-503241-31-467-eb64b2d891df72852073a0fbfeaf9ec9
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'Pubblicazione Prospetto attestante l'Importo dei Pagamenti relativi a Transazioni Commerciali effettuati dopo la Scadenza (Art 41 comma 1 D.L. 66/2014) alla data del 31/12/2024'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

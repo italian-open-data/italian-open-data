@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Germignaga"
+landing_page: https://www.comune.germignaga.va.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.germignaga.va.it/it-it/download/iii-trimestre-518285-31-1686-b402fde47b18c6f47afac98fcef2b414
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.germignaga.va.it/it-it/download/ii-trimestre-508123-31-1686-39ce82a689766a70a997592aec8af3bc
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.germignaga.va.it/it-it/download/i-trimestre-508122-31-1686-d2834f0bc72136900c89363f16255f95
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

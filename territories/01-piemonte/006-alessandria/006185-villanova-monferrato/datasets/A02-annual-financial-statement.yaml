@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villanova Monferrato"
+landing_page: https://www.comune.villanovamonferrato.al.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/bilancio-consuntivo-2025-106216-14-519-6359d19e7b59aa4270a6089ac957c396
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/conto-di-bilancio-2024-94918-14-519-bdffc1dd7f32596fafc7b784b95cff20
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

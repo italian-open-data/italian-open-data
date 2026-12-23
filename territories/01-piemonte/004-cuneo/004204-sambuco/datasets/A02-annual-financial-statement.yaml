@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sambuco"
+landing_page: https://www.comune.sambuco.cn.it/amministrazione-trasparente/sezioni/610531-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5253519/01_Conto_del_bilancio_entrate_2025.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5253522/02_Conto_del_bilancio_entrate_%28riepilogo_titoli%29_2025.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5253523/03_Conto_del_bilancio_spese_2025.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4514396/05_Conto_del_bilancio_spese_%28riepilogo_titoli%29_2024.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4514391/02_Conto_del_bilancio_entrate_%28riepilogo_titoli%29_2024.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4514390/01_Conto_del_bilancio_entrate_2024.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3814798/01_Conto_del_bilancio_entrate_2023.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3814799/02_Conto_del_bilancio_entrate_%28riepilogo_titoli%29_2023.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3814800/03_Conto_del_bilancio_spese_2023.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: no file and no publication on the page. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

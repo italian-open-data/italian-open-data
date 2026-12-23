@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rosignano Monferrato"
+landing_page: https://www.comune.rosignanomonferrato.al.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.rosignanomonferrato.al.it/it-it/download/delibera-giunta-comunale-7-2023-339408-31-483-5680254d9ca5fe52d92075212e808fa1
+        declared_format: PDF
+      - url: https://www.comune.rosignanomonferrato.al.it/it-it/download/piao-2023-2025-339409-31-483-d6ac88956ab426077da340c2b96d2bde
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.rosignanomonferrato.al.it/it-it/download/delibera-giunta-comunale-121-339405-31-483-20e893ca01a62f0cb56c8bd6ac0896d7
+        declared_format: PDF
+      - url: https://www.comune.rosignanomonferrato.al.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2022-2024-339406-31-483-87f3709b9bf6eeebad641b80d93a10e6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

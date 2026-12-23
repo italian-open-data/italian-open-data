@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Guardabosone"
 landing_page: https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/avviso-investimenti-2021-208039-31-285-f687bf7b9bc427f0ae1bfe767e722715
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/documento-149989-31-285-f853cc348352d521717644f5376f0f4f
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 2 periods are listed. 3 more publications whose title gives no period, e.g. 'bando di gara gas naturale'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

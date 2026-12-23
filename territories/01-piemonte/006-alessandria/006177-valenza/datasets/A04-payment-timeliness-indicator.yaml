@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valenza"
+landing_page: https://www.comune.valenza.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.valenza.al.it/it-it/download/iii-trimestre-2026-521704-31-511-1ff7c9f96f922c3463d9bb78f44a0aa6
+        declared_format: PDF
+      - url: https://www.comune.valenza.al.it/it-it/download/stock-iii-trimestre-2026-520378-31-511-443a77b9c8166dea2dad4f70d65ff8bf
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.valenza.al.it/it-it/download/ii-trimestre-2026-521703-31-511-8c841c03176499040415b8627fdc7365
+        declared_format: PDF
+      - url: https://www.comune.valenza.al.it/it-it/download/stock-ii-trimestre-2026-503749-31-511-855e81a7e5fb6f0b54b0d8163c9601cf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.valenza.al.it/it-it/download/i-trimestre-2026-521701-31-511-726cb2f361bc7654792b9edf60ac760b
+        declared_format: PDF
+      - url: https://www.comune.valenza.al.it/it-it/download/stock-i-trimestre-2026-485472-31-511-0f9ddc86e46e85f4c9f7cf992d63a109
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gressoney-la-trinite'"
+landing_page: https://www.comune.gressoneylatrinite.ao.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/fabbricati-2023-378416-31-1260-3eede6452420b6230170ef0c7c9dfecc
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/terreni-2023-378417-31-1260-f14f081f96a554db5d40dd772684ff98
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/fabbricati-2022-378412-31-1260-c0284738b54a09368efcdbf1daf4c9d0
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/terreni-2022-378413-31-1260-00b57fda901fdfa00cdfb4f1e0100194
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/fabbricati-2021-378409-31-1260-67f0890f255acf9b4dff7be496b69433
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/terreni-2021-378410-31-1260-849d7738f3d105da0bb6560838236348
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

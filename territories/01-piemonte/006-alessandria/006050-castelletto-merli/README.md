@@ -6,9 +6,9 @@ ISTAT 006050 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 7.6 | 8.3 % | 40 % | 1 / 12 |
+| 23.1 | 25 % | 40 % | 13 / 32 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,25 +16,29 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Publish "Budget forecast" as CSV or XLSX.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Publish "Annual financial statement" as CSV or XLSX.
-
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
+**A02 · Annual financial statement** — score 68.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
 **A05 · Grants, subsidies and economic benefits** — score 68.3, high priority
 - Also publish it in a machine-readable format (CSV).
 - Declare an explicit open license (e.g. CC BY 4.0).
 - Describe the content and the date of the last update on the landing page.
 
+**A01 · Budget forecast** — score 71.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
 **A04 · Payment timeliness indicator** — score 0, medium priority
-- Publish "Payment timeliness indicator" as CSV.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A06 · Staff headcount and cost** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -46,7 +50,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 - Publish "Town planning" as SHP or GEOJSON.
 
 **A11 · Environmental information** — score 0, medium priority
-- Publish "Environmental information" as CSV.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A07 · Staff absence rates** — score 0, low priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -59,15 +63,23 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
+| A03 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Pagamenti2026-ComunediCastellettoMerli.CSV> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/PagamentiIITrimestre2026.csv> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/PagamentiIIITrimestre2026.csv> | blocked_by_robots | 2026-12-20 |
-| A03 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Pagamenti2026-ComunediCastellettoMerli.CSV> | blocked_by_robots | 2026-12-20 |
+| A04 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Indicatoretempestivitpagamenti1-2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Indicatoretempestivitpagamentipersito_010.pdf> | blocked_by_robots | 2026-12-22 |
+| A04 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Indicatoretempestivitpagamentipersito_011.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/modello_2024_C_1913_1_RALN-1.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/ContoAnnuale2025_001.pdf> | blocked_by_robots | 2026-12-22 |
 | A06 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/PIAO2026_006.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/castellettoassenzeIITrim2025.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Tassiassenze3trimestre2025.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/TassiassenzeIVtrimestre2025.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/2022-000040-2.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/2022-000040-1.pdf> | blocked_by_robots | 2026-12-20 |
+| A11 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/CARTADEISERVIZI.pdf> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/PEFValidato2021_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A11 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/DCC17approvazionetariffeEPEF2021_001.pdf> | blocked_by_robots | 2026-12-22 |
 | A12 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/PIAO2022-24_002.zip> | blocked_by_robots | 2026-12-20 |
 | A12 | <https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/PIAO2026_008.pdf> | blocked_by_robots | 2026-12-20 |
 
@@ -76,17 +88,17 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2027 | 2026 | PDF-TEXT | 9 / 9 | 71.7 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 3 / 3 | 68.3 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
-| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | missing | – | 2026-Q3 | – | – | 0 |
+| A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 68.3 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 1 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
-| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
+| A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |

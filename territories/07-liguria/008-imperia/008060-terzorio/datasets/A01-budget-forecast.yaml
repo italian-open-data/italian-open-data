@@ -13,18 +13,28 @@ editions:
     distributions:
       - url: https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/DL118_NOTA_INTEGRATIVA_completa.pdf
         declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Terzorio/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Terzorio/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
   - period: "2025"
     distributions:
       - url: https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/_2024-000381-3%20BilancioPrevisione%202025-2027.pdf
         declared_format: PDF
       - url: https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/_2024-000381-26%20DL118_Nota_Integrativa.pdf
         declared_format: PDF
-  - period: "2023"
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Terzorio/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+  - period: "2024"
     distributions:
-      - url: https://www.comune.terzorio.im.it/portals/1832/SiscomArchivio/8/CC-2023-00008_approvazionebilancio2023_2025.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Terzorio/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Terzorio/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202024.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Terzorio/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202025.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

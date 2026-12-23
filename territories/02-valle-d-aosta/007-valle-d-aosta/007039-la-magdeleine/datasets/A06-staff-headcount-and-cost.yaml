@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di La Magdeleine"
+landing_page: https://www.comune.la-magdeleine.ao.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.la-magdeleine.ao.it/it-it/download/organigramma-ente-in-vigore-527707-31-1357-f5ceb6e6eda663729aa3149057d6ad02
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.la-magdeleine.ao.it/it-it/download/relazione-conto-del-personale-anno-2025-pdf-527969-31-1357-64600d8d7dc82d7354e4bcef085029fb
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.la-magdeleine.ao.it/it-it/download/conto-annuale-del-personale-relativo-al-2024-468470-31-1357-d8f2467368b4a3018dc6c9fd34c79e6d
+        declared_format: PDF
+      - url: https://www.comune.la-magdeleine.ao.it/it-it/download/costo-personale-anno-2024-468475-31-1357-db6fdcf455ae15084635aa246d117818
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

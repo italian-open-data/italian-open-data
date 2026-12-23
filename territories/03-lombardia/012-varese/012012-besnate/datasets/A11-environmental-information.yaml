@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Besnate"
+landing_page: https://www.comune.besnate.va.it/amministrazione-trasparente/sezioni/590104-informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/415375/Rapporto%20sul%20territorio%202020%20-%20ambiente%2C%20economia%20e%20societ%C3%A0.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4558091/Rapporto%20annuale%202024.%20La%20situazione%20del%20Paese.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/834860/Relazione%20Stato%20Ambiente%202020.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

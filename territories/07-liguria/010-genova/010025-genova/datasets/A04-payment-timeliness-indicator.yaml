@@ -3,14 +3,20 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Genova"
+landing_page: https://smart.comune.genova.it/contenuti/indicatore-di-tempestivit%C3%A0-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://smart.comune.genova.it/sites/default/files/archivio/documenti/Indicatore%20di%20tempestivit%C3%A0%20relativo%20al%20III%20trimestre%202026%20pubblicato%20in%20data%2026%20ottobre%202026%20%28in%20formato%20excel%29.xlsx
+        declared_format: XLSX
+      - url: https://smart.comune.genova.it/sites/default/files/archivio/documenti/Indicatore%20di%20tempestivit%C3%A0%20relativo%20al%20III%20trimestre%202026%20pubblicato%20in%20data%2026%20ottobre%202026%20%28in%20formato%20csv%29.csv
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'Definizione delle misure organizzative per il rispetto della tempestività nei pagamenti'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carbonara Scrivia"
+landing_page: https://www.comune.carbonarascrivia.al.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/g-c-n-24-2026-del-31-03-2026-approvazione-piao-2026-2028-501050-31-364-d7f0cc3acae8592ea3ffbf402de74e2d
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/piao-2026-2028-sottosezione-prevenzione-corruzione-e-trasparenza-2026-2028-501049-31-364-98f3906e592225f032931551699b642e
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/gc-n-24-2026-approvazione-piao-2026-2028-501120-31-364-215e02c71204271a3fb45ff05917b61e
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/d-g-c-n-9-2025-approvazione-piao-2025-2027-e-conferma-per-l-anno-2025-del-p-t-p-c-t-2023-2025-448589-31-364-09cf30c0a2419b52657aac25b22ddedf
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/p-i-a-o-2025-2027-sottosezione-piano-della-performance-431606-31-364-a0d931aab0ae2630852a6469d85bd0af
+        declared_format: DOCX
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/obiettivi-segretario-comunale-all-piao-piano-performance-2024-398688-31-364-987f75f484e89bfd4ed6a75a7a93a379
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/obiettivi-ufficio-ragioneria-all-piao-piano-performance-2024-398687-31-364-a87d6447af8b9530af8be6962d555a31
+        declared_format: PDF
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/obiettivi-ufficio-tecnico-all-piao-piano-performance-2024-398689-31-364-99ca353335a8243d3770e856d64d9d6f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 3 older or minor subsections not read; 11 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

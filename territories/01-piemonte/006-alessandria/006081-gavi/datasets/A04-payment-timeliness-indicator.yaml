@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gavi"
+landing_page: https://www.comune.gavi.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.gavi.al.it/it-it/download/rilevazione-della-tempestivita-dei-pagamenti-delle-transazioni-commerciali-1-trimestre-2026-487487-31-415-3d6757694a235d2c2d07c3270c9c3784
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.gavi.al.it/it-it/download/rilevazione-della-tempestivita-dei-pagamenti-delle-transazioni-commerciali-3-trimestre-2025-487799-31-415-2934c892a66fe033b6412d482b83f399
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.gavi.al.it/it-it/download/rilevazione-della-tempestivita-dei-pagamenti-delle-transazioni-commerciali-2-trimestre-2025-487798-31-415-dda3bf6012d472fdf5d377e468b848ba
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'MX-3060V_20240719_101626.pdf · Rilevazione della tempestività dei pagamento delle transazioni commerciali periodo 01.01.2024 - 30.06.2024 · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

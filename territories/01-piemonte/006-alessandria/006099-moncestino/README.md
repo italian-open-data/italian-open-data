@@ -6,21 +6,15 @@ ISTAT 006099 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 36.7 % | 0 / 10 |
+| 5.2 | 10 % | 33.3 % | 6 / 19 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
-
-**A01 · Budget forecast** — score 0, high priority
-- Publish "Budget forecast" as CSV or XLSX.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Publish "Annual financial statement" as CSV or XLSX.
 
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -30,6 +24,12 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 **A09 · Public works programme** — score 0, high priority
 - Publish "Public works programme" as CSV.
+
+**A01 · Budget forecast** — score 40, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -41,7 +41,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 - Publish "Real estate and asset management" as CSV or GEOJSON.
 
 **A10 · Town planning** — score 0, medium priority
-- Publish "Town planning" as SHP or GEOJSON.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
@@ -64,14 +64,17 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A07 | <https://www.comune.moncestino.al.it/portals/1636/SiscomArchivio/8/1521718670345_assenze_anno_2017.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://www.comune.moncestino.al.it/portals/1636/SiscomArchivio/8/Pubblicazione%20trimestrale%20dei%20tassi%20di%20assenza%20-%202021_001.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://www.comune.moncestino.al.it/portals/1636/SiscomArchivio/8/Pubblicazione%20trimestrale%20dei%20tassi%20di%20assenza%20-%20I-II-III%20trim%202022_001.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.moncestino.al.it/portals/1636/SiscomArchivio/8/1422281605859_dgr_02622_940_26092011_approvazione_variante.pdf> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.moncestino.al.it/portals/1636/SiscomArchivio/8/1504785784475_prgc_moncestino.pdf> | blocked_by_robots | 2026-12-22 |
+| A10 | <https://www.comune.moncestino.al.it/portals/1636/SiscomArchivio/8/1504785785221_nta_moncestino.pdf> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2022 | 2026 | PDF-TEXT | 6 / 6 | 40 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
@@ -79,7 +82,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | missing | – | 2025 | – | – | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
@@ -103,5 +106,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 ## Not researched yet
 
-19 datasets still have to be researched: A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A02, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

@@ -3,14 +3,18 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgo San Martino"
+landing_page: https://comune.borgosanmartino.al.it/trasparenza/patrimonio-immobiliare/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.borgosanmartino.al.it/wp-content/uploads/sites/52/2024/01/PIANODELLEVALORIZZAZIONI.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

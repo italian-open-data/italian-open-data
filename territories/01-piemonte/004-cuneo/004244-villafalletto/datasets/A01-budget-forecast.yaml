@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villafalletto"
+landing_page: https://www.comune.villafalletto.cn.it/ita/dettaglio_trasparenza_amministrativa.asp?id=73
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.villafalletto.cn.it/cgi-bin/trasparenza/07292026121636_COMUNE_DI_VILLAFALLETTO.zip
+        declared_format: ZIP
+      - url: https://www.comune.villafalletto.cn.it/cgi-bin/trasparenza/11302026122932_COMUNE_DI_VILLAFALLETTO.zip
+        declared_format: ZIP
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.villafalletto.cn.it/cgi-bin/trasparenza/0730202514526_COMUNE_DI_VILLAFALLETTO.zip
+        declared_format: ZIP
+      - url: https://www.comune.villafalletto.cn.it/cgi-bin/trasparenza/1223202593511_COMUNE_DI_VILLAFALLETTO.zip
+        declared_format: ZIP
+      - url: https://www.comune.villafalletto.cn.it/cgi-bin/trasparenza/1223202593643_COMUNE_DI_VILLAFALLETTO.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villafalletto.cn.it/cgi-bin/trasparenza/08122024161131_COMUNE_DI_VILLAFALLETTO.pdf
+        declared_format: PDF
+      - url: https://www.comune.villafalletto.cn.it/cgi-bin/trasparenza/08122024161227_COMUNE_DI_VILLAFALLETTO.PDF
+        declared_format: PDF
+      - url: https://www.comune.villafalletto.cn.it/cgi-bin/trasparenza/08122024161357_COMUNE_DI_VILLAFALLETTO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 94 more publications whose title gives no period, e.g. 'allegato al DUP creazione: 12/11/2018 ultima modifica: 12/11/2018'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

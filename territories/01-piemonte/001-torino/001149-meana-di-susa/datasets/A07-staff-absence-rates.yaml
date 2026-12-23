@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Meana di Susa"
 landing_page: https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.meanadisusa.to.it/it-it/download/trasparenzapresenzeassenze-lug-sett-2026-pdf-518215-31-1044-e1c067c882ba33df1bbf444e75ed32ac
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.meanadisusa.to.it/it-it/download/trasparenzapresenzeassenze-apr-giu-2026-pdf-501957-31-1044-01c89075e81d88c28252c99496994453
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.meanadisusa.to.it/it-it/download/trasparenzapresenzeassenze-gen-mar-2026-pdf-483826-31-1044-b64875501da4fa09be2f59bff843674b
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 2 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

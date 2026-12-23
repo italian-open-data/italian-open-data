@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Novi Ligure"
+landing_page: https://www.comune.noviligure.al.it/it/page/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://municipium-images-production-autopilot.s3.eu-south-1.amazonaws.com/s3/4679/allegati/amministrazione-trasparente/bilanci/bilancio-consuntivo-e-di-previsione/bilancio-di-previsione-2026-2028.zip
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://municipium-images-production-autopilot.s3.eu-south-1.amazonaws.com/s3/4679/allegati/amministrazione-trasparente/bilanci/bilancio-consuntivo-e-di-previsione/preventivo/bilanciodiprevisione2025-2027_784_39507.zip
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://municipium-images-production-autopilot.s3.eu-south-1.amazonaws.com/s3/4679/allegati/amministrazione-trasparente/bilanci/bilancio-consuntivo-e-di-previsione/preventivo/bilanciodiprevisione20242026_784_38368.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

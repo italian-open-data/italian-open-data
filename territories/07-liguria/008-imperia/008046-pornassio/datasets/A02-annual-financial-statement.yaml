@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pornassio"
+landing_page: http://www.trasparenzaonline.info/site/go907-at33.asp?v=2684EC&v2=23&v3=59
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: http://www.trasparenzaonline.info/site/erty/2684EC/201905130943.pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: http://www.trasparenzaonline.info/site/erty/2684EC/201903251004.pdf
+        declared_format: PDF
+      - url: http://www.trasparenzaonline.info/site/erty/2684EC/201903251005.pdf
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: http://www.trasparenzaonline.info/site/erty/2684EC/Gestioneentrate2014.pdf
+        declared_format: PDF
+      - url: http://www.trasparenzaonline.info/site/erty/2684EC/contospesa2014.pdf
+        declared_format: PDF
+      - url: http://www.trasparenzaonline.info/site/erty/2684EC/ripilogoentrate2014.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

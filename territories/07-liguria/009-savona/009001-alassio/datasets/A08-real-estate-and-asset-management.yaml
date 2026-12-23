@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alassio"
+landing_page: https://www.comune.alassio.sv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/mod-e-inventario-beni-mobili-anno-2025-478851-31-1308-72a170ff1f0540cc2f698334c3fded32
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/mod-e-inventario-beni-mobili-anno-2024-423770-31-1308-ae12ff4b069e879ee2f01a666541529f
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/beni-demaniali-2023-366996-31-1308-f2497f7faddace4a52870cc90268285e
+        declared_format: CSV
+      - url: https://www.comune.alassio.sv.it/it-it/download/beni-disponibili-2023-367000-31-1308-33ba04175e4cbab658b9bfe5e5f7e21b
+        declared_format: CSV
+      - url: https://www.comune.alassio.sv.it/it-it/download/beni-indisponibili-2023-367004-31-1308-0cd81e1c68abe1b8067f4a726d4bdcd2
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'immobile sequestrato alla criminalità organizata · elenco beni immobili confiscati alla criminalità organizzata'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

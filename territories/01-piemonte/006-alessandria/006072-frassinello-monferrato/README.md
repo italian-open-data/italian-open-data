@@ -6,21 +6,15 @@ ISTAT 006072 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 36.7 % | 0 / 26 |
+| 17.6 | 18.2 % | 36.7 % | 15 / 32 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
-
-**A01 · Budget forecast** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -30,6 +24,17 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 **A09 · Public works programme** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+**A02 · Annual financial statement** — score 71.7, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -54,15 +59,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/DUP_2020_2022%20NOTA%20AGGIORNAMENTO.rtf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/NOTAINTEGRATIVA.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/DL118_Nota_Integrativa.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/AllegatoA_RisultatoAmminis.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/RiepilogoGeneraleSpese.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/RiepilogoGeneraleEntrate.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/QuadroGeneraleRiassuntivo2017.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/GestioneSpese2018.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/GestioneEntrate.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/QuadroGeneraleRiassuntivo.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/GestioneSpese.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/GestioneEntrate2018.pdf> | blocked_by_robots | 2026-12-21 |
@@ -86,8 +82,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 9 | 71.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |

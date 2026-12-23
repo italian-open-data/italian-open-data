@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bergeggi"
+landing_page: https://comune.bergeggi.sv.it/trasparenza/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.bergeggi.sv.it/wp-content/uploads/sites/109/2026/12/Verbale-Delibera-GC-82-2026.pdf
+        declared_format: PDF
+      - url: https://comune.bergeggi.sv.it/wp-content/uploads/sites/109/2026/12/PIAO-2026-2028_Sez.-3.3-Piano-dei-fabbisogni_II-MODIFICA.pdf
+        declared_format: PDF
+      - url: https://comune.bergeggi.sv.it/wp-content/uploads/sites/109/2026/12/Allegato-Prospetto-Facolta-assunzionali.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.bergeggi.sv.it/wp-content/uploads/sites/109/2025/03/Verbale_Delibera_25-2025.pdf
+        declared_format: PDF
+      - url: https://comune.bergeggi.sv.it/wp-content/uploads/sites/109/2025/03/PIAO-2025-2027.pdf
+        declared_format: PDF
+      - url: https://comune.bergeggi.sv.it/wp-content/uploads/sites/109/2025/03/Allegato-A_mappatura_processi.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.bergeggi.sv.it/wp-content/uploads/sites/109/2025/03/Allegato_PROSPETTO-DIMOSTRATIVO-FACOLTA-ASSUNZIONALI-PIAO_2024.pdf
+        declared_format: PDF
+      - url: https://comune.bergeggi.sv.it/wp-content/uploads/sites/109/2024/03/Verbale_Delibera_17-2024.pdf
+        declared_format: PDF
+      - url: https://comune.bergeggi.sv.it/wp-content/uploads/sites/109/2024/03/PIAO-2024-2026_Completo.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

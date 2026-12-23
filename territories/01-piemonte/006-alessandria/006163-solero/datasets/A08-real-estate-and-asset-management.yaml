@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Solero"
+landing_page: https://www.comune.solero.al.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.solero.al.it/it-it/download/dcc-34-2024-piano-alienazioni-e-valorizzazioni-2025-2027-425080-31-497-8ff9c28c41d5fa9e8f3fa1b5aa918f04
+        declared_format: PDF
+      - url: https://www.comune.solero.al.it/it-it/download/dcc-34-2024-piano-alienazioni-e-valorizzazioni-2025-2027-allegato-425081-31-497-c4a04ee7518a50406a842501fa6b4527
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.solero.al.it/it-it/download/dcc-5-2023-piano-alienazioni-e-valorizzazioni-immobiliari-2023-2025-387590-31-497-7ae9f649675e91fbdbc3a72b86f06b97
+        declared_format: PDF
+      - url: https://www.comune.solero.al.it/it-it/download/dcc-5-2023-piano-alienazioni-e-valorizzazioni-immobiliari-2023-2025-allegato-387591-31-497-115cbfd2a98c0a32366f42cbd2004d24
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.solero.al.it/it-it/download/piano-alienazioni-e-valorizzazioni-immobiliari-2021-2023-220200-31-497-2620fe5c1cba2914c1e2739afd08934c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Patrimonio immobiliare al 31/12/2022'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

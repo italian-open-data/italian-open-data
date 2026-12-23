@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villaromagnano"
+landing_page: https://www.comune.villaromagnano.al.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/delibera-di-approvazione-piao-2026-2028-500286-31-520-190e82e05cafd1e5344fb9b559b5c0de
+        declared_format: null
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/piao-2026-2028-500287-31-520-55a5daf69c319a079a8b610a0041fd9b
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/delibera-di-approvazione-piao-2026-2028-500284-31-520-0699152c487cf8f95232b804cb0a74bb
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-anni-2025-2027-429431-31-520-dc2aaaca277dffd8801a12cf8b128a6c
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-anni-2025-2027-429430-31-520-38a347e144ac4b363d0f34e1ef38ec41
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/mappatura-processi-e-procedimenti-per-aree-di-rischio-402116-31-520-87e3f1dbcb6eb121a35b799f66dff5bd
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/obblighi-di-pubblicazione-aggiornati-402117-31-520-b4d4156cf6c05ce16fbe932ab47253a0
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-anni-2024-2026-402115-31-520-0579f9d8566795320c686ea20a05b4f4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Delibera di G.C. n. 20 del 21/03/2025 · P.I.A.O.'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

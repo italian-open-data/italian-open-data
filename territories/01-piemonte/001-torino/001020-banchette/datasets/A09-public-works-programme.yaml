@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Banchette"
+landing_page: https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2023-2025-324061-31-915-6a53a67b3d107a46adaae75f81ec2f54
+        declared_format: PDF
+      - url: https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2023-2025-324170-31-915-a98f638efbcf80ffcfba5845198760be
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2022-2024-319386-31-915-c65efdd9f54707686e26d39736c1455b
+        declared_format: PDF
+      - url: https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2022-2024-324167-31-915-a2a3260e3ac6be6729af59d71711cfd6
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2021-2023-209295-31-915-7476b19717b6763605dbadca5a4e07c9
+        declared_format: PDF
+      - url: https://www.comune.banchette.to.it/it-it/download/programma-triennale-opere-pubbliche-2021-2023-189872-31-915-37aa2bd62db1fe2a1629130811e26b39
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 107 more publications whose title gives no period, e.g. 'Interventi su itinerario escursionistico [.pdf 3,8 Mb - 21/09/2026 ]'. Adapter note: 2 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

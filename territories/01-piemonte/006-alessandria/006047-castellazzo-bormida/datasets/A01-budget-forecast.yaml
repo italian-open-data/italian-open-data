@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellazzo Bormida"
+landing_page: https://www.comune.castellazzobormida.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/bilancio-di-previsione-2026-2028-entrata-e-uscita-98081-14-381-c410f73256d54af52e4848d005d124f6
+        declared_format: XLS
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/schema-semplificato-del-bilancio-finanziario-2026-2028-entrata-98085-14-381-2af65fb2ca26e1704cbc0e15fa1631c3
+        declared_format: PDF
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/schema-semplificato-del-bilancio-finanziario-2026-2028-uscita-98088-14-381-a88c748219cb4c4745872277f197473d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/bilancio-di-previsione-2025-2027-entrata-88536-14-381-847b8b4bc2a6f0f8cacb8a771f5902c0
+        declared_format: XLSX
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/bilancio-di-previsione-2025-2027-uscita-88537-14-381-fd81efd689b4a32e540ecb28cba34992
+        declared_format: XLSX
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/schema-semplificato-del-bilancio-finanziario-2025-2027-entrata-88538-14-381-0275851a77f2e7fdb43dab735d396de8
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/bilancio-di-previsione-2024-2026-entrata-80279-14-381-20a9041d16d5569e80a944d0cddc9e95
+        declared_format: XLSX
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/bilancio-di-previsione-2024-2026-uscita-80280-14-381-f3d677e0dac0b1fdcb11fb72e6578056
+        declared_format: XLSX
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/schema-semplificato-del-bilancio-finanziario-2024-2026-entrata-80281-14-381-8596b1b2c462de90441e572df3634998
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

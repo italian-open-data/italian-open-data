@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garbagna"
+landing_page: https://www.comune.garbagna.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.garbagna.al.it/it-it/download/conto-consuntivo-2023-e-allegati-84606-14-413-34d23fdf5c97d932e6177f76f34a2801
+        declared_format: ZIP
+      - url: https://www.comune.garbagna.al.it/it-it/download/relazione-della-giunta-al-c-c-2023-84607-14-413-cfbfc89b7b916b1f2a7c2a503842f27b
+        declared_format: PDF
+      - url: https://www.comune.garbagna.al.it/it-it/download/economico-patrimoniale-c-c-2023-84608-14-413-b5359f594363cc45907b9c5693b8b8be
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

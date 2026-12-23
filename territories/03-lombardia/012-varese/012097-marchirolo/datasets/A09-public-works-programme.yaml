@@ -13,22 +13,16 @@ editions:
     distributions:
       - url: https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/oopp2026.pdf
         declared_format: PDF
-      - url: https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/acquisti2026.pdf
-        declared_format: PDF
   - period: "2025"
     distributions:
       - url: https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/oopp2025.pdf
-        declared_format: PDF
-      - url: https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/acquisti2025.pdf
         declared_format: PDF
   - period: "2024"
     distributions:
       - url: https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/oopp2024.pdf
         declared_format: PDF
-      - url: https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/acquisti2024.pdf
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

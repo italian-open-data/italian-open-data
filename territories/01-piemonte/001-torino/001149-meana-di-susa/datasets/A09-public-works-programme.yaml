@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Meana di Susa"
 landing_page: https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.meanadisusa.to.it/it-it/download/programmazione-triennale-opere-pubbliche-estratto-dups-2026-2029-pdf-479970-31-1044-8f239a0fa65fca0e7d504a4ab730f73e
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.meanadisusa.to.it/it-it/download/programma-triennale-dei-lavori-pubblici-2020-2022-e-dell-elenco-annuale-2020-ai-sensi-dell-art-21-d-157255-31-1044-212990e682f77bf0df9a1748f9760729
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.meanadisusa.to.it/it-it/download/programma-triennale-opere-pubbliche-2015-2017-ed-elenco-annuale-2015-78754-31-1044-19321b8a2006daa88f91e0b1d7fbaf20
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: no file on the page, which sends to another site, not read: eur-lex.europa.eu. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

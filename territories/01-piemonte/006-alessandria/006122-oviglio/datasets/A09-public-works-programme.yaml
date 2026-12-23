@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oviglio"
+landing_page: https://www.comune.oviglio.al.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/programma-triennale-dei-lavori-pubblici-2023-2025-e-relativo-elenco-annuale-2023-326226-31-456-414b4743e7dd9d6d13c038f81a1ae693
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/programma-triennale-dei-lavori-pubblici-2023-2025-e-relativo-elenco-annuale-2023-326221-31-456-3c25cf79a79fb28da2ef782e9c4f593d
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/capitolato-speciale-d-appalto-258141-31-456-31e66be595a6a92526115210c606d14b
+        declared_format: null
+      - url: https://www.comune.oviglio.al.it/it-it/download/computo-metrico-estimativo-258140-31-456-aa6a1f74053496f50e7b16d045c8ff45
+        declared_format: null
+      - url: https://www.comune.oviglio.al.it/it-it/download/computo-oneri-di-sicurezza-258139-31-456-58867313d2b95f419bc7eb1267a54a91
+        declared_format: null
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/capitolato-224444-31-456-d0a363936085ef49f1b50e638f24d91c
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/computo-metrico-224439-31-456-46d75b5f6057c00e0de9dd66c3e181b8
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/cronoprogramma-224443-31-456-4292a74cca40aa463e0ca7b9c3289c90
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Agrate Conturbia"
 landing_page: https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/fabbricati-anno-2025-pdf-507291-31-1-5e3f0f44e258a3ba05785bcce1582b5e
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/terreni-anno-2025-pdf-507290-31-1-f20e94a9cd350e2d82665c0a787d5a94
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/en-us/download/fabbricati-anno-2025-pdf-507291-31-1-5e3f0f44e258a3ba05785bcce1582b5e
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/beniimmobili-fabbricati-cf-00471090035-anno-2023-pdf-379989-31-1-ddd18f1f817072bbfca2af663632e29e
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/en-us/download/beniimmobili-fabbricati-cf-00471090035-anno-2023-pdf-379989-31-1-ddd18f1f817072bbfca2af663632e29e
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/fr-fr/download/beniimmobili-fabbricati-cf-00471090035-anno-2023-pdf-379989-31-1-ddd18f1f817072bbfca2af663632e29e
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/immobili-cf-00471090035-anno-2022-csv-338533-31-1-48c208c0d751c63e61ae1e6222cf387c
+        declared_format: CSV
+      - url: https://www.comune.agrateconturbia.no.it/en-us/download/immobili-cf-00471090035-anno-2022-csv-338533-31-1-48c208c0d751c63e61ae1e6222cf387c
+        declared_format: CSV
+      - url: https://www.comune.agrateconturbia.no.it/fr-fr/download/immobili-cf-00471090035-anno-2022-csv-338533-31-1-48c208c0d751c63e61ae1e6222cf387c
+        declared_format: CSV
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 13 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

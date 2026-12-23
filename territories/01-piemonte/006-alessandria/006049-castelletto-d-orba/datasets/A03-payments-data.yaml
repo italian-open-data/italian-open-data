@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelletto D'Orba"
+landing_page: https://www.comune.castellettodorba.al.it/Menu?IDDettaglio=302067
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.castellettodorba.al.it/portals/2202/SiscomArchivio/8/Pagamenti2026-Comune%20di%20Castelletto%20dOrba.CSV
+        declared_format: CSV
+      - url: https://www.comune.castellettodorba.al.it/portals/2202/SiscomArchivio/8/Pagamenti2026%20-%202-Comune%20di%20Castelletto%20dOrba%201.CSV
+        declared_format: CSV
+      - url: https://www.comune.castellettodorba.al.it/portals/2202/SiscomArchivio/8/art.4-bis-20210101-20260930%202.csv
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.castellettodorba.al.it/portals/2202/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Castelletto%20dOrba_001.CSV
+        declared_format: CSV
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.castellettodorba.al.it/portals/2202/SiscomArchivio/8/3%20trimestre%20Pagamenti2025%203%20TRIMESTRE-Comune%20di%20Castelletto%20dOrba.CSV
+        declared_format: CSV
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "No section with this name was found in 'Amministrazione trasparente': check by hand. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

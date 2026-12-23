@@ -6,9 +6,9 @@ ISTAT 006092 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 10.8 | 11.1 % | 30 % | 1 / 19 |
+| 10.2 | 10 % | 33.3 % | 1 / 27 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -45,6 +45,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 **A07 · Staff absence rates** — score 0, low priority
 - Publish "Staff absence rates" as CSV.
 
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
 
 ## Links that do not work
 
@@ -54,13 +57,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A04 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Stock%20Debito%202022.pdf> | blocked_by_robots | 2026-12-21 |
 | A04 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Stock%20Debito%202023.pdf> | blocked_by_robots | 2026-12-21 |
 | A04 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Stock%20Debito%202024.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/modello_2022_C_4220_1_RALN%202.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/gc-2023-00003.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/gc-2023-00044.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/GC-2023-00003-A1%20calcolo%20capacit%20assunzionale.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/gc-2024-00027.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/GC-2024-00027-A1.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/modello_2024_C_4220_1_RALN%202.pdf> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Delibera%20Approvazione%20PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/PIAO%20SOTTOSEZIONE%20RISCHI%20CORRUTTIVI%20E%20TRASPARENZA%202025%20-%202027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_Melazzo.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Melazzo.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Delibera%20Approvazione%20PIAO%202026-2028_001.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202027-2029_Melazzo.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202027-2029_Melazzo.docx> | blocked_by_robots | 2026-12-22 |
 | A08 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-00434300067_Anno-2024.pdf> | blocked_by_robots | 2026-12-21 |
 | A08 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/BeniImmobili-Terreni_CF-00434300067_Anno-2024.pdf> | blocked_by_robots | 2026-12-21 |
 | A09 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Triennale%20LL%20pubblici%202021_2023.pdf> | blocked_by_robots | 2026-12-21 |
@@ -68,6 +72,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A11 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/cc-2025-00014.pdf> | blocked_by_robots | 2026-12-21 |
 | A11 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/CC-2025-00014-A1.pdf> | blocked_by_robots | 2026-12-21 |
 | A11 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/CC-2025-00014-A2.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Delibera%20Approvazione%20PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/PIAO%20SOTTOSEZIONE%20RISCHI%20CORRUTTIVI%20E%20TRASPARENZA%202025%20-%202027.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Delibera%20Approvazione%20PIAO%202026-2028_001.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/PIAO%20Melazzo%202026-2028_001.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/GC-2026-00024.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202027-2029_Melazzo.docx> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
@@ -79,13 +90,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 1 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 71.7 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 7 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 2 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -107,5 +118,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 ## Not researched yet
 
-21 datasets still have to be researched: A01, A02, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+20 datasets still have to be researched: A01, A02, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

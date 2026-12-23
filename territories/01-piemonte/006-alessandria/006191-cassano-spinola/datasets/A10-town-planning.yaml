@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cassano Spinola"
+landing_page: https://www.comune.cassanospinola.al.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/delibera-di-consiglio-comunale-n-6-del-24-02-2025-426279-31-376-03b556fed13c1a95634106f2f6037b08
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/nta-prel-426282-31-376-269fd5f4f07e2785b4a61736fde7d961
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/relazione-illustrativa-427467-31-376-02852d5d103cae022473bce2ee6c06a7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

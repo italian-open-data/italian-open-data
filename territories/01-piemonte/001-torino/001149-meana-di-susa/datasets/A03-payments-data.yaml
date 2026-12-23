@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Meana di Susa"
 landing_page: https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.meanadisusa.to.it/it-it/download/dati-pagamenti-iii-trim2026-meana-xlsx-521489-31-1044-293e1c74da362df169f7eb8d4fb5ae58
+        declared_format: XLSX
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.meanadisusa.to.it/it-it/download/pagamenti4-trim-2023-360200-31-1044-6bd8322fc67a543721bf664615b395c7
+        declared_format: XLS
+  - period: "2023-Q3"
+    distributions:
+      - url: https://www.comune.meanadisusa.to.it/it-it/download/pagamenti-3-trim-2023-360199-31-1044-9d0dd1979cd55ccac12a083bb6d4fb01
+        declared_format: XLS
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 11 more publications whose title gives no period, e.g. 'dati sui pagamenti I trim26.xlsx [.xlsx 32,99 Kb - 27/04/2026 ]'. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Borgaro Torinese"
 landing_page: https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/informazioni-ambientali/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/09/Regolamento-spettacoli-viaggianti.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/02/Convocazione.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/07/20250721_CONVOCAZIONE_CDS_PVF460.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: 164 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

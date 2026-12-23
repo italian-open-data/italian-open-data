@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castagnole delle Lanze"
+landing_page: https://www.comunecastagnolelanze.it/index.php?view=category&id=84
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comunecastagnolelanze.it/images/CdL%20DCC%2021%20del%2028_07_26%20DUP27_29.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comunecastagnolelanze.it/images/Opere%20pubbliche/CdL%20Allegato%201%20-%20DUPS%202026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comunecastagnolelanze.it/images/CdL%20Allegato%201%20-%206_DUPS%202025_2027.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

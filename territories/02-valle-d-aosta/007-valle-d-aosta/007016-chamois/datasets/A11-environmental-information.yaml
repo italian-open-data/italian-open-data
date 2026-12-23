@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Chamois"
+landing_page: https://www.comune.chamois.ao.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/analisi-acque-febbraio-2014-pdf-26759-31-1232-1705d843e794dd8f18ab69b58f235d79
+        declared_format: PDF
+      - url: https://www.comune.chamois.ao.it/it-it/download/pesate-2013-xls-26758-31-1232-ae5cd516f04ce245da8183d821666e9b
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

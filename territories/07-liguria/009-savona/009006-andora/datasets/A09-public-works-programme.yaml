@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Andora"
+landing_page: https://www.comune.andora.sv.it/it/page/atti-di-programmazione-delle-opere-pubbliche-3
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/schema-interventi-triennale-2026-2027-2028.pdf
+        declared_format: PDF
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/dlg_00081_25-03-2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/opere-pubbliche/dlg_00028_12-02-2025.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/g-c-28-20225-scheda-inter-trien-2025-2026-2027.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/dlg_00108_07-05-2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/opere-pubbliche/contributi-ai-sensi-art-1-comma-29/schema-interventi-triennale-2024-2025-2026_var-2.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/opere-pubbliche/schema-interventi-triennale-2024-2025-2026_var-2.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/opere-pubbliche/dlc_00051_31-07-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 23 more publications whose title gives no period, e.g. 'Del. CC n. 4 de 23-03-2020'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -6,21 +6,15 @@ ISTAT 006054 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 33.3 % | 0 / 9 |
+| 12.8 | 20 % | 33.3 % | 12 / 21 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
-
-**A01 · Budget forecast** — score 0, high priority
-- Publish "Budget forecast" as CSV or XLSX.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Publish "Annual financial statement" as CSV or XLSX.
 
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -30,6 +24,18 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 **A09 · Public works programme** — score 0, high priority
 - Publish "Public works programme" as CSV.
+
+**A02 · Annual financial statement** — score 43.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-06).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 58.7, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A06 · Staff headcount and cost** — score 0, medium priority
 - Publish "Staff headcount and cost" as CSV.
@@ -56,7 +62,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A03 | <https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Castelspina.CSV> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/ord_1_23122014_ufficio_tecnico_001.pdf> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/ElencopermessieScia_001.pdf> | blocked_by_robots | 2026-12-20 |
-| A10 | <https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/ElencoPCESCIAal050816_002.pdf> | blocked_by_robots | 2026-12-20 |
+| A10 | <https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/vol1pianoprotciv_001.pdf> | blocked_by_robots | 2026-12-22 |
 | A11 | <https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/CC_13_2019_10042019_REGOLAMENTO%20TARI%20tariffa%20puntuale.pdf> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/Delibera%20CC%206_2025%20approvazione%20tariffe%20Tari%202025.pdf> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.castelspina.al.it/portals/1885/SiscomArchivio/8/CC4del09052022AdozionePEF2022_approvazioneTariffeescadenze_TARIP.pdf> | blocked_by_robots | 2026-12-20 |
@@ -66,8 +72,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 9 / 9 | 58.7 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2023 | 2025 | PDF-TEXT | 3 / 3 | 43.3 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Guardabosone"
 landing_page: https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/prgi-90172-9-285-1459504e4b2761b9d0d0af4464bd27c2
+        declared_format: PDF
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/variante-prgi-90173-9-285-63138a6d38a0d346381f9b2bfeb0d5e1
+        declared_format: PDF
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/tavole-prgi-90174-9-285-ea2d7a039c23f3a070f06a8ce7548b82
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

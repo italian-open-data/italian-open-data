@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Novi Ligure"
+landing_page: https://www.comune.noviligure.al.it/it/page/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://cloud-ita.municipiumapp.it/s3/4679/allegati/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti/dati-sui-pagamenti-3-trimestre-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://cloud-ita.municipiumapp.it/s3/4679/allegati/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti/dati-sui-pagamenti-2-trimestre-2026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://cloud-ita.municipiumapp.it/s3/4679/allegati/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti/dati-sui-pagamenti-1-trimestre-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 74 more publications whose title gives no period, e.g. 'Regolamento tipo per la disciplina della tariffa rifiuti corrispettiva · Regolamenti Ambiente · Trasparenza amministrativa'. Adapter note: 40 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

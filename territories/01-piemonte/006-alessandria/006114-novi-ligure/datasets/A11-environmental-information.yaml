@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Novi Ligure"
+landing_page: https://www.comune.noviligure.al.it/it/page/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://cloud-ita.municipiumapp.it/s3/4679/allegati/amministrazione-trasparente/informazioni-ambientali/informazioni_ambientali_novi_ligure.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production-autopilot.s3.eu-south-1.amazonaws.com/s3/4679/allegati/amministrazione-trasparente/informazioni-ambientali/relazione-in-house-ato-smaltimento-rifiuti/4-relazione-in-house-ato-definitiva-30-12-2013_784_21054.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

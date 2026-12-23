@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bordighera"
+landing_page: https://trasparenza.bordighera.it/index.php/trasparenza/atti-di-programmazione-delle-opere-pubbliche/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/11/SCHEDA-A.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/11/SCHEDA-B.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/11/SCHEDA-C.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://trasparenza.bordighera.it/wp-content/uploads/2026/11/GC-2026-00137-2.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/06/ELENCO-ANNUALE-LLPP-2026-PER-AMM.-TRASPARENTE.xlsx
+        declared_format: XLSX
+      - url: https://trasparenza.bordighera.it/wp-content/uploads/2026/06/llpp-elenco-annuale-2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/09/Scheda_E-13.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/09/Scheda_B-8.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/09/ELENCO-ANNUALE-LAVORI-PUBBLICI-2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

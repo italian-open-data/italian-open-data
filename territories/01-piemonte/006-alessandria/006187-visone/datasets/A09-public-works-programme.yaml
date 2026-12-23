@@ -15,20 +15,18 @@ editions:
         declared_format: null
   - period: "2025"
     distributions:
+      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/_GC-2024-00070.PDF
+        declared_format: PDF
       - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/programma%20llpp%2025%2027.pdf
         declared_format: PDF
       - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/_GC-2024-00070-A1.pdf
         declared_format: PDF
-      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/_GC-2025-00005-A1.pdf
-        declared_format: PDF
   - period: "2024"
     distributions:
-      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/_GC-2024-00070.PDF
-        declared_format: PDF
       - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/GC-2023-00049-A1.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -6,9 +6,9 @@ ISTAT 006192 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 9.4 | 9.1 % | 36.7 % | 1 / 44 |
+| 9.4 | 9.1 % | 36.7 % | 1 / 54 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -67,11 +67,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A04 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Dichiarazione-Indice-Tempestivit-Pagamenti-01-2026_001.pdf> | blocked_by_robots | 2026-12-21 |
 | A04 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Dichiarazione-Indice-Tempestivit-Pagamenti-02-2026.pdf> | blocked_by_robots | 2026-12-21 |
 | A04 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Dichiarazione-Indice-Tempestivit-Pagamenti-03-2026_001.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/ContoAnnuale-AlluvioniPioveraDefinitivo-RALN2022.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/CAmodello_2023_C_12931_1_RALN.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Prospetto-Personale-PO2024.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Prospetto-Riepilogo-Calcolo-Spesa-Personale-2024.pdf> | blocked_by_robots | 2026-12-21 |
-| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Relazione-al-Conto-Annuale-2024.xls> | blocked_by_robots | 2026-12-21 |
+| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/_2025-000365-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Avviso-Scadenza-proposte-Modifica-PIAO-2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/PIAO%202026%20_2028_Alluvioni_Piovera.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/231%20Allegato%20Unico%20Mappa%20della%20trasparenza%202026.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2027-2029_AlluvioniPiovera_firmato.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Modulo_proposte_e_osservazioni_-_PIAO_2027-2029_AlluvioniPiovera.docx> | blocked_by_robots | 2026-12-22 |
 | A07 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Prospetto-AssenzedalLavoro-Anno-2024.pdf> | blocked_by_robots | 2026-12-21 |
 | A07 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Prospetto-AssenzedalLavoro-Anno-2025.pdf> | blocked_by_robots | 2026-12-21 |
 | A07 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Pubblicazione%20trimestrale%20dei%20tassi%20di%20assenza2025.xls> | blocked_by_robots | 2026-12-21 |
@@ -97,8 +100,15 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A11 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/DCC-06-2025-TARI-PEF-Tariffe-2025.pdf> | blocked_by_robots | 2026-12-21 |
 | A11 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/PEF-TARIFFE_2025_31_COMUNI.pdf> | blocked_by_robots | 2026-12-21 |
 | A11 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/cc-2024-00004.pdf> | blocked_by_robots | 2026-12-21 |
-| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/DGC%2050_001.pdf> | blocked_by_robots | 2026-12-21 |
-| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/ALLEGATO%20A_002.pdf> | blocked_by_robots | 2026-12-21 |
+| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Allegato%20A%20-%20Mappatura%20analisi%20del%20rischio%20e%20misure%20Alluvioni.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/DGC-20-2024-Approvazione-PIAO-2024-2026.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/PIAO%202024-2026%20Alluvioni.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/_2025-000365-1.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/_2025-000365-2.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/PIAO-2025-2027-AlluvioniPiovera.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/PIAO%202026%20_2028_Alluvioni_Piovera.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/231%20Allegato%20Unico%20Mappa%20della%20trasparenza%202026.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/All1%20Obiettivi%20Performance%20Alluvioni%20Piovera%202026.pdf> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
@@ -110,13 +120,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 7 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2025 | 2025 | HTML | 1 / 1 | 75 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 5 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 6 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 2 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 9 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

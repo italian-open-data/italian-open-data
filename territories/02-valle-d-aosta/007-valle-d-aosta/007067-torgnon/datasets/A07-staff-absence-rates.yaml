@@ -3,14 +3,20 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torgnon"
+landing_page: https://www.comune.torgnon.ao.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2014-Q1"
+    distributions:
+      - url: https://www.comune.torgnon.ao.it/it-it/download/2014-xls-26567-31-1234-cb0b7a3bb9f54557e66956ff0fef1602
+        declared_format: XLS
+      - url: https://www.comune.torgnon.ao.it/it-it/download/copia-di-2014-xls-26638-31-1234-99ff9484cd2d8835693ec2c8fe27760f
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garbagna"
+landing_page: https://www.comune.garbagna.al.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2013-Q4"
+    distributions:
+      - url: https://www.comune.garbagna.al.it/it-it/download/assenze-personaleanno2013-pdf-24643-31-413-23aa1993b8e92e91108b57cd36cdce6b
+        declared_format: PDF
+  - period: "2012-Q4"
+    distributions:
+      - url: https://www.comune.garbagna.al.it/it-it/download/kmbt35020130218125727-pdf-5671-31-413-ff68b9b692a1320dc3b7ed38350d5395
+        declared_format: PDF
+  - period: "2011-Q4"
+    distributions:
+      - url: https://www.comune.garbagna.al.it/it-it/download/assenze-personaleanno2011-pdf-3005-31-413-2232463e083ddd04695bcd9db5b3d7df
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

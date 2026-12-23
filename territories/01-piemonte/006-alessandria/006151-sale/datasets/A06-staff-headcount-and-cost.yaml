@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sale"
+landing_page: https://www.comune.sale.al.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sale.al.it/it-it/download/sale-trasferimento-dipendenti-pdf-508767-31-485-98eb66958b13cce1db59c43615caec2d
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/sale-trasferimento-dipendenti-pdf-508781-31-485-2fe577295c7d1a04374d3c13acc758f6
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sale.al.it/it-it/download/sale-trasferimento-dipendenti-pdf-509484-31-485-281aa543a37ae3596c984a95832eed2e
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/sale-trasferimento-dipendenti-pdf-509486-31-485-1a30a2990317b7b048978b874b429c83
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sale.al.it/it-it/download/sale-trasferimento-dipendenti-pdf-509483-31-485-8d23d781d10e1dad25b45efdfcbfe2d4
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/sale-trasferimento-dipendenti-pdf-509485-31-485-d1dee79807e8178869a0e7090a9ea4af
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

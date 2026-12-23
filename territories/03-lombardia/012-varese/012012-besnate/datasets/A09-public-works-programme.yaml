@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Besnate"
+landing_page: https://www.comune.besnate.va.it/amministrazione-trasparente/sezioni/589991-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4424816/Avviso%20pubblicazione%20aggiornamento%20programma%20triennale%202025/2027.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4424817/Schede%20aggiornamento%20programma%20triennale%202025/2027%2C%20approvate%20con%20Deliberazione%20C.C.%20n.%207%20del%2024/02/2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4424902/Deliberazione%20C.C.%20n.%207%20del%2024/02/2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4225803/PROGRAMMA%20TRIENNALE%20DELLE%20ESIGENZE%20PUBBLICHE%20IDONEE%20A%20ESSERE%20SODDISFATTE%20ATTRAVERSO%20FORME%20DI%20PARTENARIATO%20PUBBLICO-PRIVATO%2C%20approvato%20con%20Delibera%20C.C.%2024%20del%2030/09/2024.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3615346/Avviso%20pubblicazione%20approvazione%20programma%20triennale%202024/2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3615348/Schede%20programma%20triennale%202024/2026%2C%20approvato%20con%20Deliberazione%20C.C.%20n.%2030%20del%2020/12/2023.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3228103/Avviso%20pubblicazione%20aggiornamento%20Programma%20biennale%202023/2024.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3228101/Schede%20aggiornate%20Programma%20biennale%202023/2024%2C%20approvate%20con%20Deliberazione%20C.C.%20n.%209%20del%2010/05/2023.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3228102/Deliberazione%20C.C.%20n.%209%20del%2010/05/2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

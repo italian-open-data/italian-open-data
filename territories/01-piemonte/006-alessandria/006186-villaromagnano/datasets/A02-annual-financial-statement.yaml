@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villaromagnano"
+landing_page: https://www.comune.villaromagnano.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/relazione-revisore-conto-consuntivo-2025-107987-14-520-c196cd62a5972cf0947fc78159649697
+        declared_format: null
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/attestazione-debiti-fuori-bilancio-2025-107988-14-520-b60892c9cbd80f0e8174ef0cc1621d51
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/delibera-di-c-c-approvazione-rendiconto-107989-14-520-eb7a049f4ca0ce4c72ba026176bd50f7
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/delibera-approvazione-conto-consuntivo-92976-14-520-bd2c1dc74e8aaada5bd5914fa0de6fd6
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/conto-consuntivo-2024-stampe-92977-14-520-5601967a60a321fe9f38794c0319ee15
+        declared_format: ZIP
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/parere-del-revisore-92978-14-520-a7048294e55e24a1ae9a2c946b8938b3
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

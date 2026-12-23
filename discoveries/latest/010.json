@@ -1,8 +1,3615 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T21:38:40+00:00",
   "sections_version": "0.1",
   "municipalities": [
+    {
+      "istat_code": "010008",
+      "name": "Campo Ligure",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010008/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:11:42+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010014",
+      "name": "Ceranesi",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.ceranesi.ge.it/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:11:49+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010019",
+      "name": "Coreglia Ligure",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010019/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:11:58+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010021",
+      "name": "Davagna",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010021/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:12:03+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010022",
+      "name": "Fascia",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010022/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:12:09+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010025",
+      "name": "Genova",
+      "platform": "section-index",
+      "transparency_url": "https://smart.comune.genova.it/amministrazionetrasparente",
+      "discovered_at": "2026-12-22T23:12:15+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 1,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/bilancio-preventivo"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio preventivo in forma sintetica, aggregata e semplificata \u00B7 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/BILANCIO%20semplificato%202026%20-%202027-2028_.pdf",
+                      "name": "Bilancio preventivo in forma sintetica, aggregata e semplificata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati relativi alle entrate e alla spesa del bilancio preventivo in formato tabellare aperto \u00B7 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/OpenDataPrev_da_pubblicare_2026-2028.xlsx",
+                      "name": "Dati relativi alle entrate e alla spesa del bilancio preventivo in formato tabellare aperto",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Documento Unico di Programmazione - Volume I \u00B7 Documento Unico di Programmazione 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Dup%20volume%20I%20emendato_0.pdf",
+                      "name": "Documento Unico di Programmazione - Volume I",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Documento Unico di Programmazione - Volume II \u00B7 Documento Unico di Programmazione 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DCC-73-2025-Dup_Volume_II_Pub.pdf",
+                      "name": "Documento Unico di Programmazione - Volume II",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di Previsione 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/BILANCIO%20DI%20PREVISIONE%2026-28_REV.pdf",
+                      "name": "Bilancio di Previsione 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato I - Pareri Municipi \u00B7 Documenti Previsionali e Programmatici 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DCC-73-2025-All_12-Modifica_2_-_ALLEGATO_I_PARERI_MUNICIPI.pdf",
+                      "name": "Allegato I - Pareri Municipi",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio preventivo in forma sintetica, aggregata e semplificata \u00B7 2025-2027",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/BILANCIO%20semplificato%202025%20-%202026-2027.pdf",
+                      "name": "Bilancio preventivo in forma sintetica, aggregata e semplificata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati relativi alle entrate e alla spesa del bilancio preventivo in formato tabellare aperto \u00B7 2025-2027",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/OpenData_da%20pubblicare_excel.XLS",
+                      "name": "Dati relativi alle entrate e alla spesa del bilancio preventivo in formato tabellare aperto",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Documento Unico di Programmazione 2025-2027 - VOLUME PRIMO",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Volume%20I%20Completo%20-%20Stampa%2018.11.2024%20H%2011.30_0.pdf",
+                      "name": "Documento Unico di Programmazione 2025-2027 - VOLUME PRIMO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Documento Unico di Programmazione 2025-2027 - VOLUME SECONDO",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Volume%20II%20All_A2%20DCC-51%2019_12_2024_0.pdf",
+                      "name": "Documento Unico di Programmazione 2025-2027 - VOLUME SECONDO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di Previsione 2025-2027",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Bilancio_Previsione_2025-2027.pdf",
+                      "name": "Bilancio di Previsione 2025-2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio preventivo in forma sintetica, aggregata e semplificata \u00B7 2024-2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/BILANCIO%20semplificato%202024.pdf",
+                      "name": "Bilancio preventivo in forma sintetica, aggregata e semplificata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati relativi alle entrate e alla spesa del bilancio preventivo in formato tabellare aperto \u00B7 2024-2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/OpenData_da%20pubblicare_excel.xlsx",
+                      "name": "Dati relativi alle entrate e alla spesa del bilancio preventivo in formato tabellare aperto",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Documento Unico di Programmazione 2024-2026 - VOLUME PRIMO \u00B7 Documento Unico di Programmazione 2024 - 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/ALLEGATO_A1_Documento%20unico%20di%20programmazione%202024-26_Vol%201-3.pdf",
+                      "name": "Documento Unico di Programmazione 2024-2026 - VOLUME PRIMO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Documento Unico di Programmazione 2024-2026 - VOLUME SECONDO \u00B7 Documento Unico di Programmazione 2024 - 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Volume%20secondo%20DUP%202024%20-%202026.pdf",
+                      "name": "Documento Unico di Programmazione 2024-2026 - VOLUME SECONDO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2024-2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/VOLUME_BILANCIO_2024-2026_0.pdf",
+                      "name": "Bilancio di previsione 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "61 older or minor subsections not read"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/bilancio-consuntivo"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 6,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo in forma sintetica, aggregata e semplificata \u00B7 Anno 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/rendiconto%202025%20trasparente.pdf",
+                      "name": "Bilancio Consuntivo in forma sintetica, aggregata e semplificata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati relativi alle entrate e alla spesa del bilancio consuntivo in formato tabellare aperto \u00B7 Anno 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/OpenDataRend2025.xls",
+                      "name": "Dati relativi alle entrate e alla spesa del bilancio consuntivo in formato tabellare aperto",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto esercizio 2025 (Approvato con Delibera C.C. 11 del 28.04.2026)",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DCC-11-2026-All_2-Allegato_A_RENDICONTO_2025.pdf",
+                      "name": "Rendiconto esercizio 2025 (Approvato con Delibera C.C. 11 del 28.04.2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione sulla gestione - Rendiconto esercizio 2025 \u00B7 Documenti e allegati del bilancio consuntivo 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DCC-11-2026-All_3-Allegato_B_RELAZIONE_SULLA_GESTIONE_2025.pdf",
+                      "name": "Relazione sulla gestione - Rendiconto esercizio 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto esercizio 2025 per capitoli \u00B7 Documenti e allegati del bilancio consuntivo 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/VOLUME_RENDICONTO_PER_CAPITOLI_2025.pdf",
+                      "name": "Rendiconto esercizio 2025 per capitoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese di rappresentanza 2025 \u00B7 Documenti e allegati del bilancio consuntivo 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DCC-11-2026-All_6-Allegato_E_spese-di-rappresentanza_2025.pdf",
+                      "name": "Spese di rappresentanza 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo in forma sintetica, aggregata e semplificata -Rendiconto 2024 trasparente",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Bilancio%20Consuntivo%20in%20forma%20sintetica%2C%20aggregata%20e%20semplificata%20-Rendiconto%202024%20trasparente%20_Da%20Pubblicare.pdf",
+                      "name": "Bilancio Consuntivo in forma sintetica, aggregata e semplificata -Rendiconto 2024 trasparente",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati relativi alle entrate e alla spesa del bilancio consuntivo in formato tabellare aperto \u00B7 Anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Dati%20relativi%20alle%20entrate%20e%20alla%20spesa%20del%20bilancio%20consuntivo%20in%20formato%20tabellare%20aperto%20-%20OpenDataRend2024%20-%20da%20pubblicare.XLS",
+                      "name": "Dati relativi alle entrate e alla spesa del bilancio consuntivo in formato tabellare aperto",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto esercizio 2024 (Approvato con Delibera C.C. 26 del 15.04.2025)",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Allegato_n_001-DCC-26-2025-All_2-Allegato_A_Rendiconto.pdf",
+                      "name": "Rendiconto esercizio 2024 (Approvato con Delibera C.C. 26 del 15.04.2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione sulla gestione - Rendiconto esercizio 2024 \u00B7 Documenti e allegati del bilancio consuntivo 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Allegato_n_002-DCC-26-2025-All_3-Allegato_B_Relazione_sulla_Gestione.pdf",
+                      "name": "Relazione sulla gestione - Rendiconto esercizio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto esercizio 2024 per capitoli \u00B7 Documenti e allegati del bilancio consuntivo 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/VOLUME_RENDICONTO_PER_CAPITOLI_2024.pdf",
+                      "name": "Rendiconto esercizio 2024 per capitoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese di rappresentanza 2024 \u00B7 Documenti e allegati del bilancio consuntivo 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Allegato_E_Spese%20di%20rappresentanza.pdf",
+                      "name": "Spese di rappresentanza 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2024-19 - Rendiconto della Gestione 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2024_DL_0000059_DELIBERA_DISPOSITIVO.pdf",
+                      "name": "DCC-2024-19 - Rendiconto della Gestione 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio consuntivo in forma sintetica, aggregata e semplificata \u00B7 Anno 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Bilancio%20consuntivo%20in%20forma%20sintetica%2C%20aggregata%20e%20semplificata_rendiconto%202023%20trasparente_0.pdf",
+                      "name": "Bilancio consuntivo in forma sintetica, aggregata e semplificata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati relativi alle entrate e alla spesa del bilancio consuntivo in formato tabellare aperto \u00B7 Anno 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/OpenDataRend2023.XLS",
+                      "name": "Dati relativi alle entrate e alla spesa del bilancio consuntivo in formato tabellare aperto",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione sulla gestione - Rendiconto esercizio 2023 \u00B7 Documenti e allegati del bilancio consuntivo 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/RELAZIONE%20SULLA%20GESTIONE%20DEFINITIVA.pdf",
+                      "name": "Relazione sulla gestione - Rendiconto esercizio 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto esercizio 2023 (Approvato con Delibera C.C. 19 del 30.04.2024)",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/RENDICONTO_2023.pdf",
+                      "name": "Rendiconto esercizio 2023 (Approvato con Delibera C.C. 19 del 30.04.2024)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rendiconto esercizio 2023 per capitolo (art.277 - TUEL) \u00B7 Documenti e allegati del bilancio consuntivo 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/VOLUME_RENDICONTO_PER_CAPITOLI_2023.pdf",
+                      "name": "Rendiconto esercizio 2023 per capitolo (art.277 - TUEL)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Spese di rappresentanza 2023 \u00B7 Documenti e allegati del bilancio consuntivo 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/02_Def%202024%20_elenco%20spese%20rappresentanza.pdf",
+                      "name": "Spese di rappresentanza 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2023- 20 Rendiconto della Gestione 2022",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2023_DL_0000080_DELIBERA_DISPOSITIVO_pub_Redatto.pdf",
+                      "name": "DCC-2023- 20 Rendiconto della Gestione 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/dati-sui-pagamenti"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti relativi al terzo trimestre 2026 pubblicati in data 26 ottobre 2026 (in formato excel) \u00B7 Pagamenti anno 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Pagamenti%20relativi%20al%20terzo%20trimestre%202026%20pubblicati%20in%20data%2026%20ottobre%202026%20%28in%20formato%20excel%29.xlsx",
+                      "name": "Pagamenti relativi al terzo trimestre 2026 pubblicati in data 26 ottobre 2026 (in formato excel)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pagamenti relativi al terzo trimestre 2026 pubblicati in data 26 ottobre 2026 (in formato csv) \u00B7 Pagamenti anno 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Pagamenti%20relativi%20al%20terzo%20trimestre%202026%20pubblicati%20in%20data%2026%20ottobre%202026%20%28in%20formato%20csv%29.csv",
+                      "name": "Pagamenti relativi al terzo trimestre 2026 pubblicati in data 26 ottobre 2026 (in formato csv)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti relativi al secondo trimestre 2026 pubblicati in data 28 luglio 2026 (in formato excel) \u00B7 Pagamenti anno 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Pagamenti%20relativi%20al%20secondo%20trimestre%202026%20pubblicati%20in%20data%2028%20luglio%202026%20%28in%20formato%20excel%29.xlsx",
+                      "name": "Pagamenti relativi al secondo trimestre 2026 pubblicati in data 28 luglio 2026 (in formato excel)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pagamenti relativi al secondo trimestre 2026 pubblicati in data 28 luglio 2026 (in formato csv) \u00B7 Pagamenti anno 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Pagamenti%20relativi%20al%20secondo%20trimestre%202026%20pubblicati%20in%20data%2028%20luglio%202026%20%28in%20formato%20csv%29.csv",
+                      "name": "Pagamenti relativi al secondo trimestre 2026 pubblicati in data 28 luglio 2026 (in formato csv)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti relativi al primo trimestre 2026 pubblicati in data 29 aprile 2026 (in formato excel) \u00B7 Pagamenti anno 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Pagamenti%20relativi%20al%20I%20trimestre%202026.xlsx",
+                      "name": "Pagamenti relativi al primo trimestre 2026 pubblicati in data 29 aprile 2026 (in formato excel)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Pagamenti relativi al primo trimestre 2026 pubblicati in data 29 aprile 2026 (in formato csv) \u00B7 Pagamenti anno 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Pagamenti%20relativi%20al%20I%20trimestre%202026.csv",
+                      "name": "Pagamenti relativi al primo trimestre 2026 pubblicati in data 29 aprile 2026 (in formato csv)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/indicatore-di-tempestivit%C3%A0-dei-pagamenti"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 relativo al III trimestre 2026 pubblicato in data 26 ottobre 2026 (in formato excel)",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Indicatore%20di%20tempestivit%C3%A0%20relativo%20al%20III%20trimestre%202026%20pubblicato%20in%20data%2026%20ottobre%202026%20%28in%20formato%20excel%29.xlsx",
+                      "name": "Indicatore di tempestivit\u00E0 relativo al III trimestre 2026 pubblicato in data 26 ottobre 2026 (in formato excel)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Indicatore di tempestivit\u00E0 relativo al III trimestre 2026 pubblicato in data 26 ottobre 2026 (in formato csv)",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Indicatore%20di%20tempestivit%C3%A0%20relativo%20al%20III%20trimestre%202026%20pubblicato%20in%20data%2026%20ottobre%202026%20%28in%20formato%20csv%29.csv",
+                      "name": "Indicatore di tempestivit\u00E0 relativo al III trimestre 2026 pubblicato in data 26 ottobre 2026 (in formato csv)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Definizione delle misure organizzative per il rispetto della tempestivit\u00E0 nei pagamenti"
+          ],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/atti-di-concessione"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 5,
+          "withheld_formats": [
+            "PDF",
+            "XLSX"
+          ],
+          "note": "24 older or minor subsections not read"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/dotazione-organica"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2025_T1.pdf",
+                      "name": "Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2025_T1.xls",
+                      "name": "Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2025_T12.pdf",
+                      "name": "Oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2025_T12.xls",
+                      "name": "Oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2025_T13.pdf",
+                      "name": "Oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2025_T13.xls",
+                      "name": "Oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Altri oneri che concorrono a formare il costo del lavoro \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2025_T14.pdf",
+                      "name": "Altri oneri che concorrono a formare il costo del lavoro",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Altri oneri che concorrono a formare il costo del lavoro \u00B7 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2025_T14.xls",
+                      "name": "Altri oneri che concorrono a formare il costo del lavoro",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre \u00B7 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2024_T1.pdf",
+                      "name": "Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre \u00B7 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2024_T1.xls",
+                      "name": "Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio \u00B7 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2024_T12.pdf",
+                      "name": "Oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio \u00B7 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2024_T12.xls",
+                      "name": "Oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio \u00B7 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2024_T13.pdf",
+                      "name": "Oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio \u00B7 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2024_T13.xls",
+                      "name": "Oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Atri oneri che concorrono a formare il costo del lavoro \u00B7 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2024_T14.pdf",
+                      "name": "Atri oneri che concorrono a formare il costo del lavoro",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Altri oneri che concorrono a formare il costo del lavoro \u00B7 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2024_T14.xls",
+                      "name": "Altri oneri che concorrono a formare il costo del lavoro",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "T1 Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre \u00B7 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2023_T1.pdf",
+                      "name": "T1 Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T1 Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre \u00B7 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2023_T1.xls",
+                      "name": "T1 Personale dipendente a tempo indeterminato e personale dirigente in servizio al 31 dicembre",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "t12 oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio \u00B7 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2023_T12.pdf",
+                      "name": "t12 oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "t12 oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio \u00B7 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2023_T1_0.xls",
+                      "name": "t12 oneri annui per voci retributive a carattere stipendiale corrisposte al personale in servizio",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "t13 oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio \u00B7 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2023_T13.pdf",
+                      "name": "t13 oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "t13 oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio \u00B7 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2023_T13.xls",
+                      "name": "t13 oneri annui per indennit\u00E0 e compensi accessori corrisposti al personale in servizio",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "t14 Altri oneri che concorrono a formare il costo del lavoro \u00B7 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2023_T14.pdf",
+                      "name": "t14 Altri oneri che concorrono a formare il costo del lavoro",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "t14 Altri oneri che concorrono a formare il costo del lavoro \u00B7 2023",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/2023_T14.xls",
+                      "name": "t14 Altri oneri che concorrono a formare il costo del lavoro",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "8 older or minor subsections not read"
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/tassi-di-assenza"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 10,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Gennaio 2026 \u00B7 Assenze 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20Gennaio%202026.pdf",
+                      "name": "Gennaio 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Febbraio 2026 \u00B7 Assenze 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20febbraio%202026.pdf",
+                      "name": "Febbraio 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Marzo 2026 \u00B7 Assenze 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20marzo%202026.pdf",
+                      "name": "Marzo 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Aprile 2026 \u00B7 Assenze 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20APRILE%202026.pdf",
+                      "name": "Aprile 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Maggio 2026 \u00B7 Assenze 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20maggio%202026.pdf",
+                      "name": "Maggio 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Giugno 2026 \u00B7 Assenze 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20giugno%202026.pdf",
+                      "name": "Giugno 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Luglio 2026 \u00B7 Assenze 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20luglio%202026.pdf",
+                      "name": "Luglio 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Agosto 2026 \u00B7 Assenze 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20agosto%202026.pdf",
+                      "name": "Agosto 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Settembre 2026 \u00B7 Assenze 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20settembre%202026.pdf",
+                      "name": "Settembre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Ottobre 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze%20ottobre%202026.pdf",
+                      "name": "Ottobre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Gennaio \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_gennaio_2025.pdf",
+                      "name": "Gennaio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Febbraio \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_febbraio_2025.pdf",
+                      "name": "Febbraio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Marzo \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_marzo_2025.pdf",
+                      "name": "Marzo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Aprile \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_aprile_2025.pdf",
+                      "name": "Aprile",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Maggio \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_maggio_2025%20.pdf",
+                      "name": "Maggio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Giugno \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_giugno_2025.pdf",
+                      "name": "Giugno",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Luglio \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_luglio_2025.pdf",
+                      "name": "Luglio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Agosto \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_agosto_2025.pdf",
+                      "name": "Agosto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Settembre \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_settembre%202025.pdf",
+                      "name": "Settembre",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Ottobre \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_ottobre%202025.pdf",
+                      "name": "Ottobre",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Novembre \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_novembre%202025.pdf",
+                      "name": "Novembre",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dicembre \u00B7 Assenze 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_dicembre%202025.pdf",
+                      "name": "Dicembre",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Gennaio 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_GENNAIO_2024.pdf",
+                      "name": "Gennaio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Febbraio 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_FEBBRAIO_2024.pdf",
+                      "name": "Febbraio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Marzo 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_MARZO_2024.pdf",
+                      "name": "Marzo 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Aprile 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_APRILE_2024_0.pdf",
+                      "name": "Aprile 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Maggio 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_MAGGIO_2024.pdf",
+                      "name": "Maggio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Giugno 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_GIUGNO_2024.pdf",
+                      "name": "Giugno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Luglio 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_LUGLIO_2024.pdf",
+                      "name": "Luglio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Agosto 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_agosto_2024.pdf",
+                      "name": "Agosto 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Settembre 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_settembre_2024.pdf",
+                      "name": "Settembre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Ottobre 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_ottobre_2024.pdf",
+                      "name": "Ottobre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Novembre 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_novembre_2024.pdf",
+                      "name": "Novembre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dicembre 2024 \u00B7 Assenze 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Assenze_dicembre_2024%20.pdf",
+                      "name": "Dicembre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/patrimonio-immobiliare"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 20,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "elenco aggiornato al 30 settembre 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2030%20settembre%202026.xlsx",
+                      "name": "elenco aggiornato al 30 settembre 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 giugno 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2030%20giugno%202026.xlsx",
+                      "name": "elenco aggiornato al 30 giugno 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 marzo 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2031%20marzo%202026.xlsx",
+                      "name": "elenco aggiornato al 31 marzo 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 settembre 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2030%20settembre%202026.xlsx",
+                      "name": "elenco aggiornato al 30 settembre 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 giugno 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2030%20giugno%202026.xlsx",
+                      "name": "elenco aggiornato al 30 giugno 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 marzo 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2031%20marzo%202026.xlsx",
+                      "name": "elenco aggiornato al 31 marzo 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 settembre 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2030%20Settembre%202026.xlsx",
+                      "name": "elenco aggiornato al 30 settembre 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 giugno 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2030%20Giugno%202026.xlsx",
+                      "name": "elenco aggiornato al 30 giugno 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 marzo 2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2031%20Marzo%202026.xlsx",
+                      "name": "elenco aggiornato al 31 marzo 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a novembre 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Elenco%20beni%20confiscati%20al%2030.11.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a novembre 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato ad ottobre 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.10.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato ad ottobre 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a settembre 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.09.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a settembre 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato ad agosto 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.08.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato ad agosto 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a luglio 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.07.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a luglio 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a giugno 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.06.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a giugno 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a maggio 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.05.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a maggio 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato ad aprile 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.04.26..xlsx",
+                      "name": "Elenco beni confiscati - aggiornato ad aprile 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a marzo 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.03.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a marzo 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a febbraio 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2028.02.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a febbraio 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a gennaio 2026 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.01.26.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a gennaio 2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 24,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "elenco aggiornato al 31 dicembre 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2031%20dicembre%202025.xlsx",
+                      "name": "elenco aggiornato al 31 dicembre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 settembre 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2030%20settembre%202025.xlsx",
+                      "name": "elenco aggiornato al 30 settembre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 giugno 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2030%20giugno%202025.xlsx",
+                      "name": "elenco aggiornato al 30 giugno 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 marzo 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2031%20marzo%202025.xlsx",
+                      "name": "elenco aggiornato al 31 marzo 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 dicembre 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2031%20dicembre%202025.xlsx",
+                      "name": "elenco aggiornato al 31 dicembre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 settembre 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2030%20settembre%202025.xlsx",
+                      "name": "elenco aggiornato al 30 settembre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 giugno 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2030%20giugno%202025.xlsx",
+                      "name": "elenco aggiornato al 30 giugno 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 marzo 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2031%20marzo%202025.xlsx",
+                      "name": "elenco aggiornato al 31 marzo 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 dicembre 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2031%20Dicembre%202025.xlsx",
+                      "name": "elenco aggiornato al 31 dicembre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 settembre 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2030%20Settembre%202025.xlsx",
+                      "name": "elenco aggiornato al 30 settembre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 giugno 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2030%20Giugno%202025.xlsx",
+                      "name": "elenco aggiornato al 30 giugno 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 marzo 2025",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2031%20Marzo%202025.xlsx",
+                      "name": "elenco aggiornato al 31 marzo 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a dicembre 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.12.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a dicembre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a novembre 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.11.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a novembre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a ottobre 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.10.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a ottobre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a settembre 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.09.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a settembre 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato ad agosto 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.08.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato ad agosto 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a luglio 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.07.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a luglio 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a giugno 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.06.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a giugno 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a maggio 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.05.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a maggio 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato ad aprile 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.04.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato ad aprile 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a marzo 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.03.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a marzo 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a febbraio 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2028.02.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a febbraio 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a gennaio 2025 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.01.25.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a gennaio 2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 24,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "elenco aggiornato al 31 dicembre 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2031%20dicembre%202024.xlsx",
+                      "name": "elenco aggiornato al 31 dicembre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 settembre 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2030%20settembre%202024.xlsx",
+                      "name": "elenco aggiornato al 30 settembre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 giugno 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2030%20giugno%202024.xlsx",
+                      "name": "elenco aggiornato al 30 giugno 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 marzo 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/EDIFICI%20-%20aggiornato%20al%2031%20marzo%202024.xlsx",
+                      "name": "elenco aggiornato al 31 marzo 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 dicembre 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2031%20dicembre%202024.xlsx",
+                      "name": "elenco aggiornato al 31 dicembre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 settembre 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2030%20settembre%202024.xlsx",
+                      "name": "elenco aggiornato al 30 settembre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 giugno 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2030%20giugno%202024.xlsx",
+                      "name": "elenco aggiornato al 30 giugno 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 marzo 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/TERRENI%20-%20aggiornato%20al%2031%20marzo%202024.xlsx",
+                      "name": "elenco aggiornato al 31 marzo 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 dicembre 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2031%20Dicembre%202024.xlsx",
+                      "name": "elenco aggiornato al 31 dicembre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 settembre 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2030%20Settembre%202024.xlsx",
+                      "name": "elenco aggiornato al 30 settembre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 30 giugno 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2030%20Giugno%202024.xlsx",
+                      "name": "elenco aggiornato al 30 giugno 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "elenco aggiornato al 31 marzo 2024",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/IMMOBILI%20DETENUTI%20-%20aggiornato%20al%2031%20Marzo%202024.xlsx",
+                      "name": "elenco aggiornato al 31 marzo 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a dicembre 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.12.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a dicembre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a novembre 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.11.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a novembre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato ad ottobre 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.10.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato ad ottobre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a settembre 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.09.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a settembre 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato ad agosto 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.08.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato ad agosto 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a luglio 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.07.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a luglio 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a giugno 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.06.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a giugno 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a maggio 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.05.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a maggio 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato ad aprile 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2030.04.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato ad aprile 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a marzo 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.03.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a marzo 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a febbraio 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2029.02.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a febbraio 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Elenco beni confiscati - aggiornato a gennaio 2024 \u00B7 Beni immobili confiscati alla criminalit\u00E0 organizzata\u003E",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/elenco%20beni%20confiscati%20al%2031.01.24.xlsx",
+                      "name": "Elenco beni confiscati - aggiornato a gennaio 2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/programmi-triennali-dei-lavori-pubblici"
+          ],
+          "editions": [
+            {
+              "period": "2027",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "SchemaPT2027-2029.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202027-2029/0.0_Schema/SchemaPT2027-2029.pdf",
+                      "name": "SchemaPT2027-2029.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 49,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "SchemaPT2026-2028.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/0.0_Schema/SchemaPT2026-2028.pdf",
+                      "name": "SchemaPT2026-2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2026-2028.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.0_Programma/PT2026-2028.pdf",
+                      "name": "PT2026-2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2026-5-17.03.2026_1VariazPT2026-2028.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.1_Primo%20adeguamento%20del%20programma/DCC-2026-5-17.03.2026_1VariazPT2026-2028.pdf",
+                      "name": "DCC-2026-5-17.03.2026_1VariazPT2026-2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2026-2028_1Variaz.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.1_Primo%20adeguamento%20del%20programma/PT2026-2028_1Variaz.pdf",
+                      "name": "PT2026-2028_1Variaz.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2026-29-23.06.2026_2VariazPT2026-2028.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.2_Secondo%20adeguamento%20del%20Programma/DCC-2026-29-23.06.2026_2VariazPT2026-2028.pdf",
+                      "name": "DCC-2026-29-23.06.2026_2VariazPT2026-2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2026-2028_2Variaz.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.2_Secondo%20adeguamento%20del%20Programma/PT2026-2028_2Variaz.pdf",
+                      "name": "PT2026-2028_2Variaz.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2026-40-04.08.2026_3VariazPT2026-2028.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.3_Terzo%20adeguamento%20del%20Programma/DCC-2026-40-04.08.2026_3VariazPT2026-2028.pdf",
+                      "name": "DCC-2026-40-04.08.2026_3VariazPT2026-2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2026-2028_3Variaz.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.3_Terzo%20adeguamento%20del%20Programma/PT2026-2028_3Variaz.pdf",
+                      "name": "PT2026-2028_3Variaz.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2026-47-15.09.2026_4VariazPT2026-2028_SOLO TESTO.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.4_Quarto%20adeguamento%20del%20Programma/DCC-2026-47-15.09.2026_4VariazPT2026-2028_SOLO%20TESTO.pdf",
+                      "name": "DCC-2026-47-15.09.2026_4VariazPT2026-2028_SOLO TESTO.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2026-2028_4Variaz.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.4_Quarto%20adeguamento%20del%20Programma/PT2026-2028_4Variaz.pdf",
+                      "name": "PT2026-2028_4Variaz.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2026-55-27.10.2026_5VariazPT2026-2028.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.5_Quinto%20adeguamento%20del%20Programma/DCC-2026-55-27.10.2026_5VariazPT2026-2028.pdf",
+                      "name": "DCC-2026-55-27.10.2026_5VariazPT2026-2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2026-2028_5Variaz.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.5_Quinto%20adeguamento%20del%20Programma/PT2026-2028_5Variaz.pdf",
+                      "name": "PT2026-2028_5Variaz.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DGC-2026-302-22.10.2026-AdozioneSchemaPT2027-2029.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202027-2029/0.0_Schema/DGC-2026-302-22.10.2026-AdozioneSchemaPT2027-2029.pdf",
+                      "name": "DGC-2026-302-22.10.2026-AdozioneSchemaPT2027-2029.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.0_Programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.0_Programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.0_Programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.0_Programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.0_Programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.0_Programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.1_Primo%20adeguamento%20del%20programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.1_Primo%20adeguamento%20del%20programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.1_Primo%20adeguamento%20del%20programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.1_Primo%20adeguamento%20del%20programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.1_Primo%20adeguamento%20del%20programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.1_Primo%20adeguamento%20del%20programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.4_Quarto%20adeguamento%20del%20Programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.4_Quarto%20adeguamento%20del%20Programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.4_Quarto%20adeguamento%20del%20Programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.4_Quarto%20adeguamento%20del%20Programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.4_Quarto%20adeguamento%20del%20Programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.4_Quarto%20adeguamento%20del%20Programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.5_Quinto%20adeguamento%20del%20Programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.5_Quinto%20adeguamento%20del%20Programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.5_Quinto%20adeguamento%20del%20Programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.5_Quinto%20adeguamento%20del%20Programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.5_Quinto%20adeguamento%20del%20Programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.5_Quinto%20adeguamento%20del%20Programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 34,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "SchemaPT2025-2027.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/0.0_Schema/SchemaPT2025-2027.pdf",
+                      "name": "SchemaPT2025-2027.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2025-2027.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.0_Programma/PT2025-2027.pdf",
+                      "name": "PT2025-2027.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2025-19-25.03.2025_1VariazPT2025-2027.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.1_%20Primo%20adeguamento%20del%20Programma/DCC-2025-19-25.03.2025_1VariazPT2025-2027.pdf",
+                      "name": "DCC-2025-19-25.03.2025_1VariazPT2025-2027.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2025-2027_1Variaz.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.1_%20Primo%20adeguamento%20del%20Programma/PT2025-2027_1Variaz.pdf",
+                      "name": "PT2025-2027_1Variaz.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2025-48-05.08.2025_2VariazPT2025-2027.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.2_Secondo%20adeguamento%20del%20Programma/DCC-2025-48-05.08.2025_2VariazPT2025-2027.pdf",
+                      "name": "DCC-2025-48-05.08.2025_2VariazPT2025-2027.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2025-2027_2Variaz.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.2_Secondo%20adeguamento%20del%20Programma/PT2025-2027_2Variaz.pdf",
+                      "name": "PT2025-2027_2Variaz.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2025-64-04.11.2025_3VariazPT2025-2027.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.3_Terzo%20adeguamento%20del%20Programma/DCC-2025-64-04.11.2025_3VariazPT2025-2027.pdf",
+                      "name": "DCC-2025-64-04.11.2025_3VariazPT2025-2027.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PT2025-2027_3Variaz.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.3_Terzo%20adeguamento%20del%20Programma/PT2025-2027_3Variaz.pdf",
+                      "name": "PT2025-2027_3Variaz.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DGC-2025-185-23.10.2025-AdozioneSchemaPT2026-2028.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/0.0_Schema/DGC-2025-185-23.10.2025-AdozioneSchemaPT2026-2028.pdf",
+                      "name": "DGC-2025-185-23.10.2025-AdozioneSchemaPT2026-2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC-2025-73-19.12.2025_ApprDocumPrevisionaliProgrammatici2026-2028_SOLO TESTO.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202026-2028/1.0_Programma/DCC-2025-73-19.12.2025_ApprDocumPrevisionaliProgrammatici2026-2028_SOLO%20TESTO.pdf",
+                      "name": "DCC-2025-73-19.12.2025_ApprDocumPrevisionaliProgrammatici2026-2028_SOLO TESTO.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.0_Programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.0_Programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.0_Programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.0_Programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.0_Programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.0_Programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.1_%20Primo%20adeguamento%20del%20Programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.1_%20Primo%20adeguamento%20del%20Programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.1_%20Primo%20adeguamento%20del%20Programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.1_%20Primo%20adeguamento%20del%20Programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.1_%20Primo%20adeguamento%20del%20Programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.1_%20Primo%20adeguamento%20del%20Programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.2_Secondo%20adeguamento%20del%20Programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda A_Quadro risorse.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20A_Quadro%20risorse.pdf",
+                      "name": "Scheda A_Quadro risorse.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda B_Incompiute.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20B_Incompiute.pdf",
+                      "name": "Scheda B_Incompiute.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda C_Immobili disponibili.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20C_Immobili%20disponibili.pdf",
+                      "name": "Scheda C_Immobili disponibili.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda D_Elenco interventi.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20D_Elenco%20interventi.pdf",
+                      "name": "Scheda D_Elenco interventi.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda E_Elenco annuale.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20E_Elenco%20annuale.pdf",
+                      "name": "Scheda E_Elenco annuale.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Scheda F_Non riproposti.pdf",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/AmmTrasp/Programmi/Programma%20Triennale%20dei%20lavori%20pubblici%202025-2027/1.3_Terzo%20adeguamento%20del%20Programma/Scheda%20F_Non%20riproposti.pdf",
+                      "name": "Scheda F_Non riproposti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/pianificazione-e-governo-del-territorio"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "a page of the section could not be read: HTTP 404"
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/informazioni-ambientali"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: www.comune.genova.it"
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://smart.comune.genova.it/contenuti/piano-della-performance-piano-esecutivo-di-gestione"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/PIAO_2026_2028.pdf",
+                      "name": "PIAO 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "D.G.C. n. 637/2026 - Approvazione PIAO 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DGC_63_2026.pdf",
+                      "name": "D.G.C. n. 637/2026 - Approvazione PIAO 2026-2028",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di Giunta 337/2026 ad oggetto \u0022VARIAZIONE AGLI OBIETTIVI P.I.A.O. 2026 - 2028\u0022",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DGC-337-2026%20-%20timbrato.pdf",
+                      "name": "Delibera di Giunta 337/2026 ad oggetto \u0022VARIAZIONE AGLI OBIETTIVI P.I.A.O. 2026 - 2028\u0022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato \u0022B\u0022 - Obiettivi di performance dirigenziale \u00B7 P.I.A.O. 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DGC-337-2026%20-%20Allegato%20B%20-%20timbrato.pdf",
+                      "name": "Allegato \u0022B\u0022 - Obiettivi di performance dirigenziale",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2025 -2027",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/P.I.A.O.%202025-2027.pdf",
+                      "name": "P.I.A.O. 2025 -2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di Giunta 237/2025 ad oggetto \u0022VARIAZIONE AGLI OBIETTIVI P.I.A.O. 2025 - 2027\u0022",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DGC-237-2025_timbrato.pdf",
+                      "name": "Delibera di Giunta 237/2025 ad oggetto \u0022VARIAZIONE AGLI OBIETTIVI P.I.A.O. 2025 - 2027\u0022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato \u0022B\u0022 - Obiettivi di performance dirigenziale \u00B7 P.I.A.O. 2025-2027",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DGC-237-2025-All_3-Allegato_B_timbrato.pdf",
+                      "name": "Allegato \u0022B\u0022 - Obiettivi di performance dirigenziale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "D.G.C. 61/2025 - Approvazione P.I.A.O.",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DelibereGiuntaComunale_DGC-61-2025.pdf",
+                      "name": "D.G.C. 61/2025 - Approvazione P.I.A.O.",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "P.I.A.O. 2024-2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/P.I.A.O.%202024-2026_0.pdf",
+                      "name": "P.I.A.O. 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "D.G.C. 178-2024 - VARIAZIONE AGLI OBIETTIVI GESTIONALI DEL P.I.A.O. 2024-2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/DelibereGiuntaComunale_DGC-178-2024.pdf",
+                      "name": "D.G.C. 178-2024 - VARIAZIONE AGLI OBIETTIVI GESTIONALI DEL P.I.A.O. 2024-2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato \u0022A\u0022 - Obiettivi di performance - Schede obiettivi nuove e variate \u00B7 P.I.A.O. 2024-2026",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Allegato_A_Schede_obiettivi_nuove_e_variate.pdf",
+                      "name": "Allegato \u0022A\u0022 - Obiettivi di performance - Schede obiettivi nuove e variate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "D.G.C. 46/2024 - Approvazione P.I.A.O.",
+                  "documents": [
+                    {
+                      "url": "https://smart.comune.genova.it/sites/default/files/archivio/documenti/Delibera%2046_2024%20Approvazione%20P.I.A.O..pdf",
+                      "name": "D.G.C. 46/2024 - Approvazione P.I.A.O.",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "5 older or minor subsections not read"
+        }
+      ]
+    },
+    {
+      "istat_code": "010029",
+      "name": "Leivi",
+      "platform": "halley",
+      "transparency_url": "https://leivi.halleyweb.it/c010029/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:12:37+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010031",
+      "name": "Lumarzo",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010031/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:12:46+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010033",
+      "name": "Mele",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010033/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:12:51+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010039",
+      "name": "Montoggio",
+      "platform": "section-index",
+      "transparency_url": "https://www.comunemontoggioge.it/amministrazione-trasparente/",
+      "discovered_at": "2026-12-22T23:12:57+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 1,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025 2027",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2025/01/Bilancio-di-previsione-2025-2027.pdf",
+                      "name": "Bilancio di previsione 2025 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2024 \u2013 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2024/01/Bilancio-di-Previsione-2024-2026.pdf",
+                      "name": "Bilancio di Previsione 2024 \u2013 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2023 \u2013 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2023/03/CC-2023-005-Approvazione-bilancio-di-previsione-2023-2025.pdf",
+                      "name": "Bilancio di Previsione 2023 \u2013 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A02",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio consuntivo 2023",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2024/04/Rendiconto-2023-Approvazione.pdf",
+                      "name": "Bilancio consuntivo 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo 2022",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2023/05/Conto-Consuntivo-2022.pdf",
+                      "name": "Bilancio Consuntivo 2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio Consuntivo 2021",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2022/05/Bilancio-Consuntivo-2021.pdf",
+                      "name": "Bilancio Consuntivo 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A03",
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/dati-sui-pagamenti/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/indicatore-di-tempestivita-dei-pagamenti/"
+          ],
+          "editions": [
+            {
+              "period": "2024-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempestivit\u00E0 Pagamenti IV Trimestre 2024 \u00B7 Anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2025/01/2024_IV-TRIM-TEMPESTIVITA-PAGAMENTO-FATTURE-.pdf",
+                      "name": "Tempestivit\u00E0 Pagamenti IV Trimestre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempestivit\u00E0 Pagamenti III Trimestre 2024 \u00B7 Anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2025/01/2024_III-TRIM-TEMPESTIVITA-PAGAMENTO-FATTURE.pdf",
+                      "name": "Tempestivit\u00E0 Pagamenti III Trimestre 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tempestivit\u00E0 Pagamenti II Trimestre2024 \u00B7 Anno 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2025/01/2024_II-TRIM-TEMPESTIVITA-PAGAMENTO-FATTURE-.pdf",
+                      "name": "Tempestivit\u00E0 Pagamenti II Trimestre2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/atti-di-concessione/"
+          ],
+          "editions": [
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2018",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 3,
+          "withheld_formats": [
+            "CSV"
+          ]
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/dotazione-organica/"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2023 \u2013 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2023/10/PIAO-2023-2025_completo.pdf",
+                      "name": "PIAO 2023 \u2013 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano triennale fabbisogni del personale 2022 2024",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2022/06/Piano-triennale-fabbisogni-del-personale-2022-2024.pdf",
+                      "name": "Piano triennale fabbisogni del personale 2022 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/tassi-di-assenza/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no file and no publication on the page"
+        },
+        {
+          "dataset": "A08",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/patrimonio-immobiliare/"
+          ],
+          "editions": [
+            {
+              "period": "2018",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Elenco Propriet\u00E0 Immobiliari 2018",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2022/05/Elenco-Proprieta-Immobiliari-2018.csv",
+                      "name": "Elenco Propriet\u00E0 Immobiliari 2018",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2017",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Elenco Propriet\u00E0 Immobiliari 2017",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2022/05/Elenco-Proprieta-Immobiliari-2017.pdf",
+                      "name": "Elenco Propriet\u00E0 Immobiliari 2017",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/pianificazione-e-governo-del-territorio/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no file and no publication on the page"
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/informazioni-ambientali/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "no file and no publication on the page"
+        },
+        {
+          "dataset": "A12",
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comunemontoggioge.it/prevenzione-della-corruzione/",
+            "https://www.comunemontoggioge.it/piano-delle-performance/"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2023 \u2013 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comunemontoggioge.it/wp-content/uploads/2023/10/PIAO-2023-2025_completo.pdf",
+                      "name": "PIAO 2023 \u2013 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
     {
       "istat_code": "010040",
       "name": "Ne",
@@ -765,6 +4372,66 @@
       ]
     },
     {
+      "istat_code": "010041",
+      "name": "Neirone",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.neirone.ge.it/c010041/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:13:03+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010045",
+      "name": "Propata",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010045/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:13:13+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010049",
+      "name": "Ronco Scrivia",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010049/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:13:17+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010052",
+      "name": "Rovegno",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.rovegno.ge.it/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:13:24+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010053",
+      "name": "San Colombano Certenoli",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010053/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:13:33+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
       "istat_code": "010054",
       "name": "Santa Margherita Ligure",
       "platform": "maggioli-jcitygov",
@@ -773,6 +4440,66 @@
       "problem": "transparency root: HTTP 404",
       "reason": "not_found",
       "failures": 2,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010057",
+      "name": "Savignone",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010057/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:13:34+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010060",
+      "name": "Sori",
+      "platform": "halley",
+      "transparency_url": "http://www.halleyweb.com/c010060/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:13:37+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010061",
+      "name": "Tiglieto",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010061/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:13:44+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010062",
+      "name": "Torriglia",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.torriglia.ge.it/c010062/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:13:57+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "010067",
+      "name": "Zoagli",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c010067/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:14:04+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
       "reader_version": 1,
       "datasets": []
     }

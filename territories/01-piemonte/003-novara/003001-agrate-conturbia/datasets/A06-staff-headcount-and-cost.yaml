@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Agrate Conturbia"
 landing_page: https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/modello-2025-c-276-1-raln-pdf-507442-31-1-3c005a1e4af51ee4ca92b855009100c4
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/delibera-gc-24-approvazione-piao-432151-31-1-92ed784215448977ad7b1accd098bbd2
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/piao-completo-2025-2027-432152-31-1-fe4f4d00283812e29ef4f7feb3649635
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/1-piao-2024-enti-con-meno-di-50-dipendenti-definitivo-pdf-366066-31-1-493afc3122a7fe7544ed02aa036e5b3e
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/all-1-piao-2024-2026-pdf-366067-31-1-f48588991ea9cf18a163ffd3fdca04ac
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/all-2-piao-2024-2026-pdf-366068-31-1-7f2229cb7be507212778f31643c82800
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/gc-approvaz-piao-2022-2024-289541-31-1-1f2fceeabc1fcce9ec7e60ec8d288d14
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/piao-2022-2024-289542-31-1-8bf0798d7da9c1b68c0e7ddace821649
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 45 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

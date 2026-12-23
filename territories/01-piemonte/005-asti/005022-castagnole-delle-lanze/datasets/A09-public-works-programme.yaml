@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castagnole delle Lanze"
+landing_page: https://www.comunecastagnolelanze.it/index.php?view=category&id=102
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comunecastagnolelanze.it/images/Opere%20pubbliche/CdL%20Allegato%202%20-%20Programma%20triennale%20Lavori%20Pubblici26_28.pdf
+        declared_format: PDF
+      - url: https://www.comunecastagnolelanze.it/images/CdL%20DCC%2033%20del%2030_12_25%20NotaAggDUPS26_28OOPP.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comunecastagnolelanze.it/images/Opere%20pubbliche/CdL%20Allegato%202%20-%206_piano%20triennale%20OO_PP25_27.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comunecastagnolelanze.it/images/CdL_DGC_23_del_19_03_24_CentroSportivo.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 17 more publications whose title gives no period, e.g. 'Schede'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

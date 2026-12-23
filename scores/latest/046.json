@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-22T19:29:16+00:00",
+  "generated_at": "2026-12-22T23:44:24+00:00",
   "reference_date": "2026-12-22",
-  "links_checked_at": "2026-12-22T19:29:24+00:00",
+  "links_checked_at": "2026-12-22T23:44:34+00:00",
   "municipalities": [
     {
       "istat_code": "046001",
@@ -2369,7 +2369,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T02:11:07+00:00"
+        "surveyed_at": "2026-12-22T21:10:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -3006,7 +3006,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:11:11+00:00"
+        "surveyed_at": "2026-12-22T21:10:54+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -3616,7 +3616,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T02:11:14+00:00"
+        "surveyed_at": "2026-12-22T21:10:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -6324,7 +6324,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-22T02:11:19+00:00"
+        "surveyed_at": "2026-12-22T21:10:59+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -6961,7 +6961,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:11:21+00:00"
+        "surveyed_at": "2026-12-22T21:11:01+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12025,7 +12025,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:11:40+00:00"
+        "surveyed_at": "2026-12-22T21:11:19+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -12635,7 +12635,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:11:44+00:00"
+        "surveyed_at": "2026-12-22T21:11:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18199,7 +18199,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.) (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:11:46+00:00"
+        "surveyed_at": "2026-12-22T21:11:27+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -18809,7 +18809,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)",
-        "surveyed_at": "2026-12-22T02:11:47+00:00"
+        "surveyed_at": "2026-12-22T21:11:30+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -19446,7 +19446,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:11:50+00:00"
+        "surveyed_at": "2026-12-22T21:11:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -20885,7 +20885,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:11:54+00:00"
+        "surveyed_at": "2026-12-22T21:11:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,

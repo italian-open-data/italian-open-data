@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cartosio"
+landing_page: https://www.comune.cartosio.al.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cartosio.al.it/it-it/download/bilancio-previsione-2026-2028-entrate-99554-14-370-1b66ccf07618ec43759a4287a1f180ce
+        declared_format: PDF
+      - url: https://www.comune.cartosio.al.it/it-it/download/bilancio-previsione-2026-2028-entrate-99555-14-370-ac8d08ba50d4711615300a71017d0e32
+        declared_format: PDF
+      - url: https://www.comune.cartosio.al.it/it-it/download/dcc-di-approvazione-bilancio-2026-2028-99556-14-370-967605d361c904198fe788f6625866cf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cartosio.al.it/it-it/download/bilancio-2025-2027-entrate-94788-14-370-273c128bd3c3cf188a60263fba57be62
+        declared_format: PDF
+      - url: https://www.comune.cartosio.al.it/it-it/download/bilancio-2025-2027-uscite-94789-14-370-68924d647decb7f8838b1d1b2d85d5f1
+        declared_format: PDF
+      - url: https://www.comune.cartosio.al.it/it-it/download/allegati-bilancio-2025-94974-14-370-8a7d002a1d9201e759921c1081d1baf9
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cartosio.al.it/it-it/download/bilancio-2024-2026-entrata-94955-14-370-5690676b77d1d48c05d33591516917c7
+        declared_format: PDF
+      - url: https://www.comune.cartosio.al.it/it-it/download/bilancio-2024-2026-spesa-94956-14-370-be70ea129bc0bd51e80750c49ed73b08
+        declared_format: PDF
+      - url: https://www.comune.cartosio.al.it/it-it/download/allegati-conto-consuntivo-2024-94973-14-370-d2152d2273e4152e1b6f4479f071198e
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

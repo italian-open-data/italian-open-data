@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Germignaga"
+landing_page: https://www.comune.germignaga.va.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Germignaga/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Germignaga/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202026.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Germignaga/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20b)%20Fondo%20pluriennale%20vincolato%202027.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.germignaga.va.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2025-2027-88522-14-1686-45860509d090cb3990f3c1ea7461f993
+        declared_format: PDF
+      - url: https://www.comune.germignaga.va.it/it-it/download/nota-di-aggiornamento-al-documento-unico-di-programmazione-2025-2027-88521-14-1686-c37f8b8b0e90339a2c19ace8efdb4ab3
+        declared_format: PDF
+      - url: https://www.comune.germignaga.va.it/it-it/download/documento-unico-di-programmazione-semplificato-d-u-p-s-2025-2027-88520-14-1686-d1ed192c60c810afe6a296a742ee66d7
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.germignaga.va.it/it-it/download/dup-2024-2026-81163-14-1686-fd1499eac24d24f48faa0a208692a6ce
+        declared_format: PDF
+      - url: https://www.comune.germignaga.va.it/it-it/download/dup-2024-2026-entrate-sezione-operativa-81164-14-1686-009fc937d199b38f5050f06b2d27238c
+        declared_format: PDF
+      - url: https://www.comune.germignaga.va.it/it-it/download/dup-2024-2026-spese-sezione-operativa-81165-14-1686-b306cac4f810dea74de85001742c35a3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

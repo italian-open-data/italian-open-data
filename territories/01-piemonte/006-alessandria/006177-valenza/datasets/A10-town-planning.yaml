@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valenza"
+landing_page: https://www.comune.valenza.al.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.valenza.al.it/it-it/download/all-a-tav-11-10-variata-525855-31-511-eaacd330301dc5d6d775eee0bf7d704e
+        declared_format: PDF
+      - url: https://www.comune.valenza.al.it/it-it/download/all-b-estratto-525856-31-511-ba70aa6fe39c5d7e3d69c6308bb8dd87
+        declared_format: PDF
+      - url: https://www.comune.valenza.al.it/it-it/download/dcc-n-45-2026-variante-non-variante-525854-31-511-7c3df65b2e9b71e4081c846d968f9a02
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

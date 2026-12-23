@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garbagna"
+landing_page: https://www.comune.garbagna.al.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.garbagna.al.it/it-it/download/allegato-1-486480-31-413-e198681938f34447d6a8b5a001aa8191
+        declared_format: PDF
+      - url: https://www.comune.garbagna.al.it/it-it/download/allegato-2-486481-31-413-bcb2865ba9ff1e12d3b59c0efc95ce43
+        declared_format: PDF
+      - url: https://www.comune.garbagna.al.it/it-it/download/allegato-3-486482-31-413-5cc114404441e08d82729d0234aa4e0e
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.garbagna.al.it/it-it/download/allegato-1-430574-31-413-f84da566dca675fa605aff664f739df6
+        declared_format: PDF
+      - url: https://www.comune.garbagna.al.it/it-it/download/allegato-2-430575-31-413-8bb9003dee30e2e89aed7b6cc60ae9e3
+        declared_format: PDF
+      - url: https://www.comune.garbagna.al.it/it-it/download/allegato-3-430576-31-413-1f45dc36b97103b282a23be977957ab3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

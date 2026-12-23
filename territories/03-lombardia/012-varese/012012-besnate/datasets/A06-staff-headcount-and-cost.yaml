@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Besnate"
+landing_page: https://www.comune.besnate.va.it/amministrazione-trasparente/sezioni/589940-dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4591376/SPESA-DEL-PERSONALE.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4591331/modello_2023_C_883_1_RALN-%282%29.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4591352/SPESA-DEL-PERSONALE.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4591327/modello_2022_C_883_1_RALN.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4591341/SPESA-DEL-PERSONALE.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/1678696/dgc-n.-11-del-30.3.2022-ricognizione-eccedenze-di-personale-anno-2022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'ORGANIGRAMMA'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

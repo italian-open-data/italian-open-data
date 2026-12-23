@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carbonara Scrivia"
+landing_page: https://www.comune.carbonarascrivia.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/debiti-pubblica-amm-ne-2022-pdf-288629-31-364-7bf8b5a69ee2cbfaeaa9f254e91a543f
+        declared_format: PDF
+  - period: "2013-Q2"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/elenco-pagamenti-d-l-35-2013-xls-8445-31-364-dcd40c222bba367c38a87a01816fc8c6
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 4 more publications whose title gives no period, e.g. 'rptdebitipa(5).pdf [.pdf 27,21 Kb - 13/01/2025 ]'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

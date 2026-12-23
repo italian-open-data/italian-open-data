@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vicoforte"
+landing_page: https://www.comune.vicoforte.cn.it/servizi/amministrazione-trasparente-dett/96/Pianificazione-e-governo-del-territorio/interni_19
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.vicoforte.cn.it/cgi-bin/trasparenza/f44dad5d-74e9-46df-a9c5-ed6df2f345af_Accoglimento.pdf
+        declared_format: PDF
+      - url: https://www.comune.vicoforte.cn.it/cgi-bin/trasparenza/7aa72c21-2d58-4505-8233-d09b674074d4_15676_7_VERGIU.PDF
+        declared_format: PDF
+      - url: https://www.comune.vicoforte.cn.it/cgi-bin/trasparenza/cb0a57ff-809a-4db4-b21b-3a2e11dd41da_03571530041-26062025-1601.660_0.vas.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

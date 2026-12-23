@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Andora"
+landing_page: https://www.comune.andora.sv.it/it/page/dotazione-organica-4
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/organigr-al-1-08-2026_comune-per-cat_trasp_sito.pdf
+        declared_format: PDF
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/amministrazione-trasparente/disposizioni-generali/atti-generali/piao-26-27-28-definitivo.pdf
+        declared_format: PDF
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/amministrazione-trasparente/disposizioni-generali/atti-generali/all-d-valore-pubblico-2026-27-28.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/modello_2025_c_435_1_raln.pdf
+        declared_format: PDF
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/organigr-al-31-12-2025_comune-per-cat_trasp_sito.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/amministrazione-trasparente/disposizioni-generali/piao-2025-2026-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://cloud.municipiumapp.it/s3/228/allegati/tabelle-conto-annuale-2024_tab.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/organigramma-al-31-12-2024_comune-per-cat_trasp_sito.pdf
+        declared_format: PDF
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/228/allegati/piao-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 9 more publications whose title gives no period, e.g. 'Codice di comportamento nazionale adottato con D.P.R. 62/2013'. Adapter note: 15 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

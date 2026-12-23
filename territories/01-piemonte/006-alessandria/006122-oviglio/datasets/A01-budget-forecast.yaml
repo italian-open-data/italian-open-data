@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oviglio"
+landing_page: https://www.comune.oviglio.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/delibera-cc-97645-14-456-d53af74cc56e90e718db088124ecb61d
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/nota-aggiornamento-dup-2026-2028-97646-14-456-ce46e3ba4d14af41a0afa7ff32ff3af8
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/bpf-2026-2028-97647-14-456-edfbe78c06c8b482d76ff387aac8d146
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/delibera-cc-24-del-16-12-2024-88602-14-456-caee3b7a34f884f8289f87aec1f912e3
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-a-nota-agg-dup-2025-2027-88603-14-456-25840a44bbc03d98b11387eb179b1c5c
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-b-bpf-2025-2027-88604-14-456-37cb5b448fe2d68df3b7ea0d005c8a35
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/bilancio-di-previsione-2024-2026-delibera-79528-14-456-c7722fcbe6ad74f7ef5a0fda00cb8e82
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-bilancio-79529-14-456-331338dd440f0a33667e72f2baf09577
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/all-nota-integrativa-79530-14-456-a0378190ea36c5038494e52098bf2d2d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

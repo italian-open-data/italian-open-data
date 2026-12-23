@@ -5,12 +5,12 @@
 expected: A03
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://www.comune.corsione.at.it/it/page/125459
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: no file on the page, which sends to another site, not read: soldipubblici.gov.it. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

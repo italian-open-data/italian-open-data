@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albugnano"
+landing_page: https://website.pa-online.it/albugnano/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2026/08/DUPS_2027_2029.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2018/03/2025-000289-7.pdf
+        declared_format: PDF
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2022/08/PRGC-2025-00185-A1.pdf
+        declared_format: PDF
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2026/03/Codice-Disciplinare-2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2022/08/2024-000308-7.pdf
+        declared_format: PDF
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2022/08/GC-2024-00046-A1.pdf
+        declared_format: PDF
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2022/09/DGC-2025-00001.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

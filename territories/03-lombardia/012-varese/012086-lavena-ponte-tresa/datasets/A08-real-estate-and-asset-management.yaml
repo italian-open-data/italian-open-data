@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lavena Ponte Tresa"
+landing_page: https://comune.lavenapontetresa.va.it/amministrazione-trasparente/sezioni/609331-patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4955127/2026-04-03-Bando.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283744/2562019122651280.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283745/2562019122825815.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283746/2562019123545992.pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283750/284201810350287.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'AVVISO DI AVVIO DEL PROCEDIMENTO · Patrimonio immobiliare'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

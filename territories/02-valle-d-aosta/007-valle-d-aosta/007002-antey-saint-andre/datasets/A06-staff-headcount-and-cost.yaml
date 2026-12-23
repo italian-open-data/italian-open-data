@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Antey-Saint-Andre'"
+landing_page: https://www.comune.antey-st-andre.ao.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/conto-annuale-2024-467071-31-1342-392fb44bc26ffb92e09c7785a4cfbbdc
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/conto-annuale-del-personale-2023-466995-31-1342-a14f07834d87c84e48e34fa761824698
+        declared_format: XLSX
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/conto-annuale-del-personale-2023-466996-31-1342-6cca38dc621ed7136935100c7b076c03
+        declared_format: XLS
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/costo-personale-a-tempo-indeterminato-anno-2023-467007-31-1342-e209ef164df79b33fbb7a42fcd1b025f
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/assunzione-personale-a-tempo-indeterminato-113762-31-1342-db2e6048ebe1a102e501555ba25ae80d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

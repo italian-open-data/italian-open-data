@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gressoney-la-trinite'"
+landing_page: https://www.comune.gressoneylatrinite.ao.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/dati-trimestrali-2-trimestre-2026-514565-31-1260-88317a27776b4235bb0e309287fbfd66
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/dati-trimestrali-1-trimestre-2026-498827-31-1260-7a02938ce733220c457b42dc4d16f238
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/dati-sui-pagamenti-4-trimestre-2025-498911-31-1260-6da4e0ee0dd02d9ad7cdab00ed659cf7
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Prospetto attestante l'importo dei Pagamenti relativi a Transazioni Commerciali effettuati dopo la Scadenza (Art 41 comma 1 D.L. 66/2014) alla data del 31/12/2025'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

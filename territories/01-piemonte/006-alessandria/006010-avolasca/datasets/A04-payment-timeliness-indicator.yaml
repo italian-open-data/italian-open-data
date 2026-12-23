@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Avolasca"
+landing_page: https://comune.avolasca.al.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://comune.avolasca.al.it/wp-content/uploads/sites/44/2026/04/TEMPESTIVITa_PAGAMENTO_FATTURE_DPCM_2014_6GM0PU2K-.pdf
+        declared_format: PDF
+      - url: https://comune.avolasca.al.it/wp-content/uploads/sites/44/2025/08/COMUNICAZIONE_STOCK_AVOLASCA.jpg
+        declared_format: null
+  - period: "2025-Q1"
+    distributions:
+      - url: https://comune.avolasca.al.it/wp-content/uploads/sites/44/2025/08/STOCK_1_TRIMESTRE_2025_AVOLASCA.jpg
+        declared_format: null
+  - period: "2024-Q4"
+    distributions:
+      - url: https://comune.avolasca.al.it/wp-content/uploads/sites/44/2025/02/TEMPESTIVITA-PAGAMENTO-FATTURE-DPCM-2014_6GM0PU2KL_73O0OWX03-1.pdf
+        declared_format: PDF
+      - url: https://comune.avolasca.al.it/wp-content/uploads/sites/44/2025/08/STOCK_1_TRIMESTRE_2025_AVOLASCA.jpg
+        declared_format: null
+      - url: https://comune.avolasca.al.it/wp-content/uploads/sites/44/2025/08/COMUNICAZIONE_STOCK_AVOLASCA.jpg
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

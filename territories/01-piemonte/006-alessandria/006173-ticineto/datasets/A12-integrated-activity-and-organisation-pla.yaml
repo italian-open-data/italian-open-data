@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ticineto"
+landing_page: https://www.comune.ticineto.al.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ticineto.al.it/it-it/download/delibera-n-12-del-30-03-2026-499169-31-507-55d3444f4630bf77361af9a24d9afb75
+        declared_format: PDF
+      - url: https://www.comune.ticineto.al.it/it-it/download/piao-2026-2028-499170-31-507-e9fa2aa69e3651024367dd370ef38006
+        declared_format: PDF
+      - url: https://www.comune.ticineto.al.it/it-it/download/relazione-sulla-performance-2026-2028-501501-31-507-490edc82237a918baceb7752718b038d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.ticineto.al.it/it-it/download/piao-2023-2025-501499-31-507-3a13db01378fccf3cafb9f6630537c3c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

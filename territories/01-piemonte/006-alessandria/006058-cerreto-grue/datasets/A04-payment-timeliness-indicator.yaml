@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cerreto Grue"
+landing_page: https://www.comune.cerretogrue.al.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.cerretogrue.al.it/it-it/download/stock-2024-pcc-pdf-521551-31-392-01b5fb8b3981a3292afd0fbc556bf8a2
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.cerretogrue.al.it/it-it/download/stock-iii-trim-2024-pcc-pdf-521554-31-392-6715eca0992ff999fa911fb42da31be2
+        declared_format: PDF
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.cerretogrue.al.it/it-it/download/stock-ii-trim-2024-pcc-pdf-521553-31-392-6fff167fcf8690f140b2d65c3657a42b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

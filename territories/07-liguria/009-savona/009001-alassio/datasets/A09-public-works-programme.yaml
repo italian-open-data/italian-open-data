@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alassio"
+landing_page: https://www.comune.alassio.sv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/allegato-i-scheda-a-328950-31-1308-1a1716b1332bdedba75b0a324102d89f
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/allegato-i-scheda-b-328951-31-1308-2aa00d1df5cfefac5c6e14542a0ddc44
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/allegato-i-scheda-c-328952-31-1308-ef3605fc4fd5d3dd03cdc4cc1579c350
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/allegato-i-scheda-d-agg-1-328960-31-1308-a7d5cbbe84256f06a40768b752b462c8
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/allegato-i-scheda-d-agg-2-328963-31-1308-7fbb834315dedddb816b11494e409b40
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/allegato-i-scheda-d-agg-3-328966-31-1308-20eee3aa1db32c6633abf3677ae05e60
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/programma-llpp-2021-2023-allegato-al-dup-328916-31-1308-9fa2250d0a729ada6f75fc661b8b4958
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

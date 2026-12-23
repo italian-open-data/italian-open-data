@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Castelletto Monferrato"
 landing_page: https://www.comune.castellettomonferrato.al.it/it/page/141236
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://cloud.municipiumapp.it/s3/1689/allegati/pagamenti2025-comune-di-castelletto-monferrato.csv
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/1689/allegati/amministrazione-trasparente/pagamenti2024-comune-di-castelletto-monferrato.csv
+        declared_format: CSV
+  - period: "2023-Q4"
+    distributions:
+      - url: https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/1689/allegati/amministrazione-trasparente/pagamenti2023-comune-di-castelletto-monferrato.csv
+        declared_format: CSV
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

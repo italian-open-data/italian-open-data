@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ticineto"
+landing_page: https://www.comune.ticineto.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.ticineto.al.it/it-it/download/pagamenti-3-trim-522589-31-507-f4e0220f1ac9bad7ee76ad4fd15f8d01
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.ticineto.al.it/it-it/download/pagamenti-501660-31-507-1b049cb60519b41aa310db6621590363
+        declared_format: XLS
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.ticineto.al.it/it-it/download/pagamenti-501650-31-507-b33052335705af1c1da46caedb88128f
+        declared_format: XLS
+      - url: https://www.comune.ticineto.al.it/it-it/download/pagamenti-501651-31-507-50deda1262086eadbb5f28d2c86aa06b
+        declared_format: XLS
+      - url: https://www.comune.ticineto.al.it/it-it/download/pagamenti-501652-31-507-348857b938c09a42a6d307602e8b7de4
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

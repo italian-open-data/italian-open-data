@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Voltaggio"
+landing_page: https://comune.voltaggio.al.it/trasparenza/indicatore-di-tempestivita-dei-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q3"
+    distributions:
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2025/11/Stock-del-debito-III%C2%B0-trimestre-2025.jpg
+        declared_format: null
+  - period: "2025-Q2"
+    distributions:
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2025/11/Stock-del-debito-II%C2%B0-trimestre-2025.jpg
+        declared_format: null
+  - period: "2025-Q1"
+    distributions:
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2025/11/Stock-del-debito-I%C2%B0-trimestre-2025.jpg
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

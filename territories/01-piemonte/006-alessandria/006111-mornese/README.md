@@ -6,9 +6,9 @@ ISTAT 006111 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 33.3 % | 0 / 18 |
+| 19.1 | 20 % | 33.3 % | 15 / 28 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,17 +16,22 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
-
 **A05 · Grants, subsidies and economic benefits** — score 0, high priority
 - Publish "Grants, subsidies and economic benefits" as CSV.
 
 **A09 · Public works programme** — score 0, high priority
 - Publish "Public works programme" as CSV.
+
+**A02 · Annual financial statement** — score 71.7, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -51,11 +56,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/Spesa-previsionale-2019.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/GC12.20%20Approvazione%20schema%20di%20bilancio%20preventivo%202020-2022_001.pdf> | blocked_by_robots | 2026-12-21 |
-| A01 | <https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/CC15.approvazione%20dup%202021-2023.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/Spesa-Rendiconto-2018.pdf> | blocked_by_robots | 2026-12-21 |
-| A02 | <https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/RENDICONTO%202019_001.zip> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/Allegato%20b%20delibera%20cc%206-2020%20%20Stato%20Patrimoniale.pdf> | blocked_by_robots | 2026-12-21 |
 | A02 | <https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/CC6.approvazione%20rendiconto%20di%20gestione%20anno%202020.pdf> | blocked_by_robots | 2026-12-21 |
 | A04 | <https://www.comune.mornese.al.it/portals/1982/SiscomArchivio/8/I%20trimestre%202026.pdf> | blocked_by_robots | 2026-12-21 |
@@ -75,8 +75,8 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 4 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2025 | 2025 | PDF-TEXT | 6 / 8 | 71.7 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villalvernia"
+landing_page: https://www.comune.villalvernia.al.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villalvernia.al.it/it-it/download/piano-alienazioni-e-valorizzazioni-immobiliari-2025-486505-31-517-479c17caa91b837efb20c17109bc21a4
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villalvernia.al.it/it-it/download/piano-alienazioni-e-valorizzazioni-immobiliari-2024-486504-31-517-62ea2a69321a3c8e1d320bf7be4a211e
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.villalvernia.al.it/it-it/download/piano-alienazioni-e-valorizzazioni-immobiliari-2023-486503-31-517-cf068da592c24d4de3318f75c06fcbe7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

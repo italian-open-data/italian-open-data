@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gressoney-la-trinite'"
+landing_page: https://www.comune.gressoneylatrinite.ao.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/approvazione-documento-unico-di-programmazione-dup-semplificato-triennio-2026-2028-dg-97689-14-1260-66a38e127f24409771c2e807af9b26b0
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/dup-2026-2028-97690-14-1260-5bf77dc473edd99271ae11ce2323b10d
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/approvazione-documento-unico-di-programmazione-dup-semplificato-triennio-2026-2028-cc-97691-14-1260-ad38400edff7e422ea23670fd4148e61
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/approvazione-documento-unico-di-programmazione-dup-semplificato-triennio-2025-2027-dg-88577-14-1260-646de9648e8c6b914f626be09a885145
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/approvazione-documento-unico-di-programmazione-dup-semplificato-triennio-2025-2027-cc-88578-14-1260-eb116c92564f27eeb056691a1244b016
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/documento-unico-di-programmazione-dup-semplificato-triennio-2025-2027-88579-14-1260-19a3e81e045d3e9abf4c1abf2a63b6ef
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/approvazione-documento-unico-di-programmazione-dup-semplificato-triennio-2024-2026-79791-14-1260-03872ef59af54901131f05894fc9e100
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/dup-2024-2026-79793-14-1260-b4fcb0e1f24efc62617428e01d5ee5b6
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/approvazione-del-bilancio-di-previsione-finanziario-per-il-triennio-2024-2026-ai-sensi-dell-art-15-79794-14-1260-96ee7463b9eff24d7940ea248df2ad6e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

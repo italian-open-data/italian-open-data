@@ -6,9 +6,9 @@ ISTAT 003024 · Province of Novara · Piemonte · medium municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 66.5 | 100 % | 36.7 % | 31 / 34 |
+| 66.5 | 100 % | 36.7 % | 32 / 34 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -76,7 +76,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
 | A10 | <https://trasparenza.comune.borgomanero.no.it/documenti-e-dati/delibere-giunta/atdocid-giun-26904-2024001812> | timeout | 2026-12-22 |
-| A10 | <https://trasparenza.comune.borgomanero.no.it/documenti-e-dati/delibere-giunta/atdocid-giun-26905-2024001812> | timeout | 2026-12-22 |
 | A11 | <http://www.provincia.novara.it/Ambiente/Agenda21/docsinopera/RapportoAmbiente2009.pdf> | broken_link | 2026-12-22 |
 
 
@@ -93,7 +92,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | 2026-Q4 | 2026-Q3 | PDF-TEXT | 8 / 8 | 71.7 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | 2026 | 2025 | PDF-TEXT | 3 / 3 | 65 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | 2027 | 2026 | PDF-TEXT | 3 / 3 | 65 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | BINARY | 1 / 3 | 49.2 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | current | – | BINARY | 2 / 3 | 49.2 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | current | – | PDF-TEXT | 2 / 3 | 61.5 |
 | A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | 2026 | 2026 | PDF-TEXT | 2 / 2 | 68.3 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |

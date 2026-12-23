@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oviglio"
+landing_page: https://www.comune.oviglio.al.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/allegato-tecnico-175477-31-456-9077814773a6436c52a004955b0a2561
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/contratto-amag-175474-31-456-50da5e18a123f2cd8748b42fc36ce8a7
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/regolamento-consortile-per-la-gestione-dei-centri-di-raccolta-175476-31-456-174b18e5cd3e347c95463242d0cd0698
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

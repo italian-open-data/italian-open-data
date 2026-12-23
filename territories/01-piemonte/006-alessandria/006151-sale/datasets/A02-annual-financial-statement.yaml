@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sale"
+landing_page: https://www.comune.sale.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sale.al.it/it-it/download/delibera-g-c-n-14-del-29-04-2026-approvazione-schema-di-rendiconto-della-gestione-relativo-all-eser-108373-14-485-a0ff025c8372f5b0d849d9ba8436d2ae
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/all-a-108374-14-485-844fccdcb9bd0d11100fd220b4f5b9e2
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/all-b-108375-14-485-6a31e6559cf03d00849bb89d18227f40
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sale.al.it/it-it/download/riaccertamento-ordinario-residui-attivi-e-passivi-rendiconto-della-gestione-finanziaria-2024-108690-14-485-15128afdea1e96648dcc6f4ee71dd6b0
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/all-a-108691-14-485-3b237421dfefaf191228a01b94bc5591
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/all-b-108692-14-485-e128300428aeadbc25fe55afa4728871
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

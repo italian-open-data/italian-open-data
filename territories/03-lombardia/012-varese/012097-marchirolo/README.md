@@ -6,9 +6,9 @@ ISTAT 012097 · Province of Varese · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 9.4 | 10 % | 33.3 % | 1 / 40 |
+| 9 | 9.1 % | 36.7 % | 1 / 40 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -48,6 +48,9 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 **A07 · Staff absence rates** — score 0, low priority
 - Publish "Staff absence rates" as CSV.
 
+**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
 
 ## Links that do not work
 
@@ -56,9 +59,11 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A01 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/GC%2070-2025%20APPROVAZIONE%20SCHEMI%20DI%20BILANCIO%20DI%20PREVISIONE.PDF> | blocked_by_robots | 2026-12-20 |
 | A01 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/CC-2025-00031.PDF> | blocked_by_robots | 2026-12-20 |
 | A01 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/GC-2026-00073.PDF> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/delibera%20di%20approvazione%20del%20bilancio%202026-31.PDF> | blocked_by_robots | 2026-12-22 |
 | A01 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/bilancio%20armonizzato%20e%20nota%20di%20aggiornamento%20al%20bilancio.zip> | blocked_by_robots | 2026-12-20 |
 | A01 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/PRGC-2026-00076-A2.pdf> | blocked_by_robots | 2026-12-20 |
 | A01 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/GC-2026-00073-A3.pdf> | blocked_by_robots | 2026-12-20 |
+| A01 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/allegati%20bilancio.zip> | blocked_by_robots | 2026-12-22 |
 | A03 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/Pagamenti%204%20trimestre%202025-Comune%20di%20Marchirolo.CSV> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/Pagamenti%201%20trimestre%202026-Comune%20di%20Marchirolo.CSV> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/Pagamenti%202%20trimestre%202026-Comune%20di%20Marchirolo.CSV> | blocked_by_robots | 2026-12-20 |
@@ -81,24 +86,22 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A08 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/Libro%20Beni%20Immobili%20Ammortizzabili_001.pdf> | blocked_by_robots | 2026-12-20 |
 | A08 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/Libro%20Beni%20Mobili%20Ammortizzabili_001.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/oopp2024.pdf> | blocked_by_robots | 2026-12-20 |
-| A09 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/acquisti2024.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/oopp2025.pdf> | blocked_by_robots | 2026-12-20 |
-| A09 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/acquisti2025.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/oopp2026.pdf> | blocked_by_robots | 2026-12-20 |
-| A09 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/acquisti2026.pdf> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/CC-2026-00020.PDF> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/PRCC-2026-00020-A1.pdf> | blocked_by_robots | 2026-12-20 |
 | A10 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/PRCC-2026-00020-A2.pdf> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/PEF%20CC-2022-00020.PDF> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/_2026-000382-1.PDF> | blocked_by_robots | 2026-12-20 |
 | A11 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/_2026-000382-5.pdf> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/Piao_per_l_Anci_niente_monitoraggio_sul_portale_per_gli_Enti_fino_a_50_dipendenti.pdf> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | to verify | – | 2025 | – | – | – |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
@@ -106,10 +109,10 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 6 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 9 | 0 |
-| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 6 | 0 |
+| A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 1 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -131,5 +134,5 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 ## Not researched yet
 
-20 datasets still have to be researched: A02, A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A02, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

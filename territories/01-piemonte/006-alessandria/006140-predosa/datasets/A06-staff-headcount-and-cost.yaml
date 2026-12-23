@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Predosa"
+landing_page: https://comune.predosa.al.it/trasparenza/dotazione-organica/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.predosa.al.it/wp-content/uploads/sites/137/2026/08/modello_2024_C_5777_1_RALN-1.pdf.p7m
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://comune.predosa.al.it/wp-content/uploads/sites/137/2026/08/conto-annuale-certificato-modello_2023_C_5777_1_RALN-1.pdf.p7m
+        declared_format: null
+  - period: "2022"
+    distributions:
+      - url: https://comune.predosa.al.it/wp-content/uploads/sites/137/2025/09/anomalie-accettate-modello_2022_C_5777_1_RALN-2.pdf
+        declared_format: PDF
+      - url: https://comune.predosa.al.it/wp-content/uploads/sites/137/2025/09/modello_2022_C_5777_1_RALN-2.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

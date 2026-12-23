@@ -3,14 +3,18 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Marchirolo"
 landing_page: https://www.comune.marchirolo.varese.it/Menu?IDDettaglio=254755
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2011"
+    distributions:
+      - url: https://www.comune.marchirolo.varese.it/portals/2011/SiscomArchivio/8/Piao_per_l_Anci_niente_monitoraggio_sul_portale_per_gli_Enti_fino_a_50_dipendenti.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "The section lists publications, but none looks like this dataset: check by hand. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

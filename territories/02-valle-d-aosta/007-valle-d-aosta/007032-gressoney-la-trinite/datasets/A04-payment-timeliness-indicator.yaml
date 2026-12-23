@@ -3,14 +3,20 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gressoney-la-trinite'"
+landing_page: https://www.comune.gressoneylatrinite.ao.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2016-Q4"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/tabella-trimestrale-riassuntiva-514575-31-1260-d6b770015bdcb6d77ef67c2824b294c1
+        declared_format: ODS
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/tabella-annuale-riassuntiva-514581-31-1260-588436b6b361f0bab4f11561bc8cb245
+        declared_format: ODS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

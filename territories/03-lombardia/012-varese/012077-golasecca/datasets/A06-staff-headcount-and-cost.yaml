@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Golasecca"
+landing_page: https://www.comune.golasecca.va.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.golasecca.va.it/it-it/download/piao-2026-2028-484024-31-1673-515bb4a9045af185b2fdf5be1a8de832
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.golasecca.va.it/it-it/download/piao-2025-2027-431316-31-1673-c2979e178c2d2352a5be018ae043c5aa
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/piao-2025-2027-1%C2%AA-modifica-458986-31-1673-7d1a1578688047ae51fb76d577c0b1b8
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/piao-2025-2027-2%C2%AA-modifica-465326-31-1673-174ce40d6db6a13998508e633484bf9a
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.golasecca.va.it/it-it/download/piao-2024-2026-369422-31-1673-59ce3a33d3fccc74d882e910a8fbf436
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/conto-annuale-del-personale-anno-2024-517872-31-1673-cc6fba703e6c9ba4699c588089439667
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/costo-del-personale-tempo-indeterminato-anno-2024-517874-31-1673-56374993715de5c43192376261f162d9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

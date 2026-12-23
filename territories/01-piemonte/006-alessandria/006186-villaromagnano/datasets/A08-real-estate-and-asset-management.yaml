@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villaromagnano"
+landing_page: https://www.comune.villaromagnano.al.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/immobili-fabbricati-prospetto-2024-512814-31-520-632135dab56a2fd705f16b315159618a
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/immobili-terreni-prospetto-2024-512815-31-520-4e761da38028638ba1d2a06abffc084c
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/immobili-terreni-prospetto-2023-512813-31-520-278650af348d4221e974463adb5da3b0
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/immobili-fabbricati-prospetto-2023-512812-31-520-d345da09e51b90a3ab3dfa31d59bc229
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'Patrimonio immobiliare al 31.12.2023'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

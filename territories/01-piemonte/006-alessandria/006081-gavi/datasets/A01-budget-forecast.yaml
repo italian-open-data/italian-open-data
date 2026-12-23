@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gavi"
+landing_page: https://www.comune.gavi.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.gavi.al.it/it-it/download/documento-unico-di-programmazione-dups-2027-2029-107748-14-415-832f86b245a0d345ed0fe29cb15d8c15
+        declared_format: PDF
+      - url: https://www.comune.gavi.al.it/it-it/download/bilancio-di-previsione-2027-2029-110683-14-415-10f199fd0dbfb9cae16fcc9650f924f4
+        declared_format: PDF
+      - url: https://www.comune.gavi.al.it/it-it/download/bilancio-di-previsione-2027-2029-nota-integrativa-110684-14-415-690dc4bc159fdfdef7d476ae3028345c
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.gavi.al.it/it-it/download/documento-unico-di-programmazione-dups-2027-2029-107747-14-415-d87575f440e43e4593ac0cf47acefd15
+        declared_format: PDF
+      - url: https://www.comune.gavi.al.it/it-it/download/delibera-cc-30-2026-variazione-al-bilancio-di-previsione-2026-2028-110690-14-415-3a2bc6e503d1b5f5c9e766fffcf51291
+        declared_format: PDF
+      - url: https://www.comune.gavi.al.it/it-it/download/allegati-delibera-cc-19-2026-107393-14-415-cbbd59839fb22e75521cef7bfde6aeeb
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gavi.al.it/it-it/download/bilancio-di-previsione-2025-2027-e-relativi-allegati-87068-14-415-d155f3a5f4d0528f33bd2e1f5bc98d2d
+        declared_format: PDF
+      - url: https://www.comune.gavi.al.it/it-it/download/dups-2025-2027-87069-14-415-cce692f86c7514d3d8590ffe0a808eb4
+        declared_format: PDF
+      - url: https://www.comune.gavi.al.it/it-it/download/nota-integrativa-al-bilancio-2025-87070-14-415-cb99de4e9920b649168d5e055893a699
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

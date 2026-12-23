@@ -9,6 +9,14 @@ landing_page: https://www.comune.visone.al.it/Menu?IDDettaglio=303152
 license: null
 documented: false
 editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Visone/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Visone/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Visone/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
   - period: "2024"
     distributions:
       - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Rendiconto%202024.zip
@@ -23,16 +31,8 @@ editions:
         declared_format: PDF
       - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Rendiconto%202023.zip
         declared_format: ZIP
-  - period: "2022"
-    distributions:
-      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/2023-000101-1.PDF
-        declared_format: PDF
-      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/2023-000101-2.PDF
-        declared_format: PDF
-      - url: https://www.comune.visone.al.it/portals/2205/SiscomArchivio/8/Rendiconto%202022.ZIP
-        declared_format: ZIP
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

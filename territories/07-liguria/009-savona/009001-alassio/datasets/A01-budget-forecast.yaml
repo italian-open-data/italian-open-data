@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alassio"
+landing_page: https://www.comune.alassio.sv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/all-1-bilancio-26-28-98766-14-1308-b4e09695c8bc48e0c61cf70bf8b6f1dc
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/all-2-vincoli-di-destinazione-26-28-98767-14-1308-adf9ef8ea6d11c31b36a65ccf6531505
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/all-3-piano-investimenti-26-28-98768-14-1308-5a8923fa487ee89ddb731210e9408e8a
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/deliberazione-cc-n-94-del-23-12-2024-89257-14-1308-26bd12226aa0730f89a22f1f17db71ec
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/all-1-bilancio-25-27-89258-14-1308-f7cdc7b4f20c3f0b4294010619bac388
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/all-2-fcde-25-27-x-tipologia-89259-14-1308-f1570dc5e0aca390d77e79072ff45641
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/all-1-bilancio-24-26-2-84028-14-1308-02dc64ac4267903c23c32bb2ad017d74
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/all-2-fcde-24-26-analitico-cap-peg-84029-14-1308-971c9c5dea31d5ead997a0eff6ee9f48
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/all-3-fpv-24-26-reimputazioni-23-24-analitico-84030-14-1308-bd2d865e49b983401ab7d74da9aa89c0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

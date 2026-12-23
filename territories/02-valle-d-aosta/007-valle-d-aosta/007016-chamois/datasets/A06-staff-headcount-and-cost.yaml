@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Chamois"
+landing_page: https://www.comune.chamois.ao.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/conto-annuale-del-personale-2024-483927-31-1232-dc1537e992f009534971a712a57886e9
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/conto-annuale-del-personale-2023-483928-31-1232-7471faf94fa71efdd83f6c0532314cb7
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/conto-annuale-del-personale-2022-483929-31-1232-f6186a501ebf1c3e05a811b7aff66cf8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

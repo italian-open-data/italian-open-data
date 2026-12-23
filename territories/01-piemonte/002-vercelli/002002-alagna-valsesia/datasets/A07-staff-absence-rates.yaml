@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Alagna Valsesia"
 landing_page: https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259810
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TASSI%20DI%20ASSENZA%20PERSONALE%20-%20ANNO%202025%20-.pdf
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TASSI%20ASSENZA%202024%20PDF.pdf
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TASSI%20DI%20ASSENZA%202023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page could not be downloaded: no answer within 25 s. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'Tasso di assenza (26,18 KB - Pubblicato il 08/05/2013)'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

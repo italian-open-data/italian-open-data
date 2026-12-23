@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Guardabosone"
 landing_page: https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/conto-annuale-2025-511928-31-285-17a702e5bb6d468c880e8eb2177a0ffc
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/conto-annuale-2024-511930-31-285-e80a6cb49844b83ba4e8612e0881490b
+        declared_format: PDF
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/conto-annuale-2024-513128-31-285-428db61ae400b4363867873b0bc4f5aa
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/conto-annuale-2023-511931-31-285-5ca681f1c7a34a9ab52163d436f93dae
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

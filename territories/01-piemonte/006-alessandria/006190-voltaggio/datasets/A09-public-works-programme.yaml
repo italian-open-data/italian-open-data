@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Voltaggio"
+landing_page: https://comune.voltaggio.al.it/trasparenza/atti-di-programmazione-delle-opere-pubbliche/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2025/10/Scheda-7-immobili-avviso-indagine-di-mercato.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2025/10/2024_112_capitolato_crono.pdf
+        declared_format: PDF
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2025/10/2024_112_computo-metrico-estimativo.pdf
+        declared_format: PDF
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2025/10/2024_112_relazione-generale-e-tecnica.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2023/04/2023_Avviso-mepa.pdf
+        declared_format: PDF
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2023/04/2023_Avviso-mepa-1.pdf
+        declared_format: PDF
+      - url: https://comune.voltaggio.al.it/wp-content/uploads/sites/138/2023/04/2023_Avviso-mepa-ponti.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

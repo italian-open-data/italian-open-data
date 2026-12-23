@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Chamois"
+landing_page: https://www.comune.chamois.ao.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/3-trimestre-2026-518372-31-1232-ee202489135851c5442e3cba4f955c36
+        declared_format: XLSX
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/2-trimestre-2026-502091-31-1232-332cc215cb804515f2cb9c4fa720a795
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/1-trimestre-2026-502095-31-1232-5fe68a6dea81d29aae4bc923343d5e4c
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

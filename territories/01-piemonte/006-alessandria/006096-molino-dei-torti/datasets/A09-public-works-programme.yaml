@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Molino Dei Torti"
+landing_page: https://comune.molinodeitorti.al.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.molinodeitorti.al.it/it-it/download/piano-triennale-opere-pubbliche-510822-31-430-a43872355cc927e31bdbdf10da57087d
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/documento-unico-di-programmazione-2026-2028-pdf-514499-31-430-dc579116f97405055dcaa9f2891ded38
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.molinodeitorti.al.it/it-it/download/piano-triennale-opere-pubbliche-510819-31-430-4dfcb9ede18ab481ceb6c3dbb1a15db1
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/delibera-g-c-n-21-del-06-08-2024-presentazione-documento-unico-di-programmazione-semplificato-dups-514494-31-430-463ede9a01ca9a284f05a4d5a90f3ba7
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/all-a-pdf-514495-31-430-086f83662ed6b7a88b86e2c000f2080d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.molinodeitorti.al.it/it-it/download/delibera-g-c-del-27-07-2023-dups-documento-unico-di-programmazione-semplificato-pdf-514491-31-430-21a1be3189f819a8999976d8e6e95448
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/all-a-pdf-514493-31-430-8d8b729060962247226f4532ce18beb0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Piano triennale opere pubbliche.pdf'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

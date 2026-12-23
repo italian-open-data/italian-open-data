@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellanza"
+landing_page: https://www.comune.castellanza.va.it/amministrazione-trasparente/bandi-di-gara-e-contratti/archivio/atti-delle-amministrazioni-aggiudicatrici-e-degli-enti-aggiudicatori-distintamente-per-ogni-procedura/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.castellanza.va.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bandi-di-gara-e-contratti/Modifica-PIANOTRIENNALE-ACQUISTI-E-FORNITURE.PDF
+        declared_format: PDF
+      - url: https://www.comune.castellanza.va.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bandi-di-gara-e-contratti/report-file-6455683555854931613.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.castellanza.va.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bandi-di-gara-e-contratti/report-file-3330771421176309067.pdf
+        declared_format: PDF
+      - url: https://www.comune.castellanza.va.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bandi-di-gara-e-contratti/report-file-3182032494547306457.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

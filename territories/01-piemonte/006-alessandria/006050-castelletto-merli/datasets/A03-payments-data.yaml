@@ -13,16 +13,16 @@ editions:
     distributions:
       - url: https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/PagamentiIIITrimestre2026.csv
         declared_format: CSV
-      - url: https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/PagamentiIITrimestre2026.csv
-        declared_format: CSV
-      - url: https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Pagamenti2026-ComunediCastellettoMerli.CSV
-        declared_format: CSV
   - period: "2026-Q2"
     distributions:
       - url: https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/PagamentiIITrimestre2026.csv
         declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Pagamenti2026-ComunediCastellettoMerli.CSV
+        declared_format: CSV
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

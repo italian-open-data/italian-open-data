@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alice Bel Colle"
+landing_page: https://www.comune.alicebelcolle.al.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.alicebelcolle.al.it/it-it/download/determina-regione-piemonte-508681-31-339-632ff047b77b2d6253787ee4b4e27c08
+        declared_format: PDF
+      - url: https://www.comune.alicebelcolle.al.it/it-it/download/regione-piemonte-dichiarazione-stato-di-massima-pericolosita-per-gli-incendi-boschivi-239113-31-339-1ca1d8ae23acafb3d9fde8c44a9ada79
+        declared_format: PDF
+      - url: https://www.comune.alicebelcolle.al.it/it-it/download/determina-regione-piemonte-1300-a1821a-2026-del-05-07-2026-503601-31-339-1766d6561b1794689c0fe1ac83efafa1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

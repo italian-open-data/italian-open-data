@@ -6,18 +6,15 @@ ISTAT 006175 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 40 % | 0 / 15 |
+| 4.5 | 8.3 % | 40 % | 3 / 17 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
 - **Census progress**: share of the catalog that has been researched so far.
 
 ## What is missing and how to fix it
-
-**A01 · Budget forecast** — score 0, high priority
-- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A02 · Annual financial statement** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -30,6 +27,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 **A09 · Public works programme** — score 0, high priority
 - Publish "Public works programme" as CSV.
+
+**A01 · Budget forecast** — score 40.3, high priority
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+- The 2027 edition is listed but its links do not work.
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2026 edition (due since 2026-05).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -57,7 +62,6 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
-| A01 | <https://www.comune.treville.al.it/portals/2177/SiscomArchivio/8/ALLEGATIBILANCIO22-24.zip> | blocked_by_robots | 2026-12-20 |
 | A01 | <https://www.comune.treville.al.it/portals/2177/SiscomArchivio/8/DUP_2026_2028.pdf> | blocked_by_robots | 2026-12-20 |
 | A01 | <https://www.comune.treville.al.it/portals/2177/SiscomArchivio/8/NOTA%20DI%20AGGIORNAMENTO%20AL%20DUP_2026_2028.pdf> | blocked_by_robots | 2026-12-20 |
 | A01 | <https://www.comune.treville.al.it/portals/2177/SiscomArchivio/8/DUP_2027_2029_001.pdf> | blocked_by_robots | 2026-12-20 |
@@ -78,7 +82,7 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2025 | 2026 | PDF-TEXT | 3 / 6 | 40.3 |
 | A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |

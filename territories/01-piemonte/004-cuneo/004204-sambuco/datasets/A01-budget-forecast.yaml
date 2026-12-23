@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sambuco"
+landing_page: https://www.comune.sambuco.cn.it/amministrazione-trasparente/sezioni/610531-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4883862/10_Elenco_analitico_delle_risorse_vincolate_Allegato_A2_previsione_2026.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4883856/09_Elenco_analitico_delle_risorse_accantonate_Allegato_A1_previsione_2026.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4883865/11_Elenco_analitico_delle_risorse_destinate_agli_investimenti_Allegato_A3_previsione_2026.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4883888/C.C.-N.-23_2025_DUP_2026_2028.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4344098/Parere_DUP_2025_2027.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4344023/Nota_integrativa.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4344096/C.C.-N.-31_2024_Approvazione_DUP_2025_2027.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4344083/G.C.-N.-53_2024_Aggiornamento_DUP_2025_2027.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3553891/All.-A-Risultato-di-amministrazione-presunto.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: no file and no publication on the page; 5 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

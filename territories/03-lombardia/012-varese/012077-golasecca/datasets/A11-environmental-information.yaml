@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Golasecca"
+landing_page: https://www.comune.golasecca.va.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.golasecca.va.it/it-it/download/cc-2021-00029-pdf-309786-31-1673-f6e86f7c103253934bbb08102e6d2bd3
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/cc-2021-00029-a7-pdf-309785-31-1673-7fdc709154c6cacb85e8e4ecf329933f
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/prcc-2021-00027-a4-pdf-309787-31-1673-c9fed6adb585a333d69fbe3c283354d5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

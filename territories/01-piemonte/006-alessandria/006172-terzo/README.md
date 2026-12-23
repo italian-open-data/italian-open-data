@@ -6,9 +6,9 @@ ISTAT 006172 · Province of Alessandria · Piemonte · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 12.7 | 12.5 % | 26.7 % | 1 / 21 |
+| 12.7 | 12.5 % | 26.7 % | 1 / 31 |
 
-Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 23:44 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -50,8 +50,14 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A03 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Pagamenti2023-Comune%20di%20Terzo.pdf> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Pagamenti2024-Comune%20di%20Terzo.pdf> | blocked_by_robots | 2026-12-20 |
 | A03 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Pagamenti2025-Comune%20di%20Terzo.pdf> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/LISTA_ISTITUZIONI.xlsx> | blocked_by_robots | 2026-12-20 |
-| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/RALN_REGIONI%20E%20AUT_LOC_%20CCNL%20NAZ_.xlsx> | blocked_by_robots | 2026-12-20 |
+| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202025-2027.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202025-2027.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Delibera%20di%20GC%20n7%20del%2026%20022025.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Avviso_pubblico_aggiornamento_PIAO_2026-2028_Terzo%201.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/37665-1-Modulo_proposte_e_osservazioni_-_PIAO_2026-2028_Terzo_001%201.docx> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/PIAO%202026-2028.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Avviso%20pubblico_bozza.pdf> | blocked_by_robots | 2026-12-22 |
+| A06 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Modulo%20PIAO%202027.docx> | blocked_by_robots | 2026-12-22 |
 | A07 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/tassi%20di%20assenza%20%20anno%202023.pdf> | blocked_by_robots | 2026-12-20 |
 | A07 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/modello_2024_giorni%20di%20assenza.pdf> | blocked_by_robots | 2026-12-20 |
 | A09 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Piano%20triennale%20opere%20pubbliche%202024%202026.pdf> | blocked_by_robots | 2026-12-20 |
@@ -67,6 +73,10 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A12 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/piao%202024-2026_005.PDF> | blocked_by_robots | 2026-12-20 |
 | A12 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/piao%202024-2026_004.PDF> | blocked_by_robots | 2026-12-20 |
 | A12 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/piao%202024-2026_006.PDF> | blocked_by_robots | 2026-12-20 |
+| A12 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Delibera%20di%20GC%20n7%20del%2026%20022025.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/_GC-2025-00007-A1.PDF> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/PIAO%202026-2028.pdf> | blocked_by_robots | 2026-12-22 |
+| A12 | <https://www.comune.terzo.al.it/portals/1935/SiscomArchivio/8/Delibera%20GC%20Approvazione%20PIAO%202026-2028.pdf> | blocked_by_robots | 2026-12-22 |
 
 
 ## All datasets
@@ -78,13 +88,13 @@ Method v0.2 · reference date 2026-12-22 · links checked 2026-12-22 19:29 UTC �
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 71.7 |
-| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 2 | 0 |
+| A06 | [Staff headcount and cost](datasets/A06-staff-headcount-and-cost.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 2 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | to verify | – | 2025 | – | – | – |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 3 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | published | – | – | – | 0 / 3 | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 3 | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 7 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

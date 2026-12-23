@@ -9,6 +9,22 @@ landing_page: https://www.comune.frassinellomonferrato.al.it/Menu?IDDettaglio=27
 license: null
 documented: false
 editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Frassinello%20Monferrato/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Frassinello%20Monferrato/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Frassinello%20Monferrato/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Frassinello%20Monferrato/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Frassinello%20Monferrato/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Frassinello%20Monferrato/2024/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
   - period: "2018"
     distributions:
       - url: https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/QuadroGeneraleRiassuntivo.pdf
@@ -17,24 +33,8 @@ editions:
         declared_format: PDF
       - url: https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/GestioneEntrate2018.pdf
         declared_format: PDF
-  - period: "2017"
-    distributions:
-      - url: https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/QuadroGeneraleRiassuntivo2017.pdf
-        declared_format: PDF
-      - url: https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/GestioneSpese2018.pdf
-        declared_format: PDF
-      - url: https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/GestioneEntrate.pdf
-        declared_format: PDF
-  - period: "2016"
-    distributions:
-      - url: https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/AllegatoA_RisultatoAmminis.pdf
-        declared_format: PDF
-      - url: https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/RiepilogoGeneraleSpese.pdf
-        declared_format: PDF
-      - url: https://www.comune.frassinellomonferrato.al.it/portals/2098/SiscomArchivio/8/RiepilogoGeneraleEntrate.pdf
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'CONSUNTIVO - CONTO DEL PATRIMONIO'. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'CONSUNTIVO - CONTO DEL PATRIMONIO'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

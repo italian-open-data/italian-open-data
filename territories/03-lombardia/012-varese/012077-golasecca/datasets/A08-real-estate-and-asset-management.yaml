@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Golasecca"
+landing_page: https://www.comune.golasecca.va.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.golasecca.va.it/it-it/download/inventario-2025-1-517854-31-1673-9adc10f534fea99dfdaa084d357c8750
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/inventario-2025-2-517855-31-1673-026589f2d49f05e823fde711dced9ed8
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/inventario-2025-3-517856-31-1673-b9cc49cda8d66e876d05bd5268272981
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.golasecca.va.it/it-it/download/inventario-2024-1-517848-31-1673-ab521074dfe5eccef6cdb066a55c092b
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/inventario-2024-2-517849-31-1673-c660da3ec33f165a0267863fb59a744b
+        declared_format: PDF
+      - url: https://www.comune.golasecca.va.it/it-it/download/inventario-2024-3-517850-31-1673-ef15edd6caec7acab2e69a394c771ee7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. 2 more publications whose title gives no period, e.g. '22-03-2017 IMMOBILI.pdf'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

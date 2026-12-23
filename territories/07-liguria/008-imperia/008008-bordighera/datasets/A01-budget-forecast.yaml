@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bordighera"
+landing_page: https://trasparenza.bordighera.it/index.php/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/02/CX-CC-8-2026.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/02/ELENCO-DOCUMENTI-BILANCIO-2026-2027-2028.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2026/02/documenti-di-bilancio.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2025/01/Elenco-documenti-Bilancio-2025.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2025/01/bil_2025_allegati_118.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2025/01/bil_2025_allegati_267.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2024/01/Bilancio_2024.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2024/01/ALLEGATI_ART_11_DLGS_118_2011.pdf
+        declared_format: PDF
+      - url: http://trasparenza.bordighera.it/wp-content/uploads/2024/01/ALLEGATI_ART_172_DLGS_267_2000.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 22 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

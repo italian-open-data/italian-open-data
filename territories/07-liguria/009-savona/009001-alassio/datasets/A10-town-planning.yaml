@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alassio"
+landing_page: https://www.comune.alassio.sv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.alassio.sv.it/it-it/download/ambiti-distretti-pa-zip-713-210404466-102-1308-dfae49431c4149ae5a081b5308db05b7
+        declared_format: ZIP
+      - url: https://www.comune.alassio.sv.it/it-it/download/puc-tav-1a-azzonamento-pdf-713-1644182887-102-1308-9510cc070f1a668d451f33af23ea0c20
+        declared_format: PDF
+      - url: https://www.comune.alassio.sv.it/it-it/download/puc-zip-713-1966320213-102-1308-56e9d26d77cbd268a6aa1a32e615257f
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

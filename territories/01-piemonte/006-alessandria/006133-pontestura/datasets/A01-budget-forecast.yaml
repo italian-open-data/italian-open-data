@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pontestura"
+landing_page: https://www.comune.pontestura.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.pontestura.al.it/it-it/download/documento-unico-di-programmazzione-semplificato-2027-2029-dups-109715-14-467-716ddc882269bda9a87246ef6ea3bba1
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pontestura.al.it/it-it/download/documento-unico-di-programmazione-2026-2028-96378-14-467-4ed6429ae81061a261b9f8d6ea2acfc2
+        declared_format: PDF
+      - url: https://www.comune.pontestura.al.it/it-it/download/documento-unico-di-programmazzione-2026-2028-integrazionepianotriennaleoo-pp-gc-n-92-96379-14-467-031ff488d4aa737f44680959ffc09158
+        declared_format: PDF
+      - url: https://www.comune.pontestura.al.it/it-it/download/dups-2026-2028-nota-di-aggiornamento-98210-14-467-d98b7e8013a192632fc906aea90a27da
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Pontestura/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Pontestura/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Pontestura/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

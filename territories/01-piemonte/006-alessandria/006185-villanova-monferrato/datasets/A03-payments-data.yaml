@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villanova Monferrato"
+landing_page: https://www.comune.villanovamonferrato.al.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/dati-sui-pagamenti-4-trim-2025-pdf-476949-31-519-ea010c12be20ce6baca0985216126963
+        declared_format: PDF
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/allegato-det-fin-1-del-12-01-2026-aggiornamento-piano-4-trim-477179-31-519-3f3f76d5664c691ff4ed2adbe94e3d6d
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/dati-sui-pagamenti-3-trim-2025-pdf-476948-31-519-fdd76b5e5a658163fbda15a472738b9e
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/dati-sui-pagamenti-2-trim-2025-pdf-476947-31-519-8ee43745f5e6322526ed28921dcab3c4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'Delibera GC 28 del 21-02-2025 · Piano annuale dei flussi di cassa'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

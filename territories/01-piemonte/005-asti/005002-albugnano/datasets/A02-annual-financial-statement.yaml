@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Albugnano"
+landing_page: https://website.pa-online.it/albugnano/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2018/03/RENDICONTO-ENTRATE-2021.pdf
+        declared_format: PDF
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2018/03/RENDICONTO-SPESE-2021.pdf
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2018/03/Stato-patrimoniale-attivo.pdf
+        declared_format: PDF
+      - url: https://website.pa-online.it/albugnano/wp-content/uploads/sites/190/2018/03/Stato-Patrimoniale-Semplificato.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 2 periods are listed. 1 more publications whose title gives no period, e.g. 'Rendiconti gruppi consiliari regionali/provinciali'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

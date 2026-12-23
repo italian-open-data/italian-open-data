@@ -1,8 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T08:33:12+00:00",
+  "updated_at": "2026-12-22T21:38:40+00:00",
   "sections_version": "0.1",
   "municipalities": [
+    {
+      "istat_code": "011003",
+      "name": "Beverino",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.beverino.sp.it/c011003/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:14:06+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
     {
       "istat_code": "011004",
       "name": "Bolano",
@@ -2550,6 +2562,858 @@
           "withheld_formats": []
         }
       ]
+    },
+    {
+      "istat_code": "011007",
+      "name": "Brugnato",
+      "platform": "wordpress-agid",
+      "transparency_url": "https://comune.brugnato.sp.it/trasparenza/",
+      "discovered_at": "2026-12-22T23:14:10+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 4,
+      "datasets": [
+        {
+          "dataset": "A01",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://comune.brugnato.sp.it/trasparenza/bilanci/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section is a category (trasparenza) that the WordPress API does not publish"
+        },
+        {
+          "dataset": "A02",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://comune.brugnato.sp.it/trasparenza/bilanci/bilancio-preventivo-e-consuntivo/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section is a category (trasparenza) that the WordPress API does not publish"
+        },
+        {
+          "dataset": "A03",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.brugnato.sp.it/trasparenza/pagamenti-dellamministrazione/dati-sui-pagamenti/"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti al 30.06.2026",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/07/dati-al-30.06.xlsx",
+                      "name": "Dati sui pagamenti al 30.06.2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 31.03.2026",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/04/Dati-sui-pagamenti-al-31.03.2026.xlsx",
+                      "name": "Dati sui pagamenti al 31.03.2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.09.2026",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/10/Dati-sui-pagamenti-al-30.09.2026-1.xlsx",
+                      "name": "Dati sui pagamenti al 30.09.2026",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 31.12.2025",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/01/31.12.2025.xlsx",
+                      "name": "Dati sui pagamenti al 31.12.2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.09.2025",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/01/30.09.2025.xlsx",
+                      "name": "Dati sui pagamenti al 30.09.2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.06.2025",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/01/30.06.2025.xlsx",
+                      "name": "Dati sui pagamenti al 30.06.2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 31.03.2025",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/01/31.03.2025.xlsx",
+                      "name": "Dati sui pagamenti al 31.03.2025",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti al 31.12.2024",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2025/01/Dati-sui-pagamenti-al-31.12.2024.xlsx",
+                      "name": "Dati sui pagamenti al 31.12.2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.09.2024",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2025/01/Dati-sui-pagamenti-al-30.09.2024.xlsx",
+                      "name": "Dati sui pagamenti al 30.09.2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.06.2024",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2025/01/Dati-sui-pagamenti-al-30.06.2024.xlsx",
+                      "name": "Dati sui pagamenti al 30.06.2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 13,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Dati sui pagamenti al 31.03.2024",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/04/DATI-PAGAMENTI-1-TTRIM-2024.xlsx",
+                      "name": "Dati sui pagamenti al 31.03.2024",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.12.2023",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/06/Dati-sui-pagamenti-al-31.12.2023.xlsx",
+                      "name": "Dati sui pagamenti al 30.12.2023",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.09.2023",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/DATI-SUI-PAGAMENTI-AL-30092023.xlsx",
+                      "name": "Dati sui pagamenti al 30.09.2023",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.06.2023",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/DATI-SUI-PAGAMENTI-AL-30062023.xlsx",
+                      "name": "Dati sui pagamenti al 30.06.2023",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 31.03.2023",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/DATI-SUI-PAGAMENTI-AL-31032023.xlsx",
+                      "name": "Dati sui pagamenti al 31.03.2023",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.12.2022",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/DATI-SUI-PAGAMENTI-AL-31122022.xlsx",
+                      "name": "Dati sui pagamenti al 30.12.2022",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.09.2022",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/DATI-PAGAMENTI-AL-30092022.xlsx",
+                      "name": "Dati sui pagamenti al 30.09.2022",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.06.2022",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/DATI-PAGAMENTI-AL-30062022.xlsx",
+                      "name": "Dati sui pagamenti al 30.06.2022",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 31.03.2022",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/DATI-PAGAMENTI-AL-31032022.csv",
+                      "name": "Dati sui pagamenti al 31.03.2022",
+                      "format": "CSV"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.12.2021",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/06/Dati-sui-pagamenti-al-31.12.2021.xlsx",
+                      "name": "Dati sui pagamenti al 30.12.2021",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.09.2021",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/06/Dati-sui-pagamenti-al-30.09.2021.xlsx",
+                      "name": "Dati sui pagamenti al 30.09.2021",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 30.06.2021",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/06/Dati-sui-pagamenti-al-30.06.2021.xlsx",
+                      "name": "Dati sui pagamenti al 30.06.2021",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dati sui pagamenti al 31.03.2021",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/06/Dati-sui-pagamenti-al-31.03.2021.xlsx",
+                      "name": "Dati sui pagamenti al 31.03.2021",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A04",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.brugnato.sp.it/trasparenza/pagamenti-dellamministrazione/indicatori-di-tempestivita-dei-pagamenti/"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 \u2013 III trimestre 2026",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/10/Indicatore-di-tempestivita-%E2%80%93-III-trimestre-2026.pdf",
+                      "name": "Indicatore di tempestivit\u00E0 \u2013 III trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 \u2013 II trimestre 2026",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/07/Indicatore-di-tempestivita-II-trimestre-2026.pdf",
+                      "name": "Indicatore di tempestivit\u00E0 \u2013 II trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore di tempestivit\u00E0 \u2013 I trimestre 2026",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/04/Indicatore-di-tempestivita-%E2%80%93-I-trimestre-2026.pdf",
+                      "name": "Indicatore di tempestivit\u00E0 \u2013 I trimestre 2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A05",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://comune.brugnato.sp.it/trasparenza/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section is a category (trasparenza) that the WordPress API does not publish"
+        },
+        {
+          "dataset": "A06",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.brugnato.sp.it/trasparenza/personale/dotazione-organica/"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Modello 2023 C 1171 1 RALN",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2025/05/modello_2023_C_1171_1_RALN.pdf",
+                      "name": "Modello 2023 C 1171 1 RALN",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FUNZIONIGRAMMA-2023",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2023/04/FUNZIONIGRAMMA-2023.pdf",
+                      "name": "FUNZIONIGRAMMA-2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Modello 2022 C 1171 1 RALN",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2025/05/modello_2022_C_1171_1_RALN.pdf",
+                      "name": "Modello 2022 C 1171 1 RALN",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FUNZIONIGRAMMA-2022",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2023/04/FUNZIONIGRAMMA-2022.pdf",
+                      "name": "FUNZIONIGRAMMA-2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Modello 2021 C 1171 1 RALN",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2025/05/modello_2021_C_1171_1_RALN.pdf",
+                      "name": "Modello 2021 C 1171 1 RALN",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A07",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.brugnato.sp.it/trasparenza/personale/tassi-di-assenza/"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2026 \u2013 II Trimestre",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/07/Tassi-assenza-II-TRIMESTRE-2026.pdf",
+                      "name": "Tassi di assenza 2026 \u2013 II Trimestre",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2026 \u2013 I Trimestre",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/04/Tassi-assenza-I-TRIMESTRE-2026.pdf",
+                      "name": "Tassi di assenza 2026 \u2013 I Trimestre",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di assenza 2025 \u2013 IV Trimestre",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/01/Tassi-assenza-IV-TRIMESTRE-2025.pdf",
+                      "name": "Tassi di assenza 2025 \u2013 IV Trimestre",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A08",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A09",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A10",
+          "outcome": "found",
+          "section_urls": [
+            "https://comune.brugnato.sp.it/trasparenza/pianificazione-e-governo-del-territorio/"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 14,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Regolamento edilizio D. C.C. 47-2024",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2026/05/REGOLAMENTO-EDILIZIO-DCC-47_2024.pdf",
+                      "name": "Regolamento edilizio D. C.C. 47-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verifica adeguatezza",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/verifica-adeguatezza.zip",
+                      "name": "Verifica adeguatezza",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Urbanistico Comunale \u2013 Verifica adeguatezza",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/Piano-urbanisticio-Comunale-Verifica-Adeguatezza.pdf",
+                      "name": "Piano Urbanistico Comunale \u2013 Verifica adeguatezza",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Variante al POI vigente \u2013 Adozione ai sensi dell\u2019art. 43 della L.R. 36/1997",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/variante-al-POI.rtf",
+                      "name": "Variante al POI vigente \u2013 Adozione ai sensi dell\u2019art. 43 della L.R. 36/1997",
+                      "format": "RTF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di approvazione del PUC",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/DELIBERAZIONI-APPROVAZIONE-PUC.pdf",
+                      "name": "Delibera di approvazione del PUC",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC 11 \u2013 Descrizione",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/Descrizione-Brugnato.pdf",
+                      "name": "PUC 11 \u2013 Descrizione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC 10 \u2013 Obiettivi",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/5-2-Doc-obiettivi.pdf",
+                      "name": "PUC 10 \u2013 Obiettivi",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC 9 \u2013 Relazione struttura",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/5-3-Brugnato_Relazione_struttura.pdf",
+                      "name": "PUC 9 \u2013 Relazione struttura",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC 7 \u2013 Schede C",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/5-5a-Schede-C.pdf",
+                      "name": "PUC 7 \u2013 Schede C",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC 6 \u2013 Schede R",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/5-5b-Schede-R.pdf",
+                      "name": "PUC 6 \u2013 Schede R",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC 5 \u2013 Schede T",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/5-5c-Schede-T.pdf",
+                      "name": "PUC 5 \u2013 Schede T",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC 4 \u2013 Schede paesistiche",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/5-6-Schede-paesistiche.pdf",
+                      "name": "PUC 4 \u2013 Schede paesistiche",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC 2 \u2013 Programma turistico",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/Programma-Turistico.pdf",
+                      "name": "PUC 2 \u2013 Programma turistico",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PUC \u2013 Regolamento edilizio finale",
+                  "documents": [
+                    {
+                      "url": "https://comune.brugnato.sp.it/wp-content/uploads/2024/02/Regolamento-edilizio-finale.pdf",
+                      "name": "PUC \u2013 Regolamento edilizio finale",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        },
+        {
+          "dataset": "A11",
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://comune.brugnato.sp.it/trasparenza/informazioni-ambientali/"
+          ],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": [],
+          "note": "the section is a category (trasparenza) that the WordPress API does not publish"
+        },
+        {
+          "dataset": "A12",
+          "outcome": "section_not_found",
+          "section_urls": [],
+          "editions": [],
+          "without_period": [],
+          "without_period_withheld": 0,
+          "withheld_formats": []
+        }
+      ]
+    },
+    {
+      "istat_code": "011010",
+      "name": "Carrodano",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.carrodano.sp.it/c011010/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:14:15+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "011011",
+      "name": "Castelnuovo Magra",
+      "platform": "halley",
+      "transparency_url": "https://castelnuovomagra.halleyweb.it/c011011/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:14:24+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "011018",
+      "name": "Maissana",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.maissana.sp.it/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:14:33+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "011020",
+      "name": "Luni",
+      "platform": "dg-egov",
+      "transparency_url": "http://dgegovpa.it/Luni/AmministrazioneTrasparente/AmministrazioneTrasparente.aspx",
+      "discovered_at": "2026-12-22T23:14:42+00:00",
+      "problem": "transparency root: blocked by robots.txt",
+      "reason": "robots_txt",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "011021",
+      "name": "Pignone",
+      "platform": "halley",
+      "transparency_url": "https://halleyweb.com/c011021/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:14:43+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "011024",
+      "name": "Riomaggiore",
+      "platform": "halley",
+      "transparency_url": "https://www.halleyweb.com/c011024/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:14:47+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "011025",
+      "name": "Rocchetta di Vara",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.rocchettadivara.sp.it/c011025/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:14:52+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "011029",
+      "name": "Varese Ligure",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.vareseligure.sp.it/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:15:01+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
+    },
+    {
+      "istat_code": "011030",
+      "name": "Vernazza",
+      "platform": "halley",
+      "transparency_url": "https://www.comune.vernazza.sp.it/zf/index.php/trasparenza/index/index",
+      "discovered_at": "2026-12-22T23:15:11+00:00",
+      "problem": "transparency root: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)",
+      "reason": "unreachable",
+      "failures": 1,
+      "reader_version": 1,
+      "datasets": []
     }
   ]
 }

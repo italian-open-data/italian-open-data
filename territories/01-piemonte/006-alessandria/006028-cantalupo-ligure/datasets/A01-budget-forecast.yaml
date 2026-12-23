@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cantalupo Ligure"
+landing_page: https://www.comune.cantalupoligure.al.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/nota-di-aggiornamento-al-dups-e-bilancio-di-previsione-2026-2028-delibera-cc-n-14-2025-del-18-12-202-99221-14-362-74bff9f6716c8f20416e04d7570fa037
+        declared_format: PDF
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/allegati-bilancio-di-previsione-2026-2028-elaborati-99222-14-362-b8b1338ff184b0197aadde52ff5919a5
+        declared_format: PDF
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/allegati-bilancio-di-previsione-2026-2028-nota-integrativa-99223-14-362-f39c556b97eb8509dc83a970840a320e
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/delibera-c-c-04-15-03-2024-approvazione-nota-aggiornam-dups-e-bilancio-2024-2026-84996-14-362-ae296544c4f8de326d18be6cb88eb39e
+        declared_format: PDF
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/dups-2024-2026-84997-14-362-6c0fb0220d1577919dca16ac9b9e2697
+        declared_format: PDF
+      - url: https://www.comune.cantalupoligure.al.it/it-it/download/peg-84998-14-362-ba1e88e134b512f74f5dc2c9228204f1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

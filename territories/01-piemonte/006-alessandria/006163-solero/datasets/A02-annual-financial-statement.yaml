@@ -3,14 +3,20 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Solero"
+landing_page: https://www.comune.solero.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.solero.al.it/it-it/download/rendiconto-2024-entrata-99217-14-497-75e3e91ec028a425ebe41e07fdb7e2bf
+        declared_format: PDF
+      - url: https://www.comune.solero.al.it/it-it/download/rendiconto-2024-spesa-99218-14-497-006c380c4b8bf1edccefc8857e0e3a22
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

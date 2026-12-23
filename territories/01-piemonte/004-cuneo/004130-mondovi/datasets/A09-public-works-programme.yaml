@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mondovi"
+landing_page: https://www.comune.mondovi.cn.it/amministrazione-trasparente/sezioni/613205-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5480107/Piano-triennale-OOPP-2027-2029-ed-elenco-annuale.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5423478/Piano-triennale-OOPP-2026-2028-ed-elenco-annuale_Variazione-Settembre-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5184792/Piano-triennale-OOPP-2026-2028-ed-elenco-annuale_Variazione-Maggio-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5143797/Piano-triennale-OOPP-2026-2028-ed-elenco-annuale_Variazione-Aprile-2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4856336/Piano-triennale-OOPP-2025-2027-ed-elenco-annuale_Variazione-Novembre-2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4771479/Piano-triennale-OOPP-2025-2027-ed-elenco-annuale_Variazione-Settembre-2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4771458/Piano-triennale-OOPP-2025-2027-ed-elenco-annuale_Variazione-Agosto-2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Vedi tutte le valutazioni · Elenco dei Piani Triennali delle Opere Pubbliche'. Adapter note: no file and no publication on the page; 5 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

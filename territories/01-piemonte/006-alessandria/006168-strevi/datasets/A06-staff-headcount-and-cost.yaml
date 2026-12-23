@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Strevi"
+landing_page: https://www.comune.strevi.al.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.strevi.al.it/it-it/download/applicazione-nuovo-ccnl-del-16-11-2022-ridefinizione-aree-e-profili-professionali-allegato-310878-31-502-d0907cdbad054cbe5378ce78c00aebdb
+        declared_format: PDF
+      - url: https://www.comune.strevi.al.it/it-it/download/applicazione-nuovo-ccnl-del-16-11-2022-ridefinizione-aree-e-profili-professionali-dgc-13-2023-310877-31-502-5eb4f67f2324a746d669e28dfd8b53ad
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.strevi.al.it/it-it/download/2022-2024-dgc-9-2022-254931-31-502-d1033e9a476d27d1f36b01d2ea1aeb08
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.strevi.al.it/it-it/download/tabella-15-pdf-188147-31-502-7aaae277fe761700e99ee4f3509cc274
+        declared_format: PDF
+      - url: https://www.comune.strevi.al.it/it-it/download/tab-sici-pdf-188148-31-502-15725aa6e77526705aea587d3b26c075
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

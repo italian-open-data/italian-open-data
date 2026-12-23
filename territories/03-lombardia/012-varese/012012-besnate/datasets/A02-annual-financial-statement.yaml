@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Besnate"
+landing_page: https://www.comune.besnate.va.it/amministrazione-trasparente/sezioni/590010-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4328666/ALLEGATO%20A-CONTO%20DEL%20BILANCIO.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4328667/ALLEGATOB-RELAZIONE%20DELLA%20GIUNTA%20COMUNALESURENDICONTO2023.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4328668/PARERE%20REVISORE.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3180177/P000005164_003000_RELAZIONEDELLAGIUNTAALRENDICONTO2022.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3180178/P000005164_006000_ALLEGATOC-Residuiattivimantenuti.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3180179/P000005164_007000_ALLEGATOB-Residuipassivimantenuti-competenza.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/2017259/P000004999_007000_ALLEGATOA-RENDICONTO2021.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/2440527/CERTIFICATO%202021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Adapter note: 2 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

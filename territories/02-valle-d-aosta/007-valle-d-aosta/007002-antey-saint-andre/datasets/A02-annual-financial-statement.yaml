@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Antey-Saint-Andre'"
+landing_page: https://www.comune.antey-st-andre.ao.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-31-del-27-aprile-2026-approvazione-schema-di-rendiconto-ed-102839-14-1342-3a7bc96b3ee858264014f9ab9c717309
+        declared_format: PDF
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/deliberazione-del-consiglio-comunale-n-15-del-25-maggio-2026-approvazione-rendiconto-esercizio-fi-104878-14-1342-aba6e259724f215dc99c5846e5a6f8b2
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-32-del-30-aprile-2025-approvazione-schema-di-rendiconto-e-90429-14-1342-c175b035bbf82b7afda15254297e3793
+        declared_format: PDF
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/deliberazione-del-consiglio-comunale-n-8-del-28-maggio-2025-approvazione-rendiconto-esercizio-fin-93607-14-1342-808da4f0f4976bae346c5b8d34b7c940
+        declared_format: PDF
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/deliberazione-del-consiglio-comunale-n-9-del-28-maggio-2025-variazione-di-bilancio-93608-14-1342-23f41b251ceddbfbb5aeb031eb69a620
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/deliberazione-del-commissario-con-i-poteri-della-giunta-comunale-n-21-del-29-aprile-2024-approvaz-82277-14-1342-1a10586d7681a1883b0551c6c8d57553
+        declared_format: PDF
+      - url: https://www.comune.antey-st-andre.ao.it/it-it/download/deliberazione-del-commissario-con-i-poteri-del-consiglio-comunale-n-09-del-29-aprile-2024-approva-82278-14-1342-94480dba99afd67fe07463fd41be36fa
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

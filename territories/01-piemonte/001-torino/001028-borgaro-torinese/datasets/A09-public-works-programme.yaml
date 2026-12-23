@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Borgaro Torinese"
 landing_page: https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-Triennale-Lavori-2023-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-Biennale-Forniture-e-Servizi-2023-2024.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-Triennale-Lavori-2022-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-Biennale-Forniture-e-Servizi-2022-2023.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-triennale-delle-opere-pubbliche-2021-2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 93 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

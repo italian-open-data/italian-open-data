@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Brusimpiano"
+landing_page: https://www.comune.brusimpiano.va.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.brusimpiano.va.it/it-it/download/graduazione-e-pesatura-eq-deliberazione-pdf-519691-31-1566-367116662f3d2b939865c154501d1e84
+        declared_format: PDF
+      - url: https://www.comune.brusimpiano.va.it/it-it/download/verbale-oiv-graduazione-eq-pdf-519690-31-1566-a129c5428e4708dc9f2506b9aad13a4f
+        declared_format: PDF
+      - url: https://www.comune.brusimpiano.va.it/it-it/download/allegato-verbale-oiv-graduazione-eq-pdf-519689-31-1566-aa4c2a14e27964f295b9fc55d165bda2
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.brusimpiano.va.it/it-it/download/piao-2025-2027-422685-31-1566-c0fd7a1473a7c8a32c1e9120884eef50
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.brusimpiano.va.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2024-2026-377170-31-1566-165f8d00a2f7abaf6736095da8aaabf8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

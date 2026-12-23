@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torgnon"
+landing_page: https://www.comune.torgnon.ao.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.torgnon.ao.it/it-it/download/deliberazione-del-consiglio-comunale-n-1-del-24-febbraio-2026-approvazione-bilancio-di-previsione-99315-14-1234-9f1bb8dd3028e032d241ea1cd3ce12f3
+        declared_format: PDF
+      - url: https://www.comune.torgnon.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-10-del-10-febbraio-2026-approvazione-schema-bilancio-di-pre-99316-14-1234-4458da307631f41a78907265656d824f
+        declared_format: PDF
+      - url: https://www.comune.torgnon.ao.it/it-it/download/deliberazione-del-consiglio-comunale-n-15-del-24-agosto-2026-assestamento-generale-di-bilancio-e-108265-14-1234-983ca658ea44b6b8aa75dae48e305502
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.torgnon.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-8-del-28-gennaio-2025-approvazione-schema-di-bilancio-di-pr-88525-14-1234-bb5bc0bbcbd4b120a72c9d8fb240a82c
+        declared_format: PDF
+      - url: https://www.comune.torgnon.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-7-del-28-gennaio-2025-variazione-di-bilancio-ex-art-175-c-88526-14-1234-6fa744c854f035999b24399f80bdba56
+        declared_format: PDF
+      - url: https://www.comune.torgnon.ao.it/it-it/download/deliberazione-del-consiglio-comunale-n-1-del-11-febbraio-2025-approvazione-bilancio-di-previsione-88900-14-1234-521c903113709d1f0bf2704a2b878be0
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.torgnon.ao.it/it-it/download/delibera-di-giunta-approvazione-schema-di-bilancio-2024-78767-14-1234-defc8ccdb0fa36d6aa608007bc94f79e
+        declared_format: PDF
+      - url: https://www.comune.torgnon.ao.it/it-it/download/delibera-di-consiglio-n-23-2023-approvazione-del-bilancio-2024-2025-2026-78768-14-1234-8dd8fa2d5f04813abc43ede09e4a78d3
+        declared_format: PDF
+      - url: https://www.comune.torgnon.ao.it/it-it/download/bilancio-2024-entrate-78769-14-1234-6ef07e750bbbc1fc289f61b6389ee88b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Molino Dei Torti"
+landing_page: https://comune.molinodeitorti.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://comune.molinodeitorti.al.it/it-it/download/delibera-c-c-n-5-del-10-04-2026-esame-ed-approvazione-bilancio-di-previsione-2026-2028-e-documentaz-108887-14-430-72181acad3d79f795c710244f16a0761
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/all-a-108888-14-430-3ce52f0f9a8c8e46b60d77915153d2d6
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/all-b-108889-14-430-30eff380d437b19589d143f003c8f278
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://comune.molinodeitorti.al.it/it-it/download/delibera-g-c-n-31-del-10-12-2024-esame-ed-approvazione-schema-di-bilancio-di-previsione-2025-2027-108440-14-430-0891aed695b77f204a63028cdaad600e
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/all-a-108441-14-430-7b5f2b3b7fc47101a92c10297059292e
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/all-b-108442-14-430-2beb5f344b71ae4958d5a5bf15488eca
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://comune.molinodeitorti.al.it/it-it/download/allegato-1-78978-14-430-877024ee66f865cdd2398ff20404ffa3
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/allegato-4-78979-14-430-7e1f9c4f6af5ea462d27a984a5e657f5
+        declared_format: PDF
+      - url: https://comune.molinodeitorti.al.it/it-it/download/nota-di-aggiornamento-al-documento-unico-di-programmazione-semplificato-2024-2026-78981-14-430-10cff61f0557d8c2897a8489b2a43371
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

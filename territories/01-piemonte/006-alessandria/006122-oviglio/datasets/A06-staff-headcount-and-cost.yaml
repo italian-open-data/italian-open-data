@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oviglio"
+landing_page: https://www.comune.oviglio.al.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/conto-annuale-2024-455443-31-456-61fb0deeceefa9167f438337ce9bcb7b
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/linee-di-indirizzo-attuazione-nuove-sistema-di-classificazione-dgc-12-2023-310700-31-456-b0311bb2423915c5c5be6ac12e399d03
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/piao-2023-2025-delibera-333902-31-456-d053e7a3ab037069382f2426ae73c115
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/piao-allegato-a-333903-31-456-3e7d8ce46507952450e28ec2ce94bc89
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2022-2024-276145-31-456-d34d943e77ade3da3847751140c7d536
+        declared_format: PDF
+      - url: https://www.comune.oviglio.al.it/it-it/download/conto-annuale-2022-333916-31-456-e543d27335e7572d6827eb974d94b572
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

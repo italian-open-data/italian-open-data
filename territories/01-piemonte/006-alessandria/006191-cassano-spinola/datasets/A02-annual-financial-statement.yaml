@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cassano Spinola"
+landing_page: https://www.comune.cassanospinola.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/quadro-generale-riassuntivo-110484-14-376-4a6ee9f99f6b56f58be88aab4913f2b6
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/equilibri-110485-14-376-359f71e5f1ddac0cd7a3673652d09be4
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/composizione-fondo-crediti-di-dubbio-esigibilita-110486-14-376-6d88216b0b107085efe0ebfc4e0d3784
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/relazione-e-nota-integrativa-110418-14-376-d4d00bf774802c492e5576d972505d90
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

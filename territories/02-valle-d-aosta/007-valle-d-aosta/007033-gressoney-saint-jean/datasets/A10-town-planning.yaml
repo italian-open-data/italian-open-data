@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gressoney-Saint-Jean"
+landing_page: https://www.comune.gressoneystjean.ao.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.gressoneystjean.ao.it/it-it/download/riepilogo-pianificazione-territorio-174503-9-1218-dd72a19ffd3b0a5a8978978d03a1eb21
+        declared_format: ODS
+      - url: https://www.comune.gressoneystjean.ao.it/it-it/download/delibera-di-consiglio-comunale-di-adozione-del-testo-preliminare-della-variante-prgc-n-16-del-13-0-30290-9-1218-6797ce954a4dc090abc7a11ce5e0858c
+        declared_format: PDF
+      - url: https://www.comune.gressoneystjean.ao.it/it-it/download/delibera-di-consiglio-comunale-di-adozione-del-testo-definitivo-della-variante-prgc-n-28-del-26-06-30289-9-1218-e4f143a01850b0396993f7f568c1b417
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

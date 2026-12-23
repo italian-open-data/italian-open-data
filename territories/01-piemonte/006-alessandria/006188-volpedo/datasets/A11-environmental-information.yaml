@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Volpedo"
+landing_page: https://www.comune.volpedo.al.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.volpedo.al.it/it-it/download/2026-pef-servizio-gestione-rifiuti-urbani-512558-31-522-5b888423795542ef66629757265a19d2
+        declared_format: PDF
+      - url: https://www.comune.volpedo.al.it/it-it/download/dcc-completa-pdf-233485-31-522-e1c00fe8e4d34c0ca375180d96d742cb
+        declared_format: PDF
+      - url: https://www.comune.volpedo.al.it/it-it/download/2022-pef-servizio-gestione-rifiuti-urbani-264944-31-522-6f1b30ca04627f93cdd7c967b2bc6a5e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

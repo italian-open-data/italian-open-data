@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellania Coppi"
+landing_page: https://www.comune.castellania.al.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castellania.al.it/it-it/download/rendiconto-2024-96547-14-379-995b98320383121409bfbc861857b6ee
+        declared_format: PDF
+      - url: https://www.comune.castellania.al.it/it-it/download/relazione-al-rendiconto-2024-parere-revisore-96548-14-379-aa37f62ff6c705b310f942ee88cbaf8e
+        declared_format: PDF
+      - url: https://www.comune.castellania.al.it/it-it/download/rendiconto-2024-allegati-96549-14-379-5118c486a59c34c4f48234a4e8e8eede
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

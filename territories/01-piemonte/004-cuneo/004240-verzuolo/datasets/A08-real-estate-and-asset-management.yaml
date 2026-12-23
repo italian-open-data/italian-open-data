@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Verzuolo"
+landing_page: https://www.comune.verzuolo.cn.it/servizi/amministrazione-trasparente-dett/77/Patrimonio-immobiliare/interni_14
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/08182026142143_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/08182026141859_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/11202024132130_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.verzuolo.cn.it/cgi-bin/trasparenza/1120202413218_COMUNE_DI_VERZUOLO.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform cic); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Delibera di Giunta n. 141 del 03/12/2025'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

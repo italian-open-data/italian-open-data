@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cadegliano Viconago"
+landing_page: https://comune.cadeglianoviconago.va.it/amministrazione-trasparente/sezioni/3439364-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/1743553/Piano-trasparenza-integrita-e-corruzione-2022.2024.PDF
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/1102170/RelazioneInizioMandato2021.rtf.p7m
+        declared_format: null
+  - period: "2020"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3249370/PIANO-TRIENNALE-2020---2022-PER-LA-PREVENZIONE-DELLA-CORRUZIONE-E-PER-LA-TRASPARENZA.doc
+        declared_format: DOC
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3249369/RELAZIONE-SULLO-STATO-DI-ATTUAZIONE-DELLE-MISURE-ANTICORRUZIONE.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3249368/SCHEDE-PER-LA-VALUTAZIONE-DEL-RISCHIO.xlsx
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 23 more publications whose title gives no period, e.g. 'DECRETO N°2 · Piano triennale per prevenzione della corruzione e della trasparenza'. Adapter note: 242 older or minor subsections not read; 241 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

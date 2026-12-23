@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Massimino"
 landing_page: https://www.comune.massimino.sv.it/Menu?IDDettaglio=310941
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Massimino/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Entrate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Massimino/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Equilibri%20di%20Bilancio.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Massimino/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Quadro%20Generale%20Riassuntivo.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Massimino/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Entrate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Massimino/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Quadro%20Generale%20Riassuntivo.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Massimino/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Riepilogo%20Generale%20delle%20Spese%20per%20Missioni.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Massimino/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Entrate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Massimino/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Equilibri%20di%20Bilancio.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Massimino/2023/BILANCIO%20PREVENTIVO/BilancioPreventivo-2023-Quadro%20Generale%20Riassuntivo.PDF
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "The section lists publications, but none looks like this dataset: check by hand. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

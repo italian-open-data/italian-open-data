@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Guardabosone"
 landing_page: https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/4-trimestre-2025-502987-31-285-06412225c1503df50d122acc381d01e2
+        declared_format: CSV
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/3-trimestre-2025-502985-31-285-4e432d82c283d4a88b850332eb706df9
+        declared_format: CSV
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.guardabosone.vc.it/it-it/download/2-trimestre-2025-502982-31-285-737a7ab6884aa7a658cef059293e095c
+        declared_format: CSV
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

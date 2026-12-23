@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Banchette"
+landing_page: https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.banchette.to.it/it-it/download/delibera-di-approvazione-bilancio-di-previsione-2021-2023-47993-14-915-92a4cfed25442b2393f7884958c9fe00
+        declared_format: PDF
+      - url: https://www.comune.banchette.to.it/it-it/download/dup-2021-2023-approvato-dal-c-c-48146-14-915-5621c64621c0ff088b4811cfa7f925a7
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.banchette.to.it/it-it/download/delibera-di-approvazione-del-bilancio-di-previsione-2020-2022-34248-14-915-f983f264cf61e57671c05b9c29ea0ea1
+        declared_format: PDF
+      - url: https://www.comune.banchette.to.it/it-it/download/allegati-al-bilancio-di-previsione-2020-2022-34249-14-915-d315375aadfeea240426c4c81ed655c2
+        declared_format: null
+      - url: https://www.comune.banchette.to.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2020-2022-34250-14-915-598ad7f9470f70a40ee3e2e82cc30d76
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.banchette.to.it/it-it/download/delibera-del-consiglio-comunale-di-approvazione-bilancio-di-previsione-2019-2021-27104-14-915-062e38ae96d4cb6b5bf3d3240f6ffa51
+        declared_format: PDF
+      - url: https://www.comune.banchette.to.it/it-it/download/allegati-al-bilancio-di-previsione-2019-2021-approvato-dal-consiglio-comunale-27105-14-915-9759d059ca9bcc1ce9d2f91888115aa3
+        declared_format: ZIP
+      - url: https://www.comune.banchette.to.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2019-2021-27106-14-915-70287d1f24acefc963b4d9335b62ff83
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 5 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

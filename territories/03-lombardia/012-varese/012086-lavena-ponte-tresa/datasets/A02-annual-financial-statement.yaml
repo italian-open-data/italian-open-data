@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lavena Ponte Tresa"
+landing_page: https://comune.lavenapontetresa.va.it/amministrazione-trasparente/sezioni/609326-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/830668/01CONTO-DEL-BILANCIO-ENTRATE-2019.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/830669/02CONTO-DEL-BILANCIO-ENTRATE-%28RIEPILOGO-TITOLI%29-2019.PDF
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/830686/11ELENCO-ANALITICO-DELLE-RISORSE-ACCANTONATE-ALLEGATO-A1-2019.PDF
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283601/157201910370636.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283602/1572019104155431.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283603/1572019104444767.pdf
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283689/482018122454832.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283691/48201812277197.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/283692/482018122950893.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellazzo Bormida"
+landing_page: https://www.comune.castellazzobormida.al.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/modello-2024-c-1904-1-raln-pdf-488951-31-381-8c939d10fcc5e6ca06b92384bad07a64
+        declared_format: PDF
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/modello-2024-c-1904-1-raln-xls-488953-31-381-6efcdbb1690e909a0913c99efbec1a81
+        declared_format: XLS
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/modello-2023-c-1904-1-raln-pdf-488949-31-381-17cffc8f6e73033899a05ff2f3039043
+        declared_format: PDF
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/modello-2023-c-1904-1-raln-xls-488950-31-381-2f3aa354de42e72475ab2d32976ac452
+        declared_format: XLS
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/conto-annuale-del-personale-2022-pdf-389123-31-381-cf14105b2a6662e3c5c61ba6268d67f1
+        declared_format: PDF
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/conto-annuale-del-personale-2022-xls-389124-31-381-efa0ec8384b2e5a10b21d18213f660e7
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

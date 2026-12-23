@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Daverio"
+landing_page: https://www.comune.daverio.va.it/amministrazione-trasparente/sezioni/1926323-dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4984356/dlg_Delibera_26-03-2026_14-14-23.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4984357/PIAO-2026-2028---Daverio-DEFINITIVO.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4984358/All.-1---Mappatura-dei-processi---Daverio---2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4721632/5-AllegatoBCalcoloSpaziAssunzioniComuni.xlsx
+        declared_format: XLSX
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4721631/4-AllegatoA2SpesadelpersonaleDM-2020ok.xlsx
+        declared_format: XLSX
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4721630/6-calcoloassunzioninderoga.xlsx
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3682763/dlg_00087_23-11-2023.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3682765/ALLEGATO-7---PARERE-REVISORE-DEI-CONTI.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3682766/dlg_00008_24-01-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

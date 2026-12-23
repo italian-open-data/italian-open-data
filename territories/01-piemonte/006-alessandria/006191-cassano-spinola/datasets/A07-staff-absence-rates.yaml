@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cassano Spinola"
+landing_page: https://www.comune.cassanospinola.al.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/novembre-528021-31-376-8bbf670df53f6bc96fb9afb6fefab930
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/ottobre-523576-31-376-3a099f8706eb5c80202a523f610d860e
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/settembre-519536-31-376-ddd1a9ec605f16687401973052f94602
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/dicembre-480268-31-376-1de0596daa49a7ab8734e1dd2b0b4bbb
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/novembre-480267-31-376-8cc277f4c26f4ecd0de68635b7b2a1d3
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/ottobre-464865-31-376-3989ddd4906747c16de837ebd3700358
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/dicembre-416790-31-376-df289b785a8f252a351a4b3caf4d2c31
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/novembre-416788-31-376-233c093b4e2003ccd89e07dde50f67d6
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/ottobre-416787-31-376-d6a22ef98565f86d63998a123d2c2cac
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

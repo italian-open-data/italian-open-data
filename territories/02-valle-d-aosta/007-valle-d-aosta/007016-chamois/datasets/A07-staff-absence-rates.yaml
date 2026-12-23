@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Chamois"
+landing_page: https://www.comune.chamois.ao.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/3-trimestre-2026-518364-31-1232-15812b1b1c3b099cf91f3b9df9527859
+        declared_format: ODS
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/2-trimestre-2026-502088-31-1232-58886431b830bc6d5deb5f0f55ab4dfc
+        declared_format: ODS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.chamois.ao.it/it-it/download/1-trimestre-2026-483921-31-1232-6c1681c74e8ca6714e1fd29222375e1c
+        declared_format: ODS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -9,20 +9,32 @@ landing_page: https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home
 license: null
 documented: false
 editions:
-  - period: "2021"
+  - period: "2026"
     distributions:
-      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/PROSPETTOSINTETICOBILANCIODIPREVISIONE2021.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cerrina%20Monferrato/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
         declared_format: PDF
-  - period: "2020"
-    distributions:
-      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/PROSPETTOSINTETICOBILANCIODIPREVISIONE2020.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cerrina%20Monferrato/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
         declared_format: PDF
-  - period: "2019"
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cerrina%20Monferrato/2026/BILANCIO%20PREVENTIVO/BilancioPreventivo-2026-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2025"
     distributions:
-      - url: https://www.servizipubblicaamministrazione.it/cms/portals/10226/SiscomArchivio/8/PROSPETTOSINTETICOBILANCIODIPREVISIONE2019.pdf
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cerrina%20Monferrato/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cerrina%20Monferrato/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cerrina%20Monferrato/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cerrina%20Monferrato/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cerrina%20Monferrato/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cerrina%20Monferrato/2024/BILANCIO%20PREVENTIVO/BilancioPreventivo-2024-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

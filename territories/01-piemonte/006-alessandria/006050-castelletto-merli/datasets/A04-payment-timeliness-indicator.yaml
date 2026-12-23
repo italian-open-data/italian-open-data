@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: missing
+status: published
 holder: "Comune di Castelletto Merli"
 landing_page: https://www.comune.castellettomerli.al.it/Menu.aspx?IDDettaglio=180322
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Indicatoretempestivitpagamentipersito_011.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Indicatoretempestivitpagamentipersito_010.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.castellettomerli.al.it/portals/1686/SiscomArchivio/8/Indicatoretempestivitpagamenti1-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "The section exists in 'Amministrazione trasparente' (platform siscom) but lists no publication. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

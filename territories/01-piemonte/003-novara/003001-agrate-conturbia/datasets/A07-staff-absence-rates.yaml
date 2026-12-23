@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Agrate Conturbia"
 landing_page: https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2010-Q3"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/indennita-2010-pdf-1642-31-1-745869428177f520c88d3328d938dbc7
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/en-us/download/indennita-2010-pdf-1642-31-1-745869428177f520c88d3328d938dbc7
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/de-de/download/indennita-2010-pdf-1642-31-1-745869428177f520c88d3328d938dbc7
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 28 more publications whose title gives no period, e.g. 'tasso assenza gennaio.PDF'. Adapter note: 13 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Volpedo"
+landing_page: https://www.comune.volpedo.al.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.volpedo.al.it/it-it/download/rilevazione-assenze-presenze-dipendenti-anno-2025-500183-31-522-098e93b83af727f3046960252f5e4004
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.volpedo.al.it/it-it/download/rilevazione-assenze-presenze-dipendenti-anno-2024-434896-31-522-1999671155cfb6cc89164edf342d29ef
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.volpedo.al.it/it-it/download/rilevazione-assenze-dicembre-2023-364134-31-522-dfe4d9664225bf53ffb02e0959bb417f
+        declared_format: PDF
+      - url: https://www.comune.volpedo.al.it/it-it/download/rilevazione-assenze-novembre-2023-364133-31-522-de25b6c1142270cefc2d90e9d01da2dd
+        declared_format: PDF
+      - url: https://www.comune.volpedo.al.it/it-it/download/rilevazione-assenze-ottobre-2023-364132-31-522-ffe1530a01b8a8a58ed7f144e3a8f833
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

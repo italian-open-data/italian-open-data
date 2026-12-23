@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fontainemore"
+landing_page: https://www.comune.fontainemore.ao.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.fontainemore.ao.it/it-it/download/analisi-acqua-04-09-2025-468291-31-1259-91a39a19a824241b78b3600303e4e0ec
+        declared_format: PDF
+      - url: https://www.comune.fontainemore.ao.it/it-it/download/analisi-acqua-06-02-2025-468284-31-1259-f58f3fb993877817bcb32c77d6cd7278
+        declared_format: PDF
+      - url: https://www.comune.fontainemore.ao.it/it-it/download/analisi-acqua-09-04-2025-468285-31-1259-b1c74b677633c674a7d854c10b03b28d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

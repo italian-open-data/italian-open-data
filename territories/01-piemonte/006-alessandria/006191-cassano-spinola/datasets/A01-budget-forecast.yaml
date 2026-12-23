@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cassano Spinola"
+landing_page: https://www.comune.cassanospinola.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/tariffe-servizi-comunali-anno-2025-dgc-n-69-2024-86771-14-376-8870eb674debb5134477baa933a8aa0b
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/bilancio-2025-2027-gc-87307-14-376-b3d8725062d0a5b48a94e11dfed938e7
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/bilancio-2025-2027-nota-intregr-87308-14-376-174008b7df982442e1b0bbc13585ee81
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/bilancio-di-previsione-2024-2026-78708-14-376-a49051776cacff202f451fb4f88e7e7e
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/equilibri-di-bilancio-pdf-78709-14-376-cb9378a28ffc8d863829757746064bb7
+        declared_format: PDF
+      - url: https://www.comune.cassanospinola.al.it/it-it/download/entrate-pdf-78710-14-376-dfe4d218f045342497e38e1d4479d156
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Strevi"
+landing_page: https://www.comune.strevi.al.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.strevi.al.it/it-it/download/dgc-42-2023-adesione-all-avviso-e-impegno-redazione-peba-346215-31-502-8b69dbf783e8184e7d6c857d57c85066
+        declared_format: PDF
+      - url: https://www.comune.strevi.al.it/it-it/download/prgc-strevi-69534-9-502-26545faffef5fd1030594000cc0b602a
+        declared_format: PDF
+      - url: https://www.comune.strevi.al.it/it-it/download/nuova-delimitazione-buffer-zone-unesco-69535-9-502-b3aef33df45668ca16a532f6d9c9b132
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Carbonara Scrivia"
+landing_page: https://www.comune.carbonarascrivia.al.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/tassi-di-assenza-del-personale-anno-2026-terzo-trim-pdf-524192-31-364-33079894a0146ff098f12be9040aaaac
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/tassi-di-assenza-del-personale-anno-2026-secondo-trim-pdf-524191-31-364-ac14b5dbed78ea4d213ae120aa31cb5b
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.carbonarascrivia.al.it/it-it/download/tassi-di-assenza-del-personale-anno-2026-primo-trim-pdf-524190-31-364-eca2b49eab1b1a0720b82a6733488324
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'CCF09012015_0002.pdf [.pdf 723 Kb - 09/01/2015 ]'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

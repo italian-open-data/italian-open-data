@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Volpedo"
+landing_page: https://www.comune.volpedo.al.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.volpedo.al.it/it-it/download/bilancio-di-previsione-2026-2028-104257-14-522-f1d70bbdab92e825f1281cf3c4b3d118
+        declared_format: null
+      - url: https://www.comune.volpedo.al.it/it-it/download/deliberazione-n-19-del-16-12-2025-104258-14-522-6c63a1001fe6568702251fbe419fc4fb
+        declared_format: PDF
+      - url: https://www.comune.volpedo.al.it/it-it/download/nota-integrativa-104259-14-522-63c7ffce3642cebccb5465d3ff0e394d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.volpedo.al.it/it-it/download/bilancio-di-previsione-2025-2027-91380-14-522-34ce08d049f3a2885443063cf48951dd
+        declared_format: null
+      - url: https://www.comune.volpedo.al.it/it-it/download/deliberazione-n-23-del-16-12-2024-91381-14-522-87603ef464c48d356229c7b4eca7fb80
+        declared_format: PDF
+      - url: https://www.comune.volpedo.al.it/it-it/download/nota-integrativa-91382-14-522-6b2eeee9093f6c1fac82a1850548f46f
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.volpedo.al.it/it-it/download/bilancio-di-previsione-2024-2026-80160-14-522-ada369682a28d8318fc2d838cae4c071
+        declared_format: null
+      - url: https://www.comune.volpedo.al.it/it-it/download/deliberazione-n-20-del-19-12-2023-80161-14-522-49fb6b96ba1888a0da927dbfbfda2c0e
+        declared_format: PDF
+      - url: https://www.comune.volpedo.al.it/it-it/download/nota-integrativa-80162-14-522-e264db3d6dfb9bac640e5b82061879ee
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

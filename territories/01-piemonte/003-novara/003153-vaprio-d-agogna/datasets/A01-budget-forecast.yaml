@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Vaprio D'Agogna"
 landing_page: https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vapriodagogna.no.it/it-it/download/previsione-entrata-in-base-al-piano-dei-conti-97499-14-83-cb89e076705f8291977b71ace4c1fc53
+        declared_format: PDF
+      - url: https://www.comune.vapriodagogna.no.it/it-it/download/previsione-spesa-in-base-al-piano-dei-conti-97500-14-83-bd5b6e4912960ad0b30d2aa8f0187976
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vapriodagogna.no.it/it-it/download/previsione-entrata-in-base-al-piano-dei-conti-87360-14-83-e8bd774ccc7e4bd734a4c18a05be1f9f
+        declared_format: PDF
+      - url: https://www.comune.vapriodagogna.no.it/it-it/download/previsione-spesa-in-base-al-piano-dei-conti-87361-14-83-59e480513a1acdad8c4f5fecb726a882
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vapriodagogna.no.it/it-it/download/previsione-entrata-in-base-al-piano-dei-conti-78526-14-83-43c3fda607fb31922e0ddd456ed9723b
+        declared_format: PDF
+      - url: https://www.comune.vapriodagogna.no.it/it-it/download/previsione-spesa-in-base-al-piano-dei-conti-78527-14-83-ccd2ab37fd923c87e1f089163df96ed4
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 6 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

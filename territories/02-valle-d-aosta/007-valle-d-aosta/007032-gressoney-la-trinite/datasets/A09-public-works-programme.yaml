@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gressoney-la-trinite'"
+landing_page: https://www.comune.gressoneylatrinite.ao.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/dup-2025-2027-442489-31-1260-a63ba8b170a50d917f6f6ce47afa5fb8
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/dup-2024-2026-442490-31-1260-f370a1e0bf2520e5f9e1f10c31f7c46e
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/deliberazione-della-giunta-comunale-n-141-in-data-12-12-2022-285794-31-1260-103cfe47985dcc25899c11f3fe9f020b
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/programma-triennale-285796-31-1260-33c30cecbb39bb0bf4e59e116ce952de
+        declared_format: PDF
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/programma-triennale-1-variazione-316456-31-1260-20c91a3a150e371b0277c2ac15bb273a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

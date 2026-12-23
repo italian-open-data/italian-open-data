@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Garbagna"
+landing_page: https://www.comune.garbagna.al.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.garbagna.al.it/it-it/download/delibera-cc-19-2023-386133-31-413-1c438619847945ed0ed7625274c2b14f
+        declared_format: PDF
+      - url: https://www.comune.garbagna.al.it/it-it/download/2-garbagna-perimetrazioni-2-jpg-516150-31-413-1bdb7b3b7cc8fdd7eb37d9e8ff37545d
+        declared_format: null
+      - url: https://www.comune.garbagna.al.it/it-it/download/2-garbagna-perimetrazioni-jpg-516151-31-413-b4b1cf5f545e360d8ec943af7cb13d95
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

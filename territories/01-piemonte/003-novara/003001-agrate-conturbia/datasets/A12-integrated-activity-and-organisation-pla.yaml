@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Agrate Conturbia"
 landing_page: https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/piao-2026-2028-pdf-507269-31-1-ac063e44915bab91e880788f55727d28
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/en-us/download/piao-2026-2028-pdf-507269-31-1-ac063e44915bab91e880788f55727d28
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/fr-fr/download/piao-2026-2028-pdf-507269-31-1-ac063e44915bab91e880788f55727d28
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/piao-aggiornato-2025-pdf-507266-31-1-547b0f53353436c766586e71f9ca9d4f
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/en-us/download/piao-aggiornato-2025-pdf-507266-31-1-547b0f53353436c766586e71f9ca9d4f
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/de-de/download/piao-aggiornato-2025-pdf-507266-31-1-547b0f53353436c766586e71f9ca9d4f
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/1-piao-2024-enti-con-meno-di-50-dipendenti-definitivo-pdf-366062-31-1-d7dce5237295d7b640170d849536927d
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/all-1-piao-2024-2026-pdf-366064-31-1-5a9745fe28bd8bacc60f292c96be5a5e
+        declared_format: PDF
+      - url: https://www.comune.agrateconturbia.no.it/it-it/download/all-2-piao-2024-2026-pdf-366065-31-1-47dbe550dbb2e9f6a99e92dd2771359d
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-22
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 41 older or minor subsections not read; 75 older or minor subsections not read; 25 older or minor subsections not read. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

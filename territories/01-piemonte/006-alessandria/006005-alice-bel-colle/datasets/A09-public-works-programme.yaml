@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alice Bel Colle"
+landing_page: https://www.comune.alicebelcolle.al.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.alicebelcolle.al.it/it-it/download/programma-triennale-opere-pubbliche-2026-2028-526331-31-339-51af986758d72f7a970475a52ae7a23c
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alicebelcolle.al.it/it-it/download/programma-triennale-opere-pubbliche-2025-2027-526329-31-339-94b317fbea78557e5f39a3d3c5be9c9d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alicebelcolle.al.it/it-it/download/programma-triennale-opere-pubbliche-2024-2026-526325-31-339-7ff209b6c374de2bba95f2f882b505e8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

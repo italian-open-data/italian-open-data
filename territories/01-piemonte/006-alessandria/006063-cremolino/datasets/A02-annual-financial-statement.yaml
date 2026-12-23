@@ -17,6 +17,10 @@ editions:
     distributions:
       - url: https://www.comune.cremolino.al.it/portals/1967/SiscomArchivio/8/PRCC-2026-00011-A10.pdf
         declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cremolino/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Cremolino/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
   - period: "2024"
     distributions:
       - url: https://www.comune.cremolino.al.it/portals/1967/SiscomArchivio/8/GC%2012_2025%20Approvazione%20rendiconto%202024_001.pdf
@@ -28,5 +32,5 @@ editions:
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-19
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'Approvazione Conto del Bilancio'. Proposed by iod discover on 2026-12-19: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'Approvazione Conto del Bilancio'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

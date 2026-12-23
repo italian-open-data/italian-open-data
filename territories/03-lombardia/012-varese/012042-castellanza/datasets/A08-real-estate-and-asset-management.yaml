@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellanza"
+landing_page: https://www.comune.castellanza.va.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.castellanza.va.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/Ammninistrazione_auto/patrimonio-indisponibile-anni-2019-2020-2021-202222-25568_50cb513121b2219d334013b36601cb04_1728143903.pdf
+        declared_format: PDF
+      - url: https://www.comune.castellanza.va.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/Ammninistrazione_auto/patrimonio-disponibile-anni-2019-2020-2021-202222-57948_22a2346862214568e47c99b0774f22a0_1728143908.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 1 periods are listed. 6 more publications whose title gives no period, e.g. 'Patrimonio indisponibile al 31.10.2016'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

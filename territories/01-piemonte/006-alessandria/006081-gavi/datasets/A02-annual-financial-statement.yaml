@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gavi"
+landing_page: https://www.comune.gavi.al.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.gavi.al.it/it-it/download/approvazione-riaccertamento-ordinario-dei-residui-attivi-e-passivi-al-31-dicembre-2025-ai-sensi-dell-102323-14-415-2d848bea74ce867d48296e949ade744f
+        declared_format: PDF
+      - url: https://www.comune.gavi.al.it/it-it/download/rendiconto-e-f-2025-32-2026-allegato-a-accertamenti-e-impegni-reimputati-102325-14-415-03e846696edc8f33bdb6dbfe85516992
+        declared_format: PDF
+      - url: https://www.comune.gavi.al.it/it-it/download/rendiconto-e-f-2025-32-2026-allegato-b-variazioni-fpv-102326-14-415-1eeff7a1996aa8d62eda306b6fad1c70
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castellazzo Bormida"
+landing_page: https://www.comune.castellazzobormida.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/2-trim-2026-tempi-pag-e-stock-debito-docx-507262-31-381-e2ba9f0aa5710834b657ff065308b020
+        declared_format: DOCX
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/1-trim-2026-tempi-pag-e-stock-debito-docx-487876-31-381-58fd79817d9461365cb2586b861dd45b
+        declared_format: DOCX
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.castellazzobormida.al.it/it-it/download/4-trim-2025-tempi-pag-e-stock-debito-docx-479025-31-381-eaa108283a000a0c63b8cefd771adbf0
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Informativa ai creditori.pdf · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

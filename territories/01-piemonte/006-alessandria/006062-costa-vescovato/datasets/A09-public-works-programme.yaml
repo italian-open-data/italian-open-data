@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Costa Vescovato"
+landing_page: https://www.comune.costavescovato.al.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.costavescovato.al.it/it-it/download/programma-triennale-opere-pubbliche-2023-2025-estratto-dal-dup-484444-31-396-4a73499a4dee775444f4dd49eaea0df2
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.costavescovato.al.it/it-it/download/programma-triennale-opere-pubbliche-2022-2024-estratto-dal-dup-484443-31-396-a486f7862f03d114cf997aa30e373ab1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Adapter note: the section only links elsewhere: dati.anticorruzione.it, www.servizipubblicaamministrazione.it. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

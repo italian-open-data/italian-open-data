@@ -3,14 +3,26 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Morbello"
+landing_page: https://www.comune.morbello.al.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.morbello.al.it/it-it/download/mappatura-analisi-del-rischio-489880-31-444-37148781ab9bf76f21ade2d912184338
+        declared_format: PDF
+      - url: https://www.comune.morbello.al.it/it-it/download/piao-2026-2028-489866-31-444-47f0e2fb8369c60e91fa9544b4171422
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.morbello.al.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2025-2027-431295-31-444-d82d563c2a1548a4b53566e40fec8803
+        declared_format: PDF
+      - url: https://www.comune.morbello.al.it/it-it/download/piao-2025-2027-492550-31-444-f6fc0b39f5a744fba30ab772c495e70d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

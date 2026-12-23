@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villaromagnano"
+landing_page: https://www.comune.villaromagnano.al.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/acustica-513164-31-520-56214becb213e3949c19cf00e1f399c1
+        declared_format: PDF
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/pianificazione-e-governo-del-territorio-prg-513163-31-520-160dbc37feebf21b6aef5279fbbf1964
+        declared_format: ZIP
+      - url: https://www.comune.villaromagnano.al.it/it-it/download/acustica-513161-31-520-0b7bb0f2dc50b99eb8a46a1abad8e12f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villanova Monferrato"
+landing_page: https://www.comune.villanovamonferrato.al.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019-Q1"
+    distributions:
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/presenze-assenze2019-1-trimestre-133375-31-519-7498fcbb470023a480ecb130a0f1d8e0
+        declared_format: PDF
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/presenze-assenze2018-4-trimestre-133372-31-519-fb2a65dfa23c01f44bc54ac42fbc372d
+        declared_format: PDF
+  - period: "2018-Q3"
+    distributions:
+      - url: https://www.comune.villanovamonferrato.al.it/it-it/download/presenze-assenze2018-3-trimestre-133370-31-519-a20842df2f752cb02d1b832a586924bb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gressoney-la-trinite'"
+landing_page: https://www.comune.gressoneylatrinite.ao.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/nota-informativa-di-verifica-dei-debiti-e-crediti-reciproci-ai-sensi-art-11-c-6-lett-j-d-lgs-118-95752-14-1260-88820a163b114109000c881ee679e5f0
+        declared_format: null
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/nota-informativa-di-verifica-dei-debiti-e-crediti-reciproci-art-11-c-6-lett-j-d-lgs-118-2011-e-ss-95751-14-1260-3df09fc4370cf82144d83352d562d637
+        declared_format: null
+      - url: https://www.comune.gressoneylatrinite.ao.it/it-it/download/nota-informativa-di-verifica-dei-debiti-e-crediti-reciproci-ai-sensi-art-11-c-6-lett-j-d-lgs-118-95749-14-1260-b83b495c56fb15d1f380c81caadc6566
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

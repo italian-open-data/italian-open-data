@@ -9,14 +9,32 @@ landing_page: https://www.comune.alluvionipiovera.al.it/Menu?IDDettaglio=218855
 license: null
 documented: false
 editions:
-  - period: "2022"
+  - period: "2026"
     distributions:
-      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/DGC%2050_001.pdf
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/PIAO%202026%20_2028_Alluvioni_Piovera.pdf
         declared_format: PDF
-      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/ALLEGATO%20A_002.pdf
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/231%20Allegato%20Unico%20Mappa%20della%20trasparenza%202026.pdf
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/All1%20Obiettivi%20Performance%20Alluvioni%20Piovera%202026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/_2025-000365-1.PDF
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/_2025-000365-2.PDF
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/PIAO-2025-2027-AlluvioniPiovera.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/Allegato%20A%20-%20Mappatura%20analisi%20del%20rischio%20e%20misure%20Alluvioni.pdf
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/DGC-20-2024-Approvazione-PIAO-2024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.alluvionipiovera.al.it/portals/1816/SiscomArchivio/8/PIAO%202024-2026%20Alluvioni.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 1 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Allegato A - Mappatura analisi del rischio e misure Alluvioni · PIAO'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

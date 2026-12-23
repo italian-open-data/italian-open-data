@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castelnuovo Bormida"
+landing_page: https://www.comune.castelnuovobormida.al.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.castelnuovobormida.al.it/it-it/download/nessuna-pdf-33823-122-386-5ec11b907a7fb2c2c1d8c1daae0f9257
+        declared_format: PDF
+      - url: https://www.comune.castelnuovobormida.al.it/it-it/download/tav-12-1-5000-def-80390-9-386-e3fd086dba3c98ac318523d1fa943d35
+        declared_format: null
+      - url: https://www.comune.castelnuovobormida.al.it/it-it/download/nta-var-prg-art-17-c5-def-80389-9-386-d995201e60c612d0323626b5725d9349
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

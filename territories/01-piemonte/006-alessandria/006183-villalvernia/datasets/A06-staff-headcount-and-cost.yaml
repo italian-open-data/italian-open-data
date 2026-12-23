@@ -3,14 +3,38 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Villalvernia"
+landing_page: https://www.comune.villalvernia.al.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.villalvernia.al.it/it-it/download/dup-2026-2028-486501-31-517-2e92f6b62308fa2e03af11764b2148be
+        declared_format: PDF
+      - url: https://www.comune.villalvernia.al.it/it-it/download/dup-2026-2028-nota-di-aggiornamento-486500-31-517-3b036cee9c2bbf71eb5b30fdfdf8d0d0
+        declared_format: PDF
+      - url: https://www.comune.villalvernia.al.it/it-it/download/avviso-di-consultazione-2026-2028-466613-31-517-f514b5254c7b04f0d94816fe6dd31bb4
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.villalvernia.al.it/it-it/download/dups-2025-2027-423577-31-517-9b1c7128d813704f1b733bdf2349a17c
+        declared_format: PDF
+      - url: https://www.comune.villalvernia.al.it/it-it/download/dgc-16-2025-piao-2025-2027-approvazione-459611-31-517-928a607251727edc2199161900d06dc5
+        declared_format: PDF
+      - url: https://www.comune.villalvernia.al.it/it-it/download/piao-2025-2027-459612-31-517-e4e1cc85dfc1bf273b9a3f15e8c0e637
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.villalvernia.al.it/it-it/download/dup-2024-2026-359655-31-517-20ed4669b1f2930aebb0ec19d34160ae
+        declared_format: PDF
+      - url: https://www.comune.villalvernia.al.it/it-it/download/dgc-18-2024-piao-2024-2026-approvazione-430252-31-517-a5648b972f7de53a5c93eec433758abe
+        declared_format: PDF
+      - url: https://www.comune.villalvernia.al.it/it-it/download/piao-2024-2026-430253-31-517-f185b073d56273d1397f2a84a6e8bdd2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Avviso consultazione · PIAO · Link per consultazione PIAO'. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

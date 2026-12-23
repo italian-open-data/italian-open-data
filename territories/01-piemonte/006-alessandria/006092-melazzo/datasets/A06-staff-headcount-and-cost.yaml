@@ -9,28 +9,30 @@ landing_page: https://www.comune.melazzo.al.it/Menu?IDDettaglio=213756
 license: null
 documented: false
 editions:
-  - period: "2024"
+  - period: "2027"
     distributions:
-      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/gc-2024-00027.pdf
+      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202027-2029_Melazzo.pdf
         declared_format: PDF
-      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/GC-2024-00027-A1.pdf
-        declared_format: PDF
-      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/modello_2024_C_4220_1_RALN%202.pdf
-        declared_format: PDF
-  - period: "2023"
+      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202027-2029_Melazzo.docx
+        declared_format: DOCX
+  - period: "2026"
     distributions:
-      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/gc-2023-00003.pdf
+      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Avviso%20pubblico%20aggiornamento%20PIAO%202026-2028_Melazzo.pdf
         declared_format: PDF
-      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/gc-2023-00044.pdf
+      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Modulo%20proposte%20e%20osservazioni%20-%20PIAO%202026-2028_Melazzo.docx
+        declared_format: DOCX
+      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Delibera%20Approvazione%20PIAO%202026-2028_001.PDF
         declared_format: PDF
-      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/GC-2023-00003-A1%20calcolo%20capacit%20assunzionale.pdf
-        declared_format: PDF
-  - period: "2022"
+  - period: "2025"
     distributions:
-      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/modello_2022_C_4220_1_RALN%202.pdf
+      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/Delibera%20Approvazione%20PIAO%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/PIAO%202025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.melazzo.al.it/portals/1784/SiscomArchivio/8/PIAO%20SOTTOSEZIONE%20RISCHI%20CORRUTTIVI%20E%20TRASPARENZA%202025%20-%202027.pdf
         declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-21
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-21: not reviewed by a person yet."
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

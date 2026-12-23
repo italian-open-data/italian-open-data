@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oviglio"
+landing_page: https://www.comune.oviglio.al.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/indicatore-trimestrale-di-tempestivita-dei-pagamenti-3-trim-2026-pdf-518745-31-456-db3f529ab30539a83cdd7464fecd404b
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/indicatore-trimestrale-di-tempestivita-dei-pagamenti-2-trim-2026-pdf-504753-31-456-e0979a16cb3d27574bb6d29f8cbe596b
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.oviglio.al.it/it-it/download/indicatore-trimestrale-di-tempestivita-dei-pagamenti-1-trim-2026-pdf-504748-31-456-a7a5f523da7a72071341baaf4429d260
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

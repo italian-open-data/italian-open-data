@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sale"
+landing_page: https://www.comune.sale.al.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sale.al.it/it-it/download/piano-triennale-opere-pubbliche2026-2028-pdf-509588-31-485-b6f52571eb2bbdabbd2019bc0d95dd55
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/esame-ed-approvazione-documento-unico-di-programmazione-2026-2028-511538-31-485-e9a8105485dacc4beeb0f1b641a3ece4
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/piano-triennale-opere-pubbliche2026-2028-pdf-509597-31-485-f4f1f78ee44a6a6ebe9c6740a96b2539
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sale.al.it/it-it/download/esame-ed-approvazione-nota-di-aggiornamento-al-documento-unico-di-programmazione-semplificato-dups-511532-31-485-72a70f4bd55a83e1b89fc1cbac2cc727
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/piano-triennale-op-pub-2025-2027-sale-pdf-512197-31-485-69ca3ff3822fbfaf776644f200e4b805
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sale.al.it/it-it/download/piano-triennale-opere-pubbliche-2024-2026-pdf-509590-31-485-42ce70f2185d68c30784ffe8edb9e590
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/piano-triennale-opere-pubbliche-2024-2026-pdf-509587-31-485-f7c1407158eb0d69c973710462e2a74d
+        declared_format: PDF
+      - url: https://www.comune.sale.al.it/it-it/download/piano-triennale-opere-pubbliche-2024-2026-pdf-509586-31-485-07ca6d086e832e297ae0393e1902411d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-22
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-22: not reviewed by a person yet."

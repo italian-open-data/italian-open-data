@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:25:59+00:00",
+  "updated_at": "2026-12-22T21:38:40+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
@@ -20704,47 +20704,448 @@
     {
       "istat_code": "001020",
       "name": "Banchette",
-      "platform": "siscom",
-      "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglioPagina=28904\u0026Portale=10022",
-      "discovered_at": "2026-12-22T08:44:16+00:00",
-      "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
-      "reason": "incomplete",
-      "failures": 6,
-      "reader_version": 5,
+      "platform": "section-index",
+      "transparency_url": "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente",
+      "discovered_at": "2026-12-22T21:38:52+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
+          ],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "delibera di approvazione bilancio di previsione 2021 - 2023 [.pdf 128,46 Kb - 04/05/2021 ]",
+                  "published_on": "2021-05-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/delibera-di-approvazione-bilancio-di-previsione-2021-2023-47993-14-915-92a4cfed25442b2393f7884958c9fe00",
+                      "name": "delibera di approvazione bilancio di previsione 2021 - 2023 [.pdf 128,46 Kb - 04/05/2021 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DUP 2021 2023 approvato dal C.C. [.pdf 168,42 Kb - 06/05/2021 ]",
+                  "published_on": "2021-05-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/dup-2021-2023-approvato-dal-c-c-48146-14-915-5621c64621c0ff088b4811cfa7f925a7",
+                      "name": "DUP 2021 2023 approvato dal C.C. [.pdf 168,42 Kb - 06/05/2021 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA DI APPROVAZIONE DEL BILANCIO DI PREVISIONE 2020 2022 [.pdf 78,06 Kb - 08/01/2020 ]",
+                  "published_on": "2020-01-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/delibera-di-approvazione-del-bilancio-di-previsione-2020-2022-34248-14-915-f983f264cf61e57671c05b9c29ea0ea1",
+                      "name": "DELIBERA DI APPROVAZIONE DEL BILANCIO DI PREVISIONE 2020 2022 [.pdf 78,06 Kb - 08/01/2020 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATI AL BILANCIO DI PREVISIONE 2020 2022 [.rar 1,04 Mb - 08/01/2020 ]",
+                  "published_on": "2020-01-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegati-al-bilancio-di-previsione-2020-2022-34249-14-915-d315375aadfeea240426c4c81ed655c2",
+                      "name": "ALLEGATI AL BILANCIO DI PREVISIONE 2020 2022 [.rar 1,04 Mb - 08/01/2020 ]"
+                    }
+                  ]
+                },
+                {
+                  "title": "NOTA INTEGRATIVA AL BILANCIO DI PREVISIONE 2020 2022 [.pdf 7,64 Mb - 08/01/2020 ]",
+                  "published_on": "2020-01-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2020-2022-34250-14-915-598ad7f9470f70a40ee3e2e82cc30d76",
+                      "name": "NOTA INTEGRATIVA AL BILANCIO DI PREVISIONE 2020 2022 [.pdf 7,64 Mb - 08/01/2020 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PARERE DEL REVISIORE SUL BILANCIO DI PREVISIONE 2020 2022 [.pdf 1022,38 Kb - 08/01/2020 ]",
+                  "published_on": "2020-01-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/parere-del-revisiore-sul-bilancio-di-previsione-2020-2022-34251-14-915-11dfc0a86157af7e63478d273690ede7",
+                      "name": "PARERE DEL REVISIORE SUL BILANCIO DI PREVISIONE 2020 2022 [.pdf 1022,38 Kb - 08/01/2020 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DOCUMENTO UNICO DI PROGRAMMAZIONE 2020-2022 [.pdf 4,65 Mb - 18/12/2019 ]",
+                  "published_on": "2019-12-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/documento-unico-di-programmazione-2020-2022-33925-14-915-0f94f6df53c449b12963ab7188987bd3",
+                      "name": "DOCUMENTO UNICO DI PROGRAMMAZIONE 2020-2022 [.pdf 4,65 Mb - 18/12/2019 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DELIBERA DEL CONSIGLIO COMUNALE DI APPROVAZIONE BILANCIO DI PREVISIONE 2019 2021 [.pdf 55,04 Kb - 25/02/2019 - 03/04/2019 ]",
+                  "published_on": "2019-02-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/delibera-del-consiglio-comunale-di-approvazione-bilancio-di-previsione-2019-2021-27104-14-915-062e38ae96d4cb6b5bf3d3240f6ffa51",
+                      "name": "DELIBERA DEL CONSIGLIO COMUNALE DI APPROVAZIONE BILANCIO DI PREVISIONE 2019 2021 [.pdf 55,04 Kb - 25/02/2019 - 03/04/2019 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATI AL BILANCIO DI PREVISIONE 2019 2021 APPROVATO DAL CONSIGLIO COMUNALE [.zip 1,06 Mb - 25/02/2019 ]",
+                  "published_on": "2019-02-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegati-al-bilancio-di-previsione-2019-2021-approvato-dal-consiglio-comunale-27105-14-915-9759d059ca9bcc1ce9d2f91888115aa3",
+                      "name": "ALLEGATI AL BILANCIO DI PREVISIONE 2019 2021 APPROVATO DAL CONSIGLIO COMUNALE [.zip 1,06 Mb - 25/02/2019 ]",
+                      "format": "ZIP"
+                    }
+                  ]
+                },
+                {
+                  "title": "NOTA INTEGRATIVA AL BILANCIO DI PREVISIONE 2019 2021 [.doc 409,5 Kb - 25/02/2019 ]",
+                  "published_on": "2019-02-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2019-2021-27106-14-915-70287d1f24acefc963b4d9335b62ff83",
+                      "name": "NOTA INTEGRATIVA AL BILANCIO DI PREVISIONE 2019 2021 [.doc 409,5 Kb - 25/02/2019 ]",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "PARERE DEL REVISORE SU BILANCIO DI PREVISIONE 2019 2021 [.pdf 1,09 Mb - 03/04/2019 ]",
+                  "published_on": "2019-04-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/parere-del-revisore-su-bilancio-di-previsione-2019-2021-28828-14-915-ec845f633e493cc24eabc095a1e90249",
+                      "name": "PARERE DEL REVISORE SU BILANCIO DI PREVISIONE 2019 2021 [.pdf 1,09 Mb - 03/04/2019 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DOCUMENTO UNICO DI PROGRAMMAZIONE 2019 2021 [.pdf 5,17 Mb - 25/02/2019 ]",
+                  "published_on": "2019-02-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/documento-unico-di-programmazione-2019-2021-27110-14-915-0abdfd2bc56551ac16905d4c059f7cf7",
+                      "name": "DOCUMENTO UNICO DI PROGRAMMAZIONE 2019 2021 [.pdf 5,17 Mb - 25/02/2019 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "5 older or minor subsections not read"
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
+          ],
+          "editions": [
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "delibera di approvazione del rendiconto dell\u0027anno 2019 [.pdf 82,16 Kb - 13/11/2020 ]",
+                  "published_on": "2020-11-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/delibera-di-approvazione-del-rendiconto-dell-anno-2019-43234-14-915-da08395c289dec0308666cd3c042a7e4",
+                      "name": "delibera di approvazione del rendiconto dell\u0027anno 2019 [.pdf 82,16 Kb - 13/11/2020 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegati alla delibera di approvzione del rendiconto dell\u0027anno 2019 [.zip 7,29 Mb - 13/11/2020 ]",
+                  "published_on": "2020-11-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegati-alla-delibera-di-approvzione-del-rendiconto-dell-anno-2019-43235-14-915-183326403232685e1e989e009a7b8783",
+                      "name": "allegati alla delibera di approvzione del rendiconto dell\u0027anno 2019 [.zip 7,29 Mb - 13/11/2020 ]",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2018",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "delibera di approvazione rendiconto 2018 [.pdf 161,57 Kb - 23/05/2019 ]",
+                  "published_on": "2019-05-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/delibera-di-approvazione-rendiconto-2018-31479-14-915-76eca9b141a4909a686e52b86f663bd7",
+                      "name": "delibera di approvazione rendiconto 2018 [.pdf 161,57 Kb - 23/05/2019 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegati rendiconto 2018 [.zip 1,81 Mb - 23/05/2019 ]",
+                  "published_on": "2019-05-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegati-rendiconto-2018-31480-14-915-963efca470a5c24847d2e6e34d08b8a4",
+                      "name": "allegati rendiconto 2018 [.zip 1,81 Mb - 23/05/2019 ]",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2017",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera approvazione rendiconto 2017 [.pdf 148,83 Kb - 22/02/2019 ]",
+                  "published_on": "2019-02-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/delibera-approvazione-rendiconto-2017-27047-14-915-5a221dce53b55fd69659a1889c24700b",
+                      "name": "Delibera approvazione rendiconto 2017 [.pdf 148,83 Kb - 22/02/2019 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegati al rendiconto 2017 [.zip 6,47 Mb - 22/02/2019 ]",
+                  "published_on": "2019-02-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegati-al-rendiconto-2017-27048-14-915-0abcae81186c78c0a20fa1b159045cca",
+                      "name": "Allegati al rendiconto 2017 [.zip 6,47 Mb - 22/02/2019 ]",
+                      "format": "ZIP"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "5 older or minor subsections not read"
         },
         {
           "dataset": "A03",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "III trimestre 2026 [.xlsx 178,35 Kb - 09/10/2026 ] \u00B7 Dati sui pagamenti anno 2026",
+                  "published_on": "2026-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/iii-trimestre-2026-519401-31-915-3875bf105c449029438d2c9a60850203",
+                      "name": "III trimestre 2026 [.xlsx 178,35 Kb - 09/10/2026 ]",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "II trimestre 2026 [.xlsx 172,37 Kb - 09/10/2026 ] \u00B7 Dati sui pagamenti anno 2026",
+                  "published_on": "2026-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/ii-trimestre-2026-519400-31-915-0c4d960e1b7551e6608dcd4f5c1b6192",
+                      "name": "II trimestre 2026 [.xlsx 172,37 Kb - 09/10/2026 ]",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "I trimestre [.xlsx 17,62 Kb - 10/06/2026 - 09/10/2026 ] \u00B7 Dati sui pagamenti anno 2026",
+                  "published_on": "2026-06-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/i-trimestre-496315-31-915-ab88f7e067dd9a548ca69ddde4c46f32",
+                      "name": "I trimestre [.xlsx 17,62 Kb - 10/06/2026 - 09/10/2026 ]",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Primo trimestre [.pdf 47,54 Kb - 10/06/2026 ]",
+            "Primo trimestre [.pdf 49,43 Kb - 10/06/2026 ]",
+            "Secondo trimestre [.pdf 51,78 Kb - 10/06/2026 ]",
+            "Terzo trimestre [.pdf 43,7 Kb - 10/06/2026 ]",
+            "Quarto trimestre [.pdf 56,15 Kb - 10/06/2026 ]",
+            "Primo trimestre [.pdf 46,53 Kb - 10/06/2026 ]",
+            "Secondo trimestre [.pdf 44,53 Kb - 10/06/2026 ]",
+            "Terzo trimestre [.pdf 44,63 Kb - 10/06/2026 ]",
+            "Quarto trimestre [.pdf 49,86 Kb - 10/06/2026 ]",
+            "Primo trimestre [.pdf 44,83 Kb - 10/06/2026 ]",
+            "Secondo trimestre [.pdf 48,72 Kb - 10/06/2026 ]",
+            "Terzo trimestre [.pdf 46,29 Kb - 10/06/2026 ]",
+            "Quarto trimestre [.pdf 49,23 Kb - 10/06/2026 ]"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti"
+          ],
+          "editions": [
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "IV trimestre 2025 [.pdf 174,96 Kb - 30/01/2026 ]",
+                  "published_on": "2026-01-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/iv-trimestre-2025-476297-31-915-8d9885551276d763a0f3c8ebecff9d77",
+                      "name": "IV trimestre 2025 [.pdf 174,96 Kb - 30/01/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "III trimestre 2025 [.pdf 124,74 Kb - 31/10/2025 ]",
+                  "published_on": "2025-10-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/iii-trimestre-2025-464204-31-915-a0bae0f2e64bd588c3843e3e4a38d9d3",
+                      "name": "III trimestre 2025 [.pdf 124,74 Kb - 31/10/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "II trimestre 2025 [.pdf 124,62 Kb - 21/08/2025 ]",
+                  "published_on": "2025-08-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/ii-trimestre-2025-457171-31-915-4442fb5f9596abb79ce464c97db0e8eb",
+                      "name": "II trimestre 2025 [.pdf 124,62 Kb - 21/08/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Documento [.pdf 48,74 Kb - 19/05/2022 ]",
+            "Documento [.pdf 41,27 Kb - 19/05/2022 ]"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
@@ -20759,66 +21160,942 @@
         },
         {
           "dataset": "A06",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica"
+          ],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2024 [.pdf 156,39 Kb - 25/05/2026 ] \u00B7 Conto annuale del personale",
+                  "published_on": "2026-05-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/anno-2024-491124-31-915-b4ad32d0a4d7c359b9d1ebeb016c4f2a",
+                      "name": "Anno 2024 [.pdf 156,39 Kb - 25/05/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2023 [.pdf 34,76 Kb - 30/05/2025 ] \u00B7 Costo personale tempo indeterminato",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/anno-2023-444439-31-915-cad09dc27832ca28f3ebd448f057a61f",
+                      "name": "Anno 2023 [.pdf 34,76 Kb - 30/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Anno 2023 [.pdf 89,38 Kb - 30/05/2025 ]",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/anno-2023-444420-31-915-c0c87d3115a92002d5626cd3de9c4483",
+                      "name": "Anno 2023 [.pdf 89,38 Kb - 30/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2022 [.pdf 37,35 Kb - 30/05/2025 ]",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/anno-2022-444437-31-915-95e40f883db97617708e67cdaebe7471",
+                      "name": "Anno 2022 [.pdf 37,35 Kb - 30/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Anno 2022 [.pdf 91,65 Kb - 30/05/2025 ]",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/anno-2022-444418-31-915-62a142e65e17e0121f96171fc38a5a85",
+                      "name": "Anno 2022 [.pdf 91,65 Kb - 30/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Dotazione organica al 31.12.2025 [.pdf 17,06 Kb - 05/05/2026 ]",
+            "Dotazione organica al 31.12.2024 [.pdf 29,12 Kb - 30/05/2025 ]",
+            "Dotazione organica al 31.12.2023 [.pdf 36,33 Kb - 30/05/2025 ]"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza"
+          ],
+          "editions": [
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Primo trimestre [.pdf 43,98 Kb - 25/05/2026 ] \u00B7 Tassi di assenza anno 2026",
+                  "published_on": "2026-05-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/primo-trimestre-491138-31-915-f3ecc879456a9ebaecf44cc76068e222",
+                      "name": "Primo trimestre [.pdf 43,98 Kb - 25/05/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2025 [.pdf 58,29 Kb - 25/05/2026 ]",
+                  "published_on": "2026-05-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/anno-2025-491137-31-915-c16027046f970f59d0fb56aa89daac75",
+                      "name": "Anno 2025 [.pdf 58,29 Kb - 25/05/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Anno 2024 [.pdf 58,61 Kb - 30/05/2025 ]",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/anno-2024-444501-31-915-bf759bcb67f2a2a3086ecc03b2bd008e",
+                      "name": "Anno 2024 [.pdf 58,61 Kb - 30/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "3 older or minor subsections not read"
         },
         {
           "dataset": "A08",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare"
+          ],
+          "editions": [
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio immobiliare 2013 [.pdf 233,98 Kb - 22/02/2019 ]",
+                  "published_on": "2019-02-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/patrimonio-immobiliare-2013-125737-31-915-4d72466f5a2b89f522185c404227f0b4",
+                      "name": "Patrimonio immobiliare 2013 [.pdf 233,98 Kb - 22/02/2019 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Elenco immobili al 31.12.2023 [.pdf 41,22 Kb - 31/05/2024 ]",
+            "Patrimonio immobiliare [.pdf 38,76 Kb - 26/05/2021 ]",
+            "Avviso preventivo relativa a procedura acquisto area ativa attestazione [.pdf 480,67 Kb - 22/02/2019 ]",
+            "Avviso preventivo relativa a procedura acquisto area ativa [.doc 75 Kb - 22/02/2019 ]",
+            "Avviso preventivo relativa a procedura acquisto area ativa contratto [.pdf 91,38 Kb - 22/02/2019 ]"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture",
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche"
+          ],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale lavori pubblici 2023/2025 [.pdf 27,32 Kb - 27/06/2023 ]",
+                  "published_on": "2023-06-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2023-2025-324061-31-915-6a53a67b3d107a46adaae75f81ec2f54",
+                      "name": "Programma triennale lavori pubblici 2023/2025 [.pdf 27,32 Kb - 27/06/2023 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale lavori pubblici 2023-2025 [.pdf 27,32 Kb - 27/06/2023 ] \u00B7 Programma triennale opere pubbliche 2023/2025",
+                  "published_on": "2023-06-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2023-2025-324170-31-915-a98f638efbcf80ffcfba5845198760be",
+                      "name": "Programma triennale lavori pubblici 2023-2025 [.pdf 27,32 Kb - 27/06/2023 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale lavori pubblici 2022-2024 [.pdf 32,43 Kb - 13/06/2023 ] \u00B7 Programma triennale lavori pubblici 2022/2024",
+                  "published_on": "2023-06-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2022-2024-319386-31-915-c65efdd9f54707686e26d39736c1455b",
+                      "name": "Programma triennale lavori pubblici 2022-2024 [.pdf 32,43 Kb - 13/06/2023 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale lavori pubblici 2022-2024 [.pdf 32,43 Kb - 27/06/2023 ] \u00B7 Programma triennale opere pubbliche 2022/2024",
+                  "published_on": "2023-06-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2022-2024-324167-31-915-a2a3260e3ac6be6729af59d71711cfd6",
+                      "name": "Programma triennale lavori pubblici 2022-2024 [.pdf 32,43 Kb - 27/06/2023 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale lavori pubblici 2021- 2023 [.pdf 177,12 Kb - 13/05/2021 ] \u00B7 Programma triennale lavori pubblici 2021 2023",
+                  "published_on": "2021-05-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/programma-triennale-lavori-pubblici-2021-2023-209295-31-915-7476b19717b6763605dbadca5a4e07c9",
+                      "name": "Programma triennale lavori pubblici 2021- 2023 [.pdf 177,12 Kb - 13/05/2021 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "programma triennale opere pubbliche 2021-2023 [.pdf 26,92 Kb - 13/11/2020 ] \u00B7 Programma triennale opere pubbliche anni 2021 - 2023",
+                  "published_on": "2020-11-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/programma-triennale-opere-pubbliche-2021-2023-189872-31-915-37aa2bd62db1fe2a1629130811e26b39",
+                      "name": "programma triennale opere pubbliche 2021-2023 [.pdf 26,92 Kb - 13/11/2020 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Interventi su itinerario escursionistico [.pdf 3,8 Mb - 21/09/2026 ]",
+            "Corografia [.pdf 5,98 Mb - 21/09/2026 ]",
+            "Documentazione fotografica stato di fatto [.pdf 8,74 Mb - 21/09/2026 ]",
+            "Elenco prezzi [.pdf 2,09 Mb - 21/09/2026 ]",
+            "Inquadramento generale [.pdf 5,77 Mb - 21/09/2026 ]",
+            "Particolari stratigrafici itinerario escursionistico [.pdf 1,31 Mb - 21/09/2026 ]",
+            "Piano di Gestione Informativa [.pdf 2,05 Mb - 21/09/2026 ]",
+            "Piano di manutenzione dell\u0027opera [.pdf 5,08 Mb - 21/09/2026 ]",
+            "Quadro tecnico economico [.pdf 908,64 Kb - 21/09/2026 ]",
+            "Relazione C.A.M. [.pdf 7,18 Mb - 21/09/2026 ]",
+            "Relazione energetica [.pdf 6,97 Mb - 21/09/2026 ]",
+            "Relazione generale [.pdf 34,74 Mb - 21/09/2026 ]",
+            "Relazione geotecnica [.pdf 6,52 Mb - 21/09/2026 ]",
+            "Relazione impianti elettrici [.pdf 14 Mb - 21/09/2026 ]",
+            "Relazione sulla gestione interferenze [.pdf 358,51 Kb - 21/09/2026 ]",
+            "Schema di contratto [.pdf 443,6 Kb - 21/09/2026 ]",
+            "Tavola generale arredi urbani [.pdf 2,36 Mb - 21/09/2026 ]",
+            "Tavola generale attrezzature sportive [.pdf 611,97 Kb - 21/09/2026 ]",
+            "Tavola generale particolari cartellonistica percorso [.pdf 495,73 Kb - 21/09/2026 ]",
+            "Analisi Prezzi [.pdf 1,39 Mb - 21/09/2026 ]",
+            "Capitolato speciale d\u0027appalto [.pdf 20,12 Mb - 21/09/2026 ]",
+            "Computo metrico estimativo [.pdf 3,93 Mb - 21/09/2026 ]",
+            "Database Codifiche [.pdf 160,84 Kb - 21/09/2026 ]",
+            "LOD [.pdf 47,09 Kb - 21/09/2026 ]",
+            "Matrice Code Checking [.pdf 41,31 Kb - 21/09/2026 ]",
+            "Matrice interferenze [.pdf 40,26 Kb - 21/09/2026 ]",
+            "Matrice Tolleranze [.pdf 38,01 Kb - 21/09/2026 ]",
+            "MIDP [.pdf 560,43 Kb - 21/09/2026 ]",
+            "Quadro incidenza della manodopera [.pdf 2,04 Mb - 21/09/2026 ]",
+            "Report e Verifiche [.pdf 64,57 Kb - 21/09/2026 ]",
+            "Schede informative [.pdf 1,39 Mb - 21/09/2026 ]",
+            "Cronoprogramma Lotto 1 [.pdf 309,14 Kb - 21/09/2026 ]",
+            "Piano di sicurezza e Coordinamento Lotto 1 [.pdf 64,87 Mb - 21/09/2026 ]",
+            "Analisi prezzi Lotto 1 [.pdf 556,03 Kb - 21/09/2026 ]",
+            "Capitolato speciale d\u0027appalto Lotto 1 [.pdf 2,47 Mb - 21/09/2026 ]",
+            "Computo metrico estimativo Lotto 1 [.pdf 1,32 Mb - 21/09/2026 ]",
+            "Elenco prezzi Lotto 1 [.pdf 736,77 Kb - 21/09/2026 ]",
+            "Quadro incidenza della manodopera Lotto 1 [.pdf 695,67 Kb - 21/09/2026 ]",
+            "Quadro tecnico economico Lotto 1 [.pdf 907,83 Kb - 21/09/2026 ]",
+            "Piano di manutenzione dell\u0027opera Lotto 1 rotatoria Samone [.pdf 866,26 Kb - 21/09/2026 ]",
+            "Planimetria di cantiere [.pdf 4,59 Mb - 21/09/2026 ]",
+            "Inquadramento territoriale Banchette [.pdf 2,08 Mb - 21/09/2026 ]",
+            "Interventi su itinerario escursionistico [.pdf 16,3 Mb - 21/09/2026 ]",
+            "Monografie punti cartellonistica [.pdf 3,05 Mb - 21/09/2026 ]",
+            "Cronoprogramma Lotto 2 [.pdf 655,29 Kb - 21/09/2026 ]",
+            "Piano di Sicurezza e coordinamento Lotto 2 [.pdf 19,68 Mb - 21/09/2026 ]",
+            "Analisi prezzi Lotto 2 [.pdf 604,43 Kb - 21/09/2026 ]",
+            "Capitolato speciale d\u0027appalto Lotto 2 [.pdf 17,57 Mb - 21/09/2026 ]",
+            "Computo metrico estimativo Lotto 2 [.pdf 2,35 Mb - 21/09/2026 ]",
+            "Elenco prezzi Lotto 2 [.pdf 1,11 Mb - 21/09/2026 ]",
+            "Quadro incidenza della manodopera Lotto 2 [.pdf 1,12 Mb - 21/09/2026 ]",
+            "Quadro tecnico economico Lotto 2 [.pdf 904,51 Kb - 21/09/2026 ]",
+            "Planimetrie, sezione e prospetto - stato di progetto [.pdf 3,23 Mb - 21/09/2026 ]",
+            "Planimetrie, sezione e prospetto - stato di fatto [.pdf 1,45 Mb - 21/09/2026 ]",
+            "Planimetrie, sezione e prospetto - sovrapposizioni [.pdf 2 Mb - 21/09/2026 ]",
+            "Abaco serramenti [.pdf 1,32 Mb - 21/09/2026 ]",
+            "Abaco controsoffitti [.pdf 1,01 Mb - 21/09/2026 ]",
+            "Abaco pavimentazioni [.pdf 1,12 Mb - 21/09/2026 ]",
+            "Abaco finiture.pdf [.pdf 1,02 Mb - 21/09/2026 ]",
+            "Particolari costruttivi e abaco murature [.pdf 740,81 Kb - 21/09/2026 ]",
+            "Elaborato tecnico di copertura [.pdf 1015,42 Kb - 21/09/2026 ]",
+            "Planimetria di cantiere [.pdf 50,16 Mb - 21/09/2026 ]",
+            "Planimetria impianto di forza motrice e dati [.pdf 1,06 Mb - 21/09/2026 ]",
+            "Planimetria impianto di illuminazione [.pdf 1 Mb - 21/09/2026 ]",
+            "Planimetria impianto fotovoltaico [.pdf 1,12 Mb - 21/09/2026 ]",
+            "Relazione di calcolo strutturale [.pdf 2,7 Mb - 21/09/2026 ]",
+            "Pianta e sezione muretto [.pdf 411,09 Kb - 21/09/2026 ]",
+            "Planimetria e particolari impianto termico ed idrosanitari [.pdf 1 Mb - 21/09/2026 ]",
+            "Schema di centrale [.pdf 989,47 Kb - 21/09/2026 ]",
+            "delibera di approvazione del programma [.pdf 77,16 Kb - 13/11/2020 ]",
+            "Delibera di approvazione progetto di fattibilit\u00E0 tecnico economica [.pdf 104,9 Kb - 11/06/2020 ]",
+            "delibera approvazione progetto esecutivo definitivo [.pdf 99,37 Kb - 13/11/2020 ]",
+            "elaborati del progetto definitivo esecutivo [.zip 54,17 Mb - 13/11/2020 ]",
+            "quadro economico del progetto definitivo esecutivo [.pdf 279,29 Kb - 13/11/2020 ]",
+            "Delibera approvazione progetto esecutivo definitivo [.pdf 71,25 Kb - 11/06/2020 ]",
+            "Delibera di approvazione progetto di fattibilita\u0027 tecnica ed economica [.pdf 74,53 Kb - 11/06/2020 ]",
+            "elaborati del progetto definitivo esecutivo [.zip 26,62 Mb - 13/11/2020 ]",
+            "delibera di approvazione progetto esecutivo [.pdf 77,98 Kb - 11/06/2020 ]",
+            "Capitolato [.pdf 1,38 Mb - 22/02/2019 ]",
+            "Computo metrico elenco prezzi [.pdf 3,84 Mb - 22/02/2019 ]",
+            "Documentazione fotografica [.pdf 2,24 Mb - 22/02/2019 ]",
+            "Piano di manutenzione [.pdf 901,7 Kb - 22/02/2019 ]",
+            "Relazione tecnica [.pdf 246,3 Kb - 22/02/2019 ]",
+            "Tav 1 [.pdf 3,85 Mb - 22/02/2019 ]",
+            "Tav 2 [.pdf 398,31 Kb - 22/02/2019 ]",
+            "Tav 3 [.pdf 4,03 Mb - 22/02/2019 ]",
+            "Tav 4 [.pdf 1 Mb - 22/02/2019 ]",
+            "Tav 5 [.pdf 780,72 Kb - 22/02/2019 ]",
+            "Tav 6 [.pdf 804,87 Kb - 22/02/2019 ]",
+            "Tav 7 [.pdf 351,32 Kb - 22/02/2019 ]",
+            "Delibera di approvazione progetto di fattibilit\u00E0 tecnico economica [.pdf 142,66 Kb - 11/06/2020 ]",
+            "Delibera di approvazione progetto esecutivo [.pdf 101,89 Kb - 11/06/2020 ]",
+            "elaborati del progetto definitivo esecutivo [.zip 33,17 Mb - 13/11/2020 ]",
+            "delibera approvazione progetto esecutivo [.pdf 69,84 Kb - 08/08/2019 ]",
+            "elaborati del progetto esecutivo [.rar 7,37 Mb - 08/08/2019 ]",
+            "allegato A3 [.pdf 190,47 Kb - 23/05/2019 ]",
+            "allegato A4 [.pdf 1,04 Mb - 23/05/2019 ]",
+            "delibera approvazione progetto [.pdf 97,56 Kb - 23/05/2019 ]",
+            "documentazione fotografica [.pdf 616,62 Kb - 23/05/2019 ]",
+            "relazione tecnica [.pdf 151,66 Kb - 23/05/2019 ]",
+            "progetto definitivo realizzazione rotatoria incrocio via Castellamonte /via DellaTorretta [.rar 19,82 Mb - 20/03/2019 ]",
+            "Rifacimento marciapiede via Castellamonte tra n civico 11 e 31 [.rar 2,34 Mb - 15/04/2019 ]",
+            "Progetto definitivo [.zip 5,23 Mb - 22/02/2019 ]",
+            "Realizzazione sistema antisfondellamento blocco C scuola primaria [.pdf 83,54 Kb - 16/04/2019 ]",
+            "Riqualificazione area tra parco Roggia Rossa e opere del nodo idraulico di Ivrea [.pdf 83,54 Kb - 16/04/2019 ]",
+            "Allegati progetto [.zip 27,77 Mb - 22/02/2019 ]",
+            "Delibera [.pdf 100,52 Kb - 22/02/2019 ]"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "2 older or minor subsections not read"
         },
         {
           "dataset": "A10",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 28,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Delibera CC n. 45 del 17.12.2021 [.pdf 85,25 Kb - 19/05/2022 ]",
+                  "published_on": "2022-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/delibera-cc-n-45-del-17-12-2021-252686-31-915-93467d6170c1fe620ccef73a6cdadd17",
+                      "name": "Delibera CC n. 45 del 17.12.2021 [.pdf 85,25 Kb - 19/05/2022 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A1 [.pdf 4,37 Mb - 19/05/2022 ]",
+                  "published_on": "2022-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-a1-252687-31-915-1e592705f6487fadb4a4d6e2a4fb60e1",
+                      "name": "Allegato A1 [.pdf 4,37 Mb - 19/05/2022 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A2 [.pdf 7,63 Mb - 19/05/2022 ]",
+                  "published_on": "2022-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-a2-252688-31-915-f38debf2fd82a8056e13e14606a7be7f",
+                      "name": "Allegato A2 [.pdf 7,63 Mb - 19/05/2022 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A3 [.pdf 4,44 Mb - 19/05/2022 ]",
+                  "published_on": "2022-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-a3-252689-31-915-62355dfdc84e7816a9615a497169927a",
+                      "name": "Allegato A3 [.pdf 4,44 Mb - 19/05/2022 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A4 [.pdf 3,5 Mb - 19/05/2022 ]",
+                  "published_on": "2022-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-a4-252690-31-915-a01999d435e2611cb956340e001523ab",
+                      "name": "Allegato A4 [.pdf 3,5 Mb - 19/05/2022 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A5 [.pdf 558,22 Kb - 19/05/2022 ]",
+                  "published_on": "2022-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-a5-252695-31-915-2b31b1039f65750046c35f33698ffc3c",
+                      "name": "Allegato A5 [.pdf 558,22 Kb - 19/05/2022 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Condizioni servizio PRGC.pdf \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2024-09-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/condizioni-servizio-prgc-pdf-32866-122-915-cff7c6ab8681ae2e703b26bf18c0c637",
+                      "name": "Condizioni servizio PRGC.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "delibera CC n 38/2020 [.pdf 449,2 Kb - 17/05/2021 ]",
+                  "published_on": "2021-05-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/delibera-cc-n-38-2020-210083-31-915-fa245253720c5c92bee81102cc92dfc9",
+                      "name": "delibera CC n 38/2020 [.pdf 449,2 Kb - 17/05/2021 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato alla delibera cc 38 elab 1 [.pdf 460,11 Kb - 17/05/2021 ]",
+                  "published_on": "2021-05-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-alla-delibera-cc-38-elab-1-210089-31-915-7e6753b8497965c8fdee766eed3d0c8a",
+                      "name": "allegato alla delibera cc 38 elab 1 [.pdf 460,11 Kb - 17/05/2021 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato alla delibera cc 38 elab 2 [.pdf 5,61 Mb - 17/05/2021 ]",
+                  "published_on": "2021-05-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-alla-delibera-cc-38-elab-2-210091-31-915-997c2acd9104696528acf4b9cdb44019",
+                      "name": "allegato alla delibera cc 38 elab 2 [.pdf 5,61 Mb - 17/05/2021 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato alla delibera cc 38 elab 3 [.pdf 1,5 Mb - 17/05/2021 ]",
+                  "published_on": "2021-05-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-alla-delibera-cc-38-elab-3-210092-31-915-68257d349ae48ddb1a37030586a5b71f",
+                      "name": "allegato alla delibera cc 38 elab 3 [.pdf 1,5 Mb - 17/05/2021 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Zonizzazione acustica.pdf \u00B7 Piano di zonizzazione acustica",
+                  "published_on": "2025-05-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/zonizzazione-acustica-pdf-30031-5-915-db999b477f0a79e0cc30dae386c87f3d",
+                      "name": "Zonizzazione acustica.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REGOLAMENTOAFFITTOLOCALI_001 (1).pdf \u00B7 Regolamento affitto locali comunali",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/regolamentoaffittolocali-001-1-pdf-14696-5-915-6fa87c9cdf136d495bf4f9ad5865ee58",
+                      "name": "REGOLAMENTOAFFITTOLOCALI_001 (1).pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REGOLAMENTO POLIZIA URBANA.pdf \u00B7 Regolamento di Polizia Urbana",
+                  "published_on": "2024-11-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/regolamento-polizia-urbana-pdf-29295-5-915-d89256be12b9c21a087f37290be2da2a",
+                      "name": "REGOLAMENTO POLIZIA URBANA.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REGOLAMENTO EDILIZIO .pdf",
+                  "published_on": "2019-06-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/regolamento-edilizio-pdf-14685-5-915-8a98db50eca9012a21581ffd03014ebd",
+                      "name": "REGOLAMENTO EDILIZIO .pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato A \u00B7 Regolamento edilizio",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-a-8-72-915-7744628ba2a6a069dfe03e99eab91521",
+                      "name": "Allegato A",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato B \u00B7 Regolamento edilizio",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-b-9-72-915-ecc1cfcd01c5281fcb5c56fd12e13bc2",
+                      "name": "Allegato B",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Regolamento completo.pdf \u00B7 Regolamento gestione rifiuti urbani",
+                  "published_on": "2026-05-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/regolamento-completo-pdf-14686-5-915-a56ac092355176a5113fd974aaac9eb9",
+                      "name": "Regolamento completo.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 1 \u00B7 Regolamento impianti radioelettrici",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-1-10-72-915-3f318cbbc437fa112bfe705f5f5f0622",
+                      "name": "Allegato 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 2 \u00B7 Regolamento impianti radioelettrici",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-2-11-72-915-9b62511463a709023389d7144baf0f3f",
+                      "name": "Allegato 2",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 3 \u00B7 Regolamento impianti radioelettrici",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-3-12-72-915-d9e43e18ae9a3f151deb5db4f18dbd49",
+                      "name": "Allegato 3",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 4 \u00B7 Regolamento impianti radioelettrici",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-4-13-72-915-fcb298f8b977cdcec743b2f8c884b3bc",
+                      "name": "Allegato 4",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 5 \u00B7 Regolamento impianti radioelettrici",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-5-14-72-915-082f233544962915a3dbd0859aa4f466",
+                      "name": "Allegato 5",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 6 \u00B7 Regolamento impianti radioelettrici",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-6-15-72-915-426155a46bb9deb00447586a072e404e",
+                      "name": "Allegato 6",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegato 7 \u00B7 Regolamento impianti radioelettrici",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/allegato-7-16-72-915-db5da6c30dbfa03aed8805ecad79e0b9",
+                      "name": "Allegato 7",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Regolamento \u00B7 Regolamento per l\u2019accesso all\u2019area di sgambamento per cani",
+                  "published_on": "2026-01-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/regolamento-10203-72-915-4c710b62dc0930c1e72e8bc54ecf1308",
+                      "name": "Regolamento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BOZZA REGOLAMENTO.pdf \u00B7 Regolamento per la disciplina della videosorveglianza",
+                  "published_on": "2019-04-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/bozza-regolamento-pdf-14949-5-915-e950ee002f4d086c06708c5646eb78e1",
+                      "name": "BOZZA REGOLAMENTO.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REGSANZIONI.pdf \u00B7 Regolamento sanzioni amministrative di carattere edilizio",
+                  "published_on": "2019-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/regsanzioni-pdf-14717-5-915-981c9c67748e8dac5af3f15c07019432",
+                      "name": "REGSANZIONI.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "17 older or minor subsections not read"
         },
         {
           "dataset": "A11",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/informazioni-ambientali"
+          ],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Consultare il sito regionale.docx \u00B7 Misure a protezione dell\u0027ambiente e relative analisi di impatto",
+                  "published_on": "2025-08-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/consultare-il-sito-regionale-docx-63364-122-915-736b7ef54d3d5ee6036c4f76b6dd6dce",
+                      "name": "Consultare il sito regionale.docx",
+                      "format": "DOCX"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cosa possono fare i cittadini \u00B7 Misure a protezione dell\u0027ambiente e relative analisi di impatto",
+                  "published_on": "2025-08-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/cosa-possono-fare-i-cittadini-168377-9-915-f87059294de6b6aac137de07b96e8126",
+                      "name": "Cosa possono fare i cittadini",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "E\u0027 importante sapere che... \u00B7 Misure a protezione dell\u0027ambiente e relative analisi di impatto",
+                  "published_on": "2025-08-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/e-importante-sapere-che-168378-9-915-a152ccedcd9d8527bf9381482caa3489",
+                      "name": "E\u0027 importante sapere che...",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Il progetto regionale \u00B7 Misure a protezione dell\u0027ambiente e relative analisi di impatto",
+                  "published_on": "2025-08-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/il-progetto-regionale-168379-9-915-57013888e73aa0d3f5be1f52d442286c",
+                      "name": "Il progetto regionale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Prevenire le zanzare negli orti \u00B7 Misure a protezione dell\u0027ambiente e relative analisi di impatto",
+                  "published_on": "2025-08-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/prevenire-le-zanzare-negli-orti-168380-9-915-ddb01903550093459d660361c9cb604c",
+                      "name": "Prevenire le zanzare negli orti",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "10 older or minor subsections not read"
         },
         {
           "dataset": "A12",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza",
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione",
+            "https://www.comune.banchette.to.it/it-it/amministrazione-trasparente/performance/piano-della-performance"
+          ],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026_2028_Prima modifica [.pdf 469,61 Kb - 06/10/2026 ]",
+                  "published_on": "2026-10-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/piao-2026-2028-prima-modifica-518620-31-915-c268f7bf1162bf0ef70be60423a3aa4b",
+                      "name": "PIAO 2026_2028_Prima modifica [.pdf 469,61 Kb - 06/10/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2026_2028 [.pdf 1,6 Mb - 31/03/2026 ]",
+                  "published_on": "2026-03-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/piao-2026-2028-483584-31-915-2ff60a314e03d2e5329fd4b54bd1381b",
+                      "name": "PIAO 2026_2028 [.pdf 1,6 Mb - 31/03/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025_2027_Prima modifica_Sez 3_3 [.pdf 104,18 Kb - 09/01/2026 ]",
+                  "published_on": "2026-01-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/piao-2025-2027-prima-modifica-sez-3-3-472036-31-915-9d9986589b70e0db947f488409df5178",
+                      "name": "PIAO 2025_2027_Prima modifica_Sez 3_3 [.pdf 104,18 Kb - 09/01/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025_2027 [.pdf 1,74 Mb - 08/04/2025 ]",
+                  "published_on": "2025-04-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/piao-2025-2027-431453-31-915-2befb710fb6da0096f9a722fc2381530",
+                      "name": "PIAO 2025_2027 [.pdf 1,74 Mb - 08/04/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024_2026_Prima modifica_Sez3_3 [.pdf 88,22 Kb - 14/01/2025 ]",
+                  "published_on": "2025-01-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/piao-2024-2026-prima-modifica-sez3-3-418590-31-915-19013ef7e172d18da722de3564145e26",
+                      "name": "PIAO 2024_2026_Prima modifica_Sez3_3 [.pdf 88,22 Kb - 14/01/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2024_2026 [.pdf 2,06 Mb - 19/04/2024 ]",
+                  "published_on": "2024-04-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.banchette.to.it/it-it/download/piao-2024-2026-373342-31-915-74d215ad3152511b3cbd2b3985991414",
+                      "name": "PIAO 2024_2026 [.pdf 2,06 Mb - 19/04/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "4 older or minor subsections not read; 23 older or minor subsections not read"
         }
       ]
     },
@@ -32932,28 +34209,116 @@
     {
       "istat_code": "001028",
       "name": "Borgaro Torinese",
-      "platform": "halley",
+      "platform": "section-index",
       "transparency_url": "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/",
-      "discovered_at": "2026-12-22T12:55:49+00:00",
+      "discovered_at": "2026-12-22T21:38:52+00:00",
       "reason": "ok",
       "failures": 0,
       "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2026-2028 (PDF 2.33 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/01/Bilancio-di-previsione-2026-2028.pdf",
+                      "name": "Bilancio di previsione 2026-2028 (PDF 2.33 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2026-2028 - dati relativi alle entrate e alle spese (PDF 4.86 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/01/Bilancio-di-previsione-2026-2028-dati-relativi-alle-entrate-e-alle-spese.pdf",
+                      "name": "Bilancio di previsione 2026-2028 - dati relativi alle entrate e alle spese (PDF 4.86 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2025-2027 (PDF 1.97 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/01/Bilancio-di-previsione-2025-2027.pdf",
+                      "name": "Bilancio di previsione 2025-2027 (PDF 1.97 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2025-2027 - dati relativi alle entrate e alle spese (PDF 671.39 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/01/Bilancio-di-previsione-2025-2027-dati-relativi-alle-entrate-e-alle-spese.pdf",
+                      "name": "Bilancio di previsione 2025-2027 - dati relativi alle entrate e alle spese (PDF 671.39 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024-2026 (PDF 1.44 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2024/01/Bilancio-di-previsione-2024-2026.pdf",
+                      "name": "Bilancio di previsione 2024-2026 (PDF 1.44 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bilancio di previsione 2024-2026 - dati relativi alle entrate e alle spese (PDF 709.45 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2024/01/Bilancio-di-previsione-2024-2026-dati-relativi-alle-entrate-e-alle-spese.pdf",
+                      "name": "Bilancio di previsione 2024-2026 - dati relativi alle entrate e alle spese (PDF 709.45 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "123 older or minor subsections not read"
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
           ],
@@ -32961,95 +34326,540 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "123 older or minor subsections not read"
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 3 trimestre 2026 (PDF 412.47 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/10/Pagamenti-3-trimestre-2026.pdf",
+                      "name": "Pagamenti 3 trimestre 2026 (PDF 412.47 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2 trimestre 2026 (PDF 47.07 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/07/Pagamenti-2-trimestre-2026.pdf",
+                      "name": "Pagamenti 2 trimestre 2026 (PDF 47.07 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 1 trimestre 2026 (PDF 689.87 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/07/Pagamenti-1-trimestre-2026.pdf",
+                      "name": "Pagamenti 1 trimestre 2026 (PDF 689.87 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "103 older or minor subsections not read"
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivit-dei-pagamenti/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti 3 trim. 2026 DPCM 22.09.14 (PDF 127.26 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/10/Indicatore-tempestivita-pagamenti-3-trim.-2026-DPCM-22.09.14.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti 3 trim. 2026 DPCM 22.09.14 (PDF 127.26 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Indicatore tempestivit\u00E0 pagamenti 2 trim. 2026 DPCM 22.09.14 (PDF 143.87 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/07/Indicatore-tempestivita-pagamenti-2-trim.-2026-DPCM-22.09.14.pdf",
+                      "name": "Indicatore tempestivit\u00E0 pagamenti 2 trim. 2026 DPCM 22.09.14 (PDF 143.87 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Ammontare dei debiti 1 semestre 2026 (PDF 26.86 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/07/Ammontare-dei-debiti-1-semestre-2026.pdf",
+                      "name": "Ammontare dei debiti 1 semestre 2026 (PDF 26.86 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "133 older or minor subsections not read"
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "PDF"
+          ],
+          "note": "85 older or minor subsections not read"
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/personale/dotazione-organica/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026-2028 CON ALLEGATI (PDF 10.62 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/04/PIAO-2026-2028-CON-ALLEGATI.pdf",
+                      "name": "PIAO 2026-2028 CON ALLEGATI (PDF 10.62 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025 - 2027 (PDF 1.2 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/07/PIAO-2025-2027.pdf",
+                      "name": "PIAO 2025 - 2027 (PDF 1.2 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024 . prima modifica (PDF 1.73 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2024/06/PIAO-2024-.-prima-modifica.pdf",
+                      "name": "PIAO 2024 . prima modifica (PDF 1.73 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "105 older or minor subsections not read"
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/personale/tassi-di-assenza/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di Assenza-Presenza del Personale 1 Quadrimestre 2026 (PDF 93.44 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/08/Tassi-di-Assenza-Presenza-del-Personale-1-Quadrimestre-2026.pdf",
+                      "name": "Tassi di Assenza-Presenza del Personale 1 Quadrimestre 2026 (PDF 93.44 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di Assenza-Presenza del Personale - 2 Quadrimestre 2026 (PDF 93.56 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/10/Tassi-di-Assenza-Presenza-del-Personale-2-Quadrimestre-2026.pdf",
+                      "name": "Tassi di Assenza-Presenza del Personale - 2 Quadrimestre 2026 (PDF 93.56 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Tassi di Assenza-Presenza del Personale - 1\u00B0 Quadrimestre 2025 (PDF 106.23 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/06/PRIMO-QUADRIMESTRE-2025.pdf",
+                      "name": "Tassi di Assenza-Presenza del Personale - 1\u00B0 Quadrimestre 2025 (PDF 106.23 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "SECONDO QUADRIMESTRE 2025 (PDF 104.48 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/02/SECONDO-QUADRIMESTRE-2025.pdf",
+                      "name": "SECONDO QUADRIMESTRE 2025 (PDF 104.48 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "TERZO QUADRIMESTRE 2025 (PDF 104.8 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/02/TERZO-QUADRIMESTRE-2025.pdf",
+                      "name": "TERZO QUADRIMESTRE 2025 (PDF 104.8 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Copia di PRIMO QUADRIMESTRE 2024 (PDF 30.35 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2024/05/Copia-di-PRIMO-QUADRIMESTRE-2024.pdf",
+                      "name": "Copia di PRIMO QUADRIMESTRE 2024 (PDF 30.35 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di Assenza-Presenza del Personale - 2\u00B0 Quadrimestre 2024 (PDF 26.82 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/05/Tassi-di-Assenza-Presenza-del-Personale-2%C2%B0-Quadrimestre-2024.pdf",
+                      "name": "Tassi di Assenza-Presenza del Personale - 2\u00B0 Quadrimestre 2024 (PDF 26.82 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tassi di Assenza-Presenza del Personale - 3\u00B0 Quadrimestre 2024 (PDF 26.86 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/05/Tassi-di-Assenza-Presenza-del-Personale-3%C2%B0-Quadrimestre-2024.pdf",
+                      "name": "Tassi di Assenza-Presenza del Personale - 3\u00B0 Quadrimestre 2024 (PDF 26.86 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "136 older or minor subsections not read"
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Beni immobili posseduti e detenuti 2025 (PDF 5.4 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/09/Beni-immobili-posseduti-e-detenuti-2025.pdf",
+                      "name": "Beni immobili posseduti e detenuti 2025 (PDF 5.4 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Beni immobili posseduti e detenuti 2024 (PDF 5.4 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/09/Beni-immobili-posseduti-e-detenuti-2024.pdf",
+                      "name": "Beni immobili posseduti e detenuti 2024 (PDF 5.4 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "elenco beni immobili al 31.12.2023 (PDF 5.85 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/elenco-beni-immobili-al-31.12.2023.pdf",
+                      "name": "elenco beni immobili al 31.12.2023 (PDF 5.85 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "130 older or minor subsections not read"
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma Triennale Lavori 2023-2025 (PDF 20.01 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-Triennale-Lavori-2023-2025.pdf",
+                      "name": "Programma Triennale Lavori 2023-2025 (PDF 20.01 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma Biennale Forniture e Servizi 2023-2024 (PDF 14.18 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-Biennale-Forniture-e-Servizi-2023-2024.pdf",
+                      "name": "Programma Biennale Forniture e Servizi 2023-2024 (PDF 14.18 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma Triennale Lavori 2022-2024 (PDF 24.46 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-Triennale-Lavori-2022-2024.pdf",
+                      "name": "Programma Triennale Lavori 2022-2024 (PDF 24.46 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma Biennale Forniture e Servizi 2022-2023 (PDF 20.68 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-Biennale-Forniture-e-Servizi-2022-2023.pdf",
+                      "name": "Programma Biennale Forniture e Servizi 2022-2023 (PDF 20.68 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale delle opere pubbliche 2021-2023 (PDF 99.11 Kb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/11/Programma-triennale-delle-opere-pubbliche-2021-2023.pdf",
+                      "name": "Programma triennale delle opere pubbliche 2021-2023 (PDF 99.11 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "93 older or minor subsections not read"
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "section_empty",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/"
           ],
@@ -33057,32 +34867,260 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no file and no publication on the page"
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/informazioni-ambientali/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 16,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Regolamento-spettacoli-viaggianti (PDF 45.38 Kb) \u00B7 Regolamenti comunali in materia ambientale",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/09/Regolamento-spettacoli-viaggianti.pdf",
+                      "name": "Regolamento-spettacoli-viaggianti (PDF 45.38 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Convocazione (PDF 73.25 Kb) \u00B7 Punto vendita carburanti identificato dal codice PVF (Punto Vendita Fisico) n. 0460, PBL 105302, sito nel Comune di Borgaro Torinese al n.c. 76 della Via Lanzo, identificato al catasto terreni al foglio XII / particelle nn. 221, 223, 224, 225 e 227. Indizione della conferenza di servizi in forma semplificata e in modalit\u00E0 asincrona di cui all\u2019articolo 14-bis della Legge n. 241/1990, per l\u2019approvazione della terza revisione del progetto unico di bonifica",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/02/Convocazione.pdf",
+                      "name": "Convocazione (PDF 73.25 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "20250721_CONVOCAZIONE_CDS_PVF460 (PDF 75.87 Kb) \u00B7 Punto vendita carburanti identificato dal codice PVF (Punto Vendita Fisico) n. 0460, PBL 105302, sito nel Comune di Borgaro Torinese al n.c. 76 della Via Lanzo, identificato al catasto terreni al foglio XII / particelle nn. 221, 223, 224, 225 e 227. Indizione della conferenza di servizi in forma semplificata e in modalit\u00E0 asincrona di cui all\u2019articolo 14-bis della Legge n. 241/1990, per l\u2019approvazione della quarta revisione del progetto unico di bonifica",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/07/20250721_CONVOCAZIONE_CDS_PVF460.pdf",
+                      "name": "20250721_CONVOCAZIONE_CDS_PVF460 (PDF 75.87 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PRESA D\u0027ATTO_PAS.pdf (P7M 178.71 Kb) \u00B7 Procedura Abilitativa Semplificata (PAS), ai sensi dell\u0027art. 6 del D.Lgs. 03 marzo 2011, n. 28 per la realizzazione di un impianto fotovoltaico a terra su strutture ad inseguimento chiamate \u201Ctracker\u201D di potenza nominale pari a 990 kw e relative opere di connessione. Presa d\u2019atto",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/11/PRESA-DATTO_PAS.pdf.p7m",
+                      "name": "PRESA D\u0027ATTO_PAS.pdf (P7M 178.71 Kb)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "CSSMSM69A12A479J-30092026-0954.660_1.2.Tavola 1.pdf (P7M 3.92 Mb) \u00B7 Procedura Abilitativa Semplificata (PAS), ai sensi dell\u0027art. 6 del D.Lgs. 03 marzo 2011, n. 28 per la realizzazione di un impianto fotovoltaico a terra su strutture ad inseguimento chiamate \u201Ctracker\u201D di potenza nominale pari a 990 kw e relative opere di connessione. Presa d\u2019atto",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/11/CSSMSM69A12A479J-30092026-0954.660_1.2.Tavola-1.pdf.p7m",
+                      "name": "CSSMSM69A12A479J-30092026-0954.660_1.2.Tavola 1.pdf (P7M 3.92 Mb)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "soglia dei chilometri assegnati su base annuale \u00B7 Misure di contenimento delle emissioni climalteranti (MoVe-In) \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2023-09/all_c-post_dd471_23_e_dl121_23.pdf",
+                      "name": "soglia dei chilometri assegnati su base annuale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "FAQ Regione Piemonte \u00B7 Misure di contenimento delle emissioni climalteranti (MoVe-In) \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2023-09/faq_movein_regionepiemonte.pdf",
+                      "name": "FAQ Regione Piemonte",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Termini e condizioni di servizio (PDF 316.54 kB) \u00B7 Misure di contenimento delle emissioni climalteranti (MoVe-In) \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/09/Ordinanza-58-del-18.09.2023.pdf",
+                      "name": "Termini e condizioni di servizio (PDF 316.54 kB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Termini e condizioni di servizio (PDF 317.62 kB) \u00B7 Qualit\u00E0 dell\u0027aria \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2024/04/Ordinanza-58-del-18.09.2023.pdf",
+                      "name": "Termini e condizioni di servizio (PDF 317.62 kB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Servizio-di-Raccolta-sfalci-e-potature-modulo.pdf \u00B7 Raccolta rifiuti \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/10/Servizio-di-Raccolta-sfalci-e-potature-modulo.pdf",
+                      "name": "Servizio-di-Raccolta-sfalci-e-potature-modulo.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Termini e condizioni di servizio (PDF 131.68 kB) \u00B7 Raccolta rifiuti \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/09/cond.-servizio-raccolta-rifiuti.pdf",
+                      "name": "Termini e condizioni di servizio (PDF 131.68 kB)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "OrdinanzaProcessionaria (PDF 64.7 Kb) \u00B7 Ordinanza prevenzione dei rischi da processionaria del pino \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/10/OrdinanzaProcessionaria.pdf",
+                      "name": "OrdinanzaProcessionaria (PDF 64.7 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "2018-06_REG.ACUSTICO (PDF 377.78 Kb) \u00B7 Regolamento acustico comunale \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/09/2018-06_REG.ACUSTICO.pdf",
+                      "name": "2018-06_REG.ACUSTICO (PDF 377.78 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REGOLAMENTO-PARCO-CHICO-MENDES (PDF 29.06 Kb) \u00B7 Regolamento Parco Chico Mendes \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/09/REGOLAMENTO-PARCO-CHICO-MENDES.pdf",
+                      "name": "REGOLAMENTO-PARCO-CHICO-MENDES (PDF 29.06 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DIVIETO-FUMO-2002 (PDF 10.42 Kb) \u00B7 Regolamento per la disciplina del fumo \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/09/DIVIETO-FUMO-2002.pdf",
+                      "name": "DIVIETO-FUMO-2002 (PDF 10.42 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RegolamentoGestioneRifiuti (PDF 89.84 Kb) \u00B7 Regolamento per la Gestione dei Rifiuti \u00B7 Pagina Ufficio Ambiente",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2023/09/RegolamentoGestioneRifiuti.pdf",
+                      "name": "RegolamentoGestioneRifiuti (PDF 89.84 Kb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "164 older or minor subsections not read"
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione/",
             "https://www.comune.borgaro-torinese.to.it/amministrazione-trasparente/performance/piano-della-performance/"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026-2028 CON ALLEGATI (PDF 10.62 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2026/04/PIAO-2026-2028-CON-ALLEGATI.pdf",
+                      "name": "PIAO 2026-2028 CON ALLEGATI (PDF 10.62 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2025 - 2027 (PDF 1.2 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2025/07/PIAO-2025-2027.pdf",
+                      "name": "PIAO 2025 - 2027 (PDF 1.2 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024 . prima modifica (PDF 1.73 Mb)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.borgaro-torinese.to.it/wp-content/uploads/2024/06/PIAO-2024-.-prima-modifica.pdf",
+                      "name": "PIAO 2024 . prima modifica (PDF 1.73 Mb)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "100 older or minor subsections not read; 135 older or minor subsections not read"
         }
       ]
     },
@@ -181900,133 +183938,1096 @@
     {
       "istat_code": "001149",
       "name": "Meana di Susa",
-      "platform": "halley",
+      "platform": "section-index",
       "transparency_url": "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T13:19:49+00:00",
+      "discovered_at": "2026-12-22T21:38:52+00:00",
       "reason": "ok",
       "failures": 0,
       "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio_Previsione_2026.PDF [.pdf 2,73 Mb - 12/01/2026 ]",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/bilancio-previsione-2026-pdf-98134-14-1044-c9803d38e7ec32b4296e58662b9a79b0",
+                      "name": "Bilancio_Previsione_2026.PDF [.pdf 2,73 Mb - 12/01/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nota_integrativa_previsione_2026 Meana.PDF [.pdf 649,38 Kb - 12/01/2026 ]",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/nota-integrativa-previsione-2026-meana-pdf-98135-14-1044-4b9ef891c370f61bcf10834eed793dc5",
+                      "name": "Nota_integrativa_previsione_2026 Meana.PDF [.pdf 649,38 Kb - 12/01/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "meana di susa_bilancio di previsione 2025-2027.pdf [.pdf 2,01 Mb - 07/05/2025 ]",
+                  "published_on": "2025-05-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/meana-di-susa-bilancio-di-previsione-2025-2027-pdf-90885-14-1044-c5a5ea287557228eb6260eb3a988a360",
+                      "name": "meana di susa_bilancio di previsione 2025-2027.pdf [.pdf 2,01 Mb - 07/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2024-2026 [.pdf 1,08 Mb - 17/01/2024 ]",
+                  "published_on": "2024-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/bilancio-di-previsione-2024-2026-79569-14-1044-8290c62832ee31ab63b5de7273da2665",
+                      "name": "Bilancio di previsione 2024-2026 [.pdf 1,08 Mb - 17/01/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nota integrativa Bilancio Previsione 2024-2026 [.pdf 395,54 Kb - 17/01/2024 ]",
+                  "published_on": "2024-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/nota-integrativa-bilancio-previsione-2024-2026-79571-14-1044-defd1ff37772d0e010d9fc49bb003e5b",
+                      "name": "Nota integrativa Bilancio Previsione 2024-2026 [.pdf 395,54 Kb - 17/01/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dup_s2024_2026.pdf [.pdf 471,69 Kb - 17/01/2024 ]",
+                  "published_on": "2024-01-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/dup-s2024-2026-pdf-79572-14-1044-5484ec7edb44793277cc2999b878336a",
+                      "name": "dup_s2024_2026.pdf [.pdf 471,69 Kb - 17/01/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Revisore parere 14 bil previsione 2024_2026.PDF [.pdf 519,31 Kb - 19/05/2025 ]",
+                  "published_on": "2025-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/revisore-parere-14-bil-previsione-2024-2026-pdf-91817-14-1044-5035a267f151a2084b26f7326348e26e",
+                      "name": "Revisore parere 14 bil previsione 2024_2026.PDF [.pdf 519,31 Kb - 19/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "3 older or minor subsections not read"
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "altri allegati al rendiconto2025stu.pdf [.pdf 1,58 Mb - 18/05/2026 ]",
+                  "published_on": "2026-05-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/altri-allegati-al-rendiconto2025stu-pdf-104649-14-1044-f57f375b6bcdc02ea35e39dffeec3a8f",
+                      "name": "altri allegati al rendiconto2025stu.pdf [.pdf 1,58 Mb - 18/05/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "revisore relazione rendiconto 2025.pdf [.pdf 697,6 Kb - 18/05/2026 ]",
+                  "published_on": "2026-05-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/revisore-relazione-rendiconto-2025-pdf-104651-14-1044-0745fd07948104ff3d738d49be4a7985",
+                      "name": "revisore relazione rendiconto 2025.pdf [.pdf 697,6 Kb - 18/05/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "relazione rendiconto 2025 (1).pdf [.pdf 1,06 Mb - 18/05/2026 ]",
+                  "published_on": "2026-05-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/relazione-rendiconto-2025-1-pdf-104653-14-1044-fbc859d1e22c1e1ee79b9be7be6e61c2",
+                      "name": "relazione rendiconto 2025 (1).pdf [.pdf 1,06 Mb - 18/05/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Altri Allegato al rendiconto 2024.pdf [.pdf 830,46 Kb - 12/05/2025 ]",
+                  "published_on": "2025-05-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/altri-allegato-al-rendiconto-2024-pdf-91308-14-1044-e1c70c7b3a8acba7d40bca031aee733c",
+                      "name": "Altri Allegato al rendiconto 2024.pdf [.pdf 830,46 Kb - 12/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "relazione sulla gestione allegata al rendiconto 2024.pdf [.pdf 1,06 Mb - 12/05/2025 ]",
+                  "published_on": "2025-05-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/relazione-sulla-gestione-allegata-al-rendiconto-2024-pdf-91312-14-1044-fbd72f80a6a32202346282d523a4b2e8",
+                      "name": "relazione sulla gestione allegata al rendiconto 2024.pdf [.pdf 1,06 Mb - 12/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Parere revisore Rendiconto 2024.pdf [.pdf 458,97 Kb - 19/05/2025 ]",
+                  "published_on": "2025-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/parere-revisore-rendiconto-2024-pdf-91818-14-1044-022889a9c0def87fa6140773811de3ad",
+                      "name": "Parere revisore Rendiconto 2024.pdf [.pdf 458,97 Kb - 19/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Rendiconto Finanziario 2023 [.pdf 1,42 Mb - 22/04/2024 ]",
+                  "published_on": "2024-04-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/rendiconto-finanziario-2023-81818-14-1044-8c89e0ae8fa867b2d8ac9bf500b05270",
+                      "name": "Rendiconto Finanziario 2023 [.pdf 1,42 Mb - 22/04/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Altri allegati al rendiconto 2023 [.pdf 926,41 Kb - 22/04/2024 ]",
+                  "published_on": "2024-04-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/altri-allegati-al-rendiconto-2023-81819-14-1044-34ae3c8bfcc87a9e90671b2bf2260724",
+                      "name": "Altri allegati al rendiconto 2023 [.pdf 926,41 Kb - 22/04/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera di approvazione rendiconto e allegati anno 2023 [.pdf 479,52 Kb - 22/04/2024 ]",
+                  "published_on": "2024-04-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/delibera-di-approvazione-rendiconto-e-allegati-anno-2023-81824-14-1044-07c55caa3d0678077c48b7312eada0fa",
+                      "name": "Delibera di approvazione rendiconto e allegati anno 2023 [.pdf 479,52 Kb - 22/04/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "CC 7_30.04.2025 Aprovazione rendiconto.p7m [.p7m 201,72 Kb - 12/05/2025 ]"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "3 older or minor subsections not read"
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "dati pagamenti III trim2026 Meana.xlsx [.xlsx 26,84 Kb - 27/10/2026 ]",
+                  "published_on": "2026-10-27",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/dati-pagamenti-iii-trim2026-meana-xlsx-521489-31-1044-293e1c74da362df169f7eb8d4fb5ae58",
+                      "name": "dati pagamenti III trim2026 Meana.xlsx [.xlsx 26,84 Kb - 27/10/2026 ]",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti 3\u00B0 trim.2023 [.xls 51,5 Kb - 25/01/2024 ]",
+                  "published_on": "2024-01-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/pagamenti-3-trim-2023-360199-31-1044-9d0dd1979cd55ccac12a083bb6d4fb01",
+                      "name": "pagamenti 3\u00B0 trim.2023 [.xls 51,5 Kb - 25/01/2024 ]",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "pagamenti4\u00B0 trim.2023 [.xls 46,5 Kb - 25/01/2024 ]",
+                  "published_on": "2024-01-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/pagamenti4-trim-2023-360200-31-1044-6bd8322fc67a543721bf664615b395c7",
+                      "name": "pagamenti4\u00B0 trim.2023 [.xls 46,5 Kb - 25/01/2024 ]",
+                      "format": "XLS"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "dati sui pagamenti I trim26.xlsx [.xlsx 32,99 Kb - 27/04/2026 ]",
+            "Dati sui pagamenti II Trim26.xlsx [.xlsx 31,37 Kb - 31/07/2026 ]",
+            "I Trim25 dati sui pagamenti.xlsx [.xlsx 37,81 Kb - 24/04/2025 ]",
+            "II Trim25 dati sui pagamenti.xlsx [.xlsx 18,18 Kb - 30/07/2025 ]",
+            "III Trim25 dati sui pagamenti.xlsx [.xlsx 17,79 Kb - 24/10/2025 ]",
+            "Dati sui pagamenti IV trim25.CSV [.csv 48,9 Kb - 22/01/2026 ]",
+            "pagamenti_01012024_31032024.csv [.csv 19,69 Kb - 19/04/2024 ]",
+            "pagamenti_01042024_30062024.xls [.xls 50 Kb - 05/08/2024 ]",
+            "pagamenti_01072024_30092024.xls [.xls 47 Kb - 30/10/2024 ]",
+            "pagamenti_01102024_31122024.xls [.xls 50 Kb - 23/01/2025 ]",
+            "pagamenti 2\u00B0 trim23.xls [.xls 50,5 Kb - 19/07/2023 ]"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "1 older or minor subsections not read"
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "ammontare conplessivo dei debiti al 31.12.24.pdf [.pdf 4,33 Kb - 23/01/2025 ]",
+            "Report ammontare debiti_n.creditori al 31.12.2022 [.pdf 4,37 Kb - 30/01/2023 ]"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
-          "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "without_period_withheld": 2,
+          "withheld_formats": [
+            "HTML",
+            "PDF"
+          ]
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/personale/dotazione-organica"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Meana_PIAO 2025-2027 (1).pdf [.pdf 880,92 Kb - 19/05/2025 ] \u00B7 Piao Meana di susa 2025-2027",
+                  "published_on": "2025-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/meana-piao-2025-2027-1-pdf-435455-31-1044-8cccdfef643c446af5e855d4adf5f1de",
+                      "name": "Meana_PIAO 2025-2027 (1).pdf [.pdf 880,92 Kb - 19/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "modello_2024_C_4203_1_RALN.pdf [.pdf 82,87 Kb - 29/05/2026 ] \u00B7 Conto annuale del personale",
+                  "published_on": "2026-05-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/modello-2024-c-4203-1-raln-pdf-492442-31-1044-28339c12626bca30ceed98061c7caa2c",
+                      "name": "modello_2024_C_4203_1_RALN.pdf [.pdf 82,87 Kb - 29/05/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "piao 2024-2026 .pdf [.pdf 1,84 Mb - 19/05/2025 ] \u00B7 Piao Meana di susa 2024-2026",
+                  "published_on": "2025-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/piao-2024-2026-pdf-435460-31-1044-f996f91ca288754f68908d64c9acd900",
+                      "name": "piao 2024-2026 .pdf [.pdf 1,84 Mb - 19/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2023-2025.pdf [.pdf 767,61 Kb - 19/05/2025 ] \u00B7 Piao Meana di susa 2023-2025",
+                  "published_on": "2025-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/piao-2023-2025-pdf-435461-31-1044-c2e6971adf44905ad43fdbf02e4b2b51",
+                      "name": "PIAO 2023-2025.pdf [.pdf 767,61 Kb - 19/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto_Annuale_Rif.2023.pdf [.pdf 81,32 Kb - 26/05/2025 ]",
+                  "published_on": "2025-05-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/conto-annuale-rif-2023-pdf-438079-31-1044-20b05b907b04674dfd7086c19e12bf94",
+                      "name": "Conto_Annuale_Rif.2023.pdf [.pdf 81,32 Kb - 26/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "GC N. 1 del 07.02.2025 SCAVALCO LORENZETTI.pdf [.pdf 254,05 Kb - 29/05/2026 ] \u00B7 Costo personale tempo indeterminato",
+            "GC N. 2 del 07.02.2025 SCAVALCO FORNIER.pdf [.pdf 189,43 Kb - 29/05/2026 ] \u00B7 Costo personale tempo indeterminato",
+            "G.C. N. 10.16 ricognizione eccedenze di personale.pdf [.pdf 7,83 Mb - 31/01/2017 ]",
+            "DOTAZIONE ORGANICA.pdf [.pdf 1,16 Mb - 07/05/2014 ]"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "3 older or minor subsections not read"
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "_TrasparenzaPresenzeAssenze_LUG-SETT_2026.pdf [.pdf 56,94 Kb - 01/10/2026 ] \u00B7 Tassi Assenza 3\u00B0 trimestre 2026",
+                  "published_on": "2026-10-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/trasparenzapresenzeassenze-lug-sett-2026-pdf-518215-31-1044-e1c067c882ba33df1bbf444e75ed32ac",
+                      "name": "_TrasparenzaPresenzeAssenze_LUG-SETT_2026.pdf [.pdf 56,94 Kb - 01/10/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze_APR-GIU_2026.pdf [.pdf 8,92 Kb - 01/07/2026 ] \u00B7 Tassi Assenza 2\u00B0 trimestre 2026",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/trasparenzapresenzeassenze-apr-giu-2026-pdf-501957-31-1044-01c89075e81d88c28252c99496994453",
+                      "name": "TrasparenzaPresenzeAssenze_APR-GIU_2026.pdf [.pdf 8,92 Kb - 01/07/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TrasparenzaPresenzeAssenze_GEN-MAR_2026.pdf [.pdf 8,89 Kb - 01/04/2026 ] \u00B7 Tassi Assenza 1\u00B0 trimestre 2026",
+                  "published_on": "2026-04-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/trasparenzapresenzeassenze-gen-mar-2026-pdf-483826-31-1044-b64875501da4fa09be2f59bff843674b",
+                      "name": "TrasparenzaPresenzeAssenze_GEN-MAR_2026.pdf [.pdf 8,89 Kb - 01/04/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "2 older or minor subsections not read"
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto patrimonio 2024.PDF [.pdf 48,97 Kb - 19/05/2025 ]",
+                  "published_on": "2025-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/conto-patrimonio-2024-pdf-435441-31-1044-b1c1423e1143abd6ae891df6a20d71b2",
+                      "name": "Conto patrimonio 2024.PDF [.pdf 48,97 Kb - 19/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO PATRIMONIO 2023.pdf [.pdf 350,73 Kb - 22/05/2024 ]",
+                  "published_on": "2024-05-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/conto-patrimonio-2023-pdf-381189-31-1044-dd2127c3197aac7ba6fdf1832f6dd4af",
+                      "name": "CONTO PATRIMONIO 2023.pdf [.pdf 350,73 Kb - 22/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO DEL PATRIMONIO 2022.pdf [.pdf 25,94 Kb - 22/05/2024 ]",
+                  "published_on": "2024-05-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/conto-del-patrimonio-2022-pdf-381201-31-1044-ded51d486afc33dfb1d801751cb98062",
+                      "name": "CONTO DEL PATRIMONIO 2022.pdf [.pdf 25,94 Kb - 22/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Rilevazione dei beni immobili detenuti al 31-12-2012.ods [.ods 15,83 Kb - 31/01/2014 ]",
+            "Rilevazione dei beni immobili detenuti al 31/12/2015 [.xls 79,5 Kb - 10/05/2017 ]"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture",
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programmazione Triennale Opere Pubbliche_Estratto DUPS 2026-2029.pdf [.pdf 452,49 Kb - 10/03/2026 ]",
+                  "published_on": "2026-03-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/programmazione-triennale-opere-pubbliche-estratto-dups-2026-2029-pdf-479970-31-1044-8f239a0fa65fca0e7d504a4ab730f73e",
+                      "name": "Programmazione Triennale Opere Pubbliche_Estratto DUPS 2026-2029.pdf [.pdf 452,49 Kb - 10/03/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2020-2022 E DELL\u0027ELENCO ANNUALE 2020 AI SENSI DELL\u2019ART. 21 DEL D.LGS. N. 50/2016 [.pdf 26,38 Kb - 11/02/2020 ]",
+                  "published_on": "2020-02-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/programma-triennale-dei-lavori-pubblici-2020-2022-e-dell-elenco-annuale-2020-ai-sensi-dell-art-21-d-157255-31-1044-212990e682f77bf0df9a1748f9760729",
+                      "name": "PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI 2020-2022 E DELL\u0027ELENCO ANNUALE 2020 AI SENSI DELL\u2019ART. 21 DEL D.LGS. N. 50/2016 [.pdf 26,38 Kb - 11/02/2020 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2015",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale Opere Pubbliche 2015-2017 ed elenco annuale 2015 [.pdf 1,06 Mb - 26/01/2015 ]",
+                  "published_on": "2015-01-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/programma-triennale-opere-pubbliche-2015-2017-ed-elenco-annuale-2015-78754-31-1044-19321b8a2006daa88f91e0b1d7fbaf20",
+                      "name": "Programma triennale Opere Pubbliche 2015-2017 ed elenco annuale 2015 [.pdf 1,06 Mb - 26/01/2015 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 32,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programmazione Triennale Beni e Servizi_Estratto DUPS 2026-2029.pdf [.pdf 85,38 Kb - 10/03/2026 ]",
+                  "published_on": "2026-03-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/programmazione-triennale-beni-e-servizi-estratto-dups-2026-2029-pdf-479971-31-1044-63bc8dc9be71a4798c48e8b74cdf4492",
+                      "name": "Programmazione Triennale Beni e Servizi_Estratto DUPS 2026-2029.pdf [.pdf 85,38 Kb - 10/03/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CC 2-2023.pdf [.pdf 661,27 Kb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/cc-2-2023-pdf-382947-31-1044-fcba580c2ca896314aed8aa7bba01df6",
+                      "name": "CC 2-2023.pdf [.pdf 661,27 Kb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "aa_aa_comune di meana di susa_2023-05-03_85726.pdf [.pdf 15,63 Kb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/aa-aa-comune-di-meana-di-susa-2023-05-03-85726-pdf-382955-31-1044-71d44dc348cda05593bb2f146e8b6174",
+                      "name": "aa_aa_comune di meana di susa_2023-05-03_85726.pdf [.pdf 15,63 Kb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NTA_CA_1_23_mds.pdf.p7m [.p7m 402,99 Kb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/nta-ca-1-23-mds-pdf-p7m-382956-31-1044-aaca5513bb88771440dc012c4ff3a1fb",
+                      "name": "NTA_CA_1_23_mds.pdf.p7m [.p7m 402,99 Kb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "R_CA_1_23_mds.pdf.p7m [.p7m 5,12 Mb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/r-ca-1-23-mds-pdf-p7m-382957-31-1044-62eb823d57f1db92325e4f5a4501abbc",
+                      "name": "R_CA_1_23_mds.pdf.p7m [.p7m 5,12 Mb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T_CA_1_23_mds.pdf.p7m [.p7m 9,33 Mb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/t-ca-1-23-mds-pdf-p7m-382958-31-1044-d966508e7d4dc95183796c8de99f0e36",
+                      "name": "T_CA_1_23_mds.pdf.p7m [.p7m 9,33 Mb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T_CA_2_23_mds.pdf.p7m [.p7m 10,22 Mb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/t-ca-2-23-mds-pdf-p7m-382959-31-1044-0b8a23d8b580d270786110935ee5a795",
+                      "name": "T_CA_2_23_mds.pdf.p7m [.p7m 10,22 Mb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T_CA_3_23_mds.pdf.p7m [.p7m 9,34 Mb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/t-ca-3-23-mds-pdf-p7m-382961-31-1044-0cbfd9c7e635b4fcf85b05906c9aa37e",
+                      "name": "T_CA_3_23_mds.pdf.p7m [.p7m 9,34 Mb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T_CA_4_23_mds.pdf.p7m [.p7m 10,22 Mb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/t-ca-4-23-mds-pdf-p7m-382962-31-1044-9f2fae4809b2e2efcc58b4968fcf3c24",
+                      "name": "T_CA_4_23_mds.pdf.p7m [.p7m 10,22 Mb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T_CA_5_23_mds.pdf.p7m [.p7m 9,32 Mb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/t-ca-5-23-mds-pdf-p7m-382963-31-1044-00aaecbeaaa00649a6f138c534c8c5e0",
+                      "name": "T_CA_5_23_mds.pdf.p7m [.p7m 9,32 Mb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T_CA_6_23_mds.pdf.p7m [.p7m 10,21 Mb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/t-ca-6-23-mds-pdf-p7m-382964-31-1044-6138cb1ca30dd39d8ceb5491e9dfdbc3",
+                      "name": "T_CA_6_23_mds.pdf.p7m [.p7m 10,21 Mb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T_CA_7_23_mds.pdf.p7m [.p7m 4,13 Mb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/t-ca-7-23-mds-pdf-p7m-382965-31-1044-5bb553873c7152d6ffce4e246439851c",
+                      "name": "T_CA_7_23_mds.pdf.p7m [.p7m 4,13 Mb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "T_CA_8_23_mds.pdf.p7m [.p7m 3,27 Mb - 24/05/2024 ]",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/t-ca-8-23-mds-pdf-p7m-382976-31-1044-6196e0c372bca0ee9e700676f2f561ab",
+                      "name": "T_CA_8_23_mds.pdf.p7m [.p7m 3,27 Mb - 24/05/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "scheda PRGC.pdf \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2024-11-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/scheda-prgc-pdf-11334-122-1044-b54d91e3967dfccb3d3a9efddda5afca",
+                      "name": "scheda PRGC.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2.3_1 - Zona Nord-Ovest \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2013-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/tavola-2-3-1-zona-nord-ovest-19294-9-1044-78a7e7134caacb8dabed9c5b0d6ad019",
+                      "name": "Tavola 2.3_1 - Zona Nord-Ovest",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2.3_2 - Zona Nord-Est \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2013-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/tavola-2-3-2-zona-nord-est-19295-9-1044-3b2d2d1fba13db065cf713c4893926b4",
+                      "name": "Tavola 2.3_2 - Zona Nord-Est",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2.3_3 - Zona Sud-Ovest \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2013-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/tavola-2-3-3-zona-sud-ovest-19296-9-1044-98b533245916c3312e8f3b9962964df5",
+                      "name": "Tavola 2.3_3 - Zona Sud-Ovest",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2.3_4 - Zona Sud-Est \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2013-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/tavola-2-3-4-zona-sud-est-19297-9-1044-d3f31e456fd81e930222541e9b7738a2",
+                      "name": "Tavola 2.3_4 - Zona Sud-Est",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2.4_1 - Centro Storico Corbolej, Scotto, Cornalero \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2013-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/tavola-2-4-1-centro-storico-corbolej-scotto-cornalero-19298-9-1044-8a1082777fc126cc49bc3da5e4b2409f",
+                      "name": "Tavola 2.4_1 - Centro Storico Corbolej, Scotto, Cornalero",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2.4_2 - Centro Storico Traverse, Bocchiasse, Cantalupo, Campo Carro \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2013-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/tavola-2-4-2-centro-storico-traverse-bocchiasse-cantalupo-campo-carro-19299-9-1044-6a32031d56a475a4a7fe2700cab238e9",
+                      "name": "Tavola 2.4_2 - Centro Storico Traverse, Bocchiasse, Cantalupo, Campo Carro",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2.4_3 - Centro Storico Sarette, Rodetti, Assiere \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2013-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/tavola-2-4-3-centro-storico-sarette-rodetti-assiere-19300-9-1044-fd17c42156d85ec9647cef4f173f6e24",
+                      "name": "Tavola 2.4_3 - Centro Storico Sarette, Rodetti, Assiere",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 2.4_4 - Centro Storico Durante, Suffis, Grangia, Cordola, Gran Borgata \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2013-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/tavola-2-4-4-centro-storico-durante-suffis-grangia-cordola-gran-borgata-19301-9-1044-2fb9afae18416d089d31f2f2eb08873a",
+                      "name": "Tavola 2.4_4 - Centro Storico Durante, Suffis, Grangia, Cordola, Gran Borgata",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Norme Tecniche di Attuazione \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2013-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/norme-tecniche-di-attuazione-19302-9-1044-1e8c5b6991a3937d6f01c10c5bc77f02",
+                      "name": "Norme Tecniche di Attuazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Informativa Privacy \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2024-03-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/informativa-privacy-2272-80-1044-6a9a92aa9e76d8e74b731eb23e487662",
+                      "name": "Informativa Privacy",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RIELABORAZIONE PARZIALE VARIANTE GENERALE AL PRGC VERIFICA QUADRO DI DISSESTO.pdf [.pdf 6,19 Mb - 31/01/2014 ]",
+                  "published_on": "2014-01-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/rielaborazione-parziale-variante-generale-al-prgc-verifica-quadro-di-dissesto-pdf-23347-31-1044-dc16c075c137595f8ec5b0cfbdcf1d6a",
+                      "name": "RIELABORAZIONE PARZIALE VARIANTE GENERALE AL PRGC VERIFICA QUADRO DI DISSESTO.pdf [.pdf 6,19 Mb - 31/01/2014 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "VARIANTE GENERALE AL PRGC.pdf [.pdf 5,32 Mb - 31/01/2014 ]",
+                  "published_on": "2014-01-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/variante-generale-al-prgc-pdf-23342-31-1044-89232143745014dbd548c48df18cdade",
+                      "name": "VARIANTE GENERALE AL PRGC.pdf [.pdf 5,32 Mb - 31/01/2014 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RIELABORAZIONE PARZIALE VARIANTE GENERALE AL PRGC.pdf [.pdf 6,22 Mb - 31/01/2014 ]",
+                  "published_on": "2014-01-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/rielaborazione-parziale-variante-generale-al-prgc-pdf-23345-31-1044-5e4f607e12150e118a07cdacb04616ac",
+                      "name": "RIELABORAZIONE PARZIALE VARIANTE GENERALE AL PRGC.pdf [.pdf 6,22 Mb - 31/01/2014 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "APPROVAZIONE VARIANTE PRGC PRESA D\u0027ATTO MODIFICHE EX OFFICIO.pdf [.pdf 6,18 Mb - 31/01/2014 ]",
+                  "published_on": "2014-01-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/approvazione-variante-prgc-presa-d-atto-modifiche-ex-officio-pdf-23358-31-1044-6acbd7f46fec91b583948817ede51411",
+                      "name": "APPROVAZIONE VARIANTE PRGC PRESA D\u0027ATTO MODIFICHE EX OFFICIO.pdf [.pdf 6,18 Mb - 31/01/2014 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BUR 25 DEL 25 GIUGNO 2009.pdf [.pdf 4,23 Mb - 31/01/2014 ]",
+                  "published_on": "2014-01-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/bur-25-del-25-giugno-2009-pdf-23354-31-1044-69e52f9f42dae018102125fba0e4450a",
+                      "name": "BUR 25 DEL 25 GIUGNO 2009.pdf [.pdf 4,23 Mb - 31/01/2014 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P3.1_NTA_TAB-NORMATIVE.pdf [.pdf 1,61 Mb - 13/06/2013 ]",
+                  "published_on": "2013-06-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/p3-1-nta-tab-normative-pdf-7658-31-1044-1212cbeda752881acfcac707e9085c17",
+                      "name": "P3.1_NTA_TAB-NORMATIVE.pdf [.pdf 1,61 Mb - 13/06/2013 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P2.2_2.pdf [.pdf 1,73 Mb - 13/06/2013 ]",
+                  "published_on": "2013-06-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/p2-2-2-pdf-7659-31-1044-79b4df0d8825d32d3fb95971aeb27376",
+                      "name": "P2.2_2.pdf [.pdf 1,73 Mb - 13/06/2013 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "P2.2_1.pdf [.pdf 4,61 Mb - 13/06/2013 ]",
+                  "published_on": "2013-06-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/p2-2-1-pdf-7657-31-1044-24696680b654aff909d179140235f96b",
+                      "name": "P2.2_1.pdf [.pdf 4,61 Mb - 13/06/2013 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "4 older or minor subsections not read"
         },
         {
           "dataset": "A11",
@@ -182038,21 +185039,115 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza",
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione",
             "https://www.comune.meanadisusa.to.it/it-it/amministrazione-trasparente/performance/piano-della-performance"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "MEANA_PIAO 2026-2028_Def..pdf [.pdf 3,29 Mb - 12/01/2026 ] \u00B7 Piano Integrato di Attivit\u00E0 e Organizzazione del Comune di Meana di Susa 2026-2028",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/meana-piao-2026-2028-def-pdf-472291-31-1044-9ebf4dc3dfb3c74281193f1d76bb2551",
+                      "name": "MEANA_PIAO 2026-2028_Def..pdf [.pdf 3,29 Mb - 12/01/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "MEANA_PIAO 2026-2028_Def..pdf [.pdf 3,29 Mb - 12/01/2026 ] \u00B7 Piano Integrato di Attivit\u00E0 e Organizzazione del Comune di Meana di Susa 2026-2028",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/meana-piao-2026-2028-def-pdf-472308-31-1044-335fb11934319ce5c0f04583796d76bf",
+                      "name": "MEANA_PIAO 2026-2028_Def..pdf [.pdf 3,29 Mb - 12/01/2026 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Meana_PIAO 2025-2027 .pdf [.pdf 880,92 Kb - 01/04/2025 ] \u00B7 Piano Integrato di Attivit\u00E0 e Organizzazione del Comune di Meana di Susa 2025-2027",
+                  "published_on": "2025-04-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/meana-piao-2025-2027-pdf-429888-31-1044-f4498d85d0633367fe921bf305983aa0",
+                      "name": "Meana_PIAO 2025-2027 .pdf [.pdf 880,92 Kb - 01/04/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Meana_PIAO 2025-2027 (2).pdf [.pdf 880,92 Kb - 19/05/2025 ] \u00B7 Piano Integrato di Attivit\u00E0 e Organizzazione del Comune di Meana di Susa 2025-2027",
+                  "published_on": "2025-05-19",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/meana-piao-2025-2027-2-pdf-435630-31-1044-ffaa40dde37cd2063862f69dae316c88",
+                      "name": "Meana_PIAO 2025-2027 (2).pdf [.pdf 880,92 Kb - 19/05/2025 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "piao 2024-2026 .pdf [.pdf 1,84 Mb - 11/04/2024 ] \u00B7 Piano Integrato di Attivit\u00E0 e Organizzazione del Comune di Meana di Susa 2024-2026",
+                  "published_on": "2024-04-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/piao-2024-2026-pdf-371789-31-1044-4e6c2ee243d9fbf6e8b5506142084f46",
+                      "name": "piao 2024-2026 .pdf [.pdf 1,84 Mb - 11/04/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "piao 2024-2026 .pdf [.pdf 1,84 Mb - 11/04/2024 ] \u00B7 Piano Integrato di Attivit\u00E0 e Organizzazione del Comune di Meana di Susa 2024-2026",
+                  "published_on": "2024-04-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.meanadisusa.to.it/it-it/download/piao-2024-2026-pdf-371814-31-1044-d699246bddfc7dfa4299932324b936c8",
+                      "name": "piao 2024-2026 .pdf [.pdf 1,84 Mb - 11/04/2024 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "4 older or minor subsections not read; 25 older or minor subsections not read; 3 older or minor subsections not read"
         }
       ]
     },

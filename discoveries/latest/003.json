@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:25:59+00:00",
+  "updated_at": "2026-12-22T21:38:40+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
       "istat_code": "003001",
       "name": "Agrate Conturbia",
-      "platform": "halley",
+      "platform": "section-index",
       "transparency_url": "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T14:01:03+00:00",
+      "discovered_at": "2026-12-22T21:44:26+00:00",
       "reason": "ok",
       "failures": 0,
       "reader_version": 1,
@@ -39,100 +39,1808 @@
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "dati pagamenti quarto trimestre.pdf \u00B7 2025",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/dati-pagamenti-quarto-trimestre-pdf-507304-31-1-8b97bdbc47e89843902c71a7967906bc",
+                      "name": "dati pagamenti quarto trimestre.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dati pagamenti quarto trimestre.pdf \u00B7 2025 \u00B7 ENG",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/dati-pagamenti-quarto-trimestre-pdf-507304-31-1-8b97bdbc47e89843902c71a7967906bc",
+                      "name": "dati pagamenti quarto trimestre.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dati pagamenti quarto trimestre.pdf \u00B7 2025 \u00B7 DEU",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/dati-pagamenti-quarto-trimestre-pdf-507304-31-1-8b97bdbc47e89843902c71a7967906bc",
+                      "name": "dati pagamenti quarto trimestre.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dati pagamenti quarto trimestre.pdf \u00B7 2025 \u00B7 FRA",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/dati-pagamenti-quarto-trimestre-pdf-507304-31-1-8b97bdbc47e89843902c71a7967906bc",
+                      "name": "dati pagamenti quarto trimestre.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DATI SUI PAGAMENTI II TRIM 2025.pdf",
+                  "published_on": "2025-07-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/dati-sui-pagamenti-ii-trim-2025-pdf-451546-31-1-03e2d1500807c890db8da5bbd5dbc065",
+                      "name": "DATI SUI PAGAMENTI II TRIM 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI II TRIM 2025.pdf",
+                  "published_on": "2025-07-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/dati-sui-pagamenti-ii-trim-2025-pdf-451546-31-1-03e2d1500807c890db8da5bbd5dbc065",
+                      "name": "DATI SUI PAGAMENTI II TRIM 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI II TRIM 2025.pdf",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/dati-sui-pagamenti-ii-trim-2025-pdf-451546-31-1-03e2d1500807c890db8da5bbd5dbc065",
+                      "name": "DATI SUI PAGAMENTI II TRIM 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DATI SUI PAGAMENTI II TRIM 2025.pdf",
+                  "published_on": "2025-07-02",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/dati-sui-pagamenti-ii-trim-2025-pdf-451546-31-1-03e2d1500807c890db8da5bbd5dbc065",
+                      "name": "DATI SUI PAGAMENTI II TRIM 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "dati sui pagamenti.pdf \u00B7 2025",
+                  "published_on": "2025-10-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/dati-sui-pagamenti-pdf-460016-31-1-23a5cf5ea3f9204abf7405f3eac2bca3",
+                      "name": "dati sui pagamenti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dati sui pagamenti.pdf \u00B7 2025 \u00B7 ENG",
+                  "published_on": "2025-10-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/dati-sui-pagamenti-pdf-460016-31-1-23a5cf5ea3f9204abf7405f3eac2bca3",
+                      "name": "dati sui pagamenti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dati sui pagamenti.pdf \u00B7 2025 \u00B7 DEU",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/dati-sui-pagamenti-pdf-460016-31-1-23a5cf5ea3f9204abf7405f3eac2bca3",
+                      "name": "dati sui pagamenti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "dati sui pagamenti.pdf \u00B7 2025 \u00B7 FRA",
+                  "published_on": "2025-10-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/dati-sui-pagamenti-pdf-460016-31-1-23a5cf5ea3f9204abf7405f3eac2bca3",
+                      "name": "dati sui pagamenti.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "dati pagamenti primo trimestre.pdf",
+            "dati pagamenti secondo trimestre.pdf",
+            "dati pagamenti primo trimestre.pdf \u00B7 ENG",
+            "dati pagamenti secondo trimestre.pdf \u00B7 ENG",
+            "dati pagamenti primo trimestre.pdf \u00B7 FRA",
+            "dati pagamenti secondo trimestre.pdf \u00B7 FRA",
+            "dati pagamenti primo trimestre.pdf \u00B7 DEU",
+            "dati pagamenti secondo trimestre.pdf \u00B7 DEU"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "25 older or minor subsections not read"
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ammontare del debito II trimestre.pdf \u00B7 Ammontare del debito II trimestre 2026",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/ammontare-del-debito-ii-trimestre-pdf-502084-31-1-d4f2925429e7d5e3d2705e70ce1887fe",
+                      "name": "ammontare del debito II trimestre.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ammontare del debito II trimestre.pdf \u00B7 Ammontare del debito II trimestre 2026",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/ammontare-del-debito-ii-trimestre-pdf-502084-31-1-d4f2925429e7d5e3d2705e70ce1887fe",
+                      "name": "ammontare del debito II trimestre.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ammontare del debito II trimestre.pdf \u00B7 Ammontare del debito II trimestre 2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/ammontare-del-debito-ii-trimestre-pdf-502084-31-1-d4f2925429e7d5e3d2705e70ce1887fe",
+                      "name": "ammontare del debito II trimestre.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ammontare del debito II trimestre.pdf \u00B7 Ammontare del debito II trimestre 2026",
+                  "published_on": "2026-07-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/ammontare-del-debito-ii-trimestre-pdf-502084-31-1-d4f2925429e7d5e3d2705e70ce1887fe",
+                      "name": "ammontare del debito II trimestre.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "25 older or minor subsections not read"
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "PDF"
+          ],
+          "note": "48 older or minor subsections not read"
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 10,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "modello_2025_C_276_1_RALN.pdf \u00B7 Conto annuale 2025",
+                  "published_on": "2026-08-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/modello-2025-c-276-1-raln-pdf-507442-31-1-3c005a1e4af51ee4ca92b855009100c4",
+                      "name": "modello_2025_C_276_1_RALN.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera GC 24 - approvazione PIAO \u00B7 PIANO 2025 / 2027",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/delibera-gc-24-approvazione-piao-432151-31-1-92ed784215448977ad7b1accd098bbd2",
+                      "name": "Delibera GC 24 - approvazione PIAO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO completo 2025 / 2027 \u00B7 PIANO 2025 / 2027",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/piao-completo-2025-2027-432152-31-1-fe4f4d00283812e29ef4f7feb3649635",
+                      "name": "PIAO completo 2025 / 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "modello_2025_C_276_1_RALN.pdf \u00B7 Conto annuale 2025",
+                  "published_on": "2026-08-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/modello-2025-c-276-1-raln-pdf-507442-31-1-3c005a1e4af51ee4ca92b855009100c4",
+                      "name": "modello_2025_C_276_1_RALN.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "modello_2025_C_276_1_RALN.pdf \u00B7 Conto annuale 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/modello-2025-c-276-1-raln-pdf-507442-31-1-3c005a1e4af51ee4ca92b855009100c4",
+                      "name": "modello_2025_C_276_1_RALN.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "modello_2025_C_276_1_RALN.pdf \u00B7 Conto annuale 2025",
+                  "published_on": "2026-08-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/modello-2025-c-276-1-raln-pdf-507442-31-1-3c005a1e4af51ee4ca92b855009100c4",
+                      "name": "modello_2025_C_276_1_RALN.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera GC 24 - approvazione PIAO \u00B7 PIANO 2025 / 2027",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/delibera-gc-24-approvazione-piao-432151-31-1-92ed784215448977ad7b1accd098bbd2",
+                      "name": "Delibera GC 24 - approvazione PIAO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO completo 2025 / 2027 \u00B7 PIANO 2025 / 2027",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/piao-completo-2025-2027-432152-31-1-fe4f4d00283812e29ef4f7feb3649635",
+                      "name": "PIAO completo 2025 / 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera GC 24 - approvazione PIAO \u00B7 PIANO 2025 / 2027",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/delibera-gc-24-approvazione-piao-432151-31-1-92ed784215448977ad7b1accd098bbd2",
+                      "name": "Delibera GC 24 - approvazione PIAO",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO completo 2025 / 2027 \u00B7 PIANO 2025 / 2027",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/piao-completo-2025-2027-432152-31-1-fe4f4d00283812e29ef4f7feb3649635",
+                      "name": "PIAO completo 2025 / 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "1_PIAO 2024 - (Enti con meno di 50 dipendenti)_definitivo.pdf",
+                  "published_on": "2024-02-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/1-piao-2024-enti-con-meno-di-50-dipendenti-definitivo-pdf-366066-31-1-493afc3122a7fe7544ed02aa036e5b3e",
+                      "name": "1_PIAO 2024 - (Enti con meno di 50 dipendenti)_definitivo.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALL.1 _PIAO 2024 2026.pdf \u00B7 Piao 2024-2026",
+                  "published_on": "2024-02-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-1-piao-2024-2026-pdf-366067-31-1-f48588991ea9cf18a163ffd3fdca04ac",
+                      "name": "ALL.1 _PIAO 2024 2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALL.2 _ PIAO 2024 2026.pdf \u00B7 Piao 2024-2026",
+                  "published_on": "2024-02-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-2-piao-2024-2026-pdf-366068-31-1-7f2229cb7be507212778f31643c82800",
+                      "name": "ALL.2 _ PIAO 2024 2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "modello_2024_C_276_1_RALN.pdf \u00B7 Conto annuale 2024",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/modello-2024-c-276-1-raln-pdf-507282-31-1-ffe1d061f837020780d9c15f97607c55",
+                      "name": "modello_2024_C_276_1_RALN.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "GC APPROVAZ PIAO 2022 2024",
+                  "published_on": "2023-01-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/gc-approvaz-piao-2022-2024-289541-31-1-1f2fceeabc1fcce9ec7e60ec8d288d14",
+                      "name": "GC APPROVAZ PIAO 2022 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2022 2024",
+                  "published_on": "2023-01-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/piao-2022-2024-289542-31-1-8bf0798d7da9c1b68c0e7ddace821649",
+                      "name": "PIAO 2022 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "45 older or minor subsections not read"
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2010",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "INDENNITA\u0027 2010.pdf",
+                  "published_on": "2010-12-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/indennita-2010-pdf-1642-31-1-745869428177f520c88d3328d938dbc7",
+                      "name": "INDENNITA\u0027 2010.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "INDENNITA\u0027 2010.pdf",
+                  "published_on": "2010-12-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/indennita-2010-pdf-1642-31-1-745869428177f520c88d3328d938dbc7",
+                      "name": "INDENNITA\u0027 2010.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "INDENNITA\u0027 2010.pdf",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/indennita-2010-pdf-1642-31-1-745869428177f520c88d3328d938dbc7",
+                      "name": "INDENNITA\u0027 2010.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "INDENNITA\u0027 2010.pdf",
+                  "published_on": "2010-12-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/indennita-2010-pdf-1642-31-1-745869428177f520c88d3328d938dbc7",
+                      "name": "INDENNITA\u0027 2010.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "tasso assenza gennaio.PDF",
+            "tasso assenza aprile.PDF",
+            "tasso assenza febbraio.PDF",
+            "tasso assenza giugno.PDF",
+            "tasso assenza luglio.PDF",
+            "tasso assenza maggio.PDF",
+            "tasso assenza marzo.PDF",
+            "tasso assenza gennaio.PDF \u00B7 ENG",
+            "tasso assenza aprile.PDF \u00B7 ENG",
+            "tasso assenza febbraio.PDF \u00B7 ENG",
+            "tasso assenza giugno.PDF \u00B7 ENG",
+            "tasso assenza luglio.PDF \u00B7 ENG",
+            "tasso assenza maggio.PDF \u00B7 ENG",
+            "tasso assenza marzo.PDF \u00B7 ENG",
+            "tasso assenza gennaio.PDF \u00B7 FRA",
+            "tasso assenza aprile.PDF \u00B7 FRA",
+            "tasso assenza febbraio.PDF \u00B7 FRA",
+            "tasso assenza giugno.PDF \u00B7 FRA",
+            "tasso assenza luglio.PDF \u00B7 FRA",
+            "tasso assenza maggio.PDF \u00B7 FRA",
+            "tasso assenza marzo.PDF \u00B7 FRA",
+            "tasso assenza gennaio.PDF \u00B7 DEU",
+            "tasso assenza aprile.PDF \u00B7 DEU",
+            "tasso assenza febbraio.PDF \u00B7 DEU",
+            "tasso assenza giugno.PDF \u00B7 DEU",
+            "tasso assenza luglio.PDF \u00B7 DEU",
+            "tasso assenza maggio.PDF \u00B7 DEU",
+            "tasso assenza marzo.PDF \u00B7 DEU"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "13 older or minor subsections not read"
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "fabbricati anno 2025.pdf \u00B7 fabbricati al 31.12.2025",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/fabbricati-anno-2025-pdf-507291-31-1-5e3f0f44e258a3ba05785bcce1582b5e",
+                      "name": "fabbricati anno 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "terreni anno 2025.pdf \u00B7 terreni al 31.12.2025",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/terreni-anno-2025-pdf-507290-31-1-f20e94a9cd350e2d82665c0a787d5a94",
+                      "name": "terreni anno 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "fabbricati anno 2025.pdf \u00B7 fabbricati al 31.12.2025",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/fabbricati-anno-2025-pdf-507291-31-1-5e3f0f44e258a3ba05785bcce1582b5e",
+                      "name": "fabbricati anno 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "terreni anno 2025.pdf \u00B7 terreni al 31.12.2025",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/terreni-anno-2025-pdf-507290-31-1-f20e94a9cd350e2d82665c0a787d5a94",
+                      "name": "terreni anno 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "fabbricati anno 2025.pdf \u00B7 fabbricati al 31.12.2025",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/fabbricati-anno-2025-pdf-507291-31-1-5e3f0f44e258a3ba05785bcce1582b5e",
+                      "name": "fabbricati anno 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "terreni anno 2025.pdf \u00B7 terreni al 31.12.2025",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/terreni-anno-2025-pdf-507290-31-1-f20e94a9cd350e2d82665c0a787d5a94",
+                      "name": "terreni anno 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "fabbricati anno 2025.pdf \u00B7 fabbricati al 31.12.2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/fabbricati-anno-2025-pdf-507291-31-1-5e3f0f44e258a3ba05785bcce1582b5e",
+                      "name": "fabbricati anno 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "terreni anno 2025.pdf \u00B7 terreni al 31.12.2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/terreni-anno-2025-pdf-507290-31-1-f20e94a9cd350e2d82665c0a787d5a94",
+                      "name": "terreni anno 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BeniImmobili-Fabbricati_CF-00471090035_Anno-2023.pdf",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/beniimmobili-fabbricati-cf-00471090035-anno-2023-pdf-379989-31-1-ddd18f1f817072bbfca2af663632e29e",
+                      "name": "BeniImmobili-Fabbricati_CF-00471090035_Anno-2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BeniImmobili-Fabbricati_CF-00471090035_Anno-2023.pdf \u00B7 ENG",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/beniimmobili-fabbricati-cf-00471090035-anno-2023-pdf-379989-31-1-ddd18f1f817072bbfca2af663632e29e",
+                      "name": "BeniImmobili-Fabbricati_CF-00471090035_Anno-2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BeniImmobili-Fabbricati_CF-00471090035_Anno-2023.pdf \u00B7 FRA",
+                  "published_on": "2024-05-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/beniimmobili-fabbricati-cf-00471090035-anno-2023-pdf-379989-31-1-ddd18f1f817072bbfca2af663632e29e",
+                      "name": "BeniImmobili-Fabbricati_CF-00471090035_Anno-2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "BeniImmobili-Fabbricati_CF-00471090035_Anno-2023.pdf \u00B7 DEU",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/beniimmobili-fabbricati-cf-00471090035-anno-2023-pdf-379989-31-1-ddd18f1f817072bbfca2af663632e29e",
+                      "name": "BeniImmobili-Fabbricati_CF-00471090035_Anno-2023.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Immobili_CF-00471090035_Anno-2022.csv \u00B7 IMMOBILI AL 31.12.2022",
+                  "published_on": "2023-09-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/immobili-cf-00471090035-anno-2022-csv-338533-31-1-48c208c0d751c63e61ae1e6222cf387c",
+                      "name": "Immobili_CF-00471090035_Anno-2022.csv",
+                      "format": "CSV"
+                    }
+                  ]
+                },
+                {
+                  "title": "Immobili_CF-00471090035_Anno-2022.csv \u00B7 IMMOBILI AL 31.12.2022",
+                  "published_on": "2023-09-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/immobili-cf-00471090035-anno-2022-csv-338533-31-1-48c208c0d751c63e61ae1e6222cf387c",
+                      "name": "Immobili_CF-00471090035_Anno-2022.csv",
+                      "format": "CSV"
+                    }
+                  ]
+                },
+                {
+                  "title": "Immobili_CF-00471090035_Anno-2022.csv \u00B7 IMMOBILI AL 31.12.2022",
+                  "published_on": "2023-09-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/immobili-cf-00471090035-anno-2022-csv-338533-31-1-48c208c0d751c63e61ae1e6222cf387c",
+                      "name": "Immobili_CF-00471090035_Anno-2022.csv",
+                      "format": "CSV"
+                    }
+                  ]
+                },
+                {
+                  "title": "Immobili_CF-00471090035_Anno-2022.csv \u00B7 IMMOBILI AL 31.12.2022",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/immobili-cf-00471090035-anno-2022-csv-338533-31-1-48c208c0d751c63e61ae1e6222cf387c",
+                      "name": "Immobili_CF-00471090035_Anno-2022.csv",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "13 older or minor subsections not read"
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture",
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Progr Trienn LL.PP. 2023 - 2025 - CUI LP004710900352023001.pdf \u00B7 PROGRAMMA TRIENNALE DEI LAVORI 2023-2025",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/progr-trienn-ll-pp-2023-2025-cui-lp004710900352023001-pdf-299788-31-1-8953fb19529c22b4284fc82ba6dd955a",
+                      "name": "Progr Trienn LL.PP. 2023 - 2025 - CUI LP004710900352023001.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Progr Trienn LL.PP. 2023 - 2025 - CUI LP004710900352023001.pdf \u00B7 PROGRAMMA TRIENNALE DEI LAVORI 2023-2025",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/progr-trienn-ll-pp-2023-2025-cui-lp004710900352023001-pdf-299788-31-1-8953fb19529c22b4284fc82ba6dd955a",
+                      "name": "Progr Trienn LL.PP. 2023 - 2025 - CUI LP004710900352023001.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Progr Trienn LL.PP. 2023 - 2025 - CUI LP004710900352023001.pdf \u00B7 PROGRAMMA TRIENNALE DEI LAVORI 2023-2025",
+                  "published_on": "2023-02-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/progr-trienn-ll-pp-2023-2025-cui-lp004710900352023001-pdf-299788-31-1-8953fb19529c22b4284fc82ba6dd955a",
+                      "name": "Progr Trienn LL.PP. 2023 - 2025 - CUI LP004710900352023001.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Progr Trienn LL.PP. 2023 - 2025 - CUI LP004710900352023001.pdf \u00B7 PROGRAMMA TRIENNALE DEI LAVORI 2023-2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/progr-trienn-ll-pp-2023-2025-cui-lp004710900352023001-pdf-299788-31-1-8953fb19529c22b4284fc82ba6dd955a",
+                      "name": "Progr Trienn LL.PP. 2023 - 2025 - CUI LP004710900352023001.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2023/2025",
+                  "published_on": "2023-11-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/programma-triennale-e-l-elenco-annuale-delle-opere-pubbliche-2023-2025-352277-31-1-b91dbb12620e00ff380eeb9a7c0837e8",
+                      "name": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2023/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2023/2025 \u00B7 ENG",
+                  "published_on": "2023-11-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/programma-triennale-e-l-elenco-annuale-delle-opere-pubbliche-2023-2025-352277-31-1-b91dbb12620e00ff380eeb9a7c0837e8",
+                      "name": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2023/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2023/2025 \u00B7 FRA",
+                  "published_on": "2023-11-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/programma-triennale-e-l-elenco-annuale-delle-opere-pubbliche-2023-2025-352277-31-1-b91dbb12620e00ff380eeb9a7c0837e8",
+                      "name": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2023/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2023/2025 \u00B7 DEU",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/programma-triennale-e-l-elenco-annuale-delle-opere-pubbliche-2023-2025-352277-31-1-b91dbb12620e00ff380eeb9a7c0837e8",
+                      "name": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2023/2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale dei lavori 2022-2024",
+                  "published_on": "2022-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/programma-triennale-dei-lavori-2022-2024-241052-31-1-553cdec1999808667f400f277e96cd9f",
+                      "name": "Programma triennale dei lavori 2022-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale dei lavori 2022-2024",
+                  "published_on": "2022-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/programma-triennale-dei-lavori-2022-2024-241052-31-1-553cdec1999808667f400f277e96cd9f",
+                      "name": "Programma triennale dei lavori 2022-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale dei lavori 2022-2024",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/programma-triennale-dei-lavori-2022-2024-241052-31-1-553cdec1999808667f400f277e96cd9f",
+                      "name": "Programma triennale dei lavori 2022-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale dei lavori 2022-2024",
+                  "published_on": "2022-02-01",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/programma-triennale-dei-lavori-2022-2024-241052-31-1-553cdec1999808667f400f277e96cd9f",
+                      "name": "Programma triennale dei lavori 2022-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2022/2024",
+                  "published_on": "2023-11-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/programma-triennale-e-l-elenco-annuale-delle-opere-pubbliche-2022-2024-352279-31-1-3cbf0cfd697935f7ec65701ad6191f5b",
+                      "name": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2022/2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2022/2024",
+                  "published_on": "2023-11-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/programma-triennale-e-l-elenco-annuale-delle-opere-pubbliche-2022-2024-352279-31-1-3cbf0cfd697935f7ec65701ad6191f5b",
+                      "name": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2022/2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2022/2024",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/programma-triennale-e-l-elenco-annuale-delle-opere-pubbliche-2022-2024-352279-31-1-3cbf0cfd697935f7ec65701ad6191f5b",
+                      "name": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2022/2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2022/2024",
+                  "published_on": "2023-11-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/programma-triennale-e-l-elenco-annuale-delle-opere-pubbliche-2022-2024-352279-31-1-3cbf0cfd697935f7ec65701ad6191f5b",
+                      "name": "Programma triennale e l\u2019elenco annuale delle opere pubbliche 2022/2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 12,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "- All 1 scheda A \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-1-scheda-a-352178-31-1-66e04938a041c619de0cbf571932ed80",
+                      "name": "- All 1 scheda A",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda B \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-1-scheda-b-352179-31-1-68ae938c555f3bab387fddf9db407fa1",
+                      "name": "- All 1 scheda B",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda C \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-1-scheda-c-352180-31-1-b7038c3394456e4ef06898f2a18a5cb2",
+                      "name": "- All 1 scheda C",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda D \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-1-scheda-d-352181-31-1-4963a0c310dc674e5f91ef7d2d862e95",
+                      "name": "- All 1 scheda D",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda E \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-1-scheda-e-352182-31-1-f7e040bb92c349c588adb79742747916",
+                      "name": "- All 1 scheda E",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda F \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-1-scheda-f-352183-31-1-88e5e76ce0d6503f01950f17d83c6abd",
+                      "name": "- All 1 scheda F",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda A \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/all-1-scheda-a-352178-31-1-66e04938a041c619de0cbf571932ed80",
+                      "name": "- All 1 scheda A",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda B \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/all-1-scheda-b-352179-31-1-68ae938c555f3bab387fddf9db407fa1",
+                      "name": "- All 1 scheda B",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda C \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/all-1-scheda-c-352180-31-1-b7038c3394456e4ef06898f2a18a5cb2",
+                      "name": "- All 1 scheda C",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda D \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/all-1-scheda-d-352181-31-1-4963a0c310dc674e5f91ef7d2d862e95",
+                      "name": "- All 1 scheda D",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda E \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/all-1-scheda-e-352182-31-1-f7e040bb92c349c588adb79742747916",
+                      "name": "- All 1 scheda E",
+                      "format": "DOC"
+                    }
+                  ]
+                },
+                {
+                  "title": "- All 1 scheda F \u00B7 Programma triennale e l\u2019elenco annuale delle opere pubbliche 2020/2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/all-1-scheda-f-352183-31-1-88e5e76ce0d6503f01950f17d83c6abd",
+                      "name": "- All 1 scheda F",
+                      "format": "DOC"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "13 older or minor subsections not read; 25 older or minor subsections not read"
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 59,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "DCC 1 2024 VARIANTE.PDF",
+                  "published_on": "2024-05-24",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/dcc-1-2024-variante-pdf-382461-31-1-ee3ab84d91033ab4bd124adcb82e48e3",
+                      "name": "DCC 1 2024 VARIANTE.PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "01 - Relazione Errori Cartog rev 1 \u00B7 2022",
+                  "published_on": "2022-06-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/01-relazione-errori-cartog-rev-1-265133-31-1-1a1a9557453aef292574ca82abf662f0",
+                      "name": "01 - Relazione Errori Cartog rev 1",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DGC n. 16 del 23.05.2022 Approvazione errori cartografici",
+                  "published_on": "2022-06-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/dgc-n-16-del-23-05-2022-approvazione-errori-cartografici-265134-31-1-4e875996783104b340156caca8db1e0c",
+                      "name": "DGC n. 16 del 23.05.2022 Approvazione errori cartografici",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC n. 10 del 30.06.2020 Appr Prog DEF Var Strutt PRGC",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/dcc-n-10-del-30-06-2020-appr-prog-def-var-strutt-prgc-267683-31-1-2c255cf39e308f7826b9661835956db5",
+                      "name": "DCC n. 10 del 30.06.2020 Appr Prog DEF Var Strutt PRGC",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NTA - Normae Tecniche di Attuazione \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/nta-normae-tecniche-di-attuazione-267557-31-1-3bb4a9b1edd959060d50214894b22d3d",
+                      "name": "NTA - Normae Tecniche di Attuazione",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PD.P3 Vincoli \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/pd-p3-vincoli-267559-31-1-332d2dc26a855bd19382d9710c86d591",
+                      "name": "PD.P3 Vincoli",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PD.P4_a NAF Agrate \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/pd-p4-a-naf-agrate-267604-31-1-f461a783d9287b31a0bbe1fca449b270",
+                      "name": "PD.P4_a NAF Agrate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PD.P4_b NAF Conturbia \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/pd-p4-b-naf-conturbia-267605-31-1-6e4ae45dcee671a3721916af3e3a8701",
+                      "name": "PD.P4_b NAF Conturbia",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PD.P5 NAF edifici \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/pd-p5-naf-edifici-267606-31-1-ca0316f98820b370f48c5e9ffae1783a",
+                      "name": "PD.P5 NAF edifici",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PD.P6 Carta Sint Idoneit\u00E0 Urb \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/pd-p6-carta-sint-idoneita-urb-267607-31-1-7c5d1c0abeb8cfaa8b1113ae723a1dff",
+                      "name": "PD.P6 Carta Sint Idoneit\u00E0 Urb",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rapporto Ambientale \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/rapporto-ambientale-267644-31-1-be7e07e7322339299ba9cd6d13603a91",
+                      "name": "Rapporto Ambientale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Rapporto Ambientale \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/rapporto-ambientale-267645-31-1-537cc26c345dc6999240cd69385e6b8e",
+                      "name": "Rapporto Ambientale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola PD.P2 Usi del Suolo \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tavola-pd-p2-usi-del-suolo-267558-31-1-4437531bf602564f98b472188846325c",
+                      "name": "Tavola PD.P2 Usi del Suolo",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verifica Coerenza PPR \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/verifica-coerenza-ppr-267647-31-1-c895f499deea6605ab3c5e6d5a0b1337",
+                      "name": "Verifica Coerenza PPR",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verifica Coerenza PPR \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/verifica-coerenza-ppr-267648-31-1-65684ce3166e0954eb0153fb5089c34d",
+                      "name": "Verifica Coerenza PPR",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verifica Coerenza PPR \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/verifica-coerenza-ppr-267649-31-1-6a270b12ffb7a2a951a0d572e1df8982",
+                      "name": "Verifica Coerenza PPR",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verifica Coerenza PPR \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/verifica-coerenza-ppr-267650-31-1-e4a904579cf403e2c3bf87cd4bddae78",
+                      "name": "Verifica Coerenza PPR",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGR 1 Scala 7500 PDF \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agr-1-scala-7500-pdf-267653-31-1-0b85c7d9548dc2e7bbf6830ae6a22e58",
+                      "name": "AGR 1 Scala 7500 PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGR 2 Scala 7500 PDF \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agr-2-scala-7500-pdf-267655-31-1-0e4ec4dab0dda53cab43584ad17a301d",
+                      "name": "AGR 2 Scala 7500 PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGR 3 Scala 7500 PDF \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agr-3-scala-7500-pdf-267658-31-1-33a2b52ac765314d75ca9521634406b6",
+                      "name": "AGR 3 Scala 7500 PDF",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGR 4 Completa \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agr-4-completa-267659-31-1-4f9677f1425f5c1ef0fd2f12cd21e521",
+                      "name": "AGR 4 Completa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "AGR 5 Completa \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agr-5-completa-267660-31-1-7aa5d9eb550fe38b2e8b04111da923f2",
+                      "name": "AGR 5 Completa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "00_Relazione_geologica \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/00-relazione-geologica-267615-31-1-32c76bec6ca93d11c552b196aeb3ee8a",
+                      "name": "00_Relazione_geologica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "01_Note integrative \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/01-note-integrative-267618-31-1-c75c77089fd53835f003ae09cd3cca11",
+                      "name": "01_Note integrative",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "02_Brevi note \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/02-brevi-note-267621-31-1-cb962bf6c594dc5ac242b4faf02b0bdf",
+                      "name": "02_Brevi note",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "03_Relazione geologico-tecnica \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/03-relazione-geologico-tecnica-267622-31-1-b46bc7c139856b66c56c97a20ac14c08",
+                      "name": "03_Relazione geologico-tecnica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "All 1 - Normativa geologica \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-1-normativa-geologica-267623-31-1-e59e204650ae5f3df0cc1dda9a15eb45",
+                      "name": "All 1 - Normativa geologica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "All 2 - Schede S.I.C.O.D. \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-2-schede-s-i-c-o-d-267625-31-1-189847949caa20ad33a38621dbadc3d8",
+                      "name": "All 2 - Schede S.I.C.O.D.",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "All 3 - Dinamica esondativa alluvione 2-5 Maggio 2002 Segnalazione danni",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-3-dinamica-esondativa-alluvione-2-5-maggio-2002-segnalazione-danni-267627-31-1-23c07758be615e0e08c584099ede055e",
+                      "name": "All 3 - Dinamica esondativa alluvione 2-5 Maggio 2002 Segnalazione danni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "All 4 - Eventi alluvionali in Piemonte 20002002 \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-4-eventi-alluvionali-in-piemonte-20002002-267628-31-1-1f2f26157fa8d46c23f80568f3f5eeae",
+                      "name": "All 4 - Eventi alluvionali in Piemonte 20002002",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 1 Carta geolitologica con elementi geomorfologici \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-1-carta-geolitologica-con-elementi-geomorfologici-267629-31-1-dbfc92788f6476941eeaa859a4639a6a",
+                      "name": "Tav 1 Carta geolitologica con elementi geomorfologici",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 10 - Carta di sintesi della pericolosita geomorfologia- su base BDTRE_compressed \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-10-carta-di-sintesi-della-pericolosita-geomorfologia-su-base-bdtre-compressed-267642-31-1-2d4196d29ac7fb6b3fc99175d49357cb",
+                      "name": "Tav 10 - Carta di sintesi della pericolosita geomorfologia- su base BDTRE_compressed",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 11 - Carta di sintesi della pericolosita geomorfologia- su base CATASTALE \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-11-carta-di-sintesi-della-pericolosita-geomorfologia-su-base-catastale-267643-31-1-991cc4081ef2225a734445a11bd4a2c6",
+                      "name": "Tav 11 - Carta di sintesi della pericolosita geomorfologia- su base CATASTALE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 2 Carta geoidrologica \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-2-carta-geoidrologica-267630-31-1-932f5494ddeca608d3fb44d36d33f4f3",
+                      "name": "Tav 2 Carta geoidrologica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 3 Sezione idrogeologica \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-3-sezione-idrogeologica-267631-31-1-0e9cbba836392d492a5b72fc3a16c951",
+                      "name": "Tav 3 Sezione idrogeologica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 4 Carta della caratterizzazione litotecnica \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-4-carta-della-caratterizzazione-litotecnica-267632-31-1-28d968036c2308c78144033e712954ab",
+                      "name": "Tav 4 Carta della caratterizzazione litotecnica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 5 Carta della dinamica fluviale e del dissesto \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-5-carta-della-dinamica-fluviale-e-del-dissesto-267633-31-1-a8684fde2a0c614123878ec57e4b7604",
+                      "name": "Tav 5 Carta della dinamica fluviale e del dissesto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 6 Censimento aree con richiesta danni \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-6-censimento-aree-con-richiesta-danni-267635-31-1-20cb503e6869938971beeb9fff66ccfc",
+                      "name": "Tav 6 Censimento aree con richiesta danni",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 7 Carta delle opere idrauliche censite \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-7-carta-delle-opere-idrauliche-censite-267637-31-1-113151f52ae7d744523ba8d557217754",
+                      "name": "Tav 7 Carta delle opere idrauliche censite",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 8 Carta dell\u0027acclivita\u0027 \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-8-carta-dell-acclivita-267638-31-1-758920e886c056c250975b091a187fb8",
+                      "name": "Tav 8 Carta dell\u0027acclivita\u0027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav 9 Estratto progetto di Piano stralcio per l\u0027Assetto Idrogeologico (PAI) \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-9-estratto-progetto-di-piano-stralcio-per-l-assetto-idrogeologico-pai-267641-31-1-7c12ffd23e10ce1405169b8f7cc2a2cc",
+                      "name": "Tav 9 Estratto progetto di Piano stralcio per l\u0027Assetto Idrogeologico (PAI)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Agrate Conturbia 10000 fase II \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agrate-conturbia-10000-fase-ii-267677-31-1-fe1d7366e67d701d52861adc3826cb8a",
+                      "name": "Agrate Conturbia 10000 fase II",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Agrate Conturbia 10000 fase III \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agrate-conturbia-10000-fase-iii-267678-31-1-fccc7a425a5f8b7051b078e8c54c53f3",
+                      "name": "Agrate Conturbia 10000 fase III",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Agrate Conturbia 10000 fase IV \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agrate-conturbia-10000-fase-iv-267680-31-1-6ae0840a6bf1256361c2fd017732b8d0",
+                      "name": "Agrate Conturbia 10000 fase IV",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Agrate Conturbia 10000 fase IV - DEFINITIVA sett_04 \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agrate-conturbia-10000-fase-iv-definitiva-sett-04-267679-31-1-ac6f94bd7fc5a990bcad5607115bcfa5",
+                      "name": "Agrate Conturbia 10000 fase IV - DEFINITIVA sett_04",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Agrate Conturbia 5000 fase IV \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agrate-conturbia-5000-fase-iv-267676-31-1-8da3631c37773f24131c6f9bfaea4627",
+                      "name": "Agrate Conturbia 5000 fase IV",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Agrate Conturbia 5000 fase IV - DEFINITIVA sett_04 \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/agrate-conturbia-5000-fase-iv-definitiva-sett-04-267675-31-1-c6e811a441d63b03f857f1c013de039e",
+                      "name": "Agrate Conturbia 5000 fase IV - DEFINITIVA sett_04",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DCC n. 34 del 28.11.2005 Approvaz Piano Zon Acustica",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/dcc-n-34-del-28-11-2005-approvaz-piano-zon-acustica-267681-31-1-411b2066edad264d8263ede78355dbed",
+                      "name": "DCC n. 34 del 28.11.2005 Approvaz Piano Zon Acustica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RTS Agrate Conturbia Rev01 \u00B7 2022",
+                  "published_on": "2022-06-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/rts-agrate-conturbia-rev01-267682-31-1-74c7441547c42929fce3271c6c852570",
+                      "name": "RTS Agrate Conturbia Rev01",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Controllo attivit\u00E0 urbanistica - edilizia \u00B7 2017",
+                  "published_on": "2017-11-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/controllo-attivita-urbanistica-edilizia-92240-31-1-7d77759381cdf5b95c6d9d18e2dfdd76",
+                      "name": "Controllo attivit\u00E0 urbanistica - edilizia",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NTA definitive 14-09-07.pdf \u00B7 2014",
+                  "published_on": "2014-02-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/nta-definitive-14-09-07-pdf-24980-31-1-3bf0360372bf4d0b5d1162ee3a0415b1",
+                      "name": "NTA definitive 14-09-07.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav. 2-P 1-5000 Azzon.pdf \u00B7 2014",
+                  "published_on": "2014-02-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-2-p-1-5000-azzon-pdf-24981-31-1-d581f7ccccb1bb1500d1ff5be1403885",
+                      "name": "Tav. 2-P 1-5000 Azzon.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav. 3-P 1-2000 Azzon 2001.pdf \u00B7 Tav. 3-P 1-2000 Azzonamento 2001 PRGC vigente",
+                  "published_on": "2014-02-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-3-p-1-2000-azzon-2001-pdf-24982-31-1-ae43cb8b36f6d828fb597d879293783b",
+                      "name": "Tav. 3-P 1-2000 Azzon 2001.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav. 3-P 1-2000 Cartiglio .pdf \u00B7 Tav. 3-P 1-2000 Cartiglio PRGC vigente",
+                  "published_on": "2014-02-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-3-p-1-2000-cartiglio-pdf-24983-31-1-b0685d9fea90caac2a5cc2ea60ce59b1",
+                      "name": "Tav. 3-P 1-2000 Cartiglio .pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tav. 4-P 1-1000 Centri st 2.pdf \u00B7 2014",
+                  "published_on": "2014-02-11",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/tav-4-p-1-1000-centri-st-2-pdf-24984-31-1-b19705591bddd322e2f5a9c4332d8eae",
+                      "name": "Tav. 4-P 1-1000 Centri st 2.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Regolatore Generale Comunale (PRGC) - Variante \u00B7 ENG",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/servizi/abitare-c/piano-regolatore-generale-comunale-prgc-variante-529-191-1-570a257a2ce27b92a915ae48d0d9ea1c",
+                      "name": "Piano Regolatore Generale Comunale (PRGC) - Variante \u00B7 ENG",
+                      "format": "HTML"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Regolatore Generale Comunale (PRGC) \u00B7 FRA",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/servizi/abitare-c/piano-regolatore-generale-comunale-prgc-68-191-1-feec5bf5322ad08fb1428a58b651064c",
+                      "name": "Piano Regolatore Generale Comunale (PRGC) \u00B7 FRA",
+                      "format": "HTML"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Regolatore Generale Comunale (PRGC) - Variante \u00B7 DEU",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/servizi/abitare-c/piano-regolatore-generale-comunale-prgc-variante-529-191-1-570a257a2ce27b92a915ae48d0d9ea1c",
+                      "name": "Piano Regolatore Generale Comunale (PRGC) - Variante \u00B7 DEU",
+                      "format": "HTML"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Regolatore Generale Comunale (PRGC) - Variante \u00B7 FRA",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/servizi/abitare-c/piano-regolatore-generale-comunale-prgc-variante-529-191-1-570a257a2ce27b92a915ae48d0d9ea1c",
+                      "name": "Piano Regolatore Generale Comunale (PRGC) - Variante \u00B7 FRA",
+                      "format": "HTML"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "33 older or minor subsections not read"
         },
         {
           "dataset": "A11",
@@ -144,21 +1852,382 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza",
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione",
             "https://www.comune.agrateconturbia.no.it/it-it/amministrazione/amministrazione-trasparente/performance/piano-della-performance"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO-2026.2028.pdf \u00B7 PIAO 2026-2028",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/piao-2026-2028-pdf-507269-31-1-ac063e44915bab91e880788f55727d28",
+                      "name": "PIAO-2026.2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO-2026.2028.pdf \u00B7 PIAO 2026-2028",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/piao-2026-2028-pdf-507269-31-1-ac063e44915bab91e880788f55727d28",
+                      "name": "PIAO-2026.2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO-2026.2028.pdf \u00B7 PIAO 2026-2028",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/piao-2026-2028-pdf-507269-31-1-ac063e44915bab91e880788f55727d28",
+                      "name": "PIAO-2026.2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO-2026.2028.pdf \u00B7 PIAO 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/piao-2026-2028-pdf-507269-31-1-ac063e44915bab91e880788f55727d28",
+                      "name": "PIAO-2026.2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO-2026.2028.pdf \u00B7 PIAO 2026-2028",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/piao-2026-2028-pdf-507283-31-1-168a3988e18160848c6a73687bf54a4a",
+                      "name": "PIAO-2026.2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO-2026.2028.pdf \u00B7 PIAO 2026-2028",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/piao-2026-2028-pdf-507283-31-1-168a3988e18160848c6a73687bf54a4a",
+                      "name": "PIAO-2026.2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO-2026.2028.pdf \u00B7 PIAO 2026-2028",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/piao-2026-2028-pdf-507283-31-1-168a3988e18160848c6a73687bf54a4a",
+                      "name": "PIAO-2026.2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO-2026.2028.pdf \u00B7 PIAO 2026-2028",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/piao-2026-2028-pdf-507283-31-1-168a3988e18160848c6a73687bf54a4a",
+                      "name": "PIAO-2026.2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 14,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO AGGIORNATO 2025.pdf \u00B7 PIAO 2025 e allegati",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/piao-aggiornato-2025-pdf-507266-31-1-547b0f53353436c766586e71f9ca9d4f",
+                      "name": "PIAO AGGIORNATO 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO AGGIORNATO 2025.pdf \u00B7 PIAO 2025 e allegati",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/piao-aggiornato-2025-pdf-507266-31-1-547b0f53353436c766586e71f9ca9d4f",
+                      "name": "PIAO AGGIORNATO 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO AGGIORNATO 2025.pdf \u00B7 PIAO 2025 e allegati",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/piao-aggiornato-2025-pdf-507266-31-1-547b0f53353436c766586e71f9ca9d4f",
+                      "name": "PIAO AGGIORNATO 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO AGGIORNATO 2025.pdf \u00B7 PIAO 2025 e allegati",
+                  "published_on": "2026-08-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/piao-aggiornato-2025-pdf-507266-31-1-547b0f53353436c766586e71f9ca9d4f",
+                      "name": "PIAO AGGIORNATO 2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIBERA PIAO 2025",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/delibera-piao-2025-432158-31-1-d4ce4352e1e35daada59f588d0bb0431",
+                      "name": "DELIBERA PIAO 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIANO 2025 / 2027 \u00B7 PIAO 2025 / 2027",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/piano-2025-2027-432159-31-1-0cb3b5c9f3cf1bdba9c05529679def66",
+                      "name": "PIANO 2025 / 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIB GC 24 Approvaz PIAO 2025",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/delib-gc-24-approvaz-piao-2025-432154-31-1-04416c0417fa31beb23a2d5d0656f60d",
+                      "name": "DELIB GC 24 Approvaz PIAO 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025 / 2027 \u00B7 approvazione PIAO 2025 / 2027",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/piao-2025-2027-432157-31-1-910e8f016253b10bc7663fa2056a994c",
+                      "name": "PIAO 2025 / 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIB GC 24 Approvaz PIAO 2025",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/delib-gc-24-approvaz-piao-2025-432154-31-1-04416c0417fa31beb23a2d5d0656f60d",
+                      "name": "DELIB GC 24 Approvaz PIAO 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025 / 2027 \u00B7 approvazione PIAO 2025 / 2027",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/piao-2025-2027-432157-31-1-910e8f016253b10bc7663fa2056a994c",
+                      "name": "PIAO 2025 / 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIB GC 24 Approvaz PIAO 2025",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/delib-gc-24-approvaz-piao-2025-432154-31-1-04416c0417fa31beb23a2d5d0656f60d",
+                      "name": "DELIB GC 24 Approvaz PIAO 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025 / 2027 \u00B7 approvazione PIAO 2025 / 2027",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/piao-2025-2027-432157-31-1-910e8f016253b10bc7663fa2056a994c",
+                      "name": "PIAO 2025 / 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DELIB GC 24 Approvaz PIAO 2025",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/delib-gc-24-approvaz-piao-2025-432154-31-1-04416c0417fa31beb23a2d5d0656f60d",
+                      "name": "DELIB GC 24 Approvaz PIAO 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025 / 2027 \u00B7 approvazione PIAO 2025 / 2027",
+                  "published_on": "2025-04-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/fr-fr/download/piao-2025-2027-432157-31-1-910e8f016253b10bc7663fa2056a994c",
+                      "name": "PIAO 2025 / 2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 9,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "1_PIAO 2024 - (Enti con meno di 50 dipendenti)_definitivo.pdf",
+                  "published_on": "2024-02-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/1-piao-2024-enti-con-meno-di-50-dipendenti-definitivo-pdf-366062-31-1-d7dce5237295d7b640170d849536927d",
+                      "name": "1_PIAO 2024 - (Enti con meno di 50 dipendenti)_definitivo.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALL.1 _PIAO 2024 2026.pdf \u00B7 Piao 2024-2026",
+                  "published_on": "2024-02-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-1-piao-2024-2026-pdf-366064-31-1-5a9745fe28bd8bacc60f292c96be5a5e",
+                      "name": "ALL.1 _PIAO 2024 2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALL.2 _ PIAO 2024 2026.pdf \u00B7 Piao 2024-2026",
+                  "published_on": "2024-02-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/it-it/download/all-2-piao-2024-2026-pdf-366065-31-1-47dbe550dbb2e9f6a99e92dd2771359d",
+                      "name": "ALL.2 _ PIAO 2024 2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "1_PIAO 2024 - (Enti con meno di 50 dipendenti)_definitivo.pdf",
+                  "published_on": "2024-02-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/1-piao-2024-enti-con-meno-di-50-dipendenti-definitivo-pdf-366062-31-1-d7dce5237295d7b640170d849536927d",
+                      "name": "1_PIAO 2024 - (Enti con meno di 50 dipendenti)_definitivo.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALL.1 _PIAO 2024 2026.pdf \u00B7 Piao 2024-2026",
+                  "published_on": "2024-02-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/all-1-piao-2024-2026-pdf-366064-31-1-5a9745fe28bd8bacc60f292c96be5a5e",
+                      "name": "ALL.1 _PIAO 2024 2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALL.2 _ PIAO 2024 2026.pdf \u00B7 Piao 2024-2026",
+                  "published_on": "2024-02-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/en-us/download/all-2-piao-2024-2026-pdf-366065-31-1-47dbe550dbb2e9f6a99e92dd2771359d",
+                      "name": "ALL.2 _ PIAO 2024 2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "1_PIAO 2024 - (Enti con meno di 50 dipendenti)_definitivo.pdf",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/1-piao-2024-enti-con-meno-di-50-dipendenti-definitivo-pdf-366062-31-1-d7dce5237295d7b640170d849536927d",
+                      "name": "1_PIAO 2024 - (Enti con meno di 50 dipendenti)_definitivo.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALL.1 _PIAO 2024 2026.pdf \u00B7 Piao 2024-2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/all-1-piao-2024-2026-pdf-366064-31-1-5a9745fe28bd8bacc60f292c96be5a5e",
+                      "name": "ALL.1 _PIAO 2024 2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALL.2 _ PIAO 2024 2026.pdf \u00B7 Piao 2024-2026",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.agrateconturbia.no.it/de-de/download/all-2-piao-2024-2026-pdf-366065-31-1-47dbe550dbb2e9f6a99e92dd2771359d",
+                      "name": "ALL.2 _ PIAO 2024 2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "41 older or minor subsections not read; 75 older or minor subsections not read; 25 older or minor subsections not read"
         }
       ]
     },
@@ -94558,108 +96627,695 @@
     {
       "istat_code": "003153",
       "name": "Vaprio D\u0027Agogna",
-      "platform": "halley",
+      "platform": "section-index",
       "transparency_url": "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T14:20:54+00:00",
+      "discovered_at": "2026-12-22T21:44:51+00:00",
       "reason": "ok",
       "failures": 0,
       "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Previsione entrata in base al piano dei conti \u00B7 2026",
+                  "published_on": "2025-12-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/previsione-entrata-in-base-al-piano-dei-conti-97499-14-83-cb89e076705f8291977b71ace4c1fc53",
+                      "name": "Previsione entrata in base al piano dei conti",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsione spesa in base al piano dei conti \u00B7 2026",
+                  "published_on": "2025-12-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/previsione-spesa-in-base-al-piano-dei-conti-97500-14-83-bd5b6e4912960ad0b30d2aa8f0187976",
+                      "name": "Previsione spesa in base al piano dei conti",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Previsione entrata in base al piano dei conti \u00B7 2025",
+                  "published_on": "2024-12-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/previsione-entrata-in-base-al-piano-dei-conti-87360-14-83-e8bd774ccc7e4bd734a4c18a05be1f9f",
+                      "name": "Previsione entrata in base al piano dei conti",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsione spesa in base al piano dei conti \u00B7 2025",
+                  "published_on": "2024-12-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/previsione-spesa-in-base-al-piano-dei-conti-87361-14-83-59e480513a1acdad8c4f5fecb726a882",
+                      "name": "Previsione spesa in base al piano dei conti",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Previsione entrata in base al piano dei conti \u00B7 2024",
+                  "published_on": "2023-12-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/previsione-entrata-in-base-al-piano-dei-conti-78526-14-83-43c3fda607fb31922e0ddd456ed9723b",
+                      "name": "Previsione entrata in base al piano dei conti",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsione spesa in base al piano dei conti \u00B7 2024",
+                  "published_on": "2023-12-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/previsione-spesa-in-base-al-piano-dei-conti-78527-14-83-ccd2ab37fd923c87e1f089163df96ed4",
+                      "name": "Previsione spesa in base al piano dei conti",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "6 older or minor subsections not read"
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto del bilancio - entrate \u00B7 2025",
+                  "published_on": "2026-05-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-del-bilancio-entrate-103219-14-83-f5b4660b04ea5111c9bcce6397cd0dbf",
+                      "name": "Conto del bilancio - entrate",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto del bilancio - spese \u00B7 2025",
+                  "published_on": "2026-05-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-del-bilancio-spese-103220-14-83-0c15151976c731b393e99dd59f18ffc1",
+                      "name": "Conto del bilancio - spese",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione al rendiconto \u00B7 2025",
+                  "published_on": "2026-05-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/relazione-al-rendiconto-103218-14-83-2ca53dea42fcefdcdaf236ee079c10fa",
+                      "name": "Relazione al rendiconto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto economico esercizio 2025",
+                  "published_on": "2026-05-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-economico-esercizio-2025-103257-14-83-047419a234f5e242b8aa355e7436cf0b",
+                      "name": "Conto economico esercizio 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto economico esercizio 2024",
+                  "published_on": "2025-04-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-economico-esercizio-2024-90298-14-83-2e3b32f60cbd04770fe55810644bad4c",
+                      "name": "Conto economico esercizio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Stato patrimoniale \u00B7 2024",
+                  "published_on": "2025-04-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/stato-patrimoniale-90299-14-83-ddd78a6f0f0062987527996aea245ab7",
+                      "name": "Stato patrimoniale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione al rendiconto \u00B7 2024",
+                  "published_on": "2025-04-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/relazione-al-rendiconto-90332-14-83-1ef24d24dc470a3bb3bb13dddb371841",
+                      "name": "Relazione al rendiconto",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto economico esercizio 2024",
+                  "published_on": "2025-04-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-economico-esercizio-2024-90322-14-83-56bc5022e6276fbe05b5521a5729b021",
+                      "name": "Conto economico esercizio 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto del Bilancio Spesa \u00B7 2023",
+                  "published_on": "2024-04-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-del-bilancio-spesa-82021-14-83-4f574ff6abac42372fa60e66f4d1dfe8",
+                      "name": "Conto del Bilancio Spesa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione al rendiconto 2023",
+                  "published_on": "2024-04-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/relazione-al-rendiconto-2023-82026-14-83-24d0aa258ee3c7c58a01ba8c30408012",
+                      "name": "Relazione al rendiconto 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Conto economico esercizio 2023",
+                  "published_on": "2024-04-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-economico-esercizio-2023-82032-14-83-161ec2ca8ab89a62ce219ca331acdec2",
+                      "name": "Conto economico esercizio 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Stato patrimoniale \u00B7 2023",
+                  "published_on": "2024-04-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/stato-patrimoniale-82034-14-83-7a3f730126d3a9ca56490eec1a0d9eb9",
+                      "name": "Stato patrimoniale",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "6 older or minor subsections not read"
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "III trimestre \u00B7 Dati sui pagamenti 2026",
+                  "published_on": "2026-10-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/iii-trimestre-518717-31-83-40f45a724d0e0eb2d7c10b64e2b82576",
+                      "name": "III trimestre",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "II trimestre \u00B7 Dati sui pagamenti 2026",
+                  "published_on": "2026-07-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/ii-trimestre-504004-31-83-786c9c0ca24581cbb390d8e34f314778",
+                      "name": "II trimestre",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "I trimestre \u00B7 Dati sui pagamenti 2026",
+                  "published_on": "2026-04-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/i-trimestre-484346-31-83-28ae987c20dae5db42719ee6da22f437",
+                      "name": "I trimestre",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "6 older or minor subsections not read"
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2021-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "III TRIMESTRE 2021",
+                  "published_on": "2021-10-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/iii-trimestre-2021-231871-31-83-c93d2b06ec4cb74871f39cbbccc0a73d",
+                      "name": "III TRIMESTRE 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "II TRIMESTRE 2021",
+                  "published_on": "2021-07-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/ii-trimestre-2021-223891-31-83-15c3c0a186e74d8afca55a5d2f11459d",
+                      "name": "II TRIMESTRE 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "I TRIMESTRE 2021",
+                  "published_on": "2021-07-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/i-trimestre-2021-223890-31-83-a1842325953b03341d242dd843231914",
+                      "name": "I TRIMESTRE 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/sovvenzioni-contributi-sussidi-vantaggi-economici/atti-di-concessione"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2014",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": []
+            },
+            {
+              "period": "2013",
+              "whole_year": false,
+              "withheld": true,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": []
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": [
+            "HTML"
+          ]
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale anno 2025",
+                  "published_on": "2026-08-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-annuale-del-personale-anno-2025-508418-31-83-c93a114507d4ef8b25c2fa1bd9c8235b",
+                      "name": "Conto annuale del personale anno 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Costo personale a tempo indeterminato anno 2025 \u00B7 Costo personale tempo indeterminato",
+                  "published_on": "2026-08-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/costo-personale-a-tempo-indeterminato-anno-2025-509716-31-83-20e5f7233a0b1fd537bbc72ad265c32a",
+                      "name": "Costo personale a tempo indeterminato anno 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale anno 2024 \u00B7 Conto annuale 2024",
+                  "published_on": "2025-08-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-annuale-del-personale-anno-2024-457226-31-83-329afd23142b706ac7e565f22d044869",
+                      "name": "Conto annuale del personale anno 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Costo personale a tempo indeterminato \u00B7 Costo personale a tempo indeterminato anno 2024",
+                  "published_on": "2026-08-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/costo-personale-a-tempo-indeterminato-509711-31-83-1b6a631bd9f0374dd720922f45070edd",
+                      "name": "Costo personale a tempo indeterminato",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 3,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Conto annuale del personale anno 2023 \u00B7 Conto annuale del personale anno2023",
+                  "published_on": "2024-08-26",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/conto-annuale-del-personale-anno-2023-403976-31-83-2f6ce8a0527e6c8ccd7d7a48ff08f654",
+                      "name": "Conto annuale del personale anno 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2023-2025.pdf",
+                  "published_on": "2023-04-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/piao-2023-2025-pdf-310341-31-83-5f65ff1d6e8b719957ab5364b50fc8bb",
+                      "name": "PIAO 2023-2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegati Piao 23.25.pdf \u00B7 2023",
+                  "published_on": "2023-04-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/allegati-piao-23-25-pdf-310342-31-83-d082278fa32ffcd2f3af8bf8218d0a4b",
+                      "name": "Allegati Piao 23.25.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "12 older or minor subsections not read"
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "3^ trim.2026 \u00B7 Tassi di assenza 2026",
+                  "published_on": "2026-10-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/3-trim-2026-518838-31-83-95b2821719629f45c21b1397b2ec4d04",
+                      "name": "3^ trim.2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2^ trim.2026 \u00B7 Tassi di assenza 2026",
+                  "published_on": "2026-08-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/2-trim-2026-509688-31-83-03eb9517c8ac6d649435fb2ca15a26e0",
+                      "name": "2^ trim.2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2026-Q1",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "1^ trim.2026 \u00B7 Tassi di assenza 2026",
+                  "published_on": "2026-04-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/1-trim-2026-485818-31-83-943d5844061acd75455f38be4536b21d",
+                      "name": "1^ trim.2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "11 older or minor subsections not read"
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2016",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "ELENCO IMMOBILI ANNO 2016",
+                  "published_on": "2017-04-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/elenco-immobili-anno-2016-81462-31-83-448077d007935bc2ee95a2b4c0608682",
+                      "name": "ELENCO IMMOBILI ANNO 2016",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
@@ -94672,19 +97328,267 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 22,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano per l\u0027Assetto IdroGeologico \u00B7 Piano Assetto Idrogeologico (PAI)",
+                  "published_on": "2016-08-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/piano-per-l-assetto-idrogeologico-51868-9-83-e603c8f3169234a0aa38aec216cdc5dc",
+                      "name": "Piano per l\u0027Assetto IdroGeologico",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NTA-Norme Tecniche di Attuazione del vigente PRG \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2016-08-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/nta-norme-tecniche-di-attuazione-del-vigente-prg-51873-9-83-266ef03692f6083e9b4b26fe8a82e974",
+                      "name": "NTA-Norme Tecniche di Attuazione del vigente PRG",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 1 - Inquadramento \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2020-11-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/tavola-1-inquadramento-107475-9-83-e862d4daa5e41c0bf756d05bc15897b3",
+                      "name": "Tavola 1 - Inquadramento",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 4 - Centro \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2020-11-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/tavola-4-centro-107476-9-83-21ca2b64328f330bd76d1fe643da06dc",
+                      "name": "Tavola 4 - Centro",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 4 - Ovest \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2020-11-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/tavola-4-ovest-107477-9-83-6781e4b3c4327957a4826560df1cb0ad",
+                      "name": "Tavola 4 - Ovest",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 5 - Nord \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2020-11-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/tavola-5-nord-107478-9-83-e7bba29aa8b6c543a2a2bf08ab32b83a",
+                      "name": "Tavola 5 - Nord",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 5 - Centro \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2020-11-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/tavola-5-centro-107479-9-83-984ca139e58170a47b6f7d06d3aeab67",
+                      "name": "Tavola 5 - Centro",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavola 5 - Sud \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2020-11-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/tavola-5-sud-107480-9-83-6f07f3b3d1843fa11344f49ff3699391",
+                      "name": "Tavola 5 - Sud",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Oneri di urbanizzazione primaria e secondaria - determinazione n. 2 del 24-01-2020 \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2021-05-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/oneri-di-urbanizzazione-primaria-e-secondaria-determinazione-n-2-del-24-01-2020-116989-9-83-cce815ec96fab6e2fbf793ccfe3076c1",
+                      "name": "Oneri di urbanizzazione primaria e secondaria - determinazione n. 2 del 24-01-2020",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Costo di costruzione - determinazione n. 6 del 09-02-2024 \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2024-02-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/costo-di-costruzione-determinazione-n-6-del-09-02-2024-116990-9-83-f66872ea06f3c897e3fa193e50d3c80a",
+                      "name": "Costo di costruzione - determinazione n. 6 del 09-02-2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Deliberazione G.C. n. 10 del 05/03/2020 - diritti di segreteria \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2020-03-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/deliberazione-g-c-n-10-del-05-03-2020-diritti-di-segreteria-116487-9-83-3314b1196def0c6fd62f0a217b19b926",
+                      "name": "Deliberazione G.C. n. 10 del 05/03/2020 - diritti di segreteria",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Deliberazione G.C. n. 35 del 10/09/2020 - art. 1 commi 219-224 L. 27/12/2019 n. 160 c.d. BONUS FACCIATE \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2020-09-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/deliberazione-g-c-n-35-del-10-09-2020-art-1-commi-219-224-l-27-12-2019-n-160-c-d-bonus-facci-116488-9-83-11e9ee1c04f72814b88ae8455ecc2f77",
+                      "name": "Deliberazione G.C. n. 35 del 10/09/2020 - art. 1 commi 219-224 L. 27/12/2019 n. 160 c.d. BONUS FACCIATE",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Individuazione aree del territorio non metanizzate - deliberazione C.C. n. 18 del 26-07-2016 \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2021-05-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/individuazione-aree-del-territorio-non-metanizzate-deliberazione-c-c-n-18-del-26-07-2016-116991-9-83-733e9141fc4df98c604696e520dc08ef",
+                      "name": "Individuazione aree del territorio non metanizzate - deliberazione C.C. n. 18 del 26-07-2016",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Richiesta certificato di destinazione urbanistica \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2021-06-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/richiesta-certificato-di-destinazione-urbanistica-118340-9-83-3562dcdc722ff66146ed362a04595f14",
+                      "name": "Richiesta certificato di destinazione urbanistica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Domanda di accesso formale a documenti amministrativi \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2021-05-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/domanda-di-accesso-formale-a-documenti-amministrativi-116996-9-83-7e5ba7dc6b4e6de36d67178680073e46",
+                      "name": "Domanda di accesso formale a documenti amministrativi",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Domanda certificato di idoneit\u00E0 alloggiativa \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2021-05-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/domanda-certificato-di-idoneita-alloggiativa-116992-9-83-763767c2a0aa8ea097f1c10e6738e387",
+                      "name": "Domanda certificato di idoneit\u00E0 alloggiativa",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Comunicazione esecuzione opere di manutenzione ordinaria cimitero comunale \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2021-05-25",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/comunicazione-esecuzione-opere-di-manutenzione-ordinaria-cimitero-comunale-116993-9-83-d384051ebbeeffeec94d0cd2555177ad",
+                      "name": "Comunicazione esecuzione opere di manutenzione ordinaria cimitero comunale",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RegolamentoEdilizioVaprio2018VersioneSito.pdf \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "published_on": "2021-05-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/regolamentoediliziovaprio2018versionesito-pdf-9354-5-83-dc2c7e1eb903b5e84ef861dc229ef4b2",
+                      "name": "RegolamentoEdilizioVaprio2018VersioneSito.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano di Zonizzazione Acustica \u00B7 Zonizzazione Acustica Comunale (ZAC)",
+                  "published_on": "2016-08-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/piano-di-zonizzazione-acustica-51869-9-83-11f29e52ea12efc8411fe510c2efcb15",
+                      "name": "Piano di Zonizzazione Acustica",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Urbanistica - Edilizia - Lavori Pubblici - Manutenzioni \u00B7 Piano Assetto Idrogeologico (PAI)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/servizi/abitare-c/piano-assetto-idrogeologico-pai-224-191-1-ec95a7b43c0675c686fdec630f5bdb21?urbanistica-edilizia-lavori-pubblici-manuten-1349#hurbanistica-edilizia-lavori-pubblici-manuten",
+                      "name": "Urbanistica - Edilizia - Lavori Pubblici - Manutenzioni \u00B7 Piano Assetto Idrogeologico (PAI)",
+                      "format": "HTML"
+                    }
+                  ]
+                },
+                {
+                  "title": "Urbanistica - Edilizia - Lavori Pubblici - Manutenzioni \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/servizi/abitare-c/piano-regolatore-generale-comunale-prgc-68-191-1-feec5bf5322ad08fb1428a58b651064c?urbanistica-edilizia-lavori-pubblici-manuten-1349#hurbanistica-edilizia-lavori-pubblici-manuten",
+                      "name": "Urbanistica - Edilizia - Lavori Pubblici - Manutenzioni \u00B7 Piano Regolatore Generale Comunale (PRGC)",
+                      "format": "HTML"
+                    }
+                  ]
+                },
+                {
+                  "title": "Urbanistica - Edilizia - Lavori Pubblici - Manutenzioni \u00B7 Zonizzazione Acustica Comunale (ZAC)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/servizi/abitare-c/zonizzazione-acustica-comunale-zac-370-191-1-cc497559bed6c0137e14f61e406417ff?urbanistica-edilizia-lavori-pubblici-manuten-1349#hurbanistica-edilizia-lavori-pubblici-manuten",
+                      "name": "Urbanistica - Edilizia - Lavori Pubblici - Manutenzioni \u00B7 Zonizzazione Acustica Comunale (ZAC)",
+                      "format": "HTML"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
@@ -94696,21 +97600,170 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no file on the page, which sends to another site, not read: www.minambiente.it"
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza",
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione",
             "https://www.comune.vapriodagogna.no.it/it-it/amministrazione/amministrazione-trasparente/performance/piano-della-performance"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PTPCT Vaprio d\u0027Agogna 2026 2028.pdf \u00B7 Predisposizione Piano Integrato di Attivit\u00E0 e Organizzazione 2026-2028 - Sezione Anticorruzione e trasparenza",
+                  "published_on": "2025-12-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/ptpct-vaprio-d-agogna-2026-2028-pdf-469976-31-83-67d98d123e278e93bba712072632d10a",
+                      "name": "PTPCT Vaprio d\u0027Agogna 2026 2028.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "All.-2.1-Mappature-Aree-Processi.xlsx \u00B7 Predisposizione Piano Integrato di Attivit\u00E0 e Organizzazione 2026-2028 - Sezione Anticorruzione e trasparenza",
+                  "published_on": "2025-12-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/all-2-1-mappature-aree-processi-xlsx-469977-31-83-1f2215ae35acd0e74e578a03eb776164",
+                      "name": "All.-2.1-Mappature-Aree-Processi.xlsx",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "All.-2.2-Misure-generali.xlsx \u00B7 Predisposizione Piano Integrato di Attivit\u00E0 e Organizzazione 2026-2028 - Sezione Anticorruzione e trasparenza",
+                  "published_on": "2025-12-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/all-2-2-misure-generali-xlsx-469978-31-83-74e4cccead42542b928f13850ec45734",
+                      "name": "All.-2.2-Misure-generali.xlsx",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "All.-3-Obblighi-trasparenza-1.xls \u00B7 Predisposizione Piano Integrato di Attivit\u00E0 e Organizzazione 2026-2028 - Sezione Anticorruzione e trasparenza",
+                  "published_on": "2025-12-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/all-3-obblighi-trasparenza-1-xls-469979-31-83-6fba281729bebed88aa90cf44c873dc5",
+                      "name": "All.-3-Obblighi-trasparenza-1.xls",
+                      "format": "XLS"
+                    }
+                  ]
+                },
+                {
+                  "title": "Modello-osservazioni.doc \u00B7 Predisposizione Piano Integrato di Attivit\u00E0 e Organizzazione 2026-2028 - Sezione Anticorruzione e trasparenza",
+                  "published_on": "2025-12-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/modello-osservazioni-doc-469982-31-83-6f9fa1e32171ba4f9d01a7725a0ff0d7",
+                      "name": "Modello-osservazioni.doc",
+                      "format": "DOC"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO Vaprio 2024-2026.pdf \u00B7 Piano Integrato di attivit\u00E0 e organizzazione 2024 \u2013 2026 (Delibera G.C. n. 8 del 25 gennaio 2024)",
+                  "published_on": "2024-02-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/piao-vaprio-2024-2026-pdf-364659-31-83-fcde7cdf6f6e342e1b249827bd1c6fa0",
+                      "name": "PIAO Vaprio 2024-2026.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "All. PIAO Obblighi di pubblicazione aggiornati 2024.xlsx",
+                  "published_on": "2024-02-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/all-piao-obblighi-di-pubblicazione-aggiornati-2024-xlsx-364660-31-83-8c841434f2eb08fef06a87760a981408",
+                      "name": "All. PIAO Obblighi di pubblicazione aggiornati 2024.xlsx",
+                      "format": "XLSX"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2023-2025.pdf",
+                  "published_on": "2023-04-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/piao-2023-2025-pdf-310343-31-83-2efa4e816cb822db9c8851e4b821f52c",
+                      "name": "PIAO 2023-2025.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Allegati Piao 23.25.pdf \u00B7 2023",
+                  "published_on": "2023-04-20",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/allegati-piao-23-25-pdf-310344-31-83-aa4b9455685172cb8af43d9c2f0a9370",
+                      "name": "Allegati Piao 23.25.pdf",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "ALLEGATO PIAO 2023-2025",
+                  "published_on": "2023-04-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/allegato-piao-2023-2025-309311-31-83-f90105cb851b3cae8db9636dbb25268f",
+                      "name": "ALLEGATO PIAO 2023-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2023-2025",
+                  "published_on": "2023-04-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.vapriodagogna.no.it/it-it/download/piao-2023-2025-309310-31-83-1b10e6a821c21038611d8a51337e5075",
+                      "name": "PIAO 2023-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "3 older or minor subsections not read; 5 older or minor subsections not read"
         }
       ]
     },

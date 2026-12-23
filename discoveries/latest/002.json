@@ -1,33 +1,37 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:25:59+00:00",
+  "updated_at": "2026-12-22T21:38:40+00:00",
   "sections_version": "0.1",
   "municipalities": [
     {
       "istat_code": "002002",
       "name": "Alagna Valsesia",
-      "platform": "halley",
+      "platform": "section-index",
       "transparency_url": "https://www.comune.alagnavalsesia.vc.it/Menu?IDVoceMenu=259653",
-      "discovered_at": "2026-12-22T13:54:40+00:00",
+      "discovered_at": "2026-12-22T21:38:52+00:00",
       "reason": "ok",
       "failures": 0,
       "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259842"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "RelazionePrevisionaleProgrammatica (774,51 KB - Pubblicato il 25/10/2011)",
+            "BilancioPrevisione (165,91 KB - Pubblicato il 25/10/2011)",
+            "BilancioPrevisionePEG (339,68 KB - Pubblicato il 25/10/2011)"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "118 older or minor subsections not read"
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259842"
           ],
@@ -35,31 +39,90 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "118 older or minor subsections not read"
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259876"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti2023-Comune di Alagna Valsesia (301,18 KB - Pubblicato il 31/05/2024)",
+                  "published_on": "2024-05-31",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Pagamenti2023-Comune%20di%20Alagna%20Valsesia.CSV",
+                      "name": "Pagamenti2023-Comune di Alagna Valsesia (301,18 KB - Pubblicato il 31/05/2024)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2022 (118,91 KB - Pubblicato il 15/06/2022)",
+                  "published_on": "2022-06-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Pagamenti2022-ComunediAlagnaValsesia.CSV",
+                      "name": "Pagamenti 2022 (118,91 KB - Pubblicato il 15/06/2022)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Pagamenti 2021 (314,4 KB - Pubblicato il 15/06/2022)",
+                  "published_on": "2022-06-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Pagamenti2021-ComunediAlagnaValsesia.CSV",
+                      "name": "Pagamenti 2021 (314,4 KB - Pubblicato il 15/06/2022)",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259817"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
@@ -71,68 +134,1033 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "note": "no file on the page, which sends to another site, not read: www.servizipubblicaamministrazione.it"
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259825"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE DEL PERSONALE_ANNO 2024 (87,43 KB - Pubblicato il 28/09/2026)",
+                  "published_on": "2026-09-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/CONTO%20ANNUALE%20DEL%20PERSONALE_ANNO%202024.pdf",
+                      "name": "CONTO ANNUALE DEL PERSONALE_ANNO 2024 (87,43 KB - Pubblicato il 28/09/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE DEL PERSONALE_ANNO 2023 (85,71 KB - Pubblicato il 28/09/2026)",
+                  "published_on": "2026-09-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/CONTO%20ANNUALE%20DEL%20PERSONALE_ANNO%202023.pdf",
+                      "name": "CONTO ANNUALE DEL PERSONALE_ANNO 2023 (85,71 KB - Pubblicato il 28/09/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 5,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "CONTO ANNUALE DEL PERSONALE_ANNO 2022 (84,92 KB - Pubblicato il 28/09/2026)",
+                  "published_on": "2026-09-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/CONTO%20ANNUALE%20DEL%20PERSONALE_ANNO%202022.pdf",
+                      "name": "CONTO ANNUALE DEL PERSONALE_ANNO 2022 (84,92 KB - Pubblicato il 28/09/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REGOLAMENTO COMUNALE SULL\u2019ORDINAMENTO DEGLI UFFICI E DEI SERVIZI AGGIORNATO NOVEMBRE 2022 (1,11 MB - Pubblicato il 28/11/2025)",
+                  "published_on": "2025-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/GC-2022-00100-A1.PDF",
+                      "name": "REGOLAMENTO COMUNALE SULL\u2019ORDINAMENTO DEGLI UFFICI E DEI SERVIZI AGGIORNATO NOVEMBRE 2022 (1,11 MB - Pubblicato il 28/11/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "REGOLAMENTO COMUNALE SULL\u2019ORDINAMENTO GENERALE DEGLI UFFICI E DEI SERVIZI DOTAZIONE ORGANICA NORME DI ACCESSO AGGIORNATO A MARZO 2022 (222,37 KB - Pubblicato il 28/11/2025)",
+                  "published_on": "2025-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/GC-2022-00008-A1.pdf",
+                      "name": "REGOLAMENTO COMUNALE SULL\u2019ORDINAMENTO GENERALE DEGLI UFFICI E DEI SERVIZI DOTAZIONE ORGANICA NORME DI ACCESSO AGGIORNATO A MARZO 2022 (222,37 KB - Pubblicato il 28/11/2025)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RIAPPROVAZIONE REGOLAMENTO SULL\u0027ORDINAMENTO DEGLI UFFICI E DEI SERVIZI (431,46 KB - Pubblicato il 28/11/2025)",
+                  "published_on": "2025-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/GC-2022-00100.PDF.P7M",
+                      "name": "RIAPPROVAZIONE REGOLAMENTO SULL\u0027ORDINAMENTO DEGLI UFFICI E DEI SERVIZI (431,46 KB - Pubblicato il 28/11/2025)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "MODIFICA DEL REGOLAMENTO COMUNALE SULL\u0027ORDINAMENTO GENERALE DEGLI UFFICI E DEI SERVIZI CON INSERIMENTO PREVISIONE COSTITUZIONE UFFICIO DI STAFF ALLE DIPENDENZE DEL SINDACO (764,08 KB - Pubblicato il 28/11/2025)",
+                  "published_on": "2025-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/GC-2022-00008.PDF.P7M",
+                      "name": "MODIFICA DEL REGOLAMENTO COMUNALE SULL\u0027ORDINAMENTO GENERALE DEGLI UFFICI E DEI SERVIZI CON INSERIMENTO PREVISIONE COSTITUZIONE UFFICIO DI STAFF ALLE DIPENDENZE DEL SINDACO (764,08 KB - Pubblicato il 28/11/2025)",
+                      "format": "P7M"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "DOTAZIONE ORGANICA - ORGANIGRAMMA prima di fusione per incorporazione (41,27 KB - Pubblicato il 11/02/2016)"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: HTTP 502"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259810"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA PERSONALE - ANNO 2025 - (494,39 KB - Pubblicato il 17/09/2026)",
+                  "published_on": "2026-09-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TASSI%20DI%20ASSENZA%20PERSONALE%20-%20ANNO%202025%20-.pdf",
+                      "name": "TASSI DI ASSENZA PERSONALE - ANNO 2025 - (494,39 KB - Pubblicato il 17/09/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI ASSENZA 2024 PDF (494,81 KB - Pubblicato il 18/09/2026)",
+                  "published_on": "2026-09-18",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TASSI%20ASSENZA%202024%20PDF.pdf",
+                      "name": "TASSI ASSENZA 2024 PDF (494,81 KB - Pubblicato il 18/09/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "TASSI DI ASSENZA 2023 (494,34 KB - Pubblicato il 22/09/2026)",
+                  "published_on": "2026-09-22",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TASSI%20DI%20ASSENZA%202023.pdf",
+                      "name": "TASSI DI ASSENZA 2023 (494,34 KB - Pubblicato il 22/09/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Tasso di assenza (26,18 KB - Pubblicato il 08/05/2013)"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259844"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Fabbricati Terreni 2020 (236,87 KB - Pubblicato il 29/05/2021)",
+                  "published_on": "2021-05-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/FabbricatiTerreni2020.pdf",
+                      "name": "Fabbricati Terreni 2020 (236,87 KB - Pubblicato il 29/05/2021)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Patrimonio 2019 (236,22 KB - Pubblicato il 29/05/2021)",
+                  "published_on": "2021-05-29",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/FabbricatiTerreni2019.pdf",
+                      "name": "Patrimonio 2019 (236,22 KB - Pubblicato il 29/05/2021)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Terreni_propriet\u00E0 _comunale_01/01/2024 (113,29 KB - Pubblicato il 14/05/2024)",
+            "Terreni_propriet\u00E0_comunale_01/01/2023 (113,89 KB - Pubblicato il 14/05/2024)",
+            "Terreni_propriet\u00E0_comunale_01/01/2022 (116,99 KB - Pubblicato il 14/05/2024)",
+            "Terreni_propriet\u00E0_comunale_01/01/2021 (120,17 KB - Pubblicato il 14/05/2024)",
+            "Fabbricati_propriet\u00E0_comunale_01/01/2024 (42,91 KB - Pubblicato il 14/05/2024)",
+            "Fabbricati_propriet\u00E0_comunale_01/01/2023 (46,51 KB - Pubblicato il 14/05/2024)",
+            "fabbricati_propriet\u00E0_comunale_01/01/2022 (43,44 KB - Pubblicato il 14/05/2024)",
+            "Fabbricati_propriet\u00E0_comunale_01/01/2021 (38,34 KB - Pubblicato il 14/05/2024)",
+            "Patrimonio immobiliare (42,65 KB - Pubblicato il 04/04/2017)",
+            "Elenco beni immobili (11,67 KB - Pubblicato il 08/10/2013)"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259926",
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259853"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bozza convenzione Tesoreria 2024-2028 (106,58 KB - Pubblicato il 15/11/2023)",
+                  "published_on": "2023-11-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/7/bozzaCONVENZIONETESORERIA2024-2028ALAGNA.pdf",
+                      "name": "Bozza convenzione Tesoreria 2024-2028 (106,58 KB - Pubblicato il 15/11/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 4,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale LLPP 2023-2025 (27,91 KB - Pubblicato il 28/06/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-06-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/PROGRAMMATRIENNALELLPP2023-2025.pdf",
+                      "name": "Programma triennale LLPP 2023-2025 (27,91 KB - Pubblicato il 28/06/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale LLPP 2023-2025 - - aggiornamento (30,75 KB - Pubblicato il 28/06/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-06-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/PROGRAMMATRIENNALELLPP2023-2025AGGIORNAMENTO.pdf",
+                      "name": "Programma triennale LLPP 2023-2025 - - aggiornamento (30,75 KB - Pubblicato il 28/06/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma Biennale degli acquisti di forniture e servizi 2023_2024 (82,13 KB - Pubblicato il 09/10/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/ProgrammaBiennaledegliacquistidifornitureeservizi2023_2024.pdf",
+                      "name": "Programma Biennale degli acquisti di forniture e servizi 2023_2024 (82,13 KB - Pubblicato il 09/10/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "D.G.C. N.27 DEL 10.05.2023 - NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (195,2 KB - Pubblicato il 09/10/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/gc-2023-00027.pdf",
+                      "name": "D.G.C. N.27 DEL 10.05.2023 - NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (195,2 KB - Pubblicato il 09/10/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 8,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Programma triennale LLPP 2022-2024 (26,3 KB - Pubblicato il 28/06/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-06-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/PROGRAMMATRIENNALELLPP2022-2024.pdf",
+                      "name": "Programma triennale LLPP 2022-2024 (26,3 KB - Pubblicato il 28/06/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale LLPP 2022-2024 - 1^ aggiornamento (30,55 KB - Pubblicato il 28/06/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-06-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/PROGRAMMATRIENNALELLPP2022-20241AGGIORNAMENTO.pdf",
+                      "name": "Programma triennale LLPP 2022-2024 - 1^ aggiornamento (30,55 KB - Pubblicato il 28/06/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma triennale LLPP 2022-2024 - 2^ aggiornamento (33,05 KB - Pubblicato il 28/06/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-06-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/PROGRAMMATRIENNALELLPP2022-20242AGGIORNAMENTO.pdf",
+                      "name": "Programma triennale LLPP 2022-2024 - 2^ aggiornamento (33,05 KB - Pubblicato il 28/06/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma Biennale di Acquisti di Forniture e Servizi 2022_2023 (566,21 KB - Pubblicato il 09/10/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/ProgrammaBiennalediAcquistidiFornitureeServizi2022_2023.pdf",
+                      "name": "Programma Biennale di Acquisti di Forniture e Servizi 2022_2023 (566,21 KB - Pubblicato il 09/10/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Programma Biennale degli acquisti di forniture e servizi 2022_2023 (1\u00B0 integrazione) (582,57 KB - Pubblicato il 09/10/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/ProgrammaBiennaledegliacquistidifornitureeservizi2022_20231integrazione.pdf",
+                      "name": "Programma Biennale degli acquisti di forniture e servizi 2022_2023 (1\u00B0 integrazione) (582,57 KB - Pubblicato il 09/10/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "D.G.C. N.2 DEL 03.02.2022 - NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (186,43 KB - Pubblicato il 09/10/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/gc-2022-00002.pdf",
+                      "name": "D.G.C. N.2 DEL 03.02.2022 - NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (186,43 KB - Pubblicato il 09/10/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "D.G.C. N.35 DEL 11.05.2022 - NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (238,09 KB - Pubblicato il 09/10/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/gc-2022-00035.pdf",
+                      "name": "D.G.C. N.35 DEL 11.05.2022 - NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (238,09 KB - Pubblicato il 09/10/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "D.G.C. N.49 DEL 28.07.2022 - NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (193,98 KB - Pubblicato il 09/10/2023) \u00B7 PROGRAMMA TRIENNALE DEI LAVORI PUBBLICI E PROGRAMMA BIENNALE DEGLI ACQUISTI DI FORNITURE E SERVIZI",
+                  "published_on": "2023-10-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/gc-2022-00049.pdf",
+                      "name": "D.G.C. N.49 DEL 28.07.2022 - NOTA DI AGGIORNAMENTO AL DOCUMENTO UNICO DI PROGRAMMAZIONE SEMPLIFICATO (193,98 KB - Pubblicato il 09/10/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Assegnazione ai comuni aventi popolazione fino a 20.000 abitanti dei contributi per la realizzazione (24 KB - Pubblicato il 21/03/2019)",
+            "89269-8-Bando.pdf.p7m (196,45 KB - Pubblicato il 05/11/2025 - Aggiornato il 05/11/2025))",
+            "89269-7-Allegato_C (38 KB - Pubblicato il 05/11/2025 - Aggiornato il 05/11/2025))",
+            "89269-6-Allegato_B (58 KB - Pubblicato il 05/11/2025 - Aggiornato il 05/11/2025))",
+            "89269-14-Allegato_A (110 KB - Pubblicato il 05/11/2025 - Aggiornato il 05/11/2025))",
+            "89269-12-Partecipazione_alle_Procedure (3,68 MB - Pubblicato il 05/11/2025 - Aggiornato il 05/11/2025))",
+            "89269-11-Modalita_tecniche_utilizzo (310,54 KB - Pubblicato il 05/11/2025 - Aggiornato il 05/11/2025))",
+            "89269-10-Disciplinare.pdf.p7m (786,69 KB - Pubblicato il 05/11/2025 - Aggiornato il 05/11/2025))",
+            ".89269.P7M (312,83 KB - Pubblicato il 05/11/2025 - Aggiornato il 05/11/2025))",
+            "Avviso di manifestazione di interesse firmato digitalmente (541,06 KB - Pubblicato il 15/11/2023)",
+            "Avviso di manifestazione di interesse (538,24 KB - Pubblicato il 15/11/2023)",
+            "Allegato B - modello di istanza (24,94 KB - Pubblicato il 15/11/2023)",
+            "Determina n. 225/2023 (564,78 KB - Pubblicato il 15/11/2023)",
+            "BANDO (595,77 KB - Pubblicato il 03/11/2011)"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page could not be downloaded: no answer within 25 s"
+          "note": "3 older or minor subsections not read"
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259729"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 50,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Previsioni di Piano Regolatore Generale Capoluogo (5,02 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV07P-U.pdf",
+                      "name": "Previsioni di Piano Regolatore Generale Capoluogo (5,02 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Regolatore Generale (4,84 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV17P.pdf",
+                      "name": "Piano Regolatore Generale (4,84 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Regolatore Generale geologica (6,56 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV15P.pdf",
+                      "name": "Piano Regolatore Generale geologica (6,56 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Regolatore Generale ValVogna geologica (4,61 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV16P.pdf",
+                      "name": "Piano Regolatore Generale ValVogna geologica (4,61 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Piano Regolatore Generale ValVogna (3,06 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV08P.pdf",
+                      "name": "Piano Regolatore Generale ValVogna (3,06 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Frazioni: PECCIA - PIANE - CAMBIAVEJ - LA RABERNARDA (844,36 KB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV12P-6.pdf",
+                      "name": "Frazioni: PECCIA - PIANE - CAMBIAVEJ - LA RABERNARDA (844,36 KB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Frazioni: SANT\u0027ANTONIO - CA\u0027 VESCOVO - CA\u0027 D\u0027VERN - CA\u0027 D\u0027MORCA (1,1 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV12P-5.pdf",
+                      "name": "Frazioni: SANT\u0027ANTONIO - CA\u0027 VESCOVO - CA\u0027 D\u0027VERN - CA\u0027 D\u0027MORCA (1,1 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Frazioni: VOGNA SOTTO - SELVEGLIO - CA\u0027 DI IANZO - ORO - CA\u0027 PIACENTINO (1,32 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV12P-4.pdf",
+                      "name": "Frazioni: VOGNA SOTTO - SELVEGLIO - CA\u0027 DI IANZO - ORO - CA\u0027 PIACENTINO (1,32 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Frazione: LE FABBRICHE (828,78 KB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV12P-3.pdf",
+                      "name": "Frazione: LE FABBRICHE (828,78 KB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Frazioni: ISOLELLO - BOCCORIO - BUZZO (890,46 KB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV12P-2.pdf",
+                      "name": "Frazioni: ISOLELLO - BOCCORIO - BUZZO (890,46 KB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Frazioni: BALMA - GABBIO - PIANA FUSERIA - CAMPOBASSO - VOGNA DI LA (2,61 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV12P-1.pdf",
+                      "name": "Frazioni: BALMA - GABBIO - PIANA FUSERIA - CAMPOBASSO - VOGNA DI LA (2,61 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsioni di Piano Fraz. ISOLELLO - BOCCORIO - BUZZO (1,53 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV11P.pdf",
+                      "name": "Previsioni di Piano Fraz. ISOLELLO - BOCCORIO - BUZZO (1,53 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsioni di Piano Localit\u00E0 FABBRICHE (805,83 KB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV10P.pdf",
+                      "name": "Previsioni di Piano Localit\u00E0 FABBRICHE (805,83 KB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsioni di Piano Localit\u00E0 CAPOLUOGO (2,42 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV09P.pdf",
+                      "name": "Previsioni di Piano Localit\u00E0 CAPOLUOGO (2,42 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsioni di Piano VAL VOGNA (3,15 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV08P-U.pdf",
+                      "name": "Previsioni di Piano VAL VOGNA (3,15 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsioni di Piano delle aree urbanizzate Capoluogo (4,8 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV07P.pdf",
+                      "name": "Previsioni di Piano delle aree urbanizzate Capoluogo (4,8 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsioni di Piano dell\u0027Intero Territorio Comunale con individuazione ZPS e SIC (5,97 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV06PV.pdf",
+                      "name": "Previsioni di Piano dell\u0027Intero Territorio Comunale con individuazione ZPS e SIC (5,97 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Previsioni di Piano dell\u0027Intero Territorio Comunale (4,92 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV06P.pdf",
+                      "name": "Previsioni di Piano dell\u0027Intero Territorio Comunale (4,92 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Sviluppi della variante al PRG variante 2006 (19,44 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/TAV01P.pdf",
+                      "name": "Sviluppi della variante al PRG variante 2006 (19,44 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tabelle_Prescrizioni_Parametriche (5,55 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Tabelle_Prescrizioni_Parametriche.pdf",
+                      "name": "Tabelle_Prescrizioni_Parametriche (5,55 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Regolamento Edilizio (3,37 MB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Regolamento%20Edilizio.pdf",
+                      "name": "Regolamento Edilizio (3,37 MB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NTA_VAR2006_Aggiornata_VAR21_2018 (976,03 KB - Pubblicato il 12/01/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-01-12",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/NTA_VAR2006_Aggiornata_VAR21_2018.pdf",
+                      "name": "NTA_VAR2006_Aggiornata_VAR21_2018 (976,03 KB - Pubblicato il 12/01/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CC-2026-00015 (525,75 KB - Pubblicato il 15/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/CC-2026-00015.pdf",
+                      "name": "CC-2026-00015 (525,75 KB - Pubblicato il 15/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CC-2026-00015.PDF.P7M (550,73 KB - Pubblicato il 15/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-15",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/CC-2026-00015.PDF.P7M",
+                      "name": "CC-2026-00015.PDF.P7M (550,73 KB - Pubblicato il 15/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verbale CC adozione variante parziale n.29 (501,13 KB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Verbale%20CC%20adozione%20variante%20parziale%20n.29.pdf",
+                      "name": "Verbale CC adozione variante parziale n.29 (501,13 KB - Pubblicato il 08/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione Illustrativa.pdf.p7m (30,68 MB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Relazione%20Illustrativa.pdf.p7m",
+                      "name": "Relazione Illustrativa.pdf.p7m (30,68 MB - Pubblicato il 08/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Relazione Illustrativa (30,67 MB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Relazione%20Illustrativa.pdf",
+                      "name": "Relazione Illustrativa (30,67 MB - Pubblicato il 08/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Norme Tecniche Attuazione.pdf.p7m (844,65 KB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Norme%20Tecniche%20Attuazione.pdf.p7m",
+                      "name": "Norme Tecniche Attuazione.pdf.p7m (844,65 KB - Pubblicato il 08/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Norme Tecniche Attuazione (844,83 KB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Norme%20Tecniche%20Attuazione.pdf",
+                      "name": "Norme Tecniche Attuazione (844,83 KB - Pubblicato il 08/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Individuazione Aree di Variante su Piano.pdf.p7m (8,81 MB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Individuazione%20Aree%20di%20Variante%20su%20Piano.pdf.p7m",
+                      "name": "Individuazione Aree di Variante su Piano.pdf.p7m (8,81 MB - Pubblicato il 08/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Individuazione Aree di Variante su Piano (8,82 MB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Individuazione%20Aree%20di%20Variante%20su%20Piano.pdf",
+                      "name": "Individuazione Aree di Variante su Piano (8,82 MB - Pubblicato il 08/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Documento Tecnico di Verifica.pdf.p7m (31,81 MB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Documento%20Tecnico%20di%20Verifica.pdf.p7m",
+                      "name": "Documento Tecnico di Verifica.pdf.p7m (31,81 MB - Pubblicato il 08/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Documento Tecnico di Verifica (31,81 MB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Documento%20Tecnico%20di%20Verifica.pdf",
+                      "name": "Documento Tecnico di Verifica (31,81 MB - Pubblicato il 08/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dichiarazione Geologo.pdf.p7m (284,96 KB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Dichiarazione%20Geologo.pdf.p7m",
+                      "name": "Dichiarazione Geologo.pdf.p7m (284,96 KB - Pubblicato il 08/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dichiarazione Geologo (285,72 KB - Pubblicato il 08/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Dichiarazione%20Geologo.pdf",
+                      "name": "Dichiarazione Geologo (285,72 KB - Pubblicato il 08/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "RELAZIONE ILLUSTRATIVA_001.pdf.p7m (21,29 MB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/RELAZIONE%20ILLUSTRATIVA_001.pdf.p7m",
+                      "name": "RELAZIONE ILLUSTRATIVA_001.pdf.p7m (21,29 MB - Pubblicato il 14/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "RELAZIONE ILLUSTRATIVA_001 (21,29 MB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/RELAZIONE%20ILLUSTRATIVA_001.pdf",
+                      "name": "RELAZIONE ILLUSTRATIVA_001 (21,29 MB - Pubblicato il 14/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "NORME TECNICHE ATTUAZIONE_001.pdf.p7m (710,41 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/NORME%20TECNICHE%20ATTUAZIONE_001.pdf.p7m",
+                      "name": "NORME TECNICHE ATTUAZIONE_001.pdf.p7m (710,41 KB - Pubblicato il 14/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "NORME TECNICHE ATTUAZIONE_001 (710,41 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/NORME%20TECNICHE%20ATTUAZIONE_001.pdf",
+                      "name": "NORME TECNICHE ATTUAZIONE_001 (710,41 KB - Pubblicato il 14/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "INDIVIDUAZIONE AREE OGGETTO DI VARIANTE.pdf.p7m (8,36 MB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/INDIVIDUAZIONE%20AREE%20OGGETTO%20DI%20VARIANTE.pdf.p7m",
+                      "name": "INDIVIDUAZIONE AREE OGGETTO DI VARIANTE.pdf.p7m (8,36 MB - Pubblicato il 14/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "INDIVIDUAZIONE AREE OGGETTO DI VARIANTE (8,38 MB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/INDIVIDUAZIONE%20AREE%20OGGETTO%20DI%20VARIANTE.pdf",
+                      "name": "INDIVIDUAZIONE AREE OGGETTO DI VARIANTE (8,38 MB - Pubblicato il 14/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DICHIARAZIONE REGOLARITA TECNICA.PDF.P7M (181,52 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/DICHIARAZIONE%20REGOLARITA%20TECNICA.PDF.P7M",
+                      "name": "DICHIARAZIONE REGOLARITA TECNICA.PDF.P7M (181,52 KB - Pubblicato il 14/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "DICHIARAZIONE REGOLARITA TECNICA (182,09 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/DICHIARAZIONE%20REGOLARITA%20TECNICA.pdf",
+                      "name": "DICHIARAZIONE REGOLARITA TECNICA (182,09 KB - Pubblicato il 14/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DICHIARAZIONE GEOLOGO_001.pdf.p7m (284,18 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/DICHIARAZIONE%20GEOLOGO_001.pdf.p7m",
+                      "name": "DICHIARAZIONE GEOLOGO_001.pdf.p7m (284,18 KB - Pubblicato il 14/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "DICHIARAZIONE GEOLOGO_001 (284,97 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/DICHIARAZIONE%20GEOLOGO_001.pdf",
+                      "name": "DICHIARAZIONE GEOLOGO_001 (284,97 KB - Pubblicato il 14/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "DICHIARAZIONE DI ESECUTIVITA.PDF.P7M (164,36 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/DICHIARAZIONE%20DI%20ESECUTIVITA.PDF.P7M",
+                      "name": "DICHIARAZIONE DI ESECUTIVITA.PDF.P7M (164,36 KB - Pubblicato il 14/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "DICHIARAZIONE DI ESECUTIVITA (164,32 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/DICHIARAZIONE%20DI%20ESECUTIVITA.pdf",
+                      "name": "DICHIARAZIONE DI ESECUTIVITA (164,32 KB - Pubblicato il 14/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "CC-2025-00019.PDF.P7M (550,77 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/CC-2025-00019.PDF.P7M",
+                      "name": "CC-2025-00019.PDF.P7M (550,77 KB - Pubblicato il 14/10/2026)",
+                      "format": "P7M"
+                    }
+                  ]
+                },
+                {
+                  "title": "CC-2025-00019 (525,8 KB - Pubblicato il 14/10/2026) \u00B7 PRGC Area Riva Valdobbia",
+                  "published_on": "2026-10-14",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/CC-2025-00019.pdf",
+                      "name": "CC-2025-00019 (525,8 KB - Pubblicato il 14/10/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Verbale seconda seduta prima conferenza gennaio 2026_firmato_signed (2,63 MB - Pubblicato il 23/02/2026)",
+                  "published_on": "2026-02-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Verbale%20seconda%20seduta%20prima%20conferenza%20gennaio%202026_firmato_signed.pdf",
+                      "name": "Verbale seconda seduta prima conferenza gennaio 2026_firmato_signed (2,63 MB - Pubblicato il 23/02/2026)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "3 older or minor subsections not read"
         },
         {
           "dataset": "A11",
@@ -145,21 +1173,63 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no file and no publication on the page; no file on the page, which sends to another site, not read: www.cordarvalsesia.it"
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259802",
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259867",
             "https://www.comune.alagnavalsesia.vc.it/Menu?IDDettaglio=259803"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2023-2025 (99,22 KB - Pubblicato il 07/07/2023)",
+                  "published_on": "2023-07-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/PIAO2023-2025.pdf",
+                      "name": "PIAO 2023-2025 (99,22 KB - Pubblicato il 07/07/2023)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Deliberazione di G.C. n. 69 del 28.09.2022 con PIAO (1,22 MB - Pubblicato il 30/12/2022)",
+                  "published_on": "2022-12-30",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.alagnavalsesia.vc.it/portals/2039/SiscomArchivio/8/Deliberan69del28092022conPIAO2022-2024AlagnaValsesia.pdf",
+                      "name": "Deliberazione di G.C. n. 69 del 28.09.2022 con PIAO (1,22 MB - Pubblicato il 30/12/2022)",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Deliberazione_GC_33_del_31052023_Approvazione PIAO (192,48 KB - Pubblicato il 31/05/2024)"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         }
       ]
     },
@@ -43553,60 +44623,241 @@
     {
       "istat_code": "002066",
       "name": "Guardabosone",
-      "platform": "halley",
+      "platform": "section-index",
       "transparency_url": "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente",
-      "discovered_at": "2026-12-22T13:57:25+00:00",
+      "discovered_at": "2026-12-22T21:41:09+00:00",
       "reason": "ok",
       "failures": 0,
       "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2023-2025",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/bilancio-di-previsione-2023-2025-77792-14-285-f153ac6e8c9ba3fb7c17c15bb2bb378d",
+                      "name": "Bilancio di previsione 2023-2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di previsione 2021-2023",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/bilancio-di-previsione-2021-2023-77788-14-285-17a675c0f55a46e2b1c6ff10694a48a1",
+                      "name": "Bilancio di previsione 2021-2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "BILANCIO DI PREVISIONE 2020-2022",
+                  "published_on": "2023-11-28",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/bilancio-di-previsione-2020-2022-77783-14-285-1f28098fd27f2a18c5f5c66d79d8b67c",
+                      "name": "BILANCIO DI PREVISIONE 2020-2022",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "2 older or minor subsections not read"
         },
         {
           "dataset": "A02",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto del bilancio 2025",
+                  "published_on": "2026-07-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/conto-del-bilancio-2025-107341-14-285-78c326433cf29f39e7a2e5cd5ab56bd4",
+                      "name": "conto del bilancio 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto consuntivo \u00B7 2024",
+                  "published_on": "2025-12-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/conto-consuntivo-97272-14-285-e26fb7e8ee48ee92c6f4685bfbac3d9b",
+                      "name": "conto consuntivo",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto del bilancio 2023",
+                  "published_on": "2024-12-05",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/conto-del-bilancio-2023-87016-14-285-ac93fdfbd03bba61f66e3b6b42d940cd",
+                      "name": "conto del bilancio 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "2 older or minor subsections not read"
         },
         {
           "dataset": "A03",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025-Q4",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "4\u00B0 trimestre 2025",
+                  "published_on": "2026-07-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/4-trimestre-2025-502987-31-285-06412225c1503df50d122acc381d01e2",
+                      "name": "4\u00B0 trimestre 2025",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q3",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "3\u00B0 trimestre 2025",
+                  "published_on": "2026-07-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/3-trimestre-2025-502985-31-285-4e432d82c283d4a88b850332eb706df9",
+                      "name": "3\u00B0 trimestre 2025",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025-Q2",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2\u00B0 trimestre 2025",
+                  "published_on": "2026-07-07",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/2-trimestre-2025-502982-31-285-737a7ab6884aa7a658cef059293e095c",
+                      "name": "2\u00B0 trimestre 2025",
+                      "format": "CSV"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A04",
-          "outcome": "section_unreadable",
+          "outcome": "no_matching_items",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti"
           ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A05",
@@ -43618,94 +44869,559 @@
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A06",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto annuale 2025 \u00B7 Conto annuale del personale",
+                  "published_on": "2026-09-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/conto-annuale-2025-511928-31-285-17a702e5bb6d468c880e8eb2177a0ffc",
+                      "name": "conto annuale 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto annuale 2024",
+                  "published_on": "2026-09-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/conto-annuale-2024-511930-31-285-e80a6cb49844b83ba4e8612e0881490b",
+                      "name": "conto annuale 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "conto annuale 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/conto-annuale-2024-513128-31-285-428db61ae400b4363867873b0bc4f5aa",
+                      "name": "conto annuale 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "conto annuale 2023",
+                  "published_on": "2026-09-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/conto-annuale-2023-511931-31-285-5ca681f1c7a34a9ab52163d436f93dae",
+                      "name": "conto annuale 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A07",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "2025",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tassi di assenza 2025",
+                  "published_on": "2026-09-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/tassi-di-assenza-2025-512070-31-285-239652fc4c1b1decbc2d9ad0db323305",
+                      "name": "tassi di assenza 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "tassi di assenza 2025",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/tassi-di-assenza-2025-513137-31-285-990c2208d51c59e7e7eb7b117d2e280a",
+                      "name": "tassi di assenza 2025",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tassi di assenza 2024",
+                  "published_on": "2026-09-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/tassi-di-assenza-2024-512069-31-285-5ee0b2a5deea6121410772e67da335a6",
+                      "name": "tassi di assenza 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "tassi di assenza 2024",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/tassi-di-assenza-2024-513136-31-285-bebd1e4298724875112409596ea88565",
+                      "name": "tassi di assenza 2024",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2023",
+              "whole_year": true,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "tassi di assenza 2023",
+                  "published_on": "2026-09-03",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/tassi-di-assenza-2023-512068-31-285-9310f7a21a89daf72e895e0a546d5430",
+                      "name": "tassi di assenza 2023",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A08",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare"
           ],
           "editions": [],
-          "without_period": [],
+          "without_period": [
+            "Patrimonio immobiliare"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A09",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture",
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2021",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "avviso investimenti 2021 \u00B7 Avviso investimenti anno 2021 con decreti ministeriali",
+                  "published_on": "2021-05-06",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/avviso-investimenti-2021-208039-31-285-f687bf7b9bc427f0ae1bfe767e722715",
+                      "name": "avviso investimenti 2021",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "2019",
+                  "published_on": "2019-12-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/documento-149989-31-285-f853cc348352d521717644f5376f0f4f",
+                      "name": "documento-149989-31-285-f853cc348352d521717644f5376f0f4f",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "bando di gara gas naturale",
+            "bando di gara",
+            "bando di gara"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A10",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 9,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PRGI \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                  "published_on": "2019-12-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/prgi-90172-9-285-1459504e4b2761b9d0d0af4464bd27c2",
+                      "name": "PRGI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Variante PRGI \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                  "published_on": "2019-12-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/variante-prgi-90173-9-285-63138a6d38a0d346381f9b2bfeb0d5e1",
+                      "name": "Variante PRGI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tavole PRGI \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                  "published_on": "2019-12-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/tavole-prgi-90174-9-285-ea2d7a039c23f3a070f06a8ce7548b82",
+                      "name": "Tavole PRGI",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Delibera PRGI CC 20/2006 \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                  "published_on": "2019-12-13",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/delibera-prgi-cc-20-2006-90175-9-285-c4e0cc42da890f5f7d2fc0039920205f",
+                      "name": "Delibera PRGI CC 20/2006",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Regolamento Edilizio \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                  "published_on": "2025-10-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/regolamento-edilizio-169580-9-285-79f0361ad435eee1528298c16fc74d1d",
+                      "name": "Regolamento Edilizio",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "diritti di segreteria \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                  "published_on": "2025-10-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/diritti-di-segreteria-169581-9-285-8b9e4ced47c2f20a56ccd01d727bbfea",
+                      "name": "diritti di segreteria",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "oneri di urbanizzazione residenziali \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                  "published_on": "2025-10-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/oneri-di-urbanizzazione-residenziali-169582-9-285-a80c00339f1c23fab40e8e66738b0a02",
+                      "name": "oneri di urbanizzazione residenziali",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "oneri di urbanizzazione non residenziali \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                  "published_on": "2025-10-23",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/oneri-di-urbanizzazione-non-residenziali-169583-9-285-b70471fee5c7bddfb32b5070945b6d75",
+                      "name": "oneri di urbanizzazione non residenziali",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "Urbanistica \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/servizi/abitare-c/piano-regolatore-generale-intercomunale-prgi-623-191-1-3bfc38851dde875a0bbb786b3c5b7ccf?urbanistica-5536#hurbanistica",
+                      "name": "Urbanistica \u00B7 Piano Regolatore Generale Intercomunale (PRGI)",
+                      "format": "HTML"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A11",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/informazioni-ambientali"
           ],
-          "editions": [],
+          "editions": [
+            {
+              "period": "current",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "mappa dei rischi \u00B7 Stato dell\u0027ambiente",
+                  "published_on": "2025-12-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/mappa-dei-rischi-469055-31-285-37e047a57bd449a118c7d9443060efab",
+                      "name": "mappa dei rischi",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "withheld_formats": []
         },
         {
           "dataset": "A12",
-          "outcome": "section_unreadable",
+          "outcome": "found",
           "section_urls": [
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza",
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione",
             "https://www.comune.guardabosone.vc.it/it-it/amministrazione/amministrazione-trasparente/performance/piano-della-performance"
           ],
-          "editions": [],
-          "without_period": [],
+          "editions": [
+            {
+              "period": "2026",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2026/2028",
+                  "published_on": "2026-09-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/piao-2026-2028-512984-31-285-f124c515ca7c24a278abf9f65f61641e",
+                      "name": "PIAO 2026/2028",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2025",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 7,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Approvazione sottosezione PIAO \u0022 Rischi corruttivi e trasparenza\u0022 \u00B7 2025",
+                  "published_on": "2026-09-09",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/approvazione-sottosezione-piao-rischi-corruttivi-e-trasparenza-513212-31-285-530dd5871033ff54cdd978b7e6360315",
+                      "name": "Approvazione sottosezione PIAO \u0022 Rischi corruttivi e trasparenza\u0022",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025/2027 \u00B7 Piano triennale per la prevenzione della corruzione 2025/2027",
+                  "published_on": "2026-09-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/piao-2025-2027-512291-31-285-589c05552c21b703f0792165caa86835",
+                      "name": "PIAO 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato a) \u00B7 PIAO 2025/2027",
+                  "published_on": "2026-09-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/allegato-a-512304-31-285-7b1944898ac3c481482f1340ba121667",
+                      "name": "allegato a)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato b) \u00B7 PIAO 2025/2027",
+                  "published_on": "2026-09-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/allegato-b-512305-31-285-84c7af7cbc959333969eec1ad0463b4d",
+                      "name": "allegato b)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato c) \u00B7 PIAO 2025/2027",
+                  "published_on": "2026-09-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/allegato-c-512307-31-285-f83251ff0ed0a4acd4f90575b9c4bcee",
+                      "name": "allegato c)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "allegato d) \u00B7 PIAO 2025/2027",
+                  "published_on": "2026-09-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/allegato-d-512309-31-285-70b9db1564b739df040fd3a20cdc15b3",
+                      "name": "allegato d)",
+                      "format": "XLSX"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2025/2027",
+                  "published_on": "2026-09-04",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/piao-2025-2027-512299-31-285-2a59e16c886623f1d3ec3600e73d4be4",
+                      "name": "PIAO 2025/2027",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2024",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 2,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "PIAO 2024/2026",
+                  "published_on": "2026-09-08",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/piao-2024-2026-512982-31-285-b4cce00592af59f7b9d1c8ce3bd653c5",
+                      "name": "PIAO 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                },
+                {
+                  "title": "PIAO 2024/2026 \u00B7 PIAO 2024-2026",
+                  "published_on": "2026-09-21",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.guardabosone.vc.it/it-it/download/piao-2024-2026-515139-31-285-7450477ac1b2ddd7cda5df2fa577c16c",
+                      "name": "PIAO 2024/2026",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Approvazione sottosezione PIAO \u0022 Rischi corruttivi e trasparenza\u0022"
+          ],
           "without_period_withheld": 0,
           "withheld_formats": [],
-          "note": "the section page is not a listing the adapter knows"
+          "note": "4 older or minor subsections not read"
         }
       ]
     },
@@ -63761,27 +65477,69 @@
     {
       "istat_code": "002110",
       "name": "Rassa",
-      "platform": "siscom",
-      "transparency_url": "https://www.servizipubblicaamministrazione.it/cms/trasparenza/Home/Menu/tabid/20842/Default.aspx?IDDettaglio=149934\u0026Portale=10166",
-      "discovered_at": "2026-12-22T09:30:40+00:00",
-      "problem": "transparency root: none of the sections was recognised on the page (it may have been served incomplete); try again later",
-      "reason": "incomplete",
-      "failures": 6,
-      "reader_version": 5,
+      "platform": "section-index",
+      "transparency_url": "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente",
+      "discovered_at": "2026-12-22T21:44:10+00:00",
+      "reason": "ok",
+      "failures": 0,
+      "reader_version": 1,
       "datasets": [
         {
           "dataset": "A01",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
+          ],
+          "editions": [
+            {
+              "period": "2020",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2020 - 2022 [.rar 4,44 Mb - 17/02/2021 ]",
+                  "published_on": "2021-02-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rassa.vc.it/it-it/download/bilancio-di-previsione-2020-2022-45068-14-305-856929e86a45fd617d1f7f9693154fd4",
+                      "name": "Bilancio di Previsione 2020 - 2022 [.rar 4,44 Mb - 17/02/2021 ]"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "period": "2019",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Bilancio di Previsione 2019 - 2021 [.rar 2,19 Mb - 17/02/2021 ]",
+                  "published_on": "2021-02-17",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rassa.vc.it/it-it/download/bilancio-di-previsione-2019-2021-45067-14-305-da2c75411f951e6635c570aea52e9896",
+                      "name": "Bilancio di Previsione 2019 - 2021 [.rar 2,19 Mb - 17/02/2021 ]"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
           "without_period": [],
           "without_period_withheld": 0,
           "withheld_formats": []
         },
         {
           "dataset": "A02",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
@@ -63789,21 +65547,27 @@
         },
         {
           "dataset": "A03",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A04",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A05",
@@ -63816,66 +65580,113 @@
         },
         {
           "dataset": "A06",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/personale/dotazione-organica"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A07",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A08",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A09",
-          "outcome": "section_not_found",
-          "section_urls": [],
-          "editions": [],
-          "without_period": [],
+          "outcome": "found",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture",
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche"
+          ],
+          "editions": [
+            {
+              "period": "2022",
+              "whole_year": false,
+              "withheld": false,
+              "item_count": 1,
+              "files_not_loaded": 0,
+              "items": [
+                {
+                  "title": "Piano triennale 2022/2024 [.pdf 34,69 Kb - 10/02/2022 ] \u00B7 Programma delle Opere Pubbliche per il triennio 2022/2024",
+                  "published_on": "2022-02-10",
+                  "documents": [
+                    {
+                      "url": "https://www.comune.rassa.vc.it/it-it/download/piano-triennale-2022-2024-241966-31-305-26bb84c060bf7a1fcb12681540f10ee4",
+                      "name": "Piano triennale 2022/2024 [.pdf 34,69 Kb - 10/02/2022 ]",
+                      "format": "PDF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "without_period": [
+            "Dichiarazione [.pdf 322,43 Kb - 18/11/2026 ]"
+          ],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A10",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A11",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "section_unreadable",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/informazioni-ambientali"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         },
         {
           "dataset": "A12",
-          "outcome": "section_not_found",
-          "section_urls": [],
+          "outcome": "no_matching_items",
+          "section_urls": [
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza",
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/altri-contenuti/prevenzione-della-corruzione",
+            "https://www.comune.rassa.vc.it/it-it/amministrazione-trasparente/performance/piano-della-performance"
+          ],
           "editions": [],
           "without_period": [],
           "without_period_withheld": 0,
-          "withheld_formats": []
+          "withheld_formats": [],
+          "note": "no file on the page, which sends to another site, not read: eur-lex.europa.eu"
         }
       ]
     },
