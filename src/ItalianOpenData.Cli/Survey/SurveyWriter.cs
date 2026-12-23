@@ -75,7 +75,7 @@ public static class SurveyWriter
         sb.AppendLine();
         AppendPlatformTable(sb, all, Names(PlatformKind.Website), e => e.WebsitePlatform, showAdapter: true);
 
-        sb.AppendLine("Municipality by municipality: [the database](https://github.com/italian-open-data/italian-open-data/releases/latest) (table `survey`), and the page \"Why not updated\" of the site for those that could not be read.");
+        sb.AppendLine("Municipality by municipality: the [database](../docs/STORAGE.md), and the page \"Why not updated\" of the site for those that could not be read.");
         return sb.ToString();
     }
 
