@@ -110,8 +110,8 @@ datasets:
   delle schede da rivedere.
 - **Togliendola**, la scheda torna al programma dall'aggiornamento successivo.
 
-Le prime correzioni sono le 63 schede verificate a dicembre (Foggia, Cerignola, Stornara) e i campi scritti a mano nei
-`municipality.yaml` degli stessi tre comuni.
+Le prime correzioni sono le 63 schede verificate a dicembre (Foggia, Cerignola, Stornara) e i campi scritti a mano sugli
+stessi tre comuni.
 
 ## Dati personali
 
@@ -195,7 +195,7 @@ I siti GitHub Pages arrivano a 1 GB, e il 21 dicembre il sito era di 279 MB: i J
 | 1 | Questo documento | È unito a `main` | fatto, 2026-12-22 |
 | 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | in corso dal 2026-12-22 |
 | 3 | Confrontare il database con i file, a ogni aggiornamento | Una settimana senza differenze in conteggi, schede, link e punteggi | in corso dal 2026-12-22 |
-| 4 | Il passaggio: l'aggiornamento scrive nel database; sito e punteggi lo leggono; le correzioni si leggono da `corrections/` | Il sito è uguale prima e dopo | fatta la prima parte di tre (sotto) |
+| 4 | Il passaggio: l'aggiornamento scrive nel database; sito e punteggi lo leggono; le correzioni si leggono da `corrections/` | Il sito è uguale prima e dopo | fatte due parti di tre (sotto) |
 | 5 | Pulizia: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` e `survey/latest.json` escono da git | L'aggiornamento non salva più dati in git | da fare |
 
 Il passo 4 si fa in tre parti:

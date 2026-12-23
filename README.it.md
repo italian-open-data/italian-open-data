@@ -7955,7 +7955,7 @@ OGNI 2 ORE, solo ciò che è dovuto: prima il mai letto, poi ciò che è vecchio
   iod apply      le nuove edizioni nelle schede; una lettura che trova meno viene fermata per una persona
         │
         ▼
-territories/…/datasets/*.yaml         una scheda per dato (trovata da un programma o da una persona)
+territories/…/datasets/*.yaml         una scheda per dato, trovata dal programma; ciò che controllano le persone è in corrections/ e vince
         │
         ▼
   iod check      ogni link almeno ogni 7 giorni: funziona? è cambiato? che formato ha davvero?

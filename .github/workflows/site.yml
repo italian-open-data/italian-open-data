@@ -8,6 +8,7 @@ on:
     paths:
       - "src/**"
       - "catalog/**"
+      - "corrections/**"
       - "territories/**"
       - "survey/**"
       - "discoveries/**"

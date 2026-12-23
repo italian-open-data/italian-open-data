@@ -78,6 +78,7 @@ italian-open-data/
 ├── schema/            JSON Schemas: validation and autocompletion in editors
 ├── catalog/
 │   └── expected.yaml
+├── corrections/071020.yaml …                       what people have checked: it wins over the program
 ├── territories/
 │   └── 16-puglia/071-foggia/071020-cerignola/
 │       ├── municipality.yaml

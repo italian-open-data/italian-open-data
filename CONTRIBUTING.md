@@ -7,55 +7,77 @@ publishes what the catalog expects, and where. No programming needed: only editi
 
 ## Research a dataset
 
-1. Open the municipality folder, e.g. `territories/16-puglia/071-foggia/071020-cerignola/datasets/`.
-2. Pick a file whose `status` is `to_verify`. The comment at the top says what to look for.
-3. Search the municipality website (start from *Amministrazione Trasparente*), the regional
-   portal and dati.gov.it.
-4. Fill in the record and open a pull request. CI validates it automatically.
+What people check goes in one file per municipality, `corrections/<ISTAT code>.yaml`. The program never writes these
+files, and what they say wins over what it finds.
+
+1. Open the page of the municipality on the [site](https://italian-open-data.github.io/italian-open-data/municipalities/):
+   it says what was found, what is missing and what nobody has looked for yet.
+2. Pick a dataset and search the municipality website (start from *Amministrazione Trasparente*), the regional portal and
+   dati.gov.it.
+3. Write it in the municipality's file, creating it if there is none
+   ([an example](corrections/071054.yaml)), and open a pull request. CI validates it automatically.
+
+A dataset written here replaces the **whole** record the program had: list all the editions that matter, not only the one
+that was wrong. When the program finds a newer period, the record stays yours and goes into the list of the records to
+review. Take it out of the file, and the program takes care of it again.
 
 ### Found it
 
 ```yaml
-expected: A02
-status: published
-holder: Comune di Cerignola
-landing_page: https://www.comune.cerignola.fg.it/...   # the page that presents the data
-license: CC-BY-4.0          # SPDX id; null if no license is stated
-documented: true            # the page says what the data is and when it was last updated
-editions:
-  - period: "2024"          # in quotes
-    distributions:
-      - url: https://.../rendiconto-2024.pdf
-        declared_format: PDF
-      - url: https://.../rendiconto-2024.xlsx
-        declared_format: XLSX
-  - period: "2025"
-    status: missing         # expected but not found
-curation:
-  verified_by: "@your-github-handle"
-  verified_on: 2026-12-20
-  notes: null
+istat_code: "071020"
+datasets:
+  A02:
+    status: published
+    holder: Comune di Cerignola
+    landing_page: https://www.comune.cerignola.fg.it/...   # the page that presents the data
+    license: CC-BY-4.0          # SPDX id; null if no license is stated
+    documented: true            # the page says what the data is and when it was last updated
+    editions:
+      - period: "2024"          # in quotes
+        distributions:
+          - url: https://.../rendiconto-2024.pdf
+            declared_format: PDF
+          - url: https://.../rendiconto-2024.xlsx
+            declared_format: XLSX
+      - period: "2025"
+        status: missing         # expected but not found
+    curation:                   # who checked it and when: required
+      verified_by: "@your-github-handle"
+      verified_on: 2026-12-20
+      notes: null
 ```
 
 ### Not found
 
 ```yaml
-expected: A05
-status: missing
-other_sources:              # optional: someone else publishes it
-  - publisher: MEF - BDAP
-    url: https://...
-    declared_format: CSV
-curation:
-  verified_by: "@your-github-handle"
-  verified_on: 2026-12-20
-  notes: "Searched Amministrazione Trasparente > Sovvenzioni: section empty."
+  A05:
+    status: missing
+    other_sources:              # optional: someone else publishes it
+      - publisher: MEF - BDAP
+        url: https://...
+        declared_format: CSV
+    curation:
+      verified_by: "@your-github-handle"
+      verified_on: 2026-12-20
+      notes: "Searched Amministrazione Trasparente > Sovvenzioni: section empty."
 ```
 
 ### Does not apply
 
-Set `status: not_applicable` and explain why in `curation.notes`. For public transport, set
-`urban_public_transport: false` in `municipality.yaml` instead.
+Set `status: not_applicable` and explain why in `curation.notes`. For public transport, say it of the municipality instead.
+
+### The municipality itself
+
+Only the fields to correct: `name`, `size_class`, `population`, `website`, `transparency_section`, `open_data_portal`,
+`federated_catalogs`, `services`.
+
+```yaml
+istat_code: "071054"
+municipality:
+  website: https://www.comune.stornara.fg.it
+  services:
+    urban_public_transport: false
+```
 
 ## Field reference
 
@@ -74,12 +96,7 @@ using the schemas in `schema/`.
 - **Never** link or copy files with personal data beyond what the municipality itself publishes
   by law; never touch the *albo pretorio*.
 - Link the official source, not a copy on another website.
-- Do not edit generated files (`observations/`, `state/`, `scores/`).
-
-## Add a municipality
-
-1. Create `territories/<region>/<province>/<istat>-<name>/municipality.yaml` (copy an existing one).
-2. Run `iod scaffold <istat-code>` to create its 30 records.
+- Do not edit generated files (`territories/`, `survey/latest.json`, `discoveries/`, `observations/`, `state/`, `scores/`).
 
 ## Teach the survey a new platform
 

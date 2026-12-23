@@ -1,0 +1,343 @@
+# yaml-language-server: $schema=../schema/corrections.schema.json
+# Stornara: what people have checked. It wins over what the program finds (CONTRIBUTING.md).
+istat_code: "071054"
+municipality:
+  website: https://www.comune.stornara.fg.it
+  transparency_section: https://stornara.trasparenza-valutazione-merito.it/web/trasparenza/trasparenza  # new portal; the old one (stornara.maggiolicloud.it/atti) is "valid until 26/11/2026" and still holds the content
+  services:
+    urban_public_transport: false   # verified 2026-12-16: no urban bus service
+datasets:
+  A01:  # Budget forecast (Bilancio di previsione)
+    status: published
+    holder: Comune di Stornara
+    landing_page: https://stornara.maggiolicloud.it/atti/Menu.aspx?Sezione=8059
+    license: null
+    documented: false
+    editions:
+      - period: "2023"
+        distributions:
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2Xc0v-KnvEKSBMoo4UuPtMSOIhDQKA3v2
+            declared_format: HTML
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2Xc0v-KnvEKSUVR7Hm50V3E91O5K6bqJJ
+            declared_format: HTML
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2Xc0v-KnvEKStE4Dp7CmEPqP3siE2dztG
+            declared_format: PDF
+      - period: "2024"
+        status: missing
+      - period: "2025"
+        status: missing
+      - period: "2026"
+        status: missing
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Latest budget on the old portal is 2023-2025 (approved 2023), as PDF plus the standard 'formato tabellare aperto' HTML tables. 2024, 2025 and 2026 budgets not found. The new transparency portal (stornara.trasparenza-valutazione-merito.it) shows this section empty ('0 risultati'); content is only on the old portal, which the municipality says is valid until 26/11/2026.
+  A02:  # Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+    status: published
+    holder: Comune di Stornara
+    landing_page: https://stornara.maggiolicloud.it/atti/Menu.aspx?Sezione=8060
+    license: null
+    documented: false
+    editions:
+      - period: "2023"
+        distributions:
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9XWzgFXifMxCTAlkwxmPujQokfCdlalV6EsRnk9R9kVA
+            declared_format: HTML
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9XWzgFXifMxCTAlkwxmPujT43pyf9H6pVaWQxzVq--qK
+            declared_format: HTML
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9XWzgFXifMxCTAlkwxmPujRNrIC-t91P6sHnA5NVsKba
+            declared_format: PDF
+      - period: "2024"
+        status: missing
+      - period: "2025"
+        status: missing
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Latest financial statement is 2023 (published 2024): PDF plus HTML tables. 2024 and 2025 not found. The new transparency portal (stornara.trasparenza-valutazione-merito.it) shows this section empty ('0 risultati'); content is only on the old portal, which the municipality says is valid until 26/11/2026.
+  A03:  # Payments data (Dati sui pagamenti)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Section 'Dati sui pagamenti' is empty on both the old and the new transparency portal. Payments are visible nationally through SIOPE (see C03).
+  A04:  # Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+    status: published
+    holder: Comune di Stornara
+    landing_page: https://stornara.maggiolicloud.it/atti/Menu.aspx?Sezione=8074
+    license: null
+    documented: false
+    editions:
+      - period: "2023-Q4"
+        distributions:
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9XWzgFXifMxCmf0qgxrs67rZnmGPjHHhK3FkpbU2VAjj
+            declared_format: HTML
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Only the ANNUAL indicator for 2023 is published (recorded as 2023-Q4); no quarterly indicators and nothing after 2023. The new transparency portal (stornara.trasparenza-valutazione-merito.it) shows this section empty ('0 risultati'); content is only on the old portal, which the municipality says is valid until 26/11/2026.
+  A05:  # Grants, subsidies and economic benefits (Sovvenzioni, contributi, sussidi e vantaggi economici)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        'Atti di concessione' is empty on both portals. 'Criteri e modalità' only holds three 2020 COVID food-voucher resolutions.
+  A06:  # Staff headcount and cost (Dotazione organica e costo del personale)
+    status: published
+    holder: Comune di Stornara
+    landing_page: https://stornara.maggiolicloud.it/atti/Menu.aspx?Sezione=0017
+    license: null
+    documented: false
+    editions:
+      - period: "2020"
+        distributions:
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9X3h5WCGmgYatdAz2112XG-1DUupHxw99kAjc1v8UgXQ
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Only the 2020 redetermination of the staff establishment (PDF). 'Conto annuale' and staff cost sub-sections are empty. The new transparency portal (stornara.trasparenza-valutazione-merito.it) shows this section empty ('0 risultati'); content is only on the old portal, which the municipality says is valid until 26/11/2026.
+  A07:  # Staff absence rates (Tassi di assenza del personale)
+    status: published
+    holder: Comune di Stornara
+    landing_page: https://stornara.maggiolicloud.it/atti/Menu.aspx?Sezione=8032
+    license: null
+    documented: false
+    editions:
+      - period: "2016-Q4"
+        distributions:
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9cTjZB0DRj_5f1QzUwreEcP7JqeZlOynJsvO1a8AFRnL
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        A single PDF of absence rates published in January 2017 (data for 2016, recorded as 2016-Q4). Nothing more recent. The new transparency portal (stornara.trasparenza-valutazione-merito.it) shows this section empty ('0 risultati'); content is only on the old portal, which the municipality says is valid until 26/11/2026.
+  A08:  # Real estate and asset management (Beni immobili e gestione del patrimonio)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        'Patrimonio immobiliare' only contains an expropriation decree (n. 1/2021), not an inventory of municipal real estate. 'Canoni di locazione o affitto' is empty.
+  A09:  # Public works programme (Opere pubbliche (programma triennale))
+    status: published
+    holder: Comune di Stornara
+    landing_page: https://stornara.maggiolicloud.it/atti/Menu.aspx?Sezione=8078
+    license: null
+    documented: false
+    editions:
+      - period: "2015"
+        distributions:
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9XWzgFXifMxCYDep4iAN6X2_O_0h2JBGTRF2hA0wi1S7
+            declared_format: DOC
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9XWzgFXifMxCYDep4iAN6X3dJL2FDep5ZnAHUvo_lLrq
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        The latest three-year public works programme published is 2015-2017 (DOC + PDF). Other items in the section are notices about funding, not the programme. The new transparency portal (stornara.trasparenza-valutazione-merito.it) shows this section empty ('0 risultati'); content is only on the old portal, which the municipality says is valid until 26/11/2026.
+  A10:  # Town planning (Pianificazione e governo del territorio)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        'Pianificazione e governo del territorio' is empty on both portals.
+  A11:  # Environmental information (Informazioni ambientali)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        'Informazioni ambientali' and all its sub-sections are empty on both portals.
+  A12:  # Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+    status: published
+    holder: Comune di Stornara
+    landing_page: https://stornara.maggiolicloud.it/atti/Menu.aspx?Sezione=0063
+    license: null
+    documented: false
+    editions:
+      - period: "2026"
+        distributions:
+          - url: https://stornara.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pc4UMRde6LTwt7R7dIj4TF08t0a6vaOdq
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        PIAO 2026-2028 published as 'provisional' (PDF, Giunta resolution 20 of 31/03/2026). Earlier PIAOs (2022, 2023, 2025) are in the same section. The new transparency portal (stornara.trasparenza-valutazione-merito.it) shows this section empty ('0 risultati'); content is only on the old portal, which the municipality says is valid until 26/11/2026.
+  B01:  # Urban public transport timetables and stops (Trasporto pubblico urbano - orari e fermate)
+    status: not_applicable
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No urban public transport service in Stornara (about 5,000 inhabitants); the 'Mobilità e trasporti' services page lists only Piedibus and traffic-fine procedures.
+  B02:  # Urban public transport real-time positions (Trasporto pubblico urbano - posizioni in tempo reale)
+    status: not_applicable
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No urban public transport service (see B01).
+  B03:  # Waste collection calendar and zones (Raccolta rifiuti - calendario e zone)
+    status: published
+    holder: Comune di Stornara
+    landing_page: https://www.comune.stornara.fg.it/it/garbage-calendars
+    license: null
+    documented: false
+    editions:
+      - period: "2024"
+        distributions:
+          - url: https://www.comune.stornara.fg.it/it/garbage-calendar/11178?year=2024&month=11
+            declared_format: HTML
+      - period: "2025"
+        status: missing
+      - period: "2026"
+        status: missing
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Waste calendar on the municipal website (Municipium platform), single zone. The page has collection days for 2024 only: months in 2025 and 2026 return an empty calendar. No ICS or CSV export.
+  B04:  # Municipal facilities (offices, sports facilities, libraries) (Strutture comunali (uffici, impianti sportivi, biblioteche))
+    status: published
+    holder: Comune di Stornara
+    landing_page: https://www.comune.stornara.fg.it/it/point-of-interests
+    license: null
+    documented: false
+    editions:
+      - period: current
+        distributions:
+          - url: https://www.comune.stornara.fg.it/it/point-of-interests
+            declared_format: HTML
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        The 'Luoghi' page lists only 4 places (library, waste collection centre, a palace, a square); no sports facilities or schools. HTML only.
+  B05:  # Parking, limited traffic zones and disabled parking spaces (Parcheggi, ZTL e stalli per disabili)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not found in the website menus (Luoghi, Servizi, Mobilità e trasporti). The site search needs JavaScript, so this check is not exhaustive.
+  B06:  # Public defibrillators (AED) (Defibrillatori (DAE) pubblici)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No list of defibrillators found in the website menus (Luoghi, Servizi). The site search needs JavaScript, so this check is not exhaustive.
+  B07:  # Events and culture (Eventi e cultura)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        The events page has no upcoming events; the events RSS feed (/it/eventi/feed) only lists the last 5 past events
+        (e.g. the patron saint's feast). The structure exists, the current data does not.
+  B08:  # Public Wi-Fi hotspots (Wi-Fi pubblico)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No public Wi-Fi information found in the website menus. The site search needs JavaScript, so this check is not exhaustive.
+  B09:  # Markets and fairs (Mercati e fiere)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No markets or fairs information found in the website menus (Luoghi, Imprese e Commercio). The site search needs JavaScript, so this check is not exhaustive.

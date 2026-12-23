@@ -1,0 +1,300 @@
+# yaml-language-server: $schema=../schema/corrections.schema.json
+# Cerignola: what people have checked. It wins over what the program finds (CONTRIBUTING.md).
+istat_code: "071020"
+municipality:
+  website: https://comune.cerignola.fg.it
+  transparency_section: https://cerignola.halleyweb.it/zf/index.php/trasparenza  # refuses connections from cloud IPs
+  services:
+    urban_public_transport: true
+datasets:
+  A01:  # Budget forecast (Bilancio di previsione)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A02:  # Annual financial statement (Rendiconto di gestione (bilancio consuntivo))
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A03:  # Payments data (Dati sui pagamenti)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A04:  # Payment timeliness indicator (Indicatore di tempestività dei pagamenti)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A05:  # Grants, subsidies and economic benefits (Sovvenzioni, contributi, sussidi e vantaggi economici)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A06:  # Staff headcount and cost (Dotazione organica e costo del personale)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A07:  # Staff absence rates (Tassi di assenza del personale)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A08:  # Real estate and asset management (Beni immobili e gestione del patrimonio)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A09:  # Public works programme (Opere pubbliche (programma triennale))
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A10:  # Town planning (Pianificazione e governo del territorio)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A11:  # Environmental information (Informazioni ambientali)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  A12:  # Integrated activity and organisation plan (PIAO) (Piano integrato di attività e organizzazione (PIAO))
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Not verified yet: Cerignola's 'Amministrazione Trasparente' is on cerignola.halleyweb.it, which refuses connections from the cloud census environment (TLS reset). To be checked from a connection in Italy.
+  B01:  # Urban public transport timetables and stops (Trasporto pubblico urbano - orari e fermate)
+    status: published
+    holder: Comune di Cerignola
+    landing_page: https://comune.cerignola.fg.it/servizio-trasporto-urbano-nuovi-orari/
+    license: null
+    documented: false
+    editions:
+      - period: current
+        distributions:
+          - url: https://raw.githubusercontent.com/Comune-di-Cerignola/trasporti-gtfs/main/Cerignola_static_gtfs.zip
+            declared_format: GTFS
+          - url: https://comune.cerignola.fg.it/wp-content/uploads/2026/12/Orari-Linea-4-Scalo.pdf
+            declared_format: PDF
+          - url: https://comune.cerignola.fg.it/wp-content/uploads/2023/07/Orari-LINEA-1-23122021.pdf
+            declared_format: PDF
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Urban buses operated by STC - Società Trasporti Cerignola. The municipality publishes a GTFS (publisher: Comune di Cerignola, valid 01/10/2026-31/12/2027) on GitHub, but it covers only line 4 (Scalo): 1 route, 41 stops, 156 trips. Lines 1, 2, 3, 5 and 6 are only PDF timetables from December 2021. Page updated 14/12/2026. No license stated.
+  B02:  # Urban public transport real-time positions (Trasporto pubblico urbano - posizioni in tempo reale)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No official real-time feed (GTFS-RT or API) is linked from the urban transport page.
+  B03:  # Waste collection calendar and zones (Raccolta rifiuti - calendario e zone)
+    status: to_verify
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        Waste collection by Consorzio Igiene Ambientale FG4 / Teknoservice since 20/07/2024. The municipal 'Raccolta differenziata' page has no calendar; the ARERA transparency page links the W-MYSIR app (wmysir.com) and trasparenzatari.it, not reachable from the census environment.
+  B04:  # Municipal facilities (offices, sports facilities, libraries) (Strutture comunali (uffici, impianti sportivi, biblioteche))
+    status: published
+    holder: Comune di Cerignola
+    landing_page: https://comune.cerignola.fg.it/vivere-il-comune/luoghi/
+    license: null
+    documented: false
+    editions:
+      - period: current
+        distributions:
+          - url: https://comune.cerignola.fg.it/vivere-il-comune/luoghi/
+            declared_format: HTML
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        The 'Luoghi' page lists 95 places (associations, sports clubs, facilities). HTML only, loaded page by page.
+  B05:  # Parking, limited traffic zones and disabled parking spaces (Parcheggi, ZTL e stalli per disabili)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No information on parking areas or limited-traffic zones found (site search via the WordPress API for 'parcheggi' returns only the driveway-permit service).
+  B06:  # Public defibrillators (AED) (Defibrillatori (DAE) pubblici)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No list of defibrillators found (site search via the WordPress API returns nothing).
+  B07:  # Events and culture (Eventi e cultura)
+    status: published
+    holder: Comune di Cerignola
+    landing_page: https://comune.cerignola.fg.it/vivere-il-comune/eventi/
+    license: null
+    documented: false
+    editions:
+      - period: current
+        distributions:
+          - url: https://comune.cerignola.fg.it/feed/?post_type=evento
+            declared_format: XML
+          - url: https://comune.cerignola.fg.it/vivere-il-comune/eventi/
+            declared_format: HTML
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        About 166 events listed and kept current (events dated December 2026), plus an RSS feed of events.
+  B08:  # Public Wi-Fi hotspots (Wi-Fi pubblico)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No public Wi-Fi information found (site search via the WordPress API returns nothing).
+  B09:  # Markets and fairs (Mercati e fiere)
+    status: missing
+    holder: null
+    landing_page: null
+    license: null
+    documented: false
+    editions: []
+    other_sources: []
+    curation:
+      verified_by: pilot-census
+      verified_on: 2026-12-16
+      notes: >-
+        No markets or fairs information found (site search via the WordPress API for 'mercato settimanale' returns nothing).

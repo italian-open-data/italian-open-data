@@ -111,7 +111,7 @@ datasets:
 - **Removing it** gives the record back to the program at the next update.
 
 The first corrections are the 63 records verified in December (Foggia, Cerignola, Stornara) and the fields written by
-hand in the `municipality.yaml` of the same three.
+hand about the same three municipalities.
 
 ## Personal data
 
@@ -192,7 +192,7 @@ are added.
 | 1 | This document | Merged | done, 2026-12-22 |
 | 2 | The update also builds the database from today's files and publishes it. Nothing else changes | A week of updates publishes it without failures | in progress since 2026-12-22 |
 | 3 | Compare the database with the files, at every update | A week with no difference in counts, records, links and scores | in progress since 2026-12-22 |
-| 4 | The switch: the update writes to the database; site and scores read it; corrections are read from `corrections/` | The site is the same before and after | first part of three done (below) |
+| 4 | The switch: the update writes to the database; site and scores read it; corrections are read from `corrections/` | The site is the same before and after | two parts of three done (below) |
 | 5 | Clean up: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` and `survey/latest.json` leave git | The update commits no data | to do |
 
 Step 4 is done in three parts:

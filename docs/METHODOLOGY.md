@@ -34,7 +34,7 @@
 | `to_verify` | not researched yet | no, but lowers the census progress |
 | `unreadable` | not researched because the site is closed to automated clients (see below) | yes, with 0 points |
 
-If `municipality.yaml` sets a service flag to `false` (e.g. `urban_public_transport: false`), the
+If the municipality has a service flag set to `false` (e.g. `urban_public_transport: false`), the
 datasets that depend on it are `not_applicable` whatever their record says.
 
 ### Sites closed to automated clients

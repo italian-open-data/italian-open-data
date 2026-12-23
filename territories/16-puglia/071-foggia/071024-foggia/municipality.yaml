@@ -15,4 +15,4 @@ transparency_section: https://portalehypersic.comune.foggia.it/cmsfoggia/portale
 open_data_portal: null
 federated_catalogs: []
 services:
-  urban_public_transport: true
+  urban_public_transport: null   # not checked by the program

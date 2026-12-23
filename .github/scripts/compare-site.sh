@@ -9,7 +9,7 @@ trap 'rm -rf "$work"' EXIT
 
 # Two folders to write in, with links to what each may read: the second has the catalog and the database, not the data.
 mkdir "$work/files" "$work/database"
-for folder in catalog territories survey discoveries observations state scores; do
+for folder in catalog corrections territories survey discoveries observations state scores; do
   ln -s "$root/$folder" "$work/files/$folder"
 done
 ln -s "$root/catalog" "$work/database/catalog"
@@ -25,7 +25,7 @@ if ! wait "$files"; then
   exit 1
 fi
 
-if ! diff -rq "$work/files" "$work/database" --exclude=catalog --exclude=territories --exclude=survey --exclude=discoveries \
+if ! diff -rq "$work/files" "$work/database" --exclude=catalog --exclude=corrections --exclude=territories --exclude=survey --exclude=discoveries \
     --exclude=observations --exclude=state --exclude=scores > "$work/differences"; then
   echo "::error::the site built from the database differs from the one built from the files in $(wc -l < "$work/differences") places"
   head -n 20 "$work/differences"
