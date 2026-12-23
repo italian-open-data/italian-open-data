@@ -261,11 +261,17 @@ public sealed partial class Surveyor
 
             if (platform is not null && platform.MatchLink.Count > 0 && !platform.MatchesLink(page.FinalUrl!) && !platform.MatchesHost(page.FinalUrl!))
             {
-                // The municipality's own page points to the portal ("Trasparenza dal 01-02.2026"): the portal is the section.
-                var portal = KnownPortalLinks(HtmlLinks.Anchors(page.Html!, page.FinalUrl!)).FirstOrDefault(p => p.Platform == platform).Url;
+                // The municipality's own page points to the portal ("Trasparenza dal 01-02.2026"): the portal is the section,
+                // unless it is only the archive of the one before ("fino al 31.01.2026").
+                var anchors = HtmlLinks.Anchors(page.Html!, page.FinalUrl!);
+                var portal = KnownPortalLinks(anchors.Where(l => !HtmlLinks.IsArchive(l))).FirstOrDefault(p => p.Platform == platform).Url;
                 if (portal is not null)
                 {
                     entry.TransparencyUrl = portal.AbsoluteUri;
+                }
+                else if (KnownPortalLinks(anchors).Any(p => p.Platform == platform))
+                {
+                    platform = null;
                 }
             }
 
@@ -390,15 +396,16 @@ public sealed partial class Surveyor
             .Where(l => !HtmlLinks.IsAlboPretorio(l))
             .Select(l => (Link: l, Platform: _platforms.DetectByLink(PlatformKind.Transparency, l.Url)))
             .Where(x => x.Platform is not null)
-            .OrderByDescending(x => (x.Link.Text + " " + x.Link.Url.AbsoluteUri).Contains("traspar", StringComparison.OrdinalIgnoreCase))
+            .OrderBy(x => HtmlLinks.Age(x.Link))
+            .ThenByDescending(x => (x.Link.Text + " " + x.Link.Url.AbsoluteUri).Contains("traspar", StringComparison.OrdinalIgnoreCase))
             .Select(x => (x.Link.Url, x.Platform!));
 
     private async Task<(Platform? Platform, Uri? Url)> LookDeeperAsync(Uri pageUrl, string html, string municipality, CancellationToken cancellationToken)
     {
         var anchors = PortalAnchors(html, pageUrl);
 
-        // A link to a known vendor's portal settles it without another request.
-        foreach (var (url, platform) in KnownPortalLinks(anchors))
+        // A link to a known vendor's portal settles it without another request, unless it is the archive of an old one.
+        foreach (var (url, platform) in KnownPortalLinks(anchors.Where(l => !HtmlLinks.IsPast(l))))
         {
             return (platform, url);
         }
@@ -411,7 +418,7 @@ public sealed partial class Surveyor
         }
 
         var next = HtmlLinks.FindTransparencyLink(
-            anchors.Where(l => !HtmlLinks.SameSite(l.Url.Host, pageUrl.Host) && !HtmlLinks.IsShare(l)).ToList(),
+            anchors.Where(l => !HtmlLinks.SameSite(l.Url.Host, pageUrl.Host) && !HtmlLinks.IsShare(l) && !HtmlLinks.IsArchive(l)).ToList(),
             pageUrl);
         if (next is not null)
         {

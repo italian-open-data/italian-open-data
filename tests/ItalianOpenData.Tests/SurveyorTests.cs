@@ -144,6 +144,19 @@ public class SurveyorTests
     }
 
     [Fact]
+    public async Task A_page_with_the_archive_of_an_old_portal_is_not_on_that_portal()
+    {
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = "<html><body><a href='/at'>Amministrazione trasparente</a></body></html>",
+            [Site + "at"] = $"<html><body><a href='{Portal}'>Amministrazione trasparente fino al 31/12/2020</a><a href='https://new.example.org/at'>Amministrazione trasparente dal 01/01/2021</a></body></html>",
+            ["https://new.example.org/at"] = "<html><body>un altro portale</body></html>",
+        });
+
+        Assert.Equal(("unknown_platform", (string?)null), (entry.Result, entry.TransparencyPlatform));
+    }
+
+    [Fact]
     public async Task A_page_that_only_points_to_the_portal_gives_way_to_the_portal()
     {
         var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
