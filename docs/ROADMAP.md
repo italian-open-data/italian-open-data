@@ -10,6 +10,7 @@ index stays independent* in [VISION.md](VISION.md)).
 | # | Milestone | Status |
 |---|---|---|
 | 1 | Collect the data, always | almost done |
+| 1b | Public data beyond *Amministrazione trasparente*, bus timetables first | to study |
 | 2 | Store the data so it is easy to get and explore | decided, to build |
 | 3 | The GitHub page: every piece of data readable at once, after every update | partly done |
 | 4 | The game: the municipality as a city to run | idea |
@@ -28,6 +29,43 @@ commits what changed. Data with errors and gaps is fine, as long as every gap sa
   the last unknown ones) and the quality points in OPEN-POINTS.md (empty sections).
 - **Done when:** the workflow runs for a month without failures and every municipality has a reading, or a
   reason it has none.
+
+## 1b. Public data beyond *Amministrazione trasparente*
+
+*Added on 2026-12-23.* Today the adapters look only for the 12 datasets of category A. The other 18 of the catalog
+(services, B; data held by other bodies, C) were researched by hand in the three pilot municipalities at most. Many
+are not on the municipality's site at all: they are in regional or national sources, where one reading covers many
+municipalities and no adapter per platform is needed.
+
+**The rule does not change: index, don't copy.** We keep the address where each piece of data can be fetched, who
+publishes it, its format, license and date. A file may be opened to learn what it covers, then it is thrown away.
+
+**First: bus timetables (GTFS)**, B01 and B02.
+
+1. Measure, before writing code: how many Italian feeds the open catalogs list (Mobility Database, regional
+   portals, the national access point) and how many municipalities they cover.
+2. Assign each feed to the municipalities where its stops are (ISTAT boundaries). Keep the link, the operator, the
+   number of stops and the date: never the feed.
+3. Tell urban buses from the lines that only pass through: a small town cares about both.
+4. Then real time (GTFS-Realtime), where the operator publishes it.
+
+**Then: what else can be collected.** A study, not a list of promises. For each candidate: who holds it, whether it
+is open and under which license, whether a program may read it, how many municipalities it covers, how often it
+changes, whom it helps, and whether it holds personal data (if so, it stays out).
+
+- *Already in the catalog:* waste collection, municipal facilities, parking and restricted traffic zones,
+  defibrillators, events, Wi-Fi, markets (B03–B09); population, accounts, SIOPE payments, urban waste, public
+  contracts, funded projects, election results, land use (C01–C09).
+- *New candidates, to verify:* public competitions, schools, pharmacies and health services, air quality, landslide
+  and flood risk, places of culture, charging points for electric vehicles.
+
+**To decide:** whether these data count in the score. Proposal: shown, but not scored, when the municipality is not
+the one who holds them; a feed not found does not mean the municipality is at fault, nor that it has buses.
+
+- **Done when:** every municipality says whether a GTFS feed covers it, and every candidate has a yes, a no or a
+  "not now" with its reason.
+
+Where the idea comes from: *Scenario: the virtual municipality* in [VISION.md](VISION.md).
 
 ## 2. Store the data
 
@@ -48,11 +86,12 @@ How to keep the collections so they are easy to get and explore.
 The most important and most informative part of the project: the readable face of the source of truth, which
 every other layer is built on. Rebuilt at every update.
 
-- **Today:** bilingual site with rankings, statistics, reasons, survey and discoveries.
-- **Left:** group and order everything by a clear criterion (Italy → region → province → municipality; by
-  dataset; by platform; by reason), light pages (some weigh 14 MB today: one per region), a page per
-  municipality that says at a glance what is there and what is missing, and the downloads of milestone 2.
-- **Limit:** GitHub Pages sites up to 1 GB (today 279 MB).
+- **Today:** bilingual site. The main page says at a glance how many municipalities we can read, which data they have
+  and who scores highest; the list of the municipalities has an icon for every dataset, the outcome of the reading and
+  the reason, with search and filters. Then rankings, reasons, survey and discoveries.
+- **Left:** a page per region, light pages for discoveries (60 MB) and broken links (20 MB), and the downloads of
+  milestone 2. The local services (buses, waste, parking…) have an icon but nobody searches them automatically yet.
+- **Limit:** GitHub Pages sites up to 1 GB (660 MB on 23 December).
 
 ## 4. The game
 

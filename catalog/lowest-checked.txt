@@ -1,0 +1,4 @@
+# The main page names the three municipalities with the lowest score only when all three are listed here.
+# Before adding one, open its "Amministrazione trasparente" in a browser and check that the datasets the index calls
+# missing are really not there. One per line: ISTAT code, then "#" with the name and the date of the check. Example:
+#   071020  # Cerignola, 2026-12-23

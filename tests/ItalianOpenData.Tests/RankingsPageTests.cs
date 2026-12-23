@@ -20,6 +20,8 @@ public class RankingsPageTests
         FormatClass = status == "published" ? format : null,
         Availability = status == "published" ? new ScoreComponent(30, 30) : null,
         Format = status == "published" ? new ScoreComponent(8, 25) : null,
+        LinksTotal = status == "published" ? 2 : 0,
+        LinksWorking = status == "published" ? 2 : 0,
     };
 
     private static MunicipalityScore Municipality(string istat, string name, string size, double? a, params DatasetScore[] datasets)
@@ -56,7 +58,7 @@ public class RankingsPageTests
     private static string Text(string html) => WebUtility.HtmlDecode(html);
 
     [Fact]
-    public void Only_fully_researched_category_A_is_comparable()
+    public void Only_municipalities_read_in_full_are_comparable()
     {
         var full = Municipality("071001", "Full", "small", 50, Dataset("A01", "published"), Dataset("A02", "missing"), Dataset("A03", "not_applicable"), Dataset("B01", "to_verify", "B"));
         var partial = Municipality("071002", "Partial", "small", 90, Dataset("A01", "published"), Dataset("A02", "to_verify"));
@@ -93,33 +95,26 @@ public class RankingsPageTests
     }
 
     [Fact]
-    public void Explains_why_a_municipality_is_not_comparable()
+    public void Municipalities_out_of_the_rankings_are_counted_with_a_link_to_the_reasons()
     {
-        var waiting = Municipality("071001", "Waiting", "small", null, Dataset("A01", "to_verify"));
-        var input = Inputs(null, waiting);
-        Assert.Equal("1 of 1 datasets still to research by hand", RankingsPage.Why(input, RankingsPage.Entries(input)[0]));
-        Assert.Contains("Not yet comparable", RankingsPage.Page(input), StringComparison.Ordinal);
+        var html = Text(RankingsPage.Page(Inputs(null, Municipality("071001", "Waiting", "small", null, Dataset("A01", "to_verify")))));
+        Assert.Contains("Not in the rankings", html, StringComparison.Ordinal);
+        Assert.Contains("href=\"municipalities/index.html\"", html, StringComparison.Ordinal);
     }
 
     [Fact]
-    public void A_municipality_closed_to_robots_is_ranked_at_zero_with_the_reason_in_both_languages()
+    public void A_municipality_closed_to_robots_is_not_ranked()
     {
         var open = Municipality("071001", "Aperto", "small", 50, Dataset("A01", "published"));
         var closed = Municipality("071002", "Chiuso", "small", 0, Dataset("A01", Scorer.Unreadable));
         closed.Access = new AccessScore("website", "robots_txt", "website: robots.txt forbids automated access", DateTimeOffset.UnixEpoch);
-        var input = Inputs(null, open, closed, Municipality("071003", "Terzo", "small", 20, Dataset("A01", "published")));
         try
         {
-            L.Set("en");
-            var english = Text(RankingsPage.Page(input));
-            Assert.Contains("closed to robots: robots.txt forbids it", english, StringComparison.Ordinal);
-            Assert.True(english.IndexOf("Aperto", StringComparison.Ordinal) < english.IndexOf("Chiuso", StringComparison.Ordinal));
-
             L.Set("it");
-            var italian = Text(RankingsPage.Page(input));
+            var italian = Text(RankingsPage.Page(Inputs(null, open, closed)));
+            Assert.DoesNotContain("Chiuso", italian, StringComparison.Ordinal);
             Assert.Contains("<html lang=\"it\">", italian, StringComparison.Ordinal);
             Assert.Contains("<h2>Comuni piccoli</h2>", italian, StringComparison.Ordinal);
-            Assert.Contains("chiuso ai robot: lo vieta il robots.txt", italian, StringComparison.Ordinal);
             Assert.Contains(">50,0<", italian, StringComparison.Ordinal); // decimal comma for people
             Assert.Contains("width:50%", italian, StringComparison.Ordinal); // but never in CSS
             Assert.Contains("href=\"../rankings.html\"", italian, StringComparison.Ordinal); // the way back to English

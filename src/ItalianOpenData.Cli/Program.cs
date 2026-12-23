@@ -700,7 +700,8 @@ int Site(IndexData? index = null)
         source.Survey,
         source.Discoveries,
         File.Exists(Path.Combine(root, PlatformCatalog.FileName)) ? PlatformCatalog.Load(root, quiet) : null,
-        RepositoryUrl());
+        RepositoryUrl(),
+        Overview.ReadChecked(root));
     var written = SiteGenerator.Write(root, aggregates, input);
     Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
 

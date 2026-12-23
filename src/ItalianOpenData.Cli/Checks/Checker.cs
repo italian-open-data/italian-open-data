@@ -50,6 +50,17 @@ public sealed record FetchResult(
     string? FinalUrl,
     string? Detail)
 {
+    /// <summary>Size and SHA-256 of the content: what is kept of a file once it was inspected.</summary>
+    public (long Bytes, string Sha256)? Fingerprint { get; init; }
+
+    /// <summary>
+    /// The same result without the content. A run opens tens of thousands of files: keeping them until its end
+    /// fills the memory of the machine.
+    /// </summary>
+    public FetchResult WithoutContent() => Content is null
+        ? this
+        : this with { Content = null, Fingerprint = (Content.LongLength, Convert.ToHexStringLower(SHA256.HashData(Content))) };
+
     /// <summary>The server asked to slow down (HTTP 429, or 503 with a time to come back).</summary>
     public bool SlowDown { get; init; }
 
@@ -251,7 +262,7 @@ public sealed class Checker
             }
 
             _log.WriteLine($"  {EnumText.ToSnake(fetch.Outcome),-17} {fetch.HttpStatus?.ToString() ?? "-",3} {inspection?.DetectedFormat ?? "",-9} {url}");
-            results.Add((url, (fetch, inspection)));
+            results.Add((url, (fetch.WithoutContent(), inspection)));
         }
 
         return results;
@@ -436,11 +447,11 @@ public sealed class Checker
                 entry.LastModified = fetch.LastModified;
                 entry.LastChangedAt = prior.LastChangedAt;
             }
-            else if (fetch.Content is not null)
+            else if (fetch.Fingerprint is { } fingerprint)
             {
                 entry.DetectedFormat = inspection?.DetectedFormat;
-                entry.Bytes = fetch.Content.LongLength;
-                entry.Sha256 = Convert.ToHexStringLower(SHA256.HashData(fetch.Content));
+                entry.Bytes = fingerprint.Bytes;
+                entry.Sha256 = fingerprint.Sha256;
                 entry.ETag = fetch.ETag;
                 entry.LastModified = fetch.LastModified;
                 var isChange = prior?.Sha256 is not null && prior.Sha256 != entry.Sha256;

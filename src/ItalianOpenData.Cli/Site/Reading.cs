@@ -1,0 +1,274 @@
+using ItalianOpenData.Scoring;
+using ItalianOpenData.Survey;
+using ItalianOpenData.Util;
+
+namespace ItalianOpenData.Site;
+
+/// <summary>How the reading of a municipality ended, over the datasets every municipality must publish (category A).</summary>
+public enum ReadingGroup
+{
+    /// <summary>Every dataset has a sure answer: found, or its section is empty.</summary>
+    Full,
+
+    /// <summary>Read, but for some datasets we do not know yet.</summary>
+    Partial,
+
+    /// <summary>Read, and at most <see cref="Reading.AlmostNothingAtMost"/> datasets found.</summary>
+    AlmostNothing,
+
+    /// <summary>The site or its transparency section does not let programs in.</summary>
+    Blocked,
+
+    /// <summary>The site does not answer, answers with an error or leads nowhere.</summary>
+    NoAnswer,
+
+    /// <summary>In the queue, or on a platform the tool cannot read yet.</summary>
+    NotYetRead,
+}
+
+/// <summary>What is known of one dataset of a municipality. The letter is what the page of the municipalities carries.</summary>
+public enum DatasetState
+{
+    /// <summary>Not searched yet.</summary>
+    NotSearched = '-',
+
+    /// <summary>At least one file opens.</summary>
+    Available = 'o',
+
+    /// <summary>Found, its files are still to be checked.</summary>
+    Unchecked = 'w',
+
+    /// <summary>Found, but no file opens.</summary>
+    Closed = 'x',
+
+    /// <summary>Its section is empty, or a person looked for it in vain.</summary>
+    Missing = 'n',
+
+    /// <summary>Found, but the titles do not say the period.</summary>
+    NoPeriod = 'p',
+
+    /// <summary>The section lists publications, none recognised as this dataset.</summary>
+    NotRecognised = 'm',
+
+    /// <summary>The page of the section could not be read.</summary>
+    SectionUnreadable = 'r',
+
+    /// <summary>No section with that name.</summary>
+    SectionNotFound = 's',
+
+    /// <summary>The site is closed: nobody could look.</summary>
+    Unreadable = 'c',
+
+    NotApplicable = '/',
+}
+
+/// <summary>Why something of a municipality could not be read, and who must act. The key is stable, for filters and links.</summary>
+public sealed record ReadingReason(string Key, string Label, Remedy Remedy);
+
+/// <summary>The outcome of the reading of one municipality: its group, the state of every dataset, the reasons.</summary>
+public sealed class Reading
+{
+    /// <summary>Up to this many datasets found, a municipality read has "almost nothing".</summary>
+    public const int AlmostNothingAtMost = 2;
+
+    private const string Category = "A";
+
+    public required MunicipalityScore Score { get; init; }
+
+    public required ReadingGroup Group { get; init; }
+
+    /// <summary>The state of every dataset, in the order of <see cref="MunicipalityScore.Datasets"/>.</summary>
+    public required IReadOnlyList<DatasetState> States { get; init; }
+
+    /// <summary>The main reason first; empty when everything was read.</summary>
+    public required IReadOnlyList<ReadingReason> Reasons { get; init; }
+
+    /// <summary>The last time the tool tried: the transparency section if it got there, the survey otherwise.</summary>
+    public DateTimeOffset? At { get; init; }
+
+    /// <summary>Datasets of category A found, and how many are expected.</summary>
+    public required int Found { get; init; }
+
+    public required int Expected { get; init; }
+
+    /// <summary>
+    /// Whether the municipality enters the rankings: a sure answer for every dataset of category A, every link checked
+    /// and at least half of them open (docs/METHODOLOGY.md). Otherwise a low score would speak of our reading, or of a
+    /// closed door, and not of what the municipality publishes.
+    /// </summary>
+    public required bool InRankings { get; init; }
+
+    public double? CategoryScore => Score.Categories.GetValueOrDefault(Category);
+
+    public static IReadOnlyDictionary<string, Reading> All(SitePages.Inputs input)
+    {
+        var surveys = (input.Survey?.Municipalities ?? []).GroupBy(e => e.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
+        var discoveries = (input.Discoveries?.Municipalities ?? []).GroupBy(d => d.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
+        return input.Scores.Municipalities.ToDictionary(
+            m => m.IstatCode,
+            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State),
+            StringComparer.Ordinal);
+    }
+
+    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state)
+    {
+        var findings = (discovery?.Datasets ?? []).GroupBy(d => d.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().Outcome, StringComparer.Ordinal);
+        var states = m.Datasets.Select(d => StateOf(d, findings.GetValueOrDefault(d.Id))).ToList();
+        var mandatory = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
+        var found = mandatory.Count(d => d.Status == "published");
+        var sure = mandatory.Count > 0 && mandatory.All(d => d.Status is "published" or "missing");
+        var read = found > 0 || mandatory.Any(d => findings.ContainsKey(d.Id));
+
+        // The attempt that went furthest speaks: the transparency section, otherwise the survey of the site.
+        var attempt = discovery is not null ? discovery.Attempt() : survey?.Attempt();
+        var reason = attempt?.Reason ?? Reason.Ok;
+        var group = read
+            ? found <= AlmostNothingAtMost ? ReadingGroup.AlmostNothing : sure ? ReadingGroup.Full : ReadingGroup.Partial
+            : GroupOf(reason);
+
+        var reasons = new List<ReadingReason>();
+        if (reason != Reason.Ok)
+        {
+            reasons.Add(new ReadingReason(Util.Reasons.ToText(reason), ReasonsPage.ReasonLabel(reason), Util.Reasons.RemedyOf(reason, attempt!.Failures)));
+        }
+        else if (!read)
+        {
+            reasons.Add(new ReadingReason("queue", L.T("in the queue", "in coda"), Remedy.OurWork));
+        }
+
+        var links = mandatory.Sum(d => d.LinksTotal);
+        var working = mandatory.Sum(d => d.LinksWorking);
+        var problems = mandatory.SelectMany(d => d.LinkProblems).ToList();
+        var notChecked = problems.Count(p => p.Outcome == "not_checked");
+        if (read)
+        {
+            // Files that do not open, when they are most of the ones checked.
+            var failing = problems.Where(p => p.Outcome != "not_checked").ToList();
+            if (failing.Count > 0 && failing.Count >= working)
+            {
+                var attempts = failing.Select(p => state.Urls.GetValueOrDefault(p.Url)?.Attempt()).OfType<Attempt>().Where(a => a.Reason != Reason.Ok).ToList();
+                if (attempts.GroupBy(a => a.Reason).OrderByDescending(g => g.Count()).ThenBy(g => g.Key).FirstOrDefault() is { } main)
+                {
+                    reasons.Add(new ReadingReason("files_" + Util.Reasons.ToText(main.Key), L.T("files: ", "file: ") + ReasonsPage.ReasonLabel(main.Key), Util.Reasons.RemedyOf(main.Key, main.Max(a => a.Failures))));
+                }
+            }
+
+            if (!sure)
+            {
+                reasons.Add(new ReadingReason("unclear", L.T("sections not understood", "sezioni non capite"), Remedy.OurWork));
+            }
+
+            if (notChecked > 0)
+            {
+                reasons.Add(new ReadingReason("unchecked", L.T("files still to check", "file ancora da controllare"), Remedy.Wait));
+            }
+        }
+
+        return new Reading
+        {
+            Score = m,
+            Group = group,
+            States = states,
+            Reasons = reasons,
+            At = attempt?.At,
+            Found = found,
+            Expected = mandatory.Count,
+            InRankings = sure && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
+        };
+    }
+
+    private static ReadingGroup GroupOf(Reason reason) => reason switch
+    {
+        Reason.RobotsTxt or Reason.AntiBot or Reason.Refused or Reason.RateLimited => ReadingGroup.Blocked,
+        Reason.Ok or Reason.NoAdapter or Reason.UnknownPlatform => ReadingGroup.NotYetRead,
+        _ => ReadingGroup.NoAnswer,
+    };
+
+    private static DatasetState StateOf(DatasetScore d, string? finding)
+    {
+        if (d.AvailableAnywhere)
+        {
+            return DatasetState.Available;
+        }
+
+        return d.Status switch
+        {
+            "published" => d.LinkProblems.Any(p => p.Outcome == "not_checked") ? DatasetState.Unchecked : DatasetState.Closed,
+            "missing" => DatasetState.Missing,
+            "not_applicable" => DatasetState.NotApplicable,
+            _ => finding switch
+            {
+                "found" => DatasetState.NoPeriod,
+                "section_empty" => DatasetState.Missing,
+                "no_matching_items" => DatasetState.NotRecognised,
+                "section_unreadable" => DatasetState.SectionUnreadable,
+                "section_not_found" => DatasetState.SectionNotFound,
+                _ => d.Status == Scorer.Unreadable ? DatasetState.Unreadable : DatasetState.NotSearched,
+            },
+        };
+    }
+
+    /// <summary>Whether something of the municipality was read.</summary>
+    public static bool IsRead(ReadingGroup group) => group is ReadingGroup.Full or ReadingGroup.Partial or ReadingGroup.AlmostNothing;
+
+    /// <summary>A detected format in words a reader knows: "PDF" for PDF-TEXT, "web page" for HTML.</summary>
+    public static string Format(string detected) =>
+        detected.StartsWith("PDF", StringComparison.Ordinal) ? "PDF" : detected == "HTML" ? L.T("web page", "pagina web") : detected;
+
+    public static string Key(ReadingGroup group) => Yaml.EnumText.ToSnake(group);
+
+    public static string Label(ReadingGroup group) => group switch
+    {
+        ReadingGroup.Full => L.T("Read in full", "Letti per intero"),
+        ReadingGroup.Partial => L.T("Read in part", "Letti in parte"),
+        ReadingGroup.AlmostNothing => L.T("Read, almost nothing there", "Letti, ma con quasi nulla"),
+        ReadingGroup.Blocked => L.T("They block us", "Ci bloccano"),
+        ReadingGroup.NoAnswer => L.T("No answer, or an error", "Non rispondono o danno errore"),
+        _ => L.T("Not read yet", "Non ancora letti da noi"),
+    };
+
+    /// <summary>The label for a single municipality.</summary>
+    public static string One(ReadingGroup group) => group switch
+    {
+        ReadingGroup.Full => L.T("read in full", "letto per intero"),
+        ReadingGroup.Partial => L.T("read in part", "letto in parte"),
+        ReadingGroup.AlmostNothing => L.T("almost nothing", "quasi nulla"),
+        ReadingGroup.Blocked => L.T("blocks us", "ci blocca"),
+        ReadingGroup.NoAnswer => L.T("no answer", "non risponde"),
+        _ => L.T("not read yet", "non ancora letto"),
+    };
+
+    public static string Explain(ReadingGroup group) => group switch
+    {
+        ReadingGroup.Full => L.T("a sure answer, found or missing, for all the 12 mandatory datasets", "una risposta certa, trovato o mancante, per tutti i 12 dati obbligatori"),
+        ReadingGroup.Partial => L.T("for some of the 12 datasets we do not know yet", "per alcuni dei 12 dati non lo sappiamo ancora"),
+        ReadingGroup.AlmostNothing => L.T("0 to 2 datasets found out of 12; our reader may have missed some", "da 0 a 2 dati trovati su 12; al nostro lettore può essere sfuggito qualcosa"),
+        ReadingGroup.Blocked => L.T("robots.txt, access denied, anti-bot page, too many requests", "robots.txt, accesso negato, pagina anti-bot, troppe richieste"),
+        ReadingGroup.NoAnswer => L.T("the site does not answer our servers, or its address leads nowhere", "il sito non risponde ai nostri server, o l'indirizzo non porta a nulla"),
+        _ => L.T("in the queue, or on a platform we cannot read yet", "in coda, o su una piattaforma che non sappiamo ancora leggere"),
+    };
+
+    public static string Label(DatasetState state) => state switch
+    {
+        DatasetState.Available => L.T("available", "disponibile"),
+        DatasetState.Unchecked => L.T("found, files still to check", "trovato, file da controllare"),
+        DatasetState.Closed => L.T("found, but its files do not open", "trovato, ma i file non si aprono"),
+        DatasetState.Missing => L.T("missing: the section is empty", "manca: la sezione è vuota"),
+        DatasetState.NoPeriod => L.T("found, but without a clear period", "trovato, ma senza un periodo chiaro"),
+        DatasetState.NotRecognised => L.T("nothing recognised in its section", "nella sezione non c'è niente di riconosciuto"),
+        DatasetState.SectionUnreadable => L.T("section not readable", "sezione non leggibile"),
+        DatasetState.SectionNotFound => L.T("section not found", "sezione non trovata"),
+        DatasetState.Unreadable => L.T("not readable: the site is closed", "non leggibile: il sito è chiuso"),
+        DatasetState.NotApplicable => L.T("does not apply", "non applicabile"),
+        _ => L.T("not searched yet", "non ancora cercato"),
+    };
+
+    public static string Who(Remedy remedy) => remedy switch
+    {
+        Remedy.AskPermission => L.T("the municipality or its vendor must let programs in", "il comune o il fornitore deve aprire ai programmi"),
+        Remedy.FixSite => L.T("the municipality must fix its site", "il comune deve correggere il sito"),
+        Remedy.OurWork => L.T("our work", "tocca a noi"),
+        Remedy.Wait => L.T("nobody: we try again", "nessuno: riproviamo noi"),
+        _ => "",
+    };
+}

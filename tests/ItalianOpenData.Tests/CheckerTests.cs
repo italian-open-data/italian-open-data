@@ -209,4 +209,35 @@ public class CheckerTests
         var result = await Run(server, editions: ("2024", "https://e.org/24.csv", "CSV"));
         Assert.Equal("network_error", result.State.Urls["https://e.org/24.csv"].Outcome);
     }
+
+    /// <summary>
+    /// A run opens tens of thousands of files: on 23 December 2026 two runs died because each one stayed in memory
+    /// until the end.
+    /// </summary>
+    [Fact]
+    public async Task Files_do_not_stay_in_memory_once_inspected()
+    {
+        const int files = 50, size = 4 * 1024 * 1024;
+        var held = 0L;
+        var before = GC.GetTotalMemory(forceFullCollection: true);
+        var server = new FakeServer(r =>
+        {
+            if (r.RequestUri!.AbsolutePath == "/robots.txt")
+            {
+                return new HttpResponseMessage(HttpStatusCode.NotFound);
+            }
+
+            if (r.RequestUri.AbsolutePath == $"/{files - 1}.csv")
+            {
+                held = GC.GetTotalMemory(forceFullCollection: true) - before;
+            }
+
+            return new HttpResponseMessage(HttpStatusCode.OK) { Content = new ByteArrayContent(new byte[size]) };
+        });
+
+        var result = await Run(server, editions: [.. Enumerable.Range(0, files).Select(i => ($"{1900 + i}", $"https://e.org/{i:00}.csv", "CSV"))]);
+
+        Assert.Equal(files, result.State.Urls.Values.Count(u => u.Bytes == size && u.Sha256 is not null));
+        Assert.InRange(held, long.MinValue, files * (long)size / 2);
+    }
 }

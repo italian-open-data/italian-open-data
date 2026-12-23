@@ -85,7 +85,8 @@ expected edition is therefore 2025; on 31 May 2026 it was still 2024.
 ## Fairness rules
 
 - Municipalities of different size are **not ranked against each other**: compare a municipality
-  with itself over time, or with others of the same size class.
+  with itself over time, or with others of the same size class. One exception, since 2026-12-23: the main page
+  names the three highest and the three lowest of all sizes together, each with its size beside.
 - Scores of different method versions are not compared.
 
 ## Rankings
@@ -95,11 +96,16 @@ fairness rules above:
 
 - it ranks the **category A score** only: the datasets every municipality must publish in
   "Amministrazione Trasparente", so every municipality is measured on the same list;
-- a municipality enters once **all its category A datasets are researched** (none `to_verify`;
-  `unreadable` counts as researched, with 0 points); until then its partial score is shown apart,
-  with the reason;
+- a municipality enters when its low or high score speaks of what it publishes, and not of our reading or of a
+  closed door: **a sure answer for every category A dataset** (`published` or `missing`), **every file checked** and
+  **at least half of them open**. The others keep their score, and the
+  [list of the municipalities](https://italian-open-data.github.io/italian-open-data/municipalities/) says why they are out;
 - one ranking **per size class**, and a class is ranked only from 3 comparable municipalities;
-  ties share a position.
+  ties share a position;
+- **regions** (main page): the average of their municipalities in the rankings, only from 20 of them, with how many
+  they are beside;
+- **the three lowest** are named only when a person has checked that the missing datasets are really missing:
+  their codes are in [`catalog/lowest-checked.txt`](../catalog/lowest-checked.txt).
 - The method, the code and the raw observations are public: anyone can recompute every number.
 
 ## Known limits of v0.2

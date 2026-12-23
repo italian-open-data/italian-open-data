@@ -27,42 +27,18 @@ public static class SitePages
         SurveyFile? Survey,
         DiscoveryFile? Discoveries,
         PlatformCatalog? Platforms,
-        string? RepositoryUrl);
+        string? RepositoryUrl,
+        IReadOnlySet<string>? LowestChecked = null)
+    {
+        private readonly Dictionary<string, IReadOnlyDictionary<string, Reading>> _readings = new(StringComparer.Ordinal);
+
+        /// <summary>How the reading of every municipality ended, by ISTAT code, in the language of the page being written.</summary>
+        public IReadOnlyDictionary<string, Reading> Readings => _readings.TryGetValue(L.Code, out var r) ? r : _readings[L.Code] = Reading.All(this);
+    }
 
     public static string MunicipalityFile(string istatCode) => $"municipalities/{istatCode}.html";
 
     // ---- Municipalities ----
-
-    public static string MunicipalityList(Inputs input)
-    {
-        var b = new StringBuilder();
-        SiteLayout.Open(b, L.T("Municipalities — Italian Open Data", "Comuni — Italian Open Data"), L.T("Every municipality in the archive, with its scores and what has been researched.", "Ogni comune dell'archivio, con i suoi punteggi e ciò che è stato censito."), "../", "municipalities/index.html");
-        b.Append($"<h1>{L.T("Municipalities", "Comuni")}</h1>");
-        b.Append(CultureInfo.InvariantCulture, $"<p class=\"sub\">{L.T($"{input.Scores.Municipalities.Count} municipalities in the archive. Open one to see every dataset, its files and the result of the last check.", $"{input.Scores.Municipalities.Count} comuni nell'archivio. Aprine uno per vedere ogni dato, i suoi file e l'esito dell'ultimo controllo.")}</p>");
-        b.Append("<section class=\"card\">");
-        SiteLayout.Filter(b, "#municipalities tbody tr", L.T("Filter by name, province or ISTAT code", "Filtra per nome, provincia o codice ISTAT"));
-        b.Append($"<div class=\"table-wrap\"><table id=\"municipalities\"><thead><tr><th>{L.T("Municipality", "Comune")}</th><th>{L.T("Size", "Dimensione")}</th><th class=\"num\">{L.T("Publication", "Pubblicazione")}</th><th class=\"num\">{L.T("Coverage", "Copertura")}</th><th class=\"num\">{L.T("Census", "Censimento")}</th><th>{L.T("Datasets", "Dati")}</th><th class=\"num\">Link</th></tr></thead><tbody>");
-        foreach (var m in input.Scores.Municipalities.OrderBy(m => m.Name, StringComparer.Ordinal))
-        {
-            var machine = MachineProposals(input.Repository, m.IstatCode);
-            b.Append(CultureInfo.InvariantCulture, $"<tr><td><a href=\"{m.IstatCode}.html\">{E(m.Name)}</a><br><small>{E(m.Province)} · ISTAT {E(m.IstatCode)}</small></td><td>{E(L.Size(m.SizeClass))}</td>");
-            b.Append(CultureInfo.InvariantCulture, $"<td class=\"num\">{Index(m.PublicationIndex)}</td><td class=\"num\">{Pct(m.CoverageIndex)}</td><td class=\"num\">{Pct(m.CensusProgress)}</td><td>");
-            StatusCounts(b, m);
-            if (machine > 0)
-            {
-                b.Append(CultureInfo.InvariantCulture, $" <span class=\"badge st-machine\" data-tip=\"{L.T($"{machine} records were proposed by the adapters and not reviewed by a person yet", $"{machine} schede proposte dagli adattatori e non ancora riviste da una persona")}\">{machine} {L.T("to review", "da rivedere")}</span>");
-            }
-
-            b.Append(CultureInfo.InvariantCulture, $"</td><td class=\"num nowrap\">{m.LinksWorking} / {m.LinksTotal}</td></tr>");
-        }
-
-        b.Append("</tbody></table></div>");
-        b.Append(L.T(
-            "<p class=\"note\"><b>Publication</b>: publication index (0–100). <b>Coverage</b>: share of researched datasets a citizen can find somewhere. <b>Census</b>: share of the catalog researched so far. Municipalities of different size are not directly comparable.</p></section>",
-            "<p class=\"note\"><b>Pubblicazione</b>: indice di pubblicazione (0–100). <b>Copertura</b>: quota dei dati censiti che un cittadino trova da qualche parte. <b>Censimento</b>: quota del catalogo già censita. Comuni di dimensioni diverse non sono direttamente confrontabili.</p></section>"));
-        SiteLayout.Close(b);
-        return b.ToString();
-    }
 
     public static string Municipality(Inputs input, MunicipalityScore m)
     {
@@ -129,6 +105,8 @@ public static class SitePages
 
             b.Append("</section>");
         }
+
+        ReadingCard(b, input, m);
 
         b.Append("<div class=\"kpis\">");
         Kpi(b, L.T("Publication index", "Indice di pubblicazione"), Index(m.PublicationIndex), L.T("0–100, datasets the municipality is responsible for", "0–100, dati di cui il comune è responsabile"));
@@ -238,6 +216,55 @@ public static class SitePages
         b.Append("</section>");
         SiteLayout.Close(b);
         return b.ToString();
+    }
+
+    /// <summary>At a glance: the data the municipality has, how its reading ended and why.</summary>
+    private static void ReadingCard(StringBuilder b, Inputs input, MunicipalityScore m)
+    {
+        var reading = input.Readings[m.IstatCode];
+        // Only the services somebody found: the ones nobody looked for would be noise.
+        var shown = m.Datasets.Select((d, i) => (Dataset: d, State: reading.States[i]))
+            .Where(x => x.Dataset.Category == "A" || x.State is DatasetState.Available or DatasetState.Unchecked or DatasetState.Closed)
+            .ToList();
+        DatasetIcons.Sprite(b, shown.Select(x => x.Dataset.Id));
+        b.Append($"<section class=\"card\"><h2>{L.T("What there is", "Che cosa c'è")}</h2><p><span class=\"badge g-{Reading.Key(reading.Group)}\">{E(Reading.One(reading.Group))}</span> ");
+        if (Reading.IsRead(reading.Group))
+        {
+            b.Append(E(L.T($"{reading.Found} of {reading.Expected} mandatory datasets found", $"{reading.Found} dati obbligatori trovati su {reading.Expected}")));
+        }
+
+        if (reading.At is { } at)
+        {
+            b.Append(CultureInfo.InvariantCulture, $" <small class=\"sub\">· {L.T("last try", "ultimo tentativo")} {at:yyyy-MM-dd}</small>");
+        }
+
+        b.Append("</p>");
+        if (reading.Reasons.Count > 0)
+        {
+            b.Append("<ul>");
+            foreach (var reason in reading.Reasons)
+            {
+                b.Append($"<li><b>{E(reason.Label)}</b> <small class=\"sub\">· {L.T("who must act", "chi deve agire")}: {E(Reading.Who(reason.Remedy))}</small></li>");
+            }
+
+            b.Append("</ul>");
+        }
+
+        b.Append("<ul class=\"have\">");
+        foreach (var (d, state) in shown)
+        {
+            var css = state switch
+            {
+                DatasetState.Available => "o",
+                DatasetState.Unchecked or DatasetState.NoPeriod => "w",
+                DatasetState.Closed => "x",
+                _ => "n",
+            };
+            var format = state == DatasetState.Available && d.BestFormat is { } f ? $" ({Reading.Format(f)})" : "";
+            b.Append($"<li><span class=\"ic {css}\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, Title(d)))}<small>{E(Reading.Label(state) + format)}</small></span></li>");
+        }
+
+        b.Append("</ul></section>");
     }
 
     private static void Record(StringBuilder b, DatasetRecord record, StateFile state)
@@ -619,24 +646,12 @@ public static class SitePages
         repository?.Municipalities.FirstOrDefault(x => x.Info.IstatCode == istatCode)?.Datasets.Values
             .Count(r => r.Curation?.VerifiedBy == DiscoveryApplier.MachineCurator && r.Status != DatasetStatus.ToVerify) ?? 0;
 
-    private static void StatusCounts(StringBuilder b, MunicipalityScore m)
-    {
-        var parts = new List<(string Status, int Count)>
-        {
-            ("published", m.Published), ("missing", m.Missing), (Scorer.Unreadable, m.Unreadable), ("to_verify", m.ToVerify), ("not_applicable", m.NotApplicable),
-        };
-        foreach (var (status, count) in parts.Where(x => x.Count > 0))
-        {
-            b.Append(CultureInfo.InvariantCulture, $"<span class=\"badge st-{status}\" data-tip=\"{count} {L.T("datasets", "dati")} {E(L.Status(status))}\">{count} {E(L.Status(status))}</span> ");
-        }
-    }
-
     private static string StatusBadge(string status) => $" <span class=\"badge st-{E(status)}\">{E(L.Status(status))}</span>";
 
     internal static string OutcomeLabel(string outcome) => L.Outcome(outcome);
 
     /// <summary>A dataset's title in the page's language.</summary>
-    private static string Title(DatasetScore d) => L.It ? d.TitleIt ?? d.Title : d.Title;
+    internal static string Title(DatasetScore d) => L.It ? d.TitleIt ?? d.Title : d.Title;
 
     private static string SurveyClassLabel(SurveyClass c) => c switch
     {

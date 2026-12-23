@@ -18,7 +18,13 @@ public static class SiteLayout
         ("reasons.html", L.T("Why not updated", "Perché non si aggiorna")),
     ];
 
-    private const string Css = """
+    /// <summary>The styles, shared by all the pages: repeated in each of the 15,800 they would weigh more than the data.</summary>
+    public const string StyleSheet = "site.css";
+
+    /// <summary>Changes with the styles, so that a browser does not use the ones of an older version.</summary>
+    private static readonly string StyleVersion = Convert.ToHexStringLower(System.Security.Cryptography.SHA256.HashData(Encoding.UTF8.GetBytes(Css)))[..8];
+
+    public const string Css = """
         :root{color-scheme:light;--surface:#ffffff;--page:#f9f9f9;--ink:#191919;--ink-2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);--accent:#257de0;--track:#cce3fd;--link:#1b64be}
         @media (prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#191919;--page:#0b0b0b;--ink:#efefef;--ink-2:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--accent:#338ced;--track:#0e3d7e;--link:#6aabf1}}
         *{box-sizing:border-box}
@@ -100,6 +106,45 @@ public static class SiteLayout
         .legend i.sw{width:12px;height:12px;border-radius:3px}
         .f1{background:#0e3d7e}.f2{background:#1b64be}.f3{background:#338ced}.f4{background:#84b9f3}.f0{background:#c2c2c2}
         @media (prefers-color-scheme:dark){.f1{background:#84b9f3}.f2{background:#519ced}.f3{background:#2370cd}.f4{background:#1757ac}.f0{background:#474747}}
+        .stack.tall{height:32px}
+        .b-full{background:#257de0}.b-partial{background:#00b894}.b-almost_nothing{background:#f2a600}.b-blocked{background:#ec4647}.b-no_answer{background:#6a4ce2}.b-not_yet_read{background:#c2c2c2}
+        @media (prefers-color-scheme:dark){.b-full{background:#338ced}.b-partial{background:#00a888}.b-almost_nothing{background:#d28e05}.b-blocked{background:#d93a3b}.b-no_answer{background:#9887ef}.b-not_yet_read{background:#5c5c5c}}
+        .hero{font-size:20px;margin:0 0 4px}.hero b{font-size:40px;line-height:1.1;margin-right:4px}
+        i.sw{display:inline-block;width:12px;height:12px;border-radius:3px}
+        table.groups{margin-top:8px}table.groups td:first-child{width:20px}table.groups td:nth-child(2) small{display:block}
+        .podiums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px 32px;margin-top:16px}
+        .podiums h3{font-size:16px;margin:0 0 4px}
+        .podiums ol{margin:0;padding:0;list-style:none}
+        .podiums li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--grid)}
+        .podiums li b{font-size:20px;font-variant-numeric:tabular-nums}
+        .podiums small,.have small{display:block;color:var(--ink-2);font-size:13px}
+        ul.have{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+        ul.have li{display:flex;gap:10px;align-items:center;line-height:1.3}
+        .ic{display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:6px;border:1px solid transparent;vertical-align:middle}
+        .have .ic{width:36px;height:36px}
+        svg.i{width:66%;height:66%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+        .ic.o{background:#1b64be;color:#ffffff}.ic.w{border-color:var(--link);color:var(--link)}.ic.x{border:1px dashed #b45309;color:#b45309}.ic.n{color:var(--ink-2);opacity:.35}
+        @media (prefers-color-scheme:dark){.ic.o{background:#519ced;color:#0b0b0b}.ic.x{border-color:#e0a050;color:#e0a050}}
+        .strip{display:flex;gap:2px}.strip .ic{flex:0 1 24px;min-width:0}
+        .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+        .tag{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:12px;font-size:13px;font-weight:500;border:1px solid transparent}
+        .tag svg.i{width:15px;height:15px}
+        .tag.o{background:#1b64be;color:#ffffff}.tag.w{border-color:var(--link);color:var(--link)}.tag.x{border:1px dashed #b45309;color:#b45309}
+        @media (prefers-color-scheme:dark){.tag.o{background:#519ced;color:#0b0b0b}.tag.x{border-color:#e0a050;color:#e0a050}}
+        .g-full{background:#dceafc}.g-partial{background:#d5f4ec}.g-almost_nothing{background:#fdf0cc}.g-blocked{background:#fde2e1}.g-no_answer{background:#e8e2fb}
+        @media (prefers-color-scheme:dark){.g-full{background:#0e3563}.g-partial{background:#0a3f35}.g-almost_nothing{background:#423208}.g-blocked{background:#4a1717}.g-no_answer{background:#2d2356}}
+        form.filters{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-bottom:12px}
+        form.filters[hidden]{display:none}
+        form.filters label{font-size:13px;color:var(--ink-2)}
+        form.filters .wide{grid-column:span 2}
+        form.filters input,form.filters select,#more{display:block;width:100%;height:40px;padding:0 10px;margin-top:4px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:16px}
+        #more{width:auto;padding:0 20px;cursor:pointer}#more[hidden]{display:none}
+        .count{font-weight:600;margin:12px 0 4px}
+        table.list td{vertical-align:top;padding:12px 12px 12px 0}
+        table.list td small{display:block;font-size:13px}
+        table.list .data small{margin-top:4px}
+        table.list .num{white-space:nowrap}
+        @media (max-width:820px){table.list thead{display:none}table.list tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--grid)}table.list td{border:0;padding:0}table.list .data,table.list .outcome{grid-column:1/-1}table.list .points{grid-column:2;grid-row:1;font-weight:600}table.list .files{display:none}}
         section.card>p:first-child{margin-top:0}
         section.card>p:last-child{margin-bottom:0}
         """;
@@ -115,7 +160,7 @@ public static class SiteLayout
         b.Append("<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n");
         b.Append($"<title>{E(title)}</title>\n<meta name=\"description\" content=\"{E(description)}\">\n");
         b.Append($"<link rel=\"alternate\" hreflang=\"{(L.It ? "en" : "it")}\" href=\"{E(other)}\">\n");
-        b.Append("<style>\n").Append(Css).Append("\n</style>\n</head>\n<body>\n<div class=\"viz-root\">\n<main>\n");
+        b.Append($"<link rel=\"stylesheet\" href=\"{L.Shared(prefix)}{StyleSheet}?v={StyleVersion}\">\n</head>\n<body>\n<div class=\"viz-root\">\n<main>\n");
         b.Append($"<nav class=\"site\" aria-label=\"{L.T("Site", "Sito")}\"><a class=\"brand\" href=\"{prefix}index.html\">Italian Open Data</a>");
         foreach (var (file, label) in Navigation)
         {
