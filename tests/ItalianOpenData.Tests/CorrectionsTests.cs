@@ -82,4 +82,19 @@ public sealed class CorrectionsTests : IDisposable
         Assert.Contains(diagnostics.Items, d => d.Severity == Severity.Error && d.Message.Contains(message, StringComparison.Ordinal));
         Assert.Equal(DatasetStatus.Published, entry.Datasets["A02"].Status);
     }
+
+    [Fact]
+    public void They_can_be_checked_without_the_database()
+    {
+        Directory.CreateDirectory(Path.Combine(_root, Corrections.Folder));
+        File.WriteAllText(Path.Combine(_root, Corrections.Folder, "071020.yaml"), $"istat_code: \"071020\"\ndatasets:\n  A02:\n    status: missing\n{Signed}");
+        var diagnostics = new Diagnostics();
+
+        Assert.Equal((1, 1), Corrections.Check(_root, Fixtures.Catalog(), diagnostics));
+        Assert.Empty(diagnostics.Items);
+
+        File.WriteAllText(Path.Combine(_root, Corrections.Folder, "071021.yaml"), "istat_code: \"071021\"\ndatasets:\n  A02: { status: missing }");
+        Corrections.Check(_root, Fixtures.Catalog(), diagnostics);
+        Assert.Contains("a correction needs who checked it and when", Assert.Single(diagnostics.Items).Message, StringComparison.Ordinal);
+    }
 }

@@ -11,7 +11,7 @@ using Microsoft.Data.Sqlite;
 
 namespace ItalianOpenData.Database;
 
-/// <summary>Everything the database is built from: what the program knows (<see cref="IndexData"/>), or what the files of the repository hold.</summary>
+/// <summary>Everything the database is built from: what the program knows (<see cref="IndexData"/>).</summary>
 public sealed class DatabaseSources
 {
     public required Repository Repository { get; init; }
@@ -24,8 +24,7 @@ public sealed class DatabaseSources
 
     public required ScoresFile Scores { get; init; }
 
-    /// <summary>The history so far, already in the program's memory. Without it, it is made from the two lists of files below.</summary>
-    public ScoreHistory? History { get; init; }
+    public required ScoreHistory History { get; init; }
 
     public IReadOnlyList<ChangeRow> Changes { get; init; } = [];
 
@@ -37,38 +36,12 @@ public sealed class DatabaseSources
     /// <summary>Only some municipalities (<see cref="IndexData.ExcerptKey"/>).</summary>
     public bool Excerpt { get; init; }
 
-    /// <summary>The daily files of the score history, oldest first.</summary>
-    public IReadOnlyList<string> ScoreHistoryFiles { get; init; } = [];
-
-    /// <summary>The files of the link checks, oldest first.</summary>
-    public IReadOnlyList<string> ObservationFiles { get; init; } = [];
-
-    /// <summary>The commit the files come from, when it is known.</summary>
+    /// <summary>The commit of the program and of the corrections, when it is known.</summary>
     public string? SourceCommit { get; init; }
-
-    public static DatabaseSources Load(Repository repository, ScoresFile scores, string? sourceCommit)
-    {
-        var observations = Path.Combine(repository.Root, RepoPaths.ObservationsDir);
-        return new DatabaseSources
-        {
-            Repository = repository,
-            Survey = SurveyWriter.Load(repository.Root),
-            Discoveries = DiscoveryWriter.Load(repository.Root), // without the papers about one person
-            Links = StateFile.Load(Path.Combine(repository.Root, RepoPaths.StateFile)),
-            Scores = scores,
-            ScoreHistoryFiles = ScoreFiles.HistoryFiles(repository.Root),
-            // Ordinal order is the order of time: "2026/12.csv", the old monthly file, comes before "2026/12/20.csv".
-            ObservationFiles = Directory.Exists(observations)
-                ? Directory.EnumerateFiles(observations, "*.csv", SearchOption.AllDirectories)
-                    .OrderBy(f => RepoPaths.Relative(observations, f), StringComparer.Ordinal).ToList()
-                : [],
-            SourceCommit = sourceCommit,
-        };
-    }
 }
 
 /// <param name="Rows">How many rows each table has.</param>
-/// <param name="LeftOut">What the files hold and the database does not, in plain words.</param>
+/// <param name="LeftOut">What the program knew and the database does not hold, in plain words.</param>
 public sealed record DatabaseResult(IReadOnlyDictionary<string, long> Rows, IReadOnlyList<string> LeftOut);
 
 /// <summary>
@@ -118,7 +91,7 @@ public static class DatabaseBuilder
             if (differences.Count > 0)
             {
                 throw new InvalidDataException(
-                    $"the database is not what the files say, {differences.Count} differences (a field added to the files needs a column in schema.sql, and its place in DatabaseBuilder and DatabaseReader):\n  "
+                    $"the database is not what the program knows, {differences.Count} differences (a new field needs a column in schema.sql, and its place in DatabaseBuilder and DatabaseReader):\n  "
                     + string.Join("\n  ", differences.Take(20)));
             }
 
@@ -197,16 +170,8 @@ public static class DatabaseBuilder
             WriteLinks(Table, sources.Links, urls, leftOut);
             WriteScores(Table, sources.Scores, known, leftOut);
             WriteRuns(Table("run", "id", "started_at", "finished_at", "source_commit"), sources.Runs);
-            if (sources.History is { } history)
-            {
-                WriteScoreHistory(Table, history, known);
-                WriteChanges(Table, sources.Changes, known, datasets, urls);
-            }
-            else
-            {
-                WriteScoreHistory(Table, sources.ScoreHistoryFiles, known);
-                WriteChanges(Table, sources.ObservationFiles, known, datasets, urls);
-            }
+            WriteScoreHistory(Table, sources.History, known);
+            WriteChanges(Table, sources.Changes, known, datasets, urls);
 
             transaction.Commit();
             return new DatabaseResult(tables.ToDictionary(t => t.Table, t => t.Count, StringComparer.Ordinal), leftOut);
@@ -306,7 +271,7 @@ public static class DatabaseBuilder
                 e.TransparencyPlatform, e.TransparencyGenerator, JsonColumn.ListOrEmpty(e.TransparencyDns), e.Adapter, e.PlatformsVersion);
         }
 
-        Note(leftOut, missing, "surveys of municipalities without a folder");
+        Note(leftOut, missing, "surveys of municipalities that are not in the index");
     }
 
     private static void WriteDiscoveries(TableFactory table, DiscoveryFile file, Dictionary<string, string> names, HashSet<string> datasets, UrlTable urls, List<string> leftOut)
@@ -352,7 +317,7 @@ public static class DatabaseBuilder
             }
         }
 
-        Note(leftOut, missing, "discoveries of municipalities without a folder");
+        Note(leftOut, missing, "discoveries of municipalities that are not in the index");
     }
 
     private static void WriteRecords(TableFactory table, Repository repository, UrlTable urls)
@@ -470,7 +435,7 @@ public static class DatabaseBuilder
             }
         }
 
-        Note(leftOut, missing, "scores of municipalities without a folder");
+        Note(leftOut, missing, "scores of municipalities that are not in the index");
     }
 
     private static void WriteScoreHistory(TableFactory table, ScoreHistory scores, HashSet<string> known)
@@ -481,44 +446,6 @@ public static class DatabaseBuilder
             foreach (var (date, value) in points)
             {
                 history.Add(istat, metric, date, method, value);
-            }
-        }
-    }
-
-    /// <summary>
-    /// A row only for the days a value changed. A metric missing from a day on which the municipality has others is no
-    /// longer assessed: null.
-    /// </summary>
-    private static void WriteScoreHistory(TableFactory table, IReadOnlyList<string> files, HashSet<string> known)
-    {
-        var history = table("score_history", "istat_code", "metric", "date", "method_version", "value");
-        var last = new Dictionary<(string Istat, string Method), Dictionary<string, string?>>();
-        foreach (var file in files)
-        {
-            var rows = Csv.Parse(File.ReadAllText(file)).Skip(1).Where(r => r.Length >= 5 && known.Contains(r[1]));
-            foreach (var day in rows.GroupBy(r => (Date: r[0], Istat: r[1], Method: r[2])).OrderBy(g => g.Key.Date, StringComparer.Ordinal))
-            {
-                var (date, istat, method) = day.Key;
-                if (!last.TryGetValue((istat, method), out var values))
-                {
-                    last[(istat, method)] = values = new Dictionary<string, string?>(StringComparer.Ordinal);
-                }
-
-                var today = day.ToDictionary(r => r[3], r => r[4], StringComparer.Ordinal);
-                foreach (var (metric, value) in today)
-                {
-                    if (!values.TryGetValue(metric, out var before) || before != value)
-                    {
-                        history.Add(istat, metric, date, method, double.Parse(value, CultureInfo.InvariantCulture));
-                        values[metric] = value;
-                    }
-                }
-
-                foreach (var gone in values.Where(v => v.Value is not null && !today.ContainsKey(v.Key)).Select(v => v.Key).ToList())
-                {
-                    history.Add(istat, gone, date, method, null);
-                    values[gone] = null;
-                }
             }
         }
     }
@@ -538,54 +465,6 @@ public static class DatabaseBuilder
             change.Add(
                 c.RunId, c.At, c.Entity, c.IstatCode is not null && known.Contains(c.IstatCode) ? c.IstatCode : null,
                 c.DatasetId is not null && datasets.Contains(c.DatasetId) ? c.DatasetId : null, url, c.Field, c.OldValue, c.NewValue);
-        }
-    }
-
-    /// <summary>
-    /// The link checks of the past, reduced to what changed: a different outcome, or a different content. Until the
-    /// switch they are the only changes known; "run" stays empty for the same reason.
-    /// </summary>
-    private static void WriteChanges(TableFactory table, IReadOnlyList<string> files, HashSet<string> known, HashSet<string> datasets, UrlTable urls)
-    {
-        var change = table("change", "at", "entity", "istat_code", "dataset_id", "url_id", "field", "old_value", "new_value");
-        var last = new Dictionary<long, (string Outcome, string? Sha256)>();
-        foreach (var file in files)
-        {
-            var rows = Csv.Parse(File.ReadAllText(file));
-            if (rows.Count == 0)
-            {
-                continue;
-            }
-
-            int Column(string name) => Array.IndexOf(rows[0], name) is >= 0 and var i ? i : throw new InvalidDataException($"{file} has no column '{name}'");
-            var (at, istat, dataset, url, outcome, sha256) = (Column("checked_at"), Column("istat_code"), Column("expected_id"), Column("url"), Column("outcome"), Column("sha256"));
-            foreach (var r in rows.Skip(1).Where(r => r.Length == rows[0].Length))
-            {
-                if (urls.Find(r[url]) is not { } id)
-                {
-                    continue; // no longer listed: see WriteLinks
-                }
-
-                // "Not modified" is a link that works, whose content is the one seen before.
-                var now = (Outcome: ChangeLog.WorkingOutcome(r[outcome]), Sha256: r[sha256].Length == 0 ? null : r[sha256]);
-                if (last.TryGetValue(id, out var before))
-                {
-                    void Add(string field, string old, string value) => change.Add(
-                        r[at], "link", known.Contains(r[istat]) ? r[istat] : null, datasets.Contains(r[dataset]) ? r[dataset] : null, id, field, old, value);
-
-                    if (now.Outcome != before.Outcome)
-                    {
-                        Add("outcome", before.Outcome, now.Outcome);
-                    }
-
-                    if (now.Sha256 is not null && before.Sha256 is not null && now.Sha256 != before.Sha256)
-                    {
-                        Add("sha256", before.Sha256, now.Sha256);
-                    }
-                }
-
-                last[id] = (now.Outcome, now.Sha256 ?? before.Sha256);
-            }
         }
     }
 

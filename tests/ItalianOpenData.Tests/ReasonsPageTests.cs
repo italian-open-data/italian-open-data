@@ -28,7 +28,7 @@ public class ReasonsPageTests
             [
                 new MunicipalityScore
                 {
-                    IstatCode = "071006", Name = "Biccari", Province = "Foggia", Region = "Puglia", SizeClass = "small", Directory = "x",
+                    IstatCode = "071006", Name = "Biccari", Province = "Foggia", Region = "Puglia", SizeClass = "small",
                     Datasets = [new DatasetScore { Id = "A01", Category = "A", Title = "Budget", Priority = "high", Frequency = "annual", Holder = "municipality", Status = "published", LinkProblems = [broken, robots] }],
                 },
             ],

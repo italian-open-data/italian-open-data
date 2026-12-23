@@ -70,44 +70,6 @@ public sealed class DatabaseTests : IDisposable
     }
 
     [Fact]
-    public void Only_changes_of_a_link_become_history()
-    {
-        var log = Write("observations.csv", "checked_at,istat_code,expected_id,period,url,outcome,problem,http_status,detected_format,bytes,sha256,content_changed,last_modified,etag,catalog_version" + "\n"
-            + Observation("2026-12-18T00:00:00Z", Budget, "ok", "aa")
-            + Observation("2026-12-19T00:00:00Z", Budget, "not_modified", "")   // the same content
-            + Observation("2026-12-20T00:00:00Z", Budget, "ok", "bb")          // new content
-            + Observation("2026-12-21T00:00:00Z", Budget, "timeout", "")
-            + Observation("2026-12-22T00:00:00Z", Budget, "ok", "bb")          // back, unchanged
-            + Observation("2026-12-22T00:00:00Z", "https://example.it/dropped.pdf", "ok", "cc")
-            + Observation("2026-12-22T01:00:00Z", "https://example.it/dropped.pdf", "timeout", ""));
-
-        Build(Sources([Fixtures.Published("A01", null, false, ("2026", Budget, "PDF"))], observations: [log]));
-
-        Assert.Equal(
-            ["2026-12-20T00:00:00Z|sha256|aa|bb", "2026-12-21T00:00:00Z|outcome|ok|timeout", "2026-12-22T00:00:00Z|outcome|timeout|ok"],
-            Query("SELECT at, field, old_value, new_value FROM change ORDER BY id"));
-        Assert.Empty(Query("SELECT url FROM url WHERE url LIKE '%dropped%'"));
-    }
-
-    [Fact]
-    public void The_score_history_has_a_row_only_when_a_value_changes()
-    {
-        const string Header = "date,istat_code,method_version,metric,value\n";
-        string[] days =
-        [
-            Write("2026-12-20.csv", Header + "2026-12-20,071020,0.2,publication_index,10.0\n2026-12-20,071020,0.2,coverage_index,5.0\n"),
-            Write("2026-12-21.csv", Header + "2026-12-21,071020,0.2,publication_index,10.0\n2026-12-21,071020,0.2,coverage_index,7.5\n"),
-            Write("2026-12-22.csv", Header + "2026-12-22,071020,0.2,coverage_index,7.5\n"), // publication_index is no longer assessed
-        ];
-
-        Build(Sources([], history: days));
-
-        Assert.Equal(
-            ["coverage_index|2026-12-20|5", "coverage_index|2026-12-21|7.5", "publication_index|2026-12-20|10", "publication_index|2026-12-22|"],
-            Query("SELECT metric, date, value FROM score_history ORDER BY metric, date"));
-    }
-
-    [Fact]
     public void What_the_database_leaves_out_is_said()
     {
         var links = Fixtures.State(("https://example.it/old.pdf", "ok", "PDF"));
@@ -117,7 +79,7 @@ public sealed class DatabaseTests : IDisposable
 
         var result = Build(Sources([], discoveries: [stranger], links: links));
 
-        Assert.Equal(["1 discoveries of municipalities without a folder", "1 links that no record or discovery lists any more"], result.LeftOut);
+        Assert.Equal(["1 discoveries of municipalities that are not in the index", "1 links that no record or discovery lists any more"], result.LeftOut);
         Assert.Empty(Query("SELECT url_id FROM link"));
     }
 
@@ -152,15 +114,15 @@ public sealed class DatabaseTests : IDisposable
     [InlineData("UPDATE score SET status = 'missing' WHERE dataset_id = 'A01'", "score 071020 A01: status is \"published\", but \"missing\" in the database")]
     [InlineData("UPDATE survey SET website_dns = NULL", "survey 071020: website_dns is [], but absent in the database")]
     [InlineData("UPDATE record_file SET status = 'missing'", "score computed from the database, 071020: ")]
-    [InlineData("DELETE FROM score_history", "score history 071020 2026-12-20: coverage_index is 10, but absent in the database")]
+    [InlineData("DELETE FROM score_history", "score history 071020: coverage_index is not the same in the database")]
     [InlineData("DELETE FROM record", "record 071020 A01: missing from the database")]
     [InlineData("UPDATE meta SET value = '2020-01-01T00:00:00Z' WHERE key = 'discoveries_updated_at'", "discoveries: updated_at is ")]
     public void What_the_database_does_not_hold_as_it_was_given_is_found(string change, string expected)
     {
         var discovery = Discovery(Item("Bilancio 2026", Budget));
         discovery.Datasets[0].Editions.Add(new DiscoveredEdition { Period = "2025", ItemCount = 1, Items = [Item("Bilancio 2025", "https://example.it/2025.pdf")] });
-        var history = Write("2026.csv", "date,istat_code,method_version,metric,value\n2026-12-20,071020,0.2,coverage_index,10\n");
-        var sources = Sources([Fixtures.Published("A01", null, false, ("2026", Budget, "PDF"))], discoveries: [discovery], history: [history]);
+        var history = History("coverage_index", ("2026-12-20", 10));
+        var sources = Sources([Fixtures.Published("A01", null, false, ("2026", Budget, "PDF"))], discoveries: [discovery], history: history);
         sources.Survey.Municipalities[0].WebsiteDns = [];
         sources.Scores.Municipalities.AddRange(Scorer.Score(sources.Repository, sources.Links, sources.Scores.ReferenceDate, Now).Municipalities);
         Build(sources);
@@ -176,10 +138,10 @@ public sealed class DatabaseTests : IDisposable
     }
 
     [Fact]
-    public void The_site_from_the_database_has_the_scores_the_links_and_the_address_of_the_folder()
+    public void The_site_from_the_database_has_the_scores_the_links_and_the_history()
     {
-        var history = Write("2026.csv", "date,istat_code,method_version,metric,value\n2026-12-20,071020,0.2,publication_index,10\n2026-12-21,071020,0.2,publication_index,10\n2026-12-22,071020,0.2,publication_index,12.5\n");
-        var sources = Sources([Fixtures.Published("A01", null, false, ("2026", Budget, "PDF"))], links: Fixtures.State((Budget, "ok", "PDF-TEXT")), history: [history]);
+        var history = History("publication_index", ("2026-12-20", 10), ("2026-12-22", 12.5));
+        var sources = Sources([Fixtures.Published("A01", null, false, ("2026", Budget, "PDF"))], links: Fixtures.State((Budget, "ok", "PDF-TEXT")), history: history);
         sources.Links.Urls[Budget].Sha256 = null;
         Build(sources);
 
@@ -188,7 +150,6 @@ public sealed class DatabaseTests : IDisposable
         var score = Assert.Single(site.Scores.Municipalities);
         Assert.Equal((new DateOnly(2026, 12, 22), Now), (site.Scores.ReferenceDate, site.Scores.GeneratedAt));
         Assert.Equal((1, 1), (score.LinksTotal, score.LinksWorking));
-        Assert.Equal("territories/16-puglia/071-foggia/071020-cerignola", score.Directory);
         Assert.Equal([10, 12.5], site.History().Select(p => p.Value));
         Assert.Equal([Budget], DatabaseBuilder.ListedUrls(site.Repository!, site.Discoveries));
     }
@@ -276,8 +237,7 @@ public sealed class DatabaseTests : IDisposable
         DatasetRecord[] records,
         MunicipalityDiscovery[]? discoveries = null,
         StateFile? links = null,
-        string[]? history = null,
-        string[]? observations = null)
+        ScoreHistory? history = null)
     {
         var repository = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), records));
         return new DatabaseSources
@@ -287,18 +247,20 @@ public sealed class DatabaseTests : IDisposable
             Discoveries = new DiscoveryFile { Municipalities = [.. discoveries ?? []] },
             Links = links ?? new StateFile(),
             Scores = new ScoresFile { MethodVersion = "0.2", CatalogVersion = "test", GeneratedAt = Now, ReferenceDate = new DateOnly(2026, 12, 22), Municipalities = [] },
-            ScoreHistoryFiles = history ?? [],
-            ObservationFiles = observations ?? [],
+            History = history ?? new ScoreHistory(),
             SourceCommit = "abc123",
         };
     }
+
+    private static ScoreHistory History(string metric, params (string Date, double? Value)[] points) =>
+        new() { Values = { [("071020", "0.2", metric)] = [.. points] } };
 
     private static DatasetRecord Record(string id, DatasetStatus status, Curation? curation) => new()
     {
         Expected = id,
         Status = status,
         Curation = curation,
-        File = $"territories/16-puglia/071-foggia/071020-cerignola/datasets/{id}-x.yaml",
+        File = $"corrections/071020.yaml {id}",
     };
 
     private static MunicipalityDiscovery Discovery(params DiscoveredItem[] items) => new()
@@ -319,16 +281,6 @@ public sealed class DatabaseTests : IDisposable
     };
 
     private static DiscoveredItem Item(string title, string url) => new() { Title = title, Documents = [new DiscoveredDocument(url, title, "PDF")] };
-
-    private static string Observation(string at, string url, string outcome, string sha256) =>
-        $"{at},071020,A01,2026,{url},{outcome},,,,,{sha256},,,,test\n";
-
-    private string Write(string name, string text)
-    {
-        var folder = Directory.CreateDirectory(Path.Combine(_folder, "source")).FullName;
-        File.WriteAllText(Path.Combine(folder, name), text);
-        return Path.Combine(folder, name);
-    }
 
     /// <summary>The rows, their columns joined by "|" (null as nothing).</summary>
     private List<string> Query(string sql)

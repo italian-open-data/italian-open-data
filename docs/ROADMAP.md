@@ -39,7 +39,8 @@ How to keep the collections so they are easy to get and explore.
   publishes it on GitHub Releases, never in git. Code, catalog and people's corrections stay in git as text. The site
   and one JSON per municipality are built from the database. The design, the schema and the steps are in
   [STORAGE.md](STORAGE.md).
-- **Done:** the update works on the database and publishes it (2026-12-23). **Left:** take the old files out of git.
+- **Done:** since 2026-12-23 the update works on the database and publishes it; the old files are out of git.
+- **Left:** one JSON per municipality, for the pages and the game.
 - **Done when:** the update commits no data, and the site, scores and downloads come from the database.
 
 ## 3. The GitHub page

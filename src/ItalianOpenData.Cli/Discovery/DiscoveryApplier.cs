@@ -137,7 +137,6 @@ public static partial class DiscoveryApplier
             created.Add(new MunicipalityEntry
             {
                 Info = info,
-                RelativeDirectory = RepoPaths.MunicipalityFolder(info.IstatCode, info.Name, info.Province, info.Region),
                 Datasets = new Dictionary<string, DatasetRecord>(StringComparer.Ordinal),
             });
         }

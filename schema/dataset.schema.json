@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Italian Open Data - dataset record",
-  "description": "One dataset of one municipality: territories/<region>/<province>/<municipality>/datasets/<ID>-<name>.yaml",
+  "description": "One dataset of one municipality. Its fields are used by corrections.schema.json.",
   "type": "object",
   "additionalProperties": false,
   "required": [

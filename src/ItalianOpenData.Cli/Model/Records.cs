@@ -92,7 +92,7 @@ public sealed record AreaRef(string IstatCode, string Name, string? Code);
 
 public sealed record Population(int Value, int Year, string? Source);
 
-/// <summary>One dataset of one municipality (territories/.../datasets/XNN-name.yaml).</summary>
+/// <summary>One dataset of one municipality: what the program found, or what a person wrote in corrections/.</summary>
 public sealed class DatasetRecord
 {
     public required string Expected { get; init; }

@@ -1,6 +1,6 @@
 # Archiviazione
 
-*Decisa il 2026-12-22, in costruzione. Fino al passaggio (passo 4 qui sotto) la fonte sono i file nel repository.*
+*Decisa il 2026-12-22, in uso dal 2026-12-23.*
 *[English](../STORAGE.md)*
 
 Come l'indice conserva i suoi dati: traguardo 2 della [roadmap](ROADMAP.md).
@@ -209,13 +209,14 @@ I siti GitHub Pages arrivano a 1 GB, e il 21 dicembre il sito era di 279 MB: i J
 | 2 | L'aggiornamento costruisce anche il database dai file di oggi e lo pubblica. Nient'altro cambia | Per una settimana lo pubblica senza fallimenti | fatto, 2026-12-22 (settimana abbreviata) |
 | 3 | Confrontare il database con i file, a ogni aggiornamento | Una settimana senza differenze in conteggi, schede, link e punteggi | fatto, 2026-12-23 (settimana abbreviata) |
 | 4 | Il passaggio: l'aggiornamento scrive nel database; sito e punteggi lo leggono; le correzioni si leggono da `corrections/` | Il sito è uguale prima e dopo | fatto, 2026-12-23 |
-| 5 | Pulizia: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` e `survey/latest.json` escono da git | L'aggiornamento non salva più dati in git | da fare |
+| 5 | Pulizia: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` e `survey/latest.json` escono da git | L'aggiornamento non salva più dati in git | fatto, 2026-12-23 |
 
 Il passo 4 è stato fatto in tre parti: il sito e i suoi punteggi dal database, uguale su tutti i 15.803 file a quello
 costruito dai file; le correzioni in file propri; la raccolta che scrive nel database. Prima dell'ultima, tutte le 29.592
 schede del programma sono state rifatte dalle scoperte dal vecchio programma e dal nuovo, ed erano uguali.
 
-- Prima del passo 5 i file vecchi si salvano una volta in una release: il passaggio si può annullare.
+- I vecchi file, com'erano al passaggio, restano nella storia di git: [commit `8db200a123`](https://github.com/italian-open-data/italian-open-data/tree/8db200a1234f69d2607ab927a9769428b2b9d680). Il programma di quel
+  commit li sa ancora leggere, e costruirne il database (`iod import`): il passaggio si può annullare.
 - `survey/provinces-to-add.txt`, la coda, resta in git: la scrivono le persone.
 - Il README principale oggi elenca tutti i comuni: diventa breve, e la classifica resta sul sito.
 - La storia git già scritta non si riduce. Riscriverla non è previsto: romperebbe ogni clone e ogni link.

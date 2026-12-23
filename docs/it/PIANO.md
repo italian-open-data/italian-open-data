@@ -38,17 +38,18 @@ Durata: **8 settimane di controlli automatici** dopo il primo censimento, poi va
 
 ## 3. Cosa salviamo
 
-| # | Entità | Chi la scrive | Formato | Si modifica? |
-|---|---|---|---|---|
-| 1 | **Catalogo dei dati attesi**: l'elenco di riferimento per tutti i comuni | persone (PR) | YAML | sì, versionato |
-| 2 | **Scheda del comune** | persone | YAML | raramente |
-| 3 | **Schede dataset**: una per voce del catalogo, per ogni comune | persone (poi aiutate dalla scoperta automatica) | YAML | sì |
-| 4 | **Registro delle osservazioni**: l'esito di ogni controllo | `iod check` | CSV | **mai**: solo aggiunte |
-| 5 | **Stato corrente**: ultimo esito per ogni link (serve per le richieste condizionali) | `iod check` | JSON | riscritto a ogni giro |
-| 6 | **Punteggi, report e sito** | `iod score`, `report`, `site` | JSON, CSV, Markdown, HTML | rigenerati a ogni giro |
+| # | Entità | Chi la scrive | Dove |
+|---|---|---|---|
+| 1 | **Catalogo dei dati attesi**: l'elenco di riferimento per tutti i comuni | persone (PR) | git, YAML |
+| 2 | **Correzioni**: ciò che una persona ha controllato su un comune o su un suo dato | persone (PR) | git, YAML |
+| 3 | **Comuni e schede dei dati**: una scheda per ogni voce del catalogo trovata, per ogni comune | `iod survey`, `iod apply` | database |
+| 4 | **Link**: l'ultimo controllo di ogni link, e ogni cambio di esito o di contenuto | `iod check` | database |
+| 5 | **Punteggi e la loro storia** | ogni comando | database |
+| 6 | **Sito** | `iod site` | GitHub Pages, ricostruito a ogni aggiornamento |
 
-Le entità 1–3 sono **curate dalle persone**, le 4–6 sono **generate dalla macchina**. Le persone
-non modificano mai a mano i file generati, e lo strumento non modifica mai quelli curati.
+Le entità 1–2 le **scrivono le persone**, le 3–6 le **genera la macchina**. Le persone non modificano mai ciò che è
+generato, e lo strumento non modifica mai ciò che hanno scritto le persone: una correzione vince su ciò che trova il
+programma.
 
 ## 4. Il catalogo dei dati attesi (v0.1)
 
@@ -88,9 +89,8 @@ italian-open-data/
 ```
 
 Ciò che raccoglie il programma non sta in git: è in un solo database SQLite, pubblicato su GitHub Releases a ogni
-aggiornamento. Le sue tabelle, e il perché, sono in [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md). (Le cartelle `territories/`,
-`discoveries/`, `scores/`, `state/` e `observations/` sono la vecchia forma degli stessi dati: nessuno le legge più, e
-usciranno dal repository.) Un dato senza scheda è ancora da cercare.
+aggiornamento. Le sue tabelle, e il perché, sono in [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md). Un dato senza
+scheda è ancora da cercare.
 
 ### 5.2 Due tipi di tempo
 

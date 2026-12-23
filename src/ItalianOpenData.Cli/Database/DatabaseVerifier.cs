@@ -62,7 +62,7 @@ public static class DatabaseVerifier
             }),
             Part(async differences =>
             {
-                // Only the links of what the files list: the others are left out on purpose.
+                // Only the links of what the index lists: the others are left out on purpose.
                 var listed = DatabaseBuilder.ListedUrls(files, sources.Discoveries);
                 var database = await links;
                 Same(differences, "links", "updated_at", sources.Links.UpdatedAt, database.UpdatedAt);
@@ -82,28 +82,22 @@ public static class DatabaseVerifier
                     sources.Scores.Municipalities.Where(m => known.Contains(m.IstatCode)).Select(m => (m.IstatCode, m)),
                     (await Read(c => DatabaseReader.Totals(c).ToList())).Select(m => (m.IstatCode, m)),
                     AppJsonContext.Default.MunicipalityScore,
-                    "name", "province", "region", "size_class", "directory", "access", "datasets",
+                    "name", "province", "region", "size_class", "access", "datasets",
                     "datasets_total", "published", "missing", "not_applicable", "to_verify", "unreadable"); // counted from the datasets
             }),
             Part(async differences =>
             {
-                // The scores computed again from the database: what the switch will rely on.
-                var fromFiles = Task.Run(() => Scorer.Score(files, sources.Links, date, time, sources.Survey.Municipalities));
+                // The scores computed again from the database: what the next command will rely on.
+                var given = Task.Run(() => Scorer.Score(files, sources.Links, date, time, sources.Survey.Municipalities));
                 var fromDatabase = Scorer.Score(await repository, await links, date, time, (await survey).Municipalities);
                 Compare(
                     differences, "score computed from the database,",
-                    (await fromFiles).Municipalities.Select(m => (m.IstatCode, m)), fromDatabase.Municipalities.Select(m => (m.IstatCode, m)),
+                    (await given).Municipalities.Select(m => (m.IstatCode, m)), fromDatabase.Municipalities.Select(m => (m.IstatCode, m)),
                     AppJsonContext.Default.MunicipalityScore, "record_file");
             }),
             Part(async differences =>
             {
                 var history = await Read(DatabaseReader.ScoreHistory);
-                if (sources.History is null)
-                {
-                    CompareHistory(differences, sources, history, known);
-                    return;
-                }
-
                 foreach (var (key, points) in sources.History.Values.Where(v => known.Contains(v.Key.IstatCode)))
                 {
                     if (!history.TryGetValue(key, out var found) || !found.SequenceEqual(points))
@@ -206,25 +200,6 @@ public static class DatabaseVerifier
         if (!EqualityComparer<T>.Default.Equals(file, database))
         {
             differences.Add($"{what}: {Say(field, file?.ToString(), database?.ToString())}");
-        }
-    }
-
-    /// <summary>Every value of every day must come out of the history, which has only the days a value changed.</summary>
-    private static void CompareHistory(
-        List<string> differences, DatabaseSources sources, Dictionary<(string IstatCode, string Method, string Metric), List<(string Date, double? Value)>> history, HashSet<string> known)
-    {
-        foreach (var file in sources.ScoreHistoryFiles)
-        {
-            foreach (var r in Csv.Parse(File.ReadAllText(file)).Skip(1).Where(r => r.Length >= 5 && known.Contains(r[1])))
-            {
-                var value = history.TryGetValue((r[1], r[2], r[3]), out var values)
-                    ? values.LastOrDefault(v => string.CompareOrdinal(v.Date, r[0]) <= 0).Value
-                    : null;
-                if (value != double.Parse(r[4], CultureInfo.InvariantCulture))
-                {
-                    differences.Add($"score history {r[1]} {r[0]}: {Say(r[3], r[4], value?.ToString(CultureInfo.InvariantCulture))}");
-                }
-            }
         }
     }
 }

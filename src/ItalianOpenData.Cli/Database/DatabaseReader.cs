@@ -115,7 +115,6 @@ public static class DatabaseReader
                     FederatedCatalogs = r.List(14) ?? [],
                     Services = r.Flags(15),
                 },
-                RelativeDirectory = RepoPaths.MunicipalityFolder(r.Text(0), r.Text(1), new AreaRef(r.Text(2), r.Text(3), null), new AreaRef(r.Text(5), r.Text(6), null)),
                 Datasets = records.GetValueOrDefault(r.Text(0)) ?? [],
             })
             .ToList();
@@ -329,7 +328,6 @@ public static class DatabaseReader
                 Province = string.Empty,
                 Region = string.Empty,
                 SizeClass = string.Empty,
-                Directory = string.Empty,
                 PublicationIndex = r.NumberOrNull(1),
                 CoverageIndex = r.NumberOrNull(2),
                 CensusProgress = r.NumberOrNull(3) ?? 0,

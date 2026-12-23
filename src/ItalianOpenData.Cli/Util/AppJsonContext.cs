@@ -14,8 +14,8 @@ namespace ItalianOpenData.Util;
     DictionaryKeyPolicy = JsonKnownNamingPolicy.Unspecified,
     WriteIndented = true,
     DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull)]
-[JsonSerializable(typeof(StateFile))]
-[JsonSerializable(typeof(ScoresFile))]
+[JsonSerializable(typeof(UrlState))]
+[JsonSerializable(typeof(MunicipalityScore))]
 [JsonSerializable(typeof(Aggregates))]
 [JsonSerializable(typeof(SurveyFile))]
 [JsonSerializable(typeof(DiscoveryFile))]

@@ -62,6 +62,24 @@ public static class Corrections
         return corrected;
     }
 
+    /// <summary>
+    /// Every problem in the files that can be found without the database: whether the municipality is in the index is said
+    /// when they are applied. Returns how many municipalities and how many records are corrected.
+    /// </summary>
+    public static (int Municipalities, int Records) Check(string root, Catalog catalog, Diagnostics diagnostics)
+    {
+        var folder = Path.Combine(root, Folder);
+        var codes = Directory.Exists(folder) ? Directory.EnumerateFiles(folder, "*.yaml").Select(f => Path.GetFileNameWithoutExtension(f)).Order(StringComparer.Ordinal) : Enumerable.Empty<string>();
+        var unknown = new AreaRef(string.Empty, string.Empty, null);
+        var blank = codes.Select(code => new MunicipalityEntry
+        {
+            Info = new Municipality { IstatCode = code, Name = code, Province = unknown, Region = unknown, SizeClass = SizeClass.Small },
+            Datasets = new Dictionary<string, DatasetRecord>(),
+        }).ToList();
+        var corrected = Apply(root, catalog, blank, diagnostics);
+        return (corrected.Count, corrected.Sum(m => m.Datasets.Count));
+    }
+
     internal static MunicipalityEntry Apply(YamlMap map, string file, Catalog catalog, MunicipalityEntry entry)
     {
         var info = map.Map("municipality") is { } fields ? Correct(entry.Info, fields) : entry.Info;
@@ -87,7 +105,7 @@ public static class Corrections
         }
 
         map.ReportUnknownKeys();
-        return new MunicipalityEntry { Info = info, RelativeDirectory = entry.RelativeDirectory, Datasets = datasets };
+        return new MunicipalityEntry { Info = info, Datasets = datasets };
     }
 
     /// <summary>A field that is not named keeps the value it had; one written as null is emptied.</summary>

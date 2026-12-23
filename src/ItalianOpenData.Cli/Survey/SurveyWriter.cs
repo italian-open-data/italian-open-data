@@ -8,20 +8,7 @@ namespace ItalianOpenData.Survey;
 
 public static class SurveyWriter
 {
-    public const string LatestFile = "survey/latest.json";
     public const string ReportFile = "survey/README.md";
-
-    public static SurveyFile Load(string root)
-    {
-        var path = Path.Combine(root, LatestFile);
-        if (!File.Exists(path))
-        {
-            return new SurveyFile();
-        }
-
-        using var stream = File.OpenRead(path);
-        return JsonSerializer.Deserialize(stream, AppJsonContext.Default.SurveyFile) ?? new SurveyFile();
-    }
 
     /// <summary>Replaces the entries of the surveyed municipalities and keeps all the others.</summary>
     public static SurveyFile Merge(SurveyFile previous, IReadOnlyList<SurveyEntry> entries, PlatformCatalog platforms, DateTimeOffset now)

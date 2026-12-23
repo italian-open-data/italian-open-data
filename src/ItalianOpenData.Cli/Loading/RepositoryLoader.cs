@@ -5,51 +5,11 @@ using ItalianOpenData.Yaml;
 namespace ItalianOpenData.Loading;
 
 /// <summary>
-/// Loads and validates the curated files. Every problem is reported in <see cref="Diagnostics"/>
+/// Loads and validates what people write: the catalog and the records of the corrections. Every problem is reported in <see cref="Diagnostics"/>
 /// with file, line and column; loading continues past errors so that all of them are reported at once.
 /// </summary>
 public static partial class RepositoryLoader
 {
-    public static Repository? Load(string root, Diagnostics diagnostics)
-    {
-        var catalog = LoadCatalog(root, diagnostics);
-        if (catalog is null)
-        {
-            return null;
-        }
-
-        var municipalities = new List<MunicipalityEntry>();
-        var territories = Path.Combine(root, RepoPaths.TerritoriesDir);
-        if (Directory.Exists(territories))
-        {
-            var files = Directory
-                .EnumerateFiles(territories, RepoPaths.MunicipalityFile, SearchOption.AllDirectories)
-                .Order(StringComparer.Ordinal);
-            foreach (var file in files)
-            {
-                var entry = LoadMunicipality(root, file, catalog, diagnostics);
-                if (entry is not null)
-                {
-                    municipalities.Add(entry);
-                }
-            }
-        }
-        else
-        {
-            diagnostics.Warning(RepoPaths.TerritoriesDir, "folder not found: no municipalities to load");
-        }
-
-        foreach (var group in municipalities.GroupBy(m => m.Info.IstatCode).Where(g => g.Count() > 1))
-        {
-            foreach (var duplicate in group)
-            {
-                diagnostics.Error($"{duplicate.RelativeDirectory}/{RepoPaths.MunicipalityFile}", $"ISTAT code {group.Key} is used by more than one municipality");
-            }
-        }
-
-        return new Repository { Root = root, Catalog = catalog, Municipalities = Corrections.Apply(root, catalog, municipalities, diagnostics) };
-    }
-
     internal static Catalog? LoadCatalog(string root, Diagnostics diagnostics)
     {
         var path = Path.Combine(root, RepoPaths.CatalogFile);
@@ -166,81 +126,6 @@ public static partial class RepositoryLoader
         return version is null ? null : new Catalog { Version = version, Categories = categories, Datasets = datasets };
     }
 
-    private static MunicipalityEntry? LoadMunicipality(string root, string file, Catalog catalog, Diagnostics diagnostics)
-    {
-        var relativeFile = RepoPaths.Relative(root, file);
-        var map = YamlMap.Load(file, relativeFile, diagnostics);
-        if (map is null)
-        {
-            return null;
-        }
-
-        var istat = map.String("istat_code", required: true);
-        var name = map.String("name", required: true);
-        var province = ParseArea(map.Map("province", required: true), withCode: true);
-        var region = ParseArea(map.Map("region", required: true), withCode: false);
-        var sizeClass = map.Enum<SizeClass>("size_class", required: true);
-        var population = ParsePopulation(map);
-        var website = Url(map, "website");
-        var transparency = Url(map, "transparency_section");
-        var portal = Url(map, "open_data_portal");
-        var federated = ParseFederated(map);
-        var services = map.BoolMap("services");
-        map.ReportUnknownKeys();
-
-        if (istat is null || name is null || province is null || region is null || sizeClass is null)
-        {
-            return null;
-        }
-
-        if (!IstatPattern().IsMatch(istat))
-        {
-            map.Error(map.MarkOf("istat_code"), $"ISTAT code '{istat}' must have 6 digits (write it in quotes to keep the leading zero)");
-        }
-        else if (!istat.StartsWith(province.IstatCode, StringComparison.Ordinal))
-        {
-            map.Error(map.MarkOf("istat_code"), $"ISTAT code '{istat}' does not start with the province code '{province.IstatCode}'");
-        }
-
-        // The folder layout must mirror the codes: territories/<region>-<name>/<province>-<name>/<istat>-<name>/
-        var directory = Path.GetDirectoryName(file)!;
-        var relativeDirectory = RepoPaths.Relative(root, directory);
-        var parts = relativeDirectory.Split('/');
-        if (parts.Length != 4)
-        {
-            diagnostics.Error(relativeFile, "municipality folders must be at territories/<region>/<province>/<municipality>/");
-        }
-        else
-        {
-            ExpectPrefix(diagnostics, relativeFile, parts[1], region.IstatCode, "region");
-            ExpectPrefix(diagnostics, relativeFile, parts[2], province.IstatCode, "province");
-            ExpectPrefix(diagnostics, relativeFile, parts[3], istat, "municipality");
-        }
-
-        var municipality = new Municipality
-        {
-            IstatCode = istat,
-            Name = name,
-            Province = province,
-            Region = region,
-            SizeClass = sizeClass.Value,
-            Population = population,
-            Website = website,
-            TransparencySection = transparency,
-            OpenDataPortal = portal,
-            FederatedCatalogs = federated,
-            Services = services,
-        };
-
-        var datasets = LoadDatasets(root, directory, municipality, catalog, diagnostics);
-        return new MunicipalityEntry
-        {
-            Info = municipality,
-            RelativeDirectory = relativeDirectory,
-            Datasets = datasets,
-        };
-    }
-
     internal static Population? ParsePopulation(YamlMap map)
     {
         if (map.Map("population") is not { } population)
@@ -266,72 +151,18 @@ public static partial class RepositoryLoader
         return federated;
     }
 
-    private static Dictionary<string, DatasetRecord> LoadDatasets(
-        string root, string municipalityDirectory, Municipality municipality, Catalog catalog, Diagnostics diagnostics)
+    /// <param name="id">The dataset the record is written under.</param>
+    internal static DatasetRecord? ParseDataset(YamlMap map, string relativeFile, Municipality municipality, Catalog catalog, string id)
     {
-        var result = new Dictionary<string, DatasetRecord>(StringComparer.Ordinal);
-        var directory = Path.Combine(municipalityDirectory, RepoPaths.DatasetsDir);
-        if (!Directory.Exists(directory))
-        {
-            return result;
-        }
-
-        foreach (var file in Directory.EnumerateFiles(directory).Order(StringComparer.Ordinal))
-        {
-            var relativeFile = RepoPaths.Relative(root, file);
-            if (!file.EndsWith(".yaml", StringComparison.Ordinal))
-            {
-                diagnostics.Warning(relativeFile, "only .yaml files are expected in a datasets folder");
-                continue;
-            }
-
-            var record = LoadDataset(file, relativeFile, municipality, catalog, diagnostics);
-            if (record is null)
-            {
-                continue;
-            }
-
-            if (result.ContainsKey(record.Expected))
-            {
-                diagnostics.Error(relativeFile, $"another file of this municipality already describes {record.Expected}");
-                continue;
-            }
-
-            result[record.Expected] = record;
-        }
-
-        return result;
-    }
-
-    private static DatasetRecord? LoadDataset(
-        string file, string relativeFile, Municipality municipality, Catalog catalog, Diagnostics diagnostics)
-    {
-        var map = YamlMap.Load(file, relativeFile, diagnostics);
-        return map is null ? null : ParseDataset(map, relativeFile, municipality, catalog);
-    }
-
-    /// <param name="correctedId">In a correction, the dataset it is written under: there is no "expected" field, and the file has another name.</param>
-    internal static DatasetRecord? ParseDataset(YamlMap map, string relativeFile, Municipality municipality, Catalog catalog, string? correctedId = null)
-    {
-        var expectedId = correctedId ?? map.String("expected", required: true);
         var status = map.Enum<DatasetStatus>("status", required: true);
         var holder = map.String("holder");
         var landingPage = Url(map, "landing_page");
         var license = map.String("license");
         var documented = map.Bool("documented") ?? false;
-        var expected = expectedId is null ? null : catalog.Dataset(expectedId);
-        if (expectedId is not null && expected is null)
+        var expected = catalog.Dataset(id);
+        if (expected is null)
         {
-            map.Error(map.MarkOf("expected"), $"'{expectedId}' is not in the catalog");
-        }
-
-        if (expectedId is not null && correctedId is null)
-        {
-            var fileName = Path.GetFileNameWithoutExtension(relativeFile);
-            if (fileName != expectedId && !fileName.StartsWith(expectedId + "-", StringComparison.Ordinal))
-            {
-                map.Error(map.MarkOf("expected"), $"the file name must start with '{expectedId}-'");
-            }
+            map.Error($"'{id}' is not in the catalog");
         }
 
         if (license is not null && !Formats.OpenLicenses.Contains(license))
@@ -380,7 +211,7 @@ public static partial class RepositoryLoader
 
         map.ReportUnknownKeys();
 
-        if (expectedId is null || status is null)
+        if (status is null)
         {
             return null;
         }
@@ -415,7 +246,7 @@ public static partial class RepositoryLoader
 
         return new DatasetRecord
         {
-            Expected = expectedId,
+            Expected = id,
             Status = status.Value,
             Holder = holder,
             LandingPage = landingPage,
@@ -424,7 +255,7 @@ public static partial class RepositoryLoader
             Editions = editions,
             OtherSources = otherSources,
             Curation = curation,
-            File = correctedId is null ? relativeFile : $"{relativeFile} {correctedId}",
+            File = $"{relativeFile} {id}",
         };
     }
 
@@ -490,20 +321,6 @@ public static partial class RepositoryLoader
         return format;
     }
 
-    private static AreaRef? ParseArea(YamlMap? map, bool withCode)
-    {
-        if (map is null)
-        {
-            return null;
-        }
-
-        var istat = map.String("istat_code", required: true);
-        var name = map.String("name", required: true);
-        var code = withCode ? map.String("code") : null;
-        map.ReportUnknownKeys();
-        return istat is null || name is null ? null : new AreaRef(istat, name, code);
-    }
-
     internal static string? Url(YamlMap map, string key, bool required = false)
     {
         var value = map.String(key, required);
@@ -519,17 +336,6 @@ public static partial class RepositoryLoader
     internal static bool IsHttpUrl(string value) =>
         Uri.TryCreate(value, UriKind.Absolute, out var uri) && (uri.Scheme == Uri.UriSchemeHttp || uri.Scheme == Uri.UriSchemeHttps);
 
-    private static void ExpectPrefix(Diagnostics diagnostics, string file, string folder, string code, string what)
-    {
-        if (!folder.StartsWith(code + "-", StringComparison.Ordinal))
-        {
-            diagnostics.Error(file, $"the {what} folder '{folder}' must start with '{code}-'");
-        }
-    }
-
     [GeneratedRegex("^[A-Z][0-9]{2}$")]
     private static partial Regex DatasetIdPattern();
-
-    [GeneratedRegex("^[0-9]{6}$")]
-    private static partial Regex IstatPattern();
 }

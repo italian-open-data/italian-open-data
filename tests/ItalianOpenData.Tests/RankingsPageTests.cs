@@ -31,7 +31,6 @@ public class RankingsPageTests
             Province = "Foggia",
             Region = "Puglia",
             SizeClass = size,
-            Directory = $"territories/x/{istat}",
             Datasets = datasets.ToList(),
         };
         m.Categories["A"] = a;

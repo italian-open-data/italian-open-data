@@ -39,7 +39,8 @@ Come tenere le raccolte perché sia facile prenderle ed esplorarle.
   pubblica su GitHub Releases, mai in git. Codice, catalogo e correzioni delle persone restano in git come testo. Il
   sito e un JSON per comune si costruiscono dal database. Il disegno, lo schema e i passi sono in
   [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md).
-- **Fatto:** l'aggiornamento lavora sul database e lo pubblica (2026-12-23). **Resta:** togliere i vecchi file da git.
+- **Fatto:** dal 2026-12-23 l'aggiornamento lavora sul database e lo pubblica; i vecchi file sono usciti da git.
+- **Resta:** un JSON per comune, per le pagine e per il gioco.
 - **Fatto quando:** l'aggiornamento non salva più dati in git, e sito, punteggi e download vengono dal database.
 
 ## 3. La pagina GitHub

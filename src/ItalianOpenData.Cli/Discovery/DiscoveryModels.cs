@@ -97,7 +97,7 @@ public interface ITransparencyAdapter
     Task LoadDocumentsAsync(PoliteFetcher web, SectionListing listing, IReadOnlyList<Publication> items, CancellationToken cancellationToken);
 }
 
-// ---- discoveries/latest.json ----
+// ---- what the program found ----
 
 public sealed class DiscoveryFile
 {

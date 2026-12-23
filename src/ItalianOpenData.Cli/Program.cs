@@ -33,7 +33,6 @@ const string Usage = """
       extract                Copy a few municipalities (--istat or --province) to a small database, to try something
       compare <old> <new>    Compare two databases; fail if a municipality is missing, or if records, documents or
                              links are over 5% fewer
-      import                 Build the database from the files the repository kept before it (docs/STORAGE.md)
       expired                Of the release tags given on the standard input, one per line, print the versions
                              of the database that are no longer to be kept
 
@@ -56,11 +55,10 @@ const string Usage = """
       --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
                          (discover and apply with neither: every surveyed municipality)
       --database <file>  The database to work on (default: database/italian-open-data.sqlite in the repository)
-      --out <file>       extract, import: the database to write
+      --out <file>       extract: the database to write
       --commit <id>      The commit of the program and of the corrections, to write in the database
       --run <number>     The update a command belongs to: its commands share one row of the table 'run', which
                          'iod run' closes (default: every command is an update of its own)
-      --from-files yes   site: build it from the files the repository kept before the database, to compare the two
       --allow-drops yes  compare: only say what went missing
     """;
 
@@ -90,7 +88,7 @@ for (var i = 1; i < args.Length; i++)
     }
 }
 
-string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit", "run", "allow-drops", "database", "from-files"];
+string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit", "run", "allow-drops", "database"];
 foreach (var key in options.Keys.Where(k => !known.Contains(k)))
 {
     return UsageError($"unknown option --{key}");
@@ -119,7 +117,7 @@ try
     switch (command)
     {
         case "validate":
-            return Validate(out _) ? 0 : 1;
+            return Validate() ? 0 : 1;
 
         case "check":
             return await Update(Check);
@@ -142,9 +140,6 @@ try
 
         case "compare":
             return Compare();
-
-        case "import":
-            return Import();
 
         case "expired":
             {
@@ -185,26 +180,26 @@ static void Print(Diagnostics diagnostics)
     }
 }
 
-bool Validate(out Repository? repository)
+bool Validate()
 {
     var diagnostics = new Diagnostics();
-    repository = RepositoryLoader.Load(root, diagnostics);
+    var catalog = RepositoryLoader.LoadCatalog(root, diagnostics);
+    var corrections = catalog is null ? default : Corrections.Check(root, catalog, diagnostics);
 
     // The platforms catalog is only used by `survey`, but a broken signature should fail CI like any other file.
     var platforms = File.Exists(Path.Combine(root, PlatformCatalog.FileName)) ? PlatformCatalog.Load(root, diagnostics) : null;
-    if (repository is not null && File.Exists(Path.Combine(root, TransparencySections.FileName)))
+    if (catalog is not null && File.Exists(Path.Combine(root, TransparencySections.FileName)))
     {
-        TransparencySections.Load(root, repository.Catalog, diagnostics);
+        TransparencySections.Load(root, catalog, diagnostics);
     }
 
     Print(diagnostics);
-    if (repository is not null)
+    if (catalog is not null)
     {
-        var records = repository.Municipalities.Sum(m => m.Datasets.Count);
-        Console.WriteLine($"validate: catalog v{repository.Catalog.Version} ({repository.Catalog.Datasets.Count} datasets), {repository.Municipalities.Count} municipalities, {records} records{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
+        Console.WriteLine($"validate: catalog v{catalog.Version} ({catalog.Datasets.Count} datasets), {corrections.Records} records corrected in {corrections.Municipalities} municipalities{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
     }
 
-    return repository is not null && !diagnostics.HasErrors;
+    return catalog is not null && !diagnostics.HasErrors;
 }
 
 string DatabasePath() => options.TryGetValue("database", out var file) ? Path.GetFullPath(file) : Path.Combine(root, RepoPaths.DatabaseDir, DatabaseBuilder.FileName);
@@ -246,7 +241,7 @@ async Task<int> Update(Func<IndexData, Task<int>> work, bool last = false, Func<
     var path = DatabasePath();
     if (index.Save(path, today, now, Clock(), options.GetValueOrDefault("commit"), run, last || run is null) is { } saved)
     {
-        PrintSaved(path, saved, rows: false);
+        PrintSaved(path, saved);
     }
     else
     {
@@ -256,13 +251,8 @@ async Task<int> Update(Func<IndexData, Task<int>> work, bool last = false, Func<
     return then?.Invoke(index) ?? 0;
 }
 
-void PrintSaved(string path, DatabaseResult result, bool rows)
+void PrintSaved(string path, DatabaseResult result)
 {
-    foreach (var (table, count) in result.Rows.Where(_ => rows).OrderByDescending(r => r.Value))
-    {
-        Console.WriteLine($"  {table,-20} {count.ToString("N0", CultureInfo.InvariantCulture),10}");
-    }
-
     foreach (var left in result.LeftOut)
     {
         Console.WriteLine($"database: left out {left}");
@@ -641,25 +631,6 @@ Providers WebProviders()
     return new Providers(new ProviderOptions { Resolve = Providers.ResolveAsync });
 }
 
-// Builds the database from the files the repository kept before it. It goes with them (docs/STORAGE.md, step 5).
-int Import()
-{
-    if (!Validate(out var repository))
-    {
-        return 1;
-    }
-
-    if (ScoreFiles.ReadLatest(root) is not { } scores)
-    {
-        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found");
-        return 3;
-    }
-
-    var path = options.TryGetValue("out", out var file) ? Path.GetFullPath(file) : DatabasePath();
-    PrintSaved(path, DatabaseBuilder.Build(DatabaseSources.Load(repository!, scores, options.GetValueOrDefault("commit")), path, now), rows: true);
-    return 0;
-}
-
 int Extract()
 {
     var code = options.GetValueOrDefault("istat") ?? options.GetValueOrDefault("province");
@@ -679,7 +650,7 @@ int Extract()
         return UsageError($"no municipality of the index has a code that starts with {code}");
     }
 
-    PrintSaved(Path.GetFullPath(file), index.Save(Path.GetFullPath(file), today, now, now, options.GetValueOrDefault("commit"))!, rows: false);
+    PrintSaved(Path.GetFullPath(file), index.Save(Path.GetFullPath(file), today, now, now, options.GetValueOrDefault("commit"))!);
     return 0;
 }
 
@@ -712,21 +683,15 @@ int Compare()
 
 int Site(IndexData? index = null)
 {
-    // The pages also show the records, the survey and the discoveries; problems in them are reported by `validate`.
+    // Problems in the catalogs are reported by `validate`.
     var quiet = new Diagnostics();
-    var fromFiles = options.GetValueOrDefault("from-files") == "yes";
-    if (!fromFiles && (index ??= Load()) is null)
+    index ??= Load();
+    if (index is null)
     {
         return 1;
     }
 
-    var source = fromFiles ? SiteSources.FromFiles(root, quiet) : SiteSources.FromIndex(index!);
-    if (source is null)
-    {
-        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found");
-        return 3;
-    }
-
+    var source = SiteSources.FromIndex(index);
     var aggregates = Aggregates.Compute(source.Scores, source.State, source.History);
     var input = new SitePages.Inputs(
         source.Scores,
@@ -737,9 +702,9 @@ int Site(IndexData? index = null)
         File.Exists(Path.Combine(root, PlatformCatalog.FileName)) ? PlatformCatalog.Load(root, quiet) : null,
         RepositoryUrl());
     var written = SiteGenerator.Write(root, aggregates, input);
-    Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/{(fromFiles ? ", from the files of the repository" : "")}");
+    Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
 
-    if (index is { Excerpt: true })
+    if (index.Excerpt)
     {
         return 0;
     }
