@@ -37,6 +37,9 @@ che è cambiato. Vanno bene dati con errori e mancanze, purché ogni mancanza di
 stanno affatto nel sito del comune: sono in fonti regionali o nazionali, dove una sola lettura copre molti comuni e
 non serve un adattatore per ogni piattaforma.
 
+**La regola non cambia: indicizzare, non copiare.** Conserviamo l'indirizzo da cui recuperare ogni dato, chi lo
+pubblica, il formato, la licenza e la data. Un file si può aprire per capire che cosa copre, poi si butta.
+
 **Prima: gli orari degli autobus (GTFS)**, B01 e B02.
 
 1. Misurare, prima di scrivere codice: quanti feed italiani elencano i cataloghi aperti (Mobility Database, portali

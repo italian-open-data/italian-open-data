@@ -37,6 +37,9 @@ commits what changed. Data with errors and gaps is fine, as long as every gap sa
 are not on the municipality's site at all: they are in regional or national sources, where one reading covers many
 municipalities and no adapter per platform is needed.
 
+**The rule does not change: index, don't copy.** We keep the address where each piece of data can be fetched, who
+publishes it, its format, license and date. A file may be opened to learn what it covers, then it is thrown away.
+
 **First: bus timetables (GTFS)**, B01 and B02.
 
 1. Measure, before writing code: how many Italian feeds the open catalogs list (Mobility Database, regional
