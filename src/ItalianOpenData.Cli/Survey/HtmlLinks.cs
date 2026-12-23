@@ -135,19 +135,31 @@ public static partial class HtmlLinks
         {
             // Two links when the municipality has changed portal: "dal 01.12.2026" is the current one, "fino al 30.11.2026" the
             // archive. Otherwise the shortest text, usually the menu entry.
-            return byText.OrderBy(l => Age(l.Text)).ThenBy(l => l.Text.Length).First().Url;
+            return byText.OrderBy(Age).ThenBy(l => l.Text.Length).First().Url;
         }
 
-        return links.FirstOrDefault(l => TransparencyHrefRegex().IsMatch(l.Url.AbsoluteUri) && NotSelf(l)).Url;
+        return links.Where(l => TransparencyHrefRegex().IsMatch(l.Url.AbsoluteUri) && NotSelf(l)).OrderBy(Age).FirstOrDefault().Url;
     }
 
-    /// <summary>0 for the section "from" a date, 2 for the one "until" a date or an archive, 1 for the others.</summary>
-    private static int Age(string text) => ArchiveRegex().IsMatch(text) ? 2 : SinceRegex().IsMatch(text) ? 0 : 1;
+    /// <summary>A link that says it leads to an archive ("fino al 31/12/2020"): never the section in use.</summary>
+    public static bool IsArchive(HtmlLink link) => Age(link) == 3;
 
-    [GeneratedRegex(@"\bfino\s+al\b|\barchivio\b|\bstoric[oa]\b|\bprecedente\b|\bvecchi[oa]\b|\bdal\b.*\d.*\bal\b.*\d|\bante\b|\bprima\s+del\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    /// <summary>A link that says, or whose host tells, that it leads to a section the municipality no longer keeps.</summary>
+    public static bool IsPast(HtmlLink link) => Age(link) >= 2;
+
+    /// <summary>
+    /// 0 for the section "from" a date, 3 for the one "until" a date or an archive, 1 for the others; 2 for Gazzetta
+    /// Amministrativa, the portal many used until about 2020 and still link at the foot of the page.
+    /// </summary>
+    public static int Age(HtmlLink link) =>
+        ArchiveRegex().IsMatch(link.Text) ? 3
+        : SinceRegex().IsMatch(link.Text) ? 0
+        : link.Url.Host.EndsWith("gazzettaamministrativa.it", StringComparison.OrdinalIgnoreCase) ? 2 : 1;
+
+    [GeneratedRegex(@"\b[fs]ino\s+al(?:l'anno)?\b|\barchivio\b|\bstoric[oa]\b|\bprecedente\b|\bvecchi[oa]\b|\bdal\b.*\d.*\bal\b.*\d|\bante\b|\bprima\s+del\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex ArchiveRegex();
 
-    [GeneratedRegex(@"\bdal(?:l'anno)?\s+(?:\d|[a-z]+\s+20\d\d)|\bnuov[oa]\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    [GeneratedRegex(@"\bdal(?:l'anno)?\s+(?:\d|[a-z]+\s+20\d\d)|\bnuov[oa]\b|\battuale\b", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex SinceRegex();
 
     /// <summary>A link whose text says "Amministrazione trasparente".</summary>
@@ -175,7 +187,7 @@ public static partial class HtmlLinks
     public static bool IsAlboPretorio(HtmlLink link)
     {
         var path = Uri.UnescapeDataString(link.Url.AbsolutePath);
-        var (inPath, inText) = (AlboRegex().IsMatch(path), AlboRegex().IsMatch(link.Text));
+        var (inPath, inText) = (AlboRegex().IsMatch(path) || link.Url.Host.StartsWith("albo", StringComparison.OrdinalIgnoreCase), AlboRegex().IsMatch(link.Text));
         var page = path.TrimEnd('/')[(path.TrimEnd('/').LastIndexOf('/') + 1)..];
         if (AlboRegex().IsMatch(page) || !TransparencyHrefRegex().IsMatch(page))
         {

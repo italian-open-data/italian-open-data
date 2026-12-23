@@ -31,6 +31,9 @@ public sealed class SurveyOptions
     /// </summary>
     public IReadOnlyDictionary<string, Uri> KnownTransparency { get; init; } = new Dictionary<string, Uri>();
 
+    /// <summary>The letters of the province of each municipality, by ISTAT code ("BT"): part of its reserved address.</summary>
+    public IReadOnlyDictionary<string, string> Provinces { get; init; } = new Dictionary<string, string>();
+
     /// <summary>
     /// DNS-over-HTTPS endpoint (JSON API) used to see where an unreachable website is hosted; null to skip.
     /// </summary>
@@ -110,7 +113,37 @@ public sealed partial class Surveyor
         return entry;
     }
 
+    /// <summary>Surveys a municipality; when its address turns out to be wrong, at the others it may have.</summary>
     public async Task<SurveyEntry> SurveyAsync(IpaMunicipality municipality, CancellationToken cancellationToken)
+    {
+        var entry = await SurveyAtAsync(municipality, cancellationToken);
+        if (!OfficialAddress.IsWrong(entry))
+        {
+            return entry;
+        }
+
+        var unreachable = EnumText.ToSnake(SurveyClass.WebsiteUnreachable);
+        var noLink = EnumText.ToSnake(SurveyClass.NoTransparencyLink);
+        var website = Uri.TryCreate(entry.Website, UriKind.Absolute, out var url) ? url : HtmlLinks.NormalizeWebsite(municipality.Website);
+        foreach (var other in OfficialAddress.Others(website, entry.Result != unreachable, municipality.Name, _options.Provinces.GetValueOrDefault(municipality.IstatCode)))
+        {
+            var found = await SurveyAtAsync(municipality with { Website = other.AbsoluteUri }, cancellationToken);
+            found.WebsiteListed = municipality.Website;
+            if (found.Result != unreachable && found.Result != noLink)
+            {
+                return found;
+            }
+
+            if (found.Result == noLink && entry.Result == unreachable)
+            {
+                entry = found; // a site without the link is better than none: the next address may have it
+            }
+        }
+
+        return entry;
+    }
+
+    private async Task<SurveyEntry> SurveyAtAsync(IpaMunicipality municipality, CancellationToken cancellationToken)
     {
         var entry = new SurveyEntry
         {
@@ -125,7 +158,7 @@ public sealed partial class Surveyor
         var website = HtmlLinks.NormalizeWebsite(municipality.Website);
         if (website is null)
         {
-            entry.Problem = "no usable website address in IndicePA";
+            entry.Problem = OfficialAddress.NoAddress;
             return entry;
         }
 
@@ -261,11 +294,17 @@ public sealed partial class Surveyor
 
             if (platform is not null && platform.MatchLink.Count > 0 && !platform.MatchesLink(page.FinalUrl!) && !platform.MatchesHost(page.FinalUrl!))
             {
-                // The municipality's own page points to the portal ("Trasparenza dal 01-02.2026"): the portal is the section.
-                var portal = KnownPortalLinks(HtmlLinks.Anchors(page.Html!, page.FinalUrl!)).FirstOrDefault(p => p.Platform == platform).Url;
+                // The municipality's own page points to the portal ("Trasparenza dal 01-02.2026"): the portal is the section,
+                // unless it is only the archive of the one before ("fino al 31.01.2026").
+                var anchors = HtmlLinks.Anchors(page.Html!, page.FinalUrl!);
+                var portal = KnownPortalLinks(anchors.Where(l => !HtmlLinks.IsArchive(l))).FirstOrDefault(p => p.Platform == platform).Url;
                 if (portal is not null)
                 {
                     entry.TransparencyUrl = portal.AbsoluteUri;
+                }
+                else if (KnownPortalLinks(anchors).Any(p => p.Platform == platform))
+                {
+                    platform = null;
                 }
             }
 
@@ -278,6 +317,20 @@ public sealed partial class Surveyor
                     && await _web.GetBestAsync(all, tryRoot: false, cancellationToken) is { Ok: true } whole && IsLawIndex(whole.Html!, whole.FinalUrl!))
                 {
                     entry.TransparencyUrl = whole.FinalUrl!.AbsoluteUri;
+                }
+            }
+
+            if (platform is null && await ScriptHome.VoltoContentsAsync(_web, page.Html!, page.FinalUrl!, cancellationToken) is { Count: > 0 } contents)
+            {
+                // The page shows by JavaScript what it has: the sections, or a link to the portal.
+                if (KnownPortalLinks(contents.Where(l => HtmlLinks.IsTransparency(l) && !HtmlLinks.IsPast(l))).FirstOrDefault() is { Url: not null } portal)
+                {
+                    platform = portal.Platform;
+                    entry.TransparencyUrl = portal.Url.AbsoluteUri;
+                }
+                else if (SectionsLinked(contents, page.FinalUrl!, MainSections) >= 5)
+                {
+                    platform = _platforms.Volto;
                 }
             }
 
@@ -335,8 +388,10 @@ public sealed partial class Surveyor
     /// <summary>An index of the sections also when it lists only the main ones, with the subsections one level down.</summary>
     internal static bool IsLawIndex(string html, Uri url) => IsSectionIndex(html, url) || SectionsLinked(html, url, MainSections) >= 5;
 
-    private static int SectionsLinked(string html, Uri url, HashSet<string> names) =>
-        HtmlLinks.Anchors(html, url)
+    private static int SectionsLinked(string html, Uri url, HashSet<string> names) => SectionsLinked(HtmlLinks.Anchors(html, url), url, names);
+
+    private static int SectionsLinked(IEnumerable<HtmlLink> links, Uri url, HashSet<string> names) =>
+        links
             .Where(l => HtmlLinks.SameSite(l.Url.Host, url.Host))
             .SelectMany(l => new[] { Discovery.SectionNames.Normalize(l.Text), Discovery.SectionNames.FromAddress(l.Url) })
             .Where(names.Contains)
@@ -390,15 +445,16 @@ public sealed partial class Surveyor
             .Where(l => !HtmlLinks.IsAlboPretorio(l))
             .Select(l => (Link: l, Platform: _platforms.DetectByLink(PlatformKind.Transparency, l.Url)))
             .Where(x => x.Platform is not null)
-            .OrderByDescending(x => (x.Link.Text + " " + x.Link.Url.AbsoluteUri).Contains("traspar", StringComparison.OrdinalIgnoreCase))
+            .OrderBy(x => HtmlLinks.Age(x.Link))
+            .ThenByDescending(x => (x.Link.Text + " " + x.Link.Url.AbsoluteUri).Contains("traspar", StringComparison.OrdinalIgnoreCase))
             .Select(x => (x.Link.Url, x.Platform!));
 
     private async Task<(Platform? Platform, Uri? Url)> LookDeeperAsync(Uri pageUrl, string html, string municipality, CancellationToken cancellationToken)
     {
         var anchors = PortalAnchors(html, pageUrl);
 
-        // A link to a known vendor's portal settles it without another request.
-        foreach (var (url, platform) in KnownPortalLinks(anchors))
+        // A link to a known vendor's portal settles it without another request, unless it is the archive of an old one.
+        foreach (var (url, platform) in KnownPortalLinks(anchors.Where(l => !HtmlLinks.IsPast(l))))
         {
             return (platform, url);
         }
@@ -411,7 +467,7 @@ public sealed partial class Surveyor
         }
 
         var next = HtmlLinks.FindTransparencyLink(
-            anchors.Where(l => !HtmlLinks.SameSite(l.Url.Host, pageUrl.Host) && !HtmlLinks.IsShare(l)).ToList(),
+            anchors.Where(l => !HtmlLinks.SameSite(l.Url.Host, pageUrl.Host) && !HtmlLinks.IsShare(l) && !HtmlLinks.IsArchive(l)).ToList(),
             pageUrl);
         if (next is not null)
         {

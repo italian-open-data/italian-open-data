@@ -373,7 +373,7 @@ async Task<int> RunSurvey(IndexData index)
     var selected = MaxAge() is { } maxAge && istat is null
         ? Rotation.Select(
             candidates,
-            m => previousSurvey.GetValueOrDefault(m.IstatCode) is { } previous && !OnVendorSite(previous) ? previous.Attempt(platforms.Version, misread.Contains((m.IstatCode, previous.TransparencyPlatform ?? string.Empty))) : null,
+            m => previousSurvey.GetValueOrDefault(m.IstatCode) is { } previous && !OnVendorSite(previous) ? previous.Attempt(platforms.Version, misread.Contains((m.IstatCode, previous.TransparencyPlatform ?? string.Empty)) || NotOnItsPortal(previous)) : null,
             m => m.IstatCode,
             maxAge,
             now)
@@ -390,6 +390,11 @@ async Task<int> RunSurvey(IndexData index)
         return 2;
     }
 
+    // A page of the municipality once taken for the platform it only links, as the archive of the years before.
+    bool NotOnItsPortal(SurveyEntry entry) =>
+        platforms.Platforms.FirstOrDefault(p => p.Kind == PlatformKind.Transparency && p.Id == entry.TransparencyPlatform) is { Adapter: AdapterStatus.None, MatchHost.Count: > 0 } platform
+        && Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) && !platform.MatchesHost(url);
+
     // Taken for a municipality's section before the catalogue knew the vendor's site: to be done again at once.
     bool OnVendorSite(SurveyEntry entry) => Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) && platforms.IsVendorSite(url);
 
@@ -399,6 +404,7 @@ async Task<int> RunSurvey(IndexData index)
         Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
         UserAgent = userAgent,
         KnownTransparency = KnownTransparency(index.Repository),
+        Provinces = index.Repository.Municipalities.Where(m => m.Info.Province.Code is not null).ToDictionary(m => m.Info.IstatCode, m => m.Info.Province.Code!, StringComparer.Ordinal),
         OwnIndex = ownIndex,
     };
     var web = WebProviders();
@@ -517,7 +523,7 @@ async Task<int> RunDiscover(IndexData index)
     }, WebProviders());
     var discoverer = new Discoverer(
         web,
-        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new WordPressPagesAdapter("wordpress-wpgov-trasparenza"), new AsmenetAdapter(), new OpenCityAdapter(), new MyPortalAdapter(), new ActaGovAdapter(), new ComWebAdapter(), new HalleyAdapter(), new OpenWebAdapter(), new IswebAdapter(),
+        [new ParsecAdapter(), new HypersicAdapter(), new JCityGovAdapter(), new TraspareAdapter(), new SiscomAdapter(), new WordPressPagesAdapter(), new WordPressPagesAdapter("wordpress-wpgov-trasparenza"), new AsmenetAdapter(), new OpenCityAdapter(), new MyPortalAdapter(), new ActaGovAdapter(), new PloneAdapter(), new ComWebAdapter(), new HalleyAdapter(), new OpenWebAdapter(), new IswebAdapter(),
             new ContrasparenzaAdapter(), new DgEgovAdapter(), new SipalAdapter(), new Pa33Adapter(), new OnlinePaAdapter(), new GvccAdapter(),
             new SectionPagesAdapter(SectionPagesAdapter.MyCity), new SectionPagesAdapter(SectionPagesAdapter.ComuneFacile), new SectionPagesAdapter(SectionPagesAdapter.Cic), new SectionPagesAdapter(SectionPagesAdapter.Csc), new SectionPagesAdapter(SectionPagesAdapter.TrasparenzaPa), new SectionPagesAdapter(SectionPagesAdapter.Mem),
             new SectionIndexAdapter()],

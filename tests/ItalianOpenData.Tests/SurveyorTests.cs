@@ -45,6 +45,11 @@ public class SurveyorTests
                 adapter: available
                 match_html: ['IsWeb, il cms', '/page/130/bilancio-preventivo-e-consuntivo']
                 vendor_host: ['^(www\.)?isweb\.it$']
+              - id: plone-volto
+                name: Plone with Volto
+                kind: transparency
+                adapter: available
+                match_volto: true
             """), PlatformCatalog.FileName, new Diagnostics());
         return PlatformCatalog.Parse(map!)!;
     }
@@ -52,7 +57,7 @@ public class SurveyorTests
     private static async Task<SurveyEntry> Survey(Dictionary<string, string> pages, string? known = null)
     {
         using var client = new HttpClient(new FakeWeb(pages));
-        var surveyor = new Surveyor(client, Catalog(), new SurveyOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero, DnsOverHttps = null, KnownTransparency = known is null ? [] : new Dictionary<string, Uri> { ["110099"] = new(known) } },
+        var surveyor = new Surveyor(client, Catalog(), new SurveyOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero, DnsOverHttps = null, Provinces = new Dictionary<string, string> { ["110099"] = "BT" }, KnownTransparency = known is null ? [] : new Dictionary<string, Uri> { ["110099"] = new(known) } },
             () => new DateTimeOffset(2026, 12, 17, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
         return Assert.Single(await surveyor.RunAsync([new IpaMunicipality("110099", "Esempio", "c_x", Site)], CancellationToken.None));
     }
@@ -141,6 +146,69 @@ public class SurveyorTests
         });
 
         Assert.Equal(expected, entry.Result);
+    }
+
+    [Fact]
+    public async Task A_page_with_the_archive_of_an_old_portal_is_not_on_that_portal()
+    {
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = "<html><body><a href='/at'>Amministrazione trasparente</a></body></html>",
+            [Site + "at"] = $"<html><body><a href='{Portal}'>Amministrazione trasparente fino al 31/12/2020</a><a href='https://new.example.org/at'>Amministrazione trasparente dal 01/01/2021</a></body></html>",
+            ["https://new.example.org/at"] = "<html><body>un altro portale</body></html>",
+        });
+
+        Assert.Equal(("unknown_platform", (string?)null), (entry.Result, entry.TransparencyPlatform));
+    }
+
+    [Theory]
+    [InlineData("""{"@type":"Link","@id":"https://www.comune.esempio.it/at/x","getRemoteUrl":"https://sol.example.net/portale/trasparenza/trasparenzaamministrativa.aspx","title":"Amministrazione trasparente"}""", "apkappa-hypersic", Portal)]
+    [InlineData("""{"@id":"/at/1","title":"Organizzazione"},{"@id":"/at/2","title":"Personale"},{"@id":"/at/3","title":"Performance"},{"@id":"/at/4","title":"Bilanci"},{"@id":"/at/5","title":"Opere pubbliche"}""", "plone-volto", Site + "at")]
+    [InlineData("""{"@id":"/at/1","title":"Bilanci"}""", null, Site + "at")]
+    public async Task A_page_made_with_volto_is_known_by_what_the_site_says_it_contains(string contents, string? platform, string address)
+    {
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = "<html><body><a href='/at'>Amministrazione trasparente</a></body></html>",
+            [Site + "at"] = "<html><body><div id='main'></div><script>window.__data={};</script></body></html>",
+            [Site + "++api++/at/@search?path.depth=2&b_size=300&metadata_fields=getRemoteUrl"] = "{\"items\":[" + contents + "],\"items_total\":1}",
+        });
+
+        Assert.Equal((platform, address), (entry.TransparencyPlatform, entry.TransparencyUrl));
+    }
+
+    [Fact]
+    public async Task A_home_page_without_the_link_gives_way_to_the_address_reserved_to_the_municipality()
+    {
+        // The domain expired and somebody else bought it.
+        var entry = await Survey(new Dictionary<string, string>(StringComparer.Ordinal)
+        {
+            [Site] = "<html><body>Casino online</body></html>",
+            ["https://comune.esempio.bt.it/"] = $"<html><body><a href='{Portal}'>Amministrazione trasparente</a></body></html>",
+            [Portal] = "<html></html>",
+        });
+
+        Assert.Equal(("known_platform", "https://comune.esempio.bt.it/", Site), (entry.Result, entry.Website, entry.WebsiteListed));
+    }
+
+    [Theory]
+    [InlineData("website: the address does not exist (DNS)", true)]
+    [InlineData("website: TLS/certificate error (The remote certificate is invalid according to the validation procedure: RemoteCertificateNameMismatch)", true)]
+    [InlineData("no usable website address in IndicePA", true)]
+    [InlineData("website: TLS/certificate error (Unable to read data from the transport connection: Connection reset by peer.)", false)]
+    [InlineData("website: HTTP 403", false)]
+    [InlineData("website: anti-bot challenge page instead of content", false)]
+    [InlineData("website: no answer within 25 s", false)]
+    public void Another_address_is_tried_for_a_wrong_one_and_never_for_a_site_that_refuses_us(string problem, bool wrong) =>
+        Assert.Equal(wrong, OfficialAddress.IsWrong(new SurveyEntry { IstatCode = "110099", Name = "Esempio", IpaCode = "c_x", Result = "website_unreachable", Problem = problem }));
+
+    [Fact]
+    public void The_reserved_address_has_the_name_and_the_province()
+    {
+        Assert.Equal(
+            ["https://comunemondovi.it/", "https://www.comune.sanmichelemondovi.cn.it/", "https://comune.sanmichelemondovi.cn.it/", "https://www.comune.san-michele-mondovi.cn.it/", "https://comune.san-michele-mondovi.cn.it/", "http://www.comunemondovi.it/"],
+            OfficialAddress.Others(new Uri("https://www.comunemondovi.it/hh/index.php"), reachable: false, "San Michele Mondovì", "CN").Select(u => u.AbsoluteUri));
+        Assert.Equal(["https://comune.esempio.bt.it/"], OfficialAddress.Others(new Uri(Site), reachable: true, "Esempio", "BT").Select(u => u.AbsoluteUri));
     }
 
     [Fact]

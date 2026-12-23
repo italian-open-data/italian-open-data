@@ -206,6 +206,17 @@ public class HtmlLinksTests
         Assert.Equal("Amm. trasparente", links[1].Text);
     }
 
+    [Fact]
+    public void Gazzetta_amministrativa_gives_way_to_any_other_link_unless_it_is_the_current_one()
+    {
+        const string Old = "https://ww2.gazzettaamministrativa.it/opencms/opencms/_x";
+        Uri? Find(string other, string old) => HtmlLinks.FindTransparencyLink(HtmlLinks.Anchors($"<a href='/it/page/1'>{other}</a><a href='{Old}'>{old}</a>", Home), Home);
+
+        Assert.Equal("/it/page/1", Find("Amministrazione trasparente Dati e documenti della PA", "Amministrazione trasparente")?.AbsolutePath);
+        Assert.Equal(Old, Find("Amministrazione trasparente sino al 21/01/2021", "Amministrazione trasparente dal 24/01/2021")?.AbsoluteUri);
+        Assert.Equal(Old, Find("Servizi", "Amministrazione trasparente")?.AbsoluteUri);
+    }
+
     [Theory]
     [InlineData("Amministrazione trasparente", "/web/albo/menu-trasparenza", false)]
     [InlineData("Amministrazione Trasparente", "/home/albo-atti/Amministrazione-Trasparente-dal-08.08.2024.html", false)]
@@ -214,6 +225,7 @@ public class HtmlLinksTests
     [InlineData("Albo pretorio", "/trasparenza", true)]
     [InlineData("Amministrazione trasparente", "/web/trasparenza/albo-pretorio", true)]
     [InlineData("Atti", "/web/albo/menu-trasparenza", true)]
+    [InlineData("Bandi di gara", "https://albo.example.org/esempio/contratti/", true)]
     public void The_albo_pretorio_is_told_from_the_transparency_section_near_it(string text, string path, bool albo) =>
         Assert.Equal(albo, HtmlLinks.IsAlboPretorio(new HtmlLink(text, new Uri(Home, path))));
 
@@ -223,6 +235,7 @@ public class HtmlLinksTests
     [InlineData("Amministrazione trasparente (archivio)", "Amministrazione trasparente del Comune, pagina principale")]
     [InlineData("Amministrazione trasparente dal 2013 al 2020", "Amministrazione Trasparente NUOVO (dal 01-01-2020)")]
     [InlineData("Amministrazione trasparente e altre informazioni", "Amministrazione trasparente")]
+    [InlineData("Amministrazione trasparente sino al 21/01/2021", "Amministrazione trasparente attuale")]
     public void Of_two_transparency_links_the_current_one_is_chosen(string other, string current)
     {
         var links = HtmlLinks.Anchors($"""<a href="/old">{other}</a><a href="/now">{current}</a>""", Home);
