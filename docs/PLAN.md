@@ -253,7 +253,7 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
+| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod check --max-age 7 --budget 40` twice, `iod run --max-age 7 --budget 40` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate`, and a try on the published database |
 | `site.yml` | every push to `main` that changes code, catalog or corrections + manual start | `iod site` → publish the site, from the latest database (no request to municipal websites) |
 

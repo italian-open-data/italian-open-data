@@ -48,9 +48,9 @@ no limit on total size or traffic, and old versions can be deleted.
 
 Two updates never run together: the workflow's `concurrency` group already prevents it.
 
-**A run can last more than 4 hours**, so it also publishes after each long step (survey, discovery, links). A run
-that stops loses only the step it was in; one that ends deletes its partial versions. A version that a check refused stays
-among the files of the run for 7 days.
+**A run can last more than 4 hours**, so it also publishes after each long step: survey, discovery, and each of the
+three parts of the link check. A run that stops loses only the step it was in; one that ends deletes its partial
+versions. A version that a check refused stays among the files of the run for 7 days.
 
 ### Checks before publishing
 
