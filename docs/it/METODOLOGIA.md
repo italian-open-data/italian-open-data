@@ -86,7 +86,8 @@ l'edizione attesa è quindi il 2025; al 31 maggio 2026 era ancora il 2024.
 ## Regole di correttezza
 
 - I comuni di dimensioni diverse **non vengono messi in classifica tra loro**: si confronta un
-  comune con se stesso nel tempo, o con altri della stessa classe dimensionale.
+  comune con se stesso nel tempo, o con altri della stessa classe dimensionale. Un'eccezione, dal 2026-12-23: la
+  pagina principale nomina i tre più alti e i tre più bassi di tutte le dimensioni insieme, ognuno con la sua accanto.
 - Non si confrontano punteggi calcolati con versioni diverse del metodo.
 
 ## Classifiche
@@ -96,11 +97,16 @@ applica le regole qui sopra:
 
 - mette in classifica solo il **punteggio della categoria A**: i dati che ogni comune deve
   pubblicare in "Amministrazione Trasparente", così tutti sono misurati sulla stessa lista;
-- un comune entra quando **tutti i suoi dati di categoria A sono censiti** (nessuno `to_verify`;
-  `unreadable` conta come censito, con 0 punti); fino ad allora il punteggio parziale è mostrato a
-  parte, con il motivo;
+- un comune entra quando il suo punteggio parla di ciò che pubblica, e non della nostra lettura o di una porta
+  chiusa: **una risposta certa per ogni dato di categoria A** (`published` o `missing`), **ogni file controllato** e
+  **almeno metà apribili**. Gli altri mantengono il loro punteggio, e
+  l'[elenco dei comuni](https://italian-open-data.github.io/italian-open-data/it/municipalities/) dice perché sono fuori;
 - una classifica **per classe dimensionale**, e una classe va in classifica solo da 3 comuni
-  confrontabili; a pari punteggio, pari posizione.
+  confrontabili; a pari punteggio, pari posizione;
+- le **regioni** (pagina principale): la media dei loro comuni in classifica, solo se sono almeno 20, con accanto
+  quanti sono;
+- i **tre più bassi** si nominano solo quando una persona ha controllato che i dati mancanti manchino davvero: i loro
+  codici sono in [`catalog/lowest-checked.txt`](../../catalog/lowest-checked.txt).
 - Il metodo, il codice e le osservazioni grezze sono pubblici: chiunque può ricalcolare ogni numero.
 
 ## Limiti noti della v0.2

@@ -48,11 +48,12 @@ Come tenere le raccolte perché sia facile prenderle ed esplorarle.
 La parte più importante e più informativa del progetto: la faccia leggibile della fonte di verità, su cui si
 costruiscono tutti gli altri livelli. Rifatta a ogni aggiornamento.
 
-- **Oggi:** sito bilingue con classifiche, statistiche, motivi, censimento e scoperte.
-- **Resta:** raggruppare e ordinare tutto con un criterio chiaro (Italia → regione → provincia → comune; per
-  dato; per piattaforma; per motivo), pagine leggere (alcune oggi pesano 14 MB: una per regione), una pagina
-  per comune che dica a colpo d'occhio cosa c'è e cosa manca, e i download del traguardo 2.
-- **Limite:** i siti GitHub Pages arrivano a 1 GB (oggi 279 MB).
+- **Oggi:** sito bilingue. La pagina principale dice a colpo d'occhio quanti comuni riusciamo a leggere, quali dati hanno
+  e chi ha il punteggio più alto; l'elenco dei comuni ha un'icona per ogni dato, l'esito della lettura e il motivo, con
+  ricerca e filtri. Poi classifiche, motivi, censimento e scoperte.
+- **Resta:** una pagina per regione, pagine leggere per scoperte (60 MB) e link rotti (20 MB), e i download del
+  traguardo 2. I servizi locali (autobus, rifiuti, parcheggi…) hanno l'icona, ma nessuno li cerca ancora in automatico.
+- **Limite:** i siti GitHub Pages arrivano a 1 GB (660 MB il 23 dicembre).
 
 ## 4. Il gioco
 

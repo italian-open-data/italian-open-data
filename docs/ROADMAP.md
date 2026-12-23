@@ -48,11 +48,12 @@ How to keep the collections so they are easy to get and explore.
 The most important and most informative part of the project: the readable face of the source of truth, which
 every other layer is built on. Rebuilt at every update.
 
-- **Today:** bilingual site with rankings, statistics, reasons, survey and discoveries.
-- **Left:** group and order everything by a clear criterion (Italy → region → province → municipality; by
-  dataset; by platform; by reason), light pages (some weigh 14 MB today: one per region), a page per
-  municipality that says at a glance what is there and what is missing, and the downloads of milestone 2.
-- **Limit:** GitHub Pages sites up to 1 GB (today 279 MB).
+- **Today:** bilingual site. The main page says at a glance how many municipalities we can read, which data they have
+  and who scores highest; the list of the municipalities has an icon for every dataset, the outcome of the reading and
+  the reason, with search and filters. Then rankings, reasons, survey and discoveries.
+- **Left:** a page per region, light pages for discoveries (60 MB) and broken links (20 MB), and the downloads of
+  milestone 2. The local services (buses, waste, parking…) have an icon but nobody searches them automatically yet.
+- **Limit:** GitHub Pages sites up to 1 GB (660 MB on 23 December).
 
 ## 4. The game
 

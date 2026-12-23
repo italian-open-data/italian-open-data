@@ -188,8 +188,10 @@ Plus the census progress and, for every dataset, **concrete actions** that would
 Every run builds a static page (GitHub Pages) with **aggregate statistics** of general interest,
 so nobody has to read records one by one:
 
-- headline numbers: municipalities, census progress, working links, share of machine-readable data;
-- each municipality's indexes, with a note that different sizes are not directly comparable;
+- how many municipalities we can read, in six groups that add up to all of them: read in full, read in part, almost
+  nothing there, they block us, no answer, not read yet;
+- in how many municipalities each dataset opens, with its icon;
+- the three highest and lowest municipalities and regions (rules in [METHODOLOGY.md](METHODOLOGY.md#rankings));
 - how reusable the data is: working links by the format actually found;
 - link health: results of the last check;
 - the datasets most often missing;
@@ -200,9 +202,11 @@ so nobody has to read records one by one:
 
 Alongside it, pages that make everything we hold readable without opening JSON or YAML:
 
+- **the list of the municipalities**: for each, an icon for every dataset it has, how the reading ended, why not
+  everything was read and who must act; search and filters by region, outcome, dataset, reason and size;
 - **one page per municipality**: every dataset with its editions, its files and the result of the
   last check of each link; records proposed by the adapters and not yet reviewed are marked *to review*;
-- **rankings**: the category A score of the municipalities fully researched, one ranking per size
+- **rankings**: the category A score of the municipalities read in full, one ranking per size
   class, where the points are lost, formats and the good examples (rules in
   [METHODOLOGY.md](METHODOLOGY.md#rankings));
 - **the platform survey**, with a filter;

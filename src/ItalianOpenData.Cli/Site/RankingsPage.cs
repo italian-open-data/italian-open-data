@@ -3,14 +3,13 @@ using System.Net;
 using System.Text;
 using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
-using ItalianOpenData.Survey;
 
 namespace ItalianOpenData.Site;
 
 /// <summary>
 /// The rankings page: who publishes best, compared fairly. Only category A counts (the datasets every
-/// municipality must publish in "Amministrazione Trasparente"), only municipalities whose category A has
-/// been researched in full, and only against municipalities of the same size class.
+/// municipality must publish in "Amministrazione Trasparente"), only municipalities read in full whose files
+/// were checked and mostly open (<see cref="Reading.InRankings"/>), and only against municipalities of the same size class.
 /// </summary>
 public static class RankingsPage
 {
@@ -46,16 +45,14 @@ public static class RankingsPage
     ];
 
     /// <summary>One municipality's category A, as the page sees it.</summary>
-    public sealed record Entry(MunicipalityScore Score, double? Value, int Researched, int Total, int Published, int Missing, int? Population)
-    {
-        public bool Comparable => Value is not null && Researched == Total && Total > 0;
-    }
+    public sealed record Entry(MunicipalityScore Score, double? Value, int Researched, int Total, int Published, int Missing, int? Population, bool Comparable);
 
-    public static IReadOnlyList<Entry> Entries(SitePages.Inputs input) =>
-        input.Scores.Municipalities.Select(m =>
+    public static IReadOnlyList<Entry> Entries(SitePages.Inputs input)
+    {
+        var populations = (input.Repository?.Municipalities ?? []).ToDictionary(x => x.Info.IstatCode, x => x.Info.Population?.Value, StringComparer.Ordinal);
+        return input.Scores.Municipalities.Select(m =>
         {
             var a = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
-            var population = input.Repository?.Municipalities.FirstOrDefault(x => x.Info.IstatCode == m.IstatCode)?.Info.Population?.Value;
             return new Entry(
                 m,
                 m.Categories.GetValueOrDefault(Category),
@@ -63,27 +60,27 @@ public static class RankingsPage
                 a.Count,
                 a.Count(d => d.Status == "published"),
                 a.Count(d => d.Status == "missing"),
-                population);
+                populations.GetValueOrDefault(m.IstatCode),
+                input.Readings[m.IstatCode].InRankings);
         }).ToList();
+    }
 
     public static string Page(SitePages.Inputs input)
     {
         var entries = Entries(input);
         var comparable = entries.Where(e => e.Comparable).ToList();
-        var closed = entries.Where(e => e.Score.Access is not null).ToList();
         var b = new StringBuilder();
         SiteLayout.Open(b, L.T("Rankings — Italian Open Data", "Classifiche — Italian Open Data"), L.T("Which municipalities publish their mandatory transparency data best, compared with municipalities of the same size.", "Quali comuni pubblicano meglio i dati obbligatori della trasparenza, confrontati con comuni della stessa dimensione."), "", "rankings.html");
         b.Append($"<h1>{L.T("Rankings", "Classifiche")}</h1>");
         b.Append(L.T(
-            "<p class=\"sub\">Who publishes the data every municipality must publish, how well, and in a way a program can read. The best and the worst, compared fairly: same datasets, same size, full research only.</p>",
-            "<p class=\"sub\">Chi pubblica i dati che ogni comune deve pubblicare, quanto bene, e in modo che un programma possa leggerli. I migliori e i peggiori, confrontati in modo equo: stessi dati, stessa dimensione, solo a censimento completo.</p>"));
+            "<p class=\"sub\">Who publishes the data every municipality must publish, how well, and in a way a program can read. The best and the worst, compared fairly: same datasets, same size, read in full only.</p>",
+            "<p class=\"sub\">Chi pubblica i dati che ogni comune deve pubblicare, quanto bene, e in modo che un programma possa leggerli. I migliori e i peggiori, confrontati in modo equo: stessi dati, stessa dimensione, solo i comuni letti per intero.</p>"));
         var methodology = Doc(input, L.It ? "docs/it/METODOLOGIA.md" : "docs/METHODOLOGY.md");
         b.Append(CultureInfo.InvariantCulture, $"<p class=\"note\">{L.T("Scoring method", "Metodo di punteggio")} v{E(input.Scores.MethodVersion)} · {L.T("reference date", "data di riferimento")} {input.Scores.ReferenceDate:yyyy-MM-dd} · {L.T("how the score is computed", "come si calcola il punteggio")}: <a href=\"{E(methodology)}\">{L.T("methodology", "metodologia")}</a></p>");
 
         // Headline numbers
         b.Append("<div class=\"kpis\">");
-        Kpi(b, L.T("Comparable", "Confrontabili"), L.T($"{comparable.Count} of {entries.Count}", $"{comparable.Count} su {entries.Count}"), L.T("municipalities whose category A is fully researched", "comuni con la categoria A censita per intero"));
-        Kpi(b, L.T("Closed to robots", "Chiusi ai robot"), L.T($"{closed.Count} of {entries.Count}", $"{closed.Count} su {entries.Count}"), L.T("their data cannot be read by a program: 0 points", "i loro dati non sono leggibili da un programma: 0 punti"));
+        Kpi(b, L.T("Comparable", "Confrontabili"), L.T($"{comparable.Count} of {entries.Count}", $"{comparable.Count} su {entries.Count}"), L.T("municipalities read in full, with files that open", "comuni letti per intero, con file che si aprono"));
         foreach (var (key, label, _) in SizeClasses)
         {
             var best = comparable.Where(e => e.Score.SizeClass == key).OrderByDescending(e => e.Value).ThenBy(e => e.Score.Name, StringComparer.Ordinal).FirstOrDefault();
@@ -101,11 +98,8 @@ public static class RankingsPage
             "<li><b>Only category A</b>: the 12 datasets every municipality must publish in “Amministrazione Trasparente” (budgets, payments, staff, public works…). Datasets that depend on local services, or that other bodies publish, are left out: they would not compare like with like.</li>",
             "<li><b>Solo la categoria A</b>: i 12 dati che ogni comune deve pubblicare in “Amministrazione Trasparente” (bilanci, pagamenti, personale, opere pubbliche…). I dati che dipendono dai servizi locali, o che pubblicano altri enti, restano fuori: non si confronterebbero cose uguali.</li>"));
         b.Append(L.T(
-            "<li><b>Only what a program can read</b>: the goal is data anyone can reuse automatically, easily and quickly. A dataset none of whose files a program can open (robots.txt forbids it, an anti-bot page, a server that refuses the connection) scores 0, and so does a whole municipality whose site is closed to robots.</li>",
-            "<li><b>Solo ciò che un programma può leggere</b>: l'obiettivo sono dati che chiunque possa riusare in modo automatico, facile e veloce. Un dato di cui un programma non può aprire nessun file (lo vieta il robots.txt, una pagina anti-bot, un server che rifiuta la connessione) vale 0, e così un intero comune il cui sito è chiuso ai robot.</li>"));
-        b.Append(L.T(
-            "<li><b>Only full research</b>: a municipality enters the ranking once all its category A datasets have been researched (found, confirmed missing, or closed to robots). A partial score could be too kind or too harsh.</li>",
-            "<li><b>Solo a censimento completo</b>: un comune entra in classifica quando tutti i suoi dati di categoria A sono stati censiti (trovati, confermati mancanti o chiusi ai robot). Un punteggio parziale potrebbe essere troppo generoso o troppo severo.</li>"));
+            "<li><b>Only municipalities read in full</b>: a sure answer, found or missing, for all the 12 datasets; every file checked; at least half of them open. Below that, a low score would tell of our reading, or of a closed door, and not of what the municipality publishes.</li>",
+            "<li><b>Solo comuni letti per intero</b>: una risposta certa, trovato o mancante, per tutti i 12 dati; ogni file controllato; almeno metà apribili. Al di sotto, un punteggio basso parlerebbe della nostra lettura, o di una porta chiusa, e non di ciò che il comune pubblica.</li>"));
         b.Append(L.T(
             "<li><b>Only the same size</b>: a town of 2,000 people is not ranked against a city of 150,000.</li>",
             "<li><b>Solo la stessa dimensione</b>: un paese di 2.000 abitanti non va in classifica con una città di 150.000.</li>"));
@@ -124,13 +118,7 @@ public static class RankingsPage
                 continue;
             }
 
-            var closedHere = rows.Count(e => e.Score.Access is not null);
             b.Append(CultureInfo.InvariantCulture, $"<section class=\"card\"><h2>{E(label)}</h2><p class=\"note\">{E(range)} · {L.T($"{rows.Count} comparable", rows.Count == 1 ? "1 confrontabile" : $"{rows.Count} confrontabili")}");
-            if (closedHere > 0)
-            {
-                b.Append(CultureInfo.InvariantCulture, $", {L.T($"of which {closedHere} closed to robots", $"di cui {closedHere} chiusi ai robot")}");
-            }
-
             if (waiting > 0)
             {
                 b.Append(CultureInfo.InvariantCulture, $", {L.T($"{waiting} not yet comparable", $"{waiting} non ancora confrontabili")}");
@@ -139,7 +127,7 @@ public static class RankingsPage
             b.Append("</p>");
             if (rows.Count == 0)
             {
-                b.Append($"<p class=\"empty\">{L.T("No municipality of this size is fully researched yet.", "Nessun comune di questa dimensione è ancora censito per intero.")}</p></section>");
+                b.Append($"<p class=\"empty\">{L.T("No municipality of this size is read in full yet.", "Nessun comune di questa dimensione è ancora letto per intero.")}</p></section>");
                 continue;
             }
 
@@ -151,29 +139,6 @@ public static class RankingsPage
 
             Ranking(b, rows, ranked);
             b.Append("</section>");
-        }
-
-        // Closed to robots
-        if (closed.Count > 0)
-        {
-            b.Append($"<section class=\"card\"><h2>{L.T("Closed to robots", "Chiusi ai robot")}</h2>");
-            b.Append(L.T(
-                $"<p class=\"note\">{closed.Count} of {entries.Count} municipalities do not let a program read their website or their Amministrazione trasparente. We never get around a block: their data score 0 until they open, and the next survey reads them again.</p>",
-                $"<p class=\"note\">{closed.Count} comuni su {entries.Count} non lasciano leggere a un programma il sito o l'Amministrazione trasparente. Non aggiriamo mai un blocco: i loro dati valgono 0 finché non aprono, e il censimento successivo li rilegge.</p>"));
-            b.Append("<div class=\"bars\">");
-            var reasons = closed.GroupBy(e => e.Score.Access!.Reason).OrderByDescending(g => g.Count()).ThenBy(g => g.Key, StringComparer.Ordinal).ToList();
-            var most = reasons.Max(g => g.Count());
-            foreach (var g in reasons)
-            {
-                var names = string.Join(", ", g.Select(e => e.Score.Name).Order(StringComparer.Ordinal));
-                b.Append(CultureInfo.InvariantCulture, $"<div class=\"row\" tabindex=\"0\" data-tip=\"{E(names)}\"><span class=\"name\">{E(L.AccessReason(g.Key))}</span>");
-                b.Append(CultureInfo.InvariantCulture, $"<span><span class=\"bar\" style=\"display:block;width:{Width(100.0 * g.Count() / most)}%\"></span></span><span class=\"fig\">{g.Count()}</span></div>");
-            }
-
-            b.Append("</div>");
-            b.Append(L.T(
-                "<p class=\"note\">What would change it: allowing automated clients in robots.txt (with a reasonable pace), serving the pages without anti-bot challenges, and accepting connections from data-centre addresses. A platform vendor can do it for all its municipalities at once.</p></section>",
-                "<p class=\"note\">Cosa cambierebbe le cose: consentire i client automatici nel robots.txt (con un ritmo ragionevole), servire le pagine senza verifiche anti-bot e accettare le connessioni dagli indirizzi dei data center. Un fornitore di piattaforma può farlo per tutti i suoi comuni in una volta.</p></section>"));
         }
 
         // Where points are lost
@@ -192,44 +157,20 @@ public static class RankingsPage
         Champions(b, entries);
         b.Append("</section>");
 
-        // Not yet comparable
-        var others = entries.Where(e => !e.Comparable).OrderByDescending(e => e.Researched).ThenBy(e => e.Score.Name, StringComparer.Ordinal).ToList();
-        if (others.Count > 0)
+        // Not in the rankings: the list of the municipalities says why, one by one
+        var others = entries.Count - comparable.Count;
+        if (others > 0)
         {
-            b.Append($"<section class=\"card\"><h2>{L.T("Not yet comparable", "Non ancora confrontabili")}</h2>");
+            b.Append(CultureInfo.InvariantCulture, $"<section class=\"card\"><h2>{L.T("Not in the rankings", "Fuori classifica")}</h2><p>");
             b.Append(L.T(
-                "<p class=\"note\">The partial score counts only the datasets researched so far: it is shown for information, not for ranking.</p>",
-                "<p class=\"note\">Il punteggio parziale conta solo i dati censiti finora: è mostrato per informazione, non per la classifica.</p>"));
-            b.Append($"<div class=\"table-wrap\"><table><thead><tr><th>{L.T("Municipality", "Comune")}</th><th>{L.T("Size", "Dimensione")}</th><th class=\"num\">{L.T("Researched", "Censiti")}</th><th class=\"num\">{L.T("Partial score", "Punteggio parziale")}</th><th>{L.T("Why", "Perché")}</th></tr></thead><tbody>");
-            foreach (var e in others)
-            {
-                b.Append(CultureInfo.InvariantCulture, $"<tr><td><a href=\"{SitePages.MunicipalityFile(e.Score.IstatCode)}\">{E(e.Score.Name)}</a></td><td>{E(L.Size(e.Score.SizeClass))}</td>");
-                b.Append(CultureInfo.InvariantCulture, $"<td class=\"num nowrap\">{e.Researched} / {e.Total}</td><td class=\"num sub\">{Num(e.Value)}</td><td>{E(Why(input, e))}</td></tr>");
-            }
-
-            b.Append("</tbody></table></div></section>");
+                $"{L.N(others, "#,0")} municipalities: they block us, do not answer, have not been read in full yet, or have files that do not open. <a href=\"municipalities/index.html\">The list says why, one by one</a>.",
+                $"{L.N(others, "#,0")} comuni: ci bloccano, non rispondono, non sono ancora letti per intero, o hanno file che non si aprono. <a href=\"municipalities/index.html\">L'elenco dice il perché, uno per uno</a>."));
+            b.Append("</p></section>");
         }
 
         b.Append(CultureInfo.InvariantCulture, $"<section class=\"card\"><h2>{L.T("Download", "Scarica")}</h2><p>{L.T("The numbers on this page come from", "I numeri di questa pagina vengono da")} {SiteGenerator.DatabaseLink(input.RepositoryUrl)}, {L.T("which holds every score dataset by dataset, with the actions that would raise it (table score).", "che contiene ogni punteggio dato per dato, con le azioni che lo alzerebbero (tabella score).")}</p></section>");
         SiteLayout.Close(b);
         return b.ToString();
-    }
-
-    /// <summary>Why a municipality is not comparable yet, in words a reader can act on.</summary>
-    public static string Why(SitePages.Inputs input, Entry e)
-    {
-        var left = e.Total - e.Researched;
-        var survey = input.Survey?.Municipalities.FirstOrDefault(x => x.IstatCode == e.Score.IstatCode);
-        var platform = survey?.TransparencyPlatform is { } id
-            ? input.Platforms?.Platforms.FirstOrDefault(p => p.Kind == PlatformKind.Transparency && p.Id == id)
-            : null;
-        var still = L.T($"{left} of {e.Total} datasets still to research", $"{left} dati su {e.Total} ancora da censire");
-        if (platform is not null && platform.Adapter != AdapterStatus.Available)
-        {
-            return L.T($"{still}: no automatic reader yet for its platform ({platform.Name})", $"{still}: ancora nessun lettore automatico per la sua piattaforma ({platform.Name})");
-        }
-
-        return L.T($"{still} by hand", $"{still} a mano");
     }
 
     private static void Ranking(StringBuilder b, List<Entry> rows, bool ranked)
@@ -247,19 +188,8 @@ public static class RankingsPage
             }
 
             var population = e.Population is { } p ? $"{L.N(p, "#,0")} {L.T("inhabitants", "abitanti")}" : "";
-            string tip;
-            if (e.Score.Access is { } access)
-            {
-                population += $" · {L.T("closed to robots", "chiuso ai robot")}: {L.AccessReason(access.Reason)}";
-                tip = $"{e.Score.Name}: {Num(e.Value)} / 100 · " + L.T(
-                    $"{L.AccessScope(access.Scope)} cannot be read by a program ({L.AccessReason(access.Reason)})",
-                    $"{L.AccessScope(access.Scope)} non è leggibile da un programma ({L.AccessReason(access.Reason)})");
-            }
-            else
-            {
-                tip = $"{e.Score.Name}: {Num(e.Value)} / 100 · " + L.T($"{e.Published} of {e.Total} published, {e.Missing} missing", $"{e.Published} su {e.Total} pubblicati, {e.Missing} mancanti") + " · "
-                    + string.Join(" · ", ComponentShares(e).Select(c => $"{c.Label} {Pct(c.Share)}"));
-            }
+            var tip = $"{e.Score.Name}: {Num(e.Value)} / 100 · " + L.T($"{e.Published} of {e.Total} published, {e.Missing} missing", $"{e.Published} su {e.Total} pubblicati, {e.Missing} mancanti") + " · "
+                + string.Join(" · ", ComponentShares(e).Select(c => $"{c.Label} {Pct(c.Share)}"));
             b.Append(CultureInfo.InvariantCulture, $"<li class=\"row\" tabindex=\"0\" data-tip=\"{E(tip)}\">");
             b.Append(ranked ? string.Create(CultureInfo.InvariantCulture, $"<span class=\"pos{(position <= 3 ? " top" : "")}\">{position}</span>") : "<span class=\"pos\"></span>");
             b.Append(CultureInfo.InvariantCulture, $"<span class=\"name\"><a href=\"{SitePages.MunicipalityFile(e.Score.IstatCode)}\">{E(e.Score.Name)}</a><small>{E(population)}</small><span class=\"mbar\" style=\"width:{Width(e.Value ?? 0)}%\"></span></span>");

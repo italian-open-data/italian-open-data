@@ -12,7 +12,7 @@ namespace ItalianOpenData.Site;
 
 /// <summary>
 /// Builds the static GitHub Pages site: the page of aggregate statistics, the pages of <see cref="SitePages"/> and the raw data files.
-/// No JavaScript framework and no external assets: the page works offline and loads instantly.
+/// No JavaScript framework and nothing from other sites: the pages work offline and load instantly.
 /// </summary>
 public static class SiteGenerator
 {
@@ -64,8 +64,8 @@ public static class SiteGenerator
         {
             L.Set(code);
             var folder = L.Folder(code);
-            Save(folder + "index.html", Page(aggregates, input.RepositoryUrl, input.Repository?.Catalog));
-            Save(folder + "municipalities/index.html", SitePages.MunicipalityList(input));
+            Save(folder + "index.html", Page(aggregates, input));
+            Save(folder + "municipalities/index.html", MunicipalitiesPage.Page(input));
             foreach (var m in input.Scores.Municipalities)
             {
                 Save(folder + SitePages.MunicipalityFile(m.IstatCode), SitePages.Municipality(input, m));
@@ -80,6 +80,7 @@ public static class SiteGenerator
 
         L.Set("en");
         Save(".nojekyll", "");
+        Save(SiteLayout.StyleSheet, SiteLayout.Css + "\n");
 
         Save("data/aggregates.json", JsonSerializer.Serialize(aggregates, AppJsonContext.Default.Aggregates) + "\n");
         // Scores, links, discoveries and history are not copied here: with all of Italy they would take the site past
@@ -92,55 +93,23 @@ public static class SiteGenerator
         return written;
     }
 
-    /// <summary>A folder of the repository, as a link when its address is known.</summary>
     /// <summary>A link to the latest version of the database, on GitHub Releases (docs/STORAGE.md).</summary>
     internal static string DatabaseLink(string? repositoryUrl) =>
         repositoryUrl is null ? $"<code>{DatabaseBuilder.FileName}</code>" : $"<a href=\"{E(repositoryUrl)}/releases/latest/download/{DatabaseBuilder.FileName}.gz\">{DatabaseBuilder.FileName}.gz</a>";
 
-    public static string Page(Aggregates a, string? repositoryUrl, Catalog? catalog = null)
+    public static string Page(Aggregates a, SitePages.Inputs input)
     {
+        var repositoryUrl = input.RepositoryUrl;
+        var catalog = input.Repository?.Catalog;
         var b = new StringBuilder();
         var data = L.Shared("") + "data/";
-        SiteLayout.Open(b, L.T("Italian Open Data — statistics", "Italian Open Data — statistiche"), L.T("How Italian municipalities publish open data: availability, formats, timeliness and what is missing.", "Come i comuni italiani pubblicano i dati aperti: disponibilità, formati, tempestività e cosa manca."), "", "index.html");
+        SiteLayout.Open(b, L.T("Italian Open Data — the data of Italian municipalities", "Italian Open Data — i dati dei comuni italiani"), L.T("How many Italian municipalities publish their data, which data, and what is closed or missing.", "Quanti comuni italiani pubblicano i loro dati, quali dati, e cosa è chiuso o manca."), "", "index.html");
         b.Append("<h1>Italian Open Data</h1>");
         b.Append(L.T(
             "<p class=\"sub\">An independent, citizen-built index of the public data published by Italian municipalities: what exists, where it is, in what state, and what is missing. Data count only if a program can read them.</p>",
             "<p class=\"sub\">Un indice indipendente, costruito da cittadini, dei dati pubblici dei comuni italiani: cosa esiste, dove si trova, in che stato è e cosa manca. Un dato conta solo se un programma riesce a leggerlo.</p>"));
+        Overview.Write(b, input);
         var checkedAt = a.LinksCheckedAt is { } c ? c.UtcDateTime.ToString("yyyy-MM-dd HH:mm 'UTC'", CultureInfo.InvariantCulture) : L.T("never", "mai");
-        b.Append($"<p class=\"note\">{L.T("Scoring method", "Metodo di punteggio")} v{E(a.MethodVersion)} · {L.T("catalog", "catalogo")} v{E(a.CatalogVersion)} · {L.T("reference date", "data di riferimento")} {a.ReferenceDate:yyyy-MM-dd} · {L.T("links checked", "link controllati")} {checkedAt}</p>");
-
-        // Headline numbers
-        var working = a.LinksTotal == 0 ? (double?)null : 100.0 * a.LinksWorking / a.LinksTotal;
-        var machine = a.LinksWorking == 0 ? (double?)null : 100.0 * a.FormatClasses.GetValueOrDefault("machine_readable") / a.LinksWorking;
-        b.Append("<div class=\"kpis\">");
-        Kpi(b, L.T("Municipalities", "Comuni"), a.Municipalities.ToString(CultureInfo.InvariantCulture), L.T($"{a.DatasetsInCatalog} datasets expected each", $"{a.DatasetsInCatalog} dati attesi per ciascuno"));
-        var closed = a.MunicipalityScores.Count(m => m.Access is not null);
-        Kpi(b, L.T("Closed to robots", "Chiusi ai robot"), $"{closed}", L.T($"of {a.Municipalities} municipalities: their data score 0", $"comuni su {a.Municipalities}: i loro dati valgono 0"));
-        Kpi(b, L.T("Census progress", "Censimento"), Pct(a.CensusProgress), L.T($"{a.Published} published · {a.Missing} missing · {a.Unreadable} closed to robots · {a.ToVerify} to research", $"{a.Published} pubblicati · {a.Missing} mancanti · {a.Unreadable} chiusi ai robot · {a.ToVerify} da censire"));
-        Kpi(b, L.T("Working links", "Link funzionanti"), Pct(working), L.T($"{a.LinksWorking} of {a.LinksTotal} checked", $"{a.LinksWorking} su {a.LinksTotal} controllati"));
-        Kpi(b, L.T("Machine-readable", "Leggibili da macchina"), Pct(machine), L.T("share of working links", "quota dei link funzionanti"));
-        b.Append("</div>");
-
-        // Municipalities: meter list per index
-        b.Append($"<section class=\"card\"><h2>{L.T("Municipalities", "Comuni")}</h2>");
-        b.Append(L.T(
-            "<p class=\"note\">Municipalities of different size are not directly comparable: compare each with itself over time, or with municipalities of the same size (see the <a href=\"rankings.html\">rankings</a>).</p>",
-            "<p class=\"note\">Comuni di dimensioni diverse non sono direttamente confrontabili: confronta ciascuno con se stesso nel tempo, o con comuni della stessa dimensione (vedi le <a href=\"rankings.html\">classifiche</a>).</p>"));
-        b.Append($"<div class=\"table-wrap\"><table><thead><tr><th>{L.T("Municipality", "Comune")}</th><th>{L.T("Size", "Dimensione")}</th><th>{L.T("Publication index", "Indice di pubblicazione")}</th><th>{L.T("Coverage index", "Indice di copertura")}</th><th>{L.T("Census", "Censimento")}</th><th class=\"num\">Link</th></tr></thead><tbody>");
-        foreach (var m in a.MunicipalityScores.OrderBy(m => m.Name, StringComparer.Ordinal))
-        {
-            var access = m.Access is { } x ? $"<br><span class=\"badge st-unreadable\">{E(L.T("closed to robots", "chiuso ai robot"))}: {E(L.AccessReason(x.Reason))}</span>" : "";
-            b.Append($"<tr><td><a href=\"{SitePages.MunicipalityFile(m.IstatCode)}\">{E(m.Name)}</a><br><small class=\"sub\">{E(m.Province)} · ISTAT {E(m.IstatCode)}</small>{access}</td><td>{E(L.Size(m.SizeClass))}</td>");
-            Meter(b, m.PublicationIndex, $"{m.Name}: {L.T("publication index", "indice di pubblicazione")}", "/ 100");
-            Meter(b, m.CoverageIndex, $"{m.Name}: {L.T("coverage index", "indice di copertura")}", "%");
-            Meter(b, m.CensusProgress, $"{m.Name}: {L.T("census progress", "avanzamento del censimento")}", "%");
-            b.Append($"<td class=\"num\">{m.LinksWorking} / {m.LinksTotal}</td></tr>");
-        }
-
-        b.Append("</tbody></table></div>");
-        b.Append(L.T(
-            "<p class=\"note\"><b>Publication index</b>: how well the municipality publishes the data it is responsible for. <b>Coverage index</b>: share of researched datasets a citizen can find somewhere. <b>Census</b>: share of the catalog researched so far. <b>Closed to robots</b>: the website, or its Amministrazione trasparente, does not let programs read it, so its data score 0.</p></section>",
-            "<p class=\"note\"><b>Indice di pubblicazione</b>: quanto bene il comune pubblica i dati di cui è responsabile. <b>Indice di copertura</b>: quota dei dati censiti che un cittadino trova da qualche parte. <b>Censimento</b>: quota del catalogo già censita. <b>Chiuso ai robot</b>: il sito, o la sua Amministrazione trasparente, non si lascia leggere dai programmi, quindi i suoi dati valgono 0.</p></section>"));
 
         // Formats of working links
         b.Append($"<section class=\"card\"><h2>{L.T("How reusable is the data?", "Quanto sono riusabili i dati?")}</h2><p class=\"note\">{L.T("Working links by the format actually found in the file, not the one declared.", "Link funzionanti per formato realmente trovato nel file, non quello dichiarato.")}</p>");
@@ -209,9 +178,12 @@ public static class SiteGenerator
         b.Append("</section>");
 
         // Trend
-        b.Append($"<section class=\"card\"><h2>{L.T("Publication index over time", "Indice di pubblicazione nel tempo")}</h2>");
-        TrendChart(b, a);
-        b.Append("</section>");
+        if (a.PublicationIndexHistory.Count > 0)
+        {
+            b.Append($"<section class=\"card\"><h2>{L.T("Publication index over time", "Indice di pubblicazione nel tempo")}</h2>");
+            TrendChart(b, a);
+            b.Append("</section>");
+        }
 
         // Data and footer
         b.Append($"<section class=\"card\"><h2>{L.T("Download the data", "Scarica i dati")}</h2><p>{L.T("Everything on this page is open data (CC BY 4.0):", "Tutto ciò che è in questa pagina è un dato aperto (CC BY 4.0):")}</p><ul>");
@@ -223,7 +195,7 @@ public static class SiteGenerator
             b.Append($"<li><a href=\"{E(repositoryUrl)}\">{L.T("The repository", "Il repository")}</a> — {L.T("the catalog, the corrections of people and the source code", "il catalogo, le correzioni delle persone e il codice sorgente")}</li>");
         }
 
-        b.Append("</ul></section>");
+        b.Append($"</ul><p class=\"note\">{L.T("Scoring method", "Metodo di punteggio")} v{E(a.MethodVersion)} · {L.T("catalog", "catalogo")} v{E(a.CatalogVersion)} · {L.T("reference date", "data di riferimento")} {a.ReferenceDate:yyyy-MM-dd} · {L.T("links checked", "link controllati")} {checkedAt}</p></section>");
         SiteLayout.Close(b);
         return b.ToString();
     }
@@ -304,22 +276,6 @@ public static class SiteGenerator
         }
 
         b.Append("</svg></div>");
-    }
-
-    private static void Kpi(StringBuilder b, string label, string value, string detail) =>
-        b.Append($"<div class=\"kpi\"><div class=\"label\">{E(label)}</div><div class=\"value\">{E(value)}</div><div class=\"detail\">{E(detail)}</div></div>");
-
-    private static void Meter(StringBuilder b, double? value, string name, string unit)
-    {
-        if (value is null)
-        {
-            b.Append($"<td><div class=\"meter\" tabindex=\"0\" data-tip=\"{E(name)}: {L.T("not assessed yet", "non ancora valutato")}\"><div class=\"track\" style=\"background:var(--grid)\"></div><span class=\"fig\">–</span></div></td>");
-            return;
-        }
-
-        var text = L.N(value.Value, "0.#");
-        var raw = value.Value.ToString("0.#", CultureInfo.InvariantCulture);
-        b.Append($"<td><div class=\"meter\" tabindex=\"0\" data-tip=\"{E(name)}: {text} {E(unit)}\" role=\"meter\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"{raw}\" aria-label=\"{E(name)}\"><div class=\"track\"><div class=\"fill\" style=\"width:{F(Math.Clamp(value.Value, 0, 100))}%\"></div></div><span class=\"fig\">{text}</span></div></td>");
     }
 
     private static void Bar(StringBuilder b, string label, string? help, int count, int max, int total)

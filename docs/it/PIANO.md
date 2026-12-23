@@ -198,8 +198,11 @@ In più l'avanzamento del censimento e, per ogni dato, le **azioni concrete** ch
 A ogni giro viene generata una pagina statica (GitHub Pages) con **statistiche aggregate** di
 interesse generale, senza dover leggere le schede una per una:
 
-- i numeri principali: comuni, avanzamento del censimento, link funzionanti, quota di dati leggibili da macchina;
-- gli indici di ogni comune, con l'avvertenza che comuni di dimensioni diverse non sono confrontabili;
+- quanti comuni riusciamo a leggere, in sei gruppi che insieme li contano tutti: letti per intero, letti in parte,
+  quasi nulla, ci bloccano, non rispondono, non ancora letti;
+- in quanti comuni si apre ogni dato, con la sua icona;
+- i tre comuni e le tre regioni con il punteggio più alto e più basso (regole in
+  [METODOLOGIA.md](METODOLOGIA.md#classifiche));
 - quanto sono riutilizzabili i dati: i link funzionanti per formato realmente trovato;
 - lo stato dei link: esito dell'ultimo controllo;
 - i dati che mancano più spesso;
@@ -210,9 +213,11 @@ interesse generale, senza dover leggere le schede una per una:
 
 Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o YAML:
 
+- **l'elenco dei comuni**: per ognuno, un'icona per ogni dato che ha, com'è finita la lettura, perché non si è letto
+  tutto e chi deve agire; ricerca e filtri per regione, esito, dato, motivo e dimensione;
 - **una pagina per comune**: ogni dataset con le sue edizioni, i file e l'esito dell'ultimo controllo
   di ogni link; le schede proposte dagli adattatori e non ancora riviste sono segnate *to review*;
-- **le classifiche**: il punteggio di categoria A dei comuni censiti per intero, una classifica per
+- **le classifiche**: il punteggio di categoria A dei comuni letti per intero, una classifica per
   classe dimensionale, dove si perdono i punti, i formati e i buoni esempi (regole in
   [METODOLOGIA.md](METODOLOGIA.md#classifiche));
 - **il censimento delle piattaforme**, con un filtro;
