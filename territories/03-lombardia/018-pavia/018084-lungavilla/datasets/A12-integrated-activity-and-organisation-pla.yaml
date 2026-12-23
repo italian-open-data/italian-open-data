@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lungavilla"
+landing_page: https://www.comune.lungavilla.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/delibera-gc-18-del-30-03-2026-489130-31-1277-624709b9153022bf8bcf29e79afb8a2e
+        declared_format: PDF
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/p-i-a-o-2026-2028-489131-31-1277-73eb64ef89ad530a7ec33838f6600319
+        declared_format: PDF
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/aggiornamento-sottosezione-3-3-piano-triennale-dei-fabbisogni-del-personale-deliberazione-gc-44-d-526213-31-1277-2ff3deea129b77b7d774af43b6deeb0e
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/delibera-gc-n-14-del-28-03-2025-478729-31-1277-91e98b906e89e13019d193a4aae31345
+        declared_format: PDF
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/piao-2025-2027-478730-31-1277-ff4a87e388e0ee08dfded5d2c21c258d
+        declared_format: PDF
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/delibera-gc-n-14-del-28-03-2025-435040-31-1277-cceee747a2a4081e4c75cda1969f64a3
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/delibera-di-giunta-n-12-del-12-04-2024-375315-31-1277-5042bcd57056003459810583024076b3
+        declared_format: PDF
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2024-2026-375316-31-1277-c4da1e8454281fa77ca9838c0df4ce83
+        declared_format: PDF
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/delibera-di-giunta-n-12-del-12-04-2024-375321-31-1277-0f12a3cfce1ab176b17a7e9f20bc7b4e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

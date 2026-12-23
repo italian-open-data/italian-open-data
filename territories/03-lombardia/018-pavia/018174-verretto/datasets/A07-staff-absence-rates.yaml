@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Verretto"
+landing_page: https://www.comune.verretto.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/gennaio-476554-31-1278-263233ca35853738028211091b216d12
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/febbraio-479029-31-1278-bd0d0fc5a98b3dd31b372fec983da919
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/marzo-483392-31-1278-440cc855a68899bc9470a6367144209e
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/gennaio-422988-31-1278-6cfea12ddb10494166487819d537ce45
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/febbraio-425922-31-1278-ff167be3da444f65abf11d7defa88437
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/marzo-430339-31-1278-55414e6ddcb1e6f7f999bc00f782b33c
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/gennaio-362449-31-1278-193c6d9e35272d61e7af916698b40ceb
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/febbraio-366338-31-1278-14befe87e94187fcfc28d8455af34cb8
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/marzo-370204-31-1278-d274ddefbd3432b17c9ec01ad554248b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

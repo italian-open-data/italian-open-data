@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Liscate"
 landing_page: https://www.comune.liscate.mi.it/trasparenza/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2024/05/Delibera-Consiglio-Comunale-n.-4-del-27.04.2026-Approvazione-del-rendiconto-di-gestione-anno-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2024/05/RENDICONTO-DI-GESTIONE-ANNO-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2024/05/SPESE-RAPPRESENTANZA-ANNO-2025-LISCATE.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2024/05/DELIBERA-rendiconto_Num_6_Delibera-originale.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2024/05/Delibera-di-Giunta-n.-23-del-20.03.2025-Approvazione-schema-rendiconto-di-gestione-anno-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2024/05/DELIBERA_Num_3-del-23-040-2024-Approvazione-rendiconto-gestione-2023.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2023/05/DELIBERA_Num_17__Allegato1_Debiti-Fuori-Bilancio-Liscate1.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2023/05/DELIBERA_Num_17__Allegato2_assenza-contenziosi-Liscate-.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2023/05/DELIBERA_Num_17__Allegato3_CONTO-DI-BILANCIO_2022-3.pdf
+        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-23
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sannazzaro De' Burgondi"
+landing_page: https://www.comune.sannazzarodeburgondi.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/dati-sui-pagamenti-3-trimestre-2026-519453-31-1361-a227597cb556a285ac32089546f7fa24
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/dati-sui-pagamenti-2-trimestre-2026-503239-31-1361-30218528e4058691c737f9b14d17355c
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.sannazzarodeburgondi.pv.it/it-it/download/dati-sui-pagamenti-1-trimestre-2026-484578-31-1361-635440312d656b4a82f5b7ab9811ce69
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bosnasco"
+landing_page: https://www.comune.bosnasco.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/tempestivita-pagamenti-4-trim-2025-475285-31-1587-75d6bf2ba9f81125558b23fd3c6f4ef7
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/tempestivita-pagamenti-3-trim-2025-475284-31-1587-31828f53a986e22fdd5d62381a00eb05
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/tempestivita-pagamenti-2-trim-2025-475283-31-1587-3bf265c918e34810818899e1aa371f43
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

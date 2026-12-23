@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Val di Nizza"
+landing_page: https://www.comune.valdinizza.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim1-xls-495412-31-1704-ab0fa770157a50f7cca4b3549e1d58d0
+        declared_format: XLS
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim4-xls-495407-31-1704-06dd68d3bf2ccfd327bdc9ad13bdbd3b
+        declared_format: XLS
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim3-xls-495406-31-1704-10cbe8fe3a8e8a18636eac32a05c3f02
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

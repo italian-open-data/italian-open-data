@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vezza d'Oglio"
+landing_page: https://www.comune.vezza-d-oglio.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDrqcXqU627cfC1wtaom3fKrvhs8WbNEuNqSXZJN3tgzIg%3d%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcwKrci4kNI8dpzuV0kBJ7dHhpQiIotMDR86R73EA2kMUQeGI8efpBb
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U239FDA%2bPgv5t1%2b6%2fbgeJSYCCfsWC9iKJp%2bSVbOIQ%2fYdqfB9afsk0w%3d%3d
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

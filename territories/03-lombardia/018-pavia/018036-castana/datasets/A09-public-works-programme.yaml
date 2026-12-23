@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castana"
+landing_page: https://www.comune.castana.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.castana.pv.it/it-it/download/triennale-2024-2026-oo-pp-396525-31-1575-0fafd1adc7fc2c37f503ec74ca342de7
+        declared_format: PDF
+      - url: https://www.comune.castana.pv.it/it-it/download/triennale-2024-2026-oo-pp-aggiornamento-maggio-2024-396526-31-1575-a864bfda636a740e514f4f832433cedf
+        declared_format: PDF
+      - url: https://www.comune.castana.pv.it/it-it/download/triennale-2024-2026-serivizi-e-forniture-396524-31-1575-3bce4caf3a0b0ab716b28ecb2c3ecd7d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.castana.pv.it/it-it/download/biennale-2023-2024-serivizi-e-forniture-396522-31-1575-f9bf459331ec0cf456092493ac9700cb
+        declared_format: PDF
+      - url: https://www.comune.castana.pv.it/it-it/download/triennale-2023-2025-oo-pp-396523-31-1575-206f0362e49c0a1553210c17678f8e04
+        declared_format: PDF
+      - url: https://www.comune.castana.pv.it/it-it/download/interventi-per-la-resilienza-la-valorizzazione-del-territorio-e-l-efficienza-energetica-dei-comuni-305250-31-1575-505012ef99512b80f2f1edbb9c3ce37c
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.castana.pv.it/it-it/download/triennale-2022-2024-oo-oo-aggiornato-396521-31-1575-465d31af4abcfb3a8b1243513012f8e1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

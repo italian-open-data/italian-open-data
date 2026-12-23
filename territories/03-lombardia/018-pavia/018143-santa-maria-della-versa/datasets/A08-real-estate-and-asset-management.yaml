@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Maria della Versa"
+landing_page: https://www.comune.santa-maria-della-versa.pv.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/piano-delle-alienazioni-2024-2026-377436-31-1340-3be932be9567d2fefda4a8e20f0bbf8c
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/piano-delle-alienazioni-2023-2025-377435-31-1340-120123a4ae2649e907323d00af3ed81c
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/piano-delle-alienazioni-2022-2024-377433-31-1340-1e2b30b1e55da399468feecc97a02385
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 22 more publications whose title gives no period, e.g. 'ESITO DI GARA · ALIENAZIONE IMMOBILE DEL PATRIMONIO COMUNALE: porzione di strada vicinale in LOC. SASSEO'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

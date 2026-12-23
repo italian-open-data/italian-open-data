@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-23T03:38:55+00:00",
+  "generated_at": "2026-12-23T07:01:11+00:00",
   "reference_date": "2026-12-23",
-  "links_checked_at": "2026-12-23T03:39:06+00:00",
+  "links_checked_at": "2026-12-23T07:01:19+00:00",
   "municipalities": [
     {
       "istat_code": "112001",
@@ -14525,7 +14525,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: Unable to read data from the transport connection: Connection reset by peer.",
-        "surveyed_at": "2026-12-22T21:31:20+00:00"
+        "surveyed_at": "2026-12-23T04:52:26+00:00"
       },
       "links_total": 0,
       "links_working": 0,

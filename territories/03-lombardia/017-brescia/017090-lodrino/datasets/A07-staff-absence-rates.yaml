@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lodrino"
+landing_page: https://www.comune.lodrino.bs.it/Amministrazione-Trasparente/Personale/Tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1367/28935/10/8e666de822a46775b894b256381a58dc.pdf/file/ASSENZEGENNAIO2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1367/28935/10/0b833aaac37974efaec054865bad1c37.pdf/file/ASSENZEFEBBRAIO2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1367/28935/10/1d84d1c38c6f296c15c4f2c045198332.pdf/file/ASSENZEMARZO2026.pdf
+        declared_format: PDF
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1254/25347/15/1b2dc58e9f81541b75cf5137c7c4348f.pdf/file/ASSENZEGENNAIO2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1254/25347/15/f57fb0d962e75535d4593e39820a2a68.pdf/file/ASSENZEFEBBRAIO2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1254/25347/15/a00e52caf1986fcfc3983f52960e0789.pdf/file/ASSENZEMARZO2025.pdf
+        declared_format: PDF
+  - period: "2024-Q1"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/927/17911/14/2d2bf7870084658ec34b4fa4b57f5f1f.pdf/file/FEBBRAIO%2B2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/927/17911/14/2c8fa2d60dacf8841e68e12a6f041a15.pdf/file/MARZO%2B2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/927/17911/14/7da62b761ddbafa0f4ecd22c02a71ca5.pdf/file/ASSENZEAPRILE2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

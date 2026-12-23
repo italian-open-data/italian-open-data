@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Badia Pavese"
+landing_page: https://www.comune.badiapavese.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021-Q4"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/dati-pagamento-2021-xls-340536-31-1560-e9292fe9957f03b490468ceb3c9455fd
+        declared_format: XLS
+  - period: "2020-Q4"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/dati-pagamento-2020-xls-340537-31-1560-63a12d4f69b7a6c792d7270de0ac2062
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'DATI PAGAMENTI AL 31.05.2022.xls'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

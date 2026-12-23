@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Predore"
+landing_page: https://www.comune.predore.bg.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLNIcDOUIKjFy5KE1E367LgA1AZjBnrLaa88bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLNIcDOUIKjFy5KE1E367LgAvQ523YV3zQeEsqWst%2fgbaw%3d%3d
+        declared_format: XLS
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLPU84XRKuEqaEmBo6cOXilMmuiqOxvBmU3JzQAjC969Zg%3d%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcFZQFAPaSh%2fDaYDdYeRsVNC7VKLv6gdm3JqN1nsou4nkNeHLGsMgLJzvzQjzV9Pl%2bEsqWst%2fgbaw%3d%3d
+        declared_format: XLS
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcFZQFAPaSh%2fDaYDdYeRsVNUW7qbZd8DOhv6aqGPsJQkKdBp4VZOFOFDq3aPVzP%2b554eF15Rg55qQ%3d%3d
+        declared_format: XLS
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpXSqUvCAQa1CPna5%2bawgA1BOLdsdyn%2frwfXQiemDTIPYLeWEXm%2bGwX5
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcQljoHZMJ8hDaYDdYeRsVNC7VKLv6gdm3JqN1nsou4nkNeHLGsMgLJzvzQjzV9Pl%2frpq25A3G17A%3d%3d
+        declared_format: XLS
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcQljoHZMJ8hDaYDdYeRsVNUW7qbZd8DOhv6aqGPsJQkKdBp4VZOFOFDq3aPVzP%2b554eF15Rg55qQ%3d%3d
+        declared_format: XLS
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=AM1faliv1%2fIGVF9RCjvxoiy8Ffrmzk1q9pC%2bJQ1aP7i3lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

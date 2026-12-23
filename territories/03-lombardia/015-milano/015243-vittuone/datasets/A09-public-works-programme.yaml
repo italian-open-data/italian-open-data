@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vittuone"
+landing_page: https://comune.vittuone.mi.it/amministrazione-trasparente/sezioni/603834-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4894508/SCHEDA-E-triennale-lavori-2026-2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4894507/SCHEDA-B-triennale-lavori-2026-2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4894506/SCHEDA-C-triennale-lavori-2026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4060892/SCHEDA-I-TRIENNALE-servizi-forniture-biennale-2025-2027.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4060891/SCHEDA-G-TRIENNALE-servizi-forniture-biennale-2025-2027.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4060890/SCHEDA-H--TRIENNALE-servizi-forniture-biennale-2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3273157/scheda-g-triennale.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3273156/scheda-I-triennale-.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3273155/scheda-h-triennale.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

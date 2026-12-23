@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casanova Lonati"
+landing_page: https://www.comune.casanovalonati.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-relativo-all-anno-2025-4-trimestre-478657-31-1571-011f9b701639057e844401b4829864ad
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-relativo-all-anno-2025-3-trimestre-462026-31-1571-b2e3b40a929b86e5f93de441c6c8479a
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.casanovalonati.pv.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-relativo-all-anno-2025-2-trimestre-462025-31-1571-6dc01c18d1a9fc799b1fc8d5375c32e8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

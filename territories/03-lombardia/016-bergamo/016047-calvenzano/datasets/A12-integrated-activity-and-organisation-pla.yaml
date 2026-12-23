@@ -3,14 +3,20 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Calvenzano"
+landing_page: https://comune.calvenzano.bg.it/trasparenza/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.calvenzano.bg.it/wp-content/uploads/2025/04/Piano-Integrato-di-attivita-e-organizzazione-P.I.A.O.-2024-2026.pdf
+        declared_format: PDF
+      - url: https://comune.calvenzano.bg.it/wp-content/uploads/2025/04/D.G.-33-del-24.04.2024-Approvazione-Piano-Integrato-di-attivita-e-organizzazione-P.I.A.O.-2024-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

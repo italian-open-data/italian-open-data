@@ -5,12 +5,12 @@
 expected: A08
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://www.comune.zerbolo.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Publications found, but their titles give no period (e.g. 'convenzione di affittanza.pdf · CONVENZIONE DI AFFITTANZA AGRARIA AI SENSI DELL'ART. 45 L. 03/05/1982 N. 203 TRA IL COMUNE DI ZERBOLO' E LA SOCIETA' AGRICOLA LA GUASTA SOCIETA' SEMPLICE.'): set the periods by hand. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

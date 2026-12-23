@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Redavalle"
+landing_page: https://www.comune.redavalle.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/dg-opere-pubbliche-2023-2025-pdf-340324-31-1684-76492fd2caa48981f9015d140636708c
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/piano-triennale-oopp-2023-2025-pdf-340326-31-1684-caaa09ccda79452d6c4a2ee063619659
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/piano-triennale-opere-pubbliche-zip-316967-31-1684-c0aa2e6ec553aa0cfe73a0607746138e
+        declared_format: ZIP
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/del-2-pdf-319326-31-1684-5470e0cf9cf8ae2f5eaef17b3dca8159
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/all-1-del-2-pdf-319327-31-1684-531012046dd95b05c8dfe5e9e3c77d97
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/all-2-del-2-pdf-319328-31-1684-164c76df9a657ee5b60ec600c1f2a5df
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zeme"
+landing_page: https://www.comune.zeme.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.zeme.pv.it/it-it/download/1-trimestre-2026-489227-31-1377-5179354470b963a371435dc596cd5fcc
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.zeme.pv.it/it-it/download/4-trimestre-476128-31-1377-9b3b239a62617d2e891b0876746ebd52
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.zeme.pv.it/it-it/download/3-trimestre-476127-31-1377-b85e3c9cfbe528756eafaf6c9a1ceb42
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

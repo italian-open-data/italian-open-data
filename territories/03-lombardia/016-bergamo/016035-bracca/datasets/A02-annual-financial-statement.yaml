@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bracca"
+landing_page: https://www.comune.bracca.bg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bracca.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/49469_entrate-conto-consuntivo-anno-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.bracca.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/49469_uscite-conto-consuntivo-anno-2025.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bracca.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/47030_rendiconto-2023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.bracca.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/RENDICONTO-2022-ENTRATE.pdf
+        declared_format: PDF
+      - url: https://www.comune.bracca.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/RENDICONTO-2022-SPESE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

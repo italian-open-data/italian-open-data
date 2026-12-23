@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marone"
+landing_page: https://www.comune.marone.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.80
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERdJkYtGRuNfrLo7vAcZoMltb%2bhZhauLMO6AuGeUPHt6O9zYlfeBx2BMa7Ue4NSzhnv%2fya5bYPCupA%3d%3d
+        declared_format: XLSX
+  - period: "2025-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLPg1Cm9xhaWD42OQwQGemuHGkhLo7Ml8vcWQ9AHqXZ7f4jBJ0wNVVw7a7Ue4NSzhnv%2fya5bYPCupA%3d%3d
+        declared_format: XLSX
+  - period: "2024-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhNTgBhOaLPSdXwznrjs%2fu4IYyvlZqiJoNs5pCiK2Mbb80jbpBT5G2Qu7CNYESVOkeKkAKgUzRpTkA%3d%3d
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

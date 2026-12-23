@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Silvano Pietra"
+landing_page: https://www.comune.silvanopietra.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/piano-cimiteriale-315690-31-1680-2976d5234a23eebe90d5769a73af7398
+        declared_format: PDF
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/delib-c-c-n-04-copia-pdf-52458-122-1680-c9c60842d45b6e1292ff905f7a5a2ff7
+        declared_format: PDF
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/avviso-pubblicazione-burl-pdf-410-171360927-102-1680-4468b76dcc480d6ebf90097ab842d62a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

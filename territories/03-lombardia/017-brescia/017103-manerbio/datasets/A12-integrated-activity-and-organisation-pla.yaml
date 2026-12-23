@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Manerbio"
+landing_page: https://www.comune.manerbio.bs.it/Amministrazione-Trasparente/Disposizioni-generali/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2409/60757/2/91361437cba57dbb883d0e39ecf23254.pdf/file/PIAO%2B2026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2409/60757/2/885445978ea085573d248518219cddd6.PDF/file/1RISPETTO%2BLIMITE%2BTRIENNIO.PDF
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2409/60757/2/1bff7c5bb717751bb3e1c2abdbd8a2ab.pdf/file/2CAPACITA%2BASSUNZIONALE%2B2026%2Bcon%2Bdati%2Bconsuntivi%2B2024.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1848/48118/3/d814bd022350e86676d5c7aa5e1fa408.pdf/file/PIAO%2B2025-2027%2Baggiornato%2Bgiugno%2B2025..pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1848/48118/3/cf2635d481c93ea0454de50e9d593449.pdf/file/PIAO%2B2025-2027_definitivo.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1848/48118/3/80eadf0bdaf1ca1071c6a91e5feb0b7e.pdf/file/Contesto%2Besterno_%2Bmappatura%2Bstakeholder%2Be%2Bvalutazione%2Bdi%2Bimpatto%2Bcontesto%2B...sterno.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/999/21387/2/1c57fb74800070e8a583dfd97d94fc97.pdf/file/TABELLA%252BDI%252BASSESMENT%252BMISURE%252BSPECIFICHE.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/999/21387/2/88d305872a664b14a10bdb61edcdb9f9.pdf/file/ALLEGATO%252B-%252BPatto%252BIntegrit%25C3%25A0.docx.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/999/21387/2/99a9c7250df3f571c9cb54d741d8dd39.pdf/file/ALLEGATO%252B1%252BFABBISOGNO%252B-%252BRIDETERMINAZIONE%252Bcapacit%25C3%25A0%252Bassunzionale%252B2023%252Bart%252B33...4_2019.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Manuale di gestione documentale · Piano Integrato di Attività e Organizzazione'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

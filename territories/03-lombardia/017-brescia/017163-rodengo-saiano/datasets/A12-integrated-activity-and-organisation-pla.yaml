@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rodengo Saiano"
+landing_page: https://www.comune.rodengo-saiano.bs.it/Amministrazione-Trasparente/Disposizioni-generali/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1940/51584/2/324e0af81c1d22236670e35399b1b1d8.pdf/file/_PIAO_2026-2028_RDS_.pdf
+        declared_format: PDF
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1940/51584/2/ad456be329038f7bd5e0bc80a33b0c90.pdf/file/ALL-2_Rischi-corrutt-e-trasparenza.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1940/51584/2/efa5c048d65a7388713a71e669577007.pdf/file/2025_01_14_n-1_approv-PIAO_.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1157/31367/1/f66b125a8d45526e1c611be977f2aabe.pdf/file/ALL_2_rischi-corrutt_.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: no file on the page, which sends to another site, not read: developers.italia.it; 6 older or minor subsections not read; 11 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

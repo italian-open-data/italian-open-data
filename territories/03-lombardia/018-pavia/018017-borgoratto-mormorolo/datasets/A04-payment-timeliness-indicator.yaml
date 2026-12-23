@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Borgoratto Mormorolo"
+landing_page: https://www.comune.borgoratto-mormorolo.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.borgoratto-mormorolo.pv.it/it-it/download/indicatore-tempestivita-pagamenti-1-e-2-trimestre-2025-458679-31-1564-accbe07032bb7f6f7479c179a1107276
+        declared_format: CSV
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.borgoratto-mormorolo.pv.it/it-it/download/indicatore-tempestivita-pagamenti-1-trimestre-2025-447242-31-1564-9f2618b00e00816c8564bae9d2299a6f
+        declared_format: XLS
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.borgoratto-mormorolo.pv.it/it-it/download/indicatore-di-tempestivita-dei-pagamenti-2-trimestre-2024-401682-31-1564-48438107b4d1b59cfed6b8c987b2a6df
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casnigo"
+landing_page: https://www.comune.casnigo.bg.it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.casnigo.bg.it/sites/default/files/2024-11/2024.11.04_-_avviso_pubblicazione_vas_per_pubblico.pdf
+        declared_format: PDF
+      - url: https://www.comune.casnigo.bg.it/sites/default/files/2024-11/rapporto_ambientale.pdf
+        declared_format: PDF
+      - url: https://www.comune.casnigo.bg.it/sites/default/files/2024-11/rapporto_ambientale_snt.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valnegra"
+landing_page: https://www.comune.valnegra.bg.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-delle-amministrazioni-aggiudicatrici-e-degli-enti-aggiudicatori-distintamente-per-ogni-procedura/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.valnegra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/C000022.pdf
+        declared_format: PDF
+      - url: https://www.comune.valnegra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/POP-2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.valnegra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bandi-di-gara-e-contratti/pop-2024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.valnegra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/opere-pubbliche/75_c000026.pdf
+        declared_format: PDF
+      - url: https://www.comune.valnegra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/opere-pubbliche/_pop-2024-2026.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.valnegra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/opere-pubbliche/C000003.pdf
+        declared_format: PDF
+      - url: https://www.comune.valnegra.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/opere-pubbliche/POP-2023-2025-.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Delibera di G.C. n. 1 in data 12.01.2024'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

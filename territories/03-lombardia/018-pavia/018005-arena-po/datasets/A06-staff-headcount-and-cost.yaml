@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Arena Po"
+landing_page: https://www.comune.arenapo.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2026-2028-485201-31-1325-20641db6cfd362c0ae6a75ab49bc86f2
+        declared_format: ZIP
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/conto-annuale-del-personale-anno-2025-509875-31-1325-c7cd0a6540dfe2cd49f4629b53fff3e3
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/relazione-allegata-al-conto-annuale-anno-2025-509876-31-1325-c358e163e68bc035caaf9dafcdf5e74f
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.arenapo.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-piao-2024-2026-sottosezione-3-3-piano-triennale-379108-31-1325-e8029fd9f34ab32c389820fdabd72ca4
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/conto-annuale-del-personale-anno-2024-505742-31-1325-f2e167def052c4d9971fffb6da70be51
+        declared_format: PDF
+      - url: https://www.comune.arenapo.pv.it/it-it/download/relazione-allegata-al-conto-annuale-anno-2024-454002-31-1325-c5e49726926e929b2dc47f722bb66a38
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Rideterminazione della Dotazione Organica del Personale - Modifica profilo.pdf'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

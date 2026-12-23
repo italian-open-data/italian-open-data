@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Irma"
+landing_page: https://www.comune.irma.bs.it/Amministrazione-Trasparente/Disposizioni-generali/Piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1163/29015/1/df0ad1fef1b499fe4e0396813e8e3076.pdf/file/DEF_PIAO%2Bsemplificato%2B2026_e_allegato%2Bsezione%2B2.3_%2BIrma.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1163/29015/1/c6ee0dab7ce5cd959dc947014cc0e3a6.p7m/file/DEF_PIAO%2Bsemplificato%2B202_e_allegato_sezione%2B2.3_%2BIrma.pdf.p7m
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1087/26277/2/f3e9e25aa10f769685ba60fb72fb0daa.pdf/file/verbale%2Bcontrolli%2BI%2Bsemestre.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/995/23428/2/99c10bdb92da01c5789e6e5903504a1c.pdf/file/2025-2027%2BPIAO%2BIRMA.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/973/22635/1/51539584bb1359b3b7e48743cd8d1671.PDF/file/_VERBALE%2BCONTROLLI%2BINTERNI%2B2024%2BII%2BSEMESTRE.PDF
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/890/19835/2/f9618db638b25970c2187ba27cad4659.pdf/file/Verbale%2BControlli%2Binterni%2B2024%2BI%2Bsemestre_signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/874/19407/1/d272e54451b15e16aa1178066b543c33.pdf/file/2024-2026%2BPIAO%2BIRMA.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

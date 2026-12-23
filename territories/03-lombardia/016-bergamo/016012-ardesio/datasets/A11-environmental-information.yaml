@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ardesio"
+landing_page: https://www.comune.ardesio.bg.it/amministrazione-trasparente/sezioni/619810-informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5107441/D000004775_010000_CGN_4775.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5107443/P000000211_002000_Schede_ricognitive_incendi_Ardesio_aggiornamento_.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5106735/Delibera%20C.C.%20n.7%20del%2028.04.2026%20Approvazione%20PEF%202026_2029.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

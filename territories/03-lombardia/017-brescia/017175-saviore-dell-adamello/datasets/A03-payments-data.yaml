@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saviore dell'Adamello"
+landing_page: https://www.comune.saviore-delladamello.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nhRkyTsF4zDIdadU93RdBqtK0kCEExMssg%3d
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd192iu5EkM8805MhiCIJa32RHVIhqs7EkSs%3d
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERf5DHPQ3jvUggsiCVs4cXBtr5Sqo5evoOU%3d
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

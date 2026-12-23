@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vione"
+landing_page: https://www.comune.vione.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yz2FL%2bDrmEueKsXDDuzARvS66CzPx36LRgzvX5NyzWg%2beugaxzjc6fsE0scmXA7odObCJj2ckt0uXo7Hippmqe7FKmrVnkKfNhrs%2fBLh6nISfv%2blm77OSQFqfjG4Dsvet5YReb4bBfk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=cWtMUoKB9JKJr3IbX4Qv%2fwgFEY4LlN7rbX3LQi5DFLYquGh%2bv1R9QaKdeflNb9rFOsCmh0njqh7pDPi%2bfC5yvzxtCZMfz1Bo
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=cWtMUoKB9JIR%2fk1K13yQQhKWmTfE2acgOarARoQY1nd%2fsvEKFF4W%2foZpMtJt%2fr2s%2fliw7gx7Z5M%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

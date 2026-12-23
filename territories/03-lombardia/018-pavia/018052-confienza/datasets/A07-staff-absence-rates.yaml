@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Confienza"
+landing_page: https://www.comune.confienza.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/tassi-di-assenza-3-trimestre-2025-467349-31-1216-8f1fa4ee887978f50ced96bad8eb74e7
+        declared_format: XLSX
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/tassi-di-assenza-2-trimestre-2025-467347-31-1216-e092211de226970d655bf20feea3b702
+        declared_format: XLSX
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/tassi-di-assenza-1-trimestre-2025-467346-31-1216-6691236f67d20f0abee73f95d474cddf
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

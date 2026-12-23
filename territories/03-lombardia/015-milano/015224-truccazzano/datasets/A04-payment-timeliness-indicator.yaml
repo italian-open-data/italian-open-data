@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Truccazzano"
+landing_page: https://www.comune.truccazzano.mi.it/trasparenza/pagamenti-dellamministrazione/indicatore-di-tempestivita-dei-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.truccazzano.mi.it/wp-content/uploads/2018/04/tempestivita-dei-pagamenti.pdf
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.truccazzano.mi.it/wp-content/uploads/2018/04/tempestivit%C3%A0-pagamenti-_4_trim.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.truccazzano.mi.it/wp-content/uploads/2018/04/tempestivit%C3%A0-pagamenti.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'PUBBLICAZIONE DATI TEMPESTIVITA.pdf · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

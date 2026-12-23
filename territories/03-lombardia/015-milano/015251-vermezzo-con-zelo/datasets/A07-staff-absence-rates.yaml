@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vermezzo Con Zelo"
+landing_page: https://www.comune.vermezzoconzelo.mi.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/tassi-di-assenza-novembre-527071-31-1713-0888d588508c9c2f5c0e0bbc5a55aa96
+        declared_format: PDF
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/tassi-di-assenza-ottobre-522678-31-1713-5ab8d98d20093572f0cd482b10081fc3
+        declared_format: PDF
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/tassi-di-assenza-settembre-518155-31-1713-d9fb34029d627e9fbdb64e686da84581
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/tassi-di-assenza-dicembre-476532-31-1713-690bc0c8eaba910bc8fd0d03cbe066ae
+        declared_format: PDF
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/tassi-di-assenza-novembre-468437-31-1713-36662888c3aad4461434610a5e4b316f
+        declared_format: PDF
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/tassi-di-assenza-ottobre-464511-31-1713-15b7d4c28ae75bfb45a541a4c504005e
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/tassi-di-assenza-novembre-2024-414273-31-1713-a6e499a765f7095a9a50308506ae2445
+        declared_format: PDF
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/tassi-di-assenza-ottobre-2024-410058-31-1713-915a95a43695103204f6cac92d7e2af5
+        declared_format: PDF
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/tassi-di-assenza-dicembre-416889-31-1713-fc853bbddca31e583e3f80ed62a34fbf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

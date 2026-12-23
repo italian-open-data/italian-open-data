@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fonteno"
+landing_page: https://www.comune.fonteno.bg.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zcuARX5p3niEg9ga5l%2fGN6173Mf5Plz%2fdKFfTanAmTjp%2bQdDGYgn%2buXB8iC%2fXNCHwK9%2fg71USwg%3d
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nh8R5szSjOFz6173Mf5Plz%2fdKFfTanAmTjp%2bQdDGYgn%2buXB8iC%2fXNCHQQbA9lL9xyw%3d
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nh8R5szSjOFz6173Mf5Plz%2fdKFfTanAmTjp%2bQdDGYgn%2buXB8iC%2fXNCHv2vjtDuq4Vg%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valle Salimbene"
+landing_page: https://www.comune.vallesalimbene.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/20261202173051-pdf-527421-31-1537-fd9fae50b1fb5892f28866a0583e6505
+        declared_format: PDF
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/allegati-512792-31-1537-ec71b0c742172f68d0a5836b45dd9167
+        declared_format: null
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/avviso-adozione-piano-di-lottizzazione-512780-31-1537-a24bc818bfbd71270c32cc4d189f5477
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

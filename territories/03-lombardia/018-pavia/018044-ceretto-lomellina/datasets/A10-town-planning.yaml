@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceretto Lomellina"
+landing_page: https://www.comune.cerettolomellina.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/atti-pgt-253707-31-1249-f142c703054bc878a21c56585788a2e8
+        declared_format: ZIP
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/atti-pgt-253722-31-1249-cb5fa35159e35457d2434a373223d646
+        declared_format: ZIP
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/delibera-pdf-10618-122-1249-2d52f46c26195d5857a52fd1111c284e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

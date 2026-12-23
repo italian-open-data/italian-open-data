@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzoldo"
+landing_page: https://www.comune.mezzoldo.bg.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-delle-amministrazioni-aggiudicatrici-e-degli-enti-aggiudicatori-distintamente-per-ogni-procedura/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mezzoldo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/opere-pubbliche/Delibera-C.C.-n.-2-del-28.02.2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mezzoldo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/opere-pubbliche/Delibera-C.C.-20_2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.mezzoldo.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/opere-pubbliche/Deliberazione-C.C.-n.-2-del-31.01.2025-approvazione-OOPP-2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mezzoldo.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/opere-pubbliche/Deliberazione-C.C.-n.-18-del-23.12.2023-approvazione-piano-triennale-OOPP.pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

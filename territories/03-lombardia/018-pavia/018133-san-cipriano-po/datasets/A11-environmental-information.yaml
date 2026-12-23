@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Cipriano Po"
+landing_page: https://www.comune.sanciprianopo.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/proposta-di-variante-vas-rapporto-ambientale-131134-31-1302-cd1190f39ed41804dfe7bd44630ac895
+        declared_format: PDF
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/zac-zip-42696-31-1302-7f6bf01525658a7110c2ab60b31a8ca6
+        declared_format: ZIP
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/qualita-dell-acqua-440248-31-1302-0f6b0799a9028157e2f92104ec346b00
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

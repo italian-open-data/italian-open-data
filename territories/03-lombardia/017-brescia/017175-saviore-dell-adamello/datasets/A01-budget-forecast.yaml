@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saviore dell'Adamello"
+landing_page: https://www.comune.saviore-delladamello.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLMw3AZRrS46ig0VM%2ficXMAaake%2fRzm6p4q0fvzsjfGn0Xh4XXlGDnmp
+        declared_format: XLS
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLMw3AZRrS46ig0VM%2ficXMAac7bItv0G0XotJD5rSMofuQ%3d%3d
+        declared_format: XLS
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLNlMiElxAarnPFrVU8UoaryUHVKAsl86YQEANpgLmmnzLTjk6oNTvBWUWDCJrMcQ008bQmTH89QaA%3d%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpUKiNuCHhEBJHEJOhMMe9%2b9TKKEIoGR0KE%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpV%2bpQpzAdXa5w0VM%2ficXMAaake%2fRzm6p4q0fvzsjfGn0Xh4XXlGDnmp
+        declared_format: XLS
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpV%2bpQpzAdXa5w0VM%2ficXMAac7bItv0G0XotJD5rSMofuQ%3d%3d
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDpX7Hg76SRah2J3gfqOEyngt5YReb4bBfk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDpXmUjTOv%2b29Rlozz6ZvezgcdnLh2xunHE8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDpXmUjTOv%2b29QxjnEkLQfwKcdnLh2xunHE8bQmTH89QaA%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

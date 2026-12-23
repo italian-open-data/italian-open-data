@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bosnasco"
+landing_page: https://www.comune.bosnasco.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/dups-2027-2029-pdf-107895-14-1587-f387cbcb16c761b7d8b2148aad7fda25
+        declared_format: PDF
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/parere-revisore-dei-conti-dups-2027-2029-107896-14-1587-20f38607215cb450f364ff4f8e66c1a1
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/bilancio-di-previsione-2026-2028-98100-14-1587-d37f48897f5140aae35f3ffc8016f852
+        declared_format: PDF
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/nota-integrativa-bilancio-previsione-2026-2028-98101-14-1587-3b0ea4765598bf83b4121be931bd5b17
+        declared_format: PDF
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/verbale-revisore-dei-conti-98102-14-1587-5d17b6ba09789987eda57498f9ec60af
+        declared_format: null
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/bilancio-di-previsione-2025-2027-87548-14-1587-f56e2f3baffaeaa90ccab312ca78cc45
+        declared_format: PDF
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/nota-integrativa-bilancio-previsione-2025-2027-87549-14-1587-1ce8d94fd3f5c00e8fa0d2ddd3029189
+        declared_format: PDF
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/parere-revisore-dei-conti-bilancio-di-previsione-2025-2027-87550-14-1587-af7f2adce5963c7b8e108ff7507338ef
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

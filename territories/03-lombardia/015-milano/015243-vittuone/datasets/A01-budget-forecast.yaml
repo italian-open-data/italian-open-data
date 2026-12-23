@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vittuone"
+landing_page: https://comune.vittuone.mi.it/amministrazione-trasparente/sezioni/603853-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4916485/1---bilancio-di-previsione-2026-2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4916495/5.1---delibera-GC-145-del-13.11.2025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4916494/2---nota-integrativa-bilancio-2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4497458/3-Nota-aggiornamento-DUP-2025-2027-emendata-rettificata.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4497457/5.2-Deliberazione-G.C.-n.-107-anno-2024.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4497456/5.1-Deliberazione--G.C.-n.-108-anno--2024.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4211522/Allegato1-Bilanciodiprevisione2024-2026.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4211544/NotaintegrativaalBP2024-206.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4211525/Allegato3-NotaaggiornamentoDUP_2024-2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

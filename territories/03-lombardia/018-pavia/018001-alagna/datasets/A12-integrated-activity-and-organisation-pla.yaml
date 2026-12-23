@@ -3,14 +3,22 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alagna"
+landing_page: https://www.comune.alagna.pv.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.alagna.pv.it/it-it/download/delibera-488308-31-1242-fbaa6e8f8d612626fb75e5b4025b6282
+        declared_format: PDF
+      - url: https://www.comune.alagna.pv.it/it-it/download/mappature-488310-31-1242-4b9dc2d2ecde93958f52958ad01b04a7
+        declared_format: PDF
+      - url: https://www.comune.alagna.pv.it/it-it/download/mappature-aree-contributi-sovenzioni-488311-31-1242-20fbac835f35f7746ce89db5d7a1c8f5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. 8 more publications whose title gives no period, e.g. 'DELIBERA · PIAO 25-27'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

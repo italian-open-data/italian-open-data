@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torrazza Coste"
+landing_page: https://www.comune.torrazzacoste.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.torrazzacoste.pv.it/it-it/download/ord-n15-2014-pdf-313575-31-1678-3d7eea9a49c655d8b0cea2c3b1612ece
+        declared_format: PDF
+      - url: https://www.comune.torrazzacoste.pv.it/it-it/download/dcc-8-del-22-04-2024-approvazione-pef-tari-2024-2025-e-approvazione-tariffe-2024-421204-31-1678-4822f51fb21e66d6809dac1837bd9e7a
+        declared_format: PDF
+      - url: https://www.comune.torrazzacoste.pv.it/it-it/download/pef-biennale-2024-2025-421207-31-1678-033d4884db7728ba5eeb2ac31176f4d9
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

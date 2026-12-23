@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Capo di Ponte"
+landing_page: https://www.comune.capo-di-ponte.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=5I4CvbShx2qr1mv8DmuYZatWK7NzoNWAdZQBjHA1yNZyuCAz5K70Ka4JwbPoB9mP
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=5I4CvbShx2oIiprvN%2f3pNzIQweJn1j9bdZcCbLRq0kaunuGDaKG7tIb%2fFYbEpSSdeHhdeUYOeak%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=5I4CvbShx2qUVCzM4Wv%2bi5IhaJrTrchU9RIlKddXyviRzn9dsuFL1Q%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

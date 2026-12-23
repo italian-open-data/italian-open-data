@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Padenghe sul Garda"
+landing_page: https://comune.padenghesulgarda.bs.it/amministrazione-trasparente/sezioni/597435-tassi-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4961235/Tassi-di-presenza-assenza-IV-trimestre-2025.pdf
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4961234/Tassi-di-presenza-assenza-III-trimestre-2025.pdf
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4961233/Tassi-di-presenza-assenza-II-trimestre-2025.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: no file and no publication on the page. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

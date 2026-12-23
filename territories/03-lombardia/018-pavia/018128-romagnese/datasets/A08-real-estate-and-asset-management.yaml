@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Romagnese"
+landing_page: https://www.comune.romagnese.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.romagnese.pv.it/it-it/download/informazioni-identificative-degli-immobili-posseduti-e-detenuti-anno-2017-369861-31-1702-1dc4ed369886eaabe89e2810f3671494
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.romagnese.pv.it/it-it/download/informazioni-identificative-degli-immobili-posseduti-e-detenuti-anno-2016-369860-31-1702-23173c6ae6924a06ea90933aa93016fc
+        declared_format: PDF
+  - period: "2014"
+    distributions:
+      - url: https://www.comune.romagnese.pv.it/it-it/download/informazioni-identificative-degli-immobili-posseduti-anno-2014-369859-31-1702-b7dc6ea4cd23c7c79289eae5845dbfb8
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Patrimonio Immobiliare'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

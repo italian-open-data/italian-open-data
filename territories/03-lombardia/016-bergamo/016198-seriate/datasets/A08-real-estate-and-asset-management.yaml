@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Seriate"
+landing_page: https://comune.seriate.bg.it/trasparenza/patrimonio-immobiliare/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://comune.seriate.bg.it/wp-content/uploads/2024/05/patrimonio_immobiliare_al-31-dicembre-2023.ods
+        declared_format: ODS
+      - url: https://comune.seriate.bg.it/wp-content/uploads/2024/05/beni_immobili_al-31-dicembre-2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-agid); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sale Marasino"
+landing_page: https://www.comune.sale-marasino.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=%2b1zddZJm52QfZP1Hq56g9R5ss0rGG03ee8h5O0hwwHecat5IPq59NzHMtFq6z%2fyDC%2fXUgTBhgG%2fzqtD4RpSKEljrJ6P6RqJutuFBKp%2bBua4%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=%2b1zddZJm52TGIakf2D%2bX%2fWoREZWGEtCDU03vKoHkEj63lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4ztgFLugBUlAbhfCJ7TsWSBFEYtk4mG1RhLGfN2TCQacLhrAYzUDSVpCD2dXFe3GMygfdGIAFRiYUyihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4yo68rHofvnFU17mfRI%2ft7IFIted3HByS5Dx6htmOKT3v5YsO4Me2eT
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=UgpPuFaBuyqH7UnTnv2HM7tK6gkwWW%2f7e8h5O0hwwHecat5IPq59NzHMtFq6z%2fyD1lnPXDsnI%2b9ppI80tbQ6PHh4XXlGDnmp
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4yo68rHofvnFU17mfRI%2ft7IFIted3HByS6MRPXtx2ByXf5YsO4Me2eT
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Dotazione organica'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

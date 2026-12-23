@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Golferenzo"
+landing_page: https://www.comune.golferenzo.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-1-trimestre-2026-485358-31-1226-81e04b184d739ee7bc100efc4af1f4ef
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-4-trimestre-2025-485351-31-1226-ec14acc7a6d59283820dd4aa2b60ea4c
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-3-trimestre-2025-463751-31-1226-8b02208265a76dc71b161dabf1122462
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

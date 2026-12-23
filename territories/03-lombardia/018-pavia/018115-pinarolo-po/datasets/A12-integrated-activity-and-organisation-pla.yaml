@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pinarolo Po"
+landing_page: https://www.comune.pinarolopo.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/delibera-g-c-n-26-2026-piao-2026-2028-pdf-527030-31-1266-2ce9e80836f92cb8a83e35a50c06b377
+        declared_format: PDF
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/delibera-approvazione-piao-2026-2028-pdf-482124-31-1266-5f97186460064d87a21e7caf8e82fb4b
+        declared_format: PDF
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/piao-2026-2028-pdf-482125-31-1266-e78803c9882b3193cfb1429783bb183f
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/testo-delibera-pdf-467471-31-1266-c20c4c66eb19edaae15bd73c235484b8
+        declared_format: PDF
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/allegato-4-piao-2025-2027-comune-di-pinarolo-po-pdf-467472-31-1266-adfbc684e1c59fcfe00a5ba12c045e8f
+        declared_format: PDF
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/delibera-approvazione-piao-2025-2027-pdf-482120-31-1266-619c017c29274653c17ad85e843d5543
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/delibera-approvazione-piao-2024-2026-pdf-482116-31-1266-98475e0aeb390b3e8a606915e77970aa
+        declared_format: PDF
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/piao-2024-2026-pdf-482117-31-1266-feaba8d08fc17f2ba4b938f3d9b896dc
+        declared_format: PDF
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/testo-delibera-gc-2024-00022-pdf-389501-31-1266-79690eef8ca1dcec26ee7c2d1af6eb43
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

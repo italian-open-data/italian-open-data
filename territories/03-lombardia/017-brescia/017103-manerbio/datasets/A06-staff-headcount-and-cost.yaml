@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Manerbio"
+landing_page: https://www.comune.manerbio.bs.it/Amministrazione-Trasparente/Personale/Dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1982/51010/1/e4baab7b37d14331f5231fed4714d962.pdf/file/modello_2023_C_4053_1_RALN.stamped.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1054/23514/1/673761f78fbc05aa591732c1c25dc8c2.pdf/file/CONTO%2BANNUALE%2B2023%2Bmodello_2022_C_4053_1_RALN.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1055/23556/1/9cbec100890e84ec9d20dd4c79bb6c46.pdf/file/CONTO%2BANNUALE%2B2022%2Bmodello_2022_C_4053_1_RALN.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

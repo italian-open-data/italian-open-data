@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bagnaria"
+landing_page: https://www.comune.bagnaria.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-3-trimestre-2026-519662-31-1561-4cea0e5c19631673a41a156ea62a675d
+        declared_format: null
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-2-trimestre-2026-504498-31-1561-70c8e7593f2ddaf95f2536fe8a8de5f9
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-1-trimestre-2026-485190-31-1561-7abc1542899dc076164a92d715938046
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

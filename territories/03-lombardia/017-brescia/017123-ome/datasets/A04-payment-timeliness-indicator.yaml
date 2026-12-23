@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ome"
+landing_page: https://www.comune.ome.bs.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1704/39339/3/dcd629a333f754d6d2f84c69862f0998.p7m/file/II%2BTRIMESTRE%2B2026.pdf.p7m
+        declared_format: null
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1704/39339/3/fe8f3acd0fffb6bb038a8fbc2c123311.pdf/file/indicatore_tempestivit%25C3%25A0_pagamenti_signed.pdf
+        declared_format: PDF
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1704/39339/3/8724fa3396386acaf189e2252f9979d3.p7m/file/indicatore_tempestivit%25C3%25A0_pagamenti.pdf.p7m
+        declared_format: null
+  - period: "2025-Q1"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1383/32099/5/9e2343f0c4ec5ad2d9167dab6cdb8ef7.p7m/file/I%2Btrimestre%2B2025.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1383/32099/5/bf1581327703d1aaadf028b443ca0f66.p7m/file/indicatore_tempestivit%25C3%25A0_pagamenti.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1383/32099/5/a344aa09104a46aa28cf509558cd74bb.pdf/file/indicatore%2Bdi%2Btempestivit%25C3%25A0%2Bdei%2Bpagamenti.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Verrua Po"
+landing_page: https://www.comune.verruapo.pv.it/it-it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.verruapo.pv.it/it-it/download/avviso-di-avvio-del-procedimento-di-revisione-generale-del-pgt-in-adeguamento-alla-lr-n-31-2014-167368-9-1236-1ade5c784b50815d46f428362ded9561
+        declared_format: PDF
+      - url: https://www.comune.verruapo.pv.it/it-it/download/richiesta-modifica-parametri-urbanistici-edilizi-del-piano-di-governo-del-territorio-163822-9-1236-0481b46365b8c26428294d09e966eb22
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

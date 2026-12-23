@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Canneto Pavese"
+landing_page: https://www.comune.cannetopavese.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/stato-patrimoniale-semplificato-2023-396304-31-1570-92146983bef1c04632a8038536f87724
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/dcc-19-2020-modifica-del-piano-delle-alienazioni-immobiliari-e-delle-valorizzazioni-immobiliari-pdf-297222-31-1570-643495dac6c7feef4cb76dff77c182b6
+        declared_format: PDF
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/dcc-19-2020-all-1-pdf-297223-31-1570-74003654150d770131a83387b3dd12e2
+        declared_format: PDF
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/dcc-19-2020-all-2-pdf-297224-31-1570-6e8f8d74d02501db0e6343238a2ab820
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/bilancioconsuntivo-2019-stato-patrimoniale-attivo-pdf-297218-31-1570-6ffc917d58fd5a97860bdf1dee431d5c
+        declared_format: PDF
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/bilancioconsuntivo-2019-stato-patrimoniale-passivo-pdf-297219-31-1570-1c8e9095413d4f90740ca98764d1e28e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 7 more publications whose title gives no period, e.g. 'CANNETO.xlsx'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

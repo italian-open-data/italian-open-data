@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gravellona Lomellina"
+landing_page: https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/dup-s-luglio-pdf-435670-31-1224-3f735372c86d58593e4eb693c780cf33
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/triennale-opere-pubbliche-2023-pdf-435281-31-1224-ac2b232740ffcec66ff9c0f2e8e22cc7
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/programma-triennale-opere-pubbliche-2023-2025-315270-31-1224-b720ce7f4afa7f56a297aa583a048583
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/triennale-2022-pdf-435280-31-1224-ab532f4dea551f15ab02f278c22bec34
+        declared_format: PDF
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/programma-triennale-opere-pubbliche-2022-2024-315271-31-1224-44e27b8ee08d524d3842bd1f33a70fe0
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

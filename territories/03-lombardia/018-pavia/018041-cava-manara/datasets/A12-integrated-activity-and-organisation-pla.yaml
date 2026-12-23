@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cava Manara"
+landing_page: https://www.comune.cavamanara.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/delibera-di-giunta-n-24-del-28-03-2026-488815-31-1243-235d23dc68fd9b9b3456506125d4e7f5
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/parere-del-revisore-488817-31-1243-8d8d6e803afc94c41f34bb52c2d6c127
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/piao-2026-2028-488816-31-1243-62d8a95ed511f82fc49259fd732e31c9
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/delibera-g-c-n-27-del-28-03-2025-432895-31-1243-6616ca6a91af2c7fa7fc1c6c3e33a6a7
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/piao-2025-2027-432897-31-1243-31f1aaeceed04e6901423e461b8a35ae
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/parere-del-revisore-432898-31-1243-b6e5d3428c92e9d09fb102c6fa62bd44
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/delibera-437650-31-1243-ecf1316b62c5e320142429c9f57b3381
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/p-i-a-o-2024-2026-376379-31-1243-8e17fcf17091e6ead42892d3cd8e3790
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

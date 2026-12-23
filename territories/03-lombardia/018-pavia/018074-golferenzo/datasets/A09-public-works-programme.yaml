@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Golferenzo"
+landing_page: https://www.comune.golferenzo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/programma-llpp-2020-2022-242682-31-1226-f45f2c7762fbc57fbb173743e3d3d40d
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/d-c-c-n-18-del-25-11-2019-variazione-dup-2019-2021-150721-31-1226-eb0fb659b3dde105d00ff33c58997569
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/programma-llpp-2019-2021-150722-31-1226-ad1973ce7e33d4ce770b8fc165cd009a
+        declared_format: PDF
+  - period: "2017"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/progetto-lavori-di-consolidamento-movimento-franoso-in-localita-casa-pegorini-88278-31-1226-fe5d03420c66fe2dccc4e03173c8f6e0
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/progetto-lavori-di-consolidamento-movimento-franoso-in-localita-casa-pegorini-88279-31-1226-44da1d26f01f19e7e89b0ac0c927eb2c
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/progetto-lavori-di-consolidamento-movimento-franoso-in-localita-casa-pegorini-88281-31-1226-85a9c6bb6760ea39ce4675cbd2e31d34
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

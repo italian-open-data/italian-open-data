@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valle Salimbene"
+landing_page: https://www.comune.vallesalimbene.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/stock-del-debito-iii-trimestre-2026-519585-31-1537-f3c17158ecc315ffe517cf7b873afae2
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/stock-del-debito-secondo-trimestre-pdf-502824-31-1537-ce1b37bb6c7cf2fff36c12f63fd6c120
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.vallesalimbene.pv.it/it-it/download/stock-del-debito-primo-trim-2026-pdf-502826-31-1537-8c699cc8a3bd337a03008e14b342ff71
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

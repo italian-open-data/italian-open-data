@@ -3,14 +3,34 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Malonno"
+landing_page: https://www.comune.malonno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT95i0WTUyYVH9R18Ut9m9OToWSU4QK2Wu6LNlgisNSMmzA%3d%3d
+        declared_format: DOC
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3njv%2fb791HvJGfQQvSvAlXJz3uQSLGUHrZoKYzLfU6DcfWKAGpu%2fKaQ1t5YReb4bBfk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=wocj7uiLwIsgk5feWVqy0Imj7GyykjeLjjtAd%2fR3XeS3lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=wocj7uiLwIvH741HDsWaHE4A%2fVOvCcf9UGZgnKPmb1q24UEqn4G5rg%3d%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3njH%2fEQuKmqXlcdGAKfuWEOCAlzEwg0Kzi2othKWGNATYFyeHj6%2bHbRu
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcbvkxGWgINs8CsiMkvIaotvn%2fIBj6NhLtJ4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=UgpPuFaBuypYNM%2bYVc1c%2fR18Ut9m9OToWSU4QK2Wu6LNlgisNSMmzA%3d%3d
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Adapter note: 4 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

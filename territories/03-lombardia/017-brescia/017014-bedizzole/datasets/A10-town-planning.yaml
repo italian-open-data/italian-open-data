@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bedizzole"
+landing_page: https://trasparenza.comune.bedizzole.bs.it/pagina742_pianificazione-e-governo-del-territorio.html
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://trasparenza.comune.bedizzole.bs.it/archiviofile/bedizzole/PGT/PGT2025/Approvazione/dlc_00061_15-12-2025.pdf.p7m
+        declared_format: null
+      - url: https://trasparenza.comune.bedizzole.bs.it/archiviofile/bedizzole/PGT/PGT2025/Approvazione/Allegato%20G%20-%20VAS%20-%20PM%20finale%20PGT.pdf
+        declared_format: PDF
+      - url: https://trasparenza.comune.bedizzole.bs.it/archiviofile/bedizzole/PGT/PGT2025/Approvazione/Allegato%20H%20-%20dichiarazione%20di%20sintesi%20finale%20PGT.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform isweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

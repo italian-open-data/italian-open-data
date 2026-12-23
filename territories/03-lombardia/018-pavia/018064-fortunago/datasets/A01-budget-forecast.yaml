@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fortunago"
+landing_page: https://www.comune.fortunago.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.fortunago.pv.it/it-it/download/delibera-approvazione-bilancio-107800-14-1573-0b61d0b6a2ef450ebddef48cfb7449a2
+        declared_format: PDF
+      - url: https://www.comune.fortunago.pv.it/it-it/download/entrate-107801-14-1573-7bbe2b444a5d0fbb2564cf839dd62088
+        declared_format: PDF
+      - url: https://www.comune.fortunago.pv.it/it-it/download/spese-107802-14-1573-08826ba4d082f3c5a9962effcc7b3ef2
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.fortunago.pv.it/it-it/download/entrate-pdf-89208-14-1573-ec24a8df243c159e39819fe131859a53
+        declared_format: PDF
+      - url: https://www.comune.fortunago.pv.it/it-it/download/spese-pdf-89209-14-1573-91509a81926ded20f104dc365f6f91ae
+        declared_format: PDF
+      - url: https://www.comune.fortunago.pv.it/it-it/download/equilibribilancio-pdf-89210-14-1573-92171d2bc59a7edcb379325ea4fbe1c1
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.fortunago.pv.it/it-it/download/bilancio-2024-2026-88269-14-1573-636d8f0a8f6c00d282f3891f23ce8a97
+        declared_format: ZIP
+      - url: https://www.comune.fortunago.pv.it/it-it/download/delibera-approvazione-bilancio-2024-88319-14-1573-071dd3104cb1d68aa47808bc3c851c36
+        declared_format: PDF
+      - url: https://www.comune.fortunago.pv.it/it-it/download/rendiconto-2024-entrate-94747-14-1573-ca590e428a1a74faa0c9b978e9829f8b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

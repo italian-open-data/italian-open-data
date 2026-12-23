@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montebello della Battaglia"
+landing_page: https://www.comune.montebellodellabattaglia.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/dgr-2634-del-24-06-2024-438634-31-1712-6d6ced8e97179d96b5eb67477e55f6d9
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/misure-per-il-miglioramento-della-qualita-dell-aria-438632-31-1712-98216e59c2a959e998814d9477910eaa
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/adozione-provvedimenti-correttivi-pavia-acque-del-01-12-2023-438614-31-1712-1622f9fd003843bb32a2be60d2df4559
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

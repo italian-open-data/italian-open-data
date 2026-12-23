@@ -5,12 +5,12 @@
 expected: A09
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://www.comune.bracca.bg.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-delle-amministrazioni-aggiudicatrici-e-degli-enti-aggiudicatori-distintamente-per-ogni-procedura/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture/
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Publications found, but their titles give no period (e.g. 'Avviso Pubblico Avvio Procedimento - Servitù e Occupazione Frana Bruga e Truchel'): set the periods by hand. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gravellona Lomellina"
+landing_page: https://www.comune.gravellonalomellina.pv.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/pagamenti-anno-2025-477413-31-1224-f066015bdbc970efa1b1ef4b48d7fd1b
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.gravellonalomellina.pv.it/it-it/download/pagamenti-anno-2024-477412-31-1224-2ccb93ed2004e235c0099d38b1a282fc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 2 more publications whose title gives no period, e.g. 'Pagamenti dal 01.01.2023 al 30.06.2023'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

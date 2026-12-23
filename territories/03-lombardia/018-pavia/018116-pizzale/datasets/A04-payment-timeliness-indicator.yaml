@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pizzale"
+landing_page: https://www.comune.pizzale.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pizzale.pv.it/it-it/download/3-trim-2026-ind-tempestivita-pagamenti-pdf-519740-31-1446-28e59a2fdd95d291d48fa82934891101
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pizzale.pv.it/it-it/download/2-trim-2026-ind-tempestivita-pagamenti-507977-31-1446-e2ef57021bacfd3515c508ad2dd9b83a
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pizzale.pv.it/it-it/download/1-trim-2026-ind-tempestivita-dei-pagamenti-485810-31-1446-8e5452ab97c3b6d78b70a39815814d88
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Allegato · Delibera G. C. n. 10/2025 · Indicatore di tempestività dei pagamenti'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

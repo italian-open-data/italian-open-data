@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marone"
+landing_page: https://www.comune.marone.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHiXhBetyQ9iauIvF%2f%2fhfX3iSPFGfuOOYyU%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zH7Dg3TWmHhoM38ZzAyxohZPNAbzY33EU03vKoHkEj5I7K82a9dEfwNHchRIQZoxikpUss9WKVfaN90ZzGS9YN0AF3bapEtE
+        declared_format: null
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcrPIIOsnh3zorlc1Yderla9DNpUABiR2K1CHWDlL7MDSJsgDnfPi%2bxLLKLNHhAWITJfrldvsyFIw%3d%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQfTOJUiFJQjLMkZV8S2LHZ%2fF9FCx521x3dvGYxHG7YC%2b1LCDB8kq93HgyYRmKt6K7fXhI%2fyyQ1fcL0X%2bAhgHaGdeHhdeUYOeak%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQe64CV9%2fqBaiUJqg08W0Kz3Qn%2feP4NLYCV%2fi3i8hNkBQk7KIxBhvGngv0VFlIC1nWPJzQAjC969Zg%3d%3d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YT%2b08GoW0wNChcB52dVg9YgP2DbqfKVlJtI2drPFm9YN2AkcLIytse4r74j2dBwlx%2bvwoiW0YnEn6%2fGFgKCCbXh4XXlGDnmp
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQfTOJUiFJQjLMkZV8S2LHZ%2fF9FCx521x3fQxlGr5brKoVLCDB8kq93HgyYRmKt6K7fXhI%2fyyQ1fcL0X%2bAhgHaGdeHhdeUYOeak%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQf%2b1SXD8RF1BC0%2fR%2frs5XELofZSyRpW2VQga4nKe87nBabC%2f5Ozg95GMjTP1pJQiaXBJ0qeNmZ2I7eWEXm%2bGwX5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

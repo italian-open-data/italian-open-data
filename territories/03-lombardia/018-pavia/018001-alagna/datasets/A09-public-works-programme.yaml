@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alagna"
+landing_page: https://www.comune.alagna.pv.it/it-it/amministrazione/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.alagna.pv.it/it-it/download/schede-opere-pubbliche-2023-2025-290666-31-1242-9c1b02bc12df27a13b9ba09b3a99280e
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.alagna.pv.it/it-it/download/schede-opere-pubbliche-2022-2024-233227-31-1242-9667592e865b7422a2ec39d1d867d5e4
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.alagna.pv.it/it-it/download/programma-biennale-2021-2023-209069-31-1242-f1a0d139a521f8da7a5ba3b650fcdfa0
+        declared_format: PDF
+      - url: https://www.comune.alagna.pv.it/it-it/download/programma-triennale-2021-2023-209068-31-1242-ba404ee018db3eed717a76b2546e8ec3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'A2 OPERE PUBBLICHE 23.25.pdf · scheda'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

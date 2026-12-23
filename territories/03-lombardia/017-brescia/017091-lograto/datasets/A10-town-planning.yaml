@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lograto"
+landing_page: https://www.comune.lograto.bs.it/Amministrazione-Trasparente/Pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1996/47233/1/a9c238c6abc4f8df20e01878c58e8403.zip/file/Allegato%2BA.zip
+        declared_format: ZIP
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1996/47233/1/3fd6efb88b1c95f7eccbe9e93382e835.pdf/file/02.DGC%2Bn.%2B71%2Badozione.pdf
+        declared_format: PDF
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/1996/47233/1/79f2e5f7909d89d3346205a5f24c6aec.pdf/file/03.avviso%2BSito%2Bcomune_Albo%2BPretorio%2B%25281%2529.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Losine"
+landing_page: https://www.comune.losine.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3njTtr%2fNeRRX39qYieJ4NuzzSc7%2fBYt%2fnHRpwWQtPuyC8H%2b9o3q3e1prddnW0%2fZ%2bSAfJl7UxlqJIPA%3d%3d
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd1%2bdG%2fC%2fzxYlWaMmDHnHHYBGTyWJ9%2feWPT9TeFFiwMOqL0QzqxRB%2f7MQdfr0vbCzJItVat4fBjBTWA%3d%3d
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksEReMAmtjUa%2bVrdqYieJ4NuzzWz1UlDEHlgCBLIlhGDg48Up88BqKeT5xIQXDNC4ftONYfzMy%2fz%2fUVQ%3d%3d
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

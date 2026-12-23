@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sant' Alessio con Vialone"
+landing_page: https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/bilancio-di-previsione-2026-2028-98719-14-1239-5c335ef4a2a13043e144eb9ad5b55cd2
+        declared_format: ZIP
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/piano-indicatori-1-a-98720-14-1239-cca751891e1f164ead28fb43fe0a3038
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/dups-2026-2028-98722-14-1239-0b1cc7684dbc4a7b7b60e5d44465bb3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/bilancio-entrate-87746-14-1239-0fb7df1c1b15656e5efb0257aed7ff8a
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/bilancio-spesa-87747-14-1239-0d06e9eb1ebf77861f5dfd68b1442ced
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/equilibri-di-bilancio-87748-14-1239-cc0d0f350d372442fe58dbb77c5005ef
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/entrate-3-pdf-79998-14-1239-715fd25383e7ba3cc7fd48b784f04c9a
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/spese-2-pdf-79999-14-1239-9f4421438ad9e0c26ae869235e4189ee
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/allegatoa-risultatopresuntoamministrazione-pdf-80000-14-1239-daccba01776595f62d5c1f356e911705
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Darfo Boario Terme"
+landing_page: https://darfo.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc9fjPfNYqKkme5hqFKQhwByqK%2fD48yFV5s%2fgI24DKuAo65TjE80%2fPz4yYigubUFz3Aga0HbkZUMlWKAGpu%2fKaQ1t5YReb4bBfk%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpXp3Y%2b%2beHrPNhpMG%2bOQETh1a7StLZBQg9q77zAYIToEIM5uC%2b%2bbtxqSMH5l74o0qDPkxN4eGOnwPzxtCZMfz1Bo
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd18W%2fY7vht2Xoh5ss0rGG03eQQeKHj654iNhz2lPwOoMb0yihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd193sWTXsdykL%2fEIWt90ztyY2t3F5Ktv2cyvTVJVx3ScWur2ZBYKwyJZmPjSPF903LqHgq%2bv%2b9JolpHeU5CyfU2Wyc0AIwvevWY%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=Hjp855dJLLCCI%2bwjhRFjQBpMG%2bOQETh1AP4bPvHPMUlK9erCwEw%2fFovnah1RWfQolfZYlPtvLHNFWJ3w4P%2f7tvZ1mrErcbyaHfeEVBOb98p4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDqpMtUaWhZNfTWQAokbxvMSaLstnaVzgSrbj2g3iLICI4QmyLlNaUqWOCY72Lm%2fp4zAr3%2bDvVRLCA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fVSTG%2fMhvLSW%2f3cqNXCspLpQQeKHj654iNhz2lPwOoMb0yihCKBkdCh
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

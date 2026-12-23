@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pieve Albignola"
+landing_page: https://www.comune.pievealbignola.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/carta-dei-servizi-ambientali-comune-di-pieve-albignola-edizione-marzo-2023-teknoservice-pdf-394774-31-1711-55cb4d1ace0a22fa7b7153c46cc2c92f
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/pef2021-pdf-394775-31-1711-2f22d630cd49877b5eeee25b655da6c5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

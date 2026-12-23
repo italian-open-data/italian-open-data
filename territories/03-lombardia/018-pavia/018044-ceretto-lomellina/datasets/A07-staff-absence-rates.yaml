@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceretto Lomellina"
+landing_page: https://www.comune.cerettolomellina.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/tassi-di-assenza-terzo-trimestre-2026-518120-31-1249-048331eed4c50013ece3d0aaf9de9479
+        declared_format: XLS
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/tassi-di-assenza-secondo-trimestre-2026-502258-31-1249-396e8fe4589155e7968c241d9a73a711
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/tassi-di-assenza-primo-trimestre-2026-483889-31-1249-e4b839b3790c018fe51b0a69adad299e
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

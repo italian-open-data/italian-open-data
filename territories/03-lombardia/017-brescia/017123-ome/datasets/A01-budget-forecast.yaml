@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ome"
+landing_page: https://www.comune.ome.bs.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1820/42325/5/5dd8af4d8ece43af92787ff8e8a44bea.pdf/file/dlc_00029_17-12-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1820/42325/5/88b2273d139384a1ba4a9952fc9adb0f.pdf/file/allegato%252BD%252B-%252Bprogramma%252Bdegli%252Bincarichi%252B2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1820/42325/5/b083d88149ad712631553d82e2ac63bf.pdf/file/allegato%252BC%252B-%252Bindicatori%252Bdi%252Bbilancio%252B2026-2028.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1819/42282/1/9f05b6a30922a91ea2030b6672b68ce5.pdf/file/dlc_00030_16-12-2024%252B29.pdf
+        declared_format: PDF
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1819/42282/1/6f480aebd9782318f8440d370b3ffa75.pdf/file/allegato%252BA%252B-%252BBilancio%252Bdi%252Bprevisione%252B2025-2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1819/42282/1/424f91192206e55cb2aea3eeb549c6b4.pdf/file/allegato%252BB%252B-%252BNota%252Bintegrativa%252B2025-2027%252BOME%252B29.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1818/42239/1/fb4042fb0b8d946cb0e44a55b07c9dd9.pdf/file/dlc_00031_19-12-2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1818/42239/1/69eef505b9a6ad3d880750d35d9a1bf2.pdf/file/bilancio%2Bdi%2Bprevisione%2Bentrate.pdf
+        declared_format: PDF
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1818/42239/1/b8d11dd5a77bb7896700fb901e30e354.pdf/file/piano%2Bindicatori.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Adapter note: the site's open data API answered something else than contents. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

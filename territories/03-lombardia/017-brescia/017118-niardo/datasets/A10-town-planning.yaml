@@ -3,14 +3,18 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Niardo"
+landing_page: https://www.comune.niardo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fW22cS8DVRIo8dYigs%2f2ZpC7dz2BGPtMvfomPN39V67tQ%3d%3d
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

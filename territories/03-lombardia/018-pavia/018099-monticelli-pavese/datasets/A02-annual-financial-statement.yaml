@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monticelli Pavese"
+landing_page: https://www.comune.monticellipavese.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/bilancio-consuntivo-96082-14-1674-50b76d4c0adf50441711a4faee6685ea
+        declared_format: ZIP
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/parere-revisore-dei-conti-bilancio-consuntivo-96083-14-1674-bdbf0375bb95d33986dea6565d47e69b
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/pagamenti-anno-2023-84473-14-1674-eeaea78c5283ff0785240849157629ed
+        declared_format: XLSX
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/debito-residuo-al-31-12-2023-84474-14-1674-8e907a3e35014b049f466dbd871accb7
+        declared_format: CSV
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/tempestivita-dei-pagamenti-anno-2023-84475-14-1674-9d123b5942ab069b03191ebc1bd262e0
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

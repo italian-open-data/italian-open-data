@@ -3,14 +3,30 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lungavilla"
+landing_page: https://www.comune.lungavilla.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/01-trimestre-2026-487979-31-1277-73af4b93c9a211e3f9e5fea5cf26ad4e
+        declared_format: PDF
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/02-trimestre-2026-527196-31-1277-54d71ca800ecfb5ed4cde081cb4a9f51
+        declared_format: PDF
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/03-trimestre-2026-527198-31-1277-f308de1a09eb63d85503730bf989e60a
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/03-terzo-trimestre-2025-pdf-487974-31-1277-60b25b09dc2611dbf369af5f8f4c53e9
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.lungavilla.pv.it/it-it/download/02-secondo-trimestre-2025-pdf-487973-31-1277-6626d3f5f92ccc4dc99947197f0c3451
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

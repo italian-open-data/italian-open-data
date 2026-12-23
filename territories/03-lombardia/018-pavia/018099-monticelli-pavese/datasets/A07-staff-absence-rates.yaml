@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Monticelli Pavese"
+landing_page: https://www.comune.monticellipavese.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/tassi-di-assenza-i-semestre-2024-421388-31-1674-1f82a347d12b8aaefef966dd66824d3c
+        declared_format: PDF
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/tassi-di-assenza-ii-semestre-2024-421390-31-1674-c153a1baee143b7fea194a4fd716f1aa
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/tassi-di-assenza-i-semestre-2023-421386-31-1674-3b22e4a12081d4cb93cb8d103201e1d4
+        declared_format: PDF
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/tassi-di-assenza-ii-semestre-2023-421387-31-1674-b39c76b3f15c1e08b7cfe8944759cf08
+        declared_format: PDF
+  - period: "2022-Q4"
+    distributions:
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/tasso-di-assenza-i-semestre-2022-421571-31-1674-dfe8272e6ee75c409920665a6833efae
+        declared_format: PDF
+      - url: https://www.comune.monticellipavese.pv.it/it-it/download/tasso-di-assenza-ii-semestre-2022-421572-31-1674-53e668d2700c25e688bb2b97e4dc554b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

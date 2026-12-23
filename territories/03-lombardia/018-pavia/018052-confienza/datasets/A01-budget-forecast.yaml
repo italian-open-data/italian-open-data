@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Confienza"
+landing_page: https://www.comune.confienza.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/bilancio-di-previsione-2026-2028-allegati-108511-14-1216-962bc91a26f73b8e9b04e1d004360f11
+        declared_format: ZIP
+      - url: https://www.comune.confienza.pv.it/it-it/download/documento-unico-di-programmazione-dup-2026-2028-110460-14-1216-a4ceda16541065d0742a8998aa9d1a3a
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/documento-unico-di-programmazione-dup-2026-2028-aggiornamento-110461-14-1216-34e11e1cfeefce43b29385f14cd09ac8
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/bilancio-di-previsione-2025-2027-allegati-95015-14-1216-561151648a774cd336e19aaaf98f04d0
+        declared_format: ZIP
+      - url: https://www.comune.confienza.pv.it/it-it/download/documento-unico-di-programmazione-dup-2025-2027-110458-14-1216-c4b85a927fe51fffcd913febbbe39b26
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/documento-unico-di-programmazione-dup-2025-2027-aggiornamento-110459-14-1216-ee79c73ea641358e2e5486915a222643
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.confienza.pv.it/it-it/download/bilancio-di-previsione-2024-2026-allegati-84848-14-1216-014c0f42a6409524de594ef2be0c0075
+        declared_format: ZIP
+      - url: https://www.comune.confienza.pv.it/it-it/download/documento-unico-di-programmazione-dup-2024-2026-110464-14-1216-39394172bd4e3dec05c40c454e1f4b85
+        declared_format: PDF
+      - url: https://www.comune.confienza.pv.it/it-it/download/documento-unico-di-programmazione-dup-2024-2026-aggiornamento-84851-14-1216-a270fdec8533143f43e0f01ba40aa461
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,20 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castana"
+landing_page: https://www.comune.castana.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.castana.pv.it/it-it/download/d-g-u-n-2-del-30-03-2026-approvazione-definitiva-variante-generale-al-pgt-pdf-488117-31-1575-a5c933892e7670d433f491d0cd8bf3a5
+        declared_format: PDF
+      - url: https://www.comune.castana.pv.it/it-it/download/avviso-avvio-procedimento-variante-pgt-2012-pdf-58542-122-1575-205667b40de19871c33b0864984368a6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

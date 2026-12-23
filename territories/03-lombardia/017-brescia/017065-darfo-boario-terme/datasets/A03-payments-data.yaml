@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Darfo Boario Terme"
+landing_page: https://darfo.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.H0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3nhob1S11ocPpS%2bR4zGliyXBFLYjhszNVXFPQgiPjd9%2bYZ2pJ0%2bmMqV%2beHhdeUYOeak%3d
+        declared_format: CSV
+  - period: "2026-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd19%2b99CXGRr%2fVS%2bR4zGliyXBp1%2b%2fgyYZAkCxoW6uNx0QRHzFowSIULkW
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERfpIwBi9WLaZDxTJuzg4kEQ50NOTM6rmxVqBhzMtFSZFc%2fOQ%2feqhJuW
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

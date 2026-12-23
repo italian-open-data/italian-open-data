@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valle Lomellina"
+landing_page: https://www.comune.vallelomellina.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2017-Q4"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/01-gennaio-245627-31-1505-06fcc94c5923bcf3dde68cacaf75f950
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/02-febbraio-245628-31-1505-1ae3e57912954004906ac2fc64393b17
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/03-marzo-245629-31-1505-b697ee214da6920cd55aeac5d88ca112
+        declared_format: PDF
+  - period: "2016-Q4"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/01-gennaio-245614-31-1505-ba07ff6752f36cde65d5f4d9ade73bab
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/02-febbraio-245615-31-1505-a0daba018d922b0aefd03e629b450688
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/03-marzo-245616-31-1505-bbb78d09e3b89e17dea10ba81038df5a
+        declared_format: PDF
+  - period: "2015-Q4"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/01-gennaio-245602-31-1505-5d25bd8d2b442157a41bb317b834efbd
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/02-febbraio-245603-31-1505-1998ed8ba8dfc6ff0d790cc38305793c
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/03-marzo-245604-31-1505-3fe76b0a1c988114c0f54e1e80a7f60c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

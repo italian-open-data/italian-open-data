@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Capo di Ponte"
+landing_page: https://www.comune.capo-di-ponte.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U239FDA%2bPgsK62z%2f6hMN10zeTlHtkljV9A0bK5pAIE1VF%2fyVLEzorZs%2b1Hp1%2bE6beHhdeUYOeak%3d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U239FDA%2bPgs1zyzEYX6HbgJPh7jFDOJQqs7VOrvqTfOuhHy15Lm%2fq6MpgFAWtZTYiaPsbLKSN4sZY5Y7gEMcxw%3d%3d
+        declared_format: XLS
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcZEoOExbv6BLrllnB635PUfidF361xX8NelbrNcoZZoQKKiiEwXR5OV
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQe00lyx97vRqldYjFTHNLJc5YrQ3FIz1jA1eSIcwzggeJz9G29Y02ND10Inpg0yD2D25TaQ7SukaA%3d%3d
+        declared_format: XLS
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDpRpnp%2b1jyB0l%2bMC%2b19K0VW7iWZ5kwzdVFdqnpqX1Vtcg%3d%3d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQe00lyx97vRqldYjFTHNLJc5YrQ3FIz1jA1eSIcwzggeJz9G29Y02NDYneB%2bo4TKeD25TaQ7SukaA%3d%3d
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

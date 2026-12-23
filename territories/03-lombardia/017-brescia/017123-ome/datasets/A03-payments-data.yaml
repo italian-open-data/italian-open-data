@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ome"
+landing_page: https://www.comune.ome.bs.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/924/21184/11/e7ff0ee6bde3c5f55c5842ff8a660201.p7m/file/II%2BTRIMESTRE%2B2026.pdf.p7m
+        declared_format: null
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/924/21184/11/5f5eab6b16f3a3466942816deba1549a.p7m/file/II%2BTRIMESTRE%2B2025.pdf.p7m
+        declared_format: null
+  - period: "2021-Q2"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/924/21184/11/f5463de0ad474bf5ff75909385c876a1.p7m/file/II%252BTRIMESTRE%252B2021.pdf.p7m
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

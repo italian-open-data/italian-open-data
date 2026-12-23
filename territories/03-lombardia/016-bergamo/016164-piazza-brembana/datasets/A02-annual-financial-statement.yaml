@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piazza Brembana"
+landing_page: https://www.comune.piazzabrembana.bg.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/DELIBERA-CC-CONSUNTIVO-2019.pdf
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Istruttoria-della-Corte-dei-Conti-questionario-consuntivo-2016.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Risposta-allistruttoria-questionario-consuntivo-2016.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/conto-del-bilancio-2016.pdf
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/bilanci/Conto-del-bilancio-2015.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 6 more publications whose title gives no period, e.g. 'conto del bilancio d.l. 118 parte prima'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

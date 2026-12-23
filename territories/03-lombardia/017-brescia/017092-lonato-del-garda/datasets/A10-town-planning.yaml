@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lonato del Garda"
+landing_page: https://www.comune.lonato.bs.it/amministrazione/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.lonato.bs.it/sites/default/files/2024-04/deliberadigiunta_originale_185_2023.pdf
+        declared_format: PDF
+      - url: https://www.comune.lonato.bs.it/sites/default/files/2024-04/deliberadigiunta_originale_185_2023_0.pdf
+        declared_format: PDF
+      - url: https://www.comune.lonato.bs.it/sites/default/files/2024-04/verifica_di_assogettabilita_alla_vas.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: 58 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

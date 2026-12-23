@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Manerbio"
+landing_page: https://www.comune.manerbio.bs.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2864/69946/1/7959995ed788bb9aae55cbdd41fb9c26.pdf/file/DC_DUP_2027-2029.pdf
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2450/61640/4/816712840ea80c757a504d77690fe5c6.pdf/file/2026_Flussidicassa.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2450/61640/4/f2ad0bff05a604f3ace2127d630fcc74.pdf/file/2026_AggiornamentoPianoflussidicassa_1.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2450/61640/4/255ab070958f5a6044982a2e805dbf02.pdf/file/2026_AggiornamentoPianoflussidicassa_2.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2140/54416/2/2bfb56354e9997490fe6de962ea5eae4.pdf/file/DC_DUP_2025-2027_Terzamodifica.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/2087/53407/3/ffac6d887a8e9ff0c2c19b0e9640894a.pdf/file/Adeguamento%2Bpartite%2Bdi%2Bgiro_DT%2B460-2025.pdf
+        declared_format: PDF
+      - url: https://www.comune.manerbio.bs.it/ocmultibinary/download/1943/50133/8/ff453184fdb48676d73ffea15af01769.pdf/file/2025_Flussidicassa.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Secondo adeguamento partite di giro e operazioni conto terzi · Bilancio preventivo'. Adapter note: only 80 of the 81 documents the section lists by type read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

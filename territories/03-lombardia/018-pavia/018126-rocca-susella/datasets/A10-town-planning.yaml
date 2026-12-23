@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rocca Susella"
+landing_page: https://www.comune.roccasusella.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/04-relazione-rocca-pdf-53695-122-1583-39d331ea96dcbfba3bc3efb7e129eef8
+        declared_format: PDF
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/04-relazione-rocca-pdf-410-1625652106-102-1583-7c7b329425e75ffee56643a6670f936a
+        declared_format: PDF
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/05-nta-mod-pdf-410-1635529151-102-1583-ac0d99fbad62eb4a22f3103334829983
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

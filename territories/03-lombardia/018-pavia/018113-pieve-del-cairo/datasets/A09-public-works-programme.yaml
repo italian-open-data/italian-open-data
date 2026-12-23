@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pieve del Cairo"
+landing_page: https://www.comune.pievedelcairo.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/bando-fondo-di-sostegno-aree-interne-pdf-311295-31-1590-b2dbe87bc20be829f2c9d4f43d135968
+        declared_format: PDF
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/allegato-1-codici-ateco-ammessi-pdf-311296-31-1590-da806df80b9ef98026e115cc335dcc86
+        declared_format: PDF
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/allegato-2-moduli-di-domanda-pdf-311297-31-1590-c95fa6a983a1df0a46035e6a1d939355
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

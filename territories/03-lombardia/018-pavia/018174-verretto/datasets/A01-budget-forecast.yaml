@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Verretto"
+landing_page: https://www.comune.verretto.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/documento-unico-di-programmazione-2027-2029-108301-14-1278-8adadd1291460cf3b05ef2e265fb722b
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/entrate-99697-14-1278-304c3f4b5bcd31c83fba0652cbaa5cfb
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/spese-99698-14-1278-a8f9210d50d4f9f0c1c9f272e1efc02c
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/equilibri-99699-14-1278-9058c3a8def7b93699b258cca99d31a0
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.verretto.pv.it/it-it/download/entrata-87449-14-1278-1efaa58fdc5b6b90cc526754531392e4
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/spesa-87451-14-1278-dfdfe48e3f91f4cb1ef67a0bca9ee330
+        declared_format: PDF
+      - url: https://www.comune.verretto.pv.it/it-it/download/equilibri-87453-14-1278-a2a7dd817c74bed9ded07fccb1da440a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

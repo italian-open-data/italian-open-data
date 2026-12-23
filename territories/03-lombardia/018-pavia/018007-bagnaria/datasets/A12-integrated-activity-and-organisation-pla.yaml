@@ -3,14 +3,30 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bagnaria"
+landing_page: https://www.comune.bagnaria.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/piao-2025-2027-474919-31-1561-50330dca6e6e8906229a945ad844fd14
+        declared_format: PDF
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/piao-2025-2027-474918-31-1561-fa2040c78d61a0a955486a13c06710a8
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/piao-2024-2026-474901-31-1561-1af490f9055770e64fde2988bdb5fdf7
+        declared_format: PDF
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/piao-2024-2026-474900-31-1561-d81a9e88ea96a74b62366586b1442560
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/piao-2023-2025-335584-31-1561-c6ac57505b19d41d00ef31fb4cb15ad2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Damiano al Colle"
+landing_page: https://www.comune.sandamianoalcolle.pv.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-3-trimestre-2026-523066-31-1237-38398ee70fb8a06c470f1452a444f3f7
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-2-trimestre-2026-506510-31-1237-175db78846a0246d05d72791643a76b1
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/indicatore-tempestivita-dei-pagamenti-1-trimestre-2026-485806-31-1237-eb1d87d2350e0a7c75588259d4e2b348
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

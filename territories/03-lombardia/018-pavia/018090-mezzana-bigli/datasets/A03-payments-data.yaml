@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzana Bigli"
+landing_page: https://www.comune.mezzanabigli.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/pagamenti2026-comune-di-redavalle-2-trim-csv-503951-31-1726-4b66683050a9ff0d2d7256f088db095c
+        declared_format: CSV
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/pagamenti2026-comune-di-redavalle-1-trim-csv-503950-31-1726-edf6a8d3639350c577579836c4b0e0cb
+        declared_format: CSV
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/pagamenti2025-comune-di-redavalle-4-trim-csv-503949-31-1726-812e0f4008b50ee42d290d139815867f
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

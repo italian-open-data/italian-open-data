@@ -3,14 +3,36 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
+status: published
+holder: "Comune di Liscate"
 landing_page: https://www.comune.liscate.mi.it/trasparenza/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2020/04/2026-11-13_Liscate_MEF_immobili_2025-1.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2025/04/Elenco-beni-confiscati.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2020/04/Elenco-Immobili-Liscate-2023-.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2023/03/Liscate-Delibera-Consiglio-5.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2023/01/Liscate_Rich-accorp-demanio-stradale-1.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2020/04/2023-09-05_MEF-patrimonio-Immobili-Liscate_2020-21-22-1.csv
+        declared_format: CSV
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2020/04/2020-04-06_MEF-Liscate-Immobili-detenuti-2018.pdf
+        declared_format: PDF
+      - url: https://www.comune.liscate.mi.it/wp-content/uploads/2020/04/2020-04-06_MEF-Liscate-Immobili-detenuti-2018.xls
+        declared_format: XLS
 other_sources: []
 curation:
   verified_by: iod-discover
   verified_on: 2026-12-23
-  notes: "The section exists, but its page is not a listing the adapter can read: check by hand. Adapter note: the section page is not a listing the adapter knows. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

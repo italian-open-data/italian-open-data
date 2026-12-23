@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Badia Pavese"
+landing_page: https://www.comune.badiapavese.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/tassi-assenza-presenza-personale-gennaio-2023-pdf-339913-31-1560-0830fea9639c0f627671e45dee100da9
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/tassi-assenza-presenza-personale-febbraio-2023-pdf-339914-31-1560-f2952c28564ac5b6f2021cdc2bfd0272
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/tassi-assenza-presenza-personale-maggio-2023-pdf-339915-31-1560-9ae47109cb37d513f84d07e9b6bf2d98
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/tassi-assenza-presenza-personale-gennaio-2022-pdf-339919-31-1560-f4de28d578ad23b005b3493589e257fd
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/tassi-assenza-presenza-personale-febbraio-2022-pdf-339920-31-1560-3c5bf8ad2006e8e575f400bbfeea0c28
+        declared_format: PDF
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/tassi-assenza-presenza-personale-marzo-2022-pdf-339921-31-1560-37095a9967985e60f0999a19c1a6b0ee
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.badiapavese.pv.it/it-it/download/conto-del-personale-anno-2015-pdf-339907-31-1560-77ff04eed5a499c19fa8552a28cc50c2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

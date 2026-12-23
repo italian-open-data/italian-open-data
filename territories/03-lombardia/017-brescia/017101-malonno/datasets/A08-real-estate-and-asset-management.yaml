@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Malonno"
+landing_page: https://www.comune.malonno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.E0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f83MrrTNYVUPC6DWSSKtmCqR9MxbpeiIE9pT65p1tphplKHTDQG%2b9DEd211UkLf9K1fUS10YF72e3h4XXlGDnmp
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f83MrrTNYVUPC6DWSSKtmCqMydJxRpYQ3bzq77f04Az4MuDcRB8kIBaFybLDdjWt1YcjFNsMr40yQ%3d%3d
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=aRtFBkQQA0mM%2fzfB0oNsUAWbGtUNk31jgxKpCgZW2NgBK5VWidIcnhzqZYfHHOfU%2f8muW2DwrqQ%3d
+        declared_format: XLSX
+  - period: "2020"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=Sx3ARD0Mrmrn9tRB57%2fMovxWpXG1Ov0n3%2fwsNTnLVEs84d9RmDiSqRpt7Ch9MG8WeHhdeUYOeak%3d
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torre de' Negri"
+landing_page: https://www.comune.torredenegri.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/dups-2027-2029-109435-14-1398-74bc9479cab5ebfd40454c8fda5bd7f9
+        declared_format: PDF
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/parere-n-8-dups-torre-de-negri-2027-2029-pdf-109497-14-1398-3e34e247859dafcbaa234d14a35a2454
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/parere-revisore-dei-conti-109463-14-1398-870edd315454fece4d205fd024a69aad
+        declared_format: PDF
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/nota-integrativa-109464-14-1398-805d17a7c74a5d9a723436ffb13ea07f
+        declared_format: PDF
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/allegato-spese-2026-109302-14-1398-284b5831a8833824897c19b26971775f
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/approvazione-schema-di-bilancio-109450-14-1398-04e2f8bddea80865192dcb8c31b71cd4
+        declared_format: PDF
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/bilancio-di-previsione-2025-2027-89739-14-1398-3dc001da43d14255e07f514fc063a83e
+        declared_format: PDF
+      - url: https://www.comune.torredenegri.pv.it/it-it/download/nota-integrativa-89740-14-1398-6b76514a6473b5d2a2d97618ce47c23e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

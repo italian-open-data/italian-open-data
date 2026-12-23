@@ -3,14 +3,14 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Canneto Pavese"
+landing_page: https://www.comune.cannetopavese.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "The section exists in 'Amministrazione trasparente' (platform comweb) but lists no publication. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sonico"
+landing_page: https://www.comune.sonico.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.80
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFoXHDxNcQx0TbCEX1Z1aAndbhTjAzux7%2f4bcNZaXxXRzw%3d%3d
+        declared_format: XLSX
+  - period: "2025-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc%2bcftdELrVvA7CEX1Z1aAnd7ZhnaAw9m394eF15Rg55qQ%3d%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc9jcM0F6rr0A2RqkGKoqGUpMPX7GOm6pFj0isLa56Ou%2fg%3d%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4wK8J9JO%2bH0iExG7MRWURc3dJgSARpMceD%2fya5bYPCupA%3d%3d
+        declared_format: XLSX
+  - period: "2024-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4zLddqTPSLqoExG7MRWURc3n3g7YQvEDGv%2fya5bYPCupA%3d%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4yvrxJA5VKciExG7MRWURc3n3g7YQvEDGv%2fya5bYPCupA%3d%3d
+        declared_format: XLSX
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4wK8J9JO%2bH0iExG7MRWURc3n3g7YQvEDGv%2fya5bYPCupA%3d%3d
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

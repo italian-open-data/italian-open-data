@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montebello della Battaglia"
+landing_page: https://www.comune.montebellodellabattaglia.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/patrimonio-immobiliare-aggiornato-anno-2024-394654-31-1712-e0514fe4a6a8aec52156f38655c61c1c
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/patrimonio-immobiliare-aggiornato-anno-2021-394653-31-1712-3e9f47b1e54746d81cbe3516fcff1536
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/patrimonio-immobiliare-aggiornato-anno-2018-394650-31-1712-d7e4f05fa49f95bd6564ea5ab51b01a2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

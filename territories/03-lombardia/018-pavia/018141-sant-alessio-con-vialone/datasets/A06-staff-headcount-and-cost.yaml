@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sant' Alessio con Vialone"
+landing_page: https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/organigramma-ente-510351-31-1239-03211a8d93d711c8434190512862aba0
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/conto-annuale-2025-503721-31-1239-d0026c40cef57573f8053793b5739baf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/piao-s-alessio-2024-366051-31-1239-89a85ed94d19334e1d54c8c7794bdd24
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/conto-annuale-2024-503720-31-1239-e4df56a971c5d2fe0652bb1e1148e960
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/spesa-personale-441908-31-1239-19bdef3397565ab272601e8e2af3db72
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'spesa personale · Costo personale tempo indeterminato'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

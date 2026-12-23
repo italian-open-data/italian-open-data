@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lumezzane"
+landing_page: https://lumezzane.maggiolicloud.it/atti/AmministrazioneTrasparente.aspx?tipo=8028&LoadFromMenu=S
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pA2WEbtpwwYYq8gkLuuXnw_znNcpGs2OX
+        declared_format: PDF
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8pA2WEbtpwwYZSmhoOjbEc1XodOqM6d6Gs
+        declared_format: PDF
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8p6T7GpzMwEWV9OHhhxK5QmFoci60TcAoH
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9ZXgnOWLZAZJcCVDfflJ0O_CM85TjLfsXrl9Lw_HCWvo
+        declared_format: PDF
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9ZXgnOWLZAZJRMmAJXnsnuE60sxpwSmc0jIM_7bj017W
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2dQp7n39_r3tF3sRRXFvCAhgduUtEtSAu
+        declared_format: PDF
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9aRh3d32c5U2-jabI4WovSNqFgRkwxrlfaczvdX9MQZ2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-sipal); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

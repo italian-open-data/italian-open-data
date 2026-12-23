@@ -5,12 +5,12 @@
 expected: A08
 status: to_verify
 holder: null
-landing_page: null
+landing_page: https://calvagesedellariviera.maggiolicloud.it/atti/AmministrazioneTrasparente.aspx?tipo=8062&LoadFromMenu=S
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Publications found, but their titles give no period (e.g. 'Patrimonio immobiliare (dlgs. 14/03/2013, n. 33 Art.30)'): set the periods by hand. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

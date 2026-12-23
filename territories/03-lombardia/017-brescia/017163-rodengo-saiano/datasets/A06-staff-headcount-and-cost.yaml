@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rodengo Saiano"
+landing_page: https://www.comune.rodengo-saiano.bs.it/Amministrazione-Trasparente/Personale/Dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/2040/54328/2/7f39c6f639c75935337e456716e360fb.pdf/file/Dotazione-Organica-2026.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1500/40133/1/f878b49356742ba6f4cb9a279a7a41c7.pdf/file/Dotazione_organica_2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/900/21909/1/2b3a7ea24ee14fce382c1d61914c71a3.pdf/file/Dotazione_org_2024_.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: 3 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

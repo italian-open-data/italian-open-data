@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piazza Brembana"
+landing_page: https://www.comune.piazzabrembana.bg.it/amministrazione-trasparente/pagamenti-dellamministrazione/dati-sui-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/determinazione-n.-250-del-16.10.2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/DOC071026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/Determinazione-n.-168-162-del-21.07.2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/DOC030726.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/Determinazione-aggiornamento-I-trimestre-2026-piano-dei-flussi-di-cassa-anno-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzabrembana.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/DOC200426dati-sui-pagamenti.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 8 more publications whose title gives no period, e.g. 'allegato A'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

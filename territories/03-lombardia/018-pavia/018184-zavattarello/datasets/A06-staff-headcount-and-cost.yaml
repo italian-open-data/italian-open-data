@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zavattarello"
+landing_page: https://www.comune.zavattarello.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2025-2027-439446-31-1694-709b46dab1a91874d9341777e0a72d87
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/delibera-gc-n-42-2024-piao-2024-2026-373115-31-1694-874881687023544aa7662cba3889fc1a
+        declared_format: PDF
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/piao-2024-2026-373116-31-1694-eccc0dc98e15e2b6523e79f04af24b7a
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/approvazione-piano-dei-fabbisogni-di-personale-annuale-2023-e-triennale-2023-2025-pdf-344784-31-1694-8be6d726d0f81be278400519ba5a0fb8
+        declared_format: PDF
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2023-2025-pdf-344786-31-1694-14a1c50183ebae074308b6b158e28b89
+        declared_format: PDF
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/piano-di-fabbisogni-di-personale-annuale-2023-e-triennale-2023-2025-pdf-346604-31-1694-644755d4f9c02570da2309ee08ac2ee4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Delibera G.C. n. 17 del 12-03-2026 \"Rideterminazione della dotazione organica ai sensi dell'art. 259, c.6 D.Lgs. 267/2000'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

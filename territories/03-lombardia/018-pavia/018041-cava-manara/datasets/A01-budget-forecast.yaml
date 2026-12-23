@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cava Manara"
+landing_page: https://www.comune.cavamanara.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/dup-2027-2029-delib-c-c-n-23-del-27-10-2026-110639-14-1243-90e2fb363d068404f7d077b10cdcde59
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/dup-2027-2029-110641-14-1243-c2f02c3bd5970df723451c6615dd6160
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/dup-2027-2029-parere-del-revisore-110640-14-1243-d55089935ec3183af0cb269b7164eb89
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/bilancio-entrate-103652-14-1243-a6e3d3ce776783fd29a0080c249216b3
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/bilancio-uscite-103653-14-1243-ef079f3ed6a289acd803a46c26da2bb4
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/riepilogo-generale-entrate-per-titoli-103654-14-1243-89624ad363fe1f717c23fae8ce3eb2d6
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/bilancio-entrate-89123-14-1243-f36de02bb015d6a18d97d273c038fc87
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/bilancio-uscite-89124-14-1243-61a187b122d31437485bedfe7edee7e2
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/riepilogo-generale-entrate-per-titoli-89125-14-1243-6f9d23ab3cbbf5f212ed01db70fa820b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pieve Albignola"
+landing_page: https://www.comune.pievealbignola.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/allegatoa-risultatopresuntoamministrazione-pdf-98725-14-1711-e566e7dc027773b26fe5647955aa44ce
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/allegatoa1-elencoanaliticorisorseaccantonate-pdf-98726-14-1711-b66cbc0ef4149f09383c66ea2e0d9490
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/allegatoa2-elencoanaliticorisorsevincolate-pdf-98727-14-1711-19011ad09aa840c09cf399039ab746cc
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/bilancio-di-previsione-pdf-87637-14-1711-9100e64d674b90df09d2a17e2e82baf9
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/allegati1-pdf-87638-14-1711-11ab22d1f1b34fd2bc596087030830a3
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/allegati2-pdf-87640-14-1711-ee53766bbc0fea903a18c750b5f276e1
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/relazione-revisore-85038-14-1711-81aa43fae89a68873321945d91225812
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/risultato-di-amministrazione-pdf-85039-14-1711-d960e7e283e07302f65bd05648b24214
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/relazione-85040-14-1711-93547c409cc59fe27c78b36980107c98
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

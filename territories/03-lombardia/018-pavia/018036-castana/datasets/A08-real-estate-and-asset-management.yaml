@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Castana"
+landing_page: https://www.comune.castana.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.castana.pv.it/it-it/download/stato-patrimoniale-semplificato-2023-396458-31-1575-767f118c3f01e7ca9bd64c36a1d8df6a
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.castana.pv.it/it-it/download/rilevazione-beni-immobili-2015-portale-tesoro-castana-298198-31-1575-b3d0bd2d462931dc0fc25d753d1681b8
+        declared_format: XLS
+      - url: https://www.comune.castana.pv.it/it-it/download/rilevazione-dei-beni-immobili-per-anno-2015-portale-tesoro-terr-numerosita-e-superfici-dichiarate-298197-31-1575-6faf8b5f412c8542fa8791da09190ff2
+        declared_format: XLS
+      - url: https://www.comune.castana.pv.it/it-it/download/rilevazione-dei-beni-immobili-per-anno-2015-portale-tesoro-fabbricati-e-numerosita-e-superfici-dich-298196-31-1575-7ba3620e2cbb7fc0dabc79ff364c3010
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. 3 more publications whose title gives no period, e.g. 'Elenco Patrimonio Immobiliare al 30.05.2024 · Elenco Beni Immobili al 30.05.2024'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

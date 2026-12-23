@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Casnigo"
+landing_page: https://www.comune.casnigo.bg.it/amministrazione/amministrazione-trasparente/opere-pubbliche/atti-di-programmazione-delle-opere-pubbliche
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.casnigo.bg.it/sites/default/files/2024-07/schede_lavori_pubblici_2024-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.casnigo.bg.it/sites/default/files/2024-07/delibera_pop_2024_2026_d.u.p.s.pdf
+        declared_format: PDF
+      - url: https://www.comune.casnigo.bg.it/sites/default/files/2024-07/cc_2023_08.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.casnigo.bg.it/sites/default/files/2024-07/cc_2023_08_triennale_orizzontale.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.casnigo.bg.it/sites/default/files/2024-04/gc_2021_098_schede_orizz.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

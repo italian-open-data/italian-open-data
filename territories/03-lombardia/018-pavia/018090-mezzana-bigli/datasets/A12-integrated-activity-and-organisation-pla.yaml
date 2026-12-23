@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzana Bigli"
+landing_page: https://www.comune.mezzanabigli.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/adozione-piano-integrato-di-attivita-ed-organizzazione-p-i-a-o-2026-2028-485740-31-1726-5f087b6b536f3e4b12e3392a9c22db2d
+        declared_format: PDF
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/adozione-piano-integrato-di-attivita-ed-organizzazione-p-i-a-o-2026-2028-485738-31-1726-51b318bd54fd807404460b220d8e3256
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/piano-integrato-di-attivita-ed-organizzazione-piao-2025-2027-430195-31-1726-4307a7ebe2b3fc02a63d210828553b07
+        declared_format: PDF
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/piano-integrato-di-attivita-ed-organizzazione-piao-2025-2027-430192-31-1726-129bb67982daadc3695ed1d8befdf785
+        declared_format: PDF
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/piano-integrato-di-attivita-ed-organizzazione-piao-2025-2027-allegato-a-430193-31-1726-893a275a10647c286ae05ff2be5b8a9b
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/adozione-piano-integrato-di-attivita-e-organizzazione-piao-2024-2026-pdf-410922-31-1726-20724672eea1e2dbd3f8316425a51e39
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barbianello"
+landing_page: https://www.comune.barbianello.pv.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.barbianello.pv.it/it-it/download/approvazione-nota-di-aggiornamento-del-documento-unico-di-programmazione-2026-2028-98373-14-1247-63c43669f464bc884e46b2adb3871ab3
+        declared_format: ZIP
+      - url: https://www.comune.barbianello.pv.it/it-it/download/presentazione-schema-d-u-p-2027-2029-108514-14-1247-071feeaf4ecb04e715e116d675cdc6f1
+        declared_format: PDF
+      - url: https://www.comune.barbianello.pv.it/it-it/download/presentazione-schema-dup-2027-2029-al-consiglio-comunale-108516-14-1247-6ca14b98800e479b148bc133b4b9c964
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.barbianello.pv.it/it-it/download/approvazione-bilancio-di-previsione-2026-2028-98374-14-1247-a028d8e48ed38dd84b14952d5c6139a6
+        declared_format: ZIP
+      - url: https://www.comune.barbianello.pv.it/it-it/download/piano-indicatori-indici-bilancio-2025-2027-87762-14-1247-b495ee589c32cce909e1c593124873f6
+        declared_format: PDF
+      - url: https://www.comune.barbianello.pv.it/it-it/download/indicatori-consuntivo-2024-91580-14-1247-3dc01eb32760135ae4b1c1d87132e04e
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Barbianello/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20a)%20Risultato%20presunto%20di%20amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Barbianello/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Barbianello/2025/BILANCIO%20PREVENTIVO/BilancioPreventivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

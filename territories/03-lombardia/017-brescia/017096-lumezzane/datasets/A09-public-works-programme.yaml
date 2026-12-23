@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lumezzane"
+landing_page: https://lumezzane.maggiolicloud.it/atti/AmministrazioneTrasparente.aspx?tipo=8056&LoadFromMenu=S
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9UbFFQD-KDUbH_69cEojW2fj5enKXEsgQA
+        declared_format: null
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8p73CecjMT-zcbyokhiPkrGGJeEyOC6ocnJW5S-O8UoPg
+        declared_format: null
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9RF3mZkZii8p73CecjMT-zfCYouOp_zeB6822Pu4-lfhpdXYQQ17LQ8
+        declared_format: null
+  - period: "2026"
+    distributions:
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9ZXgnOWLZAZJTT3efBChg6-2f7xU08tBDKfRzeNvzq6v
+        declared_format: PDF
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9ZXgnOWLZAZJTT3efBChg6_eAf-AjfGR4biEhCaoFAUa
+        declared_format: PDF
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9ZXgnOWLZAZJTT3efBChg69lWXhxeSn-ADLxFBVWnFn9
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9ZXgnOWLZAZJ5Mne7luIKKPlUtLNnaD3Zv0PoKC-eaCf
+        declared_format: PDF
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9ZXgnOWLZAZJ5Mne7luIKKNv9vv0YdxVIvwScN2bZoDD
+        declared_format: null
+      - url: https://lumezzane.maggiolicloud.it/atti/GetFile.aspx?ID_ALLE=KejQei1Da62IG4kL4_SG9ZXgnOWLZAZJ5Mne7luIKKPG5EzfOw587UL0lVGawudB
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform maggioli-sipal); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

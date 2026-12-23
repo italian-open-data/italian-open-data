@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lodrino"
+landing_page: https://www.comune.lodrino.bs.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1388/29627/1/06392409c267374d7a30a5cb0c20a08f.pdf/file/rptbilancioarcoallegato3entiloccontabfin_ent%25282%2529.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1388/29627/1/924922d27e5bd7e01a43fb38465c4bc7.pdf/file/rptbilancioarcoallegato3entiloccontabfin_spe%25281%2529.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1388/29627/1/846523e47df182370c1a88b14811a874.pdf/file/RELAZIONE_AL_CONTO_2025_LODRINO_rev_4_new.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1292/26318/1/8c1c6e17f1e975b7b0ba6b6140a78f20.pdf/file/ALLEGATO%2BENTRATE%2BTRASPARENZA%2Brendiconto.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1292/26318/1/65d3502d3ac3549501e4ff54dba869c5.pdf/file/ALLEGATO%2BSPESE%2BTRASPARENZA%2Brendiconto.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1292/26318/1/cdefe0ac1c36f2af0fa9a3763de59b16.pdf/file/_RELAZIONE%2BAL%2BCONTO%2B2024%2BLODRINO.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1133/22746/4/40c968d7dfdaedc4291a8fdd5ffba1f0.pdf/file/ALLEGATO%2BENTRATE%2BTRASPARENZA.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1133/22746/4/00083295843aa5c2b65e4fdadf7e8582.pdf/file/ALLEGATO%2BSPESE%2BTRASPARENZA.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1133/22746/4/044f25c5d2007e4825be116f5569a65e.pdf/file/_4-VERBALE%2BN%2B4-%2BPARERE%2BDEL%2BREVISORE%2BSU%2BRENDICONTO%2B2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

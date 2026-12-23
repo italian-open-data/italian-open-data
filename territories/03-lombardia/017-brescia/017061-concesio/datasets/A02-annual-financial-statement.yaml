@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Concesio"
+landing_page: https://concesio.trasparenza.apps.ckube.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFrjvguVIBEM84CKGsDkWXsWIlrf3a%2bHgic%3d
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT972bjwhkfoBYLYHr%2bdARqoLuRemVzl%2fKwwyTGtUQ9jzLCbSNnazxZvWr5BuEGDEryURtdNHeHUIUAzuPsoKS2O04nuOyf7guuOO%2b5qQxqXkv9YIsIaz8gexG3DWWl8V0c8%3d
+        declared_format: XLSX
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT972bjwhkfoBYLYHr%2bdARqoLJ8PGXWRZ1x7wPAHwrgrEAZneGqzlLdfxdwU88ae3XQQ%2ftLIzv6OgP1aj9C%2fm4VKTTFCNqQExNwKtIw2l4k559INP33DkyfUjmfptW6uvos4%3d
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFpxvGBjpHIWSgUdnOPYhzvUwRifMBiOhnLJzQAjC969Zg%3d%3d
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT972bjwhkfoBYLYHr%2bdARqoLuRemVzl%2fKwwyTGtUQ9jzLCbSNnazxZvWr5BuEGDEryURtdNHeHUIUAzuPsoKS2O04nuOyf7guuOO%2b5qQxqXkv7L2nz5HaexoG3DWWl8V0c8%3d
+        declared_format: XLSX
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT972bjwhkfoBYLYHr%2bdARqoLJ8PGXWRZ1x7wPAHwrgrEAZneGqzlLdfxdwU88ae3XQQ%2ftLIzv6OgP1aj9C%2fm4VKTTFCNqQExNwKtIw2l4k559H%2f1sJ6V1KvRmfptW6uvos4%3d
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLP7XZFZ69MeWX%2bR8wx4jjp%2bK5WzgYaakPT%2bWLDuDHtnkw%3d%3d
+        declared_format: PDF
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT972bjwhkfoBYLYHr%2bdARqoLuRemVzl%2fKwwyTGtUQ9jzLCbSNnazxZvWr5BuEGDEryURtdNHeHUIUAzuPsoKS2O04nuOyf7guuOO%2b5qQxqXkv9ZZFy34KgkGG3DWWl8V0c8%3d
+        declared_format: XLSX
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT972bjwhkfoBYLYHr%2bdARqoLJ8PGXWRZ1x7wPAHwrgrEAZneGqzlLdfxdwU88ae3XQQ%2ftLIzv6OgP1aj9C%2fm4VKTTFCNqQExNwKtIw2l4k559Kbfo%2bOaeJ%2bkmfptW6uvos4%3d
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

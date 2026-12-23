@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-23T03:38:55+00:00",
+  "generated_at": "2026-12-23T07:01:11+00:00",
   "reference_date": "2026-12-23",
-  "links_checked_at": "2026-12-23T03:39:06+00:00",
+  "links_checked_at": "2026-12-23T07:01:19+00:00",
   "municipalities": [
     {
       "istat_code": "010001",
@@ -8779,7 +8779,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from DNS)",
-        "surveyed_at": "2026-12-22T02:04:22+00:00"
+        "surveyed_at": "2026-12-23T04:52:50+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33771,7 +33771,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403 (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T02:04:24+00:00"
+        "surveyed_at": "2026-12-23T04:52:51+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -40342,7 +40342,7 @@
         "scope": "website",
         "reason": "refused",
         "problem": "website: HTTP 403",
-        "surveyed_at": "2026-12-22T02:04:25+00:00"
+        "surveyed_at": "2026-12-23T04:52:52+00:00"
       },
       "links_total": 0,
       "links_working": 0,

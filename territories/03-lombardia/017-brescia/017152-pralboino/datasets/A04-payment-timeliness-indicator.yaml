@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pralboino"
+landing_page: https://www.comune.pralboino.bs.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/863/17945/10/895ece2663386563d1c4c6007608fcc4.pdf/file/ITP%2B3%25C2%25B0%2BTRIM.%2B2026.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/863/17945/10/4713d98e89881e08910257144e9adde4.pdf/file/ITP%2B2%2BTRIM.%2B2026.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pralboino.bs.it/ocmultibinary/download/863/17945/10/2ea0b827d8bae2c0068f9195b45274d7.pdf/file/ITP_1%2BTRIMESTRE%2B2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

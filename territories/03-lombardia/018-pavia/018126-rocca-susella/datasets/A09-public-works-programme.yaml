@@ -3,14 +3,24 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rocca Susella"
+landing_page: https://www.comune.roccasusella.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/dup-2023-2025-315343-31-1583-7ffce7ef1fb4802f5d3dc2251e1c2c44
+        declared_format: PDF
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/piano-triennale-o-p-315342-31-1583-7ecf6d8490dd68f8b302603a35626f59
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.roccasusella.pv.it/it-it/download/prot-561-pdf-296401-31-1583-c8ce9525580c50d9c89d91077393a9aa
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

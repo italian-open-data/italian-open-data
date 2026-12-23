@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Breno"
+landing_page: https://www.comune.breno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.E0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=aRrHOma0ymR0MTQXD1PNeHf%2fKJhPVO9r
+        declared_format: XLSX
+  - period: "2021"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yve9Hq%2bSkEsGa4xqlG2P1nf%2fKJhPVO9r
+        declared_format: XLSX
+  - period: "2020"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=xWMoYBlpMLAIq70cjz%2bSGkGfoJ31rczN4L7bkIcazZc%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Immobili di proprietà'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

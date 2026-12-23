@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Robbio"
+landing_page: https://www.comune.robbio.pv.it/trasparenza/bilancio-preventivo-e-consuntivo/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/DUP-2026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/DUP-2026_2028-Nota-Agg_.pdf
+        declared_format: PDF
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/Bilancio_Previsione_2026-Complet.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/DUP-2025_2027.pdf
+        declared_format: PDF
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/Bilancio_Previsione_Complet-2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/DUP-2024_2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.robbio.pv.it/wp-content/uploads/2020/04/Bilancio_Previsione_Completo-2024_2026.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform wordpress-wpgov-trasparenza); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

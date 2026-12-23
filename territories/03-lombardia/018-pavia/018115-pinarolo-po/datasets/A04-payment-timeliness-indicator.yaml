@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pinarolo Po"
+landing_page: https://www.comune.pinarolopo.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/tempestivita-dei-pagamenti-iii-trimestre-2026-521034-31-1266-b4bf843842e3f88f5928995ee37f5942
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/tempestivita-dei-pagamenti-ii-trimestre-2026-503394-31-1266-0cf1327d52049b07115cb118a53758ea
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/tempi-medi-di-pagamento-i-trimestre-2026-487930-31-1266-3cc0e29261d16aa2cfdfd93440c7ee69
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

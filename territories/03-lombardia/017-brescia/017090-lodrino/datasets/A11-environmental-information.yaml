@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lodrino"
+landing_page: https://www.comune.lodrino.bs.it/Amministrazione-Trasparente/Informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1392/29763/1/5342b6250905a954785aefdb29bc3f88.pdf/file/APPROVAZIONE%2BSCHEMA%2BDI%2BACCORDO%2BPER%2BPRESIDIO%2BCIVICO.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1059/21155/1/b3c82cf48428aa12b23924b6c37bd828.pdf/file/QUESTIONARIO%2BAZIENDE%2BA%2BRISCHIO%2BINCIDENTE%2BRILEVANTE.pdf
+        declared_format: PDF
+      - url: https://www.comune.lodrino.bs.it/ocmultibinary/download/1059/21155/1/c9f3b9d46c3970400a197a439a24c6c6.pdf/file/SCHEDA%2BSINOTTICA%2BAZIENDA%2BA%2BRISCHIO%2BINCIDENTE%2BRILEVANTE.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Predore"
+landing_page: https://www.comune.predore.bg.it/Pages/amministrazione_trasparente_v3_0/?code=AT.E0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f%2f46GG4g0hV3kivKFHiA1ZmqKagcOEI5txefjOtMh6Vp8nNACML3r1m
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f%2f46GG4g0hV3gWbGtUNk31j0hkgg%2fCpL4qxM%2bo4PGwwISLKB2uXQol4eHhdeUYOeak%3d
+        declared_format: CSV
+  - period: "2021"
+    distributions:
+      - url: https://csc.dati.ckube.it/repository/get.aspx?file=xUGsncmkT%2f%2f46GG4g0hV3gWbGtUNk31j0hkgg%2fCpL4qxM%2bo4PGwwIQndw5iY7xRyeHhdeUYOeak%3d
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

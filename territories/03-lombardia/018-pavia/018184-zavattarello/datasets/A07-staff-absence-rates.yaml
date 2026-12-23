@@ -3,14 +3,28 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zavattarello"
+landing_page: https://www.comune.zavattarello.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/assenze-primo-trimestre-2026-495269-31-1694-41bba8f62e96201cfaff2c6dc328f7b9
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/assenze-anno-2025-495264-31-1694-e1976014ad56a25a321e4e4a633a3a46
+        declared_format: PDF
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/tassi-di-assenza-459055-31-1694-f5146dbbc6ec6724770c1ddee905787d
+        declared_format: XLSX
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.zavattarello.pv.it/it-it/download/anno-2018-pdf-344808-31-1694-87e35f9dd10a2bcdef37540d69fc75f3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

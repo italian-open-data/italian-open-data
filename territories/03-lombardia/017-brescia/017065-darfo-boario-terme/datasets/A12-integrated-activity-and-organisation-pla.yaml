@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Darfo Boario Terme"
+landing_page: https://darfo.trasparenza.apps.ckube.it/pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc8ZgItZjv%2fva1PJGzEUNRuqfEzZML5VY5atHtAAg04d4KSgXONvAGHbzm4L75u3GpIwfmXvijSoM1FgwiazHENNPG0Jkx%2fPUGg%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc93zl5nl3aDGu5hqFKQhwByqK%2fD48yFV5s%2fgI24DKuAo65TjE80%2fPz4yYigubUFz3Aga0HbkZUMlWKAGpu%2fKaQ1t5YReb4bBfk%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc92VdID7eKDju5hqFKQhwByqK%2fD48yFV5s%2fgI24DKuAo65TjE80%2fPz4yYigubUFz3Aga0HbkZUMlWKAGpu%2fKaQ1t5YReb4bBfk%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpVaRDNxNbfQfPFIp6rA8YMKYbmGIUURgP2SHe80LDgOkTJimeydmr%2b93lC%2bO3MB9H%2bGM2AvN5i%2fCHh4XXlGDnmp
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpX%2fsibKE0T1PBpMG%2bOQETh1a7StLZBQg9q77zAYIToEIM5uC%2b%2bbtxqSMH5l74o0qDPkxN4eGOnwPzxtCZMfz1Bo
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpXJkB4gPiUxaxpMG%2bOQETh1a7StLZBQg9q77zAYIToEIM5uC%2b%2bbtxqSMH5l74o0qDPkxN4eGOnwPzxtCZMfz1Bo
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=Hjp855dJLLCZwFXAJovLJhpMG%2bOQETh1AP4bPvHPMUlK9erCwEw%2fFovnah1RWfQolfZYlPtvLHNFWJ3w4P%2f7tvZ1mrErcbyaHfeEVBOb98p4eF15Rg55qQ%3d%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDr04AMrg4t%2fLjWQAokbxvMSaLstnaVzgSrbj2g3iLICI4QmyLlNaUqWOCY72Lm%2fp4zAr3%2bDvVRLCA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=Hjp855dJLLC5NjqXUxeDHhpMG%2bOQETh1AP4bPvHPMUlK9erCwEw%2fFovnah1RWfQolfZYlPtvLHNFWJ3w4P%2f7tvZ1mrErcbyaHfeEVBOb98p4eF15Rg55qQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

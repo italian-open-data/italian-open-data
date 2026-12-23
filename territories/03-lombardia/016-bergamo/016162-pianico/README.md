@@ -6,9 +6,9 @@ ISTAT 016162 · Province of Bergamo · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 0 | 0 % | 33.3 % | 0 / 0 |
+| 17.8 | 20 % | 33.3 % | 12 / 16 |
 
-Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 07:01 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -16,17 +16,22 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 
 ## What is missing and how to fix it
 
-**A01 · Budget forecast** — score 0, high priority
-- Publish "Budget forecast" as CSV or XLSX.
-
-**A02 · Annual financial statement** — score 0, high priority
-- Publish "Annual financial statement" as CSV or XLSX.
-
 **A05 · Grants, subsidies and economic benefits** — score 0, high priority
 - Publish "Grants, subsidies and economic benefits" as CSV.
 
 **A09 · Public works programme** — score 0, high priority
 - Publish "Public works programme" as CSV.
+
+**A02 · Annual financial statement** — score 55.3, high priority
+- Also publish it in a machine-readable format (CSV).
+- Publish the 2025 edition (due since 2026-06).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
+
+**A01 · Budget forecast** — score 75, high priority
+- Also publish it in a machine-readable format (CSV).
+- Declare an explicit open license (e.g. CC BY 4.0).
+- Describe the content and the date of the last update on the landing page.
 
 **A04 · Payment timeliness indicator** — score 0, medium priority
 - Publish "Payment timeliness indicator" as CSV.
@@ -44,15 +49,25 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 - Publish "Staff absence rates" as CSV.
 
 **A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Publish "Integrated activity and organisation plan (PIAO)" as PDF.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
+
+
+## Links that do not work
+
+| Dataset | Link | Problem | Since |
+|---|---|---|---|
+| A12 | <https://www.comune.pianico.bg.it/portals/1728/SiscomArchivio/8/APPROVAZIONEDELPIANOINTEGRATODIATTIVITEORGANIZZAZIONEPIAO2023-2025.PDF> | blocked_by_robots | 2026-12-23 |
+| A12 | <https://www.comune.pianico.bg.it/portals/1728/SiscomArchivio/8/Piao2023-2025.pdf> | blocked_by_robots | 2026-12-23 |
+| A12 | <https://www.comune.pianico.bg.it/portals/1728/SiscomArchivio/8/PIAO2024.pdf> | blocked_by_robots | 2026-12-23 |
+| A12 | <https://www.comune.pianico.bg.it/portals/1728/SiscomArchivio/8/piao2024completo.pdf> | blocked_by_robots | 2026-12-23 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | 2026 | 2026 | PDF-TEXT | 9 / 9 | 75 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | 2024 | 2025 | PDF-TEXT | 3 / 3 | 55.3 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | to verify | – | 2026-Q3 | – | – | – |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | missing | – | 2026-Q3 | – | – | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | missing | – | 2025 | – | – | 0 |
@@ -62,7 +77,7 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
 | A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | missing | – | 2026 | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | published | – | 2026 | – | 0 / 4 | 0 |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |

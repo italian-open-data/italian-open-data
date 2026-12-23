@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sale Marasino"
+landing_page: https://www.comune.sale-marasino.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=VhtCodxTE1LkfAOGYpww%2f%2bC5dt2pZJnP%2bgouVMqCGidKOephnbCL7XJPnWCVr8qGkT1eB9RyqiJid4H6jhMp4KSgXONvAGHb%2bNhhHuxbjwwtuBtvJeuEesgPd0eko%2flVgJVfq3cyg0O0FvdFFXe0dqwCJQiVsN76eHhdeUYOeak%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yMZxaqaED7DX6OQpwo4d1f4x1Vgo3aLfqub1nGp94PprJ716LZxWOF3DSH5N7efcsclVKvo5CF2R8imz4Y%2b87CAHSHChLRuz
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=9X%2fcDRbLaPQwkCo4yTpX1%2bC5dt2pZJnPkIrVU6QvqguUJ5cd6JEvNaFXgpM5zM9rwMsJWXC9Oizr4u2UxiXrGJomswfRFwnuAo%2bVb3z1ddpMooQigZHQoQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=iES7uLqczJQcgL4CnVqZSP4x1Vgo3aLfqub1nGp94PprJ716LZxWOLZqopGUOF5UGdIcAZgtnuFmJ1sfMbfvugVSQ58Az7uqm3tXyJlEjJCGfK6bYffoM16EOX9KqTF4JN7wT143XAfxoK4XfgqEfKUGFfRr34dneHhdeUYOeak%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yz2FL%2bDrmEtfp7GG%2f0Bg1P%2fHq%2bq3B2fwOnS8XNNi%2bqYNZVNHC2vq7vUhhiwuA8s3xAEUNrRY9IaLbIXDJh3%2f3i24G28l64R63SgRnczZC28GD3IU%2bnwVDqtVtpSk3nhmY%2faOsSmx2p1izU1FPJycGLeWEXm%2bGwX5
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=WEsJO0Tcwq0uVqzMZp4tsXNPzEZx4%2b8dBntD79e1xyFEdZQKsgHlJsJ7PYG2xrT%2b%2bEWeg2R7RfjJzQAjC969Zg%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=h6j3vxmsGti83R7Oh0ztvp%2fWsRcrbiY5X91j9rwNTlG5POo5baJ0HZmEMLv9TSjciNVGtH3dmJQSBSecipHGSw%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=qb0yYHnBPodgfjbAXIHCFrFK1dvrH96KlfVL4IdO0eqRwXbBOMenNTkaUn1Z4Da3OBYnBJxhNhhgtU6wgL7xoUyihCKBkdCh
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

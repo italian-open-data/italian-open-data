@@ -3,14 +3,28 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Piazzolo"
+landing_page: https://www.comune.piazzolo.bg.it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.piazzolo.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/PiazzoloPIAO-2026_2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzolo.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/Allegato-1_SOTTOSEZIONE-RISCHI-CORRUTTIVI-E-TRASPARENZA-DEF-PIAO-2026-2028.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzolo.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/g000008.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.piazzolo.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/PIAO.pdf
+        declared_format: PDF
+      - url: https://www.comune.piazzolo.bg.it/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/g000014.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

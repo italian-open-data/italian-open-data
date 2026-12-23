@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ome"
+landing_page: https://www.comune.ome.bs.it/Amministrazione-Trasparente/Pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1882/43967/1/ece55dd5275e854346a4644747d2b07a.pdf/file/20261005P06707_n-495_Avviso-avvio-procedimento_PGT_variante-2_ALBO-PRETORIO.pdf
+        declared_format: PDF
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1880/43881/2/1a24abcfcf56c8690961ca80ecf54398.pdf/file/dlg_00062_18-09-2026.pdf
+        declared_format: PDF
+      - url: https://www.comune.ome.bs.it/ocmultibinary/download/1881/43924/1/bd8c7ab81faf54ab8c467fc597e96608.pdf/file/20261005_Avviso-avvio-procedimento_PGT_variante-2.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

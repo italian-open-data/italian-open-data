@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vezza d'Oglio"
+landing_page: https://www.comune.vezza-d-oglio.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=8qFrlqv1fY%2bKyI%2fCQNOPGUztwnFI%2bmYL9j8oxmJXOi3%2fTSQZo7qYGOo%2fjDKwDvcqqEKoMLAG2JEbk5XKukrpBg%3d%3d
+        declared_format: null
+  - period: "2021"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7WxSqawesDpRQ3XZCCo5czqCkaXO7qmjmqfLIo6CJARWcSTjloVrJ449ihb5xe4yMBWOzYMPGnyoQqgwsAbYkdX0O85L%2fmqceHhdeUYOeak%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7WxSqawesDpVRIzZr7IdrLjhxUK8u%2bDCPIfbk7nAHSZyKyOOaWomtR%2ffiWGGx%2b15TgitorTGw%2bEgiQJphUCiHuEcWlErB0Bd
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7WxSqawesDrcE1d7bBZF9aQbo%2buOJLmio1w391fi70WOPYoW%2bcXuMj8kK5gqpv2uhCThpqE9K53stoUi5c%2f4hsnNACML3r1m
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7WxSqawesDrcE1d7bBZF9U2hBtxXV8XRo1w391fi70WOPYoW%2bcXuMj8kK5gqpv2uL8aGt9E8apgLGaOxeQ2Da7UF3Ul6%2bVePgl27SjJeBHr9GFvkoyBB7A%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7WxSqawesDrcE1d7bBZF9U2hBtxXV8XRo1w391fi70WOPYoW%2bcXuMj8kK5gqpv2uL8aGt9E8apgLGaOxeQ2Da7UF3Ul6%2bVePgl27SjJeBHo8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: http://dati.comuniweb.voli.bs.it/repository/get.aspx?file=OU4Scehzz8b0M2jEiBnvZBQbdMwzARtICvCvO5P%2bRSQYWZWEJgPY0PZ6bGde51tLOj0nL4DnUDZyxNn387lTo7eWEXm%2bGwX5
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

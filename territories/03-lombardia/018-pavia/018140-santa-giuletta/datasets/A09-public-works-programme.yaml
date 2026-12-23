@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Giuletta"
+landing_page: https://www.comune.santagiuletta.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/acquisti-e-forniture-xls-337859-31-1685-2ac2bbe140dc389df6dd94b22191202b
+        declared_format: XLS
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/opere-pubbliche-xlsx-337860-31-1685-31a5d0a3b72aab91c5c0e0a373c02cfd
+        declared_format: XLSX
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/variazione-n-1-programma-biennale-2023-2025-pdf-337861-31-1685-49e6df904b2110ae1d3e6b18fa1ae4a6
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/programma-triennale-2022-2024-xlsx-337857-31-1685-6dead4c88cf24ba1127d46f3074c9653
+        declared_format: XLSX
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/opere-pubbliche-xlsx-337855-31-1685-f79b03072d9c667ce78a5a69c0b65035
+        declared_format: XLSX
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/programma-biennale-xls-337856-31-1685-f0756f21187cdd28bd473f3a4a93b15a
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

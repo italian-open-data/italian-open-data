@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vittuone"
+landing_page: https://comune.vittuone.mi.it/amministrazione-trasparente/sezioni/603783-dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4795846/Conto%20Annuale%202024.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4802806/Costo-personale-a-t.-indeterminato-2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4699956/Conto-Annuale-2023.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4802808/Costo-personale-a-t.-indeterminato-2023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4795845/Conto%20Annuale%202022.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4802804/Costo-personale-a-t.-indeterminato-2022.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Dotazione Organica · Conto annuale del personale'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

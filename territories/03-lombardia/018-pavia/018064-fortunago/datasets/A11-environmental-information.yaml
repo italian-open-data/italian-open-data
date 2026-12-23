@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fortunago"
+landing_page: https://www.comune.fortunago.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.fortunago.pv.it/it-it/download/009-riesame-2017-doc-300103-31-1573-dc813872b8a8c97d23ddfbef51adb93c
+        declared_format: DOC
+      - url: https://www.comune.fortunago.pv.it/it-it/download/010-riesame-2018-pdf-300104-31-1573-a1b86840839312344f119eec8c90510b
+        declared_format: PDF
+      - url: https://www.comune.fortunago.pv.it/it-it/download/certificazione-emas-pdf-300106-31-1573-56ce736b43a2abb4d300e3bc5f04a40c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

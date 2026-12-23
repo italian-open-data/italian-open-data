@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Barbianello"
+landing_page: https://www.comune.barbianello.pv.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.barbianello.pv.it/it-it/download/tassi-assenza-2025-478496-31-1247-1cc2571a035eafa2e21a5b96e1f0f2ba
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.barbianello.pv.it/it-it/download/tassi-assenza-2024-429718-31-1247-53388427ab342ece613a7571bf683619
+        declared_format: PDF
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.barbianello.pv.it/it-it/download/tassi-assenza-2023-392407-31-1247-aa36e1e1fed3216fc7bb1d9486f5a637
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

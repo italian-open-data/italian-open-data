@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rodengo Saiano"
+landing_page: https://www.comune.rodengo-saiano.bs.it/Amministrazione-Trasparente/Personale/Tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/2181/57695/1/9ba42eab1162caed9e1bfbf638c1ae50.pdf/file/assenze%2B3%2Btrimestre.pdf
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/2065/55077/1/f8b87b886b8aa376a53df8b6924bc52e.pdf/file/assenze%2Bsecondo%2Btrimestre.pdf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1997/53197/1/d4c7b8c157e237cf597ee629487a349f.pdf/file/presenze-%2Bassenze.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'Totali dal 01.10.2025 al 31.12.2025 · Totali dal 01.10.2025 al 31.12.2025 (File pdf 216,40 kB)'. Adapter note: 17 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

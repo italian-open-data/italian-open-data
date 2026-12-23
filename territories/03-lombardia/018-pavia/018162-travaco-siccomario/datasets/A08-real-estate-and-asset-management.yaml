@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Travaco' Siccomario"
+landing_page: https://www.comune.travacosiccomario.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.travacosiccomario.pv.it/it-it/download/piano-annuale-2024-391185-31-1323-7b5998c93d2aeb4acade79b4dab2e956
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.travacosiccomario.pv.it/it-it/download/piano-annuale-2023-391184-31-1323-359ef7c3a8303a74cf27ab86732c6df0
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.travacosiccomario.pv.it/it-it/download/piano-annulae-alloggi-sap-anno-2020-151244-31-1323-7c9c8f4f7dbc0df62bcc2d0c21c92d7f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 2 more publications whose title gives no period, e.g. 'CONTO PATRIMONIO.XLS · Conto del Patrimonio'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

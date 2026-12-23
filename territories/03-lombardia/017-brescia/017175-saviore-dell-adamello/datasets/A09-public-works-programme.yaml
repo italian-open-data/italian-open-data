@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saviore dell'Adamello"
+landing_page: https://www.comune.saviore-delladamello.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFppK2uHPKQ4lfqkHXzAyV6p6AZVy8ubLV7TbDlSm%2fN7gQ%3d%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqUGlqgQhqEissAV2kRcpbE2xxM3N1FPaIQ5QBu7kdl58zxtCZMfz1Bo
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqWA7%2bWKoansg7cQ%2b%2fsC%2b38vAWk%2beavxZw13cLv36b0N%2bQsZo7F5DYNr25kYO6iqsEt4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yz2FL%2bDrmEvp0cmY7GHXrBJtcZIQ2rRVkA2ky3TXJb7L2LA7hFThYPzPpLyWlCHA
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 3 more publications whose title gives no period, e.g. 'Programma triennale'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

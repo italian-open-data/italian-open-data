@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portalbera"
+landing_page: https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-483731-31-1322-d89976f8a6bd96fdb401bde2af2dc6fb
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-483727-31-1322-bf3ac6fa0f5544231e60adeb167a4341
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/piao-2025-2027-424906-31-1322-4faa8a5f3c46c0ec8864d76e56a3ceea
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/allegato-367089-31-1322-21c5bd3f998f8e006beb7fe2dee21f9b
+        declared_format: DOCX
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-367088-31-1322-260d05610d0e4f62714e31d1bc50ebda
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/parere-367090-31-1322-82878c2df319d8426c6570cab1c42241
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Piao · PER ESPRESSA DISPOSIZIONE DI LEGGE, (ANCHE) IL è parte integrante del PIAO-PIANO INTEGRATO DI ATTIVITA' ED ORGANIZZAZIONE. Per tale motivo esso è contenuto nel PIAO (approvato con deliberazione di Giunta n. 43/2023). Si allega sotto la relativa parte/sezione\" :'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

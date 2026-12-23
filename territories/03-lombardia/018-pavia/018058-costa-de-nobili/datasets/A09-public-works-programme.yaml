@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Costa de' Nobili"
+landing_page: https://www.comune.costadenobili.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/piano-triennale-opere-pubbliche-2027-2029-pdf-524767-31-1580-c1d53086b22845c4c81d5501dbc8f060
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/attestazione-programma-triennala-opere-negativa-1-pdf-437312-31-1580-fe6dc99ff66c900cd87de9b456d55c24
+        declared_format: PDF
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/programma-triennale-dei-lavori-pubblici-2025-2027-408502-31-1580-0cb2fdf4a02f9feb498be8d315de2889
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/programma-triennale-lavori-pubblici-2024-2026-358407-31-1580-b4186f00c58930ebeaea51fe949e23b8
+        declared_format: PDF
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/programma-triennale-opere-pubbliche-2024-2026-358417-31-1580-057614d95581b479bc91f3e21ebb0ea7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

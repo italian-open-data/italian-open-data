@@ -3,14 +3,20 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Menconico"
+landing_page: https://www.comune.menconico.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/fabbricati-406407-31-1588-0564a3ff15a29a08857dd05eaf2b200f
+        declared_format: XLSX
+      - url: https://www.comune.menconico.pv.it/it-it/download/terreni-406408-31-1588-cd36e2ff90915602de8a429d6fb54e6b
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'Acquisto Terreno in via Capoluogo Menconico su cui esiste Centro Polifunzionale.pdf'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

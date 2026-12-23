@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Canneto Pavese"
+landing_page: https://www.comune.cannetopavese.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/allegati-pdf-297539-31-1570-c66be27b7f9529e3f9ca7bbe386e0cb1
+        declared_format: PDF
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/approvazione-aggiornamento-biennale-del-piano-economico-finanziario-pef-tari-2024-2025-zip-452005-31-1570-fb93565bb1d91b2a6333eca0e959b381
+        declared_format: ZIP
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/approvazione-piano-economico-finanziario-pef-servizio-integrato-gestione-rifiuti-2022-2025-zip-452004-31-1570-7253253372baacffff68ad27847d1518
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Oneta"
+landing_page: https://www.comune.oneta.bg.it/amministrazione-trasparente/sezioni/611491-dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4421265/Conto%20annuale%202023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3382702/Conto-annuale-2022.pdf
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3382701/Conto-annuale-2021.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'delibera piao.pdf'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

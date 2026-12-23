@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Cipriano Po"
+landing_page: https://www.comune.sanciprianopo.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/p-i-a-o-2026-2028-e-relativi-allegati-484367-31-1302-1fe330a335bb816ea876d3122f0d065e
+        declared_format: PDF
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/gc-14-2026-approvazione-piao-2026-2028-484384-31-1302-48b8384a0aff1deff7181500969c5580
+        declared_format: PDF
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/piao-2026-2028-e-relativi-allegati-484385-31-1302-82cc536f39325a1094898e89d3715146
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/piao-2025-2027-e-relativi-allegati-443978-31-1302-e0d8ac47379de02ff908b71a3574e9e5
+        declared_format: PDF
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/gc-13-2025-adozione-piao-2025-2027-432595-31-1302-afda826aad87bc070aaf73eea2704686
+        declared_format: PDF
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/piao-2025-2027-432596-31-1302-911d7ae3c65c2482dbd3575284598a5e
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/adozione-piao-2024-2026-443969-31-1302-0e5c18797b6a5c4fd256477677044f2c
+        declared_format: PDF
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/all-3-tabella-obblighi-trasparenza-516244-31-1302-841285c191218dbdd3daa06dec39fe78
+        declared_format: PDF
+      - url: https://www.comune.sanciprianopo.pv.it/it-it/download/all-3-bis-obblighi-trasparenza-bandi-gara-e-contratti-516246-31-1302-f711209e996b0f3ac4bdfc2aa1f4488b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

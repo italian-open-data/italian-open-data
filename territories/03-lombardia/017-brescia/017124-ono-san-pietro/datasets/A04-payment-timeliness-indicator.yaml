@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ono San Pietro"
+landing_page: https://www.comune.ono-san-pietro.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.30
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERdK1dMm9rP30zUooOSf3K6A5dugXbVoyMSHnj704JiYfoU6nmAGxHlq
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=phwcn%2fH%2fd19R0a4nmQQkaJtdTdZzyJZIeFAi0CWOkQAZrt%2bUL9Jq4BpQRddH1nzSziHWPLv9hVk%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zcuARX5p3ni11tMpLmUAvI4uA0voRLw8OueH9UAXTjJGMPflTwxuRM4h1jy7%2fYVZ
+        declared_format: null
+  - period: "2025-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=vqKbjbEAlhNGLmfq0FSG%2bfAjNnny0Or6ztdb6Zq3nP536CziGW%2fYI7GI18VRrDXH
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fXhDVMHkjVLp9qmyrdQ6F1jt9v%2bZvTvt3RWuALzo%2fy45w%3d%3d
+        declared_format: null
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=fng9hx07h4ykCWhPpIKJiZtdTdZzyJZIBw5WFfVBxBsgBOIyjn0FN4TYsxPOZsh%2f
+        declared_format: null
+  - period: "2024-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcb7pb8Fv1Vl6vl3WLUkwBChZ00Slqm008HWnVPd0XQarWI%2bbbNfvmjmXap6al9VbXI%3d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fUfN%2bb5f3j65I4uA0voRLw8aB5yQOE25O6CHpi0GfPKq84h1jy7%2fYVZ
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

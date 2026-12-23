@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Maria della Versa"
+landing_page: https://www.comune.santa-maria-della-versa.pv.it/it-it/amministrazione/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/1-trimestre-2026-489255-31-1340-9ce175f73289ed913e0532f9747d9fb7
+        declared_format: XLSX
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/4-trimestre-2025-474527-31-1340-491ab6438ca75d57d3d4820f97d17104
+        declared_format: XLSX
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.santa-maria-della-versa.pv.it/it-it/download/3-trimestre-2025-465714-31-1340-ea6d284efb168f6cab19792fe14b6418
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

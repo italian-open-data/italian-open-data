@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceretto Lomellina"
+landing_page: https://www.comune.cerettolomellina.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2026-2028-97750-14-1249-c806fe0687f54f72de291ff9b0d4eeab
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/parere-organo-revisione-su-schema-bilancio-triennio-2026-2028-97751-14-1249-a4da29a4ef065d0703ba981ec16a9191
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/delibera-cc-21-del-17-12-2025-approvazione-bilancio-di-previsione-triennio-2026-2028-97763-14-1249-eba245e8c00c8438deb1c524712f2912
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2025-2027-87570-14-1249-524232661c2d46f267ca8acb8882a594
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/parere-organo-revisione-su-schema-bilancio-triennio-2025-2027-87571-14-1249-96e12e4eb57ccba7e98c37895b9b0e78
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/delibera-cc-25-del-18-12-2024-approvazione-bilancio-di-previsione-triennio-2025-2027-87572-14-1249-b95732467feb362a3cd19409af94efe8
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/nota-integrativa-al-bilancio-di-previsione-2024-2026-78859-14-1249-b646518113fa55a01bcd7b699304d623
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/bilancio-previsione-entrate-formato-tabellare-anno-2024-78867-14-1249-25d0f25ddc08cb713da55056d7be6731
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/bilancio-previsione-entrate-formato-tabellare-anno-2025-78868-14-1249-e828adb47ce26b4dec97d32ff1e25605
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

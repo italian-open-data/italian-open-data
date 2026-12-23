@@ -3,14 +3,20 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Brallo di Pregola"
+landing_page: https://www.comune.brallodipregola.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.brallodipregola.pv.it/it-it/download/delibera-n-33-del-12-10-2023-approvazione-piao-2023-2025-pdf-359918-31-1565-ff59b1d2a3596cca3219b6b5123910bb
+        declared_format: PDF
+      - url: https://www.comune.brallodipregola.pv.it/it-it/download/piao-brallo-di-pregola-2023-2025-docx-359917-31-1565-b9781a3400383036877a7913c842a4c7
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

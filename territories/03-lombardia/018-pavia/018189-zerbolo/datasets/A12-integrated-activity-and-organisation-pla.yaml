@@ -3,14 +3,24 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zerbolo'"
+landing_page: https://www.comune.zerbolo.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.zerbolo.pv.it/it-it/download/piao-2024-414073-31-1219-d4f37e0f8fd821cf86ff1372b169f129
+        declared_format: PDF
+      - url: https://www.comune.zerbolo.pv.it/it-it/download/piao-2024-414070-31-1219-87daf7378c7d5fb458b4ac1e13116d2a
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.zerbolo.pv.it/it-it/download/piano-integrato-2023-414071-31-1219-74ecb1e17dc778d7085d42f9db3a07fb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

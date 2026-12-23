@@ -3,14 +3,18 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Prevalle"
+landing_page: https://www.comune.prevalle.bs.it/amministrazione-trasparente/sezioni/597008-tassi-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q4"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4584421/tassi-assenza-presenza_2023%281%29.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 1 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'Art. 16, c. 3 · Tassi di assenza'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

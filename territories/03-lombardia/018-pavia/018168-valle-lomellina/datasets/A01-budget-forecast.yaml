@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valle Lomellina"
+landing_page: https://www.comune.vallelomellina.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/bilancio-di-previsione-2026-2028-97571-14-1505-31ddfc1e4c7509e9e649437653b0923d
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/delibera-di-consiglio-comunale-di-approvazione-bilancio-di-previsione-26-28-97572-14-1505-6a91a10f98b5bd99993dced015ba4fbb
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/delibera-di-giunta-municipale-di-approvazione-bilancio-di-previsione-26-28-97573-14-1505-211debe042e0a58b2d8dc0bcb640a207
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/bilancio-previsione-2025-2027-87541-14-1505-70e9d57f3287078ec7cfa52e96a105e5
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/delibera-giunta-municipale-approvazione-bilancio-di-previsione-2025-2027-e-dup-87542-14-1505-8b3113b7a9c0bb4f84e68244557fef9d
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/delibera-di-consiglio-approvazione-bilancio-previsione-e-dup-2025-2027-87543-14-1505-c1cc2bd9dd8a0497f840bb70e1bb60ce
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/bilancio-di-previsione-2024-2026-78850-14-1505-3a2e830ba4820c4d57ed47397a4f8246
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/delibera-giunta-muncipale-approvazione-bilancio-di-previsione-24-26-78851-14-1505-fc73190ec745bc9962ce19512149e9cd
+        declared_format: PDF
+      - url: https://www.comune.vallelomellina.pv.it/it-it/download/delibera-c-c-approvazione-bilancio-di-previsione-e-dup-24-26-78852-14-1505-4d0f409d7ac5a19d0e4eaa734f71b8f5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

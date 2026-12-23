@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gerenzago"
+landing_page: https://www.comunegerenzago.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comunegerenzago.it/it-it/download/rendiconto-2025-entrate-xlsx-109644-14-1710-d6dc099d43fb7b7018063f170c16063e
+        declared_format: XLSX
+      - url: https://www.comunegerenzago.it/it-it/download/rendiconto-2025-spese-xlsx-109645-14-1710-3a1da4d1b29ce4e289e99d821016e2c8
+        declared_format: XLSX
+      - url: https://www.comunegerenzago.it/it-it/download/deliberazione-di-consiglio-comunale-n-8-2026-approvazione-rendiconto-della-gestione-anno-2025-105843-14-1710-577829695d0f0a4d70018f23a5fd9916
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comunegerenzago.it/it-it/download/deliberazione-di-consiglio-comunale-n-14-25-approvazione-rendiconto-della-gestione-anno-2024-97111-14-1710-aaeaf5d3fa3a266683e7a0348b14a88f
+        declared_format: DOC
+      - url: https://www.comunegerenzago.it/it-it/download/allegati-al-rendiconto-della-gestione-anno-2024-97112-14-1710-c2000968bf3e9ef7ad77c12913920325
+        declared_format: ZIP
+      - url: https://www.comunegerenzago.it/it-it/download/elenco-delle-spese-di-rappresentanza-sostenute-dagli-organi-di-governo-dell-ente-nell-anno-2024-97113-14-1710-f13478f55e53ed2742ca62b7d6231b1a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

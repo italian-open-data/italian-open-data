@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Corana"
+landing_page: https://www.comune.corana.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.corana.pv.it/it-it/download/verbale-sorteggio-314010-31-1679-4850a4a0367dfd02537e737a960590dd
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://www.comune.corana.pv.it/it-it/download/programma-triennale-opere-pubbliche-2020-2022-314000-31-1679-a839da06251da2bf97c0b5c6004d8ff8
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.corana.pv.it/it-it/download/programma-triennale-opere-pubbliche-2018-2020-314002-31-1679-1c33e2f80064befaeb1e37358565e854
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

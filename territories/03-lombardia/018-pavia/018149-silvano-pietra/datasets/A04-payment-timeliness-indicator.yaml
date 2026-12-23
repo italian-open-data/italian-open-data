@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Silvano Pietra"
+landing_page: https://www.comune.silvanopietra.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019-Q4"
+    distributions:
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/tempestivita-pagamenti-anno-2019-315677-31-1680-549635efe0fae60f135baaac649de240
+        declared_format: PDF
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/indicatore-tempestivita-pagamenti-anno2018-315678-31-1680-2374fa4e46c3c4825b13892d12dee8e2
+        declared_format: PDF
+  - period: "2017-Q4"
+    distributions:
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/tempestivita-pagamenti-2017-315679-31-1680-99a7d670c9b93eb0775ac13952db1f4f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

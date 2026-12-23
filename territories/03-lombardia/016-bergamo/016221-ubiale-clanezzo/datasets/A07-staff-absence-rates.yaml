@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ubiale Clanezzo"
+landing_page: https://www.comune.ubialeclanezzo.bg.it/amministrazione-trasparente/personale-00001/tassi-di-assenza/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.ubialeclanezzo.bg.it/export/sites/default/.galleries/documenti/ufficio-anagrafe/3-trimestre-2026.PDF
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.ubialeclanezzo.bg.it/export/sites/default/.galleries/documenti/ufficio-anagrafe/2-trimestre-2026.PDF
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.ubialeclanezzo.bg.it/export/sites/default/.galleries/documenti/ufficio-anagrafe/1-trimestre-2026.PDF
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

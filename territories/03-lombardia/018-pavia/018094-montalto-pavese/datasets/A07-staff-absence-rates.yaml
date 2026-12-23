@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montalto Pavese"
+landing_page: https://www.comune.montaltopavese.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/iii-trimestre-2026-524010-31-1586-66e135d1ca3850f273263bc98450f5d9
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/ii-trimestre-2026-524011-31-1586-d83d016d1d120d4c4351a2c61d6ecfbb
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/i-trimestre-2026-488619-31-1586-fab3da76650b3671107cc52f928fffc2
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzana Bigli"
+landing_page: https://www.comune.mezzanabigli.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/scheda-riassuntiva-pianificazione-e-governo-del-territorio1-docx-410615-31-1726-bc036a1bf3b27c01bbac9340d057d56e
+        declared_format: DOCX
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/pc-05-3-frisp-bb-169850-9-1726-1f9223d98f4ff698974883da0dc5620d
+        declared_format: PDF
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/relazione-169851-9-1726-8f93bdc37acb3a2b1feb21ab06210e87
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

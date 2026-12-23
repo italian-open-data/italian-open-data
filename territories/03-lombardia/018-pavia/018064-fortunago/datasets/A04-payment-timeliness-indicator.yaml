@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fortunago"
+landing_page: https://www.comune.fortunago.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2021-Q4"
+    distributions:
+      - url: https://www.comune.fortunago.pv.it/it-it/download/tempestivita-pagamenti-4-trimestre-2021-docx-300000-31-1573-69c97642dacea6d546c9b769f9a2485f
+        declared_format: DOCX
+  - period: "2021-Q3"
+    distributions:
+      - url: https://www.comune.fortunago.pv.it/it-it/download/tempestivita-pagamenti-3-trimestre-2021-docx-299999-31-1573-65511721e281cd0c7a2a0755f4b29a3c
+        declared_format: DOCX
+  - period: "2021-Q2"
+    distributions:
+      - url: https://www.comune.fortunago.pv.it/it-it/download/tempestivita-pagamenti-2-trimestre-2021-docx-299998-31-1573-ba49234ca17809e63e72c653ba95e4dc
+        declared_format: DOCX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Valleve"
+landing_page: https://www.comune.valleve.bg.it/amministrazione-trasparente/pianificazione-e-governo-del-territorio/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.valleve.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/interventi-straordinari-e-di-emergenza/Documento-di-Piano.zip
+        declared_format: ZIP
+      - url: https://www.comune.valleve.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/interventi-straordinari-e-di-emergenza/Piano-dei-Servizi.zip
+        declared_format: ZIP
+      - url: https://www.comune.valleve.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/amministrazione-trasparente/interventi-straordinari-e-di-emergenza/Piano-delle-Regole.zip
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

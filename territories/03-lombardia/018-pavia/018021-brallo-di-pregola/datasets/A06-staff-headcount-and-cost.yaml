@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Brallo di Pregola"
+landing_page: https://www.comune.brallodipregola.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.brallodipregola.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2022-2024-308702-31-1565-d03c4cc6059de4c3db3f59cac4857aef
+        declared_format: PDF
+      - url: https://www.comune.brallodipregola.pv.it/it-it/download/allegato-1-piano-della-formazione-del-personale-2022-2024-308701-31-1565-cad96e5a04615821fd773dba87fe9e85
+        declared_format: PDF
+      - url: https://www.comune.brallodipregola.pv.it/it-it/download/delibera-g-c-n-48-del-29-09-2022-adozione-piano-integrato-d-308700-31-1565-99800d10b83820b5b9b883ad9df739fe
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.brallodipregola.pv.it/it-it/download/relazioneiniziomandato2021-sindaco-gualdana-piergiacomo-308708-31-1565-bdb86b0bc594e12f01dac6b3f8349295
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.brallodipregola.pv.it/it-it/download/relazione-fine-mandato-2016-2021-pdf-308705-31-1565-bf32d2f42069ce442681e5436dfc3101
+        declared_format: null
+      - url: https://www.comune.brallodipregola.pv.it/it-it/download/relazione-di-fine-mandato-anni-2016-2021-308703-31-1565-4e0cadb7f8ad601b505308d40163769e
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

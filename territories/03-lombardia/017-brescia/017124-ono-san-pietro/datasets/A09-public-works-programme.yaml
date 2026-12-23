@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ono San Pietro"
+landing_page: https://www.comune.ono-san-pietro.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2uoEleNMVlpFAxrGl%2fRFYKAEbp6Nm8H971uOaIcvSRP8rMnNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2uoEleNMVlpFAzr7oqG4Suk%2b6khhi718Qs%2flCUvLLkZNRiJa392vh4In
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2uoEleNMVlpFAxrGl%2fRFYKAEbp6Nm8H971sGiCI%2froMVHsnNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2uoEleNMVlpFAzr7oqG4Suk%2b6khhi718Qs9o4UEisosLYcrWENqm3DyR
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2uoEleNMVlpFAxrGl%2fRFYKAEbp6Nm8H971sUDTijODQxQ8nNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2uoEleNMVlpFAzr7oqG4Suk%2b6khhi718Qs%2fRulogxLhQOvmzSyri8qD6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

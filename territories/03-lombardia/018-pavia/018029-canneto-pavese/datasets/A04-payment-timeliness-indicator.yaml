@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Canneto Pavese"
+landing_page: https://www.comune.cannetopavese.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/tempestivita-pagamenti-iv-trim-2025-pdf-486100-31-1570-3193bec399204091febf74191a15ee35
+        declared_format: PDF
+  - period: "2025-Q3"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/tempestivita-pagamenti-iii-trim-2025-pdf-486099-31-1570-a97ee7a4f544e94f8098d2b9ea0e5b27
+        declared_format: PDF
+  - period: "2025-Q2"
+    distributions:
+      - url: https://www.comune.cannetopavese.pv.it/it-it/download/tempestivita-pagamenti-ii-trim-2025-pdf-486098-31-1570-5f456fd8eb784e7264239db3be21fed6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

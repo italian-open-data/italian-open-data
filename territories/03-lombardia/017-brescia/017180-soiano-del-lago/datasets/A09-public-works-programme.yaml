@@ -3,14 +3,36 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Soiano del Lago"
+landing_page: https://www.comune.soianodellago.bs.it/amministrazione-trasparente/sezioni/696510-atti-relativi-programmazione-lavori-opere-servizi
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5056359/Deliberazione%20CC%20n.7%20del%2031/3/26.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5056360/Triennale%20LLPP%202026/2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5056358/Triennale%20acquisto%20beni%20e%20servizi.pdf
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4886476/allegati.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4838190/deliberaccn.22.2025_signed_signed.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4838197/Punto-2-allegato-A.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3308305/_c000020.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3308306/schede-programma-triennale-ll.pp..pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. 28 more publications whose title gives no period, e.g. 'g000035.pdf · DELIBERA G.C. N. 35 DEL 21/11/2022 - APPROVAZIONE PROGETTO ESECUTIVO PER LA REALIZZAZIONE DI INFRASTRUTTURE DI RICARICA ELETTRICA DA DISLOCARE SUL TERRITORIO COMUNALE - CUP D69J21004430002'. Adapter note: no file and no publication on the page; 3 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

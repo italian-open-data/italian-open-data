@@ -1,9 +1,9 @@
 {
   "method_version": "0.2",
   "catalog_version": "0.1",
-  "generated_at": "2026-12-23T03:38:55+00:00",
+  "generated_at": "2026-12-23T07:01:11+00:00",
   "reference_date": "2026-12-23",
-  "links_checked_at": "2026-12-23T03:39:06+00:00",
+  "links_checked_at": "2026-12-23T07:01:19+00:00",
   "municipalities": [
     {
       "istat_code": "023001",
@@ -20670,7 +20670,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:22:47+00:00"
+        "surveyed_at": "2026-12-23T04:34:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21307,7 +21307,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:22:50+00:00"
+        "surveyed_at": "2026-12-23T04:34:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -21944,7 +21944,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:22:55+00:00"
+        "surveyed_at": "2026-12-23T04:34:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -22581,7 +22581,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:23:00+00:00"
+        "surveyed_at": "2026-12-23T04:34:37+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -24062,7 +24062,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:23:17+00:00"
+        "surveyed_at": "2026-12-23T04:35:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -25570,7 +25570,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:23:20+00:00"
+        "surveyed_at": "2026-12-23T04:35:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -27372,7 +27372,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:23:25+00:00"
+        "surveyed_at": "2026-12-23T04:35:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -28548,7 +28548,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:23:31+00:00"
+        "surveyed_at": "2026-12-23T04:35:08+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -29185,7 +29185,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:23:47+00:00"
+        "surveyed_at": "2026-12-23T04:35:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -31270,7 +31270,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:23:51+00:00"
+        "surveyed_at": "2026-12-23T04:35:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -31907,7 +31907,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:23:56+00:00"
+        "surveyed_at": "2026-12-23T04:35:39+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -33676,7 +33676,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:24:01+00:00"
+        "surveyed_at": "2026-12-23T04:35:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34286,7 +34286,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:24:17+00:00"
+        "surveyed_at": "2026-12-23T04:36:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -34923,7 +34923,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:24:21+00:00"
+        "surveyed_at": "2026-12-23T04:36:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -35560,7 +35560,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:24:27+00:00"
+        "surveyed_at": "2026-12-23T04:36:09+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36170,7 +36170,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:24:33+00:00"
+        "surveyed_at": "2026-12-23T04:36:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -36807,7 +36807,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:24:47+00:00"
+        "surveyed_at": "2026-12-23T04:36:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -37417,7 +37417,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:24:51+00:00"
+        "surveyed_at": "2026-12-23T04:36:32+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -38054,7 +38054,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:25:01+00:00"
+        "surveyed_at": "2026-12-23T04:36:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -39545,7 +39545,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:25:03+00:00"
+        "surveyed_at": "2026-12-23T04:36:47+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -40182,7 +40182,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:25:18+00:00"
+        "surveyed_at": "2026-12-23T04:37:02+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -40819,7 +40819,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:25:21+00:00"
+        "surveyed_at": "2026-12-23T04:37:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -41456,7 +41456,7 @@
         "scope": "transparency",
         "reason": "refused",
         "problem": "transparency page: HTTP 403",
-        "surveyed_at": "2026-12-22T02:32:56+00:00"
+        "surveyed_at": "2026-12-23T04:53:28+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -42066,7 +42066,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:25:31+00:00"
+        "surveyed_at": "2026-12-23T04:37:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -42703,7 +42703,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:25:33+00:00"
+        "surveyed_at": "2026-12-23T04:37:17+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -43313,7 +43313,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:25:48+00:00"
+        "surveyed_at": "2026-12-23T04:37:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -43950,7 +43950,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:25:51+00:00"
+        "surveyed_at": "2026-12-23T04:37:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -44587,7 +44587,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:26:01+00:00"
+        "surveyed_at": "2026-12-23T04:37:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -46094,7 +46094,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:26:08+00:00"
+        "surveyed_at": "2026-12-23T04:37:49+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -47525,7 +47525,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:26:19+00:00"
+        "surveyed_at": "2026-12-23T04:38:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -48162,7 +48162,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:26:21+00:00"
+        "surveyed_at": "2026-12-23T04:38:04+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -48772,7 +48772,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:26:31+00:00"
+        "surveyed_at": "2026-12-23T04:38:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -49409,7 +49409,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:26:40+00:00"
+        "surveyed_at": "2026-12-23T04:38:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -50046,7 +50046,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:26:49+00:00"
+        "surveyed_at": "2026-12-23T04:38:33+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -50683,7 +50683,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:26:52+00:00"
+        "surveyed_at": "2026-12-23T04:38:35+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -51293,7 +51293,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:27:01+00:00"
+        "surveyed_at": "2026-12-23T04:38:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -53396,7 +53396,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:27:10+00:00"
+        "surveyed_at": "2026-12-23T04:38:55+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -54033,7 +54033,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:27:19+00:00"
+        "surveyed_at": "2026-12-23T04:39:03+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -54643,7 +54643,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:27:24+00:00"
+        "surveyed_at": "2026-12-23T04:39:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -55846,7 +55846,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:27:31+00:00"
+        "surveyed_at": "2026-12-23T04:39:14+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -57382,7 +57382,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:27:40+00:00"
+        "surveyed_at": "2026-12-23T04:39:25+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -57992,7 +57992,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:27:50+00:00"
+        "surveyed_at": "2026-12-23T04:39:34+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -60300,7 +60300,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:27:54+00:00"
+        "surveyed_at": "2026-12-23T04:39:36+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -61809,7 +61809,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:28:02+00:00"
+        "surveyed_at": "2026-12-23T04:39:44+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -62419,7 +62419,7 @@
         "scope": "transparency",
         "reason": "unreachable",
         "problem": "transparency page: no answer within 25 s (platform recognised from its address)",
-        "surveyed_at": "2026-12-22T08:28:12+00:00"
+        "surveyed_at": "2026-12-23T04:39:57+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -63631,7 +63631,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:28:21+00:00"
+        "surveyed_at": "2026-12-23T04:40:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,
@@ -64268,7 +64268,7 @@
         "scope": "website",
         "reason": "unreachable",
         "problem": "website: no answer within 25 s",
-        "surveyed_at": "2026-12-22T08:28:24+00:00"
+        "surveyed_at": "2026-12-23T04:40:06+00:00"
       },
       "links_total": 0,
       "links_working": 0,

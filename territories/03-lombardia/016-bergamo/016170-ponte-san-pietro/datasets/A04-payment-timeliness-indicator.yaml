@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponte San Pietro"
+landing_page: https://www.comune.pontesanpietro.bg.it/amministrazione-trasparente/pagamenti-dellamministrazione/indicatore-di-tempestivita-dei-pagamenti/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/2024_4_Trimestre_2024_ITP-.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/2024_4_Trimestre_2024_Elenco_Fatture_ITP.pdf
+        declared_format: PDF
+  - period: "2024-Q3"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/2024_3_Trimestre_2024_ITP-.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/2024_3_Trimestre_2024_Elenco_Fatture_ITP.pdf
+        declared_format: PDF
+  - period: "2024-Q2"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/2024_2_Trimestre_2024_Indicatore_Tempestivita_Pagamenti.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/2024_2_Trimestre_2024_Elenco_Tempestivita_Pagamenti.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

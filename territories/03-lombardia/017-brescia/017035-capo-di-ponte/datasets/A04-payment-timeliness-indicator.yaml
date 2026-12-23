@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Capo di Ponte"
+landing_page: https://www.comune.capo-di-ponte.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.30
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=%2b1zddZJm52Qk5PPb3zruxTSop420lue%2fFAUm1FKBeoerhXe8wWz32B7adsA0LFhmTyWJ9%2feWPT8d94RUE5v3ynh4XXlGDnmp
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFp7zbguQnGS8zSop420lue%2fFAUm1FKBeoerhXe8wWz32IYXESOBrjSvTyWJ9%2feWPT8d94RUE5v3ynh4XXlGDnmp
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=kR0slyJ0Pc%2fJBwi3l6EbHwqHy%2bH6TqY4JZ%2bRVMGb8wsPoVMuRRsozGmSGnDJGVTm5Hn6WVn5yotBBsD2Uv3HLA%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

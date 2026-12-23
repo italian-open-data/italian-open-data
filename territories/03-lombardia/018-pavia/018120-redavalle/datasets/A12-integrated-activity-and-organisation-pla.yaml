@@ -3,14 +3,36 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Redavalle"
+landing_page: https://www.comune.redavalle.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/allegato-1-piao-2026-2028-485445-31-1684-2774950e34a8bac5139559ff55d03e36
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/allegato-2-piao-2026-2028-485447-31-1684-784a1528bc9fc239c389c6672adac96d
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/delibera-approvazione-piao-2026-2028-433107-31-1684-9a9b39fc674d55cd38e858ab41900b5b
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/allegato-piao-2025-2027-485475-31-1684-c9e9786b2ac84d22a05cf1ff718e94a7
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/delibera-approvazione-piao-2025-2027-485476-31-1684-dcd6ea1ac16a1926ebb4b36afa319f23
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/piao-2025-2027-433105-31-1684-a08e08428ca4f8f83ef4902dfc4765e2
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/allegato-piao-2024-2026-485468-31-1684-a30fda51dae98fabc4e7ab186c22b9c7
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/delibera-approvazione-piao-2024-2026-485471-31-1684-8ddea22dd1eab6a55af95b9d984704f1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

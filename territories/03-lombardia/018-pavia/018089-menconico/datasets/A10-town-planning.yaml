@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Menconico"
+landing_page: https://www.comune.menconico.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/determina-n-30-2016-pdf-304412-31-1588-21376f26859d23406d5ef77a9bd14c6a
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/elenco-strade-pdf-304413-31-1588-da30aaab4be71e144ea4e7a8ba73b5f2
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/avviso-di-adozione-pgt-ok-doc-51375-122-1588-8d8e3ccbdeb06a0bed137ac9caf31d95
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

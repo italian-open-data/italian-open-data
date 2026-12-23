@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Prevalle"
+landing_page: https://www.comune.prevalle.bs.it/amministrazione-trasparente/sezioni/597002-dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4584341/RALN_REGIONI-E-AUT_LOC_-%28CCNL-NAZ_%29.xlsx
+        declared_format: XLSX
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4584342/tab-12_13_14-conto-annuale-personale-anno-2023.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3697702/conto-annuale-del-personale-anno-2022.xls
+        declared_format: XLS
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3719875/tab-12-_13_14_conto-annuale-del-personale-anno-2022_.pdf
+        declared_format: PDF
+  - period: "2020"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/618194/All%20dotazione%20organica%20GC%2017%20sett%202020.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/618193/All%20dotazione%20organica%20GC%2017%20sett%202020%20dota%20org%20x%20aree%20org.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/618196/del%20gc%2071-2020.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Art. 16, c. 1,2 · Conto annuale del personale'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zeme"
+landing_page: https://www.comune.zeme.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.zeme.pv.it/it-it/download/allegato-a-480124-31-1377-92eea5a62a58c43eb8c03bf89acc0d02
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/allegato-b-480125-31-1377-72ab9282c546dd7e0d4a9d2474aedd66
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/allegato-c-480126-31-1377-8ed27e5d4ad30add33a73edfa1e61615
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.zeme.pv.it/it-it/download/allegato-a-429977-31-1377-c761ceda8b40e8bbd466326f3939f192
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/allegato-b-429978-31-1377-bb72d5eff4892ccff3162502f67682f1
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/allegato-c-429979-31-1377-d8792a69f5dea2ec87e45fd7e4cb01c0
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.zeme.pv.it/it-it/download/allegato-a-391471-31-1377-9d4c9267a3d7ac958eca8d5cd4bde52a
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/allegato-b-391472-31-1377-2a918e249c4c986025c62b1a7d71f1a4
+        declared_format: PDF
+      - url: https://www.comune.zeme.pv.it/it-it/download/delibera-di-gc-n-23-2024-391469-31-1377-b3493065ae084bfb686f7d1e846b52da
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'Delibera di GC · PIANO INTEGRATO DI ATTIVITA' E ORGANIZZAZIONE (P.I.A.O.)'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

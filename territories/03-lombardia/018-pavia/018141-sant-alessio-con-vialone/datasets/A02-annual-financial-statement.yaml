@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sant' Alessio con Vialone"
+landing_page: https://www.comune.santalessioconvialone.pv.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/rendiconto-di-gestione-2025-102375-14-1239-0509b4aecfadc8dcbea3930f3f7462a3
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/relazione-al-rendiconto-102379-14-1239-b900ebfc66a11b7611d857115999fd7a
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/conto-consuntivo-2024-94543-14-1239-7948f8357f8dcb1e0cb35a83c41c8867
+        declared_format: ZIP
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/crediti-inesigibili-94544-14-1239-dc82db9e8e2c3cdba0329eea7eb020ca
+        declared_format: PDF
+      - url: https://www.comune.santalessioconvialone.pv.it/it-it/download/relazione-giunta-94545-14-1239-104b405b1ed01fb2132047df1025d8fb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

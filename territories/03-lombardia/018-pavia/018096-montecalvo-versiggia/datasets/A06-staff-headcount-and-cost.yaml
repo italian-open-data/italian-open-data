@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montecalvo Versiggia"
+landing_page: https://www.comune.montecalvo.pv.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/ptfp-2026-488722-31-1221-dcf2d4a4ca4282f41a530da2c00068fd
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/conto-annuale-2025-anno-2024-montecalvo-v-pdf-493476-31-1221-36b8ff3462793e34537d4a20ea3d81ce
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/conto-annuale-del-personale-2018-138935-31-1221-545bdc406d5370e57a757fc7aec23774
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

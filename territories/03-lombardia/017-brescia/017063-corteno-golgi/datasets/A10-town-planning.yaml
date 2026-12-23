@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Corteno Golgi"
+landing_page: https://www.comune.corteno-golgi.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=AtYmnPfJyls709i9sT%2fj5cmIoLm1Bc9wsy8XUXXZP2rhiHcxou6ddnhQEtOEdTEUeHhdeUYOeak%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=AtYmnPfJylt8k03hc5T0DU3xgDaZfgfM%2bFt1uPOMzaiK8YxnCoREQsKQrFU2KdHS
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=AtYmnPfJylskP1%2bxfDJmwLVrEpKteBAAlSVRLu6aLBkOe3rSLD9TVTyxVfq0xTj6TPKYbzcoCNG3lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

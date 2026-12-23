@@ -3,14 +3,24 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Angolo Terme"
+landing_page: https://www.comune.angolo-terme.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bw1wma1DTw5yMEQASlSMjWPUZS7YwMP5fFeUWEuSgC9s0SWyqbk6g4KJmk3HIxumcMX2hu49AwO%2bDRIwguzeXsnNACML3r1m
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsFmo2XMFWd5Kh1BI%2f89hroT92UzYhkW6qRs0SWyqbk6g4KJmk3HIxum3UUmGo%2fGkoA%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsGvCsrZHkQFKx1BI%2f89hroT92UzYhkW6qRs0SWyqbk6g4KJmk3HIxum3UUmGo%2fGkoA%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 2 periods are listed. Adapter note: 3 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

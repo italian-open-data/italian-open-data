@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Calvignano"
+landing_page: https://www.comune.calvignano.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.calvignano.pv.it/it-it/download/del-c-c-n-23-del-27-07-2012-zonizzazione-acustica-pdf-292213-31-1567-f01d9de71dfc66c18c73f81fe968cd62
+        declared_format: PDF
+      - url: https://www.comune.calvignano.pv.it/it-it/download/del-c-c-n-24-del-27-07-2012-p-g-t-pdf-292214-31-1567-7cb52d193649f085f75d0ee5134e04cd
+        declared_format: PDF
+      - url: https://www.comune.calvignano.pv.it/it-it/download/t-01-pdf-50912-122-1567-d49461b41c0f703ec797d819c5c984bb
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

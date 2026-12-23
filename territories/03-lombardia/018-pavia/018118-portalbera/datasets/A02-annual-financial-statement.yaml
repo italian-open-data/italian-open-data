@@ -3,14 +3,34 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Portalbera"
+landing_page: https://www.comune.portalbera.pv.it/it-it/amministrazione/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-consiglio-comunale-n-3-del-28-04-2026-esame-ed-approvazione-del-rendiconto-dei-risultati-d-104339-14-1322-34ecc2027089485e6b3003176eca80aa
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-giunta-comunale-n-11-del-07-04-2026-approvazione-relazione-illustrativa-dei-dati-consuntiv-102373-14-1322-d7ea1c6b046c69f0051b7e3ca9533c1e
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-consiglio-comunale-n-9-del-29-04-2025-esame-ed-approvazione-del-rendiconto-dei-risultati-90550-14-1322-0e06146c0d29708d30ca613c02756e82
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-giunta-comunale-n-20-del-09-04-2025-approvazione-relazione-illustrativa-dei-dati-consunt-89911-14-1322-3958c5ccb6eeef9ce3191725c4c44ecd
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-giunta-comunale-n-3-del-25-01-2025-approvazione-conto-degli-agenti-contabili-anno-2024-88666-14-1322-4e4537ae7bfc8b44399cfe5a2e837fd2
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.portalbera.pv.it/it-it/download/verbale-di-delibera-del-consiglio-comunale-n-6-del-23-04-2024-oggetto-esame-ed-approvazione-del-r-83116-14-1322-f98a3424243e19d035453f9dc9403e42
+        declared_format: PDF
+      - url: https://www.comune.portalbera.pv.it/it-it/download/delibera-giunta-comunale-n-20-del-21-03-2024-approvazione-relazione-illustrativa-dei-dati-consuntiv-81218-14-1322-090f1f93dae5885ab3d94011431dad24
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

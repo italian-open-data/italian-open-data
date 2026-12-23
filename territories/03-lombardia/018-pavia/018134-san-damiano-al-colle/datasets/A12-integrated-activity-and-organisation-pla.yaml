@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Damiano al Colle"
+landing_page: https://www.comune.sandamianoalcolle.pv.it/it-it/amministrazione/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/delibera-di-approvazione-del-piao-2026-2028-484105-31-1237-67cce932683eb0cd0317fc60b4cbe18f
+        declared_format: PDF
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/piao-2026-2028-484106-31-1237-def56e9e066cd0f716c242e3b3752438
+        declared_format: PDF
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/delibera-di-approvazione-del-piao-2026-2028-484103-31-1237-c1b02cb8b8bbffaeeb0e861c68f73cac
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/delibera-di-approvazione-del-piao-2025-2027-431385-31-1237-5f92a58096884ef81d45924b716ac45d
+        declared_format: PDF
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/piao-2025-2027-431386-31-1237-6d0b434925d69b6062284bcee25da0c9
+        declared_format: PDF
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/delibera-di-approvazione-del-piao-2025-2027-431381-31-1237-3749c27664027232ae36fb1c9d0a07f9
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/delibera-di-approvazione-del-piao-2024-2026-373173-31-1237-e51066dce75213d0b53664067cae18c1
+        declared_format: PDF
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/piao-2024-2026-373174-31-1237-dd858370bf4529826c10d7e375f87140
+        declared_format: PDF
+      - url: https://www.comune.sandamianoalcolle.pv.it/it-it/download/delibera-di-approvazione-del-piao-2024-2026-373166-31-1237-e56714cf0912b4409d2edcb1dc667735
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

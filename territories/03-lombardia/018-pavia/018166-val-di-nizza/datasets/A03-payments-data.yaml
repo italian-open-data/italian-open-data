@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Val di Nizza"
+landing_page: https://www.comune.valdinizza.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/pagamenti2025-comune-di-val-di-nizza-csv-495343-31-1704-4661050c77ea8d01cc429469d72a1cac
+        declared_format: CSV
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/pagamenti2024-comune-di-val-di-nizza-csv-495338-31-1704-3e8a11334176eba6dd3b00e13887a6c5
+        declared_format: CSV
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.valdinizza.pv.it/it-it/download/pagamenti2023-comune-di-val-di-nizza-csv-409798-31-1704-90515364584e19d889c951983d336e36
+        declared_format: CSV
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

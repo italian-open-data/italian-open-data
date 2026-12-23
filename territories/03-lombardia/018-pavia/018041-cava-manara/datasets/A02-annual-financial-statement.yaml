@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cava Manara"
+landing_page: https://www.comune.cavamanara.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/conto-consuntivo-2025-110635-14-1243-c51a99ac88ee240cc70cf479022d1f07
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/relazione-al-rendiconto-110637-14-1243-80a7a3666de62d5c6f6247c54e2a38a8
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/parere-del-revisore-110636-14-1243-9c3e3645584cdd83081ad5a75f33a2d9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

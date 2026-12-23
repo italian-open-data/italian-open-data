@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Torrazza Coste"
+landing_page: https://www.comune.torrazzacoste.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.torrazzacoste.pv.it/it-it/download/delibera-g-c-n-30-del-2018-313325-31-1678-78c6cebd5be50fc70c6e6f915370f40b
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comune.torrazzacoste.pv.it/it-it/download/delib-cc-n-6-del-2016-pdf-313329-31-1678-193eba52785bec4a57ed8d0547dc7e06
+        declared_format: PDF
+      - url: https://www.comune.torrazzacoste.pv.it/it-it/download/delib-g-c-n-83-del-2016-pdf-313327-31-1678-8d8d32e4e6a6a6433d8f594ba24fd02c
+        declared_format: PDF
+  - period: "2015"
+    distributions:
+      - url: https://www.comune.torrazzacoste.pv.it/it-it/download/delib-cc-n-5-del-2015-pdf-313328-31-1678-f4fe59716447706a394ec10bd8ff5441
+        declared_format: PDF
+      - url: https://www.comune.torrazzacoste.pv.it/it-it/download/delib-g-c-n-127-del-2015-ricognizione-immobili-alienare-pdf-313326-31-1678-3e2763afdc6ffa5bd425050e6516d3f3
+        declared_format: PDF
+      - url: https://www.comune.torrazzacoste.pv.it/it-it/download/delib-g-c-n-14-del-2015-pdf-313322-31-1678-eadce6286bfaef0ebcb778b2da370296
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

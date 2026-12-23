@@ -9,6 +9,14 @@ landing_page: https://www.comune.pietradegiorgi.pv.it/Menu?IDDettaglio=330071
 license: null
 documented: false
 editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Pietra%20de'%20Giorgi/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A%20-%20Prospetto%20Dimostrativo%20del%20Risultato%20di%20Amministrazione.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Pietra%20de'%20Giorgi/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A1%20-%20Elenco%20Analitico%20Risorse%20Accantonate.PDF
+        declared_format: PDF
+      - url: https://www.servizipubblicaamministrazione.it/bilanci/Comune%20di%20Pietra%20de'%20Giorgi/2025/BILANCIO%20CONSUNTIVO/BilancioConsuntivo-2025-Allegato%20A2%20-%20Elenco%20Analitico%20Risorse%20Vincolate.PDF
+        declared_format: PDF
   - period: "2024"
     distributions:
       - url: https://www.comune.pietradegiorgi.pv.it/portals/2256/SiscomArchivio/8/CONTO%20DI%20BILANCIO_2024.PDF
@@ -17,12 +25,8 @@ editions:
     distributions:
       - url: https://www.comune.pietradegiorgi.pv.it/portals/2256/SiscomArchivio/8/RENDICONTO%20DELLA%20GESTIONE%20ANNO%202023.PDF
         declared_format: PDF
-  - period: "2022"
-    distributions:
-      - url: https://www.comune.pietradegiorgi.pv.it/portals/2256/SiscomArchivio/8/CONTO%20DI%20BILANCIO_2022.PDF
-        declared_format: PDF
 other_sources: []
 curation:
   verified_by: iod-discover
-  verified_on: 2026-12-20
-  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-20: not reviewed by a person yet."
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform siscom); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

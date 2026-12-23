@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Sarezzo"
+landing_page: https://comune.sarezzo.bs.it/amministrazione-trasparente/sezioni/620766-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5058501/Fascicolo%20Rendiconto%202025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5058503/Parere%20revisore%20rendiconto%202025.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/5058498/rendiconto-in-formato-aperto-entrate-e-spese-anno-2025.xlsx
+        declared_format: XLSX
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4564786/Anno-2024---Fascicolo-rendiconto.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4564785/Anno-2024---Relazione-revisore-rendiconto.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4569409/Rendiconto%202024%20in%20formato%20aperto%20entrate%20e%20spese.xlsx
+        declared_format: XLSX
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3881342/Anno-2023---Fascicolo-rendiconto.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3881337/Anno-2023---Relazione-revisore-rendiconto-2023.docx
+        declared_format: DOCX
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3888046/Anno%202023%20-%20Dati%20entrare%20e%20spese%20rendiconto%20formato%20aperto.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform mycity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

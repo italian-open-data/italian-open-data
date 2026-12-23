@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Volpara"
+landing_page: https://www.comune.volpara.pv.it/it-it/amministrazione/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.volpara.pv.it/it-it/download/conto-annuale-2025-anno-2024-volpara-pdf-493715-31-1227-12384fa262614637804b74d7f4711661
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.volpara.pv.it/it-it/download/delibera-di-approvazione-del-piao-2024-2026-372256-31-1227-3e1cb85ce9b698ac4e2ab8d01faf9106
+        declared_format: PDF
+      - url: https://www.comune.volpara.pv.it/it-it/download/piao-2024-2026-372257-31-1227-41f92a6029ad466d5b04ed21c437d158
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.volpara.pv.it/it-it/download/delibera-di-approvazione-del-piao-2023-2025-335225-31-1227-5d5bf0256469ac7dbac7d0d98996c05e
+        declared_format: PDF
+      - url: https://www.comune.volpara.pv.it/it-it/download/piao-2023-2025-335227-31-1227-c47b487c39323325391005cbbd9977b6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

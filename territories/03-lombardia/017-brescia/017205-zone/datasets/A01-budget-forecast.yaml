@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Zone"
+landing_page: https://www.comune.zone.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2027"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=%2b1zddZJm52QhL8WyVb8SQ7YW7AcKRSQrfydk%2fgLnRXBAGYtJKoACyVVk2A2h0d%2bL
+        declared_format: PDF
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLNMR0Y3xbiSM4JZ9NSkwoRE9aAp03ixlBmaQZhbp%2bAwaV2x4DOTHKnyyc0AIwvevWY%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLNMR0Y3xbiSM4JZ9NSkwoREl%2fWUryf6kEHMohlNuFAkFSwy3nwJpCCM
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fUKUi%2f%2fLA7frrBZswNyJxDqC0hKq%2fOX18LXQiemDTIPYLeWEXm%2bGwX5
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fUKUi%2f%2fLA7frruDuxqWw8fo5kUK9n019WfjWTfWRerJByE1OMHw9ht9PG0Jkx%2fPUGg%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

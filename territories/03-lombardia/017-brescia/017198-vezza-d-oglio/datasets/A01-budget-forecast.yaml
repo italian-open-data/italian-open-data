@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vezza d'Oglio"
+landing_page: https://www.comune.vezza-d-oglio.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bslii%2botdpy5B7zQE1VoSvzsrAAIgplBw%2fJpOD%2fXodYctGfngDtz5cCvf4O9VEsI
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bslii%2botdpwbIBRgeXKFGSCGG3iNWmu1HMx1HrnUj8XFaV9C%2fUrs%2bWmkjzS1tDo8eHhdeUYOeak%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=bslii%2botdpwl%2bYhalMO7%2frWdmKrRXAsB3szodkhid%2bvFaV9C%2fUrs%2bXBiylJUEOvo53XXMesRNjAd94RUE5v3ynh4XXlGDnmp
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=EUNALIbW%2fjOvhXuPRCVw4vzsrAAIgplBw%2fJpOD%2fXodZJ3S8b%2blMCSkEGwPZS%2fccs
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=EUNALIbW%2fjPZuuxvHQ8VGCCGG3iNWmu1W1Tik95mUzsi%2fzSnEtRFGM%2ftxG%2fG%2fRoUnFbHybY6nsA%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=EUNALIbW%2fjPyCmEVPzUosbWdmKrRXAsB3lkzFBdFTNqw9t1Cb%2fTyAHLJnENm36hayh2qU3coohfJzQAjC969Zg%3d%3d
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yyk%2fLeVEVOWmxXEN2Iu6Xr3mKXa1mKi1mkGYW6fgMGmD3yZ8%2buwRF8nNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=yyk%2fLeVEVOX9QTyNJtKJV%2bpvbT1nxupQCq87oGRobsrzYuIZa4KPyEyihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=qb0yYHnBPocfahxklSqfGzz%2fNJOvhQaRyYigubUFz3DxKweM26o3lIPfJnz67BEXkww6t8zpfI0%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

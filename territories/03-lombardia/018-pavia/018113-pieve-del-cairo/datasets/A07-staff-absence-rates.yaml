@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pieve del Cairo"
+landing_page: https://www.comune.pievedelcairo.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/tassi-di-assenza-2026-secondo-trimestre-503777-31-1590-55a804da30d40500d2ecce413d9352d5
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/tassi-di-assenza-2026-primo-trimestre-484858-31-1590-b048a9c5214b9052488cb0ef6f74f5ff
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/tassi-di-assenza-2025-quarto-trimestre-473651-31-1590-2e6c955ce80bfdfc706beaf0983a420f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pinarolo Po"
+landing_page: https://www.comune.pinarolopo.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/aggiornamento-tariffario-ats-dip-igiene-e-prevenzione-sanitaria-13-06-2023-319083-31-1266-7d1cfbad0140e85768ea58218243ab41
+        declared_format: PDF
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/aggiornamento-tariffario-ats-dip-igiene-e-prevenzione-sanitaria-12-02-2024-487988-31-1266-c2641beda9428f22331562635d1e492f
+        declared_format: PDF
+      - url: https://www.comune.pinarolopo.pv.it/it-it/download/aggiornamento-tariffario-ats-dip-igiene-e-prevenzione-sanitaria-21-05-2025-487989-31-1266-11e82b9b06035eac7cad04365e1eeedd
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

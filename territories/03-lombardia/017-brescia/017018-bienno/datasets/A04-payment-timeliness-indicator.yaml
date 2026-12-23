@@ -3,14 +3,38 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bienno"
+landing_page: https://www.comune.bienno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.H0.30
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=zYs8Ea%2biT97Wk2YAfzHlKBSPCaXxfwyh9R4LSfXhdvMKh8vh%2bk6mOCWfkVTBm%2fML5Gj0eQZ%2fYHm4HcgULUjF1LeWEXm%2bGwX5
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=M4ID8ht1jzCvqxPrlc20wQrwcO31HbJtaPFRwq0Nk9huAhdTe0ik9ZxOK%2b2Krb7xIcnxNsE0wJqvMCHXYvEYecnNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=YjXJ0xw0iFq0fWjmWjpyiArwcO31HbJtaPFRwq0Nk9huAhdTe0ik9ZxOK%2b2Krb7xIcnxNsE0wJqvMCHXYvEYecnNACML3r1m
+        declared_format: PDF
+  - period: "2025-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLPLtq%2fWmvURPDSop420lue%2fFAUm1FKBeoeYujGj45Unl5PhIrBBH0Pd2D3LY5YNeZ9BBsD2Uv3HLA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLN83k%2fwfXPDdtUHzZpdoRHLaPFRwq0Nk9huAhdTe0ik9ZxOK%2b2Krb7xIcnxNsE0wJqvMCHXYvEYecnNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLPST1Zwo77yGNUHzZpdoRHLaPFRwq0Nk9huAhdTe0ik9ZxOK%2b2Krb7xIcnxNsE0wJqvMCHXYvEYecnNACML3r1m
+        declared_format: PDF
+  - period: "2024-Q4"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpWIsayabfvbMDSop420lue%2fFAUm1FKBeoeYujGj45Unl5PhIrBBH0Pd2D3LY5YNeZ%2b%2fa%2bO0O6rhWA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=C8rEIZ2hfpWIsayabfvbMDSop420lue%2fFAUm1FKBeoeYujGj45Unl5PhIrBBH0PdP2Hs1UWSdqbroYnAfhKzcMnNACML3r1m
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ITT090%2fgq14GUe2%2fQwN3TxR6wZVd01nSDB0Fn5CJnSZgTK4p4drVHm9L0GHiXFSFQKcmWO9SlTv4QMAWEp8lpLeWEXm%2bGwX5
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

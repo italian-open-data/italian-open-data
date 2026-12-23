@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di San Zenone al Po"
+landing_page: https://www.comune.sanzenonealpo.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/stato-dell-ambiente-303093-31-1584-9ce123bcb700f0abde6498f16681bb49
+        declared_format: DOC
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/fattori-inquinanti-303092-31-1584-403bbd5e055d89d3679c82fd09df84e0
+        declared_format: DOC
+      - url: https://www.comune.sanzenonealpo.pv.it/it-it/download/misure-a-protezione-dell-ambiente-e-relative-analisi-di-impatto-303091-31-1584-10b7eafbaabc115b0aef7dfa264cc8e5
+        declared_format: DOC
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

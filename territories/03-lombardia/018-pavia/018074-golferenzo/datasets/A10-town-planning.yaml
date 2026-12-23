@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Golferenzo"
+landing_page: https://www.comune.golferenzo.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/avviso-507558-31-1226-aa6a6fbee72e49a9f672a9ececf4d2e4
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/delibera-di-consiglio-comunale-di-adozione-degli-studi-di-dettaglio-507127-31-1226-45a590fc7aff05012089cc650b305326
+        declared_format: PDF
+      - url: https://www.comune.golferenzo.pv.it/it-it/download/studio-di-dettaglio-1-golferenzo-casa-chiapponi-500656-31-1226-5227baf88f2692cf74ea547b6d609b7d
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

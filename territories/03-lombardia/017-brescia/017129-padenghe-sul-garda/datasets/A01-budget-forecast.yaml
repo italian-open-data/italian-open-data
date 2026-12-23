@@ -3,14 +3,28 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Padenghe sul Garda"
+landing_page: https://comune.padenghesulgarda.bs.it/amministrazione-trasparente/sezioni/597499-bilancio-preventivo-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4956537/ALL.D_2025_12_Parere_Bilancio_Previsione_2026-2028.pdf
+        declared_format: PDF
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4571436/PROT.-15279_10.12.2024_parere_bilancio_previsione_2025-2027.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/4121581/verb.-n.-22-parere_bilancio_previsione_2024-2026.pdf.p7m
+        declared_format: null
+  - period: "2023"
+    distributions:
+      - url: https://mycity.s3.sbg.io.cloud.ovh.net/3331166/ALL.C_PARERE_BILANCIO_PREVISIONE_2023-2025.P7M
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: no file and no publication on the page; 4 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

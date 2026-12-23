@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cedegolo"
+landing_page: https://www.comune.cedegolo.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.D0.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLPLP5gBdyEplPzsrAAIgplBw%2fJpOD%2fXodZShRRK8oNtB1BeOqoR%2f9bV
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLMpaoLd4gyq0ARtJQ2VaUlnxWlfQv1K7Plzs54W2f7CuMbBPEmeTGIeXbHgM5McqfLJzQAjC969Zg%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLOiKct2eOMseyCGG3iNWmu1Cr03bCOSuZHFaV9C%2fUrs%2bXOznhbZ%2fsK4xsE8SZ5MYh5dseAzkxyp8snNACML3r1m
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fXLaL5citK0tvzsrAAIgplBw%2fJpOD%2fXodZ0Z8nib66uyBDWeOEAG0KZ
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fXFRSGchKKQUQRtJQ2VaUlnxWlfQv1K7Plzs54W2f7CuMbBPEmeTGIeVdM%2bMPGIUfDJzQAjC969Zg%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fUmAtQZlwpf6CCGG3iNWmu1HMx1HrnUj8XFaV9C%2fUrs%2bTVG0gK5D5t4I0TWmotuSNE%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsH2Zzs7Gk7c7fzsrAAIgplBw%2fJpOD%2fXodYctGfngDtz5cCvf4O9VEsI
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsF3vXpXgLKFAyCGG3iNWmu1HMx1HrnUj8XFaV9C%2fUrs%2bXMKEOzf6SGQc4zjbZHeu7E%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=m931Gju7BsFntc7PeC33L3U1XcvXDVFrxWlfQv1K7Plzs54W2f7CuMbBPEmeTGIexM8KBzoSh6HJzQAjC969Zg%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montebello della Battaglia"
+landing_page: https://www.comune.montebellodellabattaglia.pv.it/it-it/amministrazione-trasparente/disposizioni-generali/piano-triennale-per-la-prevenzione-della-corruzione-e-della-trasparenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/piao-2026-2028-493664-31-1712-df43f4ff297491f941f63808bc666e1c
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/piao-2026-2028-493660-31-1712-9ea0bff7c8816a96e4c595b7a76d3f26
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/piao-2025-2027-432827-31-1712-62ab8ffd7a6ec874e0f216e23ffc5688
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/piao-2025-2027-432824-31-1712-f0cbe6de4310d5ea74644368ed012846
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/p-i-a-o-2024-2026-439386-31-1712-0435a451d52bc7cd901d05f423e27782
+        declared_format: PDF
+      - url: https://www.comune.montebellodellabattaglia.pv.it/it-it/download/piao-2024-2026-393428-31-1712-5265c464fcda4fb2af5306cd9e96935d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

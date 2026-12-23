@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pieve Albignola"
+landing_page: https://www.comune.pievealbignola.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/adozione-pgt-pdf-410-1496261000-102-1711-b995e2a5b99bd38154c58c2cca2aa4fd
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/approvazione-pgt-pdf-410-389059827-102-1711-c0b4612e290012415519209d13f77ef2
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/delibera-valori-medi-delle-aree-edificabili-per-l-anno-2016-pdf-410-650028981-102-1711-bf4f6fce2f4f09c7b9028452b60772ba
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

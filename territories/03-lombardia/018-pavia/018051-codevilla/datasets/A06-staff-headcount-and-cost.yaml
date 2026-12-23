@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Codevilla"
+landing_page: https://www.comune.codevilla.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.codevilla.pv.it/it-it/download/dgc-69-2024-ricognizione-eccedenze-di-personale-anno-2025-451364-31-1589-4fe9c67603ba187ee679233ae8a0f308
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.codevilla.pv.it/it-it/download/determinazione-servizio-segreteria-1-2023-applicazione-nuovo-ccnl-414509-31-1589-1bbdd9f93b840af8ed6b90a149b7a68a
+        declared_format: PDF
+      - url: https://www.comune.codevilla.pv.it/it-it/download/determinazione-servizio-segreteria-1-2023-applicazione-nuovo-ccnl-allegato-414510-31-1589-4b976c74043cf42b7188839f09b38510
+        declared_format: PDF
+      - url: https://www.comune.codevilla.pv.it/it-it/download/dgc-82-2023-ricognizione-eccedenze-di-personale-anno-2024-451152-31-1589-bfd3264861a4c91b1acaad25c547efe3
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.codevilla.pv.it/it-it/download/conto-annuale-2022-370263-31-1589-a926b0508af815bb047a68209f1c3478
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gerenzago"
+landing_page: https://www.comunegerenzago.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2022"
+    distributions:
+      - url: https://www.comunegerenzago.it/it-it/download/delibera-di-consiglio-comunale-n-4-22-approvazione-programma-triennale-dei-lavori-pubblici-2022-441690-31-1710-1408577f6485c09251ecb4a01977c525
+        declared_format: PDF
+      - url: https://www.comunegerenzago.it/it-it/download/deliberazione-di-giunta-comunale-n-15-22-adozione-programma-triennale-delle-opere-pubbliche-per-il-441679-31-1710-a1aee1e61eb32d9e20afd9f261f0440b
+        declared_format: PDF
+      - url: https://www.comunegerenzago.it/it-it/download/piano-opere-pubbliche-2022-2024-allegato-1-scheda-a-441694-31-1710-823b31c78d36daf39f2371b73d2aec9d
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comunegerenzago.it/it-it/download/programma-triennale-opere-pubbliche-2021-2023-377865-31-1710-b0c67b30e58efcf4add08ac7e2742017
+        declared_format: null
+      - url: https://www.comunegerenzago.it/it-it/download/variazione-programma-triennale-lavori-pubblici-2021-2023-377864-31-1710-a98253d0f7234d8590c662cd7397ac0c
+        declared_format: null
+      - url: https://www.comunegerenzago.it/it-it/download/programma-triennale-delle-opere-pubbliche-2021-2023-386644-31-1710-c682460406f2dfb01358c82cb1dbc898
+        declared_format: XLSX
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,38 @@
 # Frequency: annual · priority: low · legal basis: D.L. 80/2021, art. 6
 # Field reference: CONTRIBUTING.md
 expected: A12
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceto"
+landing_page: https://www.comune.ceto.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.10
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERedsCpoZYzL6H4VlTZHmZdrgdHyEigRMAV8V3NxzwZhTbFeTO%2fOz%2fKnC5bJFOGOtJI8bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERfJiCyy175WK8FNdPNEz5D7SGL2DmGvUP08bQmTH89QaA%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U1vHVSksERcsLxUC8H4CeYIMuZlMTRzot5YReb4bBfk%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fXZicCZiezPApX2WJT7byxzTta93eEJ%2bXYqh3WntHUgOn0K8BT%2bGX1nBt6EaV8k6Clc15%2fBNAzZlQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fVhVyn6BjhOQVNN16hpqV0VI0TWmotuSNE%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fX%2fAIr3Bbk7RI1U%2fkfiCRxjNFunmAxUymaGaTLSbf69rFsNgLWiPzhQzpbyAnlNVK0zClXq%2fTBC%2b3upErMM1eGTIJJr%2b9BS0xktQhVDewPdTw%3d%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDr8wQyQq2MbdhrtqWUnWuPdl5XZDRiq3DdYIwJ%2badCWtMePWnlJYjtkLsGUS5HSSTPJzQAjC969Zg%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=baPCXQLM2fW1dnjt3AwG%2bjgmO9i5v6eMc4zjbZHeu7E%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=RvueH0%2fQaDp5xq3pCQRU241U%2fkfiCRxjNFunmAxUymaGaTLSbf69rFsNgLWiPzhQzpbyAnlNVK0zClXq%2fTBC%2b3upErMM1eGTIJJr%2b9BS0xktQhVDewPdTw%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 1 more publications whose title gives no period, e.g. 'Deliberazione di Giunta Comunale n. 27 del 25/03/2025 - Approvazione Piao 25-27'. Adapter note: 13 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

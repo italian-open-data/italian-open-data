@@ -3,14 +3,34 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Costa de' Nobili"
+landing_page: https://www.comune.costadenobili.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/documento1-pdf-434029-31-1580-f17efb8d00a0285a4595c5b47177ef39
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/modello-2024-c-2659-1-raln-pdf-454731-31-1580-9ddbb3bb9d854428c9a26376fe62e3c9
+        declared_format: PDF
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/costo-complessivo-area-affari-gen-servizi-demografici-anno-2024-pdf-435653-31-1580-4a19cc1ee1a531128184078f654fa7ee
+        declared_format: PDF
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/costo-complessivo-area-amministrativa-contabile-anno-2024-pdf-435655-31-1580-34c9cd3554ec5bad293f3683a1518317
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/conto-annuale-2023-435628-31-1580-d894f6aa6d725d15eb36cfad19873880
+        declared_format: PDF
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/area-affari-generali-servizi-demografici-435652-31-1580-d2e7d040357e6d5deb6701e2918de255
+        declared_format: PDF
+      - url: https://www.comune.costadenobili.pv.it/it-it/download/area-amministrativa-contabile-435651-31-1580-0c2f22c74463c7433bbc8cae3bbf663c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

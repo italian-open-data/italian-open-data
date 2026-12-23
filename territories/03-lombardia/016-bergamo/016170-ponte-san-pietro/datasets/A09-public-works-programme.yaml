@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponte San Pietro"
+landing_page: https://www.comune.pontesanpietro.bg.it/amministrazione-trasparente/bandi-di-gara-e-contratti/atti-delle-amministrazioni-aggiudicatrici-e-degli-enti-aggiudicatori-distintamente-per-ogni-procedura/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/bandi-di-gara-e-contratti/contratti-con-bandi-e-avvisi-pubblicati-dopo-il-1-gennaio-2024/Allegato-7-Schede-G-H-I-Servizi-e-forniture-2024-2025-2026.PDF
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PIANO-TRIENNALE-2024-2025-2026-ED-ELENCO-ANNUALE-2024-DELLE-OPERE-PUBBLICHE-/Scheda-F.PDF
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PIANO-TRIENNALE-2024-2025-2026-ED-ELENCO-ANNUALE-2024-DELLE-OPERE-PUBBLICHE-/Scheda-E.PDF
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PROGRAMMA-TRIENNALE-LAVORI-PUBBLICI-2023_2025-E-PROGRAMMA-BIENNALE-SERVIZI-E-FORNITURE-2023_2024/PIANO-BIENNALE-2023-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PROGRAMMA-TRIENNALE-DELLE-OPERE-PUBBLICHE-2023-2024-2025/PIANO-BIENNALE-2023-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PROGRAMMA-TRIENNALE-LAVORI-PUBBLICI-2023_2025-E-PROGRAMMA-BIENNALE-SERVIZI-E-FORNITURE-2023_2024/ALL.-I-SCHEDA-F.pdf
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PROGRAMMA-TRIENNALE-OPERE-PUBBLICHE-E-PROGRAMMA-BIENNALE-SERVIZI_FORNITURE/PIANO-TRIENNALE-OO.PP-2022-2023-2024/ALL.-I-Scheda-F-P.O.P.-2022-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PROGRAMMA-TRIENNALE-OPERE-PUBBLICHE-E-PROGRAMMA-BIENNALE-SERVIZI_FORNITURE/PIANO-TRIENNALE-OO.PP-2022-2023-2024/ALL.-I-SCHEDA-E-P.O.P.-2022-2024.pdf
+        declared_format: PDF
+      - url: https://www.comune.pontesanpietro.bg.it/export/sites/default/amministrazione-trasparente/.galleries/documenti/PROGRAMMA-TRIENNALE-OPERE-PUBBLICHE-E-PROGRAMMA-BIENNALE-SERVIZI_FORNITURE/PIANO-TRIENNALE-OO.PP-2022-2023-2024/ALL.-I-Scheda-D-P.O.P.-2022-2024.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comune-facile); the latest 3 periods are listed. 244 more publications whose title gives no period, e.g. 'variante n. 1 piano biennale'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

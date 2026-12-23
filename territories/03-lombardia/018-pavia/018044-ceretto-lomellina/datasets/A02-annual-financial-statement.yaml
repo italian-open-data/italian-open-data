@@ -3,14 +3,30 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceretto Lomellina"
+landing_page: https://www.comune.cerettolomellina.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/indicatori-2025-103475-14-1249-e8993adb50ee9c37db6816e0c05c6db0
+        declared_format: ZIP
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/relazione-organo-revisione-6-2026-su-rendiconto-2025-103477-14-1249-1e5bb18c9554c8392ac0f44e0dfd4aa6
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/conto-economico-esercizio-2025-103478-14-1249-5e7bb2299fc7fc8a9a26274e24d29efa
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/indicatori-95862-14-1249-ea624158b6b9f0f88517f034395cbf59
+        declared_format: ZIP
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/elenco-spese-rappresentanza-esercizio-2024-95863-14-1249-20b7b83c460f9b45b824288091efa2c9
+        declared_format: PDF
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/delibera-cc-5-del-28-04-2025-approvazione-rendiconto-2024-95864-14-1249-d98e2325deb873d6a92302c04098d0ec
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 2 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

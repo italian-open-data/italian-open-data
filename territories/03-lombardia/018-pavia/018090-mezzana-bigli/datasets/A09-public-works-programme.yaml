@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Mezzana Bigli"
+landing_page: https://www.comune.mezzanabigli.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/delibera-di-approvazione-del-piano-triennale-delle-opere-pubbliche-2025-2027-455581-31-1726-0220b92b630d68152513657c27c010a0
+        declared_format: PDF
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/programma-dei-lavori-pubblici-2025-2027-455582-31-1726-ed9b4203b9a6c4dd1e2a59dcdf8df649
+        declared_format: ZIP
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/programma-di-acquisto-di-beni-e-servizi-2025-2027-455583-31-1726-3dd928235f160400a963e1dd099a6ae9
+        declared_format: ZIP
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/avvisoiniziolavoricontributo-pdf-411157-31-1726-f6b9923541cc19dabbeb3731fde16e0f
+        declared_format: PDF
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/delibera-g-m-n-29-del-29-04-2019-manutenzione-straordinaria-e-messa-in-sicurezza-edificio-di-propr-411160-31-1726-3d541b63883ba4758abf04a082269b5a
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.mezzanabigli.pv.it/it-it/download/piano-opere-pubbliche-2022-2024-pdf-411128-31-1726-c0707ad06e0ae8892f0df4ed2b52ec33
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

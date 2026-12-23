@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gerenzago"
+landing_page: https://www.comunegerenzago.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comunegerenzago.it/it-it/download/deliberazione-di-giunta-comunale-n-35-2022-adozione-del-piano-di-lottizzazione-il-castello-386677-31-1710-0184ba6997c0c04a927ce595b8987d32
+        declared_format: PDF
+      - url: https://www.comunegerenzago.it/it-it/download/piano-di-lottizzazione-il-castello-relazione-tecnica-386676-31-1710-f44d3257f814507e82ac69ed1f4dfea2
+        declared_format: PDF
+      - url: https://www.comunegerenzago.it/it-it/download/5-vas-analisi-swot-pdf-58721-122-1710-58e23bf03c6649c30f051712dbd4770c
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

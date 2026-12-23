@@ -3,14 +3,28 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pieve Albignola"
+landing_page: https://www.comune.pievealbignola.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/piao-pdf-394415-31-1711-e0ae8671ac94dcd4acedd90c86b869a1
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/delibera-piao-pdf-394416-31-1711-c0e1ba3f9995120939ae4a792d89771c
+        declared_format: PDF
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/tabelle-conto-annuale-2023-pdf-394418-31-1711-03ce42713ff42e14aa71cc65b4c29777
+        declared_format: PDF
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.pievealbignola.pv.it/it-it/download/tabelle-conto-annuale-2019-pdf-394420-31-1711-1f748431072d8ea1d301b14e1b9792fe
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

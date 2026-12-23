@@ -3,14 +3,18 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montescano"
+landing_page: https://www.comune.montescano.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.montescano.pv.it/it-it/download/conto-annuale-anno-2024-455172-31-1576-5dc1762678df046b1a9c8c36a4f4feb3
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'DOTAZIONE ORGANICA - PERSONALE TRASFERITO ALL'UNIONE DI COMUNI LOMBARDA PRIMA COLLINA AL 01-01-2016'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

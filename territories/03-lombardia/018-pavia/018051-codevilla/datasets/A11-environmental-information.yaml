@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Codevilla"
+landing_page: https://www.comune.codevilla.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.codevilla.pv.it/it-it/download/dcc-34-2026-pef-2026-2029-allegato-513504-31-1589-b1313a4114e48ee089541968b87d15b8
+        declared_format: XLSX
+      - url: https://www.comune.codevilla.pv.it/it-it/download/dcc-34-2026-pef-2026-2029-approvazione-513126-31-1589-a47d245f2a2980ae7bf475b55855c45c
+        declared_format: PDF
+      - url: https://www.comune.codevilla.pv.it/it-it/download/dcc-22-2024-pef-aggiornamento-2024-2025-414711-31-1589-12c06ba28702f26725e3f4869334e3e6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

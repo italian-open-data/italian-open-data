@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bosnasco"
+landing_page: https://www.comune.bosnasco.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/tassi-di-assenza-1-semestre-447007-31-1587-69443615bf1419a295a27811c30f961f
+        declared_format: XLSX
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/tassi-di-assenza-2-semestre-447008-31-1587-02dbfd8a3a327fcd4237fd94894547f1
+        declared_format: XLSX
+  - period: "2015-Q4"
+    distributions:
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/tassi-assenze-1-semestre-2015-pdf-300773-31-1587-4b4bed200e40d6c6f59421b0015810d3
+        declared_format: PDF
+  - period: "2015-Q3"
+    distributions:
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/tassi-assenze-agosto-2015-pdf-300777-31-1587-fae1f204d2063ccad1c1d1fec95ce95f
+        declared_format: PDF
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/tassi-assenze-luglio-2015-pdf-300782-31-1587-f1aa0b5ebe3c7244ceea62209316b9ea
+        declared_format: PDF
+      - url: https://www.comune.bosnasco.pv.it/it-it/download/tassi-assenze-settembre-2015-pdf-300784-31-1587-fa6c920dabf8d121c9528fd7f7dc2eb7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,26 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gerenzago"
+landing_page: https://www.comunegerenzago.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comunegerenzago.it/it-it/download/elenco-dei-beni-confiscati-alla-criminalita-organizzata-aggiornato-ad-aprile-2025-431517-31-1710-c44a969dd9c1ba8508515839be1754e1
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comunegerenzago.it/it-it/download/deliberazione-di-consiglio-comunale-n-9-2021-approvazione-del-regolamento-comunale-per-l-acquisiz-385560-31-1710-8364a9d6db5ff57baf0e14c132bf32f9
+        declared_format: PDF
+  - period: "2016"
+    distributions:
+      - url: https://www.comunegerenzago.it/it-it/download/aggiornamento-inventario-immobilizzazioni-anno-2016-385554-31-1710-ab71f21a8e595e433bea78c50f2c14dd
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 4 more publications whose title gives no period, e.g. 'Decreto destinazione immobili confiscati'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

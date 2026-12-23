@@ -3,14 +3,32 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Silvano Pietra"
+landing_page: https://www.comune.silvanopietra.pv.it/it-it/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023-Q3"
+    distributions:
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/tassi-assenza-presenza-personale-luglio-2023-pdf-339992-31-1680-99be2a343214765824fa2d41b9a1e098
+        declared_format: PDF
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/tassi-assenza-presenza-personale-agosto-2023-pdf-340195-31-1680-1f659085f0652e1d841105bff68fded6
+        declared_format: PDF
+  - period: "2023-Q2"
+    distributions:
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/tassi-assenza-presenza-personale-maggio-2023-pdf-339990-31-1680-39d0ff085ec40d82cd1cbca653767f5d
+        declared_format: PDF
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/tassi-assenza-presenza-personale-giugno-2023-pdf-339991-31-1680-e4f3857cc9aedc1a6747487a0bd46ad7
+        declared_format: PDF
+  - period: "2023-Q1"
+    distributions:
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/tassi-assenza-presenza-personale-gennaio-2023-pdf-339988-31-1680-7cdf5d9cd50a49cd7e5af84edc78ea1a
+        declared_format: PDF
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/tassi-assenza-presenza-personale-febbraio-2023-pdf-339989-31-1680-51fd926efe091fdbcd6a810220784edc
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

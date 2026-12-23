@@ -3,14 +3,36 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montecalvo Versiggia"
+landing_page: https://www.comune.montecalvo.pv.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q4"
+    distributions:
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/ottobre-2026-pdf-523277-31-1221-e98e7fa2c3178664fd51a424fd354d3a
+        declared_format: PDF
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/novembre-2026-pdf-528247-31-1221-ec2478f7b31f16057174e270a66a3594
+        declared_format: PDF
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/luglio-2026-pdf-507437-31-1221-28e17f55bf1cab788aa94fddc728f52a
+        declared_format: PDF
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/agosto-2026-pdf-515095-31-1221-6e33c99d48986f439490d2592d76c233
+        declared_format: PDF
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/settembre-2026-pdf-519578-31-1221-17f5c13a412e9cc393181dcf86b8cdb7
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/aprile-2026-pdf-490122-31-1221-0003572f3d9cc1eb4b2c2e067063d1cd
+        declared_format: PDF
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/maggio-2026-pdf-492887-31-1221-1101693d40dd96016775aac6c422239d
+        declared_format: PDF
+      - url: https://www.comune.montecalvo.pv.it/it-it/download/giugno-2026-pdf-503042-31-1221-73f9fde1c6614f56ce589b745ba04632
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

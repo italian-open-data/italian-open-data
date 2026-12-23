@@ -3,14 +3,14 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: missing
+holder: "Comune di Flero"
+landing_page: https://flero.patisweb.it/copiastatica/flero/old.comune.flero.bs.it/amministrazione-trasparente/bilancio-preventivo-e-consuntivo.html
 license: null
 documented: false
 editions: []
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "The section exists in 'Amministrazione trasparente' (platform isweb) but lists no publication. Adapter note: the section only links elsewhere: openbilanci.it. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

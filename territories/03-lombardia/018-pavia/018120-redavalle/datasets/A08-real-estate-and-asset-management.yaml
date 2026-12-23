@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Redavalle"
+landing_page: https://www.comune.redavalle.pv.it/it-it/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/allegato-525274-31-1684-24ce6f8a8fed2b422f0671a875675c69
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/deliberazione-consiglio-comunale-dismissione-immobili-anno-2025-525273-31-1684-cef174fa980234c61797e6311ca15ed6
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/all-immobili-2024-442163-31-1684-a829e26386449a6ee76f6d0d24d35300
+        declared_format: PDF
+      - url: https://www.comune.redavalle.pv.it/it-it/download/dc-dismissione-immobili-2024-442159-31-1684-eee88ac8d53ccd7fb51f30a7d042a48a
+        declared_format: PDF
+  - period: "2018"
+    distributions:
+      - url: https://www.comune.redavalle.pv.it/it-it/download/patrimonio-immobiliare-anno-2018-pdf-319231-31-1684-3badd1ba4393be2d0388d918cecda4c9
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. 11 more publications whose title gives no period, e.g. 'Patrimonio immobiliare al 31.12.2016.pdf'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

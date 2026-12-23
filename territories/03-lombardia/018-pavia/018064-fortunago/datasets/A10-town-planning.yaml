@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Fortunago"
+landing_page: https://www.comune.fortunago.pv.it/it-it/amministrazione-trasparente/pianificazione-e-governo-del-territorio
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.fortunago.pv.it/it-it/download/peba-518319-31-1573-a277c2cba1f6cfa6f7086ba0e152bdb2
+        declared_format: ZIP
+      - url: https://www.comune.fortunago.pv.it/it-it/download/fortunago-pdf-51136-122-1573-d74a631167d22dfe3341fe5ab4d3d254
+        declared_format: PDF
+      - url: https://www.comune.fortunago.pv.it/it-it/download/2-avviso-deposito-atti-e-seconda-seduta-pdf-410-1231397877-102-1573-5c66106c392ce1deef3c95800a359eb4
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

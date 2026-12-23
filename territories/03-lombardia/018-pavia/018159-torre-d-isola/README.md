@@ -6,9 +6,9 @@ ISTAT 018159 · Province of Pavia · Lombardia · small municipality
 
 | Publication index | Coverage index | Census progress | Working links |
 |---|---|---|---|
-| 8 | 8.3 % | 40 % | 1 / 14 |
+| 8.3 | 9.1 % | 36.7 % | 1 / 31 |
 
-Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
+Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 07:01 UTC · [how scores are computed](../../../../docs/METHODOLOGY.md)
 
 - **Publication index**: how well the municipality publishes the data it is responsible for (0–100).
 - **Coverage index**: share of researched datasets a citizen can find somewhere, from the municipality or from another public body.
@@ -17,10 +17,10 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 ## What is missing and how to fix it
 
 **A01 · Budget forecast** — score 0, high priority
-- Publish "Budget forecast" as CSV or XLSX.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A02 · Annual financial statement** — score 0, high priority
-- Publish "Annual financial statement" as CSV or XLSX.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A03 · Payments data** — score 0, high priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
@@ -43,7 +43,7 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A10 · Town planning** — score 0, medium priority
-- Publish "Town planning" as SHP or GEOJSON.
+- Allow automated clients in robots.txt for these files: a program cannot read them today.
 
 **A11 · Environmental information** — score 0, medium priority
 - Publish "Environmental information" as CSV.
@@ -51,14 +51,27 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 **A07 · Staff absence rates** — score 0, low priority
 - Allow automated clients in robots.txt for these files: a program cannot read them today.
 
-**A12 · Integrated activity and organisation plan (PIAO)** — score 0, low priority
-- Publish "Integrated activity and organisation plan (PIAO)" as PDF.
-
 
 ## Links that do not work
 
 | Dataset | Link | Problem | Since |
 |---|---|---|---|
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Delibera_33.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Nota%20integrativa.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Parere%20revisore.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Fascicolo%20P2024%20Torre%20dIsola_num.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Parere%20revisore%20al%20Bilancio%20di%20Previsione%202024-2026.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/PRCC-2025-00028-A3.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/PRCC-2025-00028-A2.pdf> | blocked_by_robots | 2026-12-23 |
+| A01 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Fascicolo%20P2025%20Torre%20dIsola_num.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Delibera_12.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Relazione%20Giunta.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Relazione%20Revisore.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Allegato%20_Fascicolo%20Rendiconto%202023%20Torre%20dIsola.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/PROT.%201169_02.04.2023_Relazione_rendiconto_2023.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/Spese%20di%20rappresentanza%202024-signed-signed.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/ELENCO%20INDIRIZZI%20INTERNET%20DI%20PUBBLICAZIONE.pdf> | blocked_by_robots | 2026-12-23 |
+| A02 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/_79012-3-Vr_06_27_03_25_Relazione_rendiconto_2024.pdf> | blocked_by_robots | 2026-12-23 |
 | A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/II_dati_sui_pagamenti_tipo_spesa_2021.pdf> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/III_dati_sui_pagamenti_tipo_spesa_2021.pdf> | blocked_by_robots | 2026-12-21 |
 | A03 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/IV_dati_sui_pagamenti_tipo_spesa_2021.pdf> | blocked_by_robots | 2026-12-21 |
@@ -72,14 +85,15 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 | A08 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/BeniImmobili-Fabbricati_CF-80000930182_Anno-2023.pdf> | blocked_by_robots | 2026-12-21 |
 | A08 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/BeniImmobili-Terreni_CF-80000930182_Anno-2023.pdf> | blocked_by_robots | 2026-12-21 |
 | A08 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/AffittiISEM23_001.pdf> | blocked_by_robots | 2026-12-21 |
+| A10 | <https://www.servizipubblicaamministrazione.it/cms/portals/10190/SiscomArchivio/8/PGT_TorredIsola.pdf> | blocked_by_robots | 2026-12-23 |
 
 
 ## All datasets
 
 | Code | Dataset | Status | Latest edition | Expected | Format | Links | Score |
 |---|---|---|---|---|---|---|---|
-| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | missing | – | 2026 | – | – | 0 |
-| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | missing | – | 2025 | – | – | 0 |
+| A01 | [Budget forecast](datasets/A01-budget-forecast.yaml) | published | – | 2026 | – | 0 / 8 | 0 |
+| A02 | [Annual financial statement](datasets/A02-annual-financial-statement.yaml) | published | – | 2025 | – | 0 / 8 | 0 |
 | A03 | [Payments data](datasets/A03-payments-data.yaml) | published | – | 2026-Q3 | – | 0 / 4 | 0 |
 | A04 | [Payment timeliness indicator](datasets/A04-payment-timeliness-indicator.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A05 | [Grants, subsidies and economic benefits](datasets/A05-grants-subsidies-and-economic-benefits.yaml) | published | 2026 | 2025 | HTML | 1 / 1 | 71.7 |
@@ -87,9 +101,9 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 | A07 | [Staff absence rates](datasets/A07-staff-absence-rates.yaml) | published | – | 2026-Q3 | – | 0 / 3 | 0 |
 | A08 | [Real estate and asset management](datasets/A08-real-estate-and-asset-management.yaml) | published | – | 2025 | – | 0 / 3 | 0 |
 | A09 | [Public works programme](datasets/A09-public-works-programme.yaml) | missing | – | 2026 | – | – | 0 |
-| A10 | [Town planning](datasets/A10-town-planning.yaml) | missing | – | – | – | – | 0 |
+| A10 | [Town planning](datasets/A10-town-planning.yaml) | published | – | – | – | 0 / 1 | 0 |
 | A11 | [Environmental information](datasets/A11-environmental-information.yaml) | missing | – | – | – | – | 0 |
-| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | missing | – | 2026 | – | – | 0 |
+| A12 | [Integrated activity and organisation plan (PIAO)](datasets/A12-integrated-activity-and-organisation-pla.yaml) | to verify | – | 2026 | – | – | – |
 | B01 | [Urban public transport timetables and stops](datasets/B01-urban-public-transport-timetables-and-st.yaml) | to verify | – | – | – | – | – |
 | B02 | [Urban public transport real-time positions](datasets/B02-urban-public-transport-real-time-positio.yaml) | to verify | – | – | – | – | – |
 | B03 | [Waste collection calendar and zones](datasets/B03-waste-collection-calendar-and-zones.yaml) | to verify | – | 2026 | – | – | – |
@@ -111,5 +125,5 @@ Method v0.2 · reference date 2026-12-23 · links checked 2026-12-23 03:39 UTC �
 
 ## Not researched yet
 
-18 datasets still have to be researched: B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
+19 datasets still have to be researched: A12, B01, B02, B03, B04, B05, B06, B07, B08, B09, C01, C02, C03, C04, C05, C06, C07, C08, C09. 
 They do not count in the indexes. Want to help? See [CONTRIBUTING](../../../../CONTRIBUTING.md).

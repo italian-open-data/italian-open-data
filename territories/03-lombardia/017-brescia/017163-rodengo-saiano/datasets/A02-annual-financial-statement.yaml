@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Rodengo Saiano"
+landing_page: https://www.comune.rodengo-saiano.bs.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/2011/53675/1/9ed40d81a4f7c1e544b8838102ee3ced.pdf/file/conto%2Bdel%2Bbilancio%2B2025.pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1493/40001/1/8e055836d4178691bb994f409652af11.pdf/file/Conto%2Bdel%2Bbilancio%2B2024.pdf
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.rodengo-saiano.bs.it/ocmultibinary/download/1035/27045/1/90e53e71d945bcc1157680f424fb2608.pdf/file/Conto_del_bilancio_2023.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 3 periods are listed. Adapter note: no file on the page, which sends to another site, not read: developers.italia.it; 14 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

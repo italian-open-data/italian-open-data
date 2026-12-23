@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pian Camuno"
+landing_page: https://www.comune.piancamuno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fXbSofuJRswXZFzMrAhSMiww2X%2bGn9rwAh9DpHHegizkuAfI9CxoRpNLpEQeiY7xGPRbKvhIjGex7eWEXm%2bGwX5
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=7O363EL7%2f%2fUBio4f17%2bSM3M1i4EpMcF%2bVPWFmdcFXh5M8phvNygI0beWEXm%2bGwX5
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQfR1jkte7Zp1fRJaavHdMXuzLZcRvLq7jYvZVIvWtYTEU5%2bnzMgiHkKNxmfAYeYbOY%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Adapter note: 1 older or minor subsections not read. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

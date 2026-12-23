@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Saviore dell'Adamello"
+landing_page: https://www.comune.saviore-delladamello.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLNYki%2fFfcsVGP3cqNXCspLpg1MSW9deZN1hz2lPwOoMb0yihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=IecZd9R1LLN6cKLIONp5Y1S3Svo9YKF0UKAscY%2fIEUcTAUcdorNK7EwXBa%2bha7i50mbZGIRwXxN4eF15Rg55qQ%3d%3d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQfgEcP6a9QP%2b7tK6gkwWW%2f7oVWtJIMggxr7JA3hjUOSUvkoljiofoQQcqcfB3xO%2b9zJzQAjC969Zg%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcBB%2bqx1ZwXltgDtcieFKphkldDKW%2fHvxPm2GhpHt32cLnfAqME%2bACS80e47UpRzser1HzzF2fKwTxtCZMfz1Bo
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQfgEcP6a9QP%2b%2fuQ5pp1ANi75QNtTrVMTiW1sJIPs5RcdEyihCKBkdCh
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=JKFr%2bJd4zQcBB%2bqx1ZwXltgDtcieFKphkldDKW%2fHvxPm2GhpHt32cLnfAqME%2bACS80e47UpRzseNIhtBa5LfNzxtCZMfz1Bo
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

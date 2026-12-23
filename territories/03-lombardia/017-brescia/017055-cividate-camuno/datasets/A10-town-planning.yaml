@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cividate Camuno"
+landing_page: https://www.comune.cividate-camuno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.K0
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=Ay4lPWmt3l0euFyavTOI6StST5WEDN7m
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=9h5FPOBs3Ur3oZZyroMgkgwcpeTlHklwXap6al9VbXI%3d
+        declared_format: ZIP
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=WjWnH%2bjCGUQIx5UJfjFkCJKv22SGZU057W%2f1SCe6mLhT31sVUYw2Dw%3d%3d
+        declared_format: ZIP
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

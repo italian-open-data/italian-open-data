@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Cava Manara"
+landing_page: https://www.comune.cavamanara.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/campagna-arpa-qualita-aria-2016-2017-pdf-130544-31-1243-516fc0e74f63f3ac9a588b0a99e1e9fc
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/20140530-aslpavia-5774-pdf-130553-31-1243-85760fdaa2ca45fcfe7f2d04f2c52e10
+        declared_format: PDF
+      - url: https://www.comune.cavamanara.pv.it/it-it/download/20140911-aslpavia-9499-pdf-130554-31-1243-7d5ea06e525a45a44c759a30f574cdae
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

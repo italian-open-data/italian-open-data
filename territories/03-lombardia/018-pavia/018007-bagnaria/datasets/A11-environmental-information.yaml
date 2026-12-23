@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Bagnaria"
+landing_page: https://www.comune.bagnaria.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/autorizzazione-paesaggistica-n-01-2018-303328-31-1561-921e435cb3f43dee2586cdbcc3a0556f
+        declared_format: PDF
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/autorizzazione-paesaggistica-n-02-2018-303327-31-1561-6359128828f3ac3c4b4831121998c7e3
+        declared_format: PDF
+      - url: https://www.comune.bagnaria.pv.it/it-it/download/autorizzazione-paesaggistica-n-04-2018-303326-31-1561-b1eb2aa9e8077e06676047592c961dc6
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

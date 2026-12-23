@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Montalto Pavese"
+landing_page: https://www.comune.montaltopavese.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/rendiconto-2025-montalto-pavese-104661-14-1586-c7f8a21a0cfff09f413aa6c926adcf72
+        declared_format: PDF
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/rendiconto-2025-lirio-104666-14-1586-b462c9583b23284f201344c2fbace94f
+        declared_format: PDF
+      - url: https://www.comune.montaltopavese.pv.it/it-it/download/relazione-della-giunta-al-rendiconto-2025-montalto-pavese-104669-14-1586-0d30ac80812ad5af9bb90ef214b0e69d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Adapter note: the budget portal lists no year. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

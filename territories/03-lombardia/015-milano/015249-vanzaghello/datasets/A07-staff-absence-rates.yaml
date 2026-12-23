@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vanzaghello"
+landing_page: https://vanzaghello.patisweb.it/page/66/tassi-di-assenza.html
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q2"
+    distributions:
+      - url: https://vanzaghello.patisweb.it/page/66/tassi-di-assenza.html
+        declared_format: HTML
+  - period: "2026-Q1"
+    distributions:
+      - url: https://vanzaghello.patisweb.it/page/66/tassi-di-assenza.html
+        declared_format: HTML
+  - period: "2025-Q4"
+    distributions:
+      - url: https://vanzaghello.patisweb.it/page/66/tassi-di-assenza.html
+        declared_format: HTML
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform isweb); the latest 3 periods are listed. Adapter note: only the latest rows of the table read (3 pages). Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

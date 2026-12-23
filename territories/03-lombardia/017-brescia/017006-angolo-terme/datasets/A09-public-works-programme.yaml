@@ -3,14 +3,32 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Angolo Terme"
+landing_page: https://www.comune.angolo-terme.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.J0.20
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U239FDA%2bPgvd2yRfczcqS2ORN0JnQCjjArKl8i89rtlnCpHEmfzVD2vHbihlU0Wn
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=U239FDA%2bPgvd2yRfczcqS2ORN0JnQCjjLciNeGsbIuxJ3egWF2aea%2fuduWVa8lCpeHhdeUYOeak%3d
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcb3VDhnL2VGL2ORN0JnQCjjX%2f7R71bpFg6vb6zgh71LnXvqxIgxYwSePG0Jkx%2fPUGg%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=i8yLdOCIZcb3VDhnL2VGL2ORN0JnQCjjQpwS26KfKK1H9ZNBWyXCIg%3d%3d
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2uqF9eg6D4V%2by9B6%2fRBIBNVj0f6to18wskcLHlZKhdXP4unMYqxrfUvs
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=lsk3tYxY2uqF9eg6D4V%2by8AV2kRcpbE2xxM3N1FPaIRkJkIkocHVGL8xI0uxdrNXAuox1i9PSUu3lhF5vhsF%2bQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. 8 more publications whose title gives no period, e.g. 'DELIBERAZIONE DI GIUNTA COMUNALE NR. 102/2019'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

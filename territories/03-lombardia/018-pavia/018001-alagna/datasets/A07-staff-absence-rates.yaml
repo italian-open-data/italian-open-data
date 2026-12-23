@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Alagna"
+landing_page: https://www.comune.alagna.pv.it/it-it/amministrazione/amministrazione-trasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.alagna.pv.it/it-it/download/assenze-2024-476134-31-1242-fbc8ce509d6e9aca13a88c0d8c89f331
+        declared_format: PDF
+  - period: "2019-Q4"
+    distributions:
+      - url: https://www.comune.alagna.pv.it/it-it/download/tassi-di-assenza-2019-154868-31-1242-352926fc2c4b1431cade01203cbb3f3c
+        declared_format: PDF
+  - period: "2018-Q4"
+    distributions:
+      - url: https://www.comune.alagna.pv.it/it-it/download/tassi-di-assenza-2018-124314-31-1242-2b9b1eae229a2afc988d3d6573948b2a
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

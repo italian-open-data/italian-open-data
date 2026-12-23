@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ceretto Lomellina"
+landing_page: https://www.comune.cerettolomellina.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/indicatore-tempestivita-pagamenti-terzo-trimestre-2026-518125-31-1249-f92bbe78eb95afc1652333eca384c145
+        declared_format: PDF
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/indicatore-tempestivita-pagamenti-secondo-trimestre-2026-502263-31-1249-2f38669fb5d4488cc2e7523b3563ebaf
+        declared_format: PDF
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.cerettolomellina.pv.it/it-it/download/indicatore-tempestivita-pagamenti-primo-trimestre-2026-483834-31-1249-d815565aa20bb10fd466d6c4c524709b
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

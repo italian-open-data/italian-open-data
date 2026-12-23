@@ -3,14 +3,38 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A01
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Irma"
+landing_page: https://www.comune.irma.bs.it/Amministrazione-Trasparente/Bilanci/Bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026"
+    distributions:
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1109/27503/2/77b21017c4098045380165e4a8bd9aaa.pdf/file/DEF_Fascicolo%2BP2026%2BIrma.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1109/27503/2/51f84985ed9474e063ed79ff5fea9936.p7m/file/COM.%2BIRMA%2BParere%2Bdel%2Brevisore%2Bal%2Bbilancio%2B2026-2028_.pdf.p7m
+        declared_format: null
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/1109/27503/2/772dbd14f93eea09f564910104e9d872.PDF/file/VERBALE%2B2.2025_%2BPARERE%2BDEL%2BREVISORE%2BAL%2BBILANCIO%2B2026-2028_.PDF
+        declared_format: PDF
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/975/22685/4/e7ea2a59c438fd481fc6eeae68ce9308.pdf/file/1.Indicatori%2Bsintetici-allegato%2Ba.1.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/975/22685/4/c33813a59e959921a4c2a0540a242bd0.pdf/file/2.Indicatori%2Banalitici%2Bentrata-allegato%2B1.b..pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/975/22685/4/2ffa3700b2988c622525dd59fe6ef4ec.pdf/file/3.Indicatori%2Banalitici%2Bspesa-allegato%2B1.c..pdf
+        declared_format: PDF
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/616/11668/4/04c6714b4edba531c7ef98cf0e44e451.pdf/file/indicatorianaliticientrata.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/616/11668/4/59cc75f76aea171ae2294c413cc19b5e.pdf/file/indicatorianaliticispesa.pdf
+        declared_format: PDF
+      - url: https://www.comune.irma.bs.it/ocmultibinary/download/616/11668/4/0a9e9370606f8a4c6b42e956bdb289a6.pdf/file/indicatorisintetici.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

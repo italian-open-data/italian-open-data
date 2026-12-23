@@ -3,14 +3,18 @@
 # Frequency: quarterly · priority: low · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A07
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gambarana"
+landing_page: https://www.comune.gambarana.pv.it/m-amministrazione/m-pubblicazioni/amministrazionetrasparente/personale/tassi-di-assenza
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024-Q4"
+    distributions:
+      - url: https://www.comune.gambarana.pv.it/m-amministrazione/m-pubblicazioni/amministrazionetrasparente/personale/tassi-di-assenza/678-tassi-di-assenza-2024-2025/file
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'pdf Assenze ( 6 KB )'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

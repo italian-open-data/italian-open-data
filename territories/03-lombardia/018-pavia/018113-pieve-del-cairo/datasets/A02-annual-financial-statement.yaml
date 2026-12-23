@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 29
 # Field reference: CONTRIBUTING.md
 expected: A02
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Pieve del Cairo"
+landing_page: https://www.comune.pievedelcairo.pv.it/it-it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2025"
+    distributions:
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/delibera-cc-6-2026-approvazione-rendiconto-2025-103681-14-1590-bc43b899701c17fde3ae575eba8a9a48
+        declared_format: PDF
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/allegati-rendiconto-2025-103682-14-1590-8c6023b01b1d9fa5972de492d6c548f7
+        declared_format: ZIP
+      - url: https://www.comune.pievedelcairo.pv.it/it-it/download/del-gc-43-2026-approvazione-schema-di-rendiconto-e-relazione-2025-pdf-101990-14-1590-adc199a95a7f811e9557d007a5a1673f
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,30 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 30
 # Field reference: CONTRIBUTING.md
 expected: A08
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Volpara"
+landing_page: https://www.comune.volpara.pv.it/it-it/amministrazione/amministrazione-trasparente/beni-immobili-e-gestione-patrimonio/patrimonio-immobiliare
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.volpara.pv.it/it-it/download/visure-catastali-al-25-11-2024-412633-31-1227-d208e8b4ceb71fd1fdbb346cdd498428
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.volpara.pv.it/it-it/download/conto-del-patrimonio-anno-2023-394332-31-1227-03e2c212aa822837485f4d34676acb69
+        declared_format: PDF
+      - url: https://www.comune.volpara.pv.it/it-it/download/visure-catastali-al-31-12-2023-412630-31-1227-9a02cf702280834ebc55e31489b4c4a9
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.volpara.pv.it/it-it/download/conto-del-patrimonio-anno-2022-394333-31-1227-eebd492f36a0d4b87cdbe556c6eee1f5
+        declared_format: PDF
+      - url: https://www.comune.volpara.pv.it/it-it/download/visure-catastali-al-31-12-2022-412629-31-1227-1c63204a2dfe7059a39263547f40dfe1
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

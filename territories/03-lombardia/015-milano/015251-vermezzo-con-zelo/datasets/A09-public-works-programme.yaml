@@ -3,14 +3,26 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Vermezzo Con Zelo"
+landing_page: https://www.comune.vermezzoconzelo.mi.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/programma-triennale-opere-pubbliche-2024-2026-pdf-401561-31-1713-895edece4183aec88e6347f9d99b4b8b
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/programma-triennale-opere-pubbliche-2023-2025-pdf-401560-31-1713-b26837f1af9022c474825542d1bb3fa7
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.vermezzoconzelo.mi.it/it-it/download/programma-triennale-opere-pubbliche-2021-2023-pdf-401559-31-1713-09a84a8f839c85c0449762cca6461eee
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

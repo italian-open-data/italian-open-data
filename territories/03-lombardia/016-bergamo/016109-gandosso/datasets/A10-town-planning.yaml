@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 39
 # Field reference: CONTRIBUTING.md
 expected: A10
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Gandosso"
+landing_page: https://www.comune.gandosso.bg.it/category/trasparenza/pianificazione-e-governo-del-territorio/
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: http://comune.gandosso.bg.it/files/pages/C000018.pdf
+        declared_format: PDF
+      - url: http://www.comune.gandosso.bg.it/files/pages/DICHIARAZIONE_DI_SINTESI_compressed_1.pdf
+        declared_format: PDF
+      - url: http://www.comune.gandosso.bg.it/files/pages/VAS_PARERE_MOTIVATO_MOD.E_compressed.pdf
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform section-index); the latest 1 periods are listed. Adapter note: no file and no publication on the page. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,34 @@
 # Frequency: quarterly · priority: medium · legal basis: D.Lgs. 33/2013, art. 33
 # Field reference: CONTRIBUTING.md
 expected: A04
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Ponte Nizza"
+landing_page: https://www.comune.pontenizza.pv.it/it-it/amministrazione-trasparente/pagamenti-dell-amministrazione/indicatore-di-tempestivita-dei-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim1-2026-xls-483748-31-1692-8a27722bc20f9c538fc128e3a5535b12
+        declared_format: XLS
+  - period: "2025-Q4"
+    distributions:
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim1-xls-483741-31-1692-f98a4d6d4170c0cbb1b6561f4d3d8873
+        declared_format: XLS
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim2-xls-483743-31-1692-edbff5a644ad8ff7fbbd5ce247cecb1b
+        declared_format: XLS
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim3-xls-483744-31-1692-c218b58b1aaf4bf6f65e92959651e935
+        declared_format: XLS
+  - period: "2023-Q4"
+    distributions:
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim1anno2023-xls-390892-31-1692-1d666ba90a2876709ba8c9f07215a276
+        declared_format: XLS
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim2anno2023-xls-390893-31-1692-43ebf57557820f737d1344508483c486
+        declared_format: XLS
+      - url: https://www.comune.pontenizza.pv.it/it-it/download/certificazionetempipagamentodcpm22-9-14trim3anno2023-xls-390894-31-1692-36824ffe69d5c08a8126c6b6223430b0
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Menconico"
+landing_page: https://www.comune.menconico.pv.it/it-it/amministrazione-trasparente/personale/dotazione-organica
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2023"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/piao-2023-2025-355937-31-1588-1f8cdd279c3ef4bfd3ff7d1bcd814820
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/modello-2023-c-4244-1-raln-conto-annuale-signed-pdf-405191-31-1588-6de92c1190401852ad4d5473eaa41a4d
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/piano-integrato-di-attivita-e-organizzazione-2022-2024-pdf-304195-31-1588-61715214ffa41de668cc2454764dbe9e
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/gc-2022-00061-delibera-pdf-304196-31-1588-5be0ecae7df7887a6f2e42498c15fdf9
+        declared_format: PDF
+      - url: https://www.comune.menconico.pv.it/it-it/download/allegato-1-pdf-304197-31-1588-6ded3f99197a4302c67708e55155bd17
+        declared_format: PDF
+  - period: "2021"
+    distributions:
+      - url: https://www.comune.menconico.pv.it/it-it/download/modello-2021-c-4244-1-raln-pdf-p7m-336423-31-1588-fb077c7946a2d6925b01bc89c75fa5e7
+        declared_format: null
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

@@ -3,14 +3,32 @@
 # Frequency: annual · priority: medium · legal basis: D.Lgs. 33/2013, art. 16
 # Field reference: CONTRIBUTING.md
 expected: A06
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Marone"
+landing_page: https://www.comune.marone.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.40.60
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2024"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqWmJ77SNFogqf3cqNXCspLpvPvnWxdmSX6cat5IPq59NzHMtFq6z%2fyDKh%2fcFO%2bz9zKyVxCygo49aXh4XXlGDnmp
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqXI1zBG0%2frSwLz751sXZkl%2bbPstNcLRH6ITgxovPeuvRQ%3d%3d
+        declared_format: PDF
+  - period: "2023"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ITT090%2fgq14Dw%2foJxhReSMGRU38a3PFUJ%2bRiNLKd8gtdqbjRMsuH0Sxk0o1kCvyXdUSACBkl2Gjn4OKVmlbkgrKLgRMbafUnHg%2f6uX9nTf9MooQigZHQoQ%3d%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqX07nWZ1Y5zbbz751sXZkl%2bbPstNcLRH6ITgxovPeuvRQ%3d%3d
+        declared_format: PDF
+  - period: "2022"
+    distributions:
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=ZPuKnMj0WV7gEcP6a9QP%2b%2fuQ5pp1ANi7vPvnWxdmSX5QXcD2OT0W3zHMtFq6z%2fyD%2fliw7gx7Z5M%3d
+        declared_format: PDF
+      - url: https://voli.dati.ckube.it/repository/get.aspx?file=KX%2fE5GAyOqX4juvzhg5jT7z751sXZkl%2bbPstNcLRH6ITgxovPeuvRQ%3d%3d
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform csc-ckube); the latest 3 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

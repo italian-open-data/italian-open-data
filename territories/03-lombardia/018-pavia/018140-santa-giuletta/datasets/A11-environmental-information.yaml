@@ -3,14 +3,22 @@
 # Frequency: on_event · priority: medium · legal basis: D.Lgs. 33/2013, art. 40
 # Field reference: CONTRIBUTING.md
 expected: A11
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Santa Giuletta"
+landing_page: https://www.comune.santagiuletta.pv.it/it-it/amministrazione-trasparente/informazioni-ambientali
 license: null
 documented: false
-editions: []
+editions:
+  - period: "current"
+    distributions:
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/allegato-dgr-6704-337510-31-1685-b11b6e48eed8cf854d57fe073a997f2b
+        declared_format: PDF
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/burl-337512-31-1685-7b3dee72b1418cc08bd81900707b9646
+        declared_format: PDF
+      - url: https://www.comune.santagiuletta.pv.it/it-it/download/copertina-asportazione-rifiuti-area-ex-vinal-337503-31-1685-7d35b911f122f6c216178989f2734920
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

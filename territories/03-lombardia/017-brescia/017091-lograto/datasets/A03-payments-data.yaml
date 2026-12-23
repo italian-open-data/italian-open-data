@@ -3,14 +3,26 @@
 # Frequency: quarterly · priority: high · legal basis: D.Lgs. 33/2013, art. 4-bis
 # Field reference: CONTRIBUTING.md
 expected: A03
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Lograto"
+landing_page: https://www.comune.lograto.bs.it/Amministrazione-Trasparente/Pagamenti-dell-amministrazione/Dati-sui-pagamenti
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2026-Q3"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/2118/51588/3/ce5cb3235ec798fbb4fdb00eefffaffc.xls/file/Pagamenti%2BIII%2Btrim.%2B2026.xls
+        declared_format: XLS
+  - period: "2026-Q2"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/2118/51588/3/ae451d50d029cf0ed3f5229722ffd20e.xls/file/Pagamenti%2BII%2Btrim.%2B2026.xls
+        declared_format: XLS
+  - period: "2026-Q1"
+    distributions:
+      - url: https://www.comune.lograto.bs.it/ocmultibinary/download/2118/51588/3/e95f43a9ce9ced07f10bea5e73f8ea78.xls/file/Pagamenti%2BI%2Btrim.%2B2026.xls
+        declared_format: XLS
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform opencity); the latest 3 periods are listed. Some publications cover a whole year where quarters are expected: split by the quarter their file names give, otherwise recorded as the last quarter they can cover. 1 more publications whose title gives no period, e.g. 'Accedi al template'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."

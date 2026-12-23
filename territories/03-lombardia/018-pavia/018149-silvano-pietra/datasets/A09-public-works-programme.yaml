@@ -3,14 +3,22 @@
 # Frequency: annual · priority: high · legal basis: D.Lgs. 33/2013, art. 38
 # Field reference: CONTRIBUTING.md
 expected: A09
-status: to_verify
-holder: null
-landing_page: null
+status: published
+holder: "Comune di Silvano Pietra"
+landing_page: https://www.comune.silvanopietra.pv.it/it-it/amministrazione-trasparente/bandi-di-gara-e-contratti/bandi-di-gara-e-contratti-fino-al-31-12-2023/atti-relativi-alla-programmazione-di-lavori-opere-servizi-e-forniture
 license: null
 documented: false
-editions: []
+editions:
+  - period: "2019"
+    distributions:
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/programma-triennale-delle-opere-pubbliche-oo-pp-2019-2020-2021-315688-31-1680-77648aab887f654045d46affdf06e53f
+        declared_format: PDF
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/progetti-lavori-pubblici-avviso-315686-31-1680-8ee6235234552c92915c94a7f6997297
+        declared_format: PDF
+      - url: https://www.comune.silvanopietra.pv.it/it-it/download/approvazione-progetto-di-messa-in-sicurezza-e-restauro-del-muro-di-cinta-del-parco-giochi-tra-le-via-315685-31-1680-893f0e9b28de0a4f1ed3f9e95d220ae7
+        declared_format: PDF
 other_sources: []
 curation:
-  verified_by: null
-  verified_on: null
-  notes: null
+  verified_by: iod-discover
+  verified_on: 2026-12-23
+  notes: "Found automatically in the section of 'Amministrazione trasparente' (platform comweb); the latest 1 periods are listed. 1 more publications whose title gives no period, e.g. 'PROGETTI LAVORI PUBBLICI - DELIBERA CONSIGLIO COMUNALE N. 22 DEL 22/06/2019'. Proposed by iod discover on 2026-12-23: not reviewed by a person yet."
