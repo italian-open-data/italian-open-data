@@ -46,7 +46,7 @@ public static class DiscoveryWriter
         sb.AppendLine();
         sb.AppendLine("What the platform adapters found, without any human help, in the *Amministrazione trasparente* of the "
             + "municipalities. These are **proposals**: a person checks them before they become records. Municipality by municipality: "
-            + "[`latest/`](latest/), one file per province, and the page of each municipality on the site.");
+            + "[the database](https://github.com/italian-open-data/italian-open-data/releases/latest) (tables `discovery`, `finding` and `document`), and the page of each municipality on the site.");
         sb.AppendLine();
         var read = file.Municipalities.Where(m => m.Problem is null).ToList();
         var searches = read.SelectMany(m => m.Datasets).ToList();
