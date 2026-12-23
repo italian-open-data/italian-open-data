@@ -96,7 +96,8 @@ using the schemas in `schema/`.
 - **Never** link or copy files with personal data beyond what the municipality itself publishes
   by law; never touch the *albo pretorio*.
 - Link the official source, not a copy on another website.
-- Do not edit generated files (`territories/`, `survey/latest.json`, `discoveries/`, `observations/`, `state/`, `scores/`).
+- Do not edit `territories/`, `survey/latest.json`, `discoveries/`, `observations/`, `state/` and `scores/`: they are the old form of the data,
+  no longer read, and will leave the repository.
 
 ## Teach the survey a new platform
 
@@ -123,8 +124,36 @@ dotnet publish src/ItalianOpenData.Cli -c Release -r linux-x64 -o out
 ./out/iod validate
 ```
 
+The data are in a database that is not in git ([docs/STORAGE.md](docs/STORAGE.md)). Download the latest version:
+
 ```bash
-./out/iod run --only 071020
+mkdir -p database && curl -L https://github.com/italian-open-data/italian-open-data/releases/latest/download/italian-open-data.sqlite.gz | gunzip > database/italian-open-data.sqlite
 ```
+
+To try a municipality, copy it to a small database: every command then takes a moment. `--istat` also takes the first
+digits of a code, for several municipalities.
+
+```bash
+./out/iod extract --istat 071020 --out database/trial.sqlite
+```
+
+```bash
+./out/iod survey --istat 071020 --database database/trial.sqlite
+```
+
+```bash
+./out/iod discover --istat 071020 --database database/trial.sqlite
+```
+
+```bash
+./out/iod apply --istat 071020 --database database/trial.sqlite
+```
+
+```bash
+./out/iod run --only 071020 --database database/trial.sqlite
+```
+
+The site is then in `site/`, with that municipality alone. Nothing you do locally changes the published data: only the
+update publishes them.
 
 `iod --help` lists every command and option.

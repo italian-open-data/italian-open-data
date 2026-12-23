@@ -81,21 +81,16 @@ italian-open-data/
 ├── catalog/
 │   └── expected.yaml
 ├── corrections/071020.yaml …                       ciò che le persone hanno controllato: vince sul programma
-├── territories/
-│   └── 16-puglia/071-foggia/071020-cerignola/
-│       ├── municipality.yaml
-│       └── datasets/A01-budget-forecast.yaml …    un file per ogni voce del catalogo
-├── observations/2026/12/19.csv                    GENERATO, solo aggiunte, un file per giorno
-├── state/latest/0.json … f.json                   GENERATO, riscritto (URL in 16 parti)
-├── scores/latest/072.json · scores/history/2026-12-19.csv   GENERATI (uno per provincia · uno per giorno)
+├── survey/provinces-to-add.txt                    la coda delle province da aggiungere
 ├── src/ItalianOpenData.Cli/                       lo strumento `iod` (C#, Native AOT)
 ├── tests/ItalianOpenData.Tests/
 └── .github/workflows/ci.yml · update.yml · site.yml
 ```
 
-I nomi delle cartelle contengono i codici ISTAT (`16-puglia/071-foggia/071020-cerignola`): sono
-univoci e si ordinano da soli. Ogni comune ha **un file per ogni voce del catalogo, anche quando il
-dato manca**: il file significa "l'abbiamo cercato". Li crea `iod scaffold <istat>`.
+Ciò che raccoglie il programma non sta in git: è in un solo database SQLite, pubblicato su GitHub Releases a ogni
+aggiornamento. Le sue tabelle, e il perché, sono in [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md). (Le cartelle `territories/`,
+`discoveries/`, `scores/`, `state/` e `observations/` sono la vecchia forma degli stessi dati: nessuno le legge più, e
+usciranno dal repository.) Un dato senza scheda è ancora da cercare.
 
 ### 5.2 Due tipi di tempo
 
@@ -104,8 +99,8 @@ Ogni informazione ha due date diverse, che teniamo separate:
 1. **Periodo di riferimento**: il tempo a cui si riferisce il dato (bilancio 2024, pagamenti del
    terzo trimestre 2026). Sta **dentro** la scheda, come elenco di `editions` (`"2024"`,
    `"2024-S1"`, `"2024-Q3"`, `"2024-11"`, `current`).
-2. **Data di rilevazione**: quando abbiamo controllato e cosa abbiamo trovato. Sta nel **registro
-   delle osservazioni**, diviso per giorno (`observations/2026/12/19.csv`) perché i file restino piccoli.
+2. **Data di rilevazione**: quando abbiamo controllato e cosa abbiamo trovato. Sta nel
+   database: l'ultimo controllo di ogni link, e una riga in `change` ogni volta che qualcosa è risultato diverso.
 
 ### 5.3 Copiare un dato (eccezione)
 
@@ -151,7 +146,7 @@ personali; il file pulito pesa meno di 50 MB. Nella sperimentazione puntiamo a *
    pretorio per la sezione trasparenza. Insieme hanno trovato un'edizione per 183 ricerche su 240 (20 comuni)
    senza alcun aiuto umano; su
    Foggia, censita a mano nella sperimentazione, trovano 11 dei 12 dataset trovati dal censimento.
-   Il risultato è un elenco di proposte (`discoveries/`); **`iod apply`** le scrive come schede
+   Il risultato è un elenco di proposte; **`iod apply`** le scrive come schede
    firmate `verified_by: iod-discover`, così chiunque distingue una proposta della macchina da una
    scheda controllata da una persona. Una persona le rivede e ci mette il proprio nome; `iod apply`
    non sovrascrive mai una scheda verificata da una persona. Per i
@@ -220,8 +215,8 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
 - **le classifiche**: il punteggio di categoria A dei comuni censiti per intero, una classifica per
   classe dimensionale, dove si perdono i punti, i formati e i buoni esempi (regole in
   [METODOLOGIA.md](METODOLOGIA.md#classifiche));
-- **il censimento delle piattaforme** (`survey/latest.json`), con un filtro;
-- **le scoperte** (`discoveries/latest/`, un file per provincia): l'ultimo periodo trovato per ogni dataset e i dettagli;
+- **il censimento delle piattaforme**, con un filtro;
+- **le scoperte**: l'ultimo periodo trovato per ogni dataset e i dettagli;
   i titoli delle pubblicazioni che nominano persone non sono mai mostrati, solo il loro numero;
 - **i link non funzionanti**: ogni link fallito all'ultimo controllo, con la data da cui fallisce.
 
@@ -243,15 +238,15 @@ C# su **.NET 10 (LTS)**, pubblicato con **Native AOT** come binario unico `linux
 
 | Comando | Cosa fa |
 |---|---|
-| `iod validate` | controlla catalogo, comuni e schede; errori con file, riga e colonna |
-| `iod scaffold <istat>` | crea una scheda `to_verify` per ogni voce del catalogo mancante |
-| `iod check` | controlla ogni link, aggiunge al registro, aggiorna lo stato |
+| `iod validate` | controlla i cataloghi e le correzioni; errori con file, riga e colonna |
+| `iod check` | controlla ogni link |
 | `iod score` | calcola i punteggi e il loro storico |
 | `iod site` | genera il sito delle statistiche in `site/` |
-| `iod run` | tutto quanto sopra, in ordine |
-| `iod survey` | riconosce le piattaforme dei comuni (`--province 071`, `--istat 071020`); scrive `survey/` |
-| `iod discover` | legge le sezioni di trasparenza dei comuni con un adattatore; scrive proposte in `discoveries/` |
-| `iod apply` | trasforma le proposte in schede (`verified_by: iod-discover`), creando le cartelle dei nuovi comuni; non tocca mai le schede verificate da una persona |
+| `iod run` | controllo, punteggi e sito, in ordine |
+| `iod survey` | riconosce le piattaforme dei comuni (`--province 071`, `--istat 071020`), e aggiunge all'indice i comuni che mancano |
+| `iod discover` | legge le sezioni di trasparenza dei comuni con un adattatore e tiene ciò che trova come proposte |
+| `iod apply` | trasforma le proposte in schede (`verified_by: iod-discover`); non tocca mai ciò che le persone hanno scritto in `corrections/` |
+| `iod extract` · `iod compare` | copia pochi comuni in un database piccolo, per provare qualcosa; confronta due database |
 
 Solo librerie compatibili con AOT: il modello a nodi di YamlDotNet (niente reflection),
 `System.Text.Json` con generazione del codice, l'`HttpClient` di .NET. Gli avvisi AOT e di
@@ -266,9 +261,9 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 
 | Workflow | Quando | Cosa fa |
 |---|---|---|
-| `update.yml` | ogni 2 ore al minuto 17 + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → commit e pubblicazione del sito solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
-| `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate` |
-| `site.yml` | a ogni push su `main` che cambia codice o dati + avvio manuale | `iod site` → pubblica il sito, dai dati già nel repository (nessuna richiesta ai siti dei comuni) |
+| `update.yml` | ogni 2 ore al minuto 17 + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod run --max-age 7 --budget 120` → pubblica il database dopo ogni passo lungo e il sito alla fine, solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
+| `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate`, e una prova sul database pubblicato |
+| `site.yml` | a ogni push su `main` che cambia codice, catalogo o correzioni + avvio manuale | `iod site` → pubblica il sito, dall'ultimo database (nessuna richiesta ai siti dei comuni) |
 
 Cortesia verso i server della PA: `User-Agent` che nomina il progetto e il link al repository;
 rispetto di `robots.txt`; al massimo **una richiesta ogni 2 secondi per sito**, al massimo **3 insieme

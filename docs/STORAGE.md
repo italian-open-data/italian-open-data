@@ -1,6 +1,6 @@
 # Storage
 
-*Decided on 2026-12-22, being built. Until the switch (step 4 below) the files in the repository are the source.*
+*Decided on 2026-12-22, in use since 2026-12-23. The old files are still in the repository, no longer read, until step 5 below.*
 *[Italiano](it/ARCHIVIAZIONE.md)*
 
 How the index keeps its data: milestone 2 of the [roadmap](ROADMAP.md).
@@ -39,25 +39,27 @@ no limit on total size or traffic, and old versions can be deleted.
 
 ## The update
 
-1. Download the latest database; check its SHA-256 and its schema version.
-2. Load the catalog and the corrections from git.
-3. Survey, discover, check the links: only what is due, as today. Only the rows that changed are written.
-4. Compute the scores.
-5. Check the database (below), then publish it.
-6. Build and publish the site and the JSON files.
+1. Download the latest database; check its SHA-256 and the version of its schema.
+2. Survey, discover, apply, check the links: only what is due. Each command reads the whole database, with the catalog
+   and the corrections from git; adds what it learned; computes the scores again; writes the changes in `change`; and
+   replaces the file with a new one, read back and checked. It takes about 30 seconds, and any version saved is complete.
+3. Check the new version against the published one (below), then publish it.
+4. Build and publish the site.
 
 Two updates never run together: the workflow's `concurrency` group already prevents it.
 
 **A run can last more than 4 hours**, so it also publishes after each long step (survey, discovery, links). A run
-that stops loses only the step it was in.
+that stops loses only the step it was in; one that ends deletes its partial versions. A version that a check refused stays
+among the files of the run for 7 days.
 
 ### Checks before publishing
 
 Any failure stops the publication, leaves the previous version as the latest and opens an issue:
 
 - `PRAGMA integrity_check` and `PRAGMA foreign_key_check` find nothing;
-- until the switch (step 4), the database read back is equal to the files, field by field: municipalities, records,
-  survey, discoveries, links, scores and their history. The scores computed again from the database are the same too;
+- the database read back is equal to what the program had in memory, field by field: municipalities, records, survey,
+  discoveries, links, scores and their history. The scores computed again from the database are the same too;
+- nobody else published a version meanwhile;
 - no municipality is missing, and the version of the schema is the same;
 - records, documents and links are not more than 5% fewer than in the previous version. A person can allow a larger
   drop, for a run started by hand (*Actions → Update → Run workflow*, "allow_drops").
@@ -75,9 +77,8 @@ The 5% is a starting value, to adjust during the trial.
   their tag.
 - Releases of the code, if there will be any, must not be marked as the latest.
 
-GitHub turns off scheduled workflows in a public repository after 60 days without activity. When the update no
-longer commits data, something else must count as activity: a short monthly summary committed to git
-(`history/2026-12.md`) does it, and is a history anyone can read.
+GitHub turns off scheduled workflows in a public repository after 60 days without activity. The update still commits a
+few figures (the main page, two short reports): that counts as activity.
 
 ## Corrections
 
@@ -108,7 +109,8 @@ datasets:
   record does today.
 - **It does not hide news.** If the program finds a newer period, the correction stays and goes in the list of
   records to review.
-- **Removing it** gives the record back to the program at the next update.
+- **Removing it** gives the record back to the program at the next update. A field of the municipality keeps the value it
+  had, until the program or another correction changes it.
 
 The first corrections are the 63 records verified in December (Foggia, Cerignola, Stornara) and the fields written by
 hand about the same three municipalities.
@@ -149,7 +151,17 @@ comment on every table that needs one. The program builds the database from that
 | `score`, `municipality_score` | The scores, computed again at every update |
 | `score_history`, `change` | The history: only what changed |
 
-Every check updates `link.last_checked_at`; `change` gets a row only when the outcome or the content differs.
+Every check updates `link.last_checked_at`; `change` gets a row only when something differs:
+
+| `entity` | `field` | When |
+|---|---|---|
+| `survey` | `result`, `transparency_platform` | From the second survey of a municipality |
+| `edition` | `period` | A period that appeared or disappeared between two readings that both worked |
+| `record` | `status`, `period` (the latest), `origin` | A record that appears has only the status |
+| `link` | `outcome`, `sha256` | From the second check of a link; the content only when both are known |
+
+A row belongs to an update, in `run`; the ones from before the switch have none. An update with no `finished_at` stopped
+halfway: what it had published stays.
 
 ### Versions of the schema
 
@@ -162,7 +174,7 @@ The tables and columns above are the public contract (see *Decision: the index s
 
 ## Weight
 
-Measured on 2026-12-22 with `iod database`, on all the data of the repository. It takes about 30 seconds.
+Measured on 2026-12-22 on all the data of the repository. It takes about 30 seconds.
 
 | | Database | Compressed |
 |---|---|---|
@@ -190,21 +202,15 @@ are added.
 | # | Step | Done when | Status |
 |---|---|---|---|
 | 1 | This document | Merged | done, 2026-12-22 |
-| 2 | The update also builds the database from today's files and publishes it. Nothing else changes | A week of updates publishes it without failures | in progress since 2026-12-22 |
-| 3 | Compare the database with the files, at every update | A week with no difference in counts, records, links and scores | in progress since 2026-12-22 |
-| 4 | The switch: the update writes to the database; site and scores read it; corrections are read from `corrections/` | The site is the same before and after | two parts of three done (below) |
+| 2 | The update also builds the database from today's files and publishes it. Nothing else changes | A week of updates publishes it without failures | done, 2026-12-22 (the week was cut short) |
+| 3 | Compare the database with the files, at every update | A week with no difference in counts, records, links and scores | done, 2026-12-23 (the week was cut short) |
+| 4 | The switch: the update writes to the database; site and scores read it; corrections are read from `corrections/` | The site is the same before and after | done, 2026-12-23 |
 | 5 | Clean up: `territories/`, `discoveries/`, `scores/`, `state/`, `observations/` and `survey/latest.json` leave git | The update commits no data | to do |
 
-Step 4 is done in three parts:
+Step 4 was done in three parts: the site and its scores from the database, equal on all its 15,803 files to the one from
+the files; the corrections in files of their own; the collection that writes to the database. Before the last one, all the
+29,592 records of the program were made again from the discoveries by the old program and by the new one, and were equal.
 
-1. **The site and its scores from the database** (`iod site --database <file>`). After every update, and at every change
-   of the code, the site is built twice, from the files and from the database, and every page must be the same. The site
-   published is still the one from the files: it changes with the third part.
-2. **The corrections** in files of their own, `corrections/<istat>.yaml`.
-3. **The collection writes to the database**, which becomes the source.
-
-- The adapters can be worked on during steps 1–3. Step 4 touches the same code (loading, applying, checking), so nobody
-  else should be changing it then.
 - Before step 5 the old files are saved once in a release: the switch can be undone.
 - `survey/provinces-to-add.txt`, the queue, stays in git: people write it.
 - The main README lists every municipality today: it becomes short, and the ranking stays on the site.

@@ -39,7 +39,6 @@ internal static class Fixtures
     public static MunicipalityEntry Entry(Municipality municipality, params DatasetRecord[] records) => new()
     {
         Info = municipality,
-        Directory = "/repo/territories/16-puglia/071-foggia/071020-cerignola",
         RelativeDirectory = "territories/16-puglia/071-foggia/071020-cerignola",
         Datasets = records.ToDictionary(r => r.Expected),
     };

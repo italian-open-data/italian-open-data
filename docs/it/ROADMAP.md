@@ -33,13 +33,13 @@ che è cambiato. Vanno bene dati con errori e mancanze, purché ogni mancanza di
 
 Come tenere le raccolte perché sia facile prenderle ed esplorarle.
 
-- **Oggi:** schede YAML (236.790 file, circa 200 MB di contenuto che occupano 1,1 GB su disco) e JSON divisi per
-  provincia. La storia git cresce a ogni aggiornamento.
+- **Prima:** schede YAML (236.790 file, circa 200 MB di contenuto che occupano 1,1 GB su disco) e JSON divisi per
+  provincia. La storia git cresceva a ogni aggiornamento.
 - **Deciso il 2026-12-22:** un solo **database SQLite** è la fonte dei dati raccolti. L'aggiornamento lo scrive e lo
   pubblica su GitHub Releases, mai in git. Codice, catalogo e correzioni delle persone restano in git come testo. Il
   sito e un JSON per comune si costruiscono dal database. Il disegno, lo schema e i passi sono in
   [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md).
-- **Resta:** costruire il database accanto ai file di oggi, confrontare i due, passare al database, fare pulizia.
+- **Fatto:** l'aggiornamento lavora sul database e lo pubblica (2026-12-23). **Resta:** togliere i vecchi file da git.
 - **Fatto quando:** l'aggiornamento non salva più dati in git, e sito, punteggi e download vengono dal database.
 
 ## 3. La pagina GitHub

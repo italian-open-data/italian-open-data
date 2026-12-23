@@ -97,7 +97,8 @@ usando gli schemi nella cartella `schema/`.
 - **Mai** collegare o copiare file con dati personali oltre a quanto il comune pubblica per legge;
   mai toccare l'albo pretorio.
 - Collega la fonte ufficiale, non una copia su un altro sito.
-- Non modificare i file generati (`territories/`, `survey/latest.json`, `discoveries/`, `observations/`, `state/`, `scores/`).
+- Non modificare `territories/`, `survey/latest.json`, `discoveries/`, `observations/`, `state/` e `scores/`: sono la vecchia forma dei dati, che
+  nessuno legge più, e usciranno dal repository.
 
 ## Insegnare al censimento una nuova piattaforma
 
@@ -111,5 +112,7 @@ robots.txt o una pagina anti-bot.
 
 ## Usare lo strumento in locale
 
-Serve l'SDK di .NET 10 (per la compilazione AOT su Linux anche `clang` e `zlib1g-dev`). I comandi
+Serve l'SDK di .NET 10 (per la compilazione AOT su Linux anche `clang` e `zlib1g-dev`). I dati sono in un database che
+non sta in git ([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md)): si scarica l'ultima versione e, per provare un comune, lo si
+copia in un database piccolo con `iod extract`. Ciò che si fa in locale non cambia i dati pubblicati. I comandi
 sono nella [versione inglese](../../CONTRIBUTING.md#run-the-tool-locally); `iod --help` li elenca tutti.

@@ -19,24 +19,26 @@ const string Usage = """
     Usage: iod <command> [options]
 
     Commands:
-      validate               Check the catalog, municipalities and dataset records
-      scaffold <istat-code>  Create a 'to_verify' record for every catalog entry a municipality lacks
-      check                  Check every link; append to observations/ and update state/latest/
-      score                  Compute scores/latest/ (one file per province) and scores/history/ (one per day)
-      site                   Build the statistics site into site/
-      run                    validate, check, score and site, in this order
-      database               Build the SQLite database of the index from the files of the repository, into
-                             database/ (never committed: docs/STORAGE.md)
+      validate               Check the catalogs and the corrections
+      survey                 Recognise the software platforms of municipalities (list from IndicePA); with no option,
+                             every province already in the index. A municipality the index lacks is added
+      discover               Read the transparency sections of surveyed municipalities whose platform has
+                             an adapter
+      apply                  Turn the discoveries into records, 'verified_by: iod-discover'; what people wrote in
+                             corrections/ is never touched
+      check                  Check every link
+      score                  Compute the scores again
+      site                   Build the statistics site into site/, and the figures of the README
+      run                    check, score and site, in this order
+      extract                Copy a few municipalities (--istat or --province) to a small database, to try something
+      compare <old> <new>    Compare two databases; fail if a municipality is missing, or if records, documents or
+                             links are over 5% fewer
+      import                 Build the database from the files the repository kept before it (docs/STORAGE.md)
       expired                Of the release tags given on the standard input, one per line, print the versions
                              of the database that are no longer to be kept
-      survey                 Recognise the software platforms of municipalities (list from IndicePA);
-                             writes survey/latest.json and survey/README.md; with no option, every
-                             province already in the index
-      apply                  Turn discoveries/latest/ into records (new municipalities included), marked
-                             'verified_by: iod-discover' until a person reviews them; every surveyed
-                             municipality without a folder gets one, with 'to_verify' records
-      discover               Read the transparency sections of surveyed municipalities whose platform has
-                             an adapter; writes proposals to discoveries/latest/ and discoveries/README.md
+
+    survey, discover, apply, check, score, site and run read the database of the index; all but site save it too,
+    whole and checked, when something changed.
 
     Options:
       --root <dir>       Repository root (default: found from the current folder)
@@ -53,12 +55,13 @@ const string Usage = """
       --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
       --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
                          (discover and apply with neither: every surveyed municipality)
-      --database <file>  site: build it from this database instead of the files of the repository
-      --out <dir>        database: the folder to write (default: database/ in the repository)
-      --commit <id>      database: the commit the files come from, to write in the database
-      --previous <file>  database: the last version published; fail if a municipality is missing, or if
-                         records, documents or links are over 5% fewer
-      --allow-drops yes  database: with --previous, only say what went missing
+      --database <file>  The database to work on (default: database/italian-open-data.sqlite in the repository)
+      --out <file>       extract, import: the database to write
+      --commit <id>      The commit of the program and of the corrections, to write in the database
+      --run <number>     The update a command belongs to: its commands share one row of the table 'run', which
+                         'iod run' closes (default: every command is an update of its own)
+      --from-files yes   site: build it from the files the repository kept before the database, to compare the two
+      --allow-drops yes  compare: only say what went missing
     """;
 
 if (args.Length == 0 || args[0] is "-h" or "--help" or "help")
@@ -87,7 +90,7 @@ for (var i = 1; i < args.Length; i++)
     }
 }
 
-string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit", "previous", "allow-drops", "database"];
+string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit", "run", "allow-drops", "database", "from-files"];
 foreach (var key in options.Keys.Where(k => !known.Contains(k)))
 {
     return UsageError($"unknown option --{key}");
@@ -118,48 +121,30 @@ try
         case "validate":
             return Validate(out _) ? 0 : 1;
 
-        case "scaffold":
-            return RunScaffold();
-
         case "check":
-            {
-                if (!Validate(out var repository))
-                {
-                    return 1;
-                }
-
-                return await Check(repository!) ? 0 : 3;
-            }
+            return await Update(Check);
 
         case "score":
+            return await Update(index =>
             {
-                if (!Validate(out var repository))
-                {
-                    return 1;
-                }
-
-                Score(repository!);
-                return 0;
-            }
+                index.Changed = true;
+                return Task.FromResult(0);
+            });
 
         case "site":
-            return Site() ? 0 : 3;
+            return Site();
 
         case "run":
-            {
-                if (!Validate(out var repository))
-                {
-                    return 1;
-                }
+            return await Update(Check, last: true, then: index => Site(index));
 
-                var checkedOk = await Check(repository!);
-                Score(repository!);
-                var ok = Site();
-                return checkedOk && ok ? 0 : 3;
-            }
+        case "extract":
+            return Extract();
 
-        case "database":
-            return RunDatabase();
+        case "compare":
+            return Compare();
+
+        case "import":
+            return Import();
 
         case "expired":
             {
@@ -173,13 +158,13 @@ try
             }
 
         case "survey":
-            return await RunSurvey();
+            return await Update(RunSurvey);
 
         case "discover":
-            return await RunDiscover();
+            return await Update(RunDiscover);
 
         case "apply":
-            return await RunApply();
+            return await Update(index => Task.FromResult(RunApply(index)));
 
         default:
             return UsageError($"unknown command '{command}'");
@@ -189,6 +174,15 @@ catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or S
 {
     Console.Error.WriteLine($"error: {ex.Message}");
     return 3;
+}
+
+static void Print(Diagnostics diagnostics)
+{
+    var annotate = Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true";
+    foreach (var d in diagnostics.Items)
+    {
+        Console.Error.WriteLine(annotate ? d.ToGitHubAnnotation() : d.ToString());
+    }
 }
 
 bool Validate(out Repository? repository)
@@ -202,12 +196,8 @@ bool Validate(out Repository? repository)
     {
         TransparencySections.Load(root, repository.Catalog, diagnostics);
     }
-    var annotate = Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true";
-    foreach (var d in diagnostics.Items)
-    {
-        Console.Error.WriteLine(annotate ? d.ToGitHubAnnotation() : d.ToString());
-    }
 
+    Print(diagnostics);
     if (repository is not null)
     {
         var records = repository.Municipalities.Sum(m => m.Datasets.Count);
@@ -217,36 +207,75 @@ bool Validate(out Repository? repository)
     return repository is not null && !diagnostics.HasErrors;
 }
 
-int RunScaffold()
+string DatabasePath() => options.TryGetValue("database", out var file) ? Path.GetFullPath(file) : Path.Combine(root, RepoPaths.DatabaseDir, DatabaseBuilder.FileName);
+
+// What the index knows; null when the catalog or the corrections have errors, which are printed.
+IndexData? Load()
 {
-    if (positional.Count != 1)
+    var diagnostics = new Diagnostics();
+    var index = IndexData.Load(root, DatabasePath(), diagnostics);
+    Print(diagnostics);
+    return index;
+}
+
+// A command on the database: read it, do the work, save it if something changed. The work that fails saves nothing.
+async Task<int> Update(Func<IndexData, Task<int>> work, bool last = false, Func<IndexData, int>? then = null)
+{
+    long? run = null;
+    if (options.TryGetValue("run", out var number))
     {
-        return UsageError("scaffold needs exactly one ISTAT code");
+        if (!long.TryParse(number, NumberStyles.None, CultureInfo.InvariantCulture, out var id))
+        {
+            return UsageError("--run takes a number");
+        }
+
+        run = id;
     }
 
-    if (!Validate(out var repository))
+    if (Load() is not { } index)
     {
         return 1;
     }
 
-    var municipality = repository!.Municipalities.FirstOrDefault(m => m.Info.IstatCode == positional[0]);
-    if (municipality is null)
+    var result = await work(index);
+    if (result != 0)
     {
-        Console.Error.WriteLine($"error: no municipality with ISTAT code {positional[0]} (create its municipality.yaml first)");
-        return 2;
+        return result;
     }
 
-    var created = Scaffold.Run(repository, municipality);
-    foreach (var file in created)
+    var path = DatabasePath();
+    if (index.Save(path, today, now, Clock(), options.GetValueOrDefault("commit"), run, last || run is null) is { } saved)
     {
-        Console.WriteLine($"  created {file}");
+        PrintSaved(path, saved, rows: false);
+    }
+    else
+    {
+        Console.WriteLine($"{command}: nothing changed, the database stays as it was");
     }
 
-    Console.WriteLine($"scaffold: {created.Count} records created for {municipality.Info.Name}");
-    return 0;
+    return then?.Invoke(index) ?? 0;
 }
 
-async Task<bool> Check(Repository repository)
+void PrintSaved(string path, DatabaseResult result, bool rows)
+{
+    foreach (var (table, count) in result.Rows.Where(_ => rows).OrderByDescending(r => r.Value))
+    {
+        Console.WriteLine($"  {table,-20} {count.ToString("N0", CultureInfo.InvariantCulture),10}");
+    }
+
+    foreach (var left in result.LeftOut)
+    {
+        Console.WriteLine($"database: left out {left}");
+    }
+
+    var size = (new FileInfo(path).Length / 1e6).ToString("0.0", CultureInfo.InvariantCulture);
+    Console.WriteLine($"database: written {path} ({size} MB), read back and equal");
+}
+
+// Whole seconds, as in the database.
+static DateTimeOffset Clock() => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds());
+
+async Task<int> Check(IndexData index)
 {
     var checkOptions = new CheckOptions
     {
@@ -268,30 +297,26 @@ async Task<bool> Check(Repository repository)
         PooledConnectionLifetime = TimeSpan.FromMinutes(2),
     };
 
-    var statePath = Path.Combine(root, RepoPaths.StateFile);
-    var previous = StateFile.Load(statePath);
-    var targets = Checker.CollectTargets(repository, checkOptions.OnlyIstatCode);
+    var targets = Checker.CollectTargets(index.Repository, checkOptions.OnlyIstatCode);
     Console.WriteLine($"check: {targets.Select(t => t.Url).Distinct(StringComparer.Ordinal).Count()} links from {targets.Count} references"
         + (checkOptions.MaxAge is { } age ? $"; rotation: only the links due (checked over {age.TotalDays:0} days ago, or failed and due for a retry)" : "")
         + (checkOptions.Deadline is { } end ? $"; budget until {end:HH:mm} UTC" : ""));
 
-    var checker = new Checker(handler, checkOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out, WebProviders());
-    var result = await checker.RunAsync(repository, previous, CancellationToken.None);
-    result.State.Save(statePath);
-    var log = result.Targets.Count == 0 ? null : ObservationLog.Append(root, result, previous, repository.Catalog.Version);
+    var checker = new Checker(handler, checkOptions, Clock, Console.Out, WebProviders());
+    var result = await checker.RunAsync(index.Repository, index.Links, CancellationToken.None);
+    if (result.UrlsChecked > 0)
+    {
+        index.Links = result.State;
+        index.Changed = true;
+    }
 
     var summary = string.Join(", ", result.OutcomeCounts.OrderBy(c => c.Key).Select(c => $"{c.Value} {EnumText.ToSnake(c.Key)}"));
     Console.WriteLine($"check: {result.UrlsChecked} links checked ({(summary.Length == 0 ? "none" : summary)}); {result.UrlsChanged} changed since last run");
     ReportLeft("check", "links", result.UrlsDue - result.UrlsChecked, result.UrlsRefused);
-    if (log is not null)
-    {
-        Console.WriteLine($"check: observations appended to {RepoPaths.Relative(root, log)}");
-    }
-
-    return true;
+    return 0;
 }
 
-async Task<int> RunSurvey()
+async Task<int> RunSurvey(IndexData index)
 {
     var province = options.GetValueOrDefault("province");
     var istat = options.GetValueOrDefault("istat");
@@ -333,7 +358,7 @@ async Task<int> RunSurvey()
     // With no option: every province already in the index, so that the automatic run reads them all again.
     var provinces = province is not null
         ? [province]
-        : (RepositoryLoader.Load(root, new Diagnostics())?.Municipalities ?? []).Select(m => m.Info.IstatCode[..3]).Distinct().ToList();
+        : index.Repository.Municipalities.Select(m => m.Info.IstatCode[..3]).Distinct().ToList();
     if (istat is null && provinces.Count == 0)
     {
         return UsageError("survey needs --province <3-digit code> or --istat <6-digit code> while the index has no municipality");
@@ -341,8 +366,8 @@ async Task<int> RunSurvey()
 
     var all = await IndicePa.FetchMunicipalitiesAsync(client, CancellationToken.None);
     var candidates = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
-    var previousSurvey = SurveyWriter.Load(root).Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
-    var discovered = DiscoveryWriter.Load(root).Municipalities;
+    var previousSurvey = index.Survey.Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
+    var discovered = index.Discoveries.Municipalities;
     var misread = discovered.Where(m => m.NothingRecognised).Select(m => (m.IstatCode, m.Platform)).ToHashSet();
     var ownIndex = discovered.Where(m => m.Platform == SectionIndexAdapter.Platform ? m.Datasets.Any(d => d.Outcome == EnumText.ToSnake(DiscoveryOutcome.Found)) : m.NothingRecognised).Select(m => m.IstatCode).ToHashSet(StringComparer.Ordinal);
     var selected = MaxAge() is { } maxAge && istat is null
@@ -373,30 +398,64 @@ async Task<int> RunSurvey()
         DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
         Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
         UserAgent = userAgent,
-        KnownTransparency = KnownTransparency(),
+        KnownTransparency = KnownTransparency(index.Repository),
         OwnIndex = ownIndex,
     };
     var web = WebProviders();
-    var surveyor = new Surveyor(client, platforms, surveyOptions, () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()), Console.Out, web);
+    var surveyor = new Surveyor(client, platforms, surveyOptions, Clock, Console.Out, web);
     var entries = await surveyor.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
     var done = entries.Select(e => e.IstatCode).ToHashSet(StringComparer.Ordinal);
     ReportLeft("survey", "municipalities", selected.Count - entries.Count, selected.Count(m => !done.Contains(m.IstatCode) && HtmlLinks.NormalizeWebsite(m.Website) is { } url && web.IsRefusing(url)));
 
-    var merged = SurveyWriter.Merge(SurveyWriter.Load(root), entries, platforms, now);
-    SurveyWriter.Save(root, merged);
-    SurveyWriter.WriteReport(root, merged, platforms);
+    index.Survey = SurveyWriter.Merge(index.Survey, entries, platforms, now);
+    index.Changed |= entries.Count > 0;
+    if (!index.Excerpt)
+    {
+        SurveyWriter.WriteReport(root, index.Survey, platforms);
+    }
+
+    await AddMunicipalities(index, client, entries);
     var counts = entries.GroupBy(e => e.Result).OrderByDescending(g => g.Count()).Select(g => $"{g.Count()} {g.Key.Replace('_', ' ')}");
     Console.WriteLine($"survey: {string.Join(", ", counts)}");
-    Console.WriteLine($"survey: written {SurveyWriter.LatestFile} and {SurveyWriter.ReportFile}");
     return 0;
+}
+
+// Every surveyed municipality is in the index, even when nothing could be read: method v0.2 scores it too.
+async Task AddMunicipalities(IndexData index, HttpClient client, IReadOnlyList<SurveyEntry> entries)
+{
+    // Province and region of a province the index does not have yet: from the ISTAT list, read once and only if needed.
+    IReadOnlyDictionary<string, Areas>? istatAreas = null;
+    async Task<Areas?> AreasOf(string province)
+    {
+        istatAreas ??= await IstatAreas.FetchAsync(client, CancellationToken.None);
+        return istatAreas.GetValueOrDefault(province);
+    }
+
+    var unknown = new List<string>();
+    var added = await DiscoveryApplier.NewMunicipalitiesAsync(index.Repository, entries, code => DiscoveryApplier.FetchPopulationAsync(client, code), AreasOf, unknown);
+    foreach (var name in unknown)
+    {
+        Console.WriteLine($"survey: left out {name}: its province is not in the ISTAT list");
+    }
+
+    if (added.Count > 0)
+    {
+        index.Repository = new Repository
+        {
+            Root = index.Repository.Root,
+            Catalog = index.Repository.Catalog,
+            Municipalities = index.Repository.Municipalities.Concat(added).OrderBy(m => m.Info.IstatCode, StringComparer.Ordinal).ToList(),
+        };
+        Console.WriteLine($"survey: {added.Count} municipalities added to the index");
+    }
 }
 
 // The transparency addresses written in the municipalities' records. The home page of a portal written for several of them
 // ("https://servizionline.asmecal.it/") is none's own: their pages are below it, and the survey looks for them again.
-Dictionary<string, Uri> KnownTransparency()
+static Dictionary<string, Uri> KnownTransparency(Repository repository)
 {
     var known = new Dictionary<string, Uri>(StringComparer.Ordinal);
-    foreach (var m in RepositoryLoader.Load(root, new Diagnostics())?.Municipalities ?? [])
+    foreach (var m in repository.Municipalities)
     {
         if (Uri.TryCreate(m.Info.TransparencySection, UriKind.Absolute, out var url) && url.Scheme is "http" or "https")
         {
@@ -412,7 +471,7 @@ Dictionary<string, Uri> KnownTransparency()
     return known;
 }
 
-async Task<int> RunDiscover()
+async Task<int> RunDiscover(IndexData index)
 {
     var province = options.GetValueOrDefault("province");
     var istat = options.GetValueOrDefault("istat");
@@ -422,13 +481,8 @@ async Task<int> RunDiscover()
         return UsageError("--province takes a 3-digit ISTAT code (e.g. 071), --istat a 6-digit one (e.g. 071020)");
     }
 
-    if (!Validate(out var repository))
-    {
-        return 1;
-    }
-
     var diagnostics = new Diagnostics();
-    var sections = TransparencySections.Load(root, repository!.Catalog, diagnostics);
+    var sections = TransparencySections.Load(root, index.Repository.Catalog, diagnostics);
     foreach (var d in diagnostics.Items)
     {
         Console.Error.WriteLine(d.ToString());
@@ -439,10 +493,9 @@ async Task<int> RunDiscover()
         return 1;
     }
 
-    var survey = SurveyWriter.Load(root);
-    if (survey.Municipalities.Count == 0)
+    if (index.Survey.Municipalities.Count == 0)
     {
-        Console.Error.WriteLine($"error: {SurveyWriter.LatestFile} is empty: run 'iod survey' first");
+        Console.Error.WriteLine("error: no municipality was surveyed: run 'iod survey' first");
         return 3;
     }
 
@@ -469,16 +522,16 @@ async Task<int> RunDiscover()
             new SectionPagesAdapter(SectionPagesAdapter.MyCity), new SectionPagesAdapter(SectionPagesAdapter.ComuneFacile), new SectionPagesAdapter(SectionPagesAdapter.Cic), new SectionPagesAdapter(SectionPagesAdapter.Csc), new SectionPagesAdapter(SectionPagesAdapter.TrasparenzaPa), new SectionPagesAdapter(SectionPagesAdapter.Mem),
             new SectionIndexAdapter()],
         sections,
-        repository.Catalog,
+        index.Repository.Catalog,
         new DiscoveryOptions(),
-        () => DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds()),
+        Clock,
         Console.Out);
 
-    var candidates = survey.Municipalities
+    var candidates = index.Survey.Municipalities
         .Where(e => istat is not null ? e.IstatCode == istat : province is null || e.IstatCode.StartsWith(province, StringComparison.Ordinal))
         .Where(e => discoverer.HasAdapter(e.TransparencyPlatform) && e.TransparencyUrl is not null && e.Result != EnumText.ToSnake(SurveyClass.RobotsBlocked))
         .ToList();
-    var previousDiscoveries = DiscoveryWriter.Load(root).Municipalities.ToDictionary(m => m.IstatCode, StringComparer.Ordinal);
+    var previousDiscoveries = index.Discoveries.Municipalities.ToDictionary(m => m.IstatCode, StringComparer.Ordinal);
     var selected = MaxAge() is { } maxAge && istat is null
         ? Rotation.Select(
             candidates,
@@ -502,87 +555,43 @@ async Task<int> RunDiscover()
     var results = await discoverer.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
     var done = results.Select(r => r.IstatCode).ToHashSet(StringComparer.Ordinal);
     ReportLeft("discover", "municipalities", selected.Count - results.Count, selected.Count(e => !done.Contains(e.IstatCode) && web.Providers.IsRefusing(new Uri(e.TransparencyUrl!))));
-    var merged = DiscoveryWriter.Merge(DiscoveryWriter.Load(root), results, sections.Version, now);
-    DiscoveryWriter.Save(root, merged);
-    DiscoveryWriter.WriteReport(root, merged, repository.Catalog);
-    Console.WriteLine($"discover: written {JsonShards.FolderOf(DiscoveryWriter.LatestFile)}/ and {DiscoveryWriter.ReportFile}");
+    index.Discoveries = DiscoveryWriter.Merge(index.Discoveries, results, sections.Version, now);
+    index.Changed |= results.Count > 0;
+    if (!index.Excerpt)
+    {
+        DiscoveryWriter.WriteReport(root, index.Discoveries, index.Repository.Catalog);
+    }
+
     return 0;
 }
 
-async Task<int> RunApply()
+int RunApply(IndexData index)
 {
     var province = options.GetValueOrDefault("province");
     var istat = options.GetValueOrDefault("istat");
-    if (!Validate(out var repository))
-    {
-        return 1;
-    }
-
     var diagnostics = new Diagnostics();
-    var sections = TransparencySections.Load(root, repository!.Catalog, diagnostics);
-    if (sections is null)
+    var sections = TransparencySections.Load(root, index.Repository.Catalog, diagnostics);
+    var platforms = PlatformCatalog.Load(root, diagnostics);
+    Print(diagnostics);
+    if (sections is null || platforms is null)
     {
         return 1;
-    }
-
-    var discoveries = DiscoveryWriter.Load(root);
-    discoveries.Municipalities = discoveries.Municipalities
-        .Where(m => istat is not null ? m.IstatCode == istat : province is null || m.IstatCode.StartsWith(province, StringComparison.Ordinal))
-        .ToList();
-    var surveyed = SurveyWriter.Load(root).Municipalities
-        .Where(e => istat is not null ? e.IstatCode == istat : province is null || e.IstatCode.StartsWith(province, StringComparison.Ordinal))
-        .ToList();
-    if (discoveries.Municipalities.Count == 0 && surveyed.Count == 0)
-    {
-        Console.Error.WriteLine($"error: nothing to apply in {JsonShards.FolderOf(DiscoveryWriter.LatestFile)}/: run 'iod discover' first");
-        return 3;
     }
 
     // Only platforms whose adapter the catalog marks 'available' become records; others stay proposals to look at.
-    var platforms = PlatformCatalog.Load(root, diagnostics);
-    var held = discoveries.Municipalities
-        .Where(m => platforms?.Platforms.FirstOrDefault(p => p.Kind == PlatformKind.Transparency && p.Id == m.Platform)?.Adapter != AdapterStatus.Available)
-        .ToList();
-    foreach (var m in held)
+    var available = platforms.Platforms.Where(p => p.Kind == PlatformKind.Transparency && p.Adapter == AdapterStatus.Available).Select(p => p.Id).ToHashSet(StringComparer.Ordinal);
+    var discoveries = index.Discoveries.Municipalities
+        .Where(m => istat is not null ? m.IstatCode == istat : province is null || m.IstatCode.StartsWith(province, StringComparison.Ordinal))
+        .ToLookup(m => available.Contains(m.Platform));
+    foreach (var m in discoveries[false])
     {
         Console.WriteLine($"apply: held {m.IstatCode} {m.Name}: the adapter for '{m.Platform}' is not marked 'available' in {PlatformCatalog.FileName}");
     }
 
-    discoveries.Municipalities = discoveries.Municipalities.Except(held).ToList();
-    using var client = new HttpClient { Timeout = TimeSpan.FromSeconds(30) };
-    client.DefaultRequestHeaders.TryAddWithoutValidation("User-Agent", $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})");
-
-    // Province and region of a province the index does not have yet: from the ISTAT list, read once and only if needed.
-    IReadOnlyDictionary<string, Areas>? istatAreas = null;
-    async Task<Areas?> AreasOf(string province)
-    {
-        istatAreas ??= await IstatAreas.FetchAsync(client, CancellationToken.None);
-        return istatAreas.GetValueOrDefault(province);
-    }
-
-    var result = await DiscoveryApplier.ApplyAsync(
-        repository, discoveries, SurveyWriter.Load(root), sections, code => DiscoveryApplier.FetchPopulationAsync(client, code), AreasOf, today);
+    var result = DiscoveryApplier.Apply(index.Repository, discoveries[true], sections);
     foreach (var skipped in result.Skipped)
     {
         Console.WriteLine($"apply: skipped {skipped}");
-    }
-
-    // Every surveyed municipality gets a folder, even when nothing could be read: method v0.2 scores it too.
-    if (Validate(out var current))
-    {
-        result.CreatedMunicipalities.AddRange(await DiscoveryApplier.CreateSurveyedAsync(
-            current!, surveyed, code => DiscoveryApplier.FetchPopulationAsync(client, code), AreasOf, today));
-    }
-
-    // The datasets outside the transparency map (B, C) get 'to_verify' records, as `iod scaffold` would.
-    var scaffolded = 0;
-    if (result.CreatedMunicipalities.Count > 0 && Validate(out var reloaded))
-    {
-        foreach (var directory in result.CreatedMunicipalities)
-        {
-            var entry = reloaded!.Municipalities.First(m => m.RelativeDirectory == directory);
-            scaffolded += Scaffold.Run(reloaded, entry).Count;
-        }
     }
 
     foreach (var kept in result.Held)
@@ -595,20 +604,10 @@ async Task<int> RunApply()
         Console.WriteLine($"apply: newer edition for a reviewed record {newer}");
     }
 
-    Console.WriteLine($"apply: {result.CreatedMunicipalities.Count} municipalities created, {result.WrittenRecords.Count} records written from discoveries, {scaffolded} to research by hand, {result.KeptRecords.Count} kept (already verified by a person), {result.Held.Count} held (the new reading found less), {result.NewerThanReviewed.Count} reviewed records with a newer edition to add by hand");
-    return Validate(out _) ? 0 : 1;
-}
-
-void Score(Repository repository)
-{
-    var state = StateFile.Load(Path.Combine(root, RepoPaths.StateFile));
-    var scores = Scorer.Score(repository, state, today, now, SurveyWriter.Load(root).Municipalities);
-    ScoreWriter.WriteLatest(root, scores);
-    ScoreWriter.AppendHistory(root, scores);
-    foreach (var m in scores.Municipalities)
-    {
-        Console.WriteLine($"score: {m.Name,-12} publication {Show(m.PublicationIndex),5}  coverage {Show(m.CoverageIndex),5}  census {Show(m.CensusProgress),5}%");
-    }
+    index.Repository = result.Repository;
+    index.Changed |= result.Written > 0;
+    Console.WriteLine($"apply: {result.Written} records written from discoveries, {result.Kept} kept (verified by a person), {result.Held.Count} held (the new reading found less), {result.NewerThanReviewed.Count} reviewed records with a newer edition to add by hand");
+    return 0;
 }
 
 // Says what a step did not reach. Only the work the time was not enough for starts another run at once: a provider that asks to
@@ -636,53 +635,62 @@ Providers WebProviders()
     return new Providers(new ProviderOptions { Resolve = Providers.ResolveAsync });
 }
 
-int RunDatabase()
+// Builds the database from the files the repository kept before it. It goes with them (docs/STORAGE.md, step 5).
+int Import()
 {
-    var allowDrops = options.GetValueOrDefault("allow-drops");
-    if (allowDrops is not (null or "yes" or "no"))
-    {
-        return UsageError("--allow-drops takes yes or no");
-    }
-
-    var previous = options.GetValueOrDefault("previous");
-    if (previous is not null && !File.Exists(previous))
-    {
-        return UsageError($"--previous: there is no file {previous}");
-    }
-
     if (!Validate(out var repository))
     {
         return 1;
     }
 
-    var scores = ScoreWriter.ReadLatest(root);
-    if (scores is null)
+    if (ScoreFiles.ReadLatest(root) is not { } scores)
     {
-        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found: run 'iod score' first");
+        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found");
         return 3;
     }
 
-    var folder = options.TryGetValue("out", out var outOption) ? Path.GetFullPath(outOption) : Path.Combine(root, RepoPaths.DatabaseDir);
-    var path = Path.Combine(folder, DatabaseBuilder.FileName);
-    var result = DatabaseBuilder.Build(DatabaseSources.Load(repository!, scores, options.GetValueOrDefault("commit")), path, now);
-    foreach (var (table, rows) in result.Rows.OrderByDescending(r => r.Value))
+    var path = options.TryGetValue("out", out var file) ? Path.GetFullPath(file) : DatabasePath();
+    PrintSaved(path, DatabaseBuilder.Build(DatabaseSources.Load(repository!, scores, options.GetValueOrDefault("commit")), path, now), rows: true);
+    return 0;
+}
+
+int Extract()
+{
+    var code = options.GetValueOrDefault("istat") ?? options.GetValueOrDefault("province");
+    if (code is null || !options.TryGetValue("out", out var file) || Path.GetFullPath(file) == DatabasePath())
     {
-        Console.WriteLine($"  {table,-20} {rows.ToString("N0", CultureInfo.InvariantCulture),10}");
+        return UsageError("extract needs --istat or --province, and --out <file>, another file than the one it reads");
     }
 
-    foreach (var left in result.LeftOut)
+    if (Load() is not { } index)
     {
-        Console.WriteLine($"database: left out {left}");
+        return 1;
     }
 
-    var size = (new FileInfo(path).Length / 1e6).ToString("0.0", CultureInfo.InvariantCulture);
-    Console.WriteLine($"database: written {path} ({size} MB), checked and equal to the files");
-    if (previous is null)
+    index.KeepOnly(istat => istat.StartsWith(code, StringComparison.Ordinal));
+    if (index.Repository.Municipalities.Count == 0)
     {
-        return 0;
+        return UsageError($"no municipality of the index has a code that starts with {code}");
     }
 
-    var drops = DatabaseComparison.Drops(previous, path);
+    PrintSaved(Path.GetFullPath(file), index.Save(Path.GetFullPath(file), today, now, now, options.GetValueOrDefault("commit"))!, rows: false);
+    return 0;
+}
+
+int Compare()
+{
+    var allowDrops = options.GetValueOrDefault("allow-drops");
+    if (positional.Count != 2 || allowDrops is not (null or "yes" or "no"))
+    {
+        return UsageError("compare takes two databases, the old and the new; --allow-drops takes yes or no");
+    }
+
+    if (positional.FirstOrDefault(f => !File.Exists(f)) is { } missing)
+    {
+        return UsageError($"there is no file {missing}");
+    }
+
+    var drops = DatabaseComparison.Drops(positional[0], positional[1]);
     foreach (var drop in drops)
     {
         Console.Error.WriteLine($"{(allowDrops == "yes" ? "warning" : "error")}: compared with the previous version, {drop}");
@@ -690,21 +698,27 @@ int RunDatabase()
 
     if (drops.Count == 0)
     {
-        Console.WriteLine("database: nothing went missing since the previous version");
+        Console.WriteLine("compare: nothing went missing since the previous version");
     }
 
     return drops.Count == 0 || allowDrops == "yes" ? 0 : 3;
 }
 
-bool Site()
+int Site(IndexData? index = null)
 {
     // The pages also show the records, the survey and the discoveries; problems in them are reported by `validate`.
     var quiet = new Diagnostics();
-    var source = options.TryGetValue("database", out var file) ? SiteSources.FromDatabase(root, file, quiet) : SiteSources.FromFiles(root, quiet);
+    var fromFiles = options.GetValueOrDefault("from-files") == "yes";
+    if (!fromFiles && (index ??= Load()) is null)
+    {
+        return 1;
+    }
+
+    var source = fromFiles ? SiteSources.FromFiles(root, quiet) : SiteSources.FromIndex(index!);
     if (source is null)
     {
-        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found: run 'iod score' first");
-        return false;
+        Console.Error.WriteLine($"error: {JsonShards.FolderOf(RepoPaths.ScoresLatestFile)}/ not found");
+        return 3;
     }
 
     var aggregates = Aggregates.Compute(source.Scores, source.State, source.History);
@@ -717,12 +731,17 @@ bool Site()
         File.Exists(Path.Combine(root, PlatformCatalog.FileName)) ? PlatformCatalog.Load(root, quiet) : null,
         RepositoryUrl());
     var written = SiteGenerator.Write(root, aggregates, input);
-    Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/{(file is null ? "" : $", from {file}")}");
+    Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/{(fromFiles ? ", from the files of the repository" : "")}");
+
+    if (index is { Excerpt: true })
+    {
+        return 0;
+    }
 
     // The same figures, in short, on the repository's main page (README.md and README.it.md).
     var readmes = ReadmeStats.Update(root, aggregates, source.Survey, ReadmeStats.SiteUrl());
     Console.WriteLine(readmes.Count == 0 ? "site: README figures unchanged" : $"site: figures updated in {string.Join(", ", readmes)}");
-    return true;
+    return 0;
 }
 
 // Printed when a time budget ran out with work still due: the workflow then starts another run straight away.
@@ -764,8 +783,6 @@ static string? RepositoryUrl()
     var repository = Environment.GetEnvironmentVariable("GITHUB_REPOSITORY");
     return string.IsNullOrEmpty(server) || string.IsNullOrEmpty(repository) ? null : $"{server}/{repository}";
 }
-
-static string Show(double? value) => value?.ToString("0.0", CultureInfo.InvariantCulture) ?? "–";
 
 static int UsageError(string message)
 {

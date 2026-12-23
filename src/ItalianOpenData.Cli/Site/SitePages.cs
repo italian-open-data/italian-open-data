@@ -94,7 +94,7 @@ public static class SitePages
 
         if (input.RepositoryUrl is not null && entry is not null)
         {
-            links.Add($"<a href=\"{E(input.RepositoryUrl)}/tree/main/{E(entry.RelativeDirectory)}\">{L.T("Records on GitHub", "Schede su GitHub")}</a>");
+            links.Add($"<a href=\"{E(input.RepositoryUrl)}/blob/main/{L.T("CONTRIBUTING.md", "docs/it/CONTRIBUIRE.md")}\">{L.T("Correct these data", "Correggi questi dati")}</a>");
         }
 
         if (survey?.TransparencyPlatform is { } platform)

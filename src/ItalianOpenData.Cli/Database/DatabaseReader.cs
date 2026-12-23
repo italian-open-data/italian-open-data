@@ -12,8 +12,8 @@ using Microsoft.Data.Sqlite;
 namespace ItalianOpenData.Database;
 
 /// <summary>
-/// Reads the database back into the objects the program works with, the same it reads from the files: to prove that
-/// the database holds what the files hold (<see cref="DatabaseVerifier"/>), and to build the site (<see cref="Site.SiteSources"/>).
+/// Reads the database into the objects the program works with (<see cref="IndexData"/>), and back after writing it, to
+/// prove that it holds all of them (<see cref="DatabaseVerifier"/>).
 /// </summary>
 public static class DatabaseReader
 {
@@ -65,6 +65,11 @@ public static class DatabaseReader
         foreach (var r in Rows(connection, "SELECT istat_code, dataset_id, origin, status, holder, landing_page, license, documented, verified_by, verified_on, notes FROM record"))
         {
             var (istat, id) = (r.Text(0), r.Text(1));
+            if (catalog.Dataset(id) is null)
+            {
+                continue; // no longer expected
+            }
+
             var listed = files.GetValueOrDefault((istat, id)) ?? [];
             var verifiedOn = r.DateOrNull(9);
             var verifiedBy = r.Text(2) == "program" ? DiscoveryApplier.MachineCurator : r.TextOrNull(8);
@@ -110,8 +115,7 @@ public static class DatabaseReader
                     FederatedCatalogs = r.List(14) ?? [],
                     Services = r.Flags(15),
                 },
-                Directory = r.Text(0),
-                RelativeDirectory = $"{RepoPaths.TerritoriesDir}/{r.Text(5)}-{Scaffold.AreaSlug(r.Text(6))}/{r.Text(2)}-{Scaffold.AreaSlug(r.Text(3))}/{r.Text(0)}-{Scaffold.Slug(r.Text(1))}",
+                RelativeDirectory = RepoPaths.MunicipalityFolder(r.Text(0), r.Text(1), new AreaRef(r.Text(2), r.Text(3), null), new AreaRef(r.Text(5), r.Text(6), null)),
                 Datasets = records.GetValueOrDefault(r.Text(0)) ?? [],
             })
             .ToList();
@@ -334,6 +338,15 @@ public static class DatabaseReader
                 LinksWorking = r.Int(8),
                 Datasets = [],
             });
+
+    public static List<RunRow> Runs(SqliteConnection connection) =>
+        Rows(connection, "SELECT id, started_at, finished_at, source_commit FROM run ORDER BY id")
+            .Select(r => new RunRow(r.Long(0), r.TimeOrNull(1)!.Value, r.TimeOrNull(2), r.TextOrNull(3))).ToList();
+
+    /// <summary>In the order they were written.</summary>
+    public static List<ChangeRow> Changes(SqliteConnection connection) =>
+        Rows(connection, "SELECT run_id, at, entity, istat_code, dataset_id, url, field, old_value, new_value FROM change LEFT JOIN url ON url.id = url_id ORDER BY change.id")
+            .Select(r => new ChangeRow(r.LongOrNull(0), r.TimeOrNull(1)!.Value, r.Text(2), r.TextOrNull(3), r.TextOrNull(4), r.TextOrNull(5), r.Text(6), r.TextOrNull(7), r.TextOrNull(8))).ToList();
 
     /// <summary>The value of a metric at a date: the last row up to it.</summary>
     public static Dictionary<(string IstatCode, string Method, string Metric), List<(string Date, double? Value)>> ScoreHistory(SqliteConnection connection)

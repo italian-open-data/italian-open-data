@@ -30,7 +30,13 @@ jobs:
       - name: Validate catalog and records
         run: ./out/iod validate
 
-      # With the AOT binary and all the data: SQLite's native library is there, and the files fit the schema.
-      # The site built from the database must be the one built from the files, page by page (docs/STORAGE.md, step 4).
-      - name: Build the database, and the site from it
-        run: .github/scripts/compare-site.sh
+      # With the AOT binary and all the data: SQLite's native library is there, the corrections fit the index, the database
+      # written by this version of the program is whole and lost nothing, and the site can be built from it.
+      - name: Try it on the published database
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          .github/scripts/download-database.sh
+          ./out/iod score
+          ./out/iod compare database/published.sqlite database/italian-open-data.sqlite
+          ./out/iod site

@@ -5,7 +5,7 @@ PRAGMA user_version = 1;
 
 -- What this version is: schema_version, method_version, catalog_version, platforms_version, sections_version,
 -- built_at, source_commit, reference_date, and when each part was last read: survey_updated_at,
--- discoveries_updated_at, links_updated_at.
+-- discoveries_updated_at, links_updated_at. "excerpt" is there only in a copy with a few municipalities.
 CREATE TABLE meta (
   key   TEXT PRIMARY KEY,
   value TEXT NOT NULL
@@ -273,7 +273,7 @@ CREATE TABLE change (
   istat_code TEXT REFERENCES municipality,
   dataset_id TEXT REFERENCES dataset,
   url_id     INTEGER REFERENCES url ON DELETE CASCADE,
-  field      TEXT NOT NULL,                     -- transparency_platform, period, status, outcome, sha256…
+  field      TEXT NOT NULL,                     -- transparency_platform, period, status, outcome, sha256… (docs/STORAGE.md)
   old_value  TEXT,                              -- null: it appeared
   new_value  TEXT                               -- null: it disappeared
 );

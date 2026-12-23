@@ -25,6 +25,11 @@ public static class DatabaseComparison
             return [$"the schema went from version {versionBefore} to {versionAfter}: the two cannot be compared, a person must look"];
         }
 
+        if (DatabaseReader.Meta(after, IndexData.ExcerptKey) is not null)
+        {
+            return ["it is an excerpt, made to try something: only the whole index is published"];
+        }
+
         var problems = new List<string>();
         var municipalities = Codes(after);
         var gone = Codes(before).Where(c => !municipalities.Contains(c)).Order(StringComparer.Ordinal).ToList();

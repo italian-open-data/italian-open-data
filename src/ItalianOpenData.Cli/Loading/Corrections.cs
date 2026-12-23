@@ -14,7 +14,8 @@ public static class Corrections
     public const string Folder = "corrections";
 
     /// <summary>The municipalities with their corrections; every problem in the files goes to <paramref name="diagnostics"/>.</summary>
-    public static IReadOnlyList<MunicipalityEntry> Apply(string root, Catalog catalog, IReadOnlyList<MunicipalityEntry> municipalities, Diagnostics diagnostics)
+    /// <param name="partial">Only some municipalities are here on purpose: the corrections of the others are no mistake.</param>
+    public static IReadOnlyList<MunicipalityEntry> Apply(string root, Catalog catalog, IReadOnlyList<MunicipalityEntry> municipalities, Diagnostics diagnostics, bool partial = false)
     {
         var folder = Path.Combine(root, Folder);
         if (!Directory.Exists(folder))
@@ -46,6 +47,11 @@ public static class Corrections
             var index = corrected.FindIndex(m => m.Info.IstatCode == istat);
             if (index < 0)
             {
+                if (partial)
+                {
+                    continue;
+                }
+
                 map.Error(map.MarkOf("istat_code"), $"no municipality with ISTAT code {istat} is in the index");
                 continue;
             }
@@ -81,7 +87,7 @@ public static class Corrections
         }
 
         map.ReportUnknownKeys();
-        return new MunicipalityEntry { Info = info, Directory = entry.Directory, RelativeDirectory = entry.RelativeDirectory, Datasets = datasets };
+        return new MunicipalityEntry { Info = info, RelativeDirectory = entry.RelativeDirectory, Datasets = datasets };
     }
 
     /// <summary>A field that is not named keeps the value it had; one written as null is emptied.</summary>

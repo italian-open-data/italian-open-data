@@ -7955,14 +7955,14 @@ OGNI 2 ORE, solo ciò che è dovuto: prima il mai letto, poi ciò che è vecchio
   iod apply      le nuove edizioni nelle schede; una lettura che trova meno viene fermata per una persona
         │
         ▼
-territories/…/datasets/*.yaml         una scheda per dato, trovata dal programma; ciò che controllano le persone è in corrections/ e vince
+il database                           una scheda per dato, trovata dal programma; ciò che controllano le persone è in corrections/ e vince
         │
         ▼
   iod check      ogni link almeno ogni 7 giorni: funziona? è cambiato? che formato ha davvero?
   iod score · iod site
         │
         ▼
-scores/ · GitHub Pages (inglese e italiano)
+GitHub Releases (il database) · GitHub Pages (inglese e italiano)
 ```
 
 Una persona serve solo dove il programma si ferma: una piattaforma senza adattatore (scritto una
@@ -7972,8 +7972,8 @@ riscritte da un programma.
 
 Ogni passo ha un tempo massimo: finito quello non comincia niente di nuovo, e il giro avvia da sé il successivo,
 che continua subito (la pianificazione ogni 2 ore è la riserva: GitHub avvia in ritardo i giri pianificati quando è
-carico). Un giro che non trova niente di dovuto finisce in un paio di minuti e non fa
-commit. Così nessun giro si avvicina al limite di tempo di GitHub, per quanti comuni ci siano: ciò che è dovuto
+carico). Un giro che non trova niente di dovuto finisce in un paio di minuti e non
+pubblica niente. Così nessun giro si avvicina al limite di tempo di GitHub, per quanti comuni ci siano: ciò che è dovuto
 viene letto appena lo è.
 
 Un errore viene riprovato dopo un'attesa che dipende dal motivo: 1 ora per un server che non ha risposto
@@ -7997,7 +7997,7 @@ internazionale e permettere a chiunque di riusarlo o di contribuire. La document
 tradotta in italiano nella cartella [`docs/it/`](docs/it/):
 
 - [Roadmap](docs/it/ROADMAP.md): i traguardi, dalla raccolta dei dati al gioco e al portale
-- [Archiviazione](docs/it/ARCHIVIAZIONE.md): come saranno conservati i dati, un solo database SQLite per tutti (in costruzione). L'ultima versione [si può già scaricare](https://github.com/italian-open-data/italian-open-data/releases/latest)
+- [Archiviazione](docs/it/ARCHIVIAZIONE.md): come sono conservati i dati, un solo database SQLite per tutti. L'ultima versione [si può scaricare](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Piano d'azione](docs/it/PIANO.md)
 - [Metodologia del punteggio](docs/it/METODOLOGIA.md)
 - [Punti aperti](docs/it/PUNTI-APERTI.md): questioni messe da parte per più avanti

@@ -9,13 +9,13 @@ using Microsoft.Data.Sqlite;
 namespace ItalianOpenData.Database;
 
 /// <summary>
-/// Step 3 of docs/STORAGE.md: reads a database just built back into the program's objects and compares them, field by
-/// field, with those read from the files. The comparison goes through their JSON, so a field added to a file and
-/// forgotten in the database is found by itself, the first time it has a value.
+/// Reads a database just built back into the program's objects and compares them, field by field, with those it was built
+/// from. The comparison goes through their JSON, so a field added to an object and forgotten in the database is found by
+/// itself, the first time it has a value.
 /// </summary>
 public static class DatabaseVerifier
 {
-    /// <summary>What differs, in plain words; empty when the database holds what the files hold.</summary>
+    /// <summary>What differs, in plain words; empty when the database holds everything.</summary>
     public static IReadOnlyList<string> Differences(string path, DatabaseSources sources)
     {
         var files = sources.Repository;
@@ -95,7 +95,31 @@ public static class DatabaseVerifier
                     (await fromFiles).Municipalities.Select(m => (m.IstatCode, m)), fromDatabase.Municipalities.Select(m => (m.IstatCode, m)),
                     AppJsonContext.Default.MunicipalityScore, "record_file");
             }),
-            Part(async differences => CompareHistory(differences, sources, await Read(DatabaseReader.ScoreHistory), known)),
+            Part(async differences =>
+            {
+                var history = await Read(DatabaseReader.ScoreHistory);
+                if (sources.History is null)
+                {
+                    CompareHistory(differences, sources, history, known);
+                    return;
+                }
+
+                foreach (var (key, points) in sources.History.Values.Where(v => known.Contains(v.Key.IstatCode)))
+                {
+                    if (!history.TryGetValue(key, out var found) || !found.SequenceEqual(points))
+                    {
+                        differences.Add($"score history {key.IstatCode}: {key.Metric} is not the same in the database");
+                    }
+                }
+
+                // The changes of addresses that nothing lists any more are left out on purpose.
+                var listed = DatabaseBuilder.ListedUrls(files, sources.Discoveries);
+                var expected = sources.Changes.Where(c => c.Url is null || listed.Contains(c.Url)).ToList();
+                var changes = await Read(DatabaseReader.Changes);
+                Same(differences, "changes", "their number", expected.Count, changes.Count);
+                differences.AddRange(expected.Zip(changes).Where(p => (p.First.At, p.First.Entity, p.First.Url, p.First.Field, p.First.OldValue, p.First.NewValue) != (p.Second.At, p.Second.Entity, p.Second.Url, p.Second.Field, p.Second.OldValue, p.Second.NewValue))
+                    .Select(p => $"change of {p.First.At:yyyy-MM-dd HH:mm:ss}: {p.First.Entity} {p.First.Field} is not the same in the database"));
+            }),
         ];
         return Task.WhenAll(parts).GetAwaiter().GetResult().SelectMany(p => p).ToList();
     }
@@ -123,7 +147,7 @@ public static class DatabaseVerifier
             }
         }
 
-        differences.AddRange(expected.Keys.Select(key => $"{what} {key}: only in the files"));
+        differences.AddRange(expected.Keys.Select(key => $"{what} {key}: missing from the database"));
     }
 
     /// <summary>
@@ -173,7 +197,7 @@ public static class DatabaseVerifier
 
     private static bool IsEmptyObject(JsonElement value) => value.ValueKind == JsonValueKind.Object && !value.EnumerateObject().Any();
 
-    private static string Say(string field, string? file, string? database) => $"{field} is {Short(file)} in the files, {Short(database)} in the database";
+    private static string Say(string field, string? file, string? database) => $"{field} is {Short(file)}, but {Short(database)} in the database";
 
     private static string Short(string? value) => value is null ? "absent" : value.Length <= 80 ? value : value[..80] + "…";
 
