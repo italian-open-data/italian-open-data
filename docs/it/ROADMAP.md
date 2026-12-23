@@ -10,6 +10,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 | # | Traguardo | Stato |
 |---|---|---|
 | 1 | Raccogliere i dati, sempre | quasi fatto |
+| 1b | I dati pubblici oltre *Amministrazione trasparente*, a partire dagli orari degli autobus | da studiare |
 | 2 | Salvare i dati in modo che sia facile prenderli ed esplorarli | deciso, da costruire |
 | 3 | La pagina GitHub: ogni dato leggibile subito, a ogni aggiornamento | in parte fatto |
 | 4 | Il gioco: il comune come una città da gestire | idea |
@@ -28,6 +29,40 @@ che è cambiato. Vanno bene dati con errori e mancanze, purché ogni mancanza di
   Municipium, le ultime sconosciute) e i punti di qualità in PUNTI-APERTI.md (sezioni vuote).
 - **Fatto quando:** il workflow gira un mese senza fallimenti e ogni comune ha una lettura, o un motivo per
   cui non ce l'ha.
+
+## 1b. I dati pubblici oltre *Amministrazione trasparente*
+
+*Aggiunto il 2026-12-23.* Oggi gli adattatori cercano solo i 12 dati della categoria A. Gli altri 18 del catalogo
+(servizi, B; dati tenuti da altri enti, C) sono stati cercati al massimo a mano, nei tre comuni pilota. Molti non
+stanno affatto nel sito del comune: sono in fonti regionali o nazionali, dove una sola lettura copre molti comuni e
+non serve un adattatore per ogni piattaforma.
+
+**Prima: gli orari degli autobus (GTFS)**, B01 e B02.
+
+1. Misurare, prima di scrivere codice: quanti feed italiani elencano i cataloghi aperti (Mobility Database, portali
+   regionali, punto di accesso nazionale) e quanti comuni coprono.
+2. Assegnare ogni feed ai comuni in cui cadono le sue fermate (confini ISTAT). Si conservano il link, l'azienda, il
+   numero di fermate e la data: mai il feed.
+3. Distinguere gli autobus urbani dalle linee che passano soltanto: a un piccolo comune interessano entrambi.
+4. Poi il tempo reale (GTFS-Realtime), dove l'azienda lo pubblica.
+
+**Poi: che cos'altro si può raccogliere.** Uno studio, non un elenco di promesse. Per ogni candidato: chi lo tiene,
+se è aperto e con quale licenza, se un programma può leggerlo, quanti comuni copre, ogni quanto cambia, a chi serve
+e se contiene dati personali (in quel caso resta fuori).
+
+- *Già nel catalogo:* raccolta rifiuti, strutture comunali, parcheggi e ZTL, defibrillatori, eventi, Wi-Fi, mercati
+  (B03–B09); popolazione, bilanci, pagamenti SIOPE, rifiuti urbani, contratti pubblici, progetti finanziati,
+  risultati elettorali, consumo di suolo (C01–C09).
+- *Candidati nuovi, da verificare:* concorsi pubblici, scuole, farmacie e servizi sanitari, qualità dell'aria,
+  rischio di frane e alluvioni, luoghi della cultura, punti di ricarica per veicoli elettrici.
+
+**Da decidere:** se questi dati contano nel punteggio. Proposta: mostrati ma senza punteggio, quando non è il comune
+a tenerli; un feed non trovato non vuol dire che la colpa sia del comune, né che ci siano autobus.
+
+- **Fatto quando:** di ogni comune si sa se un feed GTFS lo copre, e ogni candidato ha un sì, un no o un "non ora"
+  con il suo motivo.
+
+Da dove viene l'idea: *Scenario: il comune virtuale* in [VISIONE.md](VISIONE.md).
 
 ## 2. Salvare i dati
 
