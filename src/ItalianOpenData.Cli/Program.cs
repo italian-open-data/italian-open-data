@@ -348,7 +348,7 @@ async Task<int> RunSurvey()
     var selected = MaxAge() is { } maxAge && istat is null
         ? Rotation.Select(
             candidates,
-            m => previousSurvey.GetValueOrDefault(m.IstatCode) is { } previous && !OnVendorSite(previous) ? previous.Attempt(platforms.Version, misread.Contains((m.IstatCode, previous.TransparencyPlatform ?? string.Empty))) : null,
+            m => previousSurvey.GetValueOrDefault(m.IstatCode) is { } previous && !OnVendorSite(previous) ? previous.Attempt(platforms.Version, misread.Contains((m.IstatCode, previous.TransparencyPlatform ?? string.Empty)) || NotOnItsPortal(previous)) : null,
             m => m.IstatCode,
             maxAge,
             now)
@@ -365,15 +365,22 @@ async Task<int> RunSurvey()
         return 2;
     }
 
+    // A page of the municipality once taken for the platform it only links, as the archive of the years before.
+    bool NotOnItsPortal(SurveyEntry entry) =>
+        platforms.Platforms.FirstOrDefault(p => p.Kind == PlatformKind.Transparency && p.Id == entry.TransparencyPlatform) is { Adapter: AdapterStatus.None, MatchHost.Count: > 0 } platform
+        && Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) && !platform.MatchesHost(url);
+
     // Taken for a municipality's section before the catalogue knew the vendor's site: to be done again at once.
     bool OnVendorSite(SurveyEntry entry) => Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) && platforms.IsVendorSite(url);
 
+    var records = RepositoryLoader.Load(root, new Diagnostics())?.Municipalities ?? [];
     var surveyOptions = new SurveyOptions
     {
         DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
         Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
         UserAgent = userAgent,
-        KnownTransparency = KnownTransparency(),
+        KnownTransparency = KnownTransparency(records.Select(m => (m.Info.IstatCode, m.Info.TransparencySection))),
+        Provinces = records.Where(m => m.Info.Province.Code is not null).ToDictionary(m => m.Info.IstatCode, m => m.Info.Province.Code!, StringComparer.Ordinal),
         OwnIndex = ownIndex,
     };
     var web = WebProviders();
@@ -393,14 +400,14 @@ async Task<int> RunSurvey()
 
 // The transparency addresses written in the municipalities' records. The home page of a portal written for several of them
 // ("https://servizionline.asmecal.it/") is none's own: their pages are below it, and the survey looks for them again.
-Dictionary<string, Uri> KnownTransparency()
+Dictionary<string, Uri> KnownTransparency(IEnumerable<(string IstatCode, string? Section)> records)
 {
     var known = new Dictionary<string, Uri>(StringComparer.Ordinal);
-    foreach (var m in RepositoryLoader.Load(root, new Diagnostics())?.Municipalities ?? [])
+    foreach (var (istatCode, section) in records)
     {
-        if (Uri.TryCreate(m.Info.TransparencySection, UriKind.Absolute, out var url) && url.Scheme is "http" or "https")
+        if (Uri.TryCreate(section, UriKind.Absolute, out var url) && url.Scheme is "http" or "https")
         {
-            known[m.Info.IstatCode] = url;
+            known[istatCode] = url;
         }
     }
 

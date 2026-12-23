@@ -31,6 +31,9 @@ public sealed class SurveyOptions
     /// </summary>
     public IReadOnlyDictionary<string, Uri> KnownTransparency { get; init; } = new Dictionary<string, Uri>();
 
+    /// <summary>The letters of the province of each municipality, by ISTAT code ("BT"): part of its reserved address.</summary>
+    public IReadOnlyDictionary<string, string> Provinces { get; init; } = new Dictionary<string, string>();
+
     /// <summary>
     /// DNS-over-HTTPS endpoint (JSON API) used to see where an unreachable website is hosted; null to skip.
     /// </summary>
@@ -110,7 +113,37 @@ public sealed partial class Surveyor
         return entry;
     }
 
+    /// <summary>Surveys a municipality; when its address turns out to be wrong, at the others it may have.</summary>
     public async Task<SurveyEntry> SurveyAsync(IpaMunicipality municipality, CancellationToken cancellationToken)
+    {
+        var entry = await SurveyAtAsync(municipality, cancellationToken);
+        if (!OfficialAddress.IsWrong(entry))
+        {
+            return entry;
+        }
+
+        var unreachable = EnumText.ToSnake(SurveyClass.WebsiteUnreachable);
+        var noLink = EnumText.ToSnake(SurveyClass.NoTransparencyLink);
+        var website = Uri.TryCreate(entry.Website, UriKind.Absolute, out var url) ? url : HtmlLinks.NormalizeWebsite(municipality.Website);
+        foreach (var other in OfficialAddress.Others(website, entry.Result != unreachable, municipality.Name, _options.Provinces.GetValueOrDefault(municipality.IstatCode)))
+        {
+            var found = await SurveyAtAsync(municipality with { Website = other.AbsoluteUri }, cancellationToken);
+            found.WebsiteListed = municipality.Website;
+            if (found.Result != unreachable && found.Result != noLink)
+            {
+                return found;
+            }
+
+            if (found.Result == noLink && entry.Result == unreachable)
+            {
+                entry = found; // a site without the link is better than none: the next address may have it
+            }
+        }
+
+        return entry;
+    }
+
+    private async Task<SurveyEntry> SurveyAtAsync(IpaMunicipality municipality, CancellationToken cancellationToken)
     {
         var entry = new SurveyEntry
         {
@@ -125,7 +158,7 @@ public sealed partial class Surveyor
         var website = HtmlLinks.NormalizeWebsite(municipality.Website);
         if (website is null)
         {
-            entry.Problem = "no usable website address in IndicePA";
+            entry.Problem = OfficialAddress.NoAddress;
             return entry;
         }
 
