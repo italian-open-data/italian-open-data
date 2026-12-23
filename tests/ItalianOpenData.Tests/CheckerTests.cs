@@ -184,6 +184,17 @@ public class CheckerTests
     }
 
     [Fact]
+    public async Task Nothing_is_asked_for_when_robots_txt_cannot_be_known()
+    {
+        var server = new FakeServer(r => r.RequestUri!.AbsolutePath == "/robots.txt" ? throw new HttpRequestException("reset") : Text("a;b\n1;2\n"));
+
+        var result = await Run(server, editions: ("2024", "https://e.org/24.csv", "CSV"));
+
+        Assert.Equal("network_error", result.State.Urls["https://e.org/24.csv"].Outcome);
+        Assert.Equal(["/robots.txt", "/robots.txt"], server.Requests.Select(r => r.RequestUri!.AbsolutePath));
+    }
+
+    [Fact]
     public async Task Stops_downloading_files_that_are_too_large()
     {
         var server = new FakeServer(_ => Text(new string('x', 5000)));

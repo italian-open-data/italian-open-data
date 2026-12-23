@@ -44,6 +44,58 @@ public class PoliteFetcherTests
         Assert.Equal("http://www.vendor.example/servizi/app/Home.aspx?Ce=x", page.FinalUrl!.AbsoluteUri);
     }
 
+    /// <summary>A site whose robots.txt fails some times before it answers, and a page the HTTP client itself was sent to another site for.</summary>
+    private sealed class Robots(int failures, string robots, string? sentTo = null) : HttpMessageHandler
+    {
+        private int _failures = failures;
+
+        public int Pages { get; private set; }
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            if (request.RequestUri!.AbsolutePath == "/robots.txt")
+            {
+                if (sentTo is null || request.RequestUri.Host == new Uri(sentTo).Host)
+                {
+                    return _failures-- > 0
+                        ? throw new HttpRequestException(HttpRequestError.ConnectionError, "reset")
+                        : Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(robots, Encoding.UTF8, "text/plain"), RequestMessage = request });
+                }
+
+                return Task.FromResult(new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request });
+            }
+
+            Pages++;
+            var final = sentTo is null ? request : new HttpRequestMessage(HttpMethod.Get, sentTo);
+            return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent("the page", Encoding.UTF8, "text/html"), RequestMessage = final });
+        }
+    }
+
+    private static Task<WebPage> Get(HttpMessageHandler handler) =>
+        new PoliteFetcher(new HttpClient(handler), new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }).GetAsync(new Uri("https://www.comune.esempio.bt.it/at"), CancellationToken.None);
+
+    [Theory]
+    [InlineData(1, "User-agent: *\nDisallow: /", false, true)] // asked again: it forbids
+    [InlineData(1, "User-agent: *\nDisallow: /admin/", true, false)]
+    [InlineData(2, "User-agent: *\nDisallow: /admin/", false, false)] // never known: not read, and not "forbidden"
+    public async Task Nothing_is_read_until_robots_txt_is_known(int failures, string robots, bool ok, bool forbidden)
+    {
+        var site = new Robots(failures, robots);
+        var page = await Get(site);
+        Assert.Equal((ok, forbidden, ok ? 1 : 0), (page.Ok, page.RobotsBlocked, site.Pages));
+        Assert.Equal(!ok && !forbidden, page.Problem?.StartsWith("connection refused or reset", StringComparison.Ordinal) ?? false);
+    }
+
+    [Theory]
+    [InlineData("User-agent: *\nDisallow: /", false)]
+    [InlineData("User-agent: *\nDisallow: /admin/", true)]
+    public async Task The_site_a_page_sends_to_has_rules_of_its_own(string robots, bool ok)
+    {
+        var page = await Get(new Robots(0, robots, "https://portale.example.it/esempio/trasparenza"));
+        Assert.Equal((ok, !ok, "portale.example.it"), (page.Ok, page.RobotsBlocked, page.FinalUrl!.Host));
+        Assert.Equal(ok ? "the page" : null, page.Html);
+    }
+
     [Fact]
     public async Task Stops_following_redirects_after_a_few()
     {

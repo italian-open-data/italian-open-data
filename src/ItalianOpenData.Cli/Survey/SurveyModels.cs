@@ -99,6 +99,19 @@ public sealed class SurveyEntry
     /// may, so the municipality is surveyed again as soon as the catalog changes, not when its entry gets old.
     /// </summary>
     public string? PlatformsVersion { get; set; }
+
+    /// <summary>Takes what another entry says of the section, its result included; the website stays.</summary>
+    public void TakeSection(SurveyEntry other)
+    {
+        Result = other.Result;
+        Problem = other.Problem;
+        TransparencyUrl = other.TransparencyUrl;
+        TransparencyDns = other.TransparencyDns;
+        TransparencyHttpStatus = other.TransparencyHttpStatus;
+        TransparencyPlatform = other.TransparencyPlatform;
+        TransparencyGenerator = other.TransparencyGenerator;
+        Adapter = other.Adapter;
+    }
 }
 
 public static class SurveyReasons

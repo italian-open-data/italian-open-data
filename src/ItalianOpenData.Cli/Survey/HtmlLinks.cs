@@ -165,6 +165,22 @@ public static partial class HtmlLinks
     /// <summary>A link whose text says "Amministrazione trasparente".</summary>
     public static bool IsTransparency(HtmlLink link) => TransparencyTextRegex().IsMatch(link.Text);
 
+    /// <summary>What a page says, its title included, without scripts and tags.</summary>
+    public static string VisibleText(string html) => WebUtility.HtmlDecode(TagRegex().Replace(ScriptRegex().Replace(html, " "), " "));
+
+    /// <summary>A link to the section by its text, or by an address with "amministrazione trasparente" in it.</summary>
+    public static bool IsTransparencySection(HtmlLink link) =>
+        IsTransparency(link) || SectionPathRegex().IsMatch(Uri.UnescapeDataString(link.Url.AbsolutePath));
+
+    /// <summary>The address of the section itself for a page deep inside it; null for any other page.</summary>
+    public static Uri? SectionAbove(Uri page) =>
+        SectionPathRegex().Match(page.AbsolutePath) is { Success: true } m && page.AbsolutePath[(m.Index + m.Length)..].Trim('/').Length > 0
+            ? new Uri(page, page.AbsolutePath[..(m.Index + m.Length)])
+            : null;
+
+    [GeneratedRegex(@"/amministrazione[-_ ]?trasparente(?=/|$)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex SectionPathRegex();
+
     /// <summary>Whether two hosts are the same site: with and without "www." they are.</summary>
     public static bool SameSite(string a, string b) => string.Equals(WithoutWww(a), WithoutWww(b), StringComparison.OrdinalIgnoreCase);
 
@@ -187,11 +203,11 @@ public static partial class HtmlLinks
     public static bool IsAlboPretorio(HtmlLink link)
     {
         var path = Uri.UnescapeDataString(link.Url.AbsolutePath);
-        var (inPath, inText) = (AlboRegex().IsMatch(path) || link.Url.Host.StartsWith("albo", StringComparison.OrdinalIgnoreCase), AlboRegex().IsMatch(link.Text));
+        var (inPath, inText) = (AlboRegex().IsMatch(path), AlboRegex().IsMatch(link.Text));
         var page = path.TrimEnd('/')[(path.TrimEnd('/').LastIndexOf('/') + 1)..];
         if (AlboRegex().IsMatch(page) || !TransparencyHrefRegex().IsMatch(page))
         {
-            return inPath || inText;
+            return inPath || inText || link.Url.Host.StartsWith("albo", StringComparison.OrdinalIgnoreCase);
         }
 
         return inPath ? inText || !TransparencyTextRegex().IsMatch(link.Text) : inText && !page.StartsWith("amministrazione", StringComparison.OrdinalIgnoreCase);
@@ -266,6 +282,6 @@ public static partial class HtmlLinks
     internal static string Text(string html) =>
         SpaceRegex().Replace(WebUtility.HtmlDecode(TagRegex().Replace(html, " ")), " ").Trim();
 
-    private static bool SamePage(Uri a, Uri b) =>
+    public static bool SamePage(Uri a, Uri b) =>
         string.Equals(a.GetLeftPart(UriPartial.Query).TrimEnd('/'), b.GetLeftPart(UriPartial.Query).TrimEnd('/'), StringComparison.OrdinalIgnoreCase);
 }

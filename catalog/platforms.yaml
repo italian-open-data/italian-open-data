@@ -20,7 +20,7 @@
 # whose robots.txt forbids everything else: robots.txt itself is public by definition.
 # The same id may appear once per kind (a vendor that makes both the website and the transparency section).
 # Add a platform when the survey reports an unknown one: that is the job that needs a person or the AI.
-version: "0.12"
+version: "0.13"
 platforms:
   # --- Amministrazione Trasparente ---
   - id: actagov
@@ -89,6 +89,31 @@ platforms:
     match_html: ['/portale/trasparenza/trasparenzaamministrativa', 'www.apsystems.it', 'WSDN_STEMMA']
     match_link: ['/portale/trasparenza/trasparenzaamministrativa.aspx']
     seen_in: Foggia, Manfredonia, Troia, Vico del Gargano, San Ferdinando di Puglia
+
+  - id: apkappa-trasparenza
+    name: APKAPPA, portal before Hypersic
+    kind: transparency
+    # trasparenza.apkappa.it/<comune>/: the server never answers cloud networks, robots.txt included. Closed, no adapter.
+    adapter: none
+    match_host: ['^trasparenza\.apkappa\.it$']
+    seen_in: Bubbio, Sessame, Vaglio Serra, Madone
+
+  - id: gismaster
+    name: GisMaster
+    kind: transparency
+    # trasparenza.gismaster.it/<comune>: the pages are drawn over a live connection to the server (Blazor Server) and hold
+    # nothing by themselves: neither addresses nor data a program could read. No adapter.
+    adapter: none
+    match_host: ['^trasparenza\.gismaster\.it$']
+    seen_in: Riva presso Chieri, Fraconalto
+
+  - id: kprt
+    name: Institutional portal at /sito/ (kprt-root)
+    kind: transparency
+    # <host>/sito/trasparenza: pages built by JavaScript from /kapi, which nearly all these sites forbid. No adapter.
+    adapter: none
+    match_html: ['<kprt-root']
+    seen_in: Striano, Conversano
 
   - id: parsec326
     name: Parsec 3.26
@@ -170,7 +195,7 @@ platforms:
     # The section kept on the site itself, /amministrazionetrasparente: pages built by JavaScript, contents from the site's
     # public API. No robots.txt. The version of Emilia-Romagna forbids /myportal/, where its contents are: closed.
     adapter: available
-    match_html: ['<title>myPortal |']
+    match_html: ['<title>myPortal |', '<title>myPortal</title>']
     seen_in: Treviso, Belluno, Bassano del Grappa, Thiene, Motta di Livenza, Corbola
 
   - id: dg-egov
@@ -359,6 +384,7 @@ platforms:
     # <comune>.e-pal.it/L190/ or /L190/ on the municipality's own host. robots.txt forbids every address with sort=,
     # activePage= or search=, and all the links of the menu carry them, even empty: closed to programs.
     adapter: none
+    match_link: ['/L190/']
     match_html: ['/L190/static/css/']
     seen_in: Castenaso, Campo nell'Elba, Olbia
 
