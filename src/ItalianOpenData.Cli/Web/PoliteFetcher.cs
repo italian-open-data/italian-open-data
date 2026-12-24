@@ -87,8 +87,15 @@ public sealed class PoliteFetcher
         }
 
         WebPage? first = null;
+        var silent = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (var attempt in attempts.DistinctBy(u => u.AbsoluteUri))
         {
+            var site = attempt.GetLeftPart(UriPartial.Authority);
+            if (silent.Contains(site))
+            {
+                continue; // it was just asked, twice, without an answer: another of its pages would be the same wait
+            }
+
             var page = await GetAsync(attempt, cancellationToken);
             if (page.Ok || page.RobotsBlocked)
             {
@@ -96,6 +103,10 @@ public sealed class PoliteFetcher
             }
 
             first ??= page;
+            if (page.Robots?.Problem is not null)
+            {
+                silent.Add(site);
+            }
         }
 
         return first!;
@@ -143,6 +154,12 @@ public sealed class PoliteFetcher
 
     private async Task<WebPage> SendAsync(Uri url, Func<HttpRequestMessage> make, CancellationToken cancellationToken, int? maxBytes = null, bool file = false)
     {
+        await _providers.LanesAsync(url); // whose server it is, to know whether it answers
+        if (_providers.IsSilent(url))
+        {
+            return NotAsked(url);
+        }
+
         var robots = await RobotsAsync(url, cancellationToken);
         if (Closed(url, robots) is { } closed)
         {
@@ -180,6 +197,11 @@ public sealed class PoliteFetcher
         return robots;
     }
 
+    private const string LeftAlone = "connection not tried: its server did not answer any of the last requests (left for the next run)";
+
+    /// <summary>The page in place of one that is not asked for, because its server has stopped answering.</summary>
+    private static WebPage NotAsked(Uri url) => new(false, url, null, null, LeftAlone, null, new RobotsInfo(RobotsTxt.AllowAll, null, null) { Problem = LeftAlone });
+
     /// <summary>The page in place of one we may not ask for; null when we may.</summary>
     private static WebPage? Closed(Uri url, RobotsInfo robots) =>
         robots.Problem is not null ? new WebPage(false, url, null, null, robots.Problem, null, robots)
@@ -209,6 +231,7 @@ public sealed class PoliteFetcher
 
             request.Headers.TryAddWithoutValidation("Accept-Language", "it-IT,it;q=0.9");
             using var response = await _client.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token);
+            _providers.Answered(url);
             var final = response.RequestMessage?.RequestUri ?? url;
             var status = (int)response.StatusCode;
             var server = ServerHeader(response);
@@ -250,10 +273,12 @@ public sealed class PoliteFetcher
         }
         catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
         {
+            _providers.Unanswered(url);
             return Final(new WebPage(false, url, null, null, $"no answer within {wait.TotalSeconds:0} s", null, robots));
         }
         catch (HttpRequestException ex)
         {
+            NoteFailure(url, ex);
             return Final(new WebPage(false, url, null, null, Describe(ex), null, robots));
         }
         catch (Exception ex) when (HttpText.IsUnreadable(ex))
@@ -266,6 +291,15 @@ public sealed class PoliteFetcher
         }
 
         static (WebPage, bool, TimeSpan?) Final(WebPage page) => (page, false, null);
+    }
+
+    /// <summary>A name that does not exist says nothing about any server.</summary>
+    private void NoteFailure(Uri url, HttpRequestException ex)
+    {
+        if (ex.HttpRequestError != HttpRequestError.NameResolutionError)
+        {
+            _providers.Unanswered(url);
+        }
     }
 
     public static string Describe(HttpRequestException ex)
@@ -351,6 +385,7 @@ public sealed class PoliteFetcher
             using var request = new HttpRequestMessage(HttpMethod.Get, new Uri(url, "/robots.txt"));
             request.Headers.TryAddWithoutValidation("User-Agent", _options.UserAgent);
             using var response = await _client.SendAsync(request, timeout.Token);
+            _providers.Answered(url);
             var server = ServerHeader(response);
             var mediaType = response.Content.Headers.ContentType?.MediaType;
             if (!response.IsSuccessStatusCode
@@ -364,10 +399,12 @@ public sealed class PoliteFetcher
         }
         catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
         {
+            _providers.Unanswered(url);
             return allowAll with { Problem = $"no answer within {wait.TotalSeconds:0} s" };
         }
         catch (HttpRequestException ex)
         {
+            NoteFailure(url, ex);
             return allowAll with { Problem = Describe(ex) };
         }
         catch (Exception ex) when (HttpText.IsUnreadable(ex))

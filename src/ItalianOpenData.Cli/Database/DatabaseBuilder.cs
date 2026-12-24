@@ -33,6 +33,8 @@ public sealed class DatabaseSources
 
     public IReadOnlyList<RunRow> Runs { get; init; } = [];
 
+    public IReadOnlyList<StepRow> Steps { get; init; } = [];
+
     /// <summary>The hash of the catalog and of the corrections (<see cref="IndexData.InputsKey"/>).</summary>
     public string? Inputs { get; init; }
 
@@ -174,6 +176,7 @@ public static class DatabaseBuilder
             WriteTransit(Table, sources.Transit, known, leftOut);
             WriteScores(Table, sources.Scores, known, leftOut);
             WriteRuns(Table("run", "id", "started_at", "finished_at", "source_commit"), sources.Runs);
+            WriteSteps(Table("run_step", "run_id", "step", "started_at", "finished_at", "due", "done", "failed", "left_alone"), sources.Steps);
             WriteScoreHistory(Table, sources.History, known);
             WriteChanges(Table, sources.Changes, known, datasets, urls);
 
@@ -435,6 +438,14 @@ public static class DatabaseBuilder
         foreach (var r in runs.OrderBy(r => r.Id))
         {
             run.Add(r.Id, r.StartedAt, r.FinishedAt, r.SourceCommit);
+        }
+    }
+
+    private static void WriteSteps(Rows step, IReadOnlyList<StepRow> steps)
+    {
+        foreach (var s in steps.OrderBy(s => s.RunId).ThenBy(s => s.StartedAt).ThenBy(s => s.Step, StringComparer.Ordinal))
+        {
+            step.Add(s.RunId, s.Step, s.StartedAt, s.FinishedAt, s.Due, s.Done, s.Failed, s.LeftAlone);
         }
     }
 

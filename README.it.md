@@ -74,7 +74,7 @@ revisione delle schede proposte dal programma. Le schede riviste da una persona 
 riscritte da un programma.
 
 Ogni passo ha un tempo massimo: finito quello non comincia niente di nuovo, e il giro avvia da sé il successivo,
-che continua subito (la pianificazione ogni 2 ore è la riserva: GitHub avvia in ritardo i giri pianificati quando è
+che continua subito (la pianificazione, ogni ora, è la riserva: GitHub avvia in ritardo i giri pianificati, o li salta, quando è
 carico). Un giro che non trova niente di dovuto finisce in un paio di minuti e non
 pubblica niente. Così nessun giro si avvicina al limite di tempo di GitHub, per quanti comuni ci siano: ciò che è dovuto
 viene letto appena lo è.

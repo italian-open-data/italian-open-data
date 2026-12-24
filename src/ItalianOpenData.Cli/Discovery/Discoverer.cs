@@ -82,16 +82,17 @@ public sealed partial class Discoverer
     /// <param name="stop">Checked before each municipality: once true, the rest are left for the next run.</param>
     public async Task<IReadOnlyList<MunicipalityDiscovery>> RunAsync(IEnumerable<SurveyEntry> entries, CancellationToken cancellationToken, Func<bool>? stop = null)
     {
-        static Uri? Address(SurveyEntry entry) => Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) ? url : null;
         var results = await LaneQueue.RunAsync(
             entries,
             entry => Address(entry) is { } url ? _web.Providers.LanesAsync(url) : Task.FromResult<IReadOnlyList<Lane>>([]),
             _options.MaxParallel,
             entry => DiscoverAndLogAsync(entry, cancellationToken),
-            skip: entry => Address(entry) is { } url && _web.Providers.IsRefusing(url),
+            skip: entry => Address(entry) is { } url && _web.Providers.IsLeftAlone(url),
             stop);
         return results.OrderBy(r => r.IstatCode, StringComparer.Ordinal).ToList();
     }
+
+    private static Uri? Address(SurveyEntry entry) => Uri.TryCreate(entry.TransparencyUrl, UriKind.Absolute, out var url) ? url : null;
 
     private async Task<MunicipalityDiscovery> DiscoverAndLogAsync(SurveyEntry entry, CancellationToken cancellationToken)
     {
@@ -194,6 +195,13 @@ public sealed partial class Discoverer
         {
             result.Datasets.Clear();
             result.Problem = "transparency section: HTTP 429 while reading it (the provider keeps asking to slow down); try again later";
+            return;
+        }
+
+        if (_web.Providers.IsSilent(root))
+        {
+            result.Datasets.Clear();
+            result.Problem = "transparency section: connection lost while reading it (its server stopped answering); try again later";
             return;
         }
 

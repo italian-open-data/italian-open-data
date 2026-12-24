@@ -27,7 +27,7 @@ index stays independent* in [VISION.md](VISION.md)).
 A GitHub Action that never stops: it surveys every municipality, discovers the datasets, checks the links and
 commits what changed. Data with errors and gaps is fine, as long as every gap says why.
 
-- **Done:** all of Italy (7,893 municipalities), workflow every 2 hours with self-dispatch, a reason for each item
+- **Done:** all of Italy (7,893 municipalities), workflow every hour with self-dispatch, a reason for each item
   not updated, files split under GitHub's limits.
 - **Left:** adapters for the platforms not read yet (ComuneWeb, Municipium,
   the last unknown ones) and the quality points in OPEN-POINTS.md (empty sections).
@@ -189,17 +189,30 @@ figures to watch and a list of things to try, one at a time.
   the section again, not by opening the old files again. So the requests saved on the files should go to the sections.
 - **With little to do, the time goes into sites that do not answer.** On 24 December the survey took 28 minutes of an update
   of 47: 174 of its 315 municipalities were unreachable, many of them waited for up to 25 seconds at each request.
+- **One silent server holds hundreds of sites.** On 24 December 1,422 municipalities did not answer the survey: 879 of them are on 12 servers,
+  where not one site answered. Of the 70 to 80 minutes some searches for documents took, all but the first 5 to 10 were spent on Halley's sites, which
+  cut our connections: over 900 municipalities asked one by one, and none read.
 - **There are holes.** In the update before, the survey closed almost no municipality for about 35 minutes, then went on.
-  Why is not known yet.
+  Very probably because of one portal (TINN): its requests ended one every 30 seconds, and the municipalities waiting for their turn on it held
+  every place.
+- **GitHub skips most of the scheduled starts:** from 21 to 24 December 3 or 4 a day out of 12, and up to 6 and a half hours without an update.
 - **Our own limits are not to be touched:** one request every 2 seconds per site, 3 at once per supplier, robots.txt. Faster
   means asking for fewer things and waiting less for nothing, never pressing harder on a server.
 
 ### What to try, in order
 
-1. **Write down the time of every step.** Each update saves in the database how much was due, read, changed and failed, and
-   how long every step and supplier took. Today this is only in the logs, which GitHub deletes after a while.
-2. **Remove the waits for nothing.** Understand the 35-minute hole; try the sites that never answer less often, and at the
-   end; do not let one supplier that asks to slow down keep the update open.
+1. **Write down the time of every step.** *Done on 24 December 2026:* the table `run_step` ([STORAGE.md](STORAGE.md)) has, for each
+   step, its length and how much was due, read, failed and left alone. Left: the same by supplier.
+2. **Remove the waits for nothing.** *First part done on 24 December 2026, to be confirmed by the updates:*
+   - a server that leaves 10 requests in a row without an answer is not asked again until the next update. It is tried again every time, on
+     other sites of its own: when it comes back, all its municipalities are read at once. On the logs of the last updates the
+     search for documents would have gone from 70–80 minutes to about 10–15, the survey to about half;
+   - the municipalities that wait for a slow portal no longer take the places of the others;
+   - a site that has just failed to answer is not asked for another of its pages;
+   - the update is scheduled every hour instead of every two, because GitHub skips many starts. If the empty hours stay, look for a
+     start that does not depend on GitHub's schedule.
+
+   Left: Tuscany's timetable, 6 and a half minutes of download every week during which nothing else goes on.
 3. **Learn when each dataset comes out.** From the dates of the new editions: how often each section really changes, by
    dataset and by supplier. It takes some weeks of history. Then read the sections when something is expected (the payment
    times after each quarter, the budgets in spring), and the quiet ones less.
@@ -249,7 +262,7 @@ for buses, in real time.
 - **To decide:** load the data in memory or from a database. One municipality weighs a few hundred KB: a file
   per municipality is enough for the game, and SQLite in the browser (sql.js, DuckDB-Wasm) for queries across
   municipalities.
-- Real time (GTFS-RT) cannot come from GitHub Actions (every 2 hours at best): it needs a server (see below).
+- Real time (GTFS-RT) cannot come from GitHub Actions (every hour at best): it needs a server (see below).
 - **Extra, to weigh last:** the weather, shown in the same game style (rain, sun, snow over the city). It would come
   from an open weather source, still to choose, read live by the game and not stored in the index.
 

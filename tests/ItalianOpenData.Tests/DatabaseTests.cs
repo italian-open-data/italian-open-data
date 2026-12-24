@@ -249,12 +249,13 @@ public sealed class DatabaseTests : IDisposable
         Assert.Equal(["071020|bus|10|3|1"], Query("SELECT * FROM transit_service"));
         using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
         {
-            using var drop = new SqliteCommand("DROP TABLE transit_service; DROP TABLE transit_feed", connection);
+            using var drop = new SqliteCommand("DROP TABLE transit_service; DROP TABLE transit_feed; DROP TABLE run_step", connection);
             drop.ExecuteNonQuery();
         }
 
         using var older = DatabaseReader.Open(DatabasePath);
         Assert.Empty(DatabaseReader.Transit(older).Feeds);
+        Assert.Empty(DatabaseReader.Steps(older));
     }
 
     private DatabaseResult Build(DatabaseSources sources) => DatabaseBuilder.Build(sources, DatabasePath, Now);

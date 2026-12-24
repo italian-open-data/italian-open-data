@@ -139,7 +139,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 
 | Tabella | Che cosa contiene |
 |---|---|
-| `meta`, `run` | La versione di schema, metodo e catalogo; gli aggiornamenti fatti |
+| `meta`, `run`, `run_step` | La versione di schema, metodo e catalogo; gli aggiornamenti fatti, e quanto è durato ogni passo |
 | `region`, `province`, `municipality` | I luoghi, con popolazione, sito e servizi |
 | `dataset` | Una copia del catalogo dei 30 dati attesi |
 | `survey` | L'ultimo censimento di ogni comune: piattaforma, e se un programma può leggerla |
@@ -164,6 +164,10 @@ Un dato senza riga in `record` è ancora da verificare: i modelli vuoti sparisco
 
 Una riga appartiene a un aggiornamento, in `run`; quelle di prima del passaggio non ne hanno. Un aggiornamento senza
 `finished_at` si è fermato a metà: ciò che aveva pubblicato resta.
+
+`run_step` dice dove va il tempo di un aggiornamento, dal 24 dicembre 2026: per ogni passo che ha imparato qualcosa, quando è
+iniziato e finito, quanto era dovuto, quanto è stato fatto, quanto di questo non ha avuto risposta, e quanto è stato lasciato
+stare perché il fornitore rifiuta o non risponde. Un passo che non trova niente da fare non lascia righe.
 
 ### Orari degli autobus
 

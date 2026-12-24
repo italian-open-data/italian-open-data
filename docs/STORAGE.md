@@ -139,7 +139,7 @@ comment on every table that needs one. The program builds the database from that
 
 | Table | What it holds |
 |---|---|
-| `meta`, `run` | The versions of schema, method and catalog; the updates made |
+| `meta`, `run`, `run_step` | The versions of schema, method and catalog; the updates made, and how long each step took |
 | `region`, `province`, `municipality` | The places, with population, website and services |
 | `dataset` | A copy of the catalog of the 30 expected datasets |
 | `survey` | The last survey of each municipality: its platform, and whether a program may read it |
@@ -163,6 +163,10 @@ Every check updates `link.last_checked_at`; `change` gets a row only when someth
 
 A row belongs to an update, in `run`; the ones from before the switch have none. An update with no `finished_at` stopped
 halfway: what it had published stays.
+
+`run_step` says where the time of an update goes, since 24 December 2026: for each step that learned something, when it began and
+ended, how much was due, how much was done, how much of it had no answer, and how much was left alone because its provider refuses
+or does not answer. A step that finds nothing to do leaves no row.
 
 ### Bus timetables
 

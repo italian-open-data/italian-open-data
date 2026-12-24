@@ -110,6 +110,7 @@ if (root is null || !File.Exists(Path.Combine(root, RepoPaths.CatalogFile)))
 // Whole seconds: keeps timestamps in the committed files short and the diffs readable.
 var now = DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds());
 var today = DateOnly.FromDateTime(now.UtcDateTime);
+StepCount? counted = null; // what the command had to read, for the table run_step
 if (options.TryGetValue("today", out var todayOption))
 {
     if (!DateOnly.TryParseExact(todayOption, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out today))
@@ -228,6 +229,7 @@ IndexData? Load()
 // A command on the database: read it, do the work, save it if something changed. The work that fails saves nothing.
 async Task<int> Update(Func<IndexData, Task<int>> work, bool last = false, Func<IndexData, int>? then = null)
 {
+    counted = null;
     long? run = null;
     if (options.TryGetValue("run", out var number))
     {
@@ -250,8 +252,10 @@ async Task<int> Update(Func<IndexData, Task<int>> work, bool last = false, Func<
         return result;
     }
 
+    // What `run` measures here is its part of the links: the scores and the site come after.
+    var step = new StepRow(0, command == "run" ? "check" : command, now, Clock(), counted?.Due, counted?.Done, counted?.Failed, counted?.LeftAlone);
     var path = DatabasePath();
-    if (index.Save(path, today, now, Clock(), options.GetValueOrDefault("commit"), run, last || run is null) is { } saved)
+    if (index.Save(path, today, now, Clock(), options.GetValueOrDefault("commit"), run, last || run is null, step) is { } saved)
     {
         PrintSaved(path, saved);
     }
@@ -315,7 +319,8 @@ async Task<int> Check(IndexData index)
 
     var summary = string.Join(", ", result.OutcomeCounts.OrderBy(c => c.Key).Select(c => $"{c.Value} {EnumText.ToSnake(c.Key)}"));
     Console.WriteLine($"check: {result.UrlsChecked} links checked ({(summary.Length == 0 ? "none" : summary)}); {result.UrlsChanged} changed since last run");
-    ReportLeft("check", "links", result.UrlsDue - result.UrlsChecked, result.UrlsRefused);
+    var failed = result.OutcomeCounts.Where(c => c.Key is Outcome.NetworkError or Outcome.Timeout or Outcome.ServerError).Sum(c => c.Value);
+    ReportStep("check", "links", new StepCount(result.UrlsDue, result.UrlsChecked, failed, result.UrlsRefused));
     return 0;
 }
 
@@ -409,12 +414,16 @@ async Task<int> RunSurvey(IndexData index)
         KnownTransparency = KnownTransparency(index.Repository),
         Provinces = index.Repository.Municipalities.Where(m => m.Info.Province.Code is not null).ToDictionary(m => m.Info.IstatCode, m => m.Info.Province.Code!, StringComparer.Ordinal),
         OwnIndex = ownIndex,
+        LastTransparency = previousSurvey.Values
+            .Select(e => (e.IstatCode, Url: Uri.TryCreate(e.TransparencyUrl, UriKind.Absolute, out var url) ? url : null))
+            .Where(e => e.Url is not null)
+            .ToDictionary(e => e.IstatCode, e => e.Url!, StringComparer.Ordinal),
     };
     var web = WebProviders();
     var surveyor = new Surveyor(client, platforms, surveyOptions, Clock, Console.Out, web);
     var entries = await surveyor.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
     var done = entries.Select(e => e.IstatCode).ToHashSet(StringComparer.Ordinal);
-    ReportLeft("survey", "municipalities", selected.Count - entries.Count, selected.Count(m => !done.Contains(m.IstatCode) && HtmlLinks.NormalizeWebsite(m.Website) is { } url && web.IsRefusing(url)));
+    ReportStep("survey", "municipalities", new StepCount(selected.Count, entries.Count, entries.Count(e => Reasons.IsTemporary(e.Attempt().Reason)), selected.Count(m => !done.Contains(m.IstatCode) && surveyor.IsLeftAlone(m))));
 
     index.Survey = SurveyWriter.Merge(index.Survey, entries, platforms, now);
     index.Changed |= entries.Count > 0;
@@ -563,7 +572,7 @@ async Task<int> RunDiscover(IndexData index)
 
     var results = await discoverer.RunAsync(selected, CancellationToken.None, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow));
     var done = results.Select(r => r.IstatCode).ToHashSet(StringComparer.Ordinal);
-    ReportLeft("discover", "municipalities", selected.Count - results.Count, selected.Count(e => !done.Contains(e.IstatCode) && web.Providers.IsRefusing(new Uri(e.TransparencyUrl!))));
+    ReportStep("discover", "municipalities", new StepCount(selected.Count, results.Count, results.Count(r => Reasons.IsTemporary(r.Attempt().Reason)), selected.Count(e => !done.Contains(e.IstatCode) && web.Providers.IsLeftAlone(new Uri(e.TransparencyUrl!)))));
     index.Discoveries = DiscoveryWriter.Merge(index.Discoveries, results, sections.Version, now);
     index.Changed |= results.Count > 0;
     if (!index.Excerpt)
@@ -621,7 +630,7 @@ async Task<int> RunTransit(IndexData index)
 
         var map = MunicipalityMap.Parse(boundaries.Content);
         read = await new TransitIndexer(web, Clock, Console.Out).RunAsync(due, index.Transit, map, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow), CancellationToken.None);
-        ReportLeft("transit", "bus timetables", due.Count - read.Count, 0);
+        ReportStep("transit", "bus timetables", new StepCount(due.Count, read.Count, read.Count(f => Reasons.IsTemporary(Reasons.Parse(f.Reason))), 0));
     }
 
     var merged = TransitIndexer.Merge(catalog, index.Transit, read);
@@ -678,16 +687,17 @@ int RunApply(IndexData index)
 
 // Says what a step did not reach. Only the work the time was not enough for starts another run at once: a provider that asks to
 // slow down would answer the same, run after run, so its sites wait for the schedule.
-void ReportLeft(string step, string what, int left, int refused)
+void ReportStep(string step, string what, StepCount count)
 {
-    if (refused > 0)
+    counted = count;
+    if (count.LeftAlone > 0)
     {
-        Console.WriteLine($"{step}: {refused} {what} left in peace: their provider keeps answering \"too many requests\"");
+        Console.WriteLine($"{step}: {count.LeftAlone} {what} left in peace: their provider keeps answering \"too many requests\", or does not answer at all");
     }
 
-    if (left > refused)
+    if (count.Due - count.Done - count.LeftAlone is > 0 and var left)
     {
-        Console.WriteLine($"{step}: time budget spent: the other {left - refused} {what} due come first next time");
+        Console.WriteLine($"{step}: time budget spent: the other {left} {what} due come first next time");
         Console.WriteLine(WorkLeft());
     }
 }

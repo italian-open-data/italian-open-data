@@ -13,7 +13,8 @@ public sealed record Lane(string Key, int Capacity);
 /// sites are one server, or one domain, and reading "many sites at once" would fall on a single provider. So a request
 /// passes through three queues: its host (one at a time), its domain and its server (a few at a time each).
 /// It also remembers who asked us to slow down (HTTP 429): that provider is left in peace, and, if it insists, until the
-/// next run. One instance per run, shared by everything that reads the web in it.
+/// next run. The same for a server that has stopped answering: it is not waited for again at each of its sites.
+/// One instance per run, shared by everything that reads the web in it.
 /// </summary>
 public sealed class Providers(ProviderOptions? options = null)
 {
@@ -23,6 +24,7 @@ public sealed class Providers(ProviderOptions? options = null)
     private readonly ConcurrentDictionary<string, DateTimeOffset> _pausedUntil = new(StringComparer.OrdinalIgnoreCase);
     private readonly SemaphoreSlim _resolving = new(32); // thousands of hosts at the start of a run: not all questions at once
     private readonly ConcurrentDictionary<string, bool> _refusing = new(StringComparer.OrdinalIgnoreCase);
+    private readonly ConcurrentDictionary<string, int> _unanswered = new(StringComparer.OrdinalIgnoreCase);
 
     /// <summary>The queues of an address: always host, domain and server in this order, so that two requests never wait for each other.</summary>
     public Task<IReadOnlyList<Lane>> LanesAsync(Uri url) => _lanes.GetOrAdd(url.Host, FindLanesAsync);
@@ -52,6 +54,37 @@ public sealed class Providers(ProviderOptions? options = null)
 
     /// <summary>True when the provider kept answering "too many requests" after the pauses: nothing more is asked of it in this run.</summary>
     public bool IsRefusing(Uri url) => _refusing.ContainsKey(DomainOf(url.Host));
+
+    /// <summary>
+    /// True when the last requests to the domain, or to the server, were all without an answer (<see cref="ProviderOptions.SilentAfter"/>):
+    /// one server that is down, or that cuts our connections, holds hundreds of sites, each waited for up to a minute and a half.
+    /// </summary>
+    public bool IsSilent(Uri url) => SharedLanes(url).Any(lane => _unanswered.GetValueOrDefault(lane) >= _options.SilentAfter);
+
+    /// <summary>Nothing more is asked of this provider in this run: it refuses, or it does not answer.</summary>
+    public bool IsLeftAlone(Uri url) => IsRefusing(url) || IsSilent(url);
+
+    /// <summary>The site gave an answer, whatever it was: its server is there.</summary>
+    public void Answered(Uri url)
+    {
+        foreach (var lane in SharedLanes(url))
+        {
+            _unanswered[lane] = 0;
+        }
+    }
+
+    /// <summary>No answer from the site: the connection failed or the time ran out.</summary>
+    public void Unanswered(Uri url)
+    {
+        foreach (var lane in SharedLanes(url))
+        {
+            _unanswered.AddOrUpdate(lane, 1, (_, before) => before + 1);
+        }
+    }
+
+    /// <summary>The domain, and the server once the DNS said it.</summary>
+    private IEnumerable<string> SharedLanes(Uri url) =>
+        _lanes.TryGetValue(url.Host, out var lanes) && lanes.IsCompletedSuccessfully ? lanes.Result.Skip(1).Select(l => l.Key) : [$"domain {DomainOf(url.Host)}"];
 
     /// <summary>
     /// The provider answered "too many requests" for the <paramref name="attempt"/>-th time (from 0) to one request.
@@ -188,6 +221,12 @@ public sealed class ProviderOptions
 
     /// <summary>A provider that asks (Retry-After) to wait longer than this is left for the next run.</summary>
     public TimeSpan LongestPause { get; init; } = TimeSpan.FromMinutes(5);
+
+    /// <summary>
+    /// Requests in a row without an answer after which a provider is left for the next run. On 24 December 2026 twelve
+    /// servers held 879 unreachable sites and not one that answered.
+    /// </summary>
+    public int SilentAfter { get; init; } = 10;
 
     /// <summary>Finds the server behind a host; null: only hosts and domains are told apart.</summary>
     public Func<string, Task<string?>>? Resolve { get; init; }

@@ -83,6 +83,80 @@ public class SurveyorTests
         Assert.Equal(["110001"], entries.Select(e => e.IstatCode));
     }
 
+    /// <summary>Every connection fails.</summary>
+    private sealed class Down : HttpMessageHandler
+    {
+        public int Requests;
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            Interlocked.Increment(ref Requests);
+            throw new HttpRequestException(HttpRequestError.ConnectionError, "reset");
+        }
+    }
+
+    [Fact]
+    public async Task Of_the_many_sites_of_a_server_that_is_down_only_a_few_are_tried()
+    {
+        var server = new Down();
+        using var client = new HttpClient(server);
+        var providers = new Providers(new ProviderOptions { Resolve = _ => Task.FromResult<string?>("192.0.2.7") });
+        var municipalities = Enumerable.Range(10, 30).Select(i => new IpaMunicipality($"1100{i}", "Primo", "c_a", $"https://www.sito{i}.it/")).ToList();
+        var surveyor = new Surveyor(client, Catalog(), new SurveyOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero, DnsOverHttps = null },
+            () => new DateTimeOffset(2026, 12, 24, 0, 0, 0, TimeSpan.Zero), TextWriter.Null, providers);
+
+        var entries = await surveyor.RunAsync(municipalities, CancellationToken.None);
+
+        // Three at a time until ten requests failed; the others have no failure to remember, and come first next time.
+        Assert.InRange(entries.Count, 3, 8);
+        Assert.InRange(server.Requests, 10, 16);
+        Assert.All(municipalities.Where(m => entries.All(e => e.IstatCode != m.IstatCode)), m => Assert.True(surveyor.IsLeftAlone(m)));
+    }
+
+    /// <summary>Home pages that link one portal, whose vendor takes its time; it notes in which order the home pages were asked for.</summary>
+    private sealed class SlowPortal : HttpMessageHandler
+    {
+        public List<string> Homes { get; } = [];
+
+        protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            var (host, path) = (request.RequestUri!.Host, request.RequestUri.AbsolutePath);
+            if (path == "/robots.txt")
+            {
+                return new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request };
+            }
+
+            if (host.EndsWith("lento.it", StringComparison.Ordinal))
+            {
+                await Task.Delay(100, cancellationToken);
+                return new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent("<html><body>portale</body></html>"), RequestMessage = request };
+            }
+
+            lock (Homes)
+            {
+                Homes.Add(host);
+            }
+
+            var portal = host.StartsWith("www.cliente", StringComparison.Ordinal) ? "https://portale.lento.it/trasparenza" : $"https://{host}/trasparenza";
+            return new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent($"<html><body><a href=\"{portal}\">Amministrazione trasparente</a></body></html>"), RequestMessage = request };
+        }
+    }
+
+    [Fact]
+    public async Task The_municipalities_of_a_slow_portal_do_not_take_every_place()
+    {
+        var server = new SlowPortal();
+        using var client = new HttpClient(server);
+        var slow = Enumerable.Range(0, 8).Select(i => new IpaMunicipality($"11000{i}", "Cliente", "c_a", $"https://www.cliente{i}.it/")).ToList();
+        var surveyor = new Surveyor(client, Catalog(), new SurveyOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero, DnsOverHttps = null, MaxParallel = 4, LastTransparency = slow.ToDictionary(m => m.IstatCode, _ => new Uri("https://portale.lento.it/trasparenza")) },
+            () => new DateTimeOffset(2026, 12, 24, 0, 0, 0, TimeSpan.Zero), TextWriter.Null);
+
+        var entries = await surveyor.RunAsync([.. slow, new IpaMunicipality("110020", "Altro", "c_b", "https://www.altro.it/")], CancellationToken.None);
+
+        Assert.Equal(9, entries.Count);
+        Assert.Contains("www.altro.it", server.Homes.Take(3)); // last in the list, and in the first group: two of the portal at a time
+    }
+
     private const string Portal = "https://sol.example.net/portale/trasparenza/trasparenzaamministrativa.aspx";
 
     private const string MyPortal = """<html><head><title>myPortal | Comune</title></head><body><script src="/build.js"></script></body></html>""";

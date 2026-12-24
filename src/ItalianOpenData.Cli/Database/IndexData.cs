@@ -51,6 +51,8 @@ public sealed class IndexData
 
     public required List<RunRow> Runs { get; init; }
 
+    public required List<StepRow> Steps { get; init; }
+
     /// <summary>The date the scores refer to, and when they were computed.</summary>
     public required (DateOnly Date, DateTimeOffset Time) ScoredOn { get; set; }
 
@@ -89,7 +91,7 @@ public sealed class IndexData
         var transit = Read(DatabaseReader.Transit);
         var history = Read(DatabaseReader.ScoreHistory);
         var changes = Read(DatabaseReader.Changes);
-        var rest = Read(c => (Runs: DatabaseReader.Runs(c), ScoredOn: DatabaseReader.ScoredOn(c), Excerpt: DatabaseReader.Meta(c, ExcerptKey), Inputs: DatabaseReader.Meta(c, InputsKey), Method: DatabaseReader.Meta(c, "method_version")));
+        var rest = Read(c => (Runs: DatabaseReader.Runs(c), Steps: DatabaseReader.Steps(c), ScoredOn: DatabaseReader.ScoredOn(c), Excerpt: DatabaseReader.Meta(c, ExcerptKey), Inputs: DatabaseReader.Meta(c, InputsKey), Method: DatabaseReader.Meta(c, "method_version")));
         Task.WhenAll(repository, survey, discoveries, links, transit, history, changes, rest).GetAwaiter().GetResult();
 
         var known = new Known(repository.Result, survey.Result, discoveries.Result, links.Result);
@@ -100,6 +102,7 @@ public sealed class IndexData
             History = new ScoreHistory { Values = history.Result },
             Changes = changes.Result,
             Runs = rest.Result.Runs,
+            Steps = rest.Result.Steps,
             ScoredOn = rest.Result.ScoredOn,
             Excerpt = rest.Result.Excerpt is not null,
             Changed = rest.Result.Inputs != inputs || rest.Result.Method != Scorer.MethodVersion,
@@ -132,7 +135,8 @@ public sealed class IndexData
     /// </summary>
     /// <param name="run">The number of the update this save belongs to; without one, the save is an update of its own.</param>
     /// <param name="finished">Whether the update ends with this save.</param>
-    public DatabaseResult? Save(string path, DateOnly today, DateTimeOffset startedAt, DateTimeOffset now, string? commit = null, long? run = null, bool finished = true)
+    /// <param name="step">The step that ends with this save; its update is <paramref name="run"/>.</param>
+    public DatabaseResult? Save(string path, DateOnly today, DateTimeOffset startedAt, DateTimeOffset now, string? commit = null, long? run = null, bool finished = true, StepRow? step = null)
     {
         var open = run is null ? null : Runs.FirstOrDefault(r => r.Id == run);
         if (!Changed && today == ScoredOn.Date && !(finished && open is { FinishedAt: null }))
@@ -147,6 +151,10 @@ public sealed class IndexData
         Changes.AddRange(ChangeLog.Between(_saved, known, id, now));
         Runs.RemoveAll(r => r.Id == id);
         Runs.Add(new RunRow(id, open?.StartedAt ?? startedAt, finished || run is null ? now : null, commit));
+        if (step is not null)
+        {
+            Steps.Add(step with { RunId = id });
+        }
 
         var result = DatabaseBuilder.Build(
             new DatabaseSources
@@ -160,6 +168,7 @@ public sealed class IndexData
                 History = History,
                 Changes = Changes,
                 Runs = Runs,
+                Steps = Steps,
                 SourceCommit = commit,
                 Inputs = _inputs,
                 Excerpt = Excerpt,

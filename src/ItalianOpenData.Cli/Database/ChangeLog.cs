@@ -11,6 +11,17 @@ namespace ItalianOpenData.Database;
 /// <summary>One update, as in the table <c>run</c>.</summary>
 public sealed record RunRow(long Id, DateTimeOffset StartedAt, DateTimeOffset? FinishedAt, string? SourceCommit);
 
+/// <summary>
+/// One step of an update that learned something, as in the table <c>run_step</c>: how long it took and what it did, to see where the
+/// time goes. The counts are null for a step that counts nothing.
+/// </summary>
+/// <param name="Failed">Of those done, the ones without an answer, or with an error of the server.</param>
+/// <param name="LeftAlone">Of those due, the ones not asked for because their provider refuses or does not answer.</param>
+public sealed record StepRow(long RunId, string Step, DateTimeOffset StartedAt, DateTimeOffset FinishedAt, int? Due, int? Done, int? Failed, int? LeftAlone);
+
+/// <summary>What a step had to read and what became of it (<see cref="StepRow"/>).</summary>
+public sealed record StepCount(int Due, int Done, int Failed, int LeftAlone);
+
 /// <summary>One row of the table <c>change</c>, with the address instead of its number.</summary>
 public sealed record ChangeRow(
     long? RunId, DateTimeOffset At, string Entity, string? IstatCode, string? DatasetId, string? Url, string Field, string? OldValue, string? NewValue);

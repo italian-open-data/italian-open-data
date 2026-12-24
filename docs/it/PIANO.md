@@ -277,7 +277,7 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 
 | Workflow | Quando | Cosa fa |
 |---|---|---|
-| `update.yml` | ogni 2 ore al minuto 17 + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` due volte, `iod run --max-age 7 --max-age-stable 30 --budget 40` → pubblica il database dopo ogni passo lungo e il sito alla fine, solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
+| `update.yml` | ogni ora al minuto 17 (GitHub ne fa partire solo alcuni) + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` due volte, `iod run --max-age 7 --max-age-stable 30 --budget 40` → pubblica il database dopo ogni passo lungo e il sito alla fine, solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
 | `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate`, e una prova sul database pubblicato |
 | `site.yml` | a ogni push su `main` che cambia codice, catalogo o correzioni + avvio manuale | `iod site` → pubblica il sito, dall'ultimo database (nessuna richiesta ai siti dei comuni) |
 
@@ -285,7 +285,8 @@ Cortesia verso i server della PA: `User-Agent` che nomina il progetto e il link 
 rispetto di `robots.txt`; al massimo **una richiesta ogni 2 secondi per sito**, al massimo **3 insieme
 allo stesso fornitore** (stesso dominio, o stesso server: centinaia di siti comunali possono essere una macchina sola);
 un fornitore che risponde "troppe richieste" (429) viene lasciato in pace per 30 secondi, poi 2 minuti, o quanto
-chiede, e se insiste i suoi siti aspettano il prossimo giro programmato (non ne fanno partire un altro subito); richieste condizionali; file tenuti in memoria solo per
+chiede, e se insiste i suoi siti aspettano il prossimo giro programmato (non ne fanno partire un altro subito); a un server che lascia 10 richieste di
+fila senza risposta non si chiede più niente fino al giro dopo; richieste condizionali; file tenuti in memoria solo per
 calcolare l'hash.
 
 **Rotazione.** Nessun giro legge tutto l'indice. Ogni passo prende ciò che è stato aggiornato da più tempo (ciò

@@ -342,11 +342,23 @@ public static class DatabaseReader
         Rows(connection, "SELECT id, started_at, finished_at, source_commit FROM run ORDER BY id")
             .Select(r => new RunRow(r.Long(0), r.TimeOrNull(1)!.Value, r.TimeOrNull(2), r.TextOrNull(3))).ToList();
 
+    private static bool HasTable(SqliteConnection connection, string table)
+    {
+        using var command = new SqliteCommand("SELECT count(*) FROM sqlite_schema WHERE type = 'table' AND name = $name", connection);
+        command.Parameters.AddWithValue("$name", table);
+        return (long)command.ExecuteScalar()! > 0;
+    }
+
+    /// <summary>Empty for a database made before the steps were written down.</summary>
+    public static List<StepRow> Steps(SqliteConnection connection) =>
+        !HasTable(connection, "run_step") ? [] :
+        Rows(connection, "SELECT run_id, step, started_at, finished_at, due, done, failed, left_alone FROM run_step ORDER BY run_id, started_at, step")
+            .Select(r => new StepRow(r.Long(0), r.Text(1), r.TimeOrNull(2)!.Value, r.TimeOrNull(3)!.Value, r.IntOrNull(4), r.IntOrNull(5), r.IntOrNull(6), r.IntOrNull(7))).ToList();
+
     /// <summary>Empty for a database made before the bus timetables.</summary>
     public static TransitFile Transit(SqliteConnection connection)
     {
-        using var command = new SqliteCommand("SELECT count(*) FROM sqlite_schema WHERE type = 'table' AND name = 'transit_feed'", connection);
-        if ((long)command.ExecuteScalar()! == 0)
+        if (!HasTable(connection, "transit_feed"))
         {
             return new TransitFile();
         }

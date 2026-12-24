@@ -68,7 +68,8 @@ public sealed class IndexDataTests : IDisposable
         index.Links = new StateFile { Urls = { [Budget] = new UrlState { Url = Budget, Outcome = "timeout", FirstSeenAt = Now, LastCheckedAt = later, Sha256 = "aa" } } };
         index.Repository = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), Program("A01", "2027", Budget)));
         index.Changed = true;
-        index.Save(DatabasePath, Today, later, later, run: 77, finished: false);
+        var step = new StepRow(0, "survey", later, later.AddMinutes(9), Due: 5, Done: 3, Failed: 1, LeftAlone: 2);
+        index.Save(DatabasePath, Today, later, later, run: 77, finished: false, step: step);
 
         var saved = Load();
         Assert.Equal(
@@ -76,12 +77,14 @@ public sealed class IndexDataTests : IDisposable
             saved.Changes.Skip(before).Select(c => $"{c.Entity} {c.DatasetId} {c.Field}:{c.OldValue}>{c.NewValue}").Order(StringComparer.Ordinal));
         Assert.All(saved.Changes.Skip(before), c => Assert.Equal((77, later, "071020"), (c.RunId, c.At, c.IstatCode)));
         Assert.Null(saved.Runs.Single(r => r.Id == 77).FinishedAt);
+        Assert.Equal([step with { RunId = 77 }], saved.Steps);
 
         // The last command of the update closes it, even when it learned nothing; what was written stays.
         Assert.NotNull(saved.Save(DatabasePath, Today, later.AddHours(1), later.AddHours(2), run: 77, finished: true));
         var closed = Load();
         Assert.Equal((later, later.AddHours(2)), (closed.Runs.Single(r => r.Id == 77).StartedAt, closed.Runs.Single(r => r.Id == 77).FinishedAt!.Value));
         Assert.Equal(saved.Changes, closed.Changes);
+        Assert.Equal(saved.Steps, closed.Steps);
     }
 
     [Fact]

@@ -27,7 +27,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 Una GitHub Action che non si ferma mai: censisce ogni comune, scopre i dati, controlla i link e salva quello
 che è cambiato. Vanno bene dati con errori e mancanze, purché ogni mancanza dica perché.
 
-- **Fatto:** tutta Italia (7.893 comuni), workflow ogni 2 ore che si rilancia da solo, un motivo per ogni dato
+- **Fatto:** tutta Italia (7.893 comuni), workflow ogni ora che si rilancia da solo, un motivo per ogni dato
   non aggiornato, file divisi sotto i limiti di GitHub.
 - **Resta:** adattatori per le piattaforme non ancora lette (ComuneWeb,
   Municipium, le ultime sconosciute) e i punti di qualità in PUNTI-APERTI.md (sezioni vuote).
@@ -191,17 +191,30 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
   rileggendo la sezione, non riaprendo i file vecchi. Quindi le richieste risparmiate sui file devono andare alle sezioni.
 - **Quando c'è poco da fare, il tempo se ne va nei siti che non rispondono.** Il 24 dicembre il censimento ha preso 28 dei 47
   minuti di un aggiornamento: 174 dei suoi 315 comuni erano irraggiungibili, molti attesi fino a 25 secondi a ogni richiesta.
+- **Un server muto tiene fermi centinaia di siti.** Il 24 dicembre 1.422 comuni non rispondevano al censimento: 879 stanno su 12 server,
+  dove non ha risposto nemmeno un sito. Dei 70–80 minuti di alcune ricerche dei documenti, tutti meno i primi 5–10 se ne andavano nei siti di
+  Halley, che chiude le nostre connessioni: oltre 900 comuni provati uno per uno, e nessuno letto.
 - **Ci sono buchi.** Nell'aggiornamento prima, il censimento non ha chiuso quasi nessun comune per circa 35 minuti, poi ha
-  ripreso. Non si sa ancora perché.
+  ripreso. Molto probabilmente per un solo portale (TINN): le sue richieste finivano una ogni 30 secondi, e i comuni in attesa del proprio turno
+  occupavano tutti i posti.
+- **GitHub salta la maggior parte delle partenze programmate:** dal 21 al 24 dicembre 3 o 4 al giorno su 12, e fino a 6 ore e mezza senza nessun aggiornamento.
 - **I nostri limiti non si toccano:** una richiesta ogni 2 secondi per sito, 3 insieme per fornitore, robots.txt. Più veloci
   vuol dire chiedere meno cose e aspettare meno a vuoto, mai premere di più su un server.
 
 ### Che cosa provare, in ordine
 
-1. **Scrivere il tempo di ogni passo.** Ogni aggiornamento salva nel database quanto era dovuto, letto, cambiato e fallito, e
-   quanto ci hanno messo ogni passo e ogni fornitore. Oggi sta solo nei log, che GitHub dopo un po' cancella.
-2. **Togliere le attese a vuoto.** Capire il buco di 35 minuti; provare meno spesso, e per ultimi, i siti che non rispondono
-   mai; non lasciare che un solo fornitore che chiede di rallentare tenga aperto l'aggiornamento.
+1. **Scrivere il tempo di ogni passo.** *Fatto il 24 dicembre 2026:* la tabella `run_step` ([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md)) dice, per
+   ogni passo, quanto è durato e quanto era dovuto, letto, fallito e lasciato stare. Resta: lo stesso per fornitore.
+2. **Togliere le attese a vuoto.** *Prima parte fatta il 24 dicembre 2026, da confermare con gli aggiornamenti:*
+   - a un server che lascia 10 richieste di fila senza risposta non si chiede più niente fino all'aggiornamento dopo. Si riprova ogni volta, su
+     altri suoi siti: quando torna, si leggono subito tutti i suoi comuni. Sui log degli ultimi aggiornamenti la ricerca dei
+     documenti sarebbe passata da 70–80 minuti a circa 10–15, il censimento a circa la metà;
+   - i comuni che aspettano un portale lento non occupano più i posti degli altri;
+   - a un sito che non ha appena risposto non si chiede un'altra sua pagina;
+   - l'aggiornamento è programmato ogni ora invece che ogni due, perché GitHub salta molte partenze. Se le ore vuote restano, serve
+     una partenza che non dipenda dagli orari di GitHub.
+
+   Resta: l'orario della Toscana, 6 minuti e mezzo di download ogni settimana durante i quali non va avanti altro.
 3. **Imparare quando esce ogni dato.** Dalle date delle edizioni nuove: ogni quanto cambia davvero una sezione, per dato e per
    fornitore. Serve qualche settimana di storia. Poi leggere le sezioni quando si aspetta qualcosa (i tempi di pagamento dopo
    ogni trimestre, i bilanci in primavera), e meno quelle ferme.
@@ -249,7 +262,7 @@ periodicamente e, per gli autobus, in tempo reale.
 - Legge i file del traguardo 2, mai le fonti direttamente.
 - **Da decidere:** dati in memoria o da database. Un comune pesa poche centinaia di KB: un file per comune
   basta al gioco, e SQLite nel browser (sql.js, DuckDB-Wasm) per le ricerche tra più comuni.
-- Il tempo reale (GTFS-RT) non può venire dalle GitHub Actions (al massimo ogni 2 ore): serve un server (vedi
+- Il tempo reale (GTFS-RT) non può venire dalle GitHub Actions (al massimo ogni ora): serve un server (vedi
   sotto).
 - **Extra, da valutare per ultimo:** il meteo, mostrato nello stesso stile di gioco (pioggia, sole, neve sulla
   città). Verrebbe da una fonte meteo aperta, ancora da scegliere, letta dal gioco in diretta e non salvata

@@ -83,7 +83,7 @@ public sealed class CheckResult
     /// <summary>Links due in this run (all of them without rotation): more than <see cref="UrlsChecked"/> when the budget ran out.</summary>
     public int UrlsDue { get; init; }
 
-    /// <summary>Of the links due and not checked, those of providers that kept asking to slow down.</summary>
+    /// <summary>Of the links due and not checked, those of providers that kept asking to slow down, or did not answer.</summary>
     public int UrlsRefused { get; init; }
 
     public int UrlsChanged { get; init; }
@@ -94,7 +94,7 @@ public sealed class CheckResult
 /// <summary>
 /// Checks every URL referenced by the dataset records. Hosts are visited in parallel (a few at a time),
 /// but each host sees one request at a time with a pause in between, each provider a few (<see cref="Providers"/>), and
-/// robots.txt is respected. A provider that keeps asking to slow down is left for the next run.
+/// robots.txt is respected. A provider that keeps asking to slow down, or does not answer, is left for the next run.
 /// Files are only held in memory to compute their hash and inspect their content: nothing is saved.
 /// </summary>
 public sealed class Checker
@@ -196,7 +196,7 @@ public sealed class Checker
             host => _providers.LanesAsync(new Uri(host.Key)),
             Math.Max(1, _options.MaxParallelHosts),
             host => CheckHostAsync(host.Key, host.ToList(), declared, previous, cancellationToken),
-            skip: host => _providers.IsRefusing(new Uri(host.Key)),
+            skip: host => _providers.IsLeftAlone(new Uri(host.Key)),
             stop: Rotation.Stop(_options.Deadline, _clock)).ConfigureAwait(false);
         var results = checkedHosts.SelectMany(r => r).ToDictionary(r => r.Url, r => r.Result, StringComparer.Ordinal);
 
@@ -212,7 +212,7 @@ public sealed class Checker
             State = state,
             UrlsChecked = results.Count,
             UrlsDue = selected.Count,
-            UrlsRefused = selected.Count(url => !results.ContainsKey(url) && _providers.IsRefusing(new Uri(url))),
+            UrlsRefused = selected.Count(url => !results.ContainsKey(url) && _providers.IsLeftAlone(new Uri(url))),
             UrlsChanged = changed,
             OutcomeCounts = counts,
         };
@@ -252,7 +252,7 @@ public sealed class Checker
         foreach (var url in urls)
         {
             var uri = new Uri(url);
-            if (stop() || _providers.IsRefusing(uri))
+            if (stop() || _providers.IsLeftAlone(uri))
             {
                 break; // the time budget is spent, or the provider wants to be left in peace: the rest waits for the next run
             }
@@ -308,6 +308,7 @@ public sealed class Checker
             using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
             timeout.CancelAfter(_options.Timeout);
             using var response = await _client.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token).ConfigureAwait(false);
+            _providers.Answered(request.RequestUri!);
             if (!response.IsSuccessStatusCode)
             {
                 return RobotsTxt.AllowAll;
@@ -318,6 +319,7 @@ public sealed class Checker
         }
         catch (Exception ex) when ((ex is HttpRequestException or TaskCanceledException || Web.HttpText.IsUnreadable(ex)) && !cancellationToken.IsCancellationRequested)
         {
+            _providers.Unanswered(new Uri(authority));
             return null;
         }
     }
@@ -369,6 +371,7 @@ public sealed class Checker
         try
         {
             using var response = await _client.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token).ConfigureAwait(false);
+            _providers.Answered(uri);
             var status = (int)response.StatusCode;
             var finalUrl = response.RequestMessage?.RequestUri?.ToString();
             var etagHeader = response.Headers.ETag?.ToString();
@@ -419,10 +422,12 @@ public sealed class Checker
         }
         catch (TaskCanceledException) when (!cancellationToken.IsCancellationRequested)
         {
+            _providers.Unanswered(uri);
             return new FetchResult(Outcome.Timeout, null, null, null, null, null, null, $"no answer within {_options.Timeout.TotalSeconds:0} s");
         }
         catch (HttpRequestException ex)
         {
+            _providers.Unanswered(uri);
             var detail = ex.InnerException?.Message ?? ex.Message;
             return new FetchResult(Outcome.NetworkError, (int?)ex.StatusCode, null, null, null, null, null, detail);
         }

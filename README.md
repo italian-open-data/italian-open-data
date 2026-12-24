@@ -73,7 +73,7 @@ reads every municipality on that platform), a dataset the adapter did not recogn
 the records the program proposed. Records reviewed by a person are never rewritten by a program.
 
 Each step has a time budget: it starts nothing new once it is spent, and the run starts the next one itself,
-which continues at once (the schedule every 2 hours is the fallback: GitHub starts scheduled runs late when busy). A run that finds nothing due ends in a couple of minutes and publishes nothing. So no
+which continues at once (the schedule, every hour, is the fallback: GitHub starts scheduled runs late, or skips them, when busy). A run that finds nothing due ends in a couple of minutes and publishes nothing. So no
 run gets near GitHub's time limit, however many municipalities there are: work is read as soon as it is due.
 
 A failure is tried again after a wait that depends on its reason: 1 hour for a server that did not answer

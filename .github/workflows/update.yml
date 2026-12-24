@@ -1,4 +1,4 @@
-# The update, always on. It starts every 2 hours and reads only what is due:
+# The update, always on. It starts every hour and reads only what is due:
 #
 #   never read          first (a province just added)
 #   read and fine       again when it gets old: survey and discover every 30 days, links every 7 days
@@ -33,7 +33,7 @@ name: Update
 
 on:
   schedule:
-    - cron: "17 */2 * * *" # every 2 hours at minute 17, off the busy :00 minute
+    - cron: "17 * * * *" # every hour at minute 17, off the busy :00 minute; GitHub starts only some of them
   workflow_dispatch:
     inputs:
       province:
@@ -60,8 +60,8 @@ permissions:
 # Never two runs writing at the same time. GitHub keeps at most one run waiting: the next one starts as soon as this
 # one ends, and the others scheduled meanwhile are dropped (they would read the same things).
 #
-# GitHub starts scheduled runs late, or not at all, when it is busy (on the first night: 2 hours late, and half of
-# them never started). So a run that leaves work starts the next one itself (last step), up to 24 in a row; the
+# GitHub starts scheduled runs late, or not at all, when it is busy (from 21 to 24 December 2026, with one every 2 hours: 3 or 4
+# a day out of 12, and up to 6 and a half hours without any; so now it is asked every hour). So a run that leaves work starts the next one itself (last step), up to 24 in a row; the
 # schedule is the fallback.
 concurrency:
   group: data
@@ -342,7 +342,7 @@ jobs:
     if: failure()
     runs-on: ubuntu-latest
     steps:
-      # One open issue for failures, with a comment per failed run: with a run every 2 hours, an issue per run
+      # One open issue for failures, with a comment per failed run: with a run every hour, an issue per run
       # would bury the first one.
       - name: Open or update an issue
         env:

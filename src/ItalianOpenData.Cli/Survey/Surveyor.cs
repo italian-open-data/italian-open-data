@@ -31,6 +31,9 @@ public sealed class SurveyOptions
     /// </summary>
     public IReadOnlyDictionary<string, Uri> KnownTransparency { get; init; } = new Dictionary<string, Uri>();
 
+    /// <summary>The transparency address found by the last survey (ISTAT code → address): whose turn a municipality will have to wait for.</summary>
+    public IReadOnlyDictionary<string, Uri> LastTransparency { get; init; } = new Dictionary<string, Uri>();
+
     /// <summary>The letters of the province of each municipality, by ISTAT code ("BT"): part of its reserved address.</summary>
     public IReadOnlyDictionary<string, string> Provinces { get; init; } = new Dictionary<string, string>();
 
@@ -75,12 +78,34 @@ public sealed partial class Surveyor
     {
         var entries = await LaneQueue.RunAsync(
             municipalities,
-            m => HtmlLinks.NormalizeWebsite(m.Website) is { } url ? _web.Providers.LanesAsync(url) : Task.FromResult<IReadOnlyList<Lane>>([]),
+            LanesAsync,
             _options.MaxParallel,
             m => SurveyAndLogAsync(m, cancellationToken),
-            skip: m => HtmlLinks.NormalizeWebsite(m.Website) is { } url && _web.Providers.IsRefusing(url),
+            skip: IsLeftAlone,
             stop);
         return entries.OrderBy(e => e.IstatCode, StringComparer.Ordinal).ToList();
+    }
+
+    /// <summary>Whether a municipality waits for the next run because its site, or the vendor's portal it leads to, refuses or does not answer.</summary>
+    public bool IsLeftAlone(IpaMunicipality municipality) =>
+        (HtmlLinks.NormalizeWebsite(municipality.Website) is { } website && _web.Providers.IsLeftAlone(website))
+        || (_options.LastTransparency.GetValueOrDefault(municipality.IstatCode) is { } portal && _web.Providers.IsLeftAlone(portal));
+
+    /// <summary>
+    /// The queues of the site and those of the portal it led to last time, which is asked right after: 60 municipalities of
+    /// a vendor that wants 30 seconds between two requests took every place and waited for each other, half an hour with nothing
+    /// else read. On the portal's queues one more than its requests, so that the next is ready when a turn is free.
+    /// </summary>
+    private async Task<IReadOnlyList<Lane>> LanesAsync(IpaMunicipality municipality)
+    {
+        var lanes = HtmlLinks.NormalizeWebsite(municipality.Website) is { } website ? await _web.Providers.LanesAsync(website) : [];
+        if (_options.LastTransparency.GetValueOrDefault(municipality.IstatCode) is not { } portal)
+        {
+            return lanes;
+        }
+
+        var after = await _web.Providers.LanesAsync(portal);
+        return [.. lanes, .. after.Where(l => lanes.All(o => o.Key != l.Key)).Select(l => l with { Capacity = l.Capacity + 1 })];
     }
 
     private async Task<SurveyEntry> SurveyAndLogAsync(IpaMunicipality m, CancellationToken cancellationToken)

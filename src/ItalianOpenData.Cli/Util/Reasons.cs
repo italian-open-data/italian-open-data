@@ -83,6 +83,9 @@ public static partial class Reasons
 
     public static bool IsFailure(Reason reason) => reason != Reason.Ok;
 
+    /// <summary>The site did not answer, or not with what it has: nothing is learned about it.</summary>
+    public static bool IsTemporary(Reason reason) => reason is Reason.RateLimited or Reason.ServerError or Reason.Unreachable or Reason.Incomplete;
+
     public static Remedy RemedyOf(Reason reason, int failures) => reason switch
     {
         Reason.Ok => Remedy.None,
@@ -103,7 +106,7 @@ public static partial class Reasons
     {
         TimeSpan? first = reason switch
         {
-            Reason.RateLimited or Reason.ServerError or Reason.Unreachable or Reason.Incomplete => TimeSpan.FromHours(1),
+            _ when IsTemporary(reason) => TimeSpan.FromHours(1),
             Reason.AntiBot or Reason.Refused => TimeSpan.FromHours(6),
             Reason.NotFound => TimeSpan.FromDays(1),
             _ => null,

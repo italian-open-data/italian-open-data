@@ -19,6 +19,19 @@ CREATE TABLE run (
   source_commit TEXT
 );
 
+-- Where the time of an update goes: one row for each step that learned something.
+CREATE TABLE run_step (
+  run_id      INTEGER NOT NULL REFERENCES run,
+  step        TEXT NOT NULL,                    -- survey, discover, apply, transit, check
+  started_at  TEXT NOT NULL,
+  finished_at TEXT NOT NULL,                    -- the end of the work: saving the database comes after
+  due         INTEGER,                          -- municipalities or links to read; null for a step that counts nothing
+  done        INTEGER,
+  failed      INTEGER,                          -- of those done: no answer, or an error of the server
+  left_alone  INTEGER,                          -- of those due: not asked for, their provider refuses or does not answer
+  PRIMARY KEY (run_id, started_at, step)
+) WITHOUT ROWID;
+
 -- ---- Places and catalog ----
 
 CREATE TABLE region (

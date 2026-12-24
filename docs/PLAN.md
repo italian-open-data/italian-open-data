@@ -264,7 +264,7 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` twice, `iod run --max-age 7 --max-age-stable 30 --budget 40` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
+| `update.yml` | every hour at minute 17 (GitHub starts only some of them) + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` twice, `iod run --max-age 7 --max-age-stable 30 --budget 40` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate`, and a try on the published database |
 | `site.yml` | every push to `main` that changes code, catalog or corrections + manual start | `iod site` → publish the site, from the latest database (no request to municipal websites) |
 
@@ -272,7 +272,8 @@ Politeness towards public servers: a `User-Agent` naming the project and linking
 `robots.txt` respected; at most **one request every 2 seconds per host**, at most **3 at once to the
 same provider** (same domain, or same server: hundreds of municipal sites can be one machine); a provider that answers
 "too many requests" (429) is left in peace for 30 seconds, then 2 minutes, or as long as it asks, and if it insists its
-sites wait for the next scheduled run (they do not start another one at once); conditional requests; files held in memory only to compute the hash.
+sites wait for the next scheduled run (they do not start another one at once); a server that leaves 10 requests in a row
+without an answer is not asked again until the next run; conditional requests; files held in memory only to compute the hash.
 
 **Rotation.** No run reads the whole index. Each step takes what was refreshed longest ago (what was never read
 comes first), leaves out what was refreshed within its `--max-age` (stretched or shortened by up to 15%, always the same for each

@@ -168,4 +168,68 @@ public class ProvidersTests
         Assert.Equal((4, 2, 2), (result.UrlsDue, result.UrlsChecked, result.UrlsRefused));
         Assert.Equal(3, server.Requested.Count(u => u.Contains("vendor", StringComparison.Ordinal)));
     }
+
+    /// <summary>A server where no site of "down.it" answers, and all the others do; it counts the requests.</summary>
+    private sealed class PartlyDown : HttpMessageHandler
+    {
+        public ConcurrentQueue<string> Requested { get; } = [];
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            Requested.Enqueue(request.RequestUri!.AbsoluteUri);
+            return request.RequestUri.Host.Contains("down", StringComparison.Ordinal)
+                ? throw new HttpRequestException(HttpRequestError.ConnectionError, "reset")
+                : Task.FromResult(new HttpResponseMessage(request.RequestUri.AbsolutePath == "/robots.txt" ? HttpStatusCode.NotFound : HttpStatusCode.OK) { Content = new StringContent("<html></html>"), RequestMessage = request });
+        }
+    }
+
+    [Fact]
+    public async Task A_server_that_never_answers_is_not_waited_for_at_each_of_its_sites()
+    {
+        var server = new PartlyDown();
+        var providers = new Providers(new ProviderOptions { SilentAfter = 4, Resolve = host => Task.FromResult<string?>(host.Contains("down", StringComparison.Ordinal) ? "192.0.2.7" : "192.0.2.8") });
+        var web = new PoliteFetcher(new HttpClient(server), new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero }, providers);
+
+        // Sites of different domains on one server: two requests each (robots.txt, twice).
+        var pages = new List<WebPage>();
+        foreach (var name in new[] { "a", "b", "c", "d" })
+        {
+            pages.Add(await web.GetAsync(new Uri($"https://www.down-{name}.it/"), CancellationToken.None));
+        }
+
+        var other = await web.GetAsync(new Uri("https://www.comune.a.to.it/"), CancellationToken.None);
+
+        Assert.All(pages, p => Assert.Equal(Util.Reason.Unreachable, Util.Reasons.OfRequest(p.Status, p.Problem)));
+        Assert.Equal(4, server.Requested.Count(u => u.Contains("down", StringComparison.Ordinal))); // c and d were not asked
+        Assert.True(other.Ok);
+        Assert.True(providers.IsLeftAlone(new Uri("https://www.down-c.it/")));
+        Assert.False(providers.IsLeftAlone(new Uri("https://www.comune.a.to.it/")));
+    }
+
+    [Fact]
+    public void One_answer_is_enough_to_go_on_asking()
+    {
+        var providers = new Providers(new ProviderOptions { SilentAfter = 3 });
+        var site = new Uri("https://a.vendor.it/");
+        providers.Unanswered(site);
+        providers.Unanswered(site);
+        providers.Answered(new Uri("https://b.vendor.it/"));
+        providers.Unanswered(site);
+        providers.Unanswered(site);
+
+        Assert.False(providers.IsSilent(site));
+
+        providers.Unanswered(site);
+        Assert.True(providers.IsSilent(new Uri("https://c.vendor.it/")));
+    }
+
+    [Fact]
+    public async Task The_root_of_a_site_that_just_did_not_answer_is_not_asked_again()
+    {
+        var server = new PartlyDown();
+
+        await Fetcher(server).GetBestAsync(new Uri("https://www.down.it/it/home"), tryRoot: true, CancellationToken.None);
+
+        Assert.Equal(2, server.Requested.Count); // robots.txt, twice, instead of four times
+    }
 }
