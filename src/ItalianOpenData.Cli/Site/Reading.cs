@@ -89,12 +89,18 @@ public sealed class Reading
     /// <summary>The last time the tool tried: the transparency section if it got there, the survey otherwise.</summary>
     public DateTimeOffset? At { get; init; }
 
-    /// <summary>Datasets of category A found, and how many are expected.</summary>
+    /// <summary>Datasets of category A found, and how many were looked for.</summary>
     public required int Found { get; init; }
 
     public required int Expected { get; init; }
 
-    /// <summary>Whether every dataset of category A was found.</summary>
+    /// <summary>
+    /// Datasets of category A that entered the catalog after the last reading: they are looked for at the next one, and
+    /// until then they say nothing of the municipality, for or against.
+    /// </summary>
+    public int Waiting { get; init; }
+
+    /// <summary>Whether every dataset of category A looked for was found.</summary>
     public bool IsComplete => Expected > 0 && Found == Expected;
 
     /// <summary>
@@ -132,7 +138,8 @@ public sealed class Reading
         var states = m.Datasets.Select(d => d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
             ? hasValidBuses ? DatasetState.Available : DatasetState.Expired
             : StateOf(d, findings.GetValueOrDefault(d.Id))).ToList();
-        var mandatory = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
+        var all = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
+        var mandatory = findings.Count == 0 ? all : all.Where(d => d.Status != "to_verify" || d.RecordFile is not null || findings.ContainsKey(d.Id)).ToList();
         var found = mandatory.Count(d => d.Status == "published");
         var sure = mandatory.Count > 0 && mandatory.All(d => d.Status is "published" or "missing");
         var read = found > 0 || mandatory.Any(d => findings.ContainsKey(d.Id));
@@ -193,6 +200,7 @@ public sealed class Reading
             _hasValidBuses = hasValidBuses,
             Found = found,
             Expected = mandatory.Count,
+            Waiting = all.Count - mandatory.Count,
             InRankings = sure && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
         };
     }
@@ -260,9 +268,9 @@ public sealed class Reading
 
     public static string Explain(ReadingGroup group) => group switch
     {
-        ReadingGroup.Full => L.T("a sure answer, found or missing, for all the 12 mandatory datasets", "una risposta certa, trovato o mancante, per tutti i 12 dati obbligatori"),
-        ReadingGroup.Partial => L.T("for some of the 12 datasets we do not know yet", "per alcuni dei 12 dati non lo sappiamo ancora"),
-        ReadingGroup.AlmostNothing => L.T("0 to 2 datasets found out of 12; our reader may have missed some", "da 0 a 2 dati trovati su 12; al nostro lettore può essere sfuggito qualcosa"),
+        ReadingGroup.Full => L.T("a sure answer, found or missing, for every mandatory dataset we looked for", "una risposta certa, trovato o mancante, per ogni dato obbligatorio cercato"),
+        ReadingGroup.Partial => L.T("for some of the datasets we looked for we do not know yet", "per alcuni dei dati cercati non lo sappiamo ancora"),
+        ReadingGroup.AlmostNothing => L.T("at most 2 datasets found; our reader may have missed some", "al massimo 2 dati trovati; al nostro lettore può essere sfuggito qualcosa"),
         ReadingGroup.Blocked => L.T("robots.txt, access denied, anti-bot page, too many requests", "robots.txt, accesso negato, pagina anti-bot, troppe richieste"),
         ReadingGroup.NoAnswer => L.T("the site does not answer our servers, or its address leads nowhere", "il sito non risponde ai nostri server, o l'indirizzo non porta a nulla"),
         _ => L.T("in the queue, or on a platform we cannot read yet", "in coda, o su una piattaforma che non sappiamo ancora leggere"),

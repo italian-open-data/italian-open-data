@@ -58,7 +58,8 @@ il titolo anche in italiano (`title_it`):
 
 - **A — Trasparenza obbligatoria** (d.lgs. 33/2013): bilancio di previsione, rendiconto, pagamenti,
   tempestività dei pagamenti, sovvenzioni, personale, patrimonio, opere pubbliche, pianificazione
-  del territorio, informazioni ambientali, PIAO.
+  del territorio, informazioni ambientali, PIAO; dal 2026-12-24 anche indicatori di bilancio, costi dei servizi, debiti verso
+  i fornitori, premi al personale, canoni di locazione, società partecipate e relazione anticorruzione.
 - **B — Dati di servizio** (non obbligatori, ad alto valore per i cittadini): orari e fermate del
   trasporto pubblico (GTFS) e posizioni in tempo reale (GTFS-RT), raccolta rifiuti, strutture
   comunali, parcheggi e ZTL, defibrillatori, eventi, Wi-Fi pubblico, mercati.

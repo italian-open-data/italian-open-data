@@ -13,6 +13,9 @@ public class TitleParserTests
     [InlineData("Bilancio di previsione 2025-2027", "2025")]
     [InlineData("conto_del_bilancio_uscite_tabellare_2025", "2025")]
     [InlineData("Delibera C.C. n. 12 del 30/04/2025 - Approvazione rendiconto 2024", "2024")]
+    [InlineData("Ammontare complessivo dei debiti al 31.12.2025", "2025")]
+    [InlineData("Stock_del_debito_al_31/12/2024", "2024")]
+    [InlineData("Dotazione organica 2024 al 31.12.2025", "2024")]
     public void Reads_years(string title, string expected)
     {
         Assert.Equal(expected, TitleParser.Period(title, PeriodKind.Year)?.ToString());
@@ -28,6 +31,9 @@ public class TitleParserTests
     [InlineData("Pagamenti trimestre 1 2023", "2023-Q1")]
     [InlineData("Dati pagamenti luglio-settembre 2025", "2025-Q3")]
     [InlineData("_indicatore_di_tempestività_dei_pagamenti_2025_3_t_37919504.pdf", "2025-Q3")]
+    [InlineData("Ammontare dei debiti al 30/6/2026", "2026-Q2")]
+    [InlineData("Debiti al 31.12.2025", "2025-Q4")]
+    [InlineData("Debiti al 31-03-2026", "2026-Q1")]
     public void Reads_quarters(string title, string expected)
     {
         Assert.Equal(expected, TitleParser.Period(title, PeriodKind.Quarter)?.ToString());

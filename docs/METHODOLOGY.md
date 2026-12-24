@@ -99,7 +99,8 @@ The [rankings page](https://italian-open-data.github.io/italian-open-data/rankin
 fairness rules above:
 
 - it ranks the **category A score** only: the datasets every municipality must publish in
-  "Amministrazione Trasparente", so every municipality is measured on the same list;
+  "Amministrazione Trasparente", so every municipality is measured on the same list. A dataset added to the catalog after
+  the last reading of a municipality says nothing of it, for or against, until the next one, within 30 days;
 - a municipality enters when its low or high score speaks of what it publishes, and not of our reading or of a
   closed door: **a sure answer for every category A dataset** (`published` or `missing`), **every file checked** and
   **at least half of them open**. The others keep their score, and the

@@ -94,21 +94,21 @@ Where the idea comes from: *Scenario: the virtual municipality* in [VISION.md](V
 
 ## 1c. The other mandatory data: a plan before adding them
 
-*Added on 2026-12-24, after the [study](DATA-STUDY.md). Proposed; nothing is built yet.*
+*Added on 2026-12-24, after the [study](DATA-STUDY.md). The first group of data is built.*
 
 **What is missing.** The law's 95 obligations do not become 95 datasets: many are parts of the same one, and 39 stay out or
-come from a national database. We have 12; the study tried 23 more. So the goal is **35 mandatory datasets**, in seven themes,
+come from a national database. We had 12, and since 2026-12-24 we have 19; the study tried 23 more than the first 12. So the goal is **35 mandatory datasets**, in seven themes,
 plus the local services.
 
 | Theme | We have | To add |
 |---|---|---|
-| Budget and payments | Budget (A01), accounts (A02), payments (A03), payment times (A04) | Budget indicators, debts to suppliers, cost of each service |
+| Budget and payments | Budget (A01), accounts (A02), payments (A03), payment times (A04), budget indicators (A13), cost of each service (A14), debts to suppliers (A19) | – |
 | Grants and services | Grants (A05) | Criteria for grants, service charter, types of procedure |
-| Staff | Headcount and cost (A06), absences (A07) | Non-permanent staff, local agreements, bonuses, job competitions, performance |
+| Staff | Headcount and cost (A06), absences (A07), bonuses (A15) | Non-permanent staff, local agreements, job competitions, performance |
 | Organisation | PIAO (A12) | Statute and by-laws, organisation chart |
-| Assets and companies | Real estate (A08) | Rents, companies and controlled bodies |
+| Assets and companies | Real estate (A08), rents (A16), companies (A17) | The other controlled bodies |
 | Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
-| Checks | – | Anti-corruption report, transparency check, auditors' reports, Court of Auditors, access requests, catalogue of data |
+| Checks | Anti-corruption report (A18) | Transparency check, auditors' reports, Court of Auditors, access requests, catalogue of data |
 | Local services | Buses (B01) | Waste, pharmacies, schools and the others of category B; see the study for who holds them |
 
 Apart from these: the yearly report on traffic fines (mandatory, no fixed place) and public contracts (national database).
@@ -139,8 +139,7 @@ Each step is measured before the next one starts.
 2. **Themes instead of icons.** *Done on 2026-12-24.* The list of municipalities shows one tile per theme, each with how many
    of its data open ("3/4"), "–" when we do not know; a click shows the names of the data, with the way to each file. The
    municipality page, the main page and the regions have one box per theme. The filter by single dataset stays. The theme is
-   a field of the catalog, so a new dataset adds a line, never an icon. Seven themes today: *Controls* appears with its
-   first dataset. The addresses of the files, which the list used to load all together (9.6 MB), now come one municipality
+   a field of the catalog, so a new dataset adds a line, never an icon. *Controls* appeared with its first dataset, in step 4. The addresses of the files, which the list used to load all together (9.6 MB), now come one municipality
    at a time: the site went from 119 MB to 108 MB.
    *Done when:* adding a dataset to the catalog changes no page layout.
 3. **Check each file as often as it needs.** *Built on 2026-12-24, to be confirmed after the first full week.* Every link was
@@ -153,7 +152,13 @@ Each step is measured before the next one starts.
 4. **Then the data, one group at a time.** They fill in during the normal 30-day round, with no special run. After each
    group we look at site, time and database, and at a sample of the documents found; only then the next one.
    1. *Data with figures:* anti-corruption report, budget indicators, companies, bonuses, rents, cost of services, debts to
-      suppliers.
+      suppliers. *Built on 2026-12-24 (A13–A19), being filled in until late January.* Tried on 60 municipalities the study had
+      not used; 57 could be read. Found: companies 84%, budget indicators 82%, anti-corruption report 81%, debts 60%, rents
+      54%, bonuses 49%, cost of services 32%. Debts went from the study's 16% to 60% because they are now looked for where ANAC
+      puts them, among the payment times. Titles about single payments, leases and appointments are left out, so bonuses,
+      rents and costs are fewer than in the study. Of 648 new links checked, 78% open, 8% are forbidden by robots.txt, 13% did
+      not answer (nearly all on two servers) and 1% are broken. About 14 new links for each municipality, some 50,000 in all.
+      A municipality not read again yet is judged only on the data already looked for.
    2. *Open national sources:* pharmacies and schools, then waste, elections, population, staff accounts. One reading covers
       every municipality, closed sites included.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, service charter, procedures, statute,

@@ -17,7 +17,7 @@
 #   theme              Where the site shows it; required when the holder is the municipality. It does not change the
 #                      scores: no need to bump the version for it.
 
-version: "0.1"
+version: "0.2"
 
 categories:
   - id: A
@@ -222,6 +222,96 @@ datasets:
     priority: low
     holder: municipality
     preferred_formats: [PDF]
+
+  - id: A13
+    category: A
+    theme: budget
+    title: Budget indicators plan
+    title_it: Piano degli indicatori e dei risultati attesi di bilancio
+    legal_basis: "D.Lgs. 33/2013, art. 29, par. 2"
+    frequency: annual
+    due_after_months: 17
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+    notes: "Published twice: with the budget forecast and, with the results, with the annual financial statement."
+
+  - id: A14
+    category: A
+    theme: budget
+    title: Cost of each service
+    title_it: Costi contabilizzati dei servizi
+    legal_basis: "D.Lgs. 33/2013, art. 32, par. 2, letter a"
+    frequency: annual
+    due_after_months: 17
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+    notes: "What each service provided to users cost, and how it changed over time."
+
+  - id: A15
+    category: A
+    theme: staff
+    title: Total amount of staff bonuses
+    title_it: Ammontare complessivo dei premi al personale
+    legal_basis: "D.Lgs. 33/2013, art. 20, par. 1"
+    frequency: annual
+    due_after_months: 18
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+    notes: "Totals set aside and paid, never what one person received."
+
+  - id: A16
+    category: A
+    theme: assets
+    title: Rents paid and received
+    title_it: Canoni di locazione o affitto versati e percepiti
+    legal_basis: "D.Lgs. 33/2013, art. 30"
+    frequency: annual
+    due_after_months: 14
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+
+  - id: A17
+    category: A
+    theme: assets
+    title: Companies the municipality has a share in
+    title_it: Società partecipate
+    legal_basis: "D.Lgs. 33/2013, art. 22"
+    frequency: annual
+    due_after_months: 18
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+    notes: "Share held, cost for the municipality and results of the last three years of each company."
+
+  - id: A18
+    category: A
+    theme: controls
+    title: Yearly report of the anti-corruption officer
+    title_it: Relazione annuale del responsabile della prevenzione della corruzione
+    legal_basis: "L. 190/2012, art. 1, par. 14"
+    frequency: annual
+    due_after_months: 14
+    priority: medium
+    holder: municipality
+    preferred_formats: [XLSX]
+    notes: "A spreadsheet drawn up by ANAC, the same for every municipality. Due by 15 December, usually put off to 31 January."
+
+  - id: A19
+    category: A
+    theme: budget
+    title: Total debts to suppliers
+    title_it: Ammontare complessivo dei debiti verso i fornitori
+    legal_basis: "D.Lgs. 33/2013, art. 33, par. 1"
+    frequency: annual
+    due_after_months: 14
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+    notes: "Total of the trade debts at the end of the year, and number of the companies waiting to be paid."
 
   # ── B · Service data ──────────────────────────────────────────────────────────────────────────
   - id: B01

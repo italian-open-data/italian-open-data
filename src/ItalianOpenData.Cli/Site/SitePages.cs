@@ -178,6 +178,10 @@ public static class SitePages
         if (Reading.IsRead(reading.Group))
         {
             b.Append(E(L.T($"{reading.Found} of {reading.Expected} mandatory datasets found", $"dati obbligatori trovati: {reading.Found} su {reading.Expected}")));
+            if (reading.Waiting > 0)
+            {
+                b.Append(E(L.T($", {reading.Waiting} more to look for at the next reading", $", altri {reading.Waiting} da cercare alla prossima lettura")));
+            }
         }
 
         if (reading.At is { } at)

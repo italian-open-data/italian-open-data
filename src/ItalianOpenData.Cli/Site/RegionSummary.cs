@@ -65,7 +65,7 @@ public static class RegionSummary
     /// <summary>One row per place, with its six groups as a bar: the numbers are in the columns and in the tooltip.</summary>
     private static void Places(StringBuilder b, string title, IEnumerable<(string Name, string Link, List<Reading> Readings)> places)
     {
-        b.Append($"<div class=\"table-wrap\"><table class=\"places\"><thead><tr><th>{E(title)}</th><th>{L.T("Outcome of the reading", "Esito della lettura")}</th><th class=\"num\">{L.T("Municipalities", "Comuni")}</th><th class=\"num\">{L.T("Read", "Letti")}</th><th class=\"num\">{L.T("All 12 datasets", "Tutti i 12 dati")}</th></tr></thead><tbody>");
+        b.Append($"<div class=\"table-wrap\"><table class=\"places\"><thead><tr><th>{E(title)}</th><th>{L.T("Outcome of the reading", "Esito della lettura")}</th><th class=\"num\">{L.T("Municipalities", "Comuni")}</th><th class=\"num\">{L.T("Read", "Letti")}</th><th class=\"num\">{L.T("All the datasets", "Tutti i dati")}</th></tr></thead><tbody>");
         foreach (var (name, link, readings) in places)
         {
             var read = readings.Count(r => Reading.IsRead(r.Group));

@@ -105,6 +105,12 @@ public class ReadingTests
         Assert.Equal("unclear", Assert.Single(partial.Reasons).Key);
         Assert.Equal(DatasetState.SectionNotFound, partial.States[3]);
 
+        // A dataset that entered the catalog after the last reading says nothing until the next one.
+        var before = Read(Town([.. three, Dataset("A04", "missing"), Dataset("A05", "to_verify")]), null, Discovery("ok", ("A01", "found"), ("A02", "found"), ("A03", "found"), ("A04", "section_empty")));
+        Assert.Equal((ReadingGroup.Full, 3, 4, 1), (before.Group, before.Found, before.Expected, before.Waiting));
+        Assert.Equal(DatasetState.NotSearched, before.States[4]);
+        Assert.Empty(before.Reasons);
+
         // Read, with nothing found: it is not the same as never read.
         Assert.Equal(ReadingGroup.AlmostNothing, Read(Town(Dataset("A01", "missing")), null, Discovery("ok", ("A01", "section_empty"))).Group);
     }
@@ -228,7 +234,9 @@ public class ReadingTests
     [InlineData("oo", "full", 2, 2, false)]
     [InlineData("on", "part", 1, 2, false)]
     [InlineData("xw", "closed", 0, 2, false)]
-    [InlineData("n-", "none", 0, 2, false)]
+    [InlineData("n-", "none", 0, 1, false)]
+    [InlineData("o-", "full", 1, 1, false)] // nor what is new in the catalog and was not looked for yet
+    [InlineData("--", "none", 0, 0, true)]
     [InlineData("cs", "none", 0, 2, true)] // a site that blocks us: nobody can say they are missing
     [InlineData("o/", "full", 1, 1, false)] // what does not apply does not count
     public void A_theme_counts_what_opens_and_says_when_nothing_is_known(string states, string css, int open, int total, bool nothingKnown)

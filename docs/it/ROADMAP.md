@@ -95,21 +95,21 @@ Da dove viene l'idea: *Scenario: il comune virtuale* in [VISIONE.md](VISIONE.md)
 
 ## 1c. Gli altri dati obbligatori: un piano prima di aggiungerli
 
-*Aggiunto il 2026-12-24, dopo lo [studio](STUDIO-DATI.md). È una proposta: non è ancora stato costruito niente.*
+*Aggiunto il 2026-12-24, dopo lo [studio](STUDIO-DATI.md). Il primo gruppo di dati è costruito.*
 
 **Che cosa manca.** I 95 obblighi di legge non diventano 95 dati: molti sono pezzi dello stesso dato, e 39 restano fuori o
-arrivano da una banca dati nazionale. Ne abbiamo 12; lo studio ne ha provati altri 23. Il traguardo è quindi di **35 dati
+arrivano da una banca dati nazionale. Ne avevamo 12 e dal 2026-12-24 ne abbiamo 19; lo studio ne ha provati 23 oltre ai primi 12. Il traguardo è quindi di **35 dati
 obbligatori**, in sette temi, più i servizi locali.
 
 | Tema | Abbiamo | Da aggiungere |
 |---|---|---|
-| Bilancio e pagamenti | Bilancio di previsione (A01), rendiconto (A02), pagamenti (A03), tempi di pagamento (A04) | Indicatori di bilancio, debiti verso i fornitori, costi dei servizi |
+| Bilancio e pagamenti | Bilancio di previsione (A01), rendiconto (A02), pagamenti (A03), tempi di pagamento (A04), indicatori di bilancio (A13), costi dei servizi (A14), debiti verso i fornitori (A19) | – |
 | Contributi e servizi | Contributi (A05) | Criteri dei contributi, carta dei servizi, tipologie di procedimento |
-| Personale | Dotazione e costi (A06), assenze (A07) | Personale non a tempo indeterminato, contratti integrativi, premi, bandi di concorso, performance |
+| Personale | Dotazione e costi (A06), assenze (A07), premi (A15) | Personale non a tempo indeterminato, contratti integrativi, bandi di concorso, performance |
 | Organizzazione | PIAO (A12) | Statuto e regolamenti, organigramma |
-| Patrimonio e società | Immobili (A08) | Canoni di locazione, società ed enti controllati |
+| Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17) | Gli altri enti controllati |
 | Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
-| Controlli | – | Relazione anticorruzione, attestazione sulla trasparenza, revisori, Corte dei conti, registro degli accessi, catalogo dei dati |
+| Controlli | Relazione anticorruzione (A18) | Attestazione sulla trasparenza, revisori, Corte dei conti, registro degli accessi, catalogo dei dati |
 | Servizi locali | Autobus (B01) | Rifiuti, farmacie, scuole e gli altri della categoria B; chi li tiene è nello studio |
 
 A parte: la relazione annuale sui proventi delle multe (obbligatoria, senza un posto fisso) e gli appalti (banca dati nazionale).
@@ -140,8 +140,7 @@ Ogni passo si misura prima di iniziare il successivo.
 2. **Temi al posto delle icone.** *Fatto il 2026-12-24.* L'elenco dei comuni mostra una casella per tema, ognuna con quanti dei
    suoi dati si aprono ("3/4"), "–" quando non lo sappiamo; un clic mostra i nomi dei dati, con il link a ogni file. La pagina
    del comune, quella principale e le regioni hanno un riquadro per tema. Resta il filtro per singolo dato. Il tema è un campo
-   del catalogo: un dato nuovo aggiunge una riga, mai un'icona. Oggi i temi sono sette: *Controlli* compare con il suo primo
-   dato. Gli indirizzi dei file, che l'elenco caricava tutti insieme (9,6 MB), ora arrivano un comune alla volta: il sito è
+   del catalogo: un dato nuovo aggiunge una riga, mai un'icona. *Controlli* è comparso con il suo primo dato, nel passo 4. Gli indirizzi dei file, che l'elenco caricava tutti insieme (9,6 MB), ora arrivano un comune alla volta: il sito è
    passato da 119 a 108 MB.
    *Fatto quando:* aggiungere un dato al catalogo non cambia l'impaginazione di nessuna pagina.
 3. **Controllare ogni file quanto serve.** *Costruito il 2026-12-24, da confermare dopo la prima settimana intera.* Ogni link
@@ -155,7 +154,13 @@ Ogni passo si misura prima di iniziare il successivo.
 4. **Poi i dati, un gruppo alla volta.** Si riempiono durante il normale giro di 30 giorni, senza corse apposta. Dopo ogni
    gruppo si guardano sito, tempi e database, e un campione dei documenti trovati; solo dopo si passa al successivo.
    1. *Dati con numeri:* relazione anticorruzione, indicatori di bilancio, società, premi, canoni, costi dei servizi, debiti
-      verso i fornitori.
+      verso i fornitori. *Costruito il 2026-12-24 (A13–A19), si riempie entro fine gennaio.* Provato su 60 comuni che lo studio
+      non aveva usato; 57 si sono fatti leggere. Trovati: società 84%, indicatori di bilancio 82%, relazione anticorruzione 81%,
+      debiti 60%, canoni 54%, premi 49%, costi dei servizi 32%. I debiti sono passati dal 16% dello studio al 60% perché ora si
+      cercano dove li mette ANAC, insieme ai tempi di pagamento. I titoli su singoli pagamenti, contratti e nomine restano
+      fuori: per questo premi, canoni e costi sono meno che nello studio. Dei 648 link nuovi controllati, il 78% si apre, l'8% è
+      vietato da robots.txt, il 13% non ha risposto (quasi tutti su due server) e l'1% è rotto. Circa 14 link nuovi per comune,
+      50.000 in tutto. Un comune non ancora riletto si giudica solo sui dati già cercati.
    2. *Fonti nazionali aperte:* farmacie e scuole, poi rifiuti, elezioni, popolazione, conto annuale. Una lettura copre tutti
       i comuni, anche chi ha il sito chiuso.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, carta dei servizi,

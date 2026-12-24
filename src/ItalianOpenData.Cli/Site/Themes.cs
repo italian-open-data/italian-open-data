@@ -55,9 +55,10 @@ public static class Themes
             .ToList();
     }
 
+    /// <summary>What does not apply, or was not looked for yet (new in the catalog), is left out: it would look like something that is not there.</summary>
     public static ThemeCount Count(Theme theme, IReadOnlyList<DatasetState> states)
     {
-        var own = theme.Places.Select(p => states[p]).Where(s => s != DatasetState.NotApplicable).ToList();
+        var own = theme.Places.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched)).ToList();
         var found = own.Count(IsFound);
         var missing = own.Count(s => s == DatasetState.Missing);
         return new ThemeCount(own.Count(s => s == DatasetState.Available), own.Count, own.Count - found - missing, found > 0, missing > 0);

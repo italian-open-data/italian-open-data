@@ -55,7 +55,8 @@ Thirty entries in three categories, in [`catalog/expected.yaml`](../catalog/expe
 
 - **A — Mandatory transparency** (Legislative Decree 33/2013): budget forecast, annual financial
   statement, payments, payment timeliness, grants, staff, real estate, public works, town planning,
-  environmental information, PIAO.
+  environmental information, PIAO; since 2026-12-24 also budget indicators, cost of services, debts to suppliers, staff
+  bonuses, rents, companies and the anti-corruption report.
 - **B — Service data** (not mandatory, high value for citizens): public transport timetables
   (GTFS) and real-time positions (GTFS-RT), waste collection, municipal facilities, parking and
   limited traffic zones, defibrillators, events, public Wi-Fi, markets.

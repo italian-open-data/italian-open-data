@@ -100,7 +100,8 @@ La [pagina delle classifiche](https://italian-open-data.github.io/italian-open-d
 applica le regole qui sopra:
 
 - mette in classifica solo il **punteggio della categoria A**: i dati che ogni comune deve
-  pubblicare in "Amministrazione Trasparente", così tutti sono misurati sulla stessa lista;
+  pubblicare in "Amministrazione Trasparente", così tutti sono misurati sulla stessa lista. Un dato aggiunto al catalogo
+  dopo l'ultima lettura di un comune non dice niente di lui, né a favore né contro, fino alla successiva, entro 30 giorni;
 - un comune entra quando il suo punteggio parla di ciò che pubblica, e non della nostra lettura o di una porta
   chiusa: **una risposta certa per ogni dato di categoria A** (`published` o `missing`), **ogni file controllato** e
   **almeno metà apribili**. Gli altri mantengono il loro punteggio, e

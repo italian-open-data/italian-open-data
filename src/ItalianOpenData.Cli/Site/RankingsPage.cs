@@ -95,11 +95,11 @@ public static class RankingsPage
         // How to read
         b.Append($"<section class=\"card\"><h2>{L.T("How this ranking works", "Come funziona questa classifica")}</h2><ul>");
         b.Append(L.T(
-            "<li><b>Only category A</b>: the 12 datasets every municipality must publish in “Amministrazione Trasparente” (budgets, payments, staff, public works…). Datasets that depend on local services, or that other bodies publish, are left out: they would not compare like with like.</li>",
-            "<li><b>Solo la categoria A</b>: i 12 dati che ogni comune deve pubblicare in “Amministrazione Trasparente” (bilanci, pagamenti, personale, opere pubbliche…). I dati che dipendono dai servizi locali, o che pubblicano altri enti, restano fuori: non si confronterebbero cose uguali.</li>"));
+            "<li><b>Only category A</b>: the datasets every municipality must publish in “Amministrazione Trasparente” (budgets, payments, staff, public works…). Datasets that depend on local services, or that other bodies publish, are left out: they would not compare like with like.</li>",
+            "<li><b>Solo la categoria A</b>: i dati che ogni comune deve pubblicare in “Amministrazione Trasparente” (bilanci, pagamenti, personale, opere pubbliche…). I dati che dipendono dai servizi locali, o che pubblicano altri enti, restano fuori: non si confronterebbero cose uguali.</li>"));
         b.Append(L.T(
-            "<li><b>Only municipalities read in full</b>: a sure answer, found or missing, for all the 12 datasets; every file checked; at least half of them open. Below that, a low score would tell of our reading, or of a closed door, and not of what the municipality publishes.</li>",
-            "<li><b>Solo comuni letti per intero</b>: una risposta certa, trovato o mancante, per tutti i 12 dati; ogni file controllato; almeno metà apribili. Al di sotto, un punteggio basso parlerebbe della nostra lettura, o di una porta chiusa, e non di ciò che il comune pubblica.</li>"));
+            "<li><b>Only municipalities read in full</b>: a sure answer, found or missing, for every dataset looked for; every file checked; at least half of them open. Below that, a low score would tell of our reading, or of a closed door, and not of what the municipality publishes.</li>",
+            "<li><b>Solo comuni letti per intero</b>: una risposta certa, trovato o mancante, per ogni dato cercato; ogni file controllato; almeno metà apribili. Al di sotto, un punteggio basso parlerebbe della nostra lettura, o di una porta chiusa, e non di ciò che il comune pubblica.</li>"));
         b.Append(L.T(
             "<li><b>Only the same size</b>: a town of 2,000 people is not ranked against a city of 150,000.</li>",
             "<li><b>Solo la stessa dimensione</b>: un paese di 2.000 abitanti non va in classifica con una città di 150.000.</li>"));

@@ -51,8 +51,8 @@ public static class Overview
         b.Append("</tbody></table>");
         var complete = readings.Count(r => r.IsComplete);
         b.Append(L.T(
-            $"<p><b>{Num(complete)}</b> municipalities publish all the mandatory datasets.</p>",
-            $"<p><b>{Num(complete)}</b> comuni pubblicano tutti i dati obbligatori.</p>"));
+            $"<p><b>{Num(complete)}</b> municipalities publish all the mandatory datasets we looked for.</p>",
+            $"<p><b>{Num(complete)}</b> comuni pubblicano tutti i dati obbligatori che abbiamo cercato.</p>"));
         if (region is null)
         {
             b.Append($"<p class=\"note\"><a href=\"municipalities/index.html\">{L.T("All the municipalities, with the data of each and the reasons", "Tutti i comuni, con i dati di ognuno e i motivi")}</a> · <a href=\"{RegionSummary.Index}\">{L.T("Region by region", "Regione per regione")}</a></p>");
@@ -90,6 +90,12 @@ public static class Overview
                 var count = readings.Count(r => r.States[place] == DatasetState.Available);
                 var missing = region is null ? 0 : readings.Count(r => r.States[place] == DatasetState.Missing);
                 b.Append($"<li><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("has", d.Id)))}\" data-tip=\"{E(SitePages.Title(d))}\">{E(DatasetNames.Short(d))}</a>");
+                if (readings.All(r => r.States[place] is DatasetState.NotSearched or DatasetState.Unreadable))
+                {
+                    b.Append($"<span>{L.T("still to look for", "ancora da cercare")}</span></li>"); // new in the catalog: a zero would accuse
+                    continue;
+                }
+
                 b.Append($"<span>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}</span></li>");
             }
 

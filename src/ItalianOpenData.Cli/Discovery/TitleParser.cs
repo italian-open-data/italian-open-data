@@ -43,13 +43,23 @@ public static partial class TitleParser
             return Model.Period.Current;
         }
 
-        var clean = ActNumberRegex().Replace(LawDateRegex().Replace(DateRegex().Replace(text.Replace('_', ' ').ToLowerInvariant(), " "), " "), " ");
+        var lower = text.Replace('_', ' ').ToLowerInvariant();
+        var clean = ActNumberRegex().Replace(LawDateRegex().Replace(DateRegex().Replace(lower, " "), " "), " ");
 
         // A number such as "determina n. 2099" is not a year: only years up to next year are periods.
         var yearMatch = YearRegex().Matches(clean).FirstOrDefault(m => int.Parse(m.Groups[1].ValueSpan, CultureInfo.InvariantCulture) <= MaxYear);
         if (yearMatch is null)
         {
-            return null;
+            // "Stock del debito al 31.12.2025": the last day of a quarter, written as a date, is the period.
+            var asAt = AsAtRegex().Match(lower);
+            return asAt.Success && int.Parse(asAt.Groups[2].ValueSpan, CultureInfo.InvariantCulture) is var end && end <= MaxYear
+                ? expected switch
+                {
+                    PeriodKind.Year => new Period(PeriodKind.Year, end, 0),
+                    PeriodKind.Quarter => new Period(PeriodKind.Quarter, end, int.Parse(asAt.Groups[1].Value[^2..].TrimStart('.', '/', '-'), CultureInfo.InvariantCulture) / 3),
+                    _ => null,
+                }
+                : null;
         }
 
         var year = int.Parse(yearMatch.Groups[1].ValueSpan, CultureInfo.InvariantCulture);
@@ -160,6 +170,10 @@ public static partial class TitleParser
 
     [GeneratedRegex(@"\b\d{1,2}[./-]\d{1,2}[./-](?:19|20)\d{2}\b")]
     private static partial Regex DateRegex();
+
+    /// <summary>"al 31.12.2025", "al 30/6/2026"; not "aggiornato al 31/12/2025", which says when the page was updated.</summary>
+    [GeneratedRegex(@"(?<!aggiornat[oiae]\s+)\bal\s+(31[./-]0?3|30[./-]0?6|30[./-]0?9|31[./-]12)[./-](20\d{2})(?!\d)")]
+    private static partial Regex AsAtRegex();
 
     /// <summary>
     /// Numbers of laws and acts, whose year is not the period: "d.lgs. 33/2013", "art. 16 del d.lgs. n. 33/2013",

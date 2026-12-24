@@ -15,7 +15,7 @@
 #              are kept, never titles, file names or file addresses
 # Periods are read from titles: a year (2025), a quarter (I trimestre 2025, 2025 Q1, gennaio-marzo 2025)
 # or a semester (I semestre 2025).
-version: "0.1"
+version: "0.2"
 datasets:
   - dataset: A01
     sections: ["Bilanci > Bilancio preventivo e consuntivo"]
@@ -72,3 +72,47 @@ datasets:
       - "Performance > Piano della performance"
     include: '\bpiao\b|p\.i\.a\.o|piano integrato'
     exclude: 'avviso|consultazione|stakeholder'
+
+  - dataset: A13
+    sections: ["Bilanci > Piano degli indicatori e dei risultati attesi di bilancio"]
+    aliases: ["Piano degli indicatori e risultati attesi di bilancio"]
+    exclude: 'tempestivit|performance|fine mandato|^(?!.*(?:indicator|allegat)).*(?:\b(?:na)?dup\b|variazion|assestament|equilibri)'
+
+  # Titles that are only a year count too: inside these sections they say all there is to say.
+  - dataset: A14
+    sections: ["Servizi erogati > Costi contabilizzati"]
+    aliases: ["Costi contabilizzati"]
+    include: '\bcost[io]\b|domanda individuale|copertur|contabilizzat|rendicont|serviz\w* erogat|spese per i servizi|^\W*(?:anno|anni|esercizio)?\W*20\d\d(?:\W+20\d\d)?\W*$'
+    exclude: 'carta dei servizi|\bpiao\b|performance|impegno di spesa|partecipazion|liquidazion|straordinari|\bdetermina\b'
+
+  - dataset: A15
+    sections: ["Performance > Ammontare complessivo dei premi"]
+    aliases: ["Ammontare complessivo dei premi"]
+    include: 'ammontare|\bprem[io]\b.*(?:aggregat|distribuit|stanziat|20\d\d)|aggregat|compensi accessori|^\W*(?:fondo|performance)(?:\s+anno)?\s+20\d\d\W*$|^\W*(?:anno|anni|esercizio)?\W*20\d\d(?:\W+20\d\d)?\W*$'
+    exclude: '\bpiano\b|\bpeg\b|variazion|indennit|liquidazi|retribuzion|\bdecret|\bdetermina|deliberazion|valutazion|\bp\.?o\b|\be\.?q\b|titolari'   # single payments, which may name people
+
+  - dataset: A16
+    sections: ["Beni immobili e gestione patrimonio > Canoni di locazione o affitto"]
+    aliases: ["Canoni di locazione o affitto"]
+    include: '\bcanon[ei]\b|\baffitt[io]\b|\blocazion[ei]\b|\bfitt[io]\b|\blocat[io]\b|^\W*(?:anno|anni|esercizio)?\W*20\d\d(?:\W+20\d\d)?\W*$'
+    exclude: '\bcontratt[oi]\b|\bdetermina|\bbando\b|avviso|conduttor|inquilin|morosit|liquidazion|impegno (?:di )?spesa'   # single leases, which may name people
+
+  - dataset: A17
+    sections: ["Enti controllati > Società partecipate"]
+    aliases: ["Società partecipate", "Dati società partecipate"]
+    exclude: '\bincaric|compens|rappresentant|consiglier|\bamministrator[ei]\b|\bnomin'   # who sits on the boards
+
+  - dataset: A18
+    sections: ["Altri contenuti > Prevenzione della corruzione"]
+    aliases: ["Relazione del responsabile della prevenzione della corruzione e della trasparenza"]
+    include: 'relazion[ei]'
+    exclude: 'performance|\bmandato\b|illustrativa|tecnico[- ]+finanziaria|revisor'
+
+  # ANAC puts the debts with the indicators of the payment times; some portals keep a section of their own.
+  - dataset: A19
+    sections:
+      - "Pagamenti dell'amministrazione > Ammontare complessivo dei debiti"
+      - "Pagamenti dell'amministrazione > Indicatore di tempestività dei pagamenti"
+    aliases: ["Ammontare complessivo dei debiti", "Indicatori di tempestività dei pagamenti", "Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti"]
+    include: 'ammontare complessivo|\bstock\b|\bdebit|creditric'
+    exclude: 'elenco (?:dei )?creditor|\bfattur|anticipazion|fuori bilancio|mutu[io]'
