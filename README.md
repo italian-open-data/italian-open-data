@@ -56,7 +56,7 @@ EVERY HOUR, only what is due: never read first, then what got old, then failures
   iod discover   each one with an adapter at least every 30 days: its "Amministrazione trasparente"
   iod apply      new editions into the records; a reading that finds less is held for a person
   iod transit    each official bus timetable at least every 7 days: which municipalities it covers
-  iod national   each national list at least every 7 days: residents, pharmacies, schools, employees, waste and votes of each municipality
+  iod national   each national list at least every 7 days: residents, pharmacies, schools, employees, waste, votes and traffic fines of each municipality
         │
         ▼
 the database                          one record per dataset, found by the program; what people check is in corrections/ and wins

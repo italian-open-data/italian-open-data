@@ -196,3 +196,24 @@ datasets:
     exclude: 'graduator|^\W*prov[ae]\b|\besit[oi]\b|ammess|ammission|esclus|candidat|\belench?[oi]|commission|verbal|convocazion|calendari|diari\w* (?:dell|prov|esam)|\btracc[ei]|\bbust[ae]\b|punteggi|valutazion|\bcriteri|vincitor|idone[oi]\b|\bnomin|risultat|scorriment|rinunci|(?:prov[ae]|esam[ei]|colloqui\w*)\W+(?:scritt|oral|pratic|preselettiv|idoneit|d.idoneit|attitudin|del|della|unica)|preselezion|preselettiv|(?:data|dat[ae] e sede|sede|svolgimento|istruzion\w*|avviso) (?:dell[ae]|di|per l[ae]) prov|comunicazion|progression|differenzial|\bdomand[ae]\b|\bmodell[oi]\b|\bmodulo\b|\bistanz[ae]\b|\bdetermin(?:a|azione)\b|\bdelibera|\bdecreto\b|approvazion|revoca|manifestazion\w* (?:di|d)\W*interess|affidament|aggiudicazion|contribut|borse? di|curricul|dichiarazion|rilevator|stabilizzazion|informativa|ricevut|manuale|europe|\bidee\b|progettazion|fotograf|letterar|poesi|incaric\w*\W+(?:\w+\W+){0,3}(?:elevata|posizion)|nominativ|\bintern[aoi]\b|\bautori[sz]+a|\bgrad\w*tori'
     files: '\b(?:bando|avviso|concorso|selezione|mobilit[aà]|interpello|procedura (?:selettiva|comparativa|concorsuale))\b'
     recent_months: 12
+
+  # Since 2016 the law asks for the cost and no longer for the names: contracts, hirings and lists of people stay out.
+  - dataset: A33
+    sections: ["Personale > Personale non a tempo indeterminato"]
+    aliases: ["Personale non a tempo indeterminato", "Costo del personale non a tempo indeterminato"]
+    include: '(?:personale|cost[oi]|dipendenti|rapporti|spes[ae]).{0,60}(?:non a tempo|tempo (?:non )?(?:in)?det|t\.? ?det|flessibil)|tempo (?:non )?(?:in)?det\w*.{0,30}(?:cost|dat[io]|tabell|riepilog|trimestre|anno)|costo complessivo|\btabell|non ha (?:in servizio )?personale|\bnessun|negativ'
+    exclude: '\belenco|nominativ|titolari|contratt[oi] (?:di|individual)|assu[nz]+ion|dimission|(?:affidament|programm|conferiment)\w*.{0,30}incaric|incaric|selezion|avvis|\bbando|procedura|proroga|\bmatr|557|scavalco|comando|determina\b|convenzion|curricul|utilizzo|decret|nomina|dichiarazion|\bdelibera|fabbisogn|\bpiao\b|sig+\.|\baccord[oi]\b|\bdel(?:ib\w*)?\.? ?(?:gc|cc|g\.? ?c|c\.? ?c|giunta|n)\b'
+    files: '.'   # what is left out of the titles is left out of the names of the files too
+
+  - dataset: A34
+    sections: ["Interventi straordinari e di emergenza"]
+    exclude: '^\W*(?:interventi straordinari e di emergenza\W*)+$|\bnessun|assenza (?:di )?interventi|negativ|^\W*amministrazione trasparente'   # the name of the section, or that there is none
+    personal_data: true
+
+  - dataset: A35
+    sections: ["Enti controllati > Enti pubblici vigilati", "Enti controllati > Enti di diritto privato controllati"]
+    aliases: ["Enti pubblici vigilati", "Enti di diritto privato controllati", "Enti di diritto privato in controllo pubblico"]
+    include: '\bent[ei]\b|\bstatut|parasocial|aggiornament|consorzi|fondazion|\bagenzi|istituzion|\baziend|associazion|\basil[oi]\b|\bunion[ei]\b|partecipat|vigilat|controllat|\bnon (?:(?:ci|vi) )?(?:sono|esist\w*|sussist\w*)|\bnessun|^\W*(?:anno|anni|esercizio)?\W*20\d\d(?:\W+20\d\d)?\W*$'
+    # Who sits on the boards; and notices and single acts, that some portals list on every page.
+    exclude: '\bincaric|compens|rappresentant|consiglier|\bamministrator[ei]\b|\bnomin|curricul|dichiarazion|conferibil|incompatibil|\bavvis|\bbando|\bdomand|\bdetermin(?:a|azione)\b|graduator|contribut|concession'
+    files: '.'

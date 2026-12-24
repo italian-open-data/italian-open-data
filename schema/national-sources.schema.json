@@ -30,6 +30,29 @@
           "landing_page": { "type": "string", "format": "uri", "description": "The publisher's page about the data." }
         }
       }
+    },
+    "pages": {
+      "type": "array",
+      "description": "What has no file for every municipality, only a page for each on the site of a national body.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "dataset", "title", "codes", "municipality_page", "year_pattern", "none_pattern", "due", "publisher", "landing_page"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "dataset": { "type": "string", "pattern": "^[A-Z][0-9]{2}$" },
+          "title": { "type": "string" },
+          "title_it": { "type": "string" },
+          "codes": { "type": "string", "format": "uri", "description": "The JSON file with the code the publisher gives to each municipality." },
+          "municipality_page": { "type": "string", "pattern": "^https://.*\\{code\\}", "description": "The page of one municipality: {code} is that code." },
+          "year_pattern": { "type": "string", "description": "Regular expression: its first group is a year with something published." },
+          "none_pattern": { "type": "string", "description": "The words of the page when there is nothing." },
+          "due": { "type": "string", "pattern": "^[0-9]{2}-[0-9]{2}$", "description": "The month and the day by which the year before should be there." },
+          "publisher": { "type": "string" },
+          "license": { "type": "string", "description": "As the publisher states it; left out when none was found." },
+          "landing_page": { "type": "string", "format": "uri" }
+        }
+      }
     }
   }
 }

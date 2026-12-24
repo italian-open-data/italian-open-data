@@ -148,7 +148,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `record`, `record_file` | Le schede: ciò che dice l'indice, correzioni comprese, e i file da controllare |
 | `link` | L'ultimo controllo di ogni link |
 | `transit_feed`, `transit_service` | Gli orari ufficiali degli autobus, e che cosa ognuno ha in ogni comune |
-| `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quanti abitanti, farmacie e scuole, di chi sono i dati sui rifiuti, quando ha votato |
+| `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quanti abitanti, farmacie e scuole, di chi sono i dati sui rifiuti, quando ha votato, l'ultima relazione sulle multe |
 | `score`, `municipality_score` | I punteggi, ricalcolati a ogni aggiornamento |
 | `score_history`, `change` | La storia: solo ciò che è cambiato |
 
@@ -213,6 +213,9 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
   `former-codes.yaml`. L'archivio non ha le comunali delle regioni che le organizzano da sé (Valle d'Aosta, Trentino-Alto
   Adige, Friuli-Venezia Giulia, Sicilia), e gli mancano alcune regionali (Marche, Molise, Sardegna): le più recenti lì non sono sempre le
   ultime che si sono tenute.
+- **Multe stradali**: il Ministero dell'interno non ha un file con tutti i comuni, solo una pagina per ognuno, che si trova con un codice suo. I
+  codici stanno in un file; `national_count.code` è quello del comune, per `{code}` in `national_source.municipality_page`. Di una pagina si
+  tengono solo quanti anni hanno una relazione (`report`) e l'ultimo (`edition`). `national_count.read_at` dice quando è stata letta: se manca, il conto non dice ancora niente.
 - **Nessuna riga**, per un elenco con un `read_at`, vuol dire che lì l'elenco non ne ha; per i costi dei rifiuti, che ISPRA non li ha. Fanno eccezione due comuni nati da una
   parte di un altro, Mappano e Misiliscemi: un elenco può contare ancora le loro con il comune che hanno lasciato.
 - **Codici vecchi**: i ministeri continuano a usare codici cambiati o di comuni che si sono fusi.

@@ -414,7 +414,7 @@ public static class DatabaseBuilder
         var source = table(
             "national_source", "id", "dataset_id", "title", "title_it", "address", "publisher", "license", "landing_page", "attempted_at", "reason", "problem",
             "failures", "reader_version", "read_at", "data_date", "bytes", "item_count", "items_elsewhere", "municipality_page");
-        var count = table("national_count", "istat_code", "source_id", "kind", "item_count", "edition");
+        var count = table("national_count", "istat_code", "source_id", "kind", "item_count", "edition", "code", "read_at");
         var missing = 0;
         foreach (var s in national.Sources)
         {
@@ -425,7 +425,7 @@ public static class DatabaseBuilder
             {
                 if (known.Contains(c.IstatCode))
                 {
-                    count.Add(c.IstatCode, s.Id, c.Kind, c.Count, c.Edition);
+                    count.Add(c.IstatCode, s.Id, c.Kind, c.Count, c.Edition, c.Code, c.ReadAt);
                 }
                 else
                 {

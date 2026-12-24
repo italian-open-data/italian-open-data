@@ -482,6 +482,61 @@ datasets:
     preferred_formats: [PDF]
     notes: "Only the calls of the last 12 months: never ranking lists, results, candidates or boards."
 
+  - id: A33
+    category: A
+    theme: staff
+    title: Temporary staff and its cost
+    title_it: Personale non a tempo indeterminato e suo costo
+    legal_basis: "D.Lgs. 33/2013, art. 17"
+    frequency: annual
+    due_after_months: 14
+    priority: medium
+    holder: municipality
+    only_if_any: true
+    preferred_formats: [CSV, XLSX]
+    notes: "Only tables and total costs: never contracts, hirings or lists of people. A statement that there is none is an answer."
+
+  - id: A34
+    category: A
+    theme: territory
+    title: Emergency measures
+    title_it: Interventi straordinari e di emergenza
+    legal_basis: "D.Lgs. 33/2013, art. 42"
+    frequency: on_event
+    priority: medium
+    holder: municipality
+    only_if_any: true
+    preferred_formats: [CSV]
+    notes: "The orders can name people: only how many there are and the page of the section, never a title or a file."
+
+  - id: A35
+    category: A
+    theme: assets
+    title: Other bodies the municipality controls
+    title_it: Altri enti controllati
+    legal_basis: "D.Lgs. 33/2013, art. 22"
+    frequency: annual
+    due_after_months: 18
+    priority: low
+    holder: municipality
+    only_if_any: true
+    preferred_formats: [CSV, XLSX]
+    notes: "Public bodies it supervises and private ones it controls, such as foundations and consortia; companies are A17."
+
+  - id: A36
+    category: A
+    theme: budget
+    title: Income from traffic fines
+    title_it: Proventi delle multe stradali
+    legal_basis: "D.Lgs. 285/1992, art. 142, c. 12-quater"
+    frequency: annual
+    due_after_months: 6
+    priority: medium
+    holder: municipality
+    typical_source: Ministero dell'Interno, Finanza locale
+    preferred_formats: [CSV]
+    notes: "From the ministry every municipality reports to (catalog/national-sources.yaml), and not from its site. A union can report for its municipalities."
+
   # ── B · Service data ──────────────────────────────────────────────────────────────────────────
   - id: B01
     category: B

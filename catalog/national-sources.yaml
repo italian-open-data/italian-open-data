@@ -194,3 +194,27 @@ sources:
     version_pattern: 'var val = (\d{4})'
     publisher: Ragioneria Generale dello Stato
     landing_page: https://contoannuale.rgs.mef.gov.it/web/sicosito/download
+
+# What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
+# seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.
+#
+#   codes:           the file with the code the publisher gives to each municipality
+#   municipality_page:  the page of one: {code} is that code. The site leads there
+#   year_pattern:    regular expression: its first group is a year with something published
+#   none_pattern:    the words of the page when there is nothing
+#   due:             the month and the day by which the year before should be there
+#
+# To read them alone: `iod national <id> --budget <minutes>`.
+pages:
+  # Every municipality reports to the ministry by 31 May, even when it collected nothing; a union can do it for its municipalities.
+  - id: traffic-fines
+    dataset: A36
+    title: Reports on the income from traffic fines
+    title_it: Relazioni sui proventi delle multe stradali
+    codes: https://finanzalocale.interno.gov.it/apps/json/anag.json
+    municipality_page: https://finanzalocale.interno.gov.it/apps/floc.php/violazioniCdS/index/codice_ente/{code}/cod/38/md/0
+    year_pattern: 'relativa a proventi dell''anno\s*(?:<strong>)?\s*(\d{4})'
+    none_pattern: Non esistono documenti
+    due: 06-30
+    publisher: Ministero dell'Interno
+    landing_page: https://finanzalocale.interno.gov.it/apps/floc.php/in/cod/38

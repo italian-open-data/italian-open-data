@@ -72,6 +72,8 @@ const string Usage = """
       --commit <id>      The commit of the program and of the corrections, to write in the database
       --run <number>     The update a command belongs to: its commands share one row of the table 'run', which
                          'iod run' closes (default: every command is an update of its own)
+      --pages yes        On the first of several commands: meanwhile, read what national bodies publish with a page for each
+                         municipality (pages of catalog/national-sources.yaml), one at a time, until the others end
       --pause-after <minutes>  With several commands: after so long, once a step ends, save and stop
       --skip <number>    With several commands: the first ones, already done before a pause
       --allow-drops yes  compare: only say what went missing
@@ -246,6 +248,21 @@ async Task<int> Update()
         return 1;
     }
 
+    // With --pages, the pages of catalog/national-sources.yaml are read while the steps do the rest, on a site of their own:
+    // one every two seconds, they take hours, and this way no update gets longer.
+    var stopPages = false;
+    Task<List<NationalSourceState>>? pagesRead = null;
+    if (steps[0].Options.ContainsKey("pages"))
+    {
+        var diagnostics = new Diagnostics();
+        if (NationalCatalog.Load(root, index.Repository.Catalog, diagnostics) is { Pages.Count: > 0 } pagesOf && FormerCodes.Load(root, diagnostics) is { } former)
+        {
+            pagesRead = ReadPages(index, pagesOf.Pages, former, () => Volatile.Read(ref stopPages)); // it takes what it needs of the index before its first request
+        }
+
+        Print(diagnostics);
+    }
+
     var learned = new List<StepRow>();
     for (var i = skip; i < steps.Count; i++)
     {
@@ -293,7 +310,7 @@ async Task<int> Update()
 
             if (i > skip)
             {
-                Save(ended: false);
+                await Save(ended: false);
             }
 
             return result;
@@ -307,18 +324,35 @@ async Task<int> Update()
         index.Changed |= changed;
         if (i < steps.Count - 1 && Clock() - started >= pauseAfter)
         {
-            Save(ended: false);
+            await Save(ended: false);
             Console.WriteLine($"iod: paused with {i + 1} steps done");
             return 0;
         }
     }
 
     // `run` closes the update: the site comes after.
-    Save(ended: command == "run" || run is null);
+    await Save(ended: command == "run" || run is null);
     return command == "run" ? Site(index) : 0;
 
-    void Save(bool ended)
+    async Task Save(bool ended)
     {
+        if (pagesRead is not null)
+        {
+            Volatile.Write(ref stopPages, true);
+            try
+            {
+                var states = await pagesRead;
+                index.National = new NationalFile { Sources = index.National.Sources.Where(s => states.TrueForAll(p => p.Id != s.Id)).Concat(states).OrderBy(s => s.Id, StringComparer.Ordinal).ToList() };
+                index.Changed |= states.Count > 0;
+            }
+            catch (Exception ex) when (IsExpected(ex))
+            {
+                Console.Error.WriteLine($"national: the pages were not read: {ex.Message}"); // they stay due, and never stop the rest
+            }
+
+            pagesRead = null;
+        }
+
         var path = DatabasePath();
         if (index.Save(path, today, started, Clock(), options.GetValueOrDefault("commit"), run, ended, learned) is { } saved)
         {
@@ -708,7 +742,7 @@ async Task<int> RunNational(IndexData index)
         return 1;
     }
 
-    if (positional.FirstOrDefault(id => catalog.Sources.All(s => s.Id != id)) is { } unknown)
+    if (positional.FirstOrDefault(id => catalog.Sources.All(s => s.Id != id) && catalog.Pages.All(p => p.Id != id)) is { } unknown)
     {
         return UsageError($"'{unknown}' is not a source of {NationalCatalog.FileName}");
     }
@@ -731,12 +765,37 @@ async Task<int> RunNational(IndexData index)
         ReportStep("national", "national lists", new StepCount(due.Count, read.Count, read.Count(s => Reasons.IsTemporary(Reasons.Parse(s.Reason))), 0));
     }
 
+    foreach (var page in catalog.Pages.Where(p => positional.Contains(p.Id)))
+    {
+        if (await ReadPages(index, [page], former, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow)) is { Count: > 0 } states)
+        {
+            read = [.. read, .. states];
+        }
+    }
+
     var merged = NationalIndexer.Merge(catalog, index.National, read);
     index.Changed |= read.Count > 0 || !merged.Sources.Select(Description).SequenceEqual(index.National.Sources.Select(Description));
     index.National = merged;
     return 0;
 
     static (string, string, string, string?, string, string?, string, string?) Description(NationalSourceState s) => (s.Id, s.Dataset, s.Title, s.TitleIt, s.Publisher, s.License, s.LandingPage, s.MunicipalityPage);
+}
+
+// What national bodies publish with a page for each municipality.
+async Task<List<NationalSourceState>> ReadPages(IndexData index, IReadOnlyList<NationalPages> pages, FormerCodes former, Func<bool> stop)
+{
+    using var client = FileClient();
+    var reader = new MunicipalityPages(FileFetcher(client), former, index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name, m.Info.Region.Name)).ToList(), Clock, Console.Out);
+    var states = new List<NationalSourceState>();
+    foreach (var page in pages)
+    {
+        if (!stop() && await reader.RunAsync(page, index.National.Sources.Find(s => s.Id == page.Id), stop, CancellationToken.None) is { } state)
+        {
+            states.Add(state);
+        }
+    }
+
+    return states;
 }
 
 // For the large files of a few publishers: no limit on the whole download, only on the wait for an answer.

@@ -37,6 +37,9 @@ public sealed class NationalCatalog
 
     public required IReadOnlyList<NationalSource> Sources { get; init; }
 
+    /// <summary>What has no file for every municipality, only a page for each.</summary>
+    public IReadOnlyList<NationalPages> Pages { get; init; } = [];
+
     public static NationalCatalog? Load(string root, Catalog catalog, Diagnostics diagnostics)
     {
         var map = YamlMap.Load(Path.Combine(root, FileName), FileName, diagnostics);
@@ -105,11 +108,64 @@ public sealed class NationalCatalog
             }
         }
 
+        var pages = map.MapList("pages").Select(item => ParsePages(item, catalog, sources)).OfType<NationalPages>().ToList();
         map.ReportUnknownKeys();
-        return map.Diagnostics.HasErrors ? null : new NationalCatalog { Sources = sources };
+        return map.Diagnostics.HasErrors ? null : new NationalCatalog { Sources = sources, Pages = pages };
     }
 
-    private static Regex? Pattern(YamlMap item, string? pattern)
+    private static NationalPages? ParsePages(YamlMap item, Catalog catalog, List<NationalSource> sources)
+    {
+        var id = item.String("id", required: true);
+        var dataset = item.String("dataset", required: true);
+        var title = item.String("title", required: true);
+        var titleIt = item.String("title_it");
+        var codes = item.String("codes", required: true);
+        var page = item.String("municipality_page", required: true);
+        var years = Pattern(item, item.String("year_pattern", required: true), "year_pattern");
+        var none = item.String("none_pattern", required: true);
+        var due = item.String("due", required: true);
+        var publisher = item.String("publisher", required: true);
+        var license = item.String("license");
+        var landing = item.String("landing_page", required: true);
+        item.ReportUnknownKeys();
+        if (id is null || dataset is null || title is null || codes is null || page is null || years is null || none is null || due is null || publisher is null || landing is null)
+        {
+            return null;
+        }
+
+        if (sources.Exists(s => s.Id == id))
+        {
+            item.Error(item.MarkOf("id"), $"duplicate source id '{id}'");
+        }
+
+        if (catalog.Dataset(dataset) is null)
+        {
+            item.Error(item.MarkOf("dataset"), $"unknown dataset '{dataset}'");
+        }
+
+        if (!page.Contains(NationalPages.CodeMark, StringComparison.Ordinal))
+        {
+            item.Error(item.MarkOf("municipality_page"), $"the page needs {NationalPages.CodeMark}: the code of the municipality");
+        }
+
+        foreach (var (key, value) in new[] { ("codes", codes), ("municipality_page", page), ("landing_page", landing) })
+        {
+            if (!Uri.TryCreate(value, UriKind.Absolute, out var url) || url.Scheme is not ("http" or "https"))
+            {
+                item.Error(item.MarkOf(key), $"'{value}' is not a web address");
+            }
+        }
+
+        if (!DateOnly.TryParseExact("2025-" + due, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day))
+        {
+            item.Error(item.MarkOf("due"), $"'{due}' is not a month and a day, as in 06-30");
+        }
+
+        return new NationalPages(
+            id, dataset, title, titleIt, codes, page, years, new Regex(Regex.Escape(none), RegexOptions.CultureInvariant | RegexOptions.IgnoreCase), (day.Month, day.Day), publisher, license, landing);
+    }
+
+    private static Regex? Pattern(YamlMap item, string? pattern, string key = "version_pattern")
     {
         if (pattern is null)
         {
@@ -124,11 +180,11 @@ public sealed class NationalCatalog
                 return regex;
             }
 
-            item.Error(item.MarkOf("version_pattern"), "the pattern needs a group: the name of the edition");
+            item.Error(item.MarkOf(key), "the pattern needs a group: the edition, or the year");
         }
         catch (ArgumentException ex)
         {
-            item.Error(item.MarkOf("version_pattern"), $"invalid regular expression: {ex.Message}");
+            item.Error(item.MarkOf(key), $"invalid regular expression: {ex.Message}");
         }
 
         return null;

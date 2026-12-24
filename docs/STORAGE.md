@@ -149,7 +149,7 @@ comment on every table that needs one. The program builds the database from that
 | `record`, `record_file` | The records: what the index says, corrections included, and the files to check |
 | `link` | The last check of each link |
 | `transit_feed`, `transit_service` | The official bus timetables, and what each has in each municipality |
-| `national_source`, `national_count` | The national lists, and what each has in each municipality: how many residents, pharmacies and schools, whose the waste figures are, when it last voted |
+| `national_source`, `national_count` | The national lists, and what each has in each municipality: how many residents, pharmacies and schools, whose the waste figures are, when it last voted, the last report on traffic fines |
 | `score`, `municipality_score` | The scores, computed again at every update |
 | `score_history`, `change` | The history: only what changed |
 
@@ -213,6 +213,9 @@ whose site is closed included. An edition already read is not downloaded again.
   of `former-codes.yaml`. The archive does not have the municipal elections of the regions that run them (Aosta Valley,
   Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily), and lacks some regional ones (Marche, Molise, Sardinia): the latest there is not
   always the last that was held.
+- **Traffic fines**: the Ministry of the Interior has no file with every municipality, only a page for each, found with its own code. The
+  codes are in one file; `national_count.code` is the one of the municipality, for `{code}` in `national_source.municipality_page`. Of a page
+  only how many years have a report (`report`) and the last one (`edition`) are kept. `national_count.read_at` is when it was read: with none, the count says nothing yet.
 - **No row**, for a list with a `read_at`, means that the list has none there; for the costs of waste, that ISPRA does not have them. Two municipalities born from a part of another,
   Mappano and Misiliscemi, are the exception: a list can still count theirs with the one they left.
 - **Old codes**: the ministries go on using codes that changed or municipalities that merged.

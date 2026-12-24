@@ -19,7 +19,7 @@ public static class CommandLine
     private static readonly string[] Joinable = ["survey", "discover", "apply", "transit", "national", "check", "run"];
 
     /// <summary>What is about the whole command line, wherever it is written.</summary>
-    private static readonly string[] Shared = ["root", "today", "database", "commit", "run", "skip", "pause-after"];
+    private static readonly string[] Shared = ["root", "today", "database", "commit", "run", "skip", "pause-after", "pages"];
 
     private static readonly string[] Known =
     [

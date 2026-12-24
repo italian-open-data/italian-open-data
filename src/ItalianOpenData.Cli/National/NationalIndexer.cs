@@ -43,7 +43,8 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
 
         return new NationalFile
         {
-            Sources = catalog.Sources.Where(s => states.ContainsKey(s.Id)).Select(s => Described(states[s.Id], s)).OrderBy(s => s.Id, StringComparer.Ordinal).ToList(),
+            Sources = catalog.Sources.Where(s => states.ContainsKey(s.Id)).Select(s => Described(states[s.Id], s))
+                .Concat(catalog.Pages.Where(p => states.ContainsKey(p.Id)).Select(p => Described(states[p.Id], p))).OrderBy(s => s.Id, StringComparer.Ordinal).ToList(),
         };
     }
 
@@ -229,6 +230,18 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         License = source.License,
         LandingPage = source.LandingPage,
         MunicipalityPage = source.MunicipalityPage,
+    };
+
+    internal static NationalSourceState Described(NationalSourceState state, NationalPages pages) => state with
+    {
+        Dataset = pages.Dataset,
+        Title = pages.Title,
+        TitleIt = pages.TitleIt,
+        Address = pages.Codes,
+        Publisher = pages.Publisher,
+        License = pages.License,
+        LandingPage = pages.LandingPage,
+        MunicipalityPage = pages.Page,
     };
 
     /// <summary>The part of an address that names its edition; null when it is not an address of this source.</summary>

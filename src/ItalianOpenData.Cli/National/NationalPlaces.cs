@@ -10,6 +10,13 @@ namespace ItalianOpenData.National;
 /// </summary>
 public sealed class NationalPlaces
 {
+    /// <summary>The regions as the publishers number them, by the first part of their name.</summary>
+    public static readonly string[] Regions =
+    [
+        "Piemonte", "Valle d'Aosta", "Lombardia", "Trentino-Alto Adige", "Veneto", "Friuli-Venezia Giulia", "Liguria", "Emilia-Romagna", "Toscana", "Umbria",
+        "Marche", "Lazio", "Abruzzo", "Molise", "Campania", "Puglia", "Basilicata", "Calabria", "Sicilia", "Sardegna",
+    ];
+
     private readonly HashSet<string> _known;
     private readonly ILookup<string, (string IstatCode, string? Region)> _names;
     private readonly ILookup<string, (string IstatCode, string? Region)> _otherNames;

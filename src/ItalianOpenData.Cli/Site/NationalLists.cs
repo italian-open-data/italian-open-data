@@ -20,19 +20,21 @@ public static class NationalLists
     {
         private readonly ILookup<string, Source> _sources;
         private readonly HashSet<string> _complete;
+        private readonly HashSet<(string Istat, string Dataset)> _none;
 
         public Answers(NationalFile? national)
         {
             var lists = national?.Sources ?? [];
             _sources = lists
-                .SelectMany(s => s.Municipalities.GroupBy(c => c.IstatCode, StringComparer.Ordinal).Select(g => (Istat: g.Key, Source: new Source(s, g.OrderBy(c => Array.IndexOf(Kinds, c.Kind)).ToList()))))
+                .SelectMany(s => s.Municipalities.Where(c => c.Code is null || c.Count > 0).GroupBy(c => c.IstatCode, StringComparer.Ordinal).Select(g => (Istat: g.Key, Source: new Source(s, g.OrderBy(c => Array.IndexOf(Kinds, c.Kind)).ToList()))))
                 .OrderBy(s => s.Source.List.Dataset, StringComparer.Ordinal).ThenByDescending(s => s.Source.Counts.Sum(c => c.Count)).ThenBy(s => s.Source.List.Id, StringComparer.Ordinal)
                 .ToLookup(s => s.Istat, s => s.Source, StringComparer.Ordinal);
-            _complete = lists.GroupBy(s => s.Dataset, StringComparer.Ordinal).Where(g => g.All(s => s.ReadAt is not null)).Select(g => g.Key).ToHashSet(StringComparer.Ordinal);
+            _none = lists.SelectMany(s => s.Municipalities.Where(c => c is { Code: not null, ReadAt: not null, Count: 0 }).Select(c => (c.IstatCode, s.Dataset))).ToHashSet();
+            _complete = lists.Where(s => !IsByPage(s)).GroupBy(s => s.Dataset, StringComparer.Ordinal).Where(g => g.All(s => s.ReadAt is not null)).Select(g => g.Key).ToHashSet(StringComparer.Ordinal);
         }
 
-        /// <summary>Whether a municipality that is in no list about this dataset has none of it: when they were all read.</summary>
-        public bool SaysNone(string istatCode, string dataset) => _complete.Contains(dataset) && !BornFromAnother.Contains(istatCode);
+        /// <summary>Whether a municipality that is in no list about this dataset has none of it: when they were all read, or its own page says so.</summary>
+        public bool SaysNone(string istatCode, string dataset) => _none.Contains((istatCode, dataset)) || (_complete.Contains(dataset) && !BornFromAnother.Contains(istatCode));
 
         public IReadOnlyList<Source> Of(string istatCode) => _sources[istatCode].ToList();
     }
@@ -41,6 +43,9 @@ public static class NationalLists
     private const string Own = "own";
     private const string Group = "group";
     private const string Former = "former";
+
+    /// <summary>How many years have a report, on the publisher's page of the municipality (<see cref="MunicipalityPages"/>).</summary>
+    private const string Report = MunicipalityPages.Kind;
 
     private const string Residents = "residents";
     private const string Employees = "employees";
@@ -57,7 +62,7 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, Own, Group, Former, Vote];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -69,13 +74,6 @@ public static class NationalLists
     private static readonly string[] BornFromAnother = ["001316", "081025"];
 
     public static bool AreIndexed(SitePages.Inputs input) => input.National is { Sources.Count: > 0 };
-
-    /// <summary>The regions as the publishers number them, by the first part of their name.</summary>
-    private static readonly string[] Regions =
-    [
-        "Piemonte", "Valle d'Aosta", "Lombardia", "Trentino-Alto Adige", "Veneto", "Friuli-Venezia Giulia", "Liguria", "Emilia-Romagna", "Toscana", "Umbria",
-        "Marche", "Lazio", "Abruzzo", "Molise", "Campania", "Puglia", "Basilicata", "Calabria", "Sicilia", "Sardegna",
-    ];
 
     /// <summary>Where the list leads for this municipality: its own page there, when it has one; otherwise the page of the list that has most here.</summary>
     public static DirectLink? Link(Reading reading, string dataset)
@@ -92,10 +90,11 @@ public static class NationalLists
     /// <summary>The publisher's page of this municipality; null when there is none, or when the publisher still knows it as the ones it was born from.</summary>
     public static string? OwnPage(Source source, MunicipalityScore m)
     {
-        var region = Array.FindIndex(Regions, r => m.Region.StartsWith(r, StringComparison.OrdinalIgnoreCase)) + 1;
+        var region = Array.FindIndex(NationalPlaces.Regions, r => m.Region.StartsWith(r, StringComparison.OrdinalIgnoreCase)) + 1;
         return region == 0 || source.List.MunicipalityPage is not { } page || source.Counts.All(c => c.Kind == Former)
             ? null
-            : page.Replace("{region}", region.ToString("00", CultureInfo.InvariantCulture), StringComparison.Ordinal).Replace("{istat}", m.IstatCode, StringComparison.Ordinal) is var url && DirectLink.IsWeb(url) ? url : null;
+            : page.Replace("{region}", region.ToString("00", CultureInfo.InvariantCulture), StringComparison.Ordinal).Replace("{istat}", m.IstatCode, StringComparison.Ordinal)
+                .Replace(NationalPages.CodeMark, source.Counts[0].Code, StringComparison.Ordinal) is var url && DirectLink.IsWeb(url) ? url : null;
     }
 
     /// <summary>The residents by the official count, and the year it is of; null when we did not read it.</summary>
@@ -107,12 +106,16 @@ public static class NationalLists
     /// <summary>The file of the list: for a vote, the one of the last day this municipality is in.</summary>
     public static string FileOf(Source source) => source.Counts[0].Edition is { } day ? source.List.AddressOf(day) : source.List.Address;
 
-    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former;
+    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report;
+
+    /// <summary>Read page by page: there is no file with all of them.</summary>
+    private static bool IsByPage(NationalSourceState list) => list.MunicipalityPage?.Contains(NationalPages.CodeMark, StringComparison.Ordinal) ?? false;
 
     /// <summary>The day of the data, or the year when they are of a whole one.</summary>
-    private static string Date(Source source) => source.Counts[0].Edition is { } vote ? vote.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)
-        : source.List.DataDate is { Month: 12, Day: 31 } last && (IsPerMunicipality(source) || source.Counts[0].Kind == Employees)
-        ? last.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate:yyyy-MM-dd}");
+    private static string Date(Source source) => source.Counts[0] is { Kind: Report, Edition: { } last } ? last.Year.ToString(CultureInfo.InvariantCulture)
+        : source.Counts[0].Edition is { } vote ? vote.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)
+        : source.List.DataDate is { Month: 12, Day: 31 } end && (IsPerMunicipality(source) || source.Counts[0].Kind == Employees)
+        ? end.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate:yyyy-MM-dd}");
 
     /// <summary>How many there are, for a row; nothing when the dataset is not in a national list, or when it is not something to count.</summary>
     public static string? Count(Reading reading, string dataset) =>
@@ -181,6 +184,7 @@ public static class NationalLists
             var own = OwnPage(source, m);
             b.Append(own is null ? $"<b>{title}</b>" : $"<a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\"><b>{title}</b></a>");
             b.Append(source.Counts.Any(c => c.Kind == Own) ? ""
+                : source.Counts[0] is { Kind: Report } reports ? $" <small class=\"sub\">{(reports.Count == 1 ? L.T("one year", "un anno") : L.T($"{Num(reports.Count)} years", $"{Num(reports.Count)} anni"))}</small>"
                 : source.Counts.Any(c => c.Kind == Group) ? $" <small class=\"sub\">{L.T("figures of several municipalities together", "dati di più comuni insieme")}</small>"
                 : $" <small class=\"sub\">{L.T("figures still under the municipality or municipalities it was before", "dati ancora sotto il comune o i comuni di prima")}</small>");
         }
@@ -191,7 +195,7 @@ public static class NationalLists
         }
 
         b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {L.T("data of", "dati del")} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
-        if (DirectLink.IsWeb(list.Address))
+        if (DirectLink.IsWeb(list.Address) && !IsByPage(list))
         {
             b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(list.Address.EndsWith(".zip", StringComparison.OrdinalIgnoreCase) ? L.T("The file for all of Italy (ZIP)", "Il file di tutta Italia (ZIP)") : L.T("The file for all of Italy (CSV)", "Il file di tutta Italia (CSV)"))}</a>");
         }

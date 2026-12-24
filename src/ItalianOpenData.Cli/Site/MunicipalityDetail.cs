@@ -356,7 +356,7 @@ public static class MunicipalityDetail
                 ("section", L.T("section", "sezione")),
                 ("year", L.T("whole year", "anno intero")),
                 ("publications", L.T("publications", "pubblicazioni")),
-                ("withheld", L.T("titles withheld: they name people", "titoli omessi: nominano persone")),
+                ("withheld", L.T("titles left out: they can name people", "titoli omessi: possono nominare persone")),
                 ("not_loaded", L.T("publications whose files were not loaded (request budget)", "pubblicazioni con i file non caricati (limite di richieste)")),
                 ("no_period_count", L.T("publications without a period in the title", "pubblicazioni senza periodo nel titolo")),
                 ("no_period", L.T("without a period in the title", "senza periodo nel titolo")),

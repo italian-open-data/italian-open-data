@@ -32,7 +32,7 @@ public sealed record NationalSourceState
 
     public required string LandingPage { get; init; }
 
-    /// <summary>The publisher's page of one municipality, with {region} and {istat} in place of its codes; null when there is none.</summary>
+    /// <summary>The publisher's page of one municipality, with {region} and {istat} in place of its codes, or {code} for the publisher's own; null when there is none.</summary>
     public string? MunicipalityPage { get; init; }
 
     public required DateTimeOffset AttemptedAt { get; init; }
@@ -69,7 +69,9 @@ public sealed record NationalSourceState
 /// <param name="Kind">
 /// pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary; residents. For what a list has once for each municipality, whose
 /// the figures are: own; group, several municipalities together; former, the municipalities that merged into this one. vote: the
-/// municipality voted.
+/// municipality voted. report: how many years have a report, on the page of the municipality (<see cref="MunicipalityPages"/>).
 /// </param>
-/// <param name="Edition">For a vote, its day: the last one the municipality is in.</param>
-public sealed record NationalCount(string IstatCode, string Kind, int Count, DateOnly? Edition = null);
+/// <param name="Edition">For a vote, its day: the last one the municipality is in. For the reports, the last day of the last year.</param>
+/// <param name="Code">The code the publisher gives to the municipality, when its page is found with it.</param>
+/// <param name="ReadAt">When the page of the municipality was read; null: not yet, and the count says nothing.</param>
+public sealed record NationalCount(string IstatCode, string Kind, int Count, DateOnly? Edition = null, string? Code = null, DateTimeOffset? ReadAt = null);

@@ -190,7 +190,9 @@ names:
   - { name: "Castro", region: "Lombardia", into: "016065" }
   - { name: "Cellio con Breia", into: "002171" }
   - { name: "Ceresole Alba", into: "004062" }
+  - { name: "Cerrina", into: "006059" } # Cerrina Monferrato
   - { name: "Chiusano di San Domenico", into: "064028" }
+  - { name: "Cosio di Arroscia", into: "008023" } # Cosio D'Arroscia
   - { name: "Doberdò del Lago", into: "031003" }
   - { name: "Duino Aurisina", into: "032001" }
   - { name: "Front", into: "001109" }
@@ -205,6 +207,7 @@ names:
   - { name: "Mojo Alcantara", into: "083053" }
   - { name: "Monguelfo-Tesido", into: "021052" }
   - { name: "Monrupino", into: "032002" }
+  - { name: "Montagna sulla strada del vino Montan an der Weinstrasse", into: "021053" } # Montagna sulla strada del vino
   - { name: "Montagna", region: "Trentino-Alto Adige", into: "021053" }
   - { name: "Montebello Jonico", into: "080053" }
   - { name: "Montemagno Monferrato", into: "005077" }

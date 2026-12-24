@@ -159,6 +159,11 @@ public sealed class Reading
         var all = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
         var mandatory = findings.Count == 0 ? all : all.Where(d => d.Status != "to_verify" || d.RecordFile is not null || findings.ContainsKey(d.Id)).ToList();
         var found = mandatory.Count(d => d.Status == "published");
+
+        // What a national body publishes for the municipality counts when it is there; when it is not, a union can have reported for it.
+        var nationalOnly = m.Datasets.Index().Where(x => x.Item.Category == Category && x.Item.Status != "published" && (states[x.Index] == DatasetState.NoneListed || lists.Any(s => s.List.Dataset == x.Item.Id)))
+            .Select(x => x.Item.Id).ToHashSet(StringComparer.Ordinal);
+        var listed = all.Where(d => nationalOnly.Contains(d.Id) && lists.Any(s => s.List.Dataset == d.Id)).ToList();
         var sure = mandatory.Count > 0 && mandatory.All(d => d.Status is "published" or "missing");
         var read = found > 0 || mandatory.Any(d => findings.ContainsKey(d.Id));
 
@@ -217,9 +222,9 @@ public sealed class Reading
             Buses = buses ?? [],
             National = lists,
             _hasValidBuses = hasValidBuses,
-            Found = found,
-            Expected = mandatory.Count(d => !mayBeNone.Contains(d.Id)),
-            Waiting = all.Count - mandatory.Count,
+            Found = found + listed.Count,
+            Expected = mandatory.Count(d => !mayBeNone.Contains(d.Id) && !nationalOnly.Contains(d.Id)) + listed.Count,
+            Waiting = all.Count(d => !mandatory.Contains(d) && !nationalOnly.Contains(d.Id)),
             InRankings = sure && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
         };
     }

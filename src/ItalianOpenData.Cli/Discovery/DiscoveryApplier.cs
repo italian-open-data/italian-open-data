@@ -248,7 +248,7 @@ public static partial class DiscoveryApplier
             notes.Add($"Found automatically in the section of 'Amministrazione trasparente' (platform {discovery.Platform}); the latest {editions.Count} periods are listed.");
             if (target.PersonalData)
             {
-                notes.Add("These publications name the people who received the money: only the section page is linked here, never the files.");
+                notes.Add("These publications can name people: only the section page is linked here, never the files.");
             }
 
             if (found.Editions.Any(e => e.WholeYear) && kind != PeriodKind.Year)

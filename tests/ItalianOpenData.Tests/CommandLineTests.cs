@@ -7,6 +7,18 @@ public class CommandLineTests
     private static (IReadOnlyList<CommandStep> Steps, string? Problem) Parse(string line) => CommandLine.Parse(line.Split(' '));
 
     [Fact]
+    public void The_program_knows_the_command_of_the_update()
+    {
+        // An option it does not know would stop every update at once.
+        var script = File.ReadAllText(Path.Combine(ItalianOpenData.Loading.RepoPaths.FindRoot(AppContext.BaseDirectory)!, ".github/scripts/update-index.sh"));
+        var words = script[(script.IndexOf("steps=(", StringComparison.Ordinal) + 7)..].Split(')', 2)[0].Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
+        var (steps, problem) = CommandLine.Parse([.. words, "--run", "1", "--commit", "abc", "--pause-after", "20", "--skip", "0"]);
+        Assert.Null(problem);
+        Assert.Equal(["survey", "discover", "apply", "transit", "national", "check", "check", "run"], steps.Select(s => s.Command));
+        Assert.True(steps[0].Options.ContainsKey("pages"));
+    }
+
+    [Fact]
     public void One_command_has_its_arguments_and_options()
     {
         var (steps, problem) = Parse("national waste votes-europe --max-age 7");

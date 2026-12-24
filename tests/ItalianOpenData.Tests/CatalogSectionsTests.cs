@@ -1,6 +1,7 @@
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
+using ItalianOpenData.National;
 using ItalianOpenData.Yaml;
 
 namespace ItalianOpenData.Tests;
@@ -9,6 +10,23 @@ namespace ItalianOpenData.Tests;
 public class CatalogSectionsTests
 {
     [Theory]
+    [InlineData("A33", "Costo complessivo del personale non a tempo indeterminato - anno 2025", true)]
+    [InlineData("A33", "Dati_personale_a_tempo_determinato_2024", true)]
+    [InlineData("A33", "Il Comune non ha personale a tempo determinato", true)]
+    [InlineData("A33", "Elenco del personale a tempo determinato 2025", false)]
+    [InlineData("A33", "Assunzione a tempo determinato di un istruttore tecnico 2025", false)]
+    [InlineData("A33", "Proroga contratto personale a tempo determinato", false)]
+    [InlineData("A34", "Ordinanza n. 12 del 03/02/2025", true)]
+    [InlineData("A34", "Interventi straordinari e di emergenza", false)]
+    [InlineData("A34", "Attestazione assenza interventi straordinari d'emergenza", false)]
+    [InlineData("A35", "Consorzio acquedotto - dati 2024", true)]
+    [InlineData("A35", "Non esistono enti di diritto privato controllati", true)]
+    [InlineData("A35", "Avviso pubblico per la concessione di contributi ad associazioni 2025", false)]
+    [InlineData("A35", "Il buono scuola 2025", false)]
+    [InlineData("A33", "Approvazione piano dei fabbisogni di personale a tempo determinato 2025", false)]
+    [InlineData("A33", "Accordo tra enti per l'uso del personale a tempo determinato", false)]
+    [InlineData("A35", "Nomina del rappresentante del Comune nella fondazione", false)]
+    [InlineData("A35", "Dichiarazione di insussistenza cause di inconferibilità", false)]
     [InlineData("A13", "Piano degli indicatori e dei risultati attesi di bilancio 2026", true)]
     [InlineData("A13", "Allegato 2-a", true)]
     [InlineData("A13", "Rilevazione della tempestività dei pagamenti", false)]
@@ -135,7 +153,9 @@ public class CatalogSectionsTests
     public void Every_mandatory_dataset_has_its_section()
     {
         var (catalog, sections) = Load();
-        Assert.Equal(catalog.Datasets.Where(d => d.Category == "A").Select(d => d.Id), sections.Targets.Select(t => t.Dataset));
+        var national = NationalCatalog.Load(RepoPaths.FindRoot(AppContext.BaseDirectory)!, catalog, new Diagnostics())!.Pages.Select(p => p.Dataset).ToList(); // these are not read on the sites of the municipalities
+        Assert.Equal(["A36"], national);
+        Assert.Equal(catalog.Datasets.Where(d => d.Category == "A").Select(d => d.Id).Except(national), sections.Targets.Select(t => t.Dataset));
     }
 
     [Fact]

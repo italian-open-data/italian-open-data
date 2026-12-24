@@ -97,22 +97,22 @@ Where the idea comes from: *Scenario: the virtual municipality* in [VISION.md](V
 *Added on 2026-12-24, after the [study](DATA-STUDY.md). The first group of data is built.*
 
 **What is missing.** The law's 95 obligations do not become 95 datasets: many are parts of the same one, and 39 stay out or
-come from a national database. We had 12, and since 2026-12-24 we have 32; the study tried 23 more than the first 12. So the goal is **35 mandatory datasets**, in seven themes,
+come from a national database. We had 12, and since 2026-12-24 we have 36, traffic fines included. Only the time and cost of public works is missing, because its national database is closed for maintenance: the goal is **37 mandatory datasets**, in seven themes,
 plus the local services.
 
 | Theme | We have | To add |
 |---|---|---|
-| Budget and payments | Budget (A01), accounts (A02), payments (A03), payment times (A04), budget indicators (A13), cost of each service (A14), debts to suppliers (A19) | – |
+| Budget and payments | Budget (A01), accounts (A02), payments (A03), payment times (A04), budget indicators (A13), cost of each service (A14), debts to suppliers (A19), traffic fines (A36) | – |
 | Grants and services | Grants (A05), service charter (A25), procedures (A26), criteria for grants (A27) | – |
-| Staff | Headcount and cost (A06), absences (A07), bonuses (A15), local agreements (A30), performance (A31), job competitions (A32); beside them, the employees in the State's accounts (C12) | Non-permanent staff |
+| Staff | Headcount and cost (A06), absences (A07), bonuses (A15), local agreements (A30), performance (A31), job competitions (A32), temporary staff (A33); beside them, the employees in the State's accounts (C12) | – |
 | Organisation | PIAO (A12), statute and by-laws (A28), organisation chart (A29) | – |
-| Assets and companies | Real estate (A08), rents (A16), companies (A17) | The other controlled bodies |
-| Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
+| Assets and companies | Real estate (A08), rents (A16), companies (A17), other controlled bodies (A35) | – |
+| Territory and works | Public works (A09), town planning (A10), environment (A11), emergency measures (A34) | Time and cost of works |
 | Checks | Anti-corruption report (A18), auditors' reports (A20), Court of Auditors (A21), transparency check (A22), access requests (A23), accessibility and catalogue of data (A24) | – |
 | Residents and vote | Population (C01), elections (C08) | – |
 | Local services | Buses (B01), pharmacies (C10), schools (C11), waste figures (C04) | The waste calendar and the others of category B; see the study for who holds them |
 
-Apart from these: the yearly report on traffic fines (mandatory, no fixed place) and public contracts (national database).
+Apart from these: public contracts (national database).
 
 **Three things would break if we just added them.** Measured on 24 December:
 
@@ -191,7 +191,7 @@ Each step is measured before the next one starts.
       - Two were moved to the next group. Emergency measures: many are orders about single citizens. Time and cost of public works:
         often only a link to the national database, which is under maintenance.
    4. *Those that need rules first.* **Rules approved on 24 December 2026.** First tried on the titles collected in
-      119 municipalities during the study; built so far: job competitions and empty sections.
+      119 municipalities during the study. All built, but the time and cost of works; the waste calendar is optional and comes later.
       - **Job competitions.** We keep the link to the file of the call, only if its title says call, notice or selection. Never
         ranking lists, results, admitted or other candidates, boards, minutes, dates of the tests: the law makes municipalities publish the
         ranking lists too (art. 19 of legislative decree 33/2013), so they are in the same section. Never the page of a competition, which lists them all. A call
@@ -202,22 +202,31 @@ Each step is measured before the next one starts.
         none is a ranking list. A municipality is read every 30 days: this is an index, not an alert for people looking for a job.
       - **Non-permanent staff.** Only tables and total costs. No contracts, hirings, appointments, extensions or lists of
         people: since 2016 the list of names is no longer due (art. 17). This leaves 39 of the 61 municipalities that have something. "We have none" counts
-        as an answer.
+        as an answer. *Built on 24 December 2026 (A33).* Tried on 140 municipalities the study had not used: 50 have tables, 60 an empty section; what is
+        left out of the titles is left out of the file names too.
       - **Emergency measures.** No titles and no links to single acts: only how many there are and the link to the section, as for grants
         (A05). Of 656 titles 404 are orders, which may be about people, and much of the rest dates from Covid.
-      - **Time and cost of public works.** From the national database (BDAP), when its maintenance ends: not from the municipalities' sections.
+        *Built on 24 December 2026 (A34).* On the same 140: 79 have some, 876 in all, 49 an empty section.
+      - **Other controlled bodies.** Public bodies supervised and private ones controlled, such as consortia, foundations and special agencies; not who sits on
+        the boards. *Built on 24 December 2026 (A35).* On the same 140: 43 have something, 80 an empty section. In one city the page listed 284 notices of
+        every kind: so the title must name a body.
+      - **Time and cost of public works.** From the national database (BDAP), when its maintenance ends: not from the municipalities' sections. *Still closed on
+        24 December 2026 at 20:00 UTC:* to be tried again in January.
       - **Traffic fines.** From the national source: the Ministry of the Interior publishes the reports of every body, zero ones too
         ([circular 11/2026](https://dait.interno.gov.it/documenti/circ-dait-011-finloc-05-02-2026.pdf), in Italian). They are on
         `finanzalocale.interno.gov.it`, whose robots.txt redirects to an ordinary page: it says neither yes nor no. Reading it was approved on 24 December 2026. On the
         municipalities' own sites the report is found in only 17 of 119.
+        *Built on 24 December 2026 (A36).* The ministry has no file for everyone, only a page for each municipality: the site leads there, with the last
+        year reported. One page every two or three seconds, read while an update does the rest: about six hours the first time, in several updates, and none
+        gets longer. A page with the last year expected is not asked for again until the July after. Of the first 140 read, 133 have the report on 2025, 5 only older
+        ones, 2 none: a union can have reported for them, so it does not count as missing.
       - **Waste calendar.** Optional and with no fixed place: 1 municipality of 119 has it among its transparency pages. First a study on 100 municipalities, starting from the
         municipality's site and from the operator it points to; one link for each municipality, with its year.
       - **Empty section.** For data that exist only if the case does (Court of Auditors, companies, rents, competitions, temporary staff,
-        emergencies) the site says "empty section: there may be nothing to publish" and does not count it as missing. *Built on 24 December 2026* for
-        the Court of Auditors, companies, rents and competitions; the scores (milestone 6) will have to follow the same rule.
+        emergencies) the site says "empty section: there may be nothing to publish" and does not count it as missing. *Built on 24 December 2026*; the scores (milestone 6) will have to follow the same rule.
       - **For all of them:** if a title names a person the link is not kept, and in doubt it stays out. *Since 24 December 2026* the same goes for the names of the files.
 
-- **Done when:** the 35 mandatory datasets are read for every municipality that lets us in, the site is under 500 MB, and
+- **Done when:** the 37 mandatory datasets are read for every municipality that lets us in, the site is under 500 MB, and
   every round ends on time.
 
 ## 1d. Fresh data in the shortest time
@@ -243,7 +252,10 @@ figures to watch and a list of things to try, one at a time.
 - **One silent server holds hundreds of sites.** On 24 December 1,422 municipalities did not answer the survey: 879 of them are on 12 servers,
   where not one site answered. Of the 70 to 80 minutes some searches for documents took, all but the first 5 to 10 were spent on Halley's sites, which
   cut our connections: over 900 municipalities asked one by one, and none read.
-- **There are holes.** In the update before, the survey closed almost no municipality for about 35 minutes, then went on.
+- **When a slow supplier comes back, it fills the update.** The night of 24 December, after days of cut connections, Halley's servers answered some
+  municipalities: 36 read in two hours, one every three or four minutes, because they are slow and we ask three at once at most. The search for documents used all of its 120 minutes, for 143 municipalities of 485,
+  and everything else waited. Now it stops after 60: the same readings, in more updates, and what is found comes out earlier.
+- **There are holes. In the update before, the survey closed almost no municipality for about 35 minutes, then went on.
   Very probably because of one portal (TINN): its requests ended one every 30 seconds, and the municipalities waiting for their turn on it held
   every place.
 - **GitHub skips most of the scheduled starts:** from 21 to 24 December 3 or 4 a day out of 12, and up to 6 and a half hours without an update.

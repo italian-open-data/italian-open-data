@@ -249,13 +249,97 @@ public class NationalTests
         var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
-        Assert.Equal(15, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
+        var national = NationalCatalog.Load(root, catalog, diagnostics)!;
+        Assert.Equal((15, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
         const string Source = "version: '1'\nsources:\n  - id: a\n    dataset: Z99\n    reader: schools\n    title: A\n    address: https://a.example/a.csv\n    version_page: https://a.example/\n    version_pattern: '\\d+'\n    publisher: A\n    landing_page: https://a.example/\n";
         Assert.Null(NationalCatalog.Parse(YamlMap.Parse(new StringReader(Source), "test", new Diagnostics())!, catalog));
         Assert.Null(FormerCodes.Parse(YamlMap.Parse(new StringReader("municipalities:\n  - { code: '24027', name: Castegnero, into: '024129' }\n"), "test", new Diagnostics())!));
+    }
+
+    // ---- A page for each municipality ----
+
+    private static readonly NationalPages Fines = new(
+        "fines", "C10", "Reports on fines", "Relazioni sulle multe", "https://interior.example/codes.json", "https://interior.example/e/{code}", new("proventi dell'anno <b>(\\d{4})</b>"), new("Non esistono"), (6, 30),
+        "Ministry", null, "https://interior.example/");
+
+    private const string Codes = """{"CO":[{"id":"1010010010","nome":"UNO (TO)"},{"id":"1010010020","nome":"DUE (TO)"},{"id":"1010010030","nome":"DUE (TO), cessato nel 2010"},{"id":"1010010040","nome":"UGUALE (TO)"},{"id":"1030010010","nome":"UGUALE (CO)"}],"AP":[]}""";
+
+    private static string FinesOf(string code, params int[] years) =>
+        $"<b>{code}</b>" + (years.Length == 0 ? "Non esistono documenti" : string.Join("", years.Select(y => $"relativa a proventi dell'anno <b>{y}</b>")));
+
+    private static async Task<NationalSourceState?> ReadPagesAsync(Web site, NationalSourceState? known, DateTimeOffset now, int atMost = int.MaxValue)
+    {
+        using var client = new HttpClient(site, disposeHandler: false);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var reader = new MunicipalityPages(web, new FormerCodes(), [("001001", "Uno", "Piemonte"), ("001002", "Due", "Piemonte"), ("001004", "Uguale", "Piemonte"), ("017001", "Uguale", "Lombardia")], () => now, TextWriter.Null);
+        return await reader.RunAsync(Fines, known, () => atMost-- <= 0, CancellationToken.None);
+    }
+
+    [Fact]
+    public async Task The_page_of_each_municipality_is_read_once_until_the_next_year_is_due()
+    {
+        var site = new Web(new()
+        {
+            ["/e/1010010010"] = FinesOf("1010010010", 2025, 2024), ["/e/1010010020"] = FinesOf("1010010020"), ["/e/1010010040"] = FinesOf("1010010040", 2023), ["/e/1030010010"] = FinesOf("9999999999", 2025),
+        })
+        { Files = { ["/codes.json"] = Encoding.UTF8.GetBytes(Codes) } };
+
+        var first = (await ReadPagesAsync(site, null, Now, atMost: 1))!;
+        Assert.Equal((4, 1), (first.Municipalities.Count, site.Requested.Count(p => p.StartsWith("/e/", StringComparison.Ordinal)))); // the rest wait for the next update
+
+        var state = (await ReadPagesAsync(site, first, Now))!;
+        Assert.Equal(
+            [
+                new("001001", "report", 2, new DateOnly(2025, 12, 31), "1010010010", Now), new("001002", "report", 0, null, "1010010020", Now), new("001004", "report", 1, new DateOnly(2023, 12, 31), "1010010040", Now),
+                new NationalCount("017001", "report", 0, null, "1030010010"), // the page of another body: not an answer
+            ],
+            state.Municipalities);
+        Assert.Equal((null, 3, new DateOnly(2025, 12, 31)), (state.Problem, state.ItemCount, state.DataDate));
+        Assert.Single(site.Requested, "/codes.json");
+
+        bool[] Due(DateTimeOffset at) => state.Municipalities.Select(m => MunicipalityPages.IsDue(Fines, m, at)).ToArray();
+        Assert.Equal([false, false, false, true], Due(Now.AddDays(1)));
+        Assert.Equal([false, true, true, true], Due(Now.AddDays(46))); // 2025 can still arrive
+        Assert.Equal([true, true, true, true], Due(new DateTimeOffset(2027, 7, 1, 0, 0, 0, TimeSpan.Zero))); // 2026 should be there
+    }
+
+    [Fact]
+    public void A_municipality_keeps_the_code_of_the_region_it_was_in()
+    {
+        var codes = MunicipalityPages.ReadCodes(
+            """{"CO":[{"id":"1110010010","nome":"SAN LEO (PU)"},{"id":"1080010020","nome":"DUE (RN)"},{"id":"1110010030","nome":"DUE (PU)"},{"id":"1110010040","nome":"ALTROVE (PU)"}]}"""u8.ToArray(),
+            new FormerCodes(), [("099025", "San Leo", "Emilia-Romagna"), ("099001", "Due", "Emilia-Romagna")]);
+        Assert.Equal(new Dictionary<string, string> { ["099025"] = "1110010010", ["099001"] = "1080010020" }, codes);
+    }
+
+    [Fact]
+    public async Task A_site_that_does_not_answer_is_left_alone_and_keeps_what_was_known()
+    {
+        var many = string.Join(',', Enumerable.Range(1, 4).Select(n => $"{{\"id\":\"101001{n:0000}\",\"nome\":\"UNO\"}}"));
+        Assert.Equal("unreadable", (await ReadPagesAsync(new Web([]) { Files = { ["/codes.json"] = Encoding.UTF8.GetBytes($"{{\"CO\":[{many}]}}") } }, null, Now))!.Reason); // one municipality of four
+
+        var gone = (await ReadPagesAsync(new Web([]), null, Now))!;
+        Assert.Equal(("not_found", 1, 0), (gone.Reason, gone.Failures, gone.Municipalities.Count));
+        Assert.Null(await ReadPagesAsync(new Web([]), gone, Now.AddMinutes(5)));
+        Assert.Equal(2, (await ReadPagesAsync(new Web([]), gone, Now.AddDays(60)))!.Failures);
+    }
+
+    [Fact]
+    public void A_municipality_leads_to_its_page_and_says_the_last_year()
+    {
+        NationalSourceState Of(NationalCount count) => List("fines", "C10", read: true, count) with { MunicipalityPage = "https://interior.example/e/{code}" };
+
+        var there = Page(Inputs("001001", Of(new("001001", "report", 5, new DateOnly(2025, 12, 31), "1010010010", Now))));
+        Assert.Contains("<a href=\"https://interior.example/e/1010010010\" target=\"_blank\" rel=\"noopener noreferrer\"><b>List &lt;fines&gt;</b></a> <small class=\"sub\">5 years</small>", there, StringComparison.Ordinal);
+        Assert.Contains("Ministry, data of 2025 ·", there, StringComparison.Ordinal);
+        Assert.Contains("<span class=\"o\">✓ 2025</span>", there, StringComparison.Ordinal);
+        Assert.DoesNotContain("fines.csv", there, StringComparison.Ordinal); // the file has the codes, not the data
+
+        Assert.StartsWith("0", States(Inputs("001001", Of(new("001001", "report", 0, null, "1010010010", Now)))), StringComparison.Ordinal);
+        Assert.StartsWith("-", States(Inputs("001001", Of(new("001001", "report", 0, null, "1010010010")))), StringComparison.Ordinal); // not read yet
     }
 
     // ---- On the site ----

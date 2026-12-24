@@ -285,7 +285,7 @@ CREATE TABLE national_source (
   bytes           INTEGER,
   item_count      INTEGER NOT NULL,             -- everything counted, in Italy
   items_elsewhere INTEGER NOT NULL,             -- of these, the ones in no municipality of the index
-  municipality_page TEXT                        -- the page of one municipality: {region} (2 digits) and {istat} (6) stand for its codes
+  municipality_page TEXT                        -- the page of one municipality: {region} (2 digits), {istat} (6) and {code} stand for its codes
 ) WITHOUT ROWID;
 
 -- No row, for a list that was read: the list has nothing in that municipality.
@@ -294,10 +294,12 @@ CREATE TABLE national_count (
   source_id       TEXT NOT NULL REFERENCES national_source ON DELETE CASCADE,
   kind            TEXT NOT NULL,                -- pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary;
                                                 -- waste: whose the figures are: own, group (several together), former (before a merger);
-                                                -- vote: the municipality voted
+                                                -- vote: the municipality voted; report: years with a report, on its own page
   item_count      INTEGER NOT NULL,
   edition         TEXT,                         -- vote: the last day the municipality is in; its file has this day in place
-                                                -- of data_date in national_source.address
+                                                -- of data_date in national_source.address; report: 31 December of the last year
+  code            TEXT,                         -- the publisher's code of the municipality, {code} in national_source.municipality_page
+  read_at         TEXT,                         -- with a code, when that page was read; null: not yet, and the count says nothing
   PRIMARY KEY (istat_code, source_id, kind)
 ) WITHOUT ROWID;
 CREATE INDEX national_count_source ON national_count (source_id);

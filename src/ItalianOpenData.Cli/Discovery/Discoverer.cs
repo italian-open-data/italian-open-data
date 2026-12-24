@@ -13,7 +13,7 @@ public sealed class DiscoveryOptions
     public int MaxPeriods { get; init; } = 3;
 
     /// <summary>Requests a municipality may cost for loading documents, on top of the section pages.</summary>
-    public int MaxDocumentRequests { get; init; } = 220;
+    public int MaxDocumentRequests { get; init; } = 240;
 
     /// <summary>Of those, how many one dataset may use, so a long list does not starve the next datasets.</summary>
     public int MaxDocumentRequestsPerDataset { get; init; } = 8;
@@ -387,7 +387,9 @@ public sealed partial class Discoverer
             var notLoaded = 0;
             foreach (var group in items.GroupBy(i => i.Listing))
             {
-                var needing = group.Select(g => g.Item).Where(i => i.DocumentsKey is not null && i.Documents.Count == 0).ToList();
+                // What names people and has no period is only counted: the formats alone are not worth the requests.
+                var needing = target.PersonalData && kind == PeriodKind.Current ? []
+                    : group.Select(g => g.Item).Where(i => i.DocumentsKey is not null && i.Documents.Count == 0).ToList();
                 var allowed = run.TakeDocumentBudget(Math.Min(needing.Count, datasetBudget));
                 datasetBudget -= allowed;
                 if (allowed > 0)

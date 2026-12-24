@@ -98,22 +98,22 @@ Da dove viene l'idea: *Scenario: il comune virtuale* in [VISIONE.md](VISIONE.md)
 *Aggiunto il 2026-12-24, dopo lo [studio](STUDIO-DATI.md). Il primo gruppo di dati è costruito.*
 
 **Che cosa manca.** I 95 obblighi di legge non diventano 95 dati: molti sono pezzi dello stesso dato, e 39 restano fuori o
-arrivano da una banca dati nazionale. Ne avevamo 12 e dal 2026-12-24 ne abbiamo 32; lo studio ne ha provati 23 oltre ai primi 12. Il traguardo è quindi di **35 dati
+arrivano da una banca dati nazionale. Ne avevamo 12 e dal 2026-12-24 ne abbiamo 36, multe comprese. Mancano solo tempi e costi delle opere, perché la banca dati nazionale è chiusa per manutenzione: il traguardo è di **37 dati
 obbligatori**, in sette temi, più i servizi locali.
 
 | Tema | Abbiamo | Da aggiungere |
 |---|---|---|
-| Bilancio e pagamenti | Bilancio di previsione (A01), rendiconto (A02), pagamenti (A03), tempi di pagamento (A04), indicatori di bilancio (A13), costi dei servizi (A14), debiti verso i fornitori (A19) | – |
+| Bilancio e pagamenti | Bilancio di previsione (A01), rendiconto (A02), pagamenti (A03), tempi di pagamento (A04), indicatori di bilancio (A13), costi dei servizi (A14), debiti verso i fornitori (A19), proventi delle multe (A36) | – |
 | Contributi e servizi | Contributi (A05), carta dei servizi (A25), procedimenti (A26), criteri dei contributi (A27) | – |
-| Personale | Dotazione e costi (A06), assenze (A07), premi (A15), contratti integrativi (A30), performance (A31), bandi di concorso (A32); accanto, i dipendenti nel conto annuale dello Stato (C12) | Personale non a tempo indeterminato |
+| Personale | Dotazione e costi (A06), assenze (A07), premi (A15), contratti integrativi (A30), performance (A31), bandi di concorso (A32), personale a termine (A33); accanto, i dipendenti nel conto annuale dello Stato (C12) | – |
 | Organizzazione | PIAO (A12), statuto e regolamenti (A28), organigramma (A29) | – |
-| Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17) | Gli altri enti controllati |
-| Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
+| Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17), altri enti controllati (A35) | – |
+| Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11), interventi di emergenza (A34) | Tempi e costi delle opere |
 | Controlli | Relazione anticorruzione (A18), revisori (A20), Corte dei conti (A21), attestazione sulla trasparenza (A22), registro degli accessi (A23), accessibilità e catalogo dei dati (A24) | – |
 | Abitanti e voto | Popolazione (C01), elezioni (C08) | – |
 | Servizi locali | Autobus (B01), farmacie (C10), scuole (C11), dati sui rifiuti (C04) | Il calendario dei rifiuti e gli altri della categoria B; chi li tiene è nello studio |
 
-A parte: la relazione annuale sui proventi delle multe (obbligatoria, senza un posto fisso) e gli appalti (banca dati nazionale).
+A parte: gli appalti (banca dati nazionale).
 
 **Tre cose si romperebbero aggiungendoli e basta.** Misure del 24 dicembre:
 
@@ -194,7 +194,7 @@ Ogni passo si misura prima di iniziare il successivo.
       - Due dati passano al gruppo dopo. Gli interventi di emergenza: molti sono ordinanze su singoli cittadini. Tempi e costi delle opere:
         spesso solo un link alla banca dati nazionale, che è in manutenzione.
    4. *Quelli che chiedono prima delle regole.* **Regole approvate il 24 dicembre 2026.** Provate prima sui titoli
-      raccolti in 119 comuni durante lo studio; costruiti finora: concorsi e sezioni vuote.
+      raccolti in 119 comuni durante lo studio. Costruiti tutti, tranne tempi e costi delle opere; il calendario dei rifiuti è facoltativo e viene dopo.
       - **Bandi di concorso.** Si tiene il link al file del bando, solo se il titolo dice bando, avviso o selezione. Mai
         graduatorie, esiti, ammessi, candidati, commissioni, verbali, calendari delle prove: la legge obbliga il comune a pubblicare anche le graduatorie
         (art. 19 del d.lgs. 33/2013), quindi stanno nella stessa sezione. Mai la pagina del concorso, che le elenca tutte insieme. Un bando
@@ -205,22 +205,31 @@ Ogni passo si misura prima di iniziare il successivo.
         nessuno è una graduatoria. Un comune si legge ogni 30 giorni: è un indice, non un avviso per chi cerca lavoro.
       - **Personale non a tempo indeterminato.** Solo tabelle e costi complessivi. Fuori contratti, assunzioni, incarichi, proroghe ed elenchi
         di persone: dal 2016 l'elenco nominativo non è più dovuto (art. 17). Così restano 39 comuni su 61 che hanno qualcosa. "Non ne abbiamo" vale
-        come risposta.
+        come risposta. *Costruito il 24 dicembre 2026 (A33).* Provato su 140 comuni che lo studio non aveva usato: 50 hanno tabelle, 60 una sezione vuota; ciò che
+        resta fuori dai titoli resta fuori anche dai nomi dei file.
       - **Interventi di emergenza.** Nessun titolo e nessun link ai singoli atti: solo quanti sono e il link alla sezione, come per i contributi
         (A05). Su 656 titoli 404 sono ordinanze, che possono riguardare persone, e molto del resto è del periodo Covid.
-      - **Tempi e costi delle opere.** Dalla banca dati nazionale (BDAP), quando finisce la manutenzione: non dalle sezioni dei comuni.
+        *Costruito il 24 dicembre 2026 (A34).* Sugli stessi 140: 79 ne hanno, 876 in tutto, 49 una sezione vuota.
+      - **Altri enti controllati.** Enti pubblici vigilati ed enti privati controllati, come consorzi, fondazioni e aziende speciali; non chi siede nei
+        consigli. *Costruito il 24 dicembre 2026 (A35).* Sugli stessi 140: 43 hanno qualcosa, 80 una sezione vuota. In una città la pagina elencava 284 avvisi di
+        ogni tipo: quindi il titolo deve nominare un ente.
+      - **Tempi e costi delle opere.** Dalla banca dati nazionale (BDAP), quando finisce la manutenzione: non dalle sezioni dei comuni. *Ancora chiusa
+        il 24 dicembre 2026 alle 20:00 UTC:* si riprova a gennaio.
       - **Proventi delle multe.** Dalla fonte nazionale: il Ministero dell'interno pubblica le relazioni di tutti gli enti, anche quelle a zero
         ([circolare 11/2026](https://dait.interno.gov.it/documenti/circ-dait-011-finloc-05-02-2026.pdf)). Le relazioni stanno su
         `finanzalocale.interno.gov.it`, il cui robots.txt rimanda a una pagina normale: non dice né sì né no. La lettura è stata approvata il 24 dicembre 2026. Nei siti
         dei comuni la relazione si trova solo in 17 su 119.
+        *Costruito il 24 dicembre 2026 (A36).* Il ministero non ha un file con tutti, solo una pagina per ogni comune: il sito porta lì, con l'ultimo
+        anno comunicato. Una pagina ogni due o tre secondi, lette mentre l'aggiornamento fa il resto: circa sei ore la prima volta, divise in più aggiornamenti, e nessuno
+        si allunga. Una pagina che ha l'ultimo anno atteso non si richiede fino al luglio dopo. Delle prime 140 lette, 133 hanno la relazione sul 2025, 5 solo più
+        vecchie, 2 nessuna: può averla mandata l'unione di comuni, quindi non conta come mancanza.
       - **Calendario dei rifiuti.** Facoltativo e senza un posto fisso: 1 comune su 119 lo ha in Amministrazione trasparente. Prima uno studio su 100 comuni, partendo dal sito del comune
         e dal gestore a cui il comune rimanda; si tiene un solo link per comune, con l'anno.
       - **Sezione vuota.** Per i dati che esistono solo se c'è il caso (Corte dei conti, società, affitti, concorsi, personale a termine,
-        emergenze) il sito scrive "sezione vuota: forse non c'è nulla da pubblicare" e non la conta fra le mancanze. *Costruito il 24 dicembre 2026* per
-        Corte dei conti, società, affitti e concorsi; i punteggi (tappa 6) dovranno seguire la stessa regola.
+        emergenze) il sito scrive "sezione vuota: forse non c'è nulla da pubblicare" e non la conta fra le mancanze. *Costruito il 24 dicembre 2026*; i punteggi (tappa 6) dovranno seguire la stessa regola.
       - **Per tutti:** se un titolo fa il nome di una persona il link non si tiene, e nel dubbio resta fuori. *Dal 24 dicembre 2026* vale anche per i nomi dei file.
 
-- **Fatto quando:** i 35 dati obbligatori sono letti in ogni comune che ci lascia entrare, il sito sta sotto i 500 MB e ogni
+- **Fatto quando:** i 37 dati obbligatori sono letti in ogni comune che ci lascia entrare, il sito sta sotto i 500 MB e ogni
   giro finisce in tempo.
 
 ## 1d. Dati aggiornati nel minor tempo possibile
@@ -246,7 +255,10 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
 - **Un server muto tiene fermi centinaia di siti.** Il 24 dicembre 1.422 comuni non rispondevano al censimento: 879 stanno su 12 server,
   dove non ha risposto nemmeno un sito. Dei 70–80 minuti di alcune ricerche dei documenti, tutti meno i primi 5–10 se ne andavano nei siti di
   Halley, che chiude le nostre connessioni: oltre 900 comuni provati uno per uno, e nessuno letto.
-- **Ci sono buchi.** Nell'aggiornamento prima, il censimento non ha chiuso quasi nessun comune per circa 35 minuti, poi ha
+- **Quando un fornitore lento torna, riempie l'aggiornamento.** La sera del 24 dicembre, dopo giorni di connessioni chiuse, i server di Halley hanno risposto per
+  alcuni comuni: 36 letti in due ore, uno ogni tre o quattro minuti, perché sono lenti e noi ne chiediamo al massimo tre insieme. La ricerca dei documenti ha usato tutti i suoi 120 minuti per 143 comuni su 485,
+  e il resto ha aspettato. Ora si ferma dopo 60: le letture sono le stesse, in più aggiornamenti, e ciò che si trova esce prima.
+- **Ci sono buchi. Nell'aggiornamento prima, il censimento non ha chiuso quasi nessun comune per circa 35 minuti, poi ha
   ripreso. Molto probabilmente per un solo portale (TINN): le sue richieste finivano una ogni 30 secondi, e i comuni in attesa del proprio turno
   occupavano tutti i posti.
 - **GitHub salta la maggior parte delle partenze programmate:** dal 21 al 24 dicembre 3 o 4 al giorno su 12, e fino a 6 ore e mezza senza nessun aggiornamento.
