@@ -37,13 +37,15 @@ public static class SiteGenerator
         var site = Path.Combine(root, RepoPaths.SiteDir);
         var data = Path.Combine(site, "data");
         Directory.CreateDirectory(data);
-        var municipalities = Path.Combine(site, "municipalities");
-        if (Directory.Exists(municipalities))
+        foreach (var folder in new[] { Path.Combine(site, "municipalities"), Path.Combine(data, "municipalities") })
         {
-            Directory.Delete(municipalities, recursive: true); // pages of municipalities no longer in the archive go away
-        }
+            if (Directory.Exists(folder))
+            {
+                Directory.Delete(folder, recursive: true); // municipalities no longer in the archive go away
+            }
 
-        Directory.CreateDirectory(municipalities);
+            Directory.CreateDirectory(folder);
+        }
 
         var utf8 = new UTF8Encoding(false);
 
@@ -56,12 +58,20 @@ public static class SiteGenerator
             written.Add(RepoPaths.Relative(root, path));
         }
 
+        void SaveDetail(MunicipalityScore m)
+        {
+            var path = Path.Combine(site, MunicipalityDetail.File(m.IstatCode));
+            File.WriteAllBytes(path, MunicipalityDetail.Compressed(input, m));
+            written.Add(RepoPaths.Relative(root, path));
+        }
+
         L.Set(language);
         Save("index.html", Page(aggregates, input));
         Save("municipalities/index.html", MunicipalitiesPage.Page(input));
         foreach (var m in input.Scores.Municipalities)
         {
             Save(SitePages.MunicipalityFile(m.IstatCode), SitePages.Municipality(input, m));
+            SaveDetail(m);
         }
 
         Save("rankings.html", ScoreDisplay.Shown ? RankingsPage.Page(input) : ScoreDisplay.SuspendedPage());
@@ -75,6 +85,8 @@ public static class SiteGenerator
         Save("404.html", NotFoundPage(ReadmeStats.SiteUrl()));
         Save(".nojekyll", "");
         Save(SiteLayout.StyleSheet, SiteLayout.Styles);
+        Save(SiteLayout.ScriptFile, SiteLayout.Script);
+        Save(MunicipalityDetail.ScriptFile, input.DetailScript);
 
         Save($"data/{DirectLink.FileName}", DirectLink.All(input) + "\n");
         Save("data/aggregates.json", JsonSerializer.Serialize(aggregates, AppJsonContext.Default.Aggregates) + "\n");

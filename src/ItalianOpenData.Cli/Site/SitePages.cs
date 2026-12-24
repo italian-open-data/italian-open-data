@@ -36,6 +36,15 @@ public static class SitePages
 
         /// <summary>How the reading of every municipality ended, by ISTAT code, in the language of the page being written.</summary>
         public IReadOnlyDictionary<string, Reading> Readings => _readings.TryGetValue(L.Code, out var r) ? r : _readings[L.Code] = Reading.All(this);
+
+        private readonly Dictionary<string, string> _detailScripts = new(StringComparer.Ordinal);
+
+        /// <summary>The script that shows the datasets of a municipality, in the language of the page being written.</summary>
+        public string DetailScript => _detailScripts.TryGetValue(L.Code, out var s) ? s : _detailScripts[L.Code] = MunicipalityDetail.Script(Scores.Municipalities.FirstOrDefault()?.Datasets ?? []);
+
+        private readonly Dictionary<string, string> _detailVersions = new(StringComparer.Ordinal);
+
+        public string DetailScriptVersion => _detailVersions.TryGetValue(L.Code, out var v) ? v : _detailVersions[L.Code] = MunicipalityDetail.Version(DetailScript);
     }
 
     public static string MunicipalityFile(string istatCode) => $"municipalities/{istatCode}.html";
@@ -153,81 +162,7 @@ public static class SitePages
             b.Append("</section>");
         }
 
-        // Every dataset, with its editions and links
-        var discovery = input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode);
-        b.Append($"<section class=\"card\"><h2>{L.T("Datasets", "Dati")}</h2><p class=\"note\">{L.T("Open a dataset to see its editions, the files and the result of the last check of each link.", "Apri un dato per vederne le edizioni, i file e l'esito dell'ultimo controllo di ogni link.")}</p>");
-        foreach (var d in m.Datasets)
-        {
-            var record = entry?.Datasets.GetValueOrDefault(d.Id) is { } r && !DatabaseBuilder.IsTemplate(r) ? r : null; // nobody has filled a template in
-            var byMachine = record?.Curation?.VerifiedBy == DiscoveryApplier.MachineCurator;
-            b.Append(CultureInfo.InvariantCulture, $"<details id=\"{E(d.Id)}\"><summary><b>{E(d.Id)}</b> {E(Title(d))}{StatusBadge(d.Status)}");
-            if (byMachine)
-            {
-                b.Append($"<span class=\"badge st-machine\">{L.T("to review", "da rivedere")}</span>");
-            }
-
-            if (ScoreDisplay.Shown && d.Score is not null)
-            {
-                b.Append(CultureInfo.InvariantCulture, $" <small class=\"sub\">{L.T("score", "punteggio")} {Index(d.Score)}</small>");
-            }
-
-            b.Append("</summary><div class=\"body\">");
-            var other = L.It ? d.Title : d.TitleIt;
-            b.Append("<p class=\"note\">");
-            if (other is not null)
-            {
-                b.Append(E(other)).Append(" · ");
-            }
-
-            b.Append(E(L.Frequency(d.Frequency))).Append(" · ").Append(E(L.T($"{L.Priority(d.Priority)} priority", $"priorità {L.Priority(d.Priority)}"))).Append(" · ").Append(E(L.T("published by", "pubblicato da"))).Append(' ').Append(E(L.Holder(d.Holder))).Append("</p>");
-            if (d.Status == Scorer.Unreadable)
-            {
-                foreach (var action in d.Actions)
-                {
-                    b.Append("<p>").Append(E(L.Action(action, d))).Append("</p>");
-                }
-            }
-
-            var facts = new List<string>();
-            if (d.LatestAvailablePeriod is not null)
-            {
-                facts.Add($"{L.T("latest edition available", "ultima edizione disponibile")}: <b>{E(d.LatestAvailablePeriod)}</b>");
-            }
-
-            if (d.ExpectedLatestPeriod is not null)
-            {
-                facts.Add($"{L.T("expected", "attesa")}: {E(d.ExpectedLatestPeriod)}");
-            }
-
-            if (d.BestFormat is not null)
-            {
-                facts.Add($"{L.T("best format found", "miglior formato trovato")}: {E(d.BestFormat)}");
-            }
-
-            if (facts.Count > 0)
-            {
-                b.Append("<p>").Append(string.Join(" · ", facts)).Append("</p>");
-            }
-
-            var finding = discovery?.Datasets.FirstOrDefault(x => x.Dataset == d.Id);
-            if (finding is not null)
-            {
-                DiscoveryDetail(b, finding, withFiles: record is null);
-            }
-
-            if (record is null && finding is null)
-            {
-                b.Append($"<p class=\"empty\">{L.T("No record yet.", "Ancora nessuna scheda.")}</p>");
-            }
-            else if (record is not null)
-            {
-                Record(b, record, input.State);
-            }
-
-            b.Append("</div></details>");
-        }
-
-        b.Append("</section>");
+        MunicipalityDetail.Section(b, m.IstatCode, input.DetailScriptVersion);
         SiteLayout.Close(b);
         return b.ToString();
     }
@@ -287,81 +222,12 @@ public static class SitePages
                 link = new DirectLink(section, null, null);
             }
 
+            var period = css != "n" && link?.Period is { } p && p != "current" ? $" · {p}" : "";
             var (open, close) = link is null ? ("", "") : ($"<a href=\"{E(link.Url)}\" target=\"_blank\" rel=\"noopener noreferrer\" data-tip=\"{E($"{Title(d)} · {link.Says()}")}\">", "</a>");
-            b.Append($"<li>{open}<span class=\"ic {css}\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, Title(d)))}<small>{E(Reading.Label(state) + format)}</small></span>{close}</li>");
+            b.Append($"<li>{open}<span class=\"ic {css}\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, Title(d)))}<small>{E(Reading.Label(state) + period + format)}</small></span>{close}</li>");
         }
 
         b.Append(kind is null ? "" : "</ul>").Append("</section>");
-    }
-
-    private static void Record(StringBuilder b, DatasetRecord record, StateFile state)
-    {
-        if (record.LandingPage is not null)
-        {
-            b.Append(CultureInfo.InvariantCulture, $"<p>{L.T("Page", "Pagina")}: <a href=\"{E(record.LandingPage)}\">{E(Short(record.LandingPage))}</a>{LinkCheck(state, record.LandingPage, quietWhenUnchecked: true)}</p>");
-        }
-
-        if (record.License is not null)
-        {
-            b.Append($"<p>{L.T("License", "Licenza")}: ").Append(E(record.License)).Append("</p>");
-        }
-
-        foreach (var edition in record.Editions)
-        {
-            b.Append(CultureInfo.InvariantCulture, $"<p><b>{E(edition.Period.ToString())}</b>{(edition.Status == DatasetStatus.Published ? "" : StatusBadge(EnumText.ToSnake(edition.Status)))}</p><ul>");
-            foreach (var distribution in edition.Distributions)
-            {
-                b.Append(CultureInfo.InvariantCulture, $"<li><a class=\"mono\" href=\"{E(distribution.Url)}\">{E(FileName(distribution.Url))}</a>{(distribution.DeclaredFormat is null ? "" : $" <small class=\"sub\">{E(distribution.DeclaredFormat)}</small>")}{LinkCheck(state, distribution.Url)}</li>");
-            }
-
-            b.Append("</ul>");
-        }
-
-        foreach (var other in record.OtherSources)
-        {
-            b.Append(CultureInfo.InvariantCulture, $"<p>{L.T("Also published by", "Pubblicato anche da")} {E(other.Publisher)}: <a href=\"{E(other.Url)}\">{E(Short(other.Url))}</a>{LinkCheck(state, other.Url)}</p>");
-        }
-
-        if (record.Curation is { } curation)
-        {
-            var who = curation.VerifiedBy == DiscoveryApplier.MachineCurator ? L.T("proposed automatically by iod discover", "proposta in automatico da iod discover") : curation.VerifiedBy is null ? L.T("not verified", "non verificata") : $"{L.T("verified by", "verificata da")} {curation.VerifiedBy}";
-            var when = curation.VerifiedOn is { } on ? $" {L.T("on", "il")} {on:yyyy-MM-dd}" : "";
-            b.Append("<p class=\"note\">").Append(E(who + when)).Append("</p>");
-            if (curation.Notes is not null)
-            {
-                b.Append("<p class=\"note\">").Append(E(curation.Notes)).Append("</p>");
-            }
-        }
-    }
-
-    /// <summary>" ✓ PDF, 1.2 MB" or " ✗ 404 since 2026-12-01", from the last check of a link.</summary>
-    private static string LinkCheck(StateFile state, string url, bool quietWhenUnchecked = false)
-    {
-        if (!state.Urls.TryGetValue(url, out var s))
-        {
-            return quietWhenUnchecked ? "" : $" <small class=\"sub\">{L.T("not checked yet", "non ancora controllato")}</small>";
-        }
-
-        if (Enum.TryParse<Outcome>(s.Outcome.Replace("_", "", StringComparison.Ordinal), true, out var outcome) && outcome.IsWorking())
-        {
-            var parts = new List<string>();
-            if (s.DetectedFormat is not null)
-            {
-                parts.Add(s.DetectedFormat);
-            }
-
-            if (s.Bytes is { } bytes)
-            {
-                parts.Add(Size(bytes));
-            }
-
-            var tip = L.T($"Working at the last check ({s.LastCheckedAt:yyyy-MM-dd})", $"Funzionante all'ultimo controllo ({s.LastCheckedAt:yyyy-MM-dd})");
-            return $" <small class=\"ok\" data-tip=\"{E(tip)}\">✓ {E(string.Join(", ", parts))}</small>";
-        }
-
-        var problem = s.HttpStatus is { } status ? status.ToString(CultureInfo.InvariantCulture) : OutcomeLabel(s.Outcome);
-        var since = s.FailingSince is { } f ? $" {L.T("since", "dal")} {f:yyyy-MM-dd}" : "";
-        return $" <small class=\"bad\" data-tip=\"{E(s.Problem ?? OutcomeLabel(s.Outcome))}\">✗ {E(problem + since)}</small>";
     }
 
     // ---- Platform survey ----
@@ -470,63 +336,6 @@ public static class SitePages
         return $"<span class=\"badge {css}\">{E(label)}</span>";
     }
 
-    // ---- What the program found, on the page of a municipality ----
-
-    /// <param name="withFiles">Whether to link the files: not when the record, just below, lists them.</param>
-    private static void DiscoveryDetail(StringBuilder b, DatasetDiscovery d, bool withFiles)
-    {
-        var section = d.SectionUrls.FirstOrDefault();
-        b.Append($"<p><b>{L.T("What the program found", "Che cosa ha trovato il programma")}</b>");
-        if (section is not null)
-        {
-            b.Append(CultureInfo.InvariantCulture, $" · <a href=\"{E(section)}\">{L.T("section", "sezione")}</a>");
-        }
-
-        b.Append(CultureInfo.InvariantCulture, $" <small class=\"sub\">{E(DiscoveryOutcome(d.Outcome))}</small></p>");
-        var lines = new List<string>();
-        foreach (var e in d.Editions)
-        {
-            var period = e.WholeYear ? $"{e.Period} ({L.T("whole year", "anno intero")})" : e.Period;
-            var notLoaded = e.FilesNotLoaded > 0 ? L.T($"; files of {e.FilesNotLoaded} publications not loaded (request budget)", $"; file di {e.FilesNotLoaded} pubblicazioni non caricati (limite di richieste)") : "";
-            if (e.Withheld)
-            {
-                lines.Add($"<b>{E(period)}</b>: {e.ItemCount} {L.T("publications", "pubblicazioni")} <small class=\"sub\">({L.T("titles withheld: they name people", "titoli omessi: nominano persone")})</small>{E(notLoaded)}");
-                continue;
-            }
-
-            var docs = e.Items.SelectMany(i => i.Documents).ToList();
-            var files = !withFiles ? "" : string.Join(", ", docs.Take(3).Select(x => $"<a class=\"mono\" href=\"{E(x.Url)}\">{E(x.Format ?? "file")}</a>"));
-            var titles = string.Join(" · ", e.Items.Select(i => i.Title).Distinct().Take(3));
-            lines.Add($"<b>{E(period)}</b>: {E(titles)} — {docs.Count} file{(files.Length > 0 ? $" ({files}{(docs.Count > 3 ? ", …" : "")})" : "")}{E(notLoaded)}");
-        }
-
-        if (d.WithoutPeriodWithheld > 0)
-        {
-            lines.Add($"{d.WithoutPeriodWithheld} {L.T("publications without a period in the title", "pubblicazioni senza periodo nel titolo")} <small class=\"sub\">({L.T("titles withheld: they name people", "titoli omessi: nominano persone")})</small>");
-        }
-
-        if (d.WithoutPeriod.Count > 0)
-        {
-            lines.Add($"{L.T("without a period in the title", "senza periodo nel titolo")}: {E(string.Join(" · ", d.WithoutPeriod.Take(3)))}{(d.WithoutPeriod.Count > 3 ? " …" : "")}");
-        }
-
-        if (d.Note is not null)
-        {
-            lines.Add($"{L.T("note", "nota")}: {E(d.Note)}");
-        }
-
-        if (lines.Count > 0)
-        {
-            b.Append("<ul>");
-            foreach (var line in lines)
-            {
-                b.Append("<li>").Append(line).Append("</li>");
-            }
-
-            b.Append("</ul>");
-        }
-    }
-
     // ---- Helpers ----
 
     private static int MachineProposals(Repository? repository, string istatCode) =>
@@ -550,7 +359,8 @@ public static class SitePages
         _ => SurveyWriter.Describe(c),
     };
 
-    private static string DiscoveryOutcome(string outcome) => outcome switch
+    /// <summary>How far the program got in the section of a dataset.</summary>
+    internal static string DiscoveryOutcomeLabel(string outcome) => outcome switch
     {
         "found" => L.T("found", "trovato"),
         "section_empty" => L.T("section empty", "sezione vuota"),

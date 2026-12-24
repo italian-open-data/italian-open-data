@@ -51,11 +51,47 @@ public class SitePagesTests
     [Fact]
     public void Municipality_page_escapes_what_comes_from_records()
     {
-        var m = Municipality("071006", "Biccari", Dataset("A01", "Budget <script>alert(1)</script>"));
+        var m = Municipality("071006", "Biccari <script>alert(1)</script>", Dataset("A01", "Budget"));
         var html = SitePages.Municipality(Inputs(municipalities: m), m);
-        Assert.Contains("Budget &lt;script&gt;", html, StringComparison.Ordinal);
+        Assert.Contains("Biccari &lt;script&gt;", html, StringComparison.Ordinal);
         Assert.DoesNotContain("<script>alert", html, StringComparison.Ordinal);
         Assert.Contains("href=\"../index.html\"", html, StringComparison.Ordinal); // navigation from a sub-folder
+    }
+
+    [Fact]
+    public void The_file_of_a_municipality_has_every_dataset_and_the_page_points_to_it()
+    {
+        var m = Municipality("071006", "Biccari", Dataset("A01", "Budget"), Dataset("A02", "Statement"));
+        var input = Inputs(municipalities: m);
+        using var gzip = new System.IO.Compression.GZipStream(new MemoryStream(MunicipalityDetail.Compressed(input, m)), System.IO.Compression.CompressionMode.Decompress);
+        using var json = System.Text.Json.JsonDocument.Parse(gzip);
+        Assert.Equal("071006", json.RootElement.GetProperty("istat").GetString());
+        Assert.Equal(["A01", "A02"], json.RootElement.GetProperty("datasets").EnumerateArray().Select(d => d.GetProperty("id").GetString()));
+
+        var html = SitePages.Municipality(input, m);
+        Assert.Contains("data-file=\"../data/municipalities/071006.json.gz\"", html, StringComparison.Ordinal);
+        Assert.Contains($"detail.js?v={MunicipalityDetail.Version(input.DetailScript)}", html, StringComparison.Ordinal);
+        Assert.Contains("\"A01\":\"Budget\"", input.DetailScript, StringComparison.Ordinal); // the titles once, in the script
+    }
+
+    [Theory]
+    [InlineData("robots_txt")]
+    [InlineData("anti_bot")]
+    [InlineData("refused")]
+    [InlineData("not_found")]
+    [InlineData("unreachable")]
+    public void What_would_open_a_closed_site_is_said_in_italian(string reason)
+    {
+        var action = Scorer.OpenAction(reason);
+        L.Set("it");
+        try
+        {
+            Assert.NotEqual(action, L.Action(action, Dataset("A01", "Budget")));
+        }
+        finally
+        {
+            L.Set("en");
+        }
     }
 
     [Fact]
@@ -120,9 +156,8 @@ public class SitePagesTests
         };
         var m = Municipality("071006", "Biccari", Dataset("A05", "Grants"), Dataset("A07", "Absences"));
         var input = Inputs(null, discoveries, m);
-        var html = SitePages.Municipality(input, m);
-        Assert.Contains("7 publications", html, StringComparison.Ordinal);
-        Assert.Contains("titles withheld", html, StringComparison.Ordinal);
+        var json = System.Text.Encoding.UTF8.GetString(MunicipalityDetail.Json(input, m));
+        Assert.Contains("{\"period\":\"2026\",\"withheld\":true,\"publications\":7}", json, StringComparison.Ordinal); // how many, and nothing else
         var region = RegionPages.Discoveries(input, "Puglia");
         Assert.Contains(">∅<", region, StringComparison.Ordinal);
         Assert.Contains("href=\"../municipalities/071006.html\"", region, StringComparison.Ordinal);

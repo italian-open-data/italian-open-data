@@ -220,6 +220,13 @@ The English words stay in the program (`iod site --language en`) for a site of i
 [roadmap](ROADMAP.md)). Municipalities closed to automated clients are marked on every page,
 with the reason (robots.txt, anti-bot page, connections refused).
 
+**One file per municipality.** `data/municipalities/<ISTAT code>.json.gz` holds everything we know of the datasets of one
+municipality: JSON compressed with gzip, about 2 KB each. The page of the municipality reads it to show the details, and
+anybody can use it. For every dataset: `id`, `status`, `latest` and `expected` period, `best_format`; `search`, what the
+program found in the section of the site; `editions`, each with its `files` (`url`, `outcome` and date of the last check,
+`format`, `bytes`, or `http_status` and `failing_since` when it does not open); `other_sources`; who verified the record. It
+holds addresses, never documents; of the publications that name people, only how many they are.
+
 No external scripts or fonts, light and dark theme, works on phones.
 
 The same run rewrites a short **"Latest figures"** block in `README.md` and `README.it.md` (between

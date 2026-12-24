@@ -117,7 +117,7 @@ A parte: la relazione annuale sui proventi delle multe (obbligatoria, senza un p
 
 | | Oggi | Con i 23 dati nuovi | Limite |
 |---|---|---|---|
-| Sito | 606 MB in due lingue, per il 94% pagine dei comuni; 314 MB in italiano | circa 950 MB in due lingue, 500 MB in italiano, e di più a ogni comune che si apre | 1 GB (GitHub Pages) |
+| Sito | 606 MB in due lingue, per il 94% pagine dei comuni; 314 MB in italiano, 119 MB dopo il passo 1 | circa 950 MB in due lingue, 500 MB in italiano, 150 MB dopo il passo 1, e di più a ogni comune che si apre | 1 GB (GitHub Pages) |
 | File da controllare ogni settimana | 135.000, circa 135 GB in tutto | circa 220.000 | il nostro tempo e i server dei fornitori |
 | Lettura delle sezioni | 12 per comune | il fornitore più lento chiede circa 25 ore per un giro completo | 30 giorni per un giro: bastano |
 | Database | 340 MB (58 MB compresso) | circa 550 MB | 2 GB per ogni file di una release |
@@ -130,12 +130,12 @@ prova su 120 comuni.
 
 Ogni passo si misura prima di iniziare il successivo.
 
-1. **Pagine più leggere.** Il 71% di una pagina comune è il dettaglio di ogni dato (edizioni, file, esito di ogni link), anche
-   dei documenti di anni fa. La pagina tiene l'ultima edizione di ogni dato; il dettaglio va in un solo file compresso per
-   comune, caricato quando qualcuno lo apre. In una prova i documenti di tutti i comuni occupano
-   così 14 MB (restano da aggiungere gli esiti dei link). È anche il JSON per comune che manca ancora al traguardo 2, e
-   quello che serve al gioco.
-   *Fatto quando:* il sito sta sotto i 150 MB e mostra gli stessi dati; l'aggiornamento avvisa e si ferma oltre gli 800 MB.
+1. **Pagine più leggere.** *Fatto il 2026-12-24.* Il dettaglio dei dati (edizioni, file, esito di ogni link) era il 71% di una
+   pagina comune, e per lo più era la cornice di 30 riquadri, spesso vuoti. Ora sta in un solo file JSON compresso per comune,
+   `data/municipalities/<codice ISTAT>.json.gz`, che la pagina carica e mostra; nella pagina restano le icone, ognuna con il
+   periodo dell'ultimo file e il link per aprirlo. Il sito è passato da 314 a 119 MB e mostra gli stessi dati; i dettagli di
+   tutti i comuni occupano 14 MB. È anche il JSON per comune che mancava al traguardo 2, e quello che serve al gioco. Un
+   controllo avvisa oltre i 600 MB e non pubblica un sito oltre gli 800 MB.
 2. **Temi al posto delle icone.** L'elenco dei comuni mostra otto icone, una per tema, ognuna con quanti dei suoi dati ci sono
    ("3 su 4"); resta il filtro per singolo dato. La pagina del comune ha un riquadro per tema, con dentro i nomi dei dati.
    Un dato nuovo aggiunge una riga, mai un'icona.
@@ -169,7 +169,8 @@ Come tenere le raccolte perché sia facile prenderle ed esplorarle.
   sito e un JSON per comune si costruiscono dal database. Il disegno, lo schema e i passi sono in
   [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md).
 - **Fatto:** dal 2026-12-23 l'aggiornamento lavora sul database e lo pubblica; i vecchi file sono usciti da git.
-- **Resta:** un JSON per comune, per le pagine e per il gioco.
+- **Fatto:** un JSON per comune, per le pagine e per il gioco (2026-12-24, vedi *Un file per comune* in
+  [PIANO.md](PIANO.md)).
 - **Fatto quando:** l'aggiornamento non salva più dati in git, e sito, punteggi e download vengono dal database.
 
 ## 3. La pagina GitHub
@@ -182,8 +183,7 @@ costruiscono tutti gli altri livelli. Rifatta a ogni aggiornamento.
   ricerca e filtri; ogni regione ha un riassunto, provincia per provincia. Poi motivi, censimento e scoperte.
 - **Resta:** i download del traguardo 2. Gli autobus vengono dagli orari ufficiali; gli altri servizi locali (rifiuti, parcheggi…) hanno l'icona, ma
   nessuno li cerca ancora in automatico.
-- **Limite:** i siti GitHub Pages arrivano a 1 GB (314 MB il 24 dicembre, 606 con le due lingue); il prossimo alleggerimento è il primo passo del
-  traguardo 1c.
+- **Limite:** i siti GitHub Pages arrivano a 1 GB (119 MB il 24 dicembre).
 
 ## 4. Il gioco
 

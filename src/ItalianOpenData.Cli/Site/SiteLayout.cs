@@ -19,7 +19,7 @@ public static class SiteLayout
         ("reasons.html", L.T("Why not updated", "Perché non si aggiorna")),
     ];
 
-    /// <summary>The styles, shared by all the pages: repeated in each of the 15,800 they would weigh more than the data.</summary>
+    /// <summary>The styles, shared by all the pages: repeated in each of the 7,900 they would weigh more than the data.</summary>
     public const string StyleSheet = "site.css";
 
     /// <summary>What the file of the styles holds: the rules below and the drawings of the icons.</summary>
@@ -27,6 +27,25 @@ public static class SiteLayout
 
     /// <summary>Changes with the styles, so that a browser does not use the ones of an older version.</summary>
     private static readonly string StyleVersion = Convert.ToHexStringLower(System.Security.Cryptography.SHA256.HashData(Encoding.UTF8.GetBytes(Styles)))[..8];
+
+    /// <summary>The script of every page: the tooltips, the filters of the lists, and the item an address points to.</summary>
+    public const string ScriptFile = "site.js";
+
+    internal const string Script = """
+        (()=>{const tip=document.getElementById('tip');
+        const show=(el,x,y)=>{tip.textContent=el.dataset.tip;tip.hidden=false;place(x,y)};
+        const place=(x,y)=>{const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(x+14,innerWidth-w-8)+'px';tip.style.top=Math.min(y+14,innerHeight-h-8)+'px'};
+        document.addEventListener('pointerover',e=>{const el=e.target.closest('[data-tip]');if(el)show(el,e.clientX,e.clientY);else tip.hidden=true});
+        document.addEventListener('pointermove',e=>{if(!tip.hidden)place(e.clientX,e.clientY)});
+        document.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el){const r=el.getBoundingClientRect();show(el,r.left,r.bottom)}else tip.hidden=true});
+        document.addEventListener('focusout',()=>{tip.hidden=true});
+        for(const input of document.querySelectorAll('input[data-filter]')){const rows=[...document.querySelectorAll(input.dataset.filter)];
+        input.hidden=false;input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();for(const r of rows)r.hidden=q!==''&&!r.textContent.toLowerCase().includes(q)})}
+        const target=location.hash&&document.getElementById(location.hash.slice(1));if(target?.tagName==='DETAILS')target.open=true})();
+
+        """;
+
+    private static readonly string ScriptVersion = Convert.ToHexStringLower(System.Security.Cryptography.SHA256.HashData(Encoding.UTF8.GetBytes(Script)))[..8];
 
     private const string Css = """
         :root{color-scheme:light;--surface:#ffffff;--page:#f9f9f9;--ink:#191919;--ink-2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);--accent:#257de0;--track:#cce3fd;--link:#1b64be}
@@ -158,7 +177,7 @@ public static class SiteLayout
         b.Append($"<!DOCTYPE html>\n<html lang=\"{L.Code}\">\n<head>\n<meta charset=\"utf-8\">\n");
         b.Append("<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n");
         b.Append($"<title>{E(title)}</title>\n<meta name=\"description\" content=\"{E(description)}\">\n");
-        b.Append($"<link rel=\"stylesheet\" href=\"{prefix}{StyleSheet}?v={StyleVersion}\">\n</head>\n<body>\n<div class=\"viz-root\">\n<main>\n");
+        b.Append($"<link rel=\"stylesheet\" href=\"{prefix}{StyleSheet}?v={StyleVersion}\">\n<script defer src=\"{prefix}{ScriptFile}?v={ScriptVersion}\"></script>\n</head>\n<body>\n<div class=\"viz-root\">\n<main>\n");
         b.Append($"<nav class=\"site\" aria-label=\"{L.T("Site", "Sito")}\"><a class=\"brand\" href=\"{prefix}index.html\">Italian Open Data</a>");
         foreach (var (file, label) in Navigation)
         {
@@ -177,18 +196,6 @@ public static class SiteLayout
             </main>
             </div>
             <div id="tip" role="tooltip" hidden></div>
-            <script>
-            (()=>{const tip=document.getElementById('tip');
-            const show=(el,x,y)=>{tip.textContent=el.dataset.tip;tip.hidden=false;place(x,y)};
-            const place=(x,y)=>{const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(x+14,innerWidth-w-8)+'px';tip.style.top=Math.min(y+14,innerHeight-h-8)+'px'};
-            document.addEventListener('pointerover',e=>{const el=e.target.closest('[data-tip]');if(el)show(el,e.clientX,e.clientY);else tip.hidden=true});
-            document.addEventListener('pointermove',e=>{if(!tip.hidden)place(e.clientX,e.clientY)});
-            document.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el){const r=el.getBoundingClientRect();show(el,r.left,r.bottom)}else tip.hidden=true});
-            document.addEventListener('focusout',()=>{tip.hidden=true});
-            for(const input of document.querySelectorAll('input[data-filter]')){const rows=[...document.querySelectorAll(input.dataset.filter)];
-            input.hidden=false;input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();for(const r of rows)r.hidden=q!==''&&!r.textContent.toLowerCase().includes(q)})}
-            const target=location.hash&&document.getElementById(location.hash.slice(1));if(target?.tagName==='DETAILS')target.open=true})();
-            </script>
             </body>
             </html>
 

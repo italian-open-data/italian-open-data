@@ -84,6 +84,16 @@ public static class Scorer
         return result;
     }
 
+    /// <summary>What would let a program into a site that is closed (in Italian: <see cref="Site.L.Action"/>).</summary>
+    internal static string OpenAction(string? reason) => reason switch
+    {
+        "robots_txt" => "Allow automated clients in robots.txt: data that a program cannot read cannot be reused.",
+        "anti_bot" => "Serve the pages to automated clients too, without an anti-bot challenge.",
+        "refused" => "Let automated clients in: the server refuses them (HTTP 401 or 403).",
+        "not_found" => "Fix the address of the site or of its transparency section: it leads nowhere.",
+        _ => "Make the site reachable by automated clients: the server refuses or drops their connections.",
+    };
+
     public static DatasetScore ScoreDataset(Catalog catalog, ExpectedDataset expected, MunicipalityEntry municipality, StateFile state, DateOnly today, MachineAccess? access = null)
     {
         access ??= MachineAccess.Open;
@@ -121,14 +131,7 @@ public static class Scorer
         if (unreadable)
         {
             score.Score = 0;
-            score.Actions.Add(access.Reason switch
-            {
-                "robots_txt" => "Allow automated clients in robots.txt: data that a program cannot read cannot be reused.",
-                "anti_bot" => "Serve the pages to automated clients too, without an anti-bot challenge.",
-                "refused" => "Let automated clients in: the server refuses them (HTTP 401 or 403).",
-                "not_found" => "Fix the address of the site or of its transparency section: it leads nowhere.",
-                _ => "Make the site reachable by automated clients: the server refuses or drops their connections.",
-            });
+            score.Actions.Add(OpenAction(access.Reason));
             return score;
         }
 

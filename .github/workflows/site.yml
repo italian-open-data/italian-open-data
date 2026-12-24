@@ -53,6 +53,9 @@ jobs:
       - name: Build the site
         run: ./out/iod site
 
+      - name: Check the size of the site
+        run: .github/scripts/check-site-size.sh
+
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site

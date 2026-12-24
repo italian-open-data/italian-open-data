@@ -116,7 +116,7 @@ Apart from these: the yearly report on traffic fines (mandatory, no fixed place)
 
 | | Today | With the 23 new datasets | Limit |
 |---|---|---|---|
-| Site | 606 MB in two languages, 94% of it municipality pages; 314 MB in Italian | about 950 MB in two languages, 500 MB in Italian, and more with every municipality that opens | 1 GB (GitHub Pages) |
+| Site | 606 MB in two languages, 94% of it municipality pages; 314 MB in Italian, 119 MB after step 1 | about 950 MB in two languages, 500 MB in Italian, 150 MB after step 1, and more with every municipality that opens | 1 GB (GitHub Pages) |
 | Files to check every week | 135,000, some 135 GB in all | about 220,000 | our time and the suppliers' servers |
 | Reading the sections | 12 per municipality | the slowest supplier needs about 25 hours for a full round | 30 days for a round: enough |
 | Database | 340 MB (58 MB compressed) | about 550 MB | 2 GB per file of a release |
@@ -129,12 +129,12 @@ trial on 120 municipalities.
 
 Each step is measured before the next one starts.
 
-1. **Lighter pages.** 71% of a municipality page is the detail of each dataset (editions, files, outcome of every link), even
-   of documents of years ago. The page keeps the latest edition of each dataset; the detail goes into one compressed file
-   per municipality, loaded when somebody opens it. In a trial, the documents of all the municipalities take 14 MB that way
-   (the outcomes of the links are still to be added). It is also the JSON file per municipality that milestone 2 still
-   lacks, and what the game needs.
-   *Done when:* the site is under 150 MB and shows the same data; the update stops with a warning over 800 MB.
+1. **Lighter pages.** *Done on 2026-12-24.* The detail of the datasets (editions, files, outcome of every link) was 71% of a
+   municipality page, most of it the frame of 30 boxes, often empty. It is now in one compressed JSON file per
+   municipality, `data/municipalities/<ISTAT code>.json.gz`, which the page loads and shows; the page itself keeps the icons,
+   each with the period of the latest file and the way to it. The site went from 314 MB to 119 MB, and shows the same data;
+   the details of all the municipalities take 14 MB. It is also the JSON file per municipality that milestone 2 lacked, and
+   what the game needs. A check warns over 600 MB and does not publish a site over 800 MB.
 2. **Themes instead of icons.** The list of municipalities shows eight icons, one per theme, each with how many of its data
    are there ("3 of 4"); the filter by single dataset stays. The municipality page has one box per theme, with the names of
    the data inside. A new dataset adds a line, never an icon.
@@ -168,7 +168,8 @@ How to keep the collections so they are easy to get and explore.
   and one JSON per municipality are built from the database. The design, the schema and the steps are in
   [STORAGE.md](STORAGE.md).
 - **Done:** since 2026-12-23 the update works on the database and publishes it; the old files are out of git.
-- **Left:** one JSON per municipality, for the pages and the game.
+- **Done:** one JSON per municipality, for the pages and the game (2026-12-24, see *One file per municipality* in
+  [PLAN.md](PLAN.md)).
 - **Done when:** the update commits no data, and the site, scores and downloads come from the database.
 
 ## 3. The GitHub page
@@ -181,8 +182,7 @@ every other layer is built on. Rebuilt at every update.
   the reason, with search and filters; every region has a summary, province by province. Then reasons, survey and discoveries.
 - **Left:** the downloads of milestone 2. Buses come from the official timetables; the other local
   services (waste, parking…) have an icon but nobody searches them automatically yet.
-- **Limit:** GitHub Pages sites up to 1 GB (314 MB on 24 December, 606 with both languages); the next
-  relief is the first step of milestone 1c.
+- **Limit:** GitHub Pages sites up to 1 GB (119 MB on 24 December).
 
 ## 4. The game
 

@@ -316,6 +316,10 @@ jobs:
             -f ref="$GITHUB_REF_NAME" -f "inputs[province]=" -f "inputs[chain]=$((CHAIN + 1))"
           echo "Next run started (number $((CHAIN + 1)) in a row)." | tee -a "$GITHUB_STEP_SUMMARY"
 
+      - name: Check the size of the site
+        if: steps.publish.outputs.changed == 'true' || (github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.chain == '0')
+        run: .github/scripts/check-site-size.sh
+
       - if: steps.publish.outputs.changed == 'true' || (github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.chain == '0')
         uses: actions/upload-pages-artifact@v5
         with:

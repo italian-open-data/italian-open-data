@@ -231,6 +231,13 @@ I testi in inglese restano nel programma (`iod site --language en`) per un sito 
 [roadmap](ROADMAP.md)). I comuni chiusi agli accessi automatici sono segnalati in ogni pagina,
 con il motivo (robots.txt, pagina anti-bot, connessioni rifiutate).
 
+**Un file per comune.** `data/municipalities/<codice ISTAT>.json.gz` contiene tutto quello che sappiamo dei dati di un
+comune: JSON compresso con gzip, circa 2 KB l'uno. La pagina del comune lo legge per mostrare i dettagli, e chiunque può
+usarlo. Per ogni dato: `id`, `status`, periodo `latest` ed `expected`, `best_format`; `search`, quello che il programma ha
+trovato nella sezione del sito; `editions`, ognuna con i suoi `files` (`url`, `outcome` e data dell'ultimo controllo,
+`format`, `bytes`, oppure `http_status` e `failing_since` se non si apre); `other_sources`; chi ha verificato la scheda.
+Contiene indirizzi, mai documenti; delle pubblicazioni che nominano persone, solo il numero.
+
 Nessuno script o font esterno, tema chiaro e scuro, funziona sui telefoni.
 
 Lo stesso giro riscrive un breve blocco **"Gli ultimi numeri"** in `README.md` e `README.it.md` (tra

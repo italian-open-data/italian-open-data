@@ -154,6 +154,8 @@ public static partial class L
             "Describe the content and the date of the last update on the landing page." => "Descrivere nella pagina il contenuto e la data dell'ultimo aggiornamento.",
             "Allow automated clients in robots.txt: data that a program cannot read cannot be reused." => "Consentire l'accesso automatico nel robots.txt: un dato che un programma non può leggere non si può riusare.",
             "Serve the pages to automated clients too, without an anti-bot challenge." => "Servire le pagine anche ai client automatici, senza verifica anti-bot.",
+            "Let automated clients in: the server refuses them (HTTP 401 or 403)." => "Far entrare i client automatici: il server li rifiuta (HTTP 401 o 403).",
+            "Fix the address of the site or of its transparency section: it leads nowhere." => "Correggere l'indirizzo del sito o della sua sezione trasparenza: non porta a nulla.",
             "Make the site reachable by automated clients: the server refuses or drops their connections." => "Rendere il sito raggiungibile dai client automatici: il server rifiuta o interrompe le loro connessioni.",
             "Allow automated clients in robots.txt for these files: a program cannot read them today." => "Consentire l'accesso automatico a questi file nel robots.txt: oggi un programma non può leggerli.",
             _ => action,
