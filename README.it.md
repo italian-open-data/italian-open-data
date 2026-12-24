@@ -27,7 +27,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **7894** |
-| Dataset censiti | **122361** su 307866 (39,7 %) |
+| Dataset censiti | **122361** su 315760 (38,8 %) |
 | Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 31505 · 6047 · 2 · 84807 |
 | Link controllati | 135544, funzionanti **80,3 %** |
 | File leggibili da una macchina | **2,3 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |

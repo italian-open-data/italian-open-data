@@ -27,7 +27,7 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **7894** |
-| Datasets researched | **122361** of 307866 (39.7 %) |
+| Datasets researched | **122361** of 315760 (38.8 %) |
 | Published · Missing · Not applicable · Closed to robots | 31505 · 6047 · 2 · 84807 |
 | Links checked | 135544, working **80.3 %** |
 | Machine-readable files | **2.3 %** of working links (CSV, JSON, XML, GTFS…) |
