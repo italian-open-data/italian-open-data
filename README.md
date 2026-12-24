@@ -27,10 +27,10 @@ and file fingerprints.
 | | |
 |---|---:|
 | Municipalities indexed | **7894** |
-| Datasets researched | **122361** of 315760 (38.8 %) |
-| Published · Missing · Not applicable · Closed to robots | 31505 · 6047 · 2 · 84807 |
-| Links checked | 135544, working **80.3 %** |
-| Machine-readable files | **2.3 %** of working links (CSV, JSON, XML, GTFS…) |
+| Datasets researched | **122861** of 315760 (38.9 %) |
+| Published · Missing · Not applicable · Closed to robots | 31826 · 6242 · 2 · 84791 |
+| Links checked | 136517, working **80.4 %** |
+| Machine-readable files | **2.4 %** of working links (CSV, JSON, XML, GTFS…) |
 | Closed to robots | **3375** of 7894: their website or Amministrazione trasparente cannot be read by a program |
 
 **Platform survey** (7894 municipalities): platform recognised for 6358, robots.txt forbids automated access for 1576, website unreachable from the cloud for 1120 → [details](survey/README.md)
