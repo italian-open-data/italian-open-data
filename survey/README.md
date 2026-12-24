@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-23 22:58 UTC · 7893 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-24 01:20 UTC · 7893 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,18 +10,18 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5151 | 65 % |
+| Known transparency platform | 5154 | 65 % |
 | Unknown platform: to study | 93 | 1 % |
 | No 'Amministrazione trasparente' link found | 22 | 0 % |
 | robots.txt forbids automated access | 1574 | 20 % |
-| Website unreachable | 1053 | 13 % |
+| Website unreachable | 1050 | 13 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (`halley`) | 2179 | available |
-| *not recognised* | 1491 | – |
+| Halley Informatica (`halley`) | 2182 | available |
+| *not recognised* | 1488 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 784 | available |
 | Siscom (`siscom`) | 734 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 363 | available |
@@ -69,10 +69,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3883 | – |
+| *not recognised* | 3880 | – |
 | Halley Informatica (hosted website) (`halley`) | 1085 | planned |
 | Municipium (Maggioli) (`municipium`) | 1041 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 786 | planned |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 789 | planned |
 | WordPress (other theme) (`wordpress`) | 437 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 365 | none |
 | Drupal (`drupal`) | 154 | none |
