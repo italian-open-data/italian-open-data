@@ -142,8 +142,8 @@ The national source is nearly always the better one: it is opened once and cover
 | Dataset | Who holds it | Can a program read it? (24 December) |
 |---|---|---|
 | Bus timetables (B01) | Operators, regions | **Done**: 2,224 municipalities |
-| Pharmacies | Ministry of Health | **Yes**, CSV, IODL 2.0 license, with the municipality |
-| Schools | Ministry of Education | **Yes**, CSV |
+| Pharmacies (C10) | Ministry of Health | **Done**: 7,148 municipalities |
+| Schools (C11) | Ministry of Education | **Done**: 6,885 municipalities |
 | Municipal waste and separate collection (C04) | ISPRA | **Yes**, to be tried |
 | Election results (C08) | Ministry of the Interior | **Yes**, it has an open data page, to be tried |
 | Population (C01) | ISTAT | To be tried |

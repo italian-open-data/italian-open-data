@@ -4,6 +4,7 @@ using ItalianOpenData.Checks;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
+using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Transit;
@@ -44,6 +45,8 @@ public sealed class IndexData
 
     /// <summary>The bus timetables. Their changes are not written down (<see cref="ChangeLog"/>).</summary>
     public required TransitFile Transit { get; set; }
+
+    public required NationalFile National { get; set; }
 
     public required ScoreHistory History { get; init; }
 
@@ -89,16 +92,18 @@ public sealed class IndexData
         var discoveries = Read(DatabaseReader.Discoveries);
         var links = Read(DatabaseReader.Links);
         var transit = Read(DatabaseReader.Transit);
+        var national = Read(DatabaseReader.National);
         var history = Read(DatabaseReader.ScoreHistory);
         var changes = Read(DatabaseReader.Changes);
         var rest = Read(c => (Runs: DatabaseReader.Runs(c), Steps: DatabaseReader.Steps(c), ScoredOn: DatabaseReader.ScoredOn(c), Excerpt: DatabaseReader.Meta(c, ExcerptKey), Inputs: DatabaseReader.Meta(c, InputsKey), Method: DatabaseReader.Meta(c, "method_version")));
-        Task.WhenAll(repository, survey, discoveries, links, transit, history, changes, rest).GetAwaiter().GetResult();
+        Task.WhenAll(repository, survey, discoveries, links, transit, national, history, changes, rest).GetAwaiter().GetResult();
 
         var known = new Known(repository.Result, survey.Result, discoveries.Result, links.Result);
         var inputs = InputsHash(root);
         var index = new IndexData(known, inputs)
         {
             Transit = transit.Result,
+            National = national.Result,
             History = new ScoreHistory { Values = history.Result },
             Changes = changes.Result,
             Runs = rest.Result.Runs,
@@ -164,6 +169,7 @@ public sealed class IndexData
                 Discoveries = Discoveries,
                 Links = Links,
                 Transit = Transit,
+                National = National,
                 Scores = scores,
                 History = History,
                 Changes = Changes,
@@ -186,6 +192,7 @@ public sealed class IndexData
         Survey = new SurveyFile { UpdatedAt = Survey.UpdatedAt, PlatformsVersion = Survey.PlatformsVersion, Municipalities = Survey.Municipalities.Where(e => istatCode(e.IstatCode)).ToList() };
         Discoveries = new DiscoveryFile { UpdatedAt = Discoveries.UpdatedAt, SectionsVersion = Discoveries.SectionsVersion, Municipalities = Discoveries.Municipalities.Where(m => istatCode(m.IstatCode)).ToList() };
         Transit = new TransitFile { Feeds = Transit.Feeds.Select(f => f with { Municipalities = f.Municipalities.Where(s => istatCode(s.IstatCode)).ToList() }).ToList() };
+        National = new NationalFile { Sources = National.Sources.Select(s => s with { Municipalities = s.Municipalities.Where(c => istatCode(c.IstatCode)).ToList() }).ToList() };
         foreach (var key in History.Values.Keys.Where(k => !istatCode(k.IstatCode)).ToList())
         {
             History.Values.Remove(key);

@@ -1,0 +1,91 @@
+using System.Globalization;
+using ItalianOpenData.Transit;
+
+namespace ItalianOpenData.National;
+
+/// <summary>One thing of a list, and what the list says of where it is.</summary>
+/// <param name="Key">What makes it one: two rows with the same key, kind and municipality count once.</param>
+public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position);
+
+/// <summary>
+/// Reads the national lists. Of every row only the place, the kind and a key to count with are looked at: never the name
+/// of the owner, an address to write to, a tax number.
+/// </summary>
+public static class NationalReaders
+{
+    /// <summary>To be raised when a reader learns something: every list is then read again at once.</summary>
+    public const int Version = 1;
+
+    public static IEnumerable<NationalItem> Read(NationalReader reader, TextReader text, DateOnly today) => reader switch
+    {
+        NationalReader.Pharmacies => Pharmacies(text, today),
+        _ => Schools(text),
+    };
+
+    /// <summary>
+    /// The pharmacies open today. The list keeps the closed ones, and one row for every past owner or address, each with the
+    /// first and the last day it was good for.
+    /// </summary>
+    private static IEnumerable<NationalItem> Pharmacies(TextReader text, DateOnly today)
+    {
+        var rows = new CsvRows(text, ';');
+        var (id, code, place, from, until, kind, latitude, longitude) = rows.Read()
+            ? (Need(rows, "cod_farmacia"), Need(rows, "cod_comune"), Need(rows, "comune"), Need(rows, "data_inizio_validita"), Need(rows, "data_fine_validita"), Need(rows, "descrizione_tipologia"), Need(rows, "latitudine"), Need(rows, "longitudine"))
+            : throw new InvalidDataException("the file is empty");
+        while (rows.Read())
+        {
+            if (Day(rows[from]) > today || Day(rows[until]) < today)
+            {
+                continue;
+            }
+
+            var position = Degrees(rows[latitude]) is { } north && Degrees(rows[longitude]) is { } east ? (north, east) : ((double, double)?)null;
+            yield return new NationalItem(rows[kind].StartsWith("dispensario", StringComparison.OrdinalIgnoreCase) ? "dispensary" : "pharmacy", rows[id].ToString(), rows[code].ToString(), null, rows[place].ToString(), position);
+        }
+
+        static DateOnly? Day(ReadOnlySpan<char> day) => DateOnly.TryParseExact(day, "dd/MM/yyyy", CultureInfo.InvariantCulture, DateTimeStyles.None, out var d) ? d : null;
+
+        static double? Degrees(ReadOnlySpan<char> number) => double.TryParse(number.ToString().Replace(',', '.'), NumberStyles.Float, CultureInfo.InvariantCulture, out var d) && d != 0 ? d : null;
+    }
+
+    /// <summary>
+    /// The places where there are lessons, one for each level. Left out: the offices (an institute that groups the schools of
+    /// an area, its seat), the schools inside prisons and hospitals. The courses of a school, and its evening ones, have a code
+    /// each at the same address: they are one place.
+    /// </summary>
+    private static IEnumerable<NationalItem> Schools(TextReader text)
+    {
+        var rows = new CsvRows(text);
+        var (id, code, place, address, type) = rows.Read()
+            ? (Need(rows, "CODICESCUOLA"), Need(rows, "CODICECOMUNESCUOLA"), Need(rows, "DESCRIZIONECOMUNE"), Need(rows, "INDIRIZZOSCUOLA"), Need(rows, "DESCRIZIONETIPOLOGIAGRADOISTRUZIONESCUOLA"))
+            : throw new InvalidDataException("the file is empty");
+        var (lessons, features) = (rows.Column("SEDESCOLASTICA"), rows.Column("DESCRIZIONECARATTERISTICASCUOLA")); // not in every list
+        while (rows.Read())
+        {
+            if (Level(rows[type]) is not { } level || rows[lessons].Equals("NO", StringComparison.OrdinalIgnoreCase)
+                || rows[features].Contains("CARCERARI", StringComparison.OrdinalIgnoreCase) || rows[features].Contains("OSPEDALIERO", StringComparison.OrdinalIgnoreCase))
+            {
+                continue;
+            }
+
+            var where = Loading.Slugs.Of(rows[address].ToString(), int.MaxValue);
+            yield return new NationalItem(level, where.Length == 0 || where == "non-disponibile" ? rows[id].ToString() : where, null, rows[code].ToString(), rows[place].ToString(), null);
+        }
+    }
+
+    private static readonly string[] Upper = ["LICEO", "TECNICO", "IST TEC", "IST PROF", "MAGISTRALE", "ISTITUTO D'ARTE", "SECONDO GRADO"];
+
+    /// <summary>The level of a kind of school; null for what is not one (an institute that groups others, a boarding house).</summary>
+    internal static string? Level(ReadOnlySpan<char> type)
+    {
+        var text = type.ToString().ToUpperInvariant();
+        return text.Contains("INFANZIA", StringComparison.Ordinal) ? "nursery"
+            : text.Contains("PRIMARIA", StringComparison.Ordinal) ? "primary"
+            : text.Contains("PRIMO GRADO", StringComparison.Ordinal) ? "lower_secondary"
+            : Upper.Any(t => text.Contains(t, StringComparison.Ordinal)) ? "upper_secondary"
+            : null;
+    }
+
+    private static int Need(CsvRows header, string column) =>
+        header.Column(column) is >= 0 and var i ? i : throw new InvalidDataException($"the file has no column '{column}'");
+}

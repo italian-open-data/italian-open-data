@@ -75,7 +75,7 @@ e se contiene dati personali (in quel caso resta fuori).
 - *Già nel catalogo:* raccolta rifiuti, strutture comunali, parcheggi e ZTL, defibrillatori, eventi, Wi-Fi, mercati
   (B03–B09); popolazione, bilanci, pagamenti SIOPE, rifiuti urbani, contratti pubblici, progetti finanziati,
   risultati elettorali, consumo di suolo (C01–C09).
-- *Candidati nuovi, da verificare:* concorsi pubblici, scuole, farmacie e servizi sanitari, qualità dell'aria,
+- *Candidati nuovi, da verificare:* concorsi pubblici, servizi sanitari, qualità dell'aria,
   rischio di frane e alluvioni, luoghi della cultura, punti di ricarica per veicoli elettrici.
 
 **Studio fatto il 2026-12-24:** [Quanti dati pubblici può dare un comune?](STUDIO-DATI.md) In breve: 95 obblighi per i
@@ -110,7 +110,7 @@ obbligatori**, in sette temi, più i servizi locali.
 | Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17) | Gli altri enti controllati |
 | Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
 | Controlli | Relazione anticorruzione (A18) | Attestazione sulla trasparenza, revisori, Corte dei conti, registro degli accessi, catalogo dei dati |
-| Servizi locali | Autobus (B01) | Rifiuti, farmacie, scuole e gli altri della categoria B; chi li tiene è nello studio |
+| Servizi locali | Autobus (B01), farmacie (C10), scuole (C11) | Rifiuti e gli altri della categoria B; chi li tiene è nello studio |
 
 A parte: la relazione annuale sui proventi delle multe (obbligatoria, senza un posto fisso) e gli appalti (banca dati nazionale).
 
@@ -162,7 +162,11 @@ Ogni passo si misura prima di iniziare il successivo.
       vietato da robots.txt, il 13% non ha risposto (quasi tutti su due server) e l'1% è rotto. Circa 14 link nuovi per comune,
       50.000 in tutto. Un comune non ancora riletto si giudica solo sui dati già cercati.
    2. *Fonti nazionali aperte:* farmacie e scuole, poi rifiuti, elezioni, popolazione, conto annuale. Una lettura copre tutti
-      i comuni, anche chi ha il sito chiuso.
+      i comuni, anche chi ha il sito chiuso. **Farmacie e scuole fatte il 24 dicembre 2026** (`iod national`,
+      [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md#elenchi-nazionali)): 20.783 farmacie e dispensari in 7.148 comuni e 50.176 sedi
+      scolastiche in 6.885. Ogni voce ha trovato il suo comune, grazie a una tabella di 161 codici vecchi che servirà anche
+      alle prossime fonti. Costa 27 MB, e solo quando esce un'edizione nuova: ogni settimana per le farmacie, una volta l'anno
+      per le scuole.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, carta dei servizi,
       procedimenti, statuto, organigramma e il resto della tabella.
    4. *Quelli che chiedono prima delle regole:* bandi di concorso (mai le graduatorie), personale non a tempo indeterminato,

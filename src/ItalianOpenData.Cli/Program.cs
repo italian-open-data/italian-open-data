@@ -4,6 +4,7 @@ using ItalianOpenData;
 using ItalianOpenData.Checks;
 using ItalianOpenData.Database;
 using ItalianOpenData.Loading;
+using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Site;
 using ItalianOpenData.Discovery;
@@ -29,6 +30,8 @@ const string Usage = """
                              corrections/ is never touched
       transit [<feed>…]      Read the official bus timetables of catalog/transit-feeds.yaml (or only these): stops and
                              lines in each municipality; no timetable is kept
+      national [<source>…]   Read the national lists of catalog/national-sources.yaml (or only these): how many pharmacies
+                             and schools each municipality has; no list is kept
       check                  Check every link
       score                  Compute the scores again
       site                   Build the statistics site into site/, and the figures of the README
@@ -39,7 +42,7 @@ const string Usage = """
       expired                Of the release tags given on the standard input, one per line, print the versions
                              of the database that are no longer to be kept
 
-    survey, discover, apply, transit, check, score, site and run read the database of the index; all but site save it too,
+    survey, discover, apply, transit, national, check, score, site and run read the database of the index; all but site save it too,
     whole and checked, when something changed.
 
     Options:
@@ -49,12 +52,12 @@ const string Usage = """
       --delay <seconds>  check: pause between two requests to the same host (default 2)
       --timeout <secs>   check: per-request timeout (default 30)
       --max-mb <n>       check: largest file to download, in MB (default 100)
-      --max-age <days>   survey, discover, transit, check: rotation. Only what is due is read: never read, read over
+      --max-age <days>   survey, discover, transit, national, check: rotation. Only what is due is read: never read, read over
                          <days> ago (±15%, fixed per item), or failed and due for a retry (after 1 h, 2 h,
                          4 h… for temporary failures, 6 h… for refusals, 1 day… for broken links)
       --max-age-stable <days>  check: the longest wait of what stays the same. A file that never changed waits this
                          long; a web page, or a file that did change, as long as it has stayed the same
-      --budget <minutes> survey, discover, transit, check: start nothing new after this many minutes; what is left
+      --budget <minutes> survey, discover, transit, national, check: start nothing new after this many minutes; what is left
                          comes first in the next run
       --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
       --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
@@ -170,6 +173,9 @@ try
         case "transit":
             return await Update(RunTransit);
 
+        case "national":
+            return await Update(RunNational);
+
         case "apply":
             return await Update(index => Task.FromResult(RunApply(index)));
 
@@ -206,10 +212,16 @@ bool Validate()
     }
 
     var transit = File.Exists(Path.Combine(root, TransitCatalog.FileName)) ? TransitCatalog.Load(root, diagnostics) : null;
+    var national = catalog is not null && File.Exists(Path.Combine(root, NationalCatalog.FileName)) ? NationalCatalog.Load(root, catalog, diagnostics) : null;
+    if (File.Exists(Path.Combine(root, FormerCodes.FileName)))
+    {
+        FormerCodes.Load(root, diagnostics);
+    }
+
     Print(diagnostics);
     if (catalog is not null)
     {
-        Console.WriteLine($"validate: catalog v{catalog.Version} ({catalog.Datasets.Count} datasets), {corrections.Records} records corrected in {corrections.Municipalities} municipalities{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}{(transit is null ? "" : $", {transit.Feeds.Count} bus timetables")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
+        Console.WriteLine($"validate: catalog v{catalog.Version} ({catalog.Datasets.Count} datasets), {corrections.Records} records corrected in {corrections.Municipalities} municipalities{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}{(transit is null ? "" : $", {transit.Feeds.Count} bus timetables")}{(national is null ? "" : $", {national.Sources.Count} national lists")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
     }
 
     return catalog is not null && !diagnostics.HasErrors;
@@ -605,20 +617,8 @@ async Task<int> RunTransit(IndexData index)
     IReadOnlyList<TransitFeedState> read = [];
     if (due.Count > 0)
     {
-        using var handler = new SocketsHttpHandler
-        {
-            AllowAutoRedirect = true,
-            MaxAutomaticRedirections = 8,
-            AutomaticDecompression = DecompressionMethods.All,
-            ConnectTimeout = TimeSpan.FromSeconds(15),
-        };
-        using var client = new HttpClient(handler) { Timeout = System.Threading.Timeout.InfiniteTimeSpan };
-        var web = new PoliteFetcher(client, new FetcherOptions
-        {
-            UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
-            DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
-            Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
-        }, WebProviders());
+        using var client = FileClient();
+        var web = FileFetcher(client);
 
         // Without the boundaries no stop has a municipality: the timetables stay due, and the rest of the update goes on.
         var boundaries = await web.DownloadAsync(new Uri(MunicipalityMap.Address), TransitIndexer.MaxBytes, CancellationToken.None);
@@ -639,6 +639,66 @@ async Task<int> RunTransit(IndexData index)
     index.Transit = merged;
     return 0;
 }
+
+async Task<int> RunNational(IndexData index)
+{
+    var diagnostics = new Diagnostics();
+    var catalog = NationalCatalog.Load(root, index.Repository.Catalog, diagnostics);
+    var former = FormerCodes.Load(root, diagnostics);
+    Print(diagnostics);
+    if (catalog is null || former is null)
+    {
+        return 1;
+    }
+
+    if (positional.Find(id => catalog.Sources.All(s => s.Id != id)) is { } unknown)
+    {
+        return UsageError($"'{unknown}' is not a source of {NationalCatalog.FileName}");
+    }
+
+    var due = positional.Count > 0 ? catalog.Sources.Where(s => positional.Contains(s.Id)).ToList()
+        : MaxAge() is { } maxAge ? NationalIndexer.Due(catalog, index.National, maxAge, now)
+        : catalog.Sources.ToList();
+    Console.WriteLine($"national: {due.Count} national lists{(positional.Count > 0 ? "" : Rotated(due.Count, catalog.Sources.Count))}");
+    IReadOnlyList<NationalSourceState> read = [];
+    if (due.Count > 0)
+    {
+        using var client = FileClient();
+        var web = FileFetcher(client);
+        var places = new Lazy<Task<NationalPlaces?>>(async () =>
+        {
+            var boundaries = await web.DownloadAsync(new Uri(MunicipalityMap.Address), TransitIndexer.MaxBytes, CancellationToken.None);
+            return boundaries.Ok ? new NationalPlaces(index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name)), former, MunicipalityMap.Parse(boundaries.Content)) : null;
+        });
+        read = await new NationalIndexer(web, () => places.Value, Clock, Console.Out).RunAsync(due, index.National, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow), CancellationToken.None);
+        ReportStep("national", "national lists", new StepCount(due.Count, read.Count, read.Count(s => Reasons.IsTemporary(Reasons.Parse(s.Reason))), 0));
+    }
+
+    var merged = NationalIndexer.Merge(catalog, index.National, read);
+    index.Changed |= read.Count > 0 || !merged.Sources.Select(Description).SequenceEqual(index.National.Sources.Select(Description));
+    index.National = merged;
+    return 0;
+
+    static (string, string, string, string?, string, string?, string) Description(NationalSourceState s) => (s.Id, s.Dataset, s.Title, s.TitleIt, s.Publisher, s.License, s.LandingPage);
+}
+
+// For the large files of a few publishers: no limit on the whole download, only on the wait for an answer.
+HttpClient FileClient() => new(new SocketsHttpHandler
+{
+    AllowAutoRedirect = true,
+    MaxAutomaticRedirections = 8,
+    AutomaticDecompression = DecompressionMethods.All,
+    ConnectTimeout = TimeSpan.FromSeconds(15),
+    SslOptions = OlderTls.Options(),
+})
+{ Timeout = System.Threading.Timeout.InfiniteTimeSpan };
+
+PoliteFetcher FileFetcher(HttpClient client) => new(client, new FetcherOptions
+{
+    UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
+    DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
+    Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
+}, WebProviders());
 
 int RunApply(IndexData index)
 {
@@ -782,7 +842,8 @@ int Site(IndexData? index = null)
         File.Exists(Path.Combine(root, PlatformCatalog.FileName)) ? PlatformCatalog.Load(root, quiet) : null,
         RepositoryUrl(),
         Overview.ReadChecked(root),
-        index.Transit);
+        index.Transit,
+        index.National);
     var written = SiteGenerator.Write(root, aggregates, input, options.GetValueOrDefault("language", L.Languages[0]));
     Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
 

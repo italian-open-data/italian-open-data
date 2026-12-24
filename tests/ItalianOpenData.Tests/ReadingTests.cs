@@ -213,7 +213,8 @@ public class ReadingTests
         var datasets = catalog.Datasets.Select(d => Dataset(d.Id, "to_verify", holder: d.Holder == Holder.Municipality ? "municipality" : "other")).ToList();
         var themes = Themes.Of(catalog, datasets);
         Assert.DoesNotContain(themes, t => t.Id.Length == 0);
-        Assert.Equal(catalog.Datasets.Count(d => d.Holder == Holder.Municipality), themes.Sum(t => t.Places.Count)); // each once, and nothing that others hold
+        Assert.Equal(catalog.Datasets.Count(d => d.Theme is not null), themes.Sum(t => t.Places.Count)); // each once
+        Assert.Equal(["C10", "C11"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
         Assert.Equal("services", Assert.Single(themes, t => t.Optional).Id);
         Assert.All(catalog.Themes, t => Assert.Contains($"i.i-{t.Id}{{", SiteLayout.Styles, StringComparison.Ordinal));
         Assert.Equal(themes.Select(t => t.Id), catalog.Themes.Select(t => t.Id).Where(id => catalog.Datasets.Any(d => d.Theme == id))); // the order of the catalog, without the empty ones
@@ -239,6 +240,7 @@ public class ReadingTests
     [InlineData("--", "none", 0, 0, true)]
     [InlineData("cs", "none", 0, 2, true)] // a site that blocks us: nobody can say they are missing
     [InlineData("o/", "full", 1, 1, false)] // what does not apply does not count
+    [InlineData("o0", "full", 1, 1, false)] // nor what a national list has none of
     public void A_theme_counts_what_opens_and_says_when_nothing_is_known(string states, string css, int open, int total, bool nothingKnown)
     {
         var count = Themes.Count(new Theme("budget", "Budget", null, false, [0, 1]), states.Select(c => (DatasetState)c).ToList());

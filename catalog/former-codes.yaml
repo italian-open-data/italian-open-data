@@ -1,0 +1,171 @@
+# yaml-language-server: $schema=../schema/former-codes.schema.json
+# The ISTAT codes that are no longer in use and that a national list can still have: municipalities that merged, and those
+# whose province changed. With this table what the list counts goes to the municipality of today (`iod national`).
+#
+# Only the codes that were seen in a list and that the name of the municipality does not solve. `iod national` says how many
+# items were left in no municipality: when they grow, a code is missing here. A list is read again with a new code at its next
+# edition, or at once when NationalReaders.Version is raised.
+#
+#   code   the old ISTAT code      name   the municipality it was of      into   the ISTAT code of today
+municipalities:
+  - { code: "001005", name: "Alice Superiore", into: "001317" } # Val di Chy
+  - { code: "001297", name: "Vico Canavese", into: "001318" } # Valchiusa
+  - { code: "002038", name: "Cellio", into: "002171" } # Cellioconbreia
+  - { code: "003071", name: "Gattico", into: "003166" } # Gattico-Veruno
+  - { code: "003157", name: "Veruno", into: "003166" } # Gattico-Veruno
+  - { code: "006089", name: "Lu", into: "006193" } # Lu e Cuccaro Monferrato
+  - { code: "006130", name: "Piovera", into: "006192" } # Alluvioni Piovera
+  - { code: "012009", name: "Bardello", into: "012144" } # BARDELLO CON MALGESSO E BREGANO
+  - { code: "012094", name: "Maccagno", into: "012142" } # Maccagno con Pino e Veddasca
+  - { code: "012095", name: "Malgesso", into: "012144" } # BARDELLO CON MALGESSO E BREGANO
+  - { code: "013038", name: "Cagno", into: "013255" } # Solbiate Con Cagno
+  - { code: "013060", name: "Castiglione D'Intelvi", into: "013254" } # Centro Valle Intelvi
+  - { code: "013061", name: "Cavallasca", into: "013206" } # San Fermo della Battaglia
+  - { code: "013125", name: "Lenno", into: "013252" } # Tremezzina
+  - { code: "013205", name: "San Fedele Intelvi", into: "013254" } # Centro Valle Intelvi
+  - { code: "013228", name: "Uggiate-Trevano", into: "013256" } # Uggiate con Ronago
+  - { code: "015235", name: "Vermezzo", into: "015251" } # Vermezzo Con Zelo
+  - { code: "015246", name: "Zelo Surrigone", into: "015251" } # Vermezzo Con Zelo
+  - { code: "016112", name: "Gerosa", into: "016253" } # Val Brembilla
+  - { code: "016192", name: "Sant'Omobono Imagna", into: "016252" } # Sant'Omobono Terme
+  - { code: "017154", name: "Prestine", into: "017018" } # Bienno
+  - { code: "018055", name: "Cornale", into: "018191" } # Cornale e Bastida
+  - { code: "018056", name: "Corteolona", into: "018192" } # Corteolona e Genzone
+  - { code: "018082", name: "Lirio", into: "018094" } # Montalto Pavese
+  - { code: "018132", name: "Ruino", into: "018193" } # Colli Verdi
+  - { code: "018170", name: "Valverde", into: "018193" } # Colli Verdi
+  - { code: "020004", name: "Bigarello", into: "020057" } # San Giorgio Bigarello
+  - { code: "020006", name: "Borgofranco sul Po", into: "020073" } # Borgocarbonara
+  - { code: "020009", name: "Carbonara di Po", into: "020073" } # Borgocarbonara
+  - { code: "020023", name: "Felonica", into: "020061" } # Sermide e Felonica
+  - { code: "020040", name: "Pieve di Coriano", into: "020072" } # Borgo Mantovano
+  - { code: "020049", name: "Revere", into: "020072" } # Borgo Mantovano
+  - { code: "020067", name: "Villa Poma", into: "020072" } # Borgo Mantovano
+  - { code: "020069", name: "Virgilio", into: "020071" } # Borgo Virgilio
+  - { code: "021014", name: "Caines", into: "021073" } # Caines
+  - { code: "022024", name: "Breguzzo", into: "022246" } # Sella Giudicarie
+  - { code: "022041", name: "Carano", into: "022254" } # Ville di Fiemme
+  - { code: "022055", name: "Cembra", into: "022241" } # Cembra Lisignago
+  - { code: "022066", name: "Condino", into: "022238" } # Borgo Chiese
+  - { code: "022075", name: "Dimaro", into: "022233" } # Dimaro Folgarida
+  - { code: "022088", name: "Fondo", into: "022252" } # BORGO D'ANAUNIA
+  - { code: "022126", name: "Nave San Rocco", into: "022251" } # Terre D'Adige
+  - { code: "022140", name: "Pieve di Bono", into: "022234" } # Pieve di Bono-Prezzo
+  - { code: "022145", name: "Pozza di Fassa", into: "022250" } # San Giovanni di Fassa-Sen Jan
+  - { code: "022152", name: "Revo'", into: "022253" } # Novella
+  - { code: "022166", name: "San Lorenzo in Banale", into: "022231" } # San Lorenzo Dorsino
+  - { code: "022174", name: "Siror", into: "022245" } # Primiero San Martino di Castrozza
+  - { code: "022207", name: "Tuenno", into: "022249" } # Ville D'Anaunia
+  - { code: "022215", name: "Vezzano", into: "022248" } # Vallelaghi
+  - { code: "022217", name: "Vigo di Fassa", into: "022250" } # San Giovanni di Fassa-Sen Jan
+  - { code: "022219", name: "Vigolo Vattaro", into: "022236" } # Altopiano della Vigolana
+  - { code: "022225", name: "Zambana", into: "022251" } # Terre D'Adige
+  - { code: "024023", name: "Campolongo sul Brenta", into: "024125" } # Valbrenta
+  - { code: "024027", name: "Castegnero", into: "024129" } # Castegnero Nanto
+  - { code: "024031", name: "Cismon del Grappa", into: "024125" } # Valbrenta
+  - { code: "024033", name: "Conco", into: "024127" } # Lusiana Conco
+  - { code: "024044", name: "Gambugliano", into: "024128" } # SOVIZZO
+  - { code: "024045", name: "Grancona", into: "024123" } # Val Liona
+  - { code: "024054", name: "Lusiana", into: "024127" } # Lusiana Conco
+  - { code: "024058", name: "Mason Vicentino", into: "024126" } # Colceresa
+  - { code: "024059", name: "Molvena", into: "024126" } # Colceresa
+  - { code: "024069", name: "Mossano", into: "024124" } # Barbarano Mossano
+  - { code: "024071", name: "Nanto", into: "024129" } # Castegnero Nanto
+  - { code: "024093", name: "San Nazario", into: "024125" } # Valbrenta
+  - { code: "024114", name: "Valstagna", into: "024125" } # Valbrenta
+  - { code: "025002", name: "Alano di Piave", into: "025075" } # Setteville
+  - { code: "025009", name: "Castello Lavazzo", into: "025071" } # Longarone
+  - { code: "025024", name: "Forno di Zoldo", into: "025073" } # Val di Zoldo
+  - { code: "025028", name: "Lentiai", into: "025074" } # Borgo Valbelluna
+  - { code: "025034", name: "Mel", into: "025074" } # Borgo Valbelluna
+  - { code: "025038", name: "Pieve D'Alpago", into: "025072" } # Alpago
+  - { code: "025041", name: "Puos D'Alpago", into: "025072" } # Alpago
+  - { code: "025068", name: "Zoldo Alto", into: "025073" } # Val di Zoldo
+  - { code: "025070", name: "Quero Vas", into: "025075" } # Setteville
+  - { code: "026024", name: "Crespano del Grappa", into: "026096" } # Pieve del Grappa
+  - { code: "026054", name: "Paderno del Grappa", into: "026096" } # Pieve del Grappa
+  - { code: "028022", name: "Carceri", into: "028108" } # SANTA CATERINA D'ESTE
+  - { code: "028051", name: "Megliadino San Fidenzio", into: "028107" } # Borgo Veneto
+  - { code: "028081", name: "Santa Margherita D'Adige", into: "028107" } # Borgo Veneto
+  - { code: "028098", name: "Vighizzolo D'Este", into: "028108" } # SANTA CATERINA D'ESTE
+  - { code: "030096", name: "Rivignano", into: "030188" } # Rivignano Teor
+  - { code: "030125", name: "Treppo Carnico", into: "030191" } # Treppo Ligosullo
+  - { code: "033029", name: "Nibbiano", into: "033049" } # Alta Val Tidone
+  - { code: "033031", name: "Pecorara", into: "033049" } # Alta Val Tidone
+  - { code: "034021", name: "Mezzani", into: "034051" } # Sorbolo Mezzani
+  - { code: "034037", name: "Sorbolo", into: "034051" } # Sorbolo Mezzani
+  - { code: "035007", name: "Busana", into: "035046" } # Ventasso
+  - { code: "035019", name: "Collagna", into: "035046" } # Ventasso
+  - { code: "035025", name: "Ligonchio", into: "035046" } # Ventasso
+  - { code: "037018", name: "Castello di Serravalle", into: "037061" } # Valsamoggia
+  - { code: "037023", name: "Crespellano", into: "037061" } # Valsamoggia
+  - { code: "037029", name: "Granaglione", into: "037062" } # Alto Reno Terme
+  - { code: "037043", name: "Monteveglio", into: "037061" } # Valsamoggia
+  - { code: "037049", name: "Porretta Terme", into: "037062" } # Alto Reno Terme
+  - { code: "037058", name: "Savigno", into: "037061" } # Valsamoggia
+  - { code: "038002", name: "Berra", into: "038029" } # Riva del Po
+  - { code: "038009", name: "Formignana", into: "038030" } # Tresignana
+  - { code: "038015", name: "Migliarino", into: "038027" } # Fiscaglia
+  - { code: "038016", name: "Mirabello", into: "038028" } # Terre del Reno
+  - { code: "038020", name: "Ro", into: "038029" } # Riva del Po
+  - { code: "038021", name: "Sant'Agostino", into: "038028" } # Terre del Reno
+  - { code: "038024", name: "Tresigallo", into: "038030" } # Tresignana
+  - { code: "038026", name: "Migliaro", into: "038027" } # Fiscaglia
+  - { code: "041032", name: "Monteciccardo", into: "041068" } # Vallefoglia
+  - { code: "041050", name: "Saltara", into: "041069" } # Colli al Metauro
+  - { code: "041052", name: "San Giorgio di Pesaro", into: "041070" } # Terre Roveresche
+  - { code: "041062", name: "Serrungarina", into: "041069" } # Colli al Metauro
+  - { code: "042028", name: "Monterado", into: "042050" } # Trecastelli
+  - { code: "046016", name: "Giuncugnano", into: "046037" } # Sillano Giuncugnano
+  - { code: "046029", name: "Sillano", into: "046037" } # Sillano Giuncugnano
+  - { code: "046032", name: "Vergemoli", into: "046036" } # Fabbriche di Vergemoli
+  - { code: "047015", name: "Piteglio", into: "047024" } # San Marcello Piteglio
+  - { code: "047019", name: "San Marcello Pistoiese", into: "047024" } # San Marcello Piteglio
+  - { code: "048003", name: "Barberino Val D'Elsa", into: "048054" } # Barberino Tavarnelle
+  - { code: "048016", name: "Figline Valdarno", into: "048052" } # Figline e Incisa Valdarno
+  - { code: "048023", name: "Incisa in Val D'Arno", into: "048052" } # Figline e Incisa Valdarno
+  - { code: "048040", name: "San Piero A Sieve", into: "048053" } # Scarperia e San Piero
+  - { code: "048045", name: "Tavarnelle Val Di Pesa", into: "048054" } # Barberino Tavarnelle
+  - { code: "049015", name: "Rio Marina", into: "049021" } # Rio
+  - { code: "049016", name: "Rio Nell'Elba", into: "049021" } # Rio
+  - { code: "050007", name: "Casciana Terme", into: "050040" } # Casciana Terme Lari
+  - { code: "050013", name: "Crespina", into: "050041" } # Crespina Lorenzana
+  - { code: "050017", name: "Lari", into: "050040" } # Casciana Terme Lari
+  - { code: "051019", name: "Laterina", into: "051042" } # Laterina Pergine Valdarno
+  - { code: "051028", name: "Pergine Valdarno", into: "051042" } # Laterina Pergine Valdarno
+  - { code: "051029", name: "Pian di Sco", into: "051040" } # Castelfranco Piandisco'
+  - { code: "051032", name: "Pratovecchio", into: "051041" } # Pratovecchio Stia
+  - { code: "064061", name: "Montoro Inferiore", into: "064121" } # Montoro
+  - { code: "064062", name: "Montoro Superiore", into: "064121" } # Montoro
+  - { code: "075001", name: "Acquarica del Capo", into: "075098" } # Presicce - Acquarica
+  - { code: "075062", name: "Presicce", into: "075098" } # Presicce - Acquarica
+  - { code: "078028", name: "Casole Bruzio", into: "078156" } # Casali del Manco
+  - { code: "078044", name: "Corigliano Calabro", into: "078157" } # Corigliano-Rossano
+  - { code: "078095", name: "Pedace", into: "078156" } # Casali del Manco
+  - { code: "078108", name: "Rossano", into: "078157" } # Corigliano-Rossano
+  - { code: "078141", name: "Serra Pedace", into: "078156" } # Casali del Manco
+  - { code: "078144", name: "Spezzano Piccolo", into: "078156" } # Casali del Manco
+  - { code: "078151", name: "Trenta", into: "078156" } # Casali del Manco
+  - { code: "090044", name: "Nughedu di San Nicolo'", into: "112034" } # Nughedu San Nicolo'
+  - { code: "091095", name: "Tortolì", into: "116017" } # Tortoli
+  - { code: "093003", name: "Arzene", into: "093053" } # Valvasone Arzene
+  - { code: "093048", name: "Valvasone", into: "093053" } # Valvasone Arzene
+  - { code: "095037", name: "Ollastra Simaxis", into: "115044" } # Ollastra
+  - { code: "096051", name: "Quaregna", into: "096087" } # Quaregna Cerreto
+  - { code: "096062", name: "Soprana", into: "096088" } # Valdilana
+  - { code: "096070", name: "Trivero", into: "096088" } # Valdilana
+  - { code: "096073", name: "Valle Mosso", into: "096088" } # Valdilana
+  - { code: "096084", name: "Mosso", into: "096088" } # Valdilana
+  - { code: "097066", name: "Perego", into: "097092" } # La Valletta Brianza
+  - { code: "097088", name: "Verderio Superiore", into: "097091" } # Verderio
+  - { code: "098016", name: "Cavacurta", into: "098062" } # Castelgerundo
+  - { code: "099007", name: "Monte Colombo", into: "099029" } # Montescudo - Monte Colombo
+  - { code: "099010", name: "Montescudo", into: "099029" } # Montescudo - Monte Colombo
+  - { code: "099012", name: "Poggio Berni", into: "099028" } # Poggio Torriana
+  - { code: "099019", name: "Torriana", into: "099028" } # Poggio Torriana
+  - { code: "103030", name: "Falmenta", into: "103079" } # Valle Cannobina
+  - { code: "103063", name: "Seppiana", into: "103078" } # Borgomezzavalle
+  - { code: "104008", name: "Buddusò", into: "113008" } # Budduso'
+  - { code: "105018", name: "Tortolì", into: "116017" } # Tortoli
+  - { code: "111064", name: "San Nicolò Gerrei", into: "118043" } # San Nicolo' Gerrei
+  - { code: "111075", name: "Senorbì", into: "118050" } # Senorbi'

@@ -17,7 +17,7 @@
 #   theme              Where the site shows it; required when the holder is the municipality. It does not change the
 #                      scores: no need to bump the version for it.
 
-version: "0.2"
+version: "0.3"
 
 categories:
   - id: A
@@ -73,8 +73,8 @@ themes:
   - id: services
     name: Local services
     name_it: Servizi locali
-    about: "What is needed every day: buses, waste, parking"
-    about_it: "Quello che serve ogni giorno: autobus, rifiuti, parcheggi"
+    about: "What is needed every day: pharmacies, schools, buses, waste, parking"
+    about_it: "Quello che serve ogni giorno: farmacie, scuole, autobus, rifiuti, parcheggi"
 
 datasets:
   # ── A · Mandatory transparency ────────────────────────────────────────────────────────────────
@@ -503,3 +503,26 @@ datasets:
     holder: other
     typical_source: ISPRA
     preferred_formats: [CSV, SHP]
+
+  # Read by `iod national`, from catalog/national-sources.yaml: one list for every municipality.
+  - id: C10
+    category: C
+    theme: services
+    title: Pharmacies
+    title_it: Farmacie
+    frequency: current
+    priority: medium
+    holder: other
+    typical_source: Ministero della Salute
+    preferred_formats: [CSV, JSON]
+
+  - id: C11
+    category: C
+    theme: services
+    title: Schools
+    title_it: Scuole
+    frequency: current
+    priority: medium
+    holder: other
+    typical_source: Ministero dell'Istruzione e del Merito
+    preferred_formats: [CSV, JSON]

@@ -205,7 +205,7 @@ Alongside it, pages that make everything we hold readable without opening JSON o
   everything was read and who must act; search and filters by region, outcome, dataset, reason and size;
 - **one summary page per region**: the six groups, province by province, the datasets that open and the ones missing, and
   why not the rest;
-- **one page per municipality**: its official bus timetables, and every dataset with its editions, its files and the result of the
+- **one page per municipality**: its official bus timetables, its pharmacies and schools from the national lists, and every dataset with its editions, its files and the result of the
   last check of each link; records proposed by the adapters and not yet reviewed are marked *to review*;
 - **rankings** (hidden since 2026-12-24, see milestone 6 of the [roadmap](ROADMAP.md)): the category A score of the municipalities read in full, one ranking per size
   class, where the points are lost, formats and the good examples (rules in
@@ -250,6 +250,7 @@ C# on **.NET 10 (LTS)**, published with **Native AOT** as a single `linux-x64` b
 | `iod discover` | reads the transparency sections of municipalities with an adapter and keeps what it finds as proposals |
 | `iod apply` | turns the proposals into records (`verified_by: iod-discover`); never touches what people wrote in `corrections/` |
 | `iod transit` | opens the official bus timetables of `catalog/transit-feeds.yaml` and counts stops and lines in each municipality; keeps no timetable |
+| `iod national` | opens the national lists of `catalog/national-sources.yaml` and counts what each municipality has, today pharmacies and schools; keeps no list |
 | `iod extract` · `iod compare` | copies a few municipalities to a small database, to try something; compares two databases |
 
 AOT-safe libraries only: YamlDotNet's node model (no reflection), `System.Text.Json` source
@@ -264,7 +265,7 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `update.yml` | every hour at minute 17 (GitHub starts only some of them) + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` twice, `iod run --max-age 7 --max-age-stable 30 --budget 40` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
+| `update.yml` | every hour at minute 17 (GitHub starts only some of them) + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod national --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` twice, `iod run --max-age 7 --max-age-stable 30 --budget 40` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate`, and a try on the published database |
 | `site.yml` | every push to `main` that changes code, catalog or corrections + manual start | `iod site` → publish the site, from the latest database (no request to municipal websites) |
 

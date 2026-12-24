@@ -4,6 +4,7 @@ using ItalianOpenData.Checks;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
+using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Transit;
@@ -354,6 +355,49 @@ public static class DatabaseReader
         !HasTable(connection, "run_step") ? [] :
         Rows(connection, "SELECT run_id, step, started_at, finished_at, due, done, failed, left_alone FROM run_step ORDER BY run_id, started_at, step")
             .Select(r => new StepRow(r.Long(0), r.Text(1), r.TimeOrNull(2)!.Value, r.TimeOrNull(3)!.Value, r.IntOrNull(4), r.IntOrNull(5), r.IntOrNull(6), r.IntOrNull(7))).ToList();
+
+    /// <summary>Empty for a database made before the national lists.</summary>
+    public static NationalFile National(SqliteConnection connection)
+    {
+        if (!HasTable(connection, "national_source"))
+        {
+            return new NationalFile();
+        }
+
+        var counts = Rows(connection, "SELECT source_id, istat_code, kind, item_count FROM national_count ORDER BY source_id, istat_code, kind")
+            .Select(r => (Source: r.Text(0), Count: new NationalCount(r.Text(1), r.Text(2), r.Int(3)))).ToLookup(c => c.Source, c => c.Count, StringComparer.Ordinal);
+        return new NationalFile
+        {
+            Sources = Rows(connection, """
+                SELECT id, dataset_id, title, title_it, address, publisher, license, landing_page, attempted_at, reason, problem, failures,
+                       reader_version, read_at, data_date, bytes, item_count, items_elsewhere
+                FROM national_source ORDER BY id
+                """)
+                .Select(r => new NationalSourceState
+                {
+                    Id = r.Text(0),
+                    Dataset = r.Text(1),
+                    Title = r.Text(2),
+                    TitleIt = r.TextOrNull(3),
+                    Address = r.Text(4),
+                    Publisher = r.Text(5),
+                    License = r.TextOrNull(6),
+                    LandingPage = r.Text(7),
+                    AttemptedAt = r.TimeOrNull(8)!.Value,
+                    Reason = r.TextOrNull(9),
+                    Problem = r.TextOrNull(10),
+                    Failures = r.Int(11),
+                    ReaderVersion = r.Int(12),
+                    ReadAt = r.TimeOrNull(13),
+                    DataDate = r.DateOrNull(14),
+                    Bytes = r.LongOrNull(15),
+                    ItemCount = r.Int(16),
+                    ItemsElsewhere = r.Int(17),
+                    Municipalities = counts[r.Text(0)].ToList(),
+                })
+                .ToList(),
+        };
+    }
 
     /// <summary>Empty for a database made before the bus timetables.</summary>
     public static TransitFile Transit(SqliteConnection connection)

@@ -263,6 +263,40 @@ CREATE TABLE transit_service (
 ) WITHOUT ROWID;
 CREATE INDEX transit_service_feed ON transit_service (feed_id);
 
+-- ---- National lists: where they are and how much each has in a municipality, never the lists themselves ----
+
+-- The lists of catalog/national-sources.yaml. After a failure, what is below read_at is still of the last good reading.
+CREATE TABLE national_source (
+  id              TEXT PRIMARY KEY,
+  dataset_id      TEXT NOT NULL REFERENCES dataset, -- the dataset it answers to
+  title           TEXT NOT NULL,
+  title_it        TEXT,
+  address         TEXT NOT NULL,                -- of the last edition found
+  publisher       TEXT NOT NULL,
+  license         TEXT,                         -- null when we found none stated
+  landing_page    TEXT NOT NULL,
+  attempted_at    TEXT NOT NULL,
+  reason          TEXT,
+  problem         TEXT,
+  failures        INTEGER NOT NULL DEFAULT 0,
+  reader_version  INTEGER NOT NULL,
+  read_at         TEXT,                         -- null: never read
+  data_date       TEXT,                         -- the day the publisher gives to the data
+  bytes           INTEGER,
+  item_count      INTEGER NOT NULL,             -- everything counted, in Italy
+  items_elsewhere INTEGER NOT NULL              -- of these, the ones in no municipality of the index
+) WITHOUT ROWID;
+
+-- No row, for a list that was read: the list has nothing in that municipality.
+CREATE TABLE national_count (
+  istat_code      TEXT NOT NULL REFERENCES municipality,
+  source_id       TEXT NOT NULL REFERENCES national_source ON DELETE CASCADE,
+  kind            TEXT NOT NULL,                -- pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary
+  item_count      INTEGER NOT NULL,
+  PRIMARY KEY (istat_code, source_id, kind)
+) WITHOUT ROWID;
+CREATE INDEX national_count_source ON national_count (source_id);
+
 -- ---- Scores: computed again at every update ----
 
 CREATE TABLE score (

@@ -3,6 +3,7 @@ using ItalianOpenData.Database;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
+using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Site;
 using ItalianOpenData.Survey;
@@ -258,6 +259,30 @@ public sealed class DatabaseTests : IDisposable
         Assert.Empty(DatabaseReader.Steps(older));
     }
 
+    [Fact]
+    public void National_lists_are_read_back_and_a_database_without_them_still_opens()
+    {
+        var source = new NationalSourceState
+        {
+            Id = "population", Dataset = "C01", Title = "Population", TitleIt = "Popolazione", Address = "https://list.example/p_20261224.csv", Publisher = "Ministry", License = "IODL-2.0", LandingPage = "https://list.example/",
+            AttemptedAt = Now, Reason = "timeout", Problem = "it took too long", Failures = 2, ReaderVersion = 1, ReadAt = Now.AddDays(-7), DataDate = new DateOnly(2026, 12, 17), Bytes = 11_000_000, ItemCount = 4, ItemsElsewhere = 1,
+            Municipalities = [new NationalCount("071020", "nursery", 1), new NationalCount("071020", "primary", 2), new NationalCount("071999", "primary", 1)],
+        };
+
+        var result = Build(Sources([], national: new NationalFile { Sources = [source] })); // it compares what it reads back
+
+        Assert.Contains("1 counts of national lists in municipalities that are not in the index", result.LeftOut);
+        Assert.Equal(["071020|population|nursery|1", "071020|population|primary|2"], Query("SELECT * FROM national_count"));
+        using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
+        {
+            using var drop = new SqliteCommand("DROP TABLE national_count; DROP TABLE national_source", connection);
+            drop.ExecuteNonQuery();
+        }
+
+        using var older = DatabaseReader.Open(DatabasePath);
+        Assert.Empty(DatabaseReader.National(older).Sources);
+    }
+
     private DatabaseResult Build(DatabaseSources sources) => DatabaseBuilder.Build(sources, DatabasePath, Now);
 
     private static DatabaseSources Sources(
@@ -265,7 +290,8 @@ public sealed class DatabaseTests : IDisposable
         MunicipalityDiscovery[]? discoveries = null,
         StateFile? links = null,
         ScoreHistory? history = null,
-        TransitFile? transit = null)
+        TransitFile? transit = null,
+        NationalFile? national = null)
     {
         var repository = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), records));
         return new DatabaseSources
@@ -275,6 +301,7 @@ public sealed class DatabaseTests : IDisposable
             Discoveries = new DiscoveryFile { Municipalities = [.. discoveries ?? []] },
             Links = links ?? new StateFile(),
             Transit = transit ?? new TransitFile(),
+            National = national ?? new NationalFile(),
             Scores = new ScoresFile { MethodVersion = "0.2", CatalogVersion = "test", GeneratedAt = Now, ReferenceDate = new DateOnly(2026, 12, 22), Municipalities = [] },
             History = history ?? new ScoreHistory(),
             SourceCommit = "abc123",

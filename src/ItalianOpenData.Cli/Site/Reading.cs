@@ -63,6 +63,9 @@ public enum DatasetState
     Unreadable = 'c',
 
     NotApplicable = '/',
+
+    /// <summary>The national list was read, and has none in this municipality.</summary>
+    NoneListed = '0',
 }
 
 /// <summary>Why something of a municipality could not be read, and who must act. The key is stable, for filters and links.</summary>
@@ -113,6 +116,9 @@ public sealed class Reading
     /// <summary>The official bus timetables with stops here, the ones still valid first.</summary>
     public IReadOnlyList<BusTimetables.Source> Buses { get; init; } = [];
 
+    /// <summary>The national lists that have something here.</summary>
+    public IReadOnlyList<NationalLists.Source> National { get; init; } = [];
+
     /// <summary>The best format of a dataset: GTFS when an official timetable is valid, whatever the municipality publishes.</summary>
     public string? BestFormat(DatasetScore d) => d.Id == BusTimetables.Dataset && _hasValidBuses ? "GTFS" : d.BestFormat;
 
@@ -125,17 +131,21 @@ public sealed class Reading
         var surveys = (input.Survey?.Municipalities ?? []).GroupBy(e => e.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
         var discoveries = (input.Discoveries?.Municipalities ?? []).GroupBy(d => d.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
         var buses = BusTimetables.ByMunicipality(input.Transit, input.Scores.ReferenceDate);
+        var national = new NationalLists.Answers(input.National);
         return input.Scores.Municipalities.ToDictionary(
             m => m.IstatCode,
-            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses[m.IstatCode].ToList(), input.Scores.ReferenceDate),
+            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses[m.IstatCode].ToList(), input.Scores.ReferenceDate, national),
             StringComparer.Ordinal);
     }
 
-    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default)
+    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null)
     {
         var findings = (discovery?.Datasets ?? []).GroupBy(d => d.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().Outcome, StringComparer.Ordinal);
         var hasValidBuses = buses?.Any(s => !s.IsExpired(today)) ?? false;
-        var states = m.Datasets.Select(d => d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
+        var lists = national?.Of(m.IstatCode) ?? [];
+        var states = m.Datasets.Select(d => lists.Any(s => s.List.Dataset == d.Id) ? DatasetState.Available
+            : national?.SaysNone(m.IstatCode, d.Id) == true ? DatasetState.NoneListed
+            : d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
             ? hasValidBuses ? DatasetState.Available : DatasetState.Expired
             : StateOf(d, findings.GetValueOrDefault(d.Id))).ToList();
         var all = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
@@ -197,6 +207,7 @@ public sealed class Reading
             Reasons = reasons,
             At = attempt?.At,
             Buses = buses ?? [],
+            National = lists,
             _hasValidBuses = hasValidBuses,
             Found = found,
             Expected = mandatory.Count,
@@ -289,6 +300,7 @@ public sealed class Reading
         DatasetState.SectionNotFound => L.T("section not found", "sezione non trovata"),
         DatasetState.Unreadable => L.T("not readable: the site is closed", "non leggibile: il sito è chiuso"),
         DatasetState.NotApplicable => L.T("does not apply", "non applicabile"),
+        DatasetState.NoneListed => L.T("none in the national list", "nessuna nell'elenco nazionale"),
         _ => L.T("not searched yet", "non ancora cercato"),
     };
 

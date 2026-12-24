@@ -3,6 +3,7 @@ using ItalianOpenData.Checks;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
+using ItalianOpenData.National;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Survey;
 using ItalianOpenData.Transit;
@@ -24,6 +25,8 @@ public sealed class DatabaseSources
     public required StateFile Links { get; init; }
 
     public TransitFile Transit { get; init; } = new();
+
+    public NationalFile National { get; init; } = new();
 
     public required ScoresFile Scores { get; init; }
 
@@ -174,6 +177,7 @@ public static class DatabaseBuilder
             WriteRecords(Table, sources.Repository, urls);
             WriteLinks(Table, sources.Links, urls, leftOut);
             WriteTransit(Table, sources.Transit, known, leftOut);
+            WriteNational(Table, sources.National, known, leftOut);
             WriteScores(Table, sources.Scores, known, leftOut);
             WriteRuns(Table("run", "id", "started_at", "finished_at", "source_commit"), sources.Runs);
             WriteSteps(Table("run_step", "run_id", "step", "started_at", "finished_at", "due", "done", "failed", "left_alone"), sources.Steps);
@@ -403,6 +407,34 @@ public static class DatabaseBuilder
         }
 
         Note(leftOut, missing, "links that no record or discovery lists any more");
+    }
+
+    private static void WriteNational(TableFactory table, NationalFile national, HashSet<string> known, List<string> leftOut)
+    {
+        var source = table(
+            "national_source", "id", "dataset_id", "title", "title_it", "address", "publisher", "license", "landing_page", "attempted_at", "reason", "problem",
+            "failures", "reader_version", "read_at", "data_date", "bytes", "item_count", "items_elsewhere");
+        var count = table("national_count", "istat_code", "source_id", "kind", "item_count");
+        var missing = 0;
+        foreach (var s in national.Sources)
+        {
+            source.Add(
+                s.Id, s.Dataset, s.Title, s.TitleIt, s.Address, s.Publisher, s.License, s.LandingPage, s.AttemptedAt, s.Reason, s.Problem,
+                s.Failures, s.ReaderVersion, s.ReadAt, s.DataDate, s.Bytes, s.ItemCount, s.ItemsElsewhere);
+            foreach (var c in s.Municipalities)
+            {
+                if (known.Contains(c.IstatCode))
+                {
+                    count.Add(c.IstatCode, s.Id, c.Kind, c.Count);
+                }
+                else
+                {
+                    missing++;
+                }
+            }
+        }
+
+        Note(leftOut, missing, "counts of national lists in municipalities that are not in the index");
     }
 
     private static void WriteTransit(TableFactory table, TransitFile transit, HashSet<string> known, List<string> leftOut)

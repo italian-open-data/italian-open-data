@@ -75,7 +75,7 @@ changes, whom it helps, and whether it holds personal data (if so, it stays out)
 - *Already in the catalog:* waste collection, municipal facilities, parking and restricted traffic zones,
   defibrillators, events, Wi-Fi, markets (B03–B09); population, accounts, SIOPE payments, urban waste, public
   contracts, funded projects, election results, land use (C01–C09).
-- *New candidates, to verify:* public competitions, schools, pharmacies and health services, air quality, landslide
+- *New candidates, to verify:* public competitions, health services, air quality, landslide
   and flood risk, places of culture, charging points for electric vehicles.
 
 **The study was done on 2026-12-24:** [How much public data can a municipality give?](DATA-STUDY.md) In short: 95 mandatory
@@ -109,7 +109,7 @@ plus the local services.
 | Assets and companies | Real estate (A08), rents (A16), companies (A17) | The other controlled bodies |
 | Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
 | Checks | Anti-corruption report (A18) | Transparency check, auditors' reports, Court of Auditors, access requests, catalogue of data |
-| Local services | Buses (B01) | Waste, pharmacies, schools and the others of category B; see the study for who holds them |
+| Local services | Buses (B01), pharmacies (C10), schools (C11) | Waste and the others of category B; see the study for who holds them |
 
 Apart from these: the yearly report on traffic fines (mandatory, no fixed place) and public contracts (national database).
 
@@ -160,7 +160,10 @@ Each step is measured before the next one starts.
       not answer (nearly all on two servers) and 1% are broken. About 14 new links for each municipality, some 50,000 in all.
       A municipality not read again yet is judged only on the data already looked for.
    2. *Open national sources:* pharmacies and schools, then waste, elections, population, staff accounts. One reading covers
-      every municipality, closed sites included.
+      every municipality, closed sites included. **Pharmacies and schools done on 24 December 2026** (`iod national`,
+      [STORAGE.md](STORAGE.md#national-lists)): 20,783 pharmacies and dispensaries in 7,148 municipalities and 50,176 school
+      places in 6,885. Every item found its municipality, thanks to a table of 161 old codes that the next sources can use
+      too. It costs 27 MB, and only when a new edition is out: every week for the pharmacies, once a year for the schools.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, service charter, procedures, statute,
       organisation chart and the rest of the table.
    4. *Those that need rules first:* job competitions (never ranking lists), non-permanent staff, traffic fines, waste

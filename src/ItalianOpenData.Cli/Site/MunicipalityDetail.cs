@@ -62,7 +62,8 @@ public static class MunicipalityDetail
                 var record = entry?.Datasets.GetValueOrDefault(d.Id) is { } r && !DatabaseBuilder.IsTemplate(r) ? r : null; // nobody has filled a template in
                 w.WriteStartObject();
                 w.WriteString("id", d.Id);
-                w.WriteString("status", d.Status);
+                var lists = reading.National.Where(s => s.List.Dataset == d.Id).ToList();
+                w.WriteString("status", lists.Count > 0 ? "published" : reading.States[place] == DatasetState.NoneListed ? "not_applicable" : d.Status);
                 w.WriteString("frequency", d.Frequency);
                 w.WriteString("priority", d.Priority);
                 w.WriteString("holder", d.Holder);
@@ -94,6 +95,11 @@ public static class MunicipalityDetail
                     Record(w, record, input.State);
                 }
 
+                if (lists.Count > 0)
+                {
+                    National(w, lists);
+                }
+
                 w.WriteEndObject();
             }
 
@@ -102,6 +108,32 @@ public static class MunicipalityDetail
         }
 
         return stream.ToArray();
+    }
+
+    /// <summary>How many the national lists have here, by kind, and where the lists are.</summary>
+    private static void National(Utf8JsonWriter w, List<NationalLists.Source> lists)
+    {
+        w.WriteStartArray("national");
+        foreach (var (list, counts) in lists)
+        {
+            w.WriteStartObject();
+            w.WriteString("title", L.It ? list.TitleIt ?? list.Title : list.Title);
+            w.WriteString("publisher", list.Publisher);
+            Text(w, "date", list.DataDate?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
+            w.WriteString("page", list.LandingPage);
+            w.WriteString("url", list.Address);
+            Text(w, "license", list.License);
+            w.WriteStartObject("counts");
+            foreach (var count in counts)
+            {
+                w.WriteNumber(count.Kind, count.Count);
+            }
+
+            w.WriteEndObject();
+            w.WriteEndObject();
+        }
+
+        w.WriteEndArray();
     }
 
     /// <summary>What the program found in the section of the site.</summary>
@@ -390,7 +422,7 @@ public static class MunicipalityDetail
         if(d.notes)out.push(el('p','note',d.notes));return out};
         const body=d=>{const facts=[[W.latest,d.latest],[W.expected,d.expected],[W.format,d.best_format]].filter(f=>f[1]).flatMap((f,i)=>[(i?' · ':'')+f[0]+': ',i?f[1]:el('b','',f[1])]);
         const b=el('div','body',el('p','note',[T.others[d.id],word(T.frequency,d.frequency),word(T.priority,d.priority),W.held+': '+word(T.holder,d.holder)].filter(Boolean).join(' · ')));
-        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));if(!d.search&&!d.editions)b.append(el('p','empty',W.no_record));return b};
+        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title+': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0)),' · ',link(n.page,n.publisher),n.date?small(' '+n.date):''));if(!d.search&&!d.editions&&!d.national)b.append(el('p','empty',W.no_record));return b};
         // A dataset is drawn when it is opened: a municipality can have hundreds of files.
         const row=d=>{const e=el('details','',el('summary','',el('b','',d.id),' '+(T.titles[d.id]??'')+' ',badge(d.status),d.verified_by===T.program?el('span','badge st-machine',W.review):'',d.score===undefined?'':small(' '+W.score+' '+number(d.score,1))));
         e.id=d.id;e.addEventListener('toggle',()=>{if(e.open&&!e.querySelector('.body'))e.append(body(d))});return e};

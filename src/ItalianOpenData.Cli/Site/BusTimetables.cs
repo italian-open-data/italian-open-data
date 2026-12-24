@@ -36,6 +36,7 @@ public static class BusTimetables
     public static string WhereServicesComeFrom(SitePages.Inputs input) => AreIndexed(input)
         ? L.T("Buses come from the official timetables of operators, municipalities and regions. Waste, parking and the other local services were searched by hand, in a few municipalities only.",
             "Gli autobus vengono dagli orari ufficiali di aziende, comuni e regioni. Rifiuti, parcheggi e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.")
+            + (NationalLists.AreIndexed(input) ? L.T(" Pharmacies and schools come from the national lists of the ministries.", " Farmacie e scuole vengono dagli elenchi nazionali dei ministeri.") : "")
         : L.T("Transport, waste and the other local services were searched by hand, in a few municipalities only.",
             "Trasporti, rifiuti e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.");
 

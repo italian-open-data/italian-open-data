@@ -22,6 +22,7 @@ public sealed class MunicipalityMap
 
     private readonly List<Area> _areas = [];
     private readonly Dictionary<(int, int), List<Area>> _cells = [];
+    private readonly Dictionary<string, string> _cadastral = new(StringComparer.Ordinal);
 
     private sealed record Area(string IstatCode, List<double[]> Rings); // longitude, latitude, longitude…
 
@@ -36,13 +37,18 @@ public sealed class MunicipalityMap
             using var json = JsonDocument.Parse(geoJson);
             foreach (var feature in json.RootElement.GetProperty("features").EnumerateArray())
             {
-                var code = feature.GetProperty("properties").GetProperty("com_istat_code").GetString();
+                var properties = feature.GetProperty("properties");
+                var code = properties.GetProperty("com_istat_code").GetString();
                 var geometry = feature.GetProperty("geometry");
                 var coordinates = geometry.GetProperty("coordinates");
                 var polygons = geometry.GetProperty("type").GetString() == "Polygon" ? [coordinates] : coordinates.EnumerateArray().ToArray();
                 map.Add(new Area(
                     code is { Length: 6 } ? code : throw new InvalidDataException($"'{code}' is not the code of a municipality"),
                     polygons.SelectMany(p => p.EnumerateArray()).Select(Ring).ToList()));
+                if (properties.TryGetProperty("com_catasto_code", out var cadastral) && cadastral.GetString() is { Length: > 0 } key)
+                {
+                    map._cadastral[key] = code;
+                }
             }
         }
         catch (Exception ex) when (ex is JsonException or KeyNotFoundException or InvalidOperationException)
@@ -54,6 +60,9 @@ public sealed class MunicipalityMap
 
         static double[] Ring(JsonElement ring) => ring.EnumerateArray().SelectMany(point => new[] { point[0].GetDouble(), point[1].GetDouble() }).ToArray();
     }
+
+    /// <summary>The ISTAT code of the municipality with this cadastral code ("C514"), the one of the tax numbers; null when there is none.</summary>
+    public string? OfCadastralCode(string code) => _cadastral.GetValueOrDefault(code);
 
     /// <summary>The ISTAT code of the municipality of a point; null outside all of them.</summary>
     public string? Find(double latitude, double longitude)

@@ -35,13 +35,15 @@ public static class DatasetNames
         ["B07"] = ("Events", "Eventi"),
         ["B08"] = ("Wi-Fi", "Wi-Fi"),
         ["B09"] = ("Markets", "Mercati"),
+        ["C10"] = ("Pharmacies", "Farmacie"),
+        ["C11"] = ("Schools", "Scuole"),
     };
 
     /// <summary>
     /// Whether the dataset has its place, there or not, in every municipality: what the municipality is expected to
-    /// publish. What other bodies hold (category C) gets one when somebody starts to look for it.
+    /// publish. What other bodies hold (category C) gets one, and a name above, when we start to look for it.
     /// </summary>
-    public static bool HasPlace(DatasetScore d) => d.Holder == "municipality";
+    public static bool HasPlace(DatasetScore d) => d.Holder == "municipality" || Known.ContainsKey(d.Id);
 
     /// <summary>Whether the law asks every municipality for it (category A); the others are services, published by choice.</summary>
     public static bool IsMandatory(DatasetScore d) => d.Category == "A";

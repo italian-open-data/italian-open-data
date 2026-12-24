@@ -1,0 +1,207 @@
+using System.Collections.Concurrent;
+using System.Globalization;
+using System.Text;
+using ItalianOpenData.Util;
+using ItalianOpenData.Web;
+using ItalianOpenData.Yaml;
+
+namespace ItalianOpenData.National;
+
+/// <summary>
+/// Reads the national lists that are due: finds the latest edition, opens it once, counts what each municipality has, and
+/// throws it away. An edition already read is not downloaded again. What cannot be read keeps what was known, with the reason.
+/// </summary>
+/// <param name="places">How to give an item to a municipality; asked for only when a list is opened. Null: not to be had now.</param>
+public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?>> places, Func<DateTimeOffset> clock, TextWriter log)
+{
+    /// <summary>The largest file today, the state schools, is 13 MB.</summary>
+    private const int MaxBytes = 200 * 1024 * 1024;
+
+    private readonly ConcurrentDictionary<Uri, Task<WebPage>> _pages = new();
+
+    /// <summary>The lists to read now: as everything else in the index, plus the ones whose entry in the catalog changed.</summary>
+    public static List<NationalSource> Due(NationalCatalog catalog, NationalFile known, TimeSpan maxAge, DateTimeOffset now)
+    {
+        var states = known.Sources.ToDictionary(s => s.Id, StringComparer.Ordinal);
+        return Rotation.Select(
+            catalog.Sources,
+            s => states.GetValueOrDefault(s.Id) is { } state && state.ReaderVersion == NationalReaders.Version && Edition(s, state.Address) is not null
+                ? new Attempt(state.AttemptedAt, Reasons.Parse(state.Reason), state.Failures)
+                : null,
+            s => s.Id,
+            maxAge,
+            now);
+    }
+
+    /// <summary>The new readings in place of the old ones; what left the catalog leaves the index too.</summary>
+    public static NationalFile Merge(NationalCatalog catalog, NationalFile known, IEnumerable<NationalSourceState> read)
+    {
+        var states = known.Sources.ToDictionary(s => s.Id, StringComparer.Ordinal);
+        foreach (var state in read)
+        {
+            states[state.Id] = state;
+        }
+
+        return new NationalFile
+        {
+            Sources = catalog.Sources.Where(s => states.ContainsKey(s.Id)).Select(s => Described(states[s.Id], s)).OrderBy(s => s.Id, StringComparer.Ordinal).ToList(),
+        };
+    }
+
+    /// <summary>Reads these lists, one after the other: they are few, on two or three servers.</summary>
+    public async Task<IReadOnlyList<NationalSourceState>> RunAsync(IReadOnlyList<NationalSource> sources, NationalFile known, Func<bool> stop, CancellationToken cancellationToken)
+    {
+        var results = new List<NationalSourceState>();
+        foreach (var source in sources)
+        {
+            if (stop())
+            {
+                break;
+            }
+
+            var before = known.Sources.Find(s => s.Id == source.Id);
+            if (await ReadAsync(source, before, cancellationToken) is not { } state)
+            {
+                log.WriteLine($"national: {source.Id}: not read, the boundaries of the municipalities did not arrive");
+                continue;
+            }
+
+            results.Add(state);
+            log.WriteLine($"national: {source.Id}: " + (state.Problem is not null ? $"{state.Reason}: {state.Problem}"
+                : state.ReadAt == before?.ReadAt && before is not null ? $"the edition of {state.DataDate:yyyy-MM-dd} is still the latest"
+                : $"{state.ItemCount} items in {state.Municipalities.DistinctBy(m => m.IstatCode).Count()} municipalities, data of {state.DataDate:yyyy-MM-dd}{(state.ItemsElsewhere > 0 ? $"; {state.ItemsElsewhere} in no municipality of the index" : "")}"));
+        }
+
+        return results;
+    }
+
+    /// <summary>Null when it could not even be tried, for a reason that is not the publisher's.</summary>
+    private async Task<NationalSourceState?> ReadAsync(NationalSource source, NationalSourceState? before, CancellationToken cancellationToken)
+    {
+        var page = await _pages.GetOrAdd(source.VersionPage, url => web.GetAsync(url, cancellationToken)); // the same for the four lists of schools
+        if (!page.Ok)
+        {
+            return Failed(Reasons.OfRequest(page.Status, page.Problem), page.Problem);
+        }
+
+        // The pages list the past editions too, in an order of their own. A name begins with the year, and ends with the day.
+        if (source.VersionPattern.Matches(page.Html ?? string.Empty).Select(m => m.Groups[1].Value).Max(StringComparer.Ordinal) is not { Length: > 0 } version)
+        {
+            return Failed(Reason.Unreadable, "the publisher's page names no edition");
+        }
+
+        if (version.Length < 8 || !DateOnly.TryParseExact(version[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day))
+        {
+            return Failed(Reason.Unreadable, $"the name of the edition, '{version}', does not end with a day");
+        }
+
+        var address = source.Address.Replace(NationalSource.VersionMark, Uri.EscapeDataString(version), StringComparison.Ordinal);
+        if (before is { ReadAt: not null } && before.Address == address && before.DataDate == day && before.ReaderVersion == NationalReaders.Version)
+        {
+            return Described(before with { AttemptedAt = clock(), Reason = null, Problem = null, Failures = 0 }, source);
+        }
+
+        if (await places() is not { } where)
+        {
+            return null;
+        }
+
+        var file = await web.DownloadAsync(new Uri(address), MaxBytes, cancellationToken);
+        if (!file.Ok)
+        {
+            var reason = Reasons.OfRequest(file.Status, file.Problem);
+            return Failed(reason == Reason.Unreachable && file.Status == 200 ? Reason.Unreadable : reason, file.Problem); // too large
+        }
+
+        try
+        {
+            using var text = new StreamReader(new MemoryStream(file.Content!, writable: false), Encoding.UTF8);
+            var (counts, items, elsewhere) = Count(NationalReaders.Read(source.Reader, text, DateOnly.FromDateTime(clock().UtcDateTime)), where);
+            if (items == 0 || items - elsewhere < (before?.ItemCount - before?.ItemsElsewhere) / 2)
+            {
+                return Failed(Reason.Unreadable, $"the file holds {items - elsewhere} items in our municipalities, less than half of the edition before: it may be cut short"); // kept until it is whole again
+            }
+
+            return Described(
+                new NationalSourceState
+                {
+                    Id = source.Id,
+                    Dataset = source.Dataset,
+                    Title = source.Title,
+                    Address = address,
+                    Publisher = source.Publisher,
+                    LandingPage = source.LandingPage,
+                    AttemptedAt = clock(),
+                    ReaderVersion = NationalReaders.Version,
+                    ReadAt = clock(),
+                    DataDate = day,
+                    Bytes = file.Content!.Length,
+                    ItemCount = items,
+                    ItemsElsewhere = elsewhere,
+                    Municipalities = counts,
+                },
+                source);
+        }
+        catch (InvalidDataException ex)
+        {
+            return Failed(Reason.Unreadable, ex.Message);
+        }
+
+        NationalSourceState Failed(Reason reason, string? problem) => Described(
+            (before ?? new NationalSourceState { Id = source.Id, Dataset = source.Dataset, Title = source.Title, Address = source.Address, Publisher = source.Publisher, LandingPage = source.LandingPage, AttemptedAt = default }) with
+            {
+                AttemptedAt = clock(),
+                ReaderVersion = NationalReaders.Version,
+                Reason = Reasons.ToText(reason),
+                Problem = problem ?? "unknown",
+                Failures = (before?.Failures ?? 0) + 1,
+            },
+            source);
+    }
+
+    /// <summary>How many items of each kind a municipality has; how many there are in all, and how many are in none.</summary>
+    internal static (List<NationalCount> Counts, int Items, int Elsewhere) Count(IEnumerable<NationalItem> items, NationalPlaces places)
+    {
+        var seen = new HashSet<(string?, string, string)>();
+        var counts = new Dictionary<(string Istat, string Kind), int>();
+        var elsewhere = 0;
+        foreach (var item in items)
+        {
+            var place = places.Find(item);
+            if (!seen.Add((place ?? item.IstatCode ?? item.CadastralCode, item.Kind, item.Key)))
+            {
+                continue;
+            }
+
+            if (place is null)
+            {
+                elsewhere++;
+            }
+            else
+            {
+                counts[(place, item.Kind)] = counts.GetValueOrDefault((place, item.Kind)) + 1;
+            }
+        }
+
+        return (counts.Select(c => new NationalCount(c.Key.Istat, c.Key.Kind, c.Value)).OrderBy(c => c.IstatCode, StringComparer.Ordinal).ThenBy(c => c.Kind, StringComparer.Ordinal).ToList(), seen.Count, elsewhere);
+    }
+
+    /// <summary>With what the catalog says today, even when the file is not due.</summary>
+    private static NationalSourceState Described(NationalSourceState state, NationalSource source) => state with
+    {
+        Dataset = source.Dataset,
+        Title = source.Title,
+        TitleIt = source.TitleIt,
+        Publisher = source.Publisher,
+        License = source.License,
+        LandingPage = source.LandingPage,
+    };
+
+    /// <summary>The part of an address that names its edition; null when it is not an address of this source.</summary>
+    private static string? Edition(NationalSource source, string address)
+    {
+        var parts = source.Address.Split(NationalSource.VersionMark, 2);
+        return address.Length >= parts[0].Length + parts[1].Length && address.StartsWith(parts[0], StringComparison.Ordinal) && address.EndsWith(parts[1], StringComparison.Ordinal)
+            ? address[parts[0].Length..^parts[1].Length] : null;
+    }
+}

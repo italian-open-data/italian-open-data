@@ -209,8 +209,8 @@ public static class MunicipalitiesPage
         const el=(tag,css,text)=>{const e=document.createElement(tag);if(css)e.className=css;if(text!==undefined)e.textContent=text;return e};
         const cell=(css,...children)=>{const td=el('td',css);td.append(...children);return td};
         const themes=D.themes.map(t=>({id:t[0],name:t[1],about:t[2],optional:t[3]==='1',places:t[4].split(',').map(Number)}));
-        // The same count as Themes.Count: "n" is looked for and not found, "/" does not apply, "-" was not looked for yet.
-        const tally=(r,t)=>{const s=t.places.map(p=>r.states[p]).filter(c=>!'/-'.includes(c)),open=s.filter(c=>c==='o').length,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length;
+        // The same count as Themes.Count: "n" is looked for and not found, "/" does not apply, "0" has none in the national list, "-" was not looked for yet.
+        const tally=(r,t)=>{const s=t.places.map(p=>r.states[p]).filter(c=>!'/-0'.includes(c)),open=s.filter(c=>c==='o').length,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length;
         return{open,total:s.length,unknown:s.length-found-missing,nothing:!found&&!missing,css:s.length&&open===s.length?'full':open?'part':found?'closed':'none'}};
         const tile=(r,t)=>{const c=tally(r,t),b=el('button','th tile '+c.css+(t.optional?' opt':'')),i=el('i','i i-'+t.id);b.type='button';i.setAttribute('aria-hidden','true');
         b.append(i,el('b','',c.nothing?'–':t.optional?c.open:c.open+'/'+c.total));

@@ -4,7 +4,8 @@ namespace ItalianOpenData.Transit;
 /// Reads a CSV file one row at a time without making a text of each field: the stop times of a region are tens of
 /// millions of them. A quote opens a quoted field only at its start; spaces around a field are dropped.
 /// </summary>
-internal sealed class CsvRows(TextReader reader)
+/// <param name="separator">What stands between two fields: some publishers use a semicolon.</param>
+internal sealed class CsvRows(TextReader reader, char separator = ',')
 {
     /// <summary>A row longer than this has an unclosed quote: the file is broken.</summary>
     private const int MaxRow = 1 << 20;
@@ -60,7 +61,7 @@ internal sealed class CsvRows(TextReader reader)
                     quoted = false;
                 }
             }
-            else if (c == ',')
+            else if (c == separator)
             {
                 _ends.Add(_used);
                 (started, begun) = (false, true);

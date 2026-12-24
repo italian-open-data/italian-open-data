@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Italian Open Data - national sources",
+  "description": "catalog/national-sources.yaml: the official lists that `iod national` reads, one file for every municipality.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "sources"],
+  "properties": {
+    "version": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "dataset", "reader", "title", "address", "version_page", "version_pattern", "publisher", "landing_page"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "dataset": { "type": "string", "pattern": "^[A-Z][0-9]{2}$", "description": "The dataset of catalog/expected.yaml it answers to." },
+          "reader": { "enum": ["pharmacies", "schools"] },
+          "title": { "type": "string" },
+          "title_it": { "type": "string" },
+          "address": { "type": "string", "pattern": "^https://.*\\{version\\}", "description": "The file. {version} stands for the latest edition named in version_page." },
+          "version_page": { "type": "string", "format": "uri", "description": "The publisher's page that lists the editions." },
+          "version_pattern": { "type": "string", "description": "Regular expression: its first group is the name of an edition, which ends with the day of the data (20261224)." },
+          "publisher": { "type": "string" },
+          "license": { "type": "string", "description": "As the publisher states it; left out when none was found." },
+          "landing_page": { "type": "string", "format": "uri", "description": "The publisher's page about the data." }
+        }
+      }
+    }
+  }
+}

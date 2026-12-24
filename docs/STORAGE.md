@@ -40,7 +40,7 @@ no limit on total size or traffic, and old versions can be deleted.
 ## The update
 
 1. Download the latest database; check its SHA-256 and the version of its schema.
-2. Survey, discover, apply, read the bus timetables, check the links: only what is due. Each command reads the whole database, with the catalog
+2. Survey, discover, apply, read the bus timetables and the national lists, check the links: only what is due. Each command reads the whole database, with the catalog
    and the corrections from git; adds what it learned; computes the scores again; writes the changes in `change`; and
    replaces the file with a new one, read back and checked. It takes about 30 seconds, and any version saved is complete.
 3. Check the new version against the published one (below), then publish it.
@@ -149,6 +149,7 @@ comment on every table that needs one. The program builds the database from that
 | `record`, `record_file` | The records: what the index says, corrections included, and the files to check |
 | `link` | The last check of each link |
 | `transit_feed`, `transit_service` | The official bus timetables, and what each has in each municipality |
+| `national_source`, `national_count` | The national lists, and how many pharmacies and schools each has in each municipality |
 | `score`, `municipality_score` | The scores, computed again at every update |
 | `score_history`, `change` | The history: only what changed |
 
@@ -184,6 +185,25 @@ sources only, counts what they cover and throws them away. The database keeps th
 
 Boundaries: ISTAT, 2026 edition, distributed by [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy)
 under CC BY 4.0. They are downloaded when a timetable is due, and not kept.
+
+### National lists
+
+`iod national` opens the lists of [`catalog/national-sources.yaml`](../catalog/national-sources.yaml), each kept by a ministry for
+the whole country, counts what each municipality has and throws them away. One reading covers every municipality, the ones
+whose site is closed included. An edition already read is not downloaded again.
+
+- **Pharmacies**: the ones open today. *Dispensary* is a smaller point that depends on a pharmacy.
+- **Schools**: the places with lessons, counted level by level; two schools of the same level at the same address count once.
+  Offices, and schools inside hospitals and prisons, are left out. The nursery schools run by the provinces of Trento and
+  Bolzano are in no list of the ministry.
+- **No row**, for a list with a `read_at`, means that the list has none there. Two municipalities born from a part of another,
+  Mappano and Misiliscemi, are the exception: a list can still count theirs with the one they left.
+- **Old codes**: the ministries go on using codes that changed or municipalities that merged.
+  [`catalog/former-codes.yaml`](../catalog/former-codes.yaml) says which municipality they are today. `items_elsewhere` counts
+  what found no place.
+- **People**: the files also have names and tax numbers. The program never looks at those columns.
+- After a failure, or a file with less than half of what the edition before had, the last good reading stays.
+- They have no score, and `change` does not follow them.
 
 ### Versions of the schema
 

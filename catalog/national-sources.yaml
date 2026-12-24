@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/national-sources.schema.json
+# The national lists that `iod national` reads: one file that covers every municipality, kept by who has the data.
+#
+# Official sources only, and nothing is copied: each file is opened, counted municipality by municipality, and thrown
+# away (docs/STORAGE.md, "National sources"). It works for the municipalities whose site is closed to programs, too.
+#
+#   id:              fixed: the database refers to it
+#   dataset:         the dataset of catalog/expected.yaml it answers to
+#   reader:          how the file is read (National/NationalReaders.cs): pharmacies or schools
+#   title, title_it: what the list holds, for the site
+#   address:         the file. {version} stands for the latest edition named in version_page
+#   version_page, version_pattern:  the publisher's page that lists the editions, and the regular expression whose
+#                    first group is the name of one. It ends with the day of the data, as in 20261224
+#   publisher, license, landing_page:  as the publisher states them
+#
+# To try one: `iod national <id>`.
+version: "0.1"
+sources:
+  - id: pharmacies
+    dataset: C10
+    reader: pharmacies
+    title: Pharmacies
+    title_it: Farmacie
+    address: https://www.dati.salute.gov.it/sites/default/files/opendata/FRM_FARMA_5_{version}.csv
+    version_page: https://www.dati.salute.gov.it/it/dataset/farmacie/
+    version_pattern: 'FRM_FARMA_5_(\d{8})\.csv'
+    publisher: Ministero della Salute
+    license: IODL-2.0
+    landing_page: https://www.dati.salute.gov.it/it/dataset/farmacie/
+
+  # The Ministry of Education keeps four lists: state and private schools; and, apart, the ones of Valle d'Aosta, Trento and Bolzano.
+  - id: schools-state
+    dataset: C11
+    reader: schools
+    title: State schools
+    title_it: Scuole statali
+    address: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT{version}.csv
+    version_page: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Scuole
+    version_pattern: 'SCUANAGRAFESTAT(\d{14})\.csv'
+    publisher: Ministero dell'Istruzione e del Merito
+    license: IODL-2.0
+    landing_page: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0400SCUANAGRAFESTAT
+  - id: schools-private
+    dataset: C11
+    reader: schools
+    title: Private schools with equal status
+    title_it: Scuole paritarie
+    address: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFEPAR{version}.csv
+    version_page: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Scuole
+    version_pattern: 'SCUANAGRAFEPAR(\d{14})\.csv'
+    publisher: Ministero dell'Istruzione e del Merito
+    license: IODL-2.0
+    landing_page: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0410SCUANAGRAFEPAR
+  - id: schools-state-autonomous
+    dataset: C11
+    reader: schools
+    title: Public schools
+    title_it: Scuole pubbliche
+    address: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAAUTSTAT{version}.csv
+    version_page: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Scuole
+    version_pattern: 'SCUANAAUTSTAT(\d{14})\.csv'
+    publisher: Ministero dell'Istruzione e del Merito
+    license: IODL-2.0
+    landing_page: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0420SCUANAAUTSTAT
+  - id: schools-private-autonomous
+    dataset: C11
+    reader: schools
+    title: Private schools with equal status
+    title_it: Scuole paritarie
+    address: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAAUTPAR{version}.csv
+    version_page: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Scuole
+    version_pattern: 'SCUANAAUTPAR(\d{14})\.csv'
+    publisher: Ministero dell'Istruzione e del Merito
+    license: IODL-2.0
+    landing_page: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0430SCUANAAUTPAR

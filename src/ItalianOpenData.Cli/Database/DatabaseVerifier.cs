@@ -79,6 +79,15 @@ public static class DatabaseVerifier
             }),
             Part(async differences =>
             {
+                var database = await Read(DatabaseReader.National);
+                Compare(
+                    differences, "national source",
+                    sources.National.Sources.Select(s => (s.Id, s with { Municipalities = s.Municipalities.Where(c => known.Contains(c.IstatCode)).ToList() })),
+                    database.Sources.Select(s => (s.Id, s)),
+                    AppJsonContext.Default.NationalSourceState);
+            }),
+            Part(async differences =>
+            {
                 // The scores as they are written.
                 var database = await Read(c => DatabaseReader.Scores(c).ToList());
                 Compare(

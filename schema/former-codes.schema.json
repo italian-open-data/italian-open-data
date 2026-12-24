@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Italian Open Data - former ISTAT codes",
+  "description": "catalog/former-codes.yaml: the codes no longer in use that a national list can still have, and the municipality of today.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["municipalities"],
+  "properties": {
+    "municipalities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "name", "into"],
+        "properties": {
+          "code": { "type": "string", "pattern": "^[0-9]{6}$" },
+          "name": { "type": "string", "description": "The municipality the code was of." },
+          "into": { "type": "string", "pattern": "^[0-9]{6}$" }
+        }
+      }
+    }
+  }
+}

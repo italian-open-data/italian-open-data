@@ -215,7 +215,7 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
   tutto e chi deve agire; ricerca e filtri per regione, esito, dato, motivo e dimensione;
 - **una pagina riassuntiva per regione**: i sei gruppi, provincia per provincia, i dati che si aprono e quelli che
   mancano, e perché non si legge il resto;
-- **una pagina per comune**: i suoi orari ufficiali degli autobus, e ogni dataset con le sue edizioni, i file e l'esito dell'ultimo controllo
+- **una pagina per comune**: i suoi orari ufficiali degli autobus, le farmacie e le scuole dagli elenchi nazionali, e ogni dataset con le sue edizioni, i file e l'esito dell'ultimo controllo
   di ogni link; le schede proposte dagli adattatori e non ancora riviste sono segnate *to review*;
 - **le classifiche** (nascoste dal 2026-12-24, vedi traguardo 6 della [roadmap](ROADMAP.md)): il punteggio di categoria A dei comuni letti per intero, una classifica per
   classe dimensionale, dove si perdono i punti, i formati e i buoni esempi (regole in
@@ -262,6 +262,7 @@ C# su **.NET 10 (LTS)**, pubblicato con **Native AOT** come binario unico `linux
 | `iod discover` | legge le sezioni di trasparenza dei comuni con un adattatore e tiene ciò che trova come proposte |
 | `iod apply` | trasforma le proposte in schede (`verified_by: iod-discover`); non tocca mai ciò che le persone hanno scritto in `corrections/` |
 | `iod transit` | apre gli orari ufficiali degli autobus di `catalog/transit-feeds.yaml` e conta fermate e linee in ogni comune; non conserva nessun orario |
+| `iod national` | apre gli elenchi nazionali di `catalog/national-sources.yaml` e conta che cosa ha ogni comune, oggi farmacie e scuole; non conserva nessun elenco |
 | `iod extract` · `iod compare` | copia pochi comuni in un database piccolo, per provare qualcosa; confronta due database |
 
 Solo librerie compatibili con AOT: il modello a nodi di YamlDotNet (niente reflection),
@@ -277,7 +278,7 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 
 | Workflow | Quando | Cosa fa |
 |---|---|---|
-| `update.yml` | ogni ora al minuto 17 (GitHub ne fa partire solo alcuni) + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` due volte, `iod run --max-age 7 --max-age-stable 30 --budget 40` → pubblica il database dopo ogni passo lungo e il sito alla fine, solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
+| `update.yml` | ogni ora al minuto 17 (GitHub ne fa partire solo alcuni) + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod national --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-stable 30 --budget 40` due volte, `iod run --max-age 7 --max-age-stable 30 --budget 40` → pubblica il database dopo ogni passo lungo e il sito alla fine, solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
 | `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate`, e una prova sul database pubblicato |
 | `site.yml` | a ogni push su `main` che cambia codice, catalogo o correzioni + avvio manuale | `iod site` → pubblica il sito, dall'ultimo database (nessuna richiesta ai siti dei comuni) |
 

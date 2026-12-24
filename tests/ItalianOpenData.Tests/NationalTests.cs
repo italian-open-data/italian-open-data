@@ -1,0 +1,217 @@
+using System.Net;
+using System.Text;
+using ItalianOpenData.Checks;
+using ItalianOpenData.Loading;
+using ItalianOpenData.Model;
+using ItalianOpenData.National;
+using ItalianOpenData.Scoring;
+using ItalianOpenData.Site;
+using ItalianOpenData.Transit;
+using ItalianOpenData.Web;
+using ItalianOpenData.Yaml;
+
+namespace ItalianOpenData.Tests;
+
+public class NationalTests
+{
+    private static readonly DateTimeOffset Now = new(2026, 12, 24, 9, 0, 0, TimeSpan.Zero);
+    private static readonly DateOnly Today = new(2026, 12, 24);
+
+    /// <summary>001001 west of longitude 10.1 and 001002 east of it; 001003 is no longer a municipality.</summary>
+    private const string Boundaries = """
+        {"type":"FeatureCollection","features":[
+          {"type":"Feature","properties":{"com_istat_code":"001001","com_catasto_code":"A001"},"geometry":{"type":"Polygon","coordinates":[[[10.0,45.0],[10.1,45.0],[10.1,45.1],[10.0,45.1],[10.0,45.0]]]}},
+          {"type":"Feature","properties":{"com_istat_code":"001002","com_catasto_code":"A002"},"geometry":{"type":"Polygon","coordinates":[[[10.1,45.0],[10.2,45.0],[10.2,45.1],[10.1,45.1],[10.1,45.0]]]}},
+          {"type":"Feature","properties":{"com_istat_code":"001003","com_catasto_code":"A003"},"geometry":{"type":"Polygon","coordinates":[[[11.0,45.0],[11.1,45.0],[11.1,45.1],[11.0,45.1],[11.0,45.0]]]}}
+        ]}
+        """;
+
+    private static readonly NationalPlaces Places = new([("001001", "Uno"), ("001002", "Due")], new Dictionary<string, string> { ["001003"] = "001002" }, MunicipalityMap.Parse(Encoding.UTF8.GetBytes(Boundaries)));
+
+    private const string PharmacyHeader = "cod_farmacia;indirizzo;cod_comune;comune;data_inizio_validita;data_fine_validita;descrizione_tipologia;latitudine;longitudine";
+
+    private static readonly string Pharmacies = string.Join('\n', PharmacyHeader,
+        "1;\"VIA ROMA; 1\";001001;UNO;01/01/2010;-;Ordinaria;45,05;10,05",
+        "2;VIA A;001001;UNO;01/01/2010;31/12/2020;Ordinaria;45,05;10,05", // closed
+        "2;VIA B;001001;UNO;01/01/2021;-;Ordinaria;45,05;10,05",
+        "3;VIA C;001001;UNO;01/01/2027;-;Ordinaria;45,05;10,05", // opens next year
+        "4;VIA D;001001;UNO;01/01/2010;-;Dispensario stagionale;-;-",
+        "5;VIA E;001003;TRE;01/01/2010;-;-;45,05;10,05", // merged into 001002, and with the position of 001001
+        "6;VIA F;090001;DUE;01/01/2010;-;Ordinaria;45,05;10,05", // the code of an old province: its name says where
+        "7;VIA G;090002;ALTROVE;01/01/2010;-;Ordinaria;45,05;10,05", // only the position does
+        "8;VIA H;090003;ALTROVE;01/01/2010;-;Ordinaria;-;-");
+
+    private const string SchoolHeader = "CODICESCUOLA,INDIRIZZOSCUOLA,CODICECOMUNESCUOLA,DESCRIZIONECOMUNE,DESCRIZIONECARATTERISTICASCUOLA,DESCRIZIONETIPOLOGIAGRADOISTRUZIONESCUOLA,SEDESCOLASTICA";
+
+    private static readonly string Schools = string.Join("\r\n", SchoolHeader,
+        "\"A\",\"VIA ROMA, 1\",\"A001\",\"UNO\",\"NORMALE\",\"SCUOLA PRIMARIA\",\"SI\"",
+        "\"B\",\"Via Roma 1\",\"A001\",\"UNO\",\"NORMALE\",\"SCUOLA INFANZIA\",\"SI\"",
+        "\"C\",\"VIA PO 2\",\"A001\",\"UNO\",\"NORMALE\",\"LICEO SCIENTIFICO\",\"SI\"",
+        "\"D\",\"VIA PO, 2\",\"A001\",\"UNO\",\"PERCORSO II LIVELLO\",\"ISTITUTO TECNICO COMMERCIALE\",\"SI\"", // the same place
+        "\"E\",\"VIA ROMA, 1\",\"A001\",\"UNO\",\"NORMALE\",\"ISTITUTO COMPRENSIVO\",\"NO\"", // an office
+        "\"F\",\"VIA ADDA 3\",\"A001\",\"UNO\",\"NORMALE\",\"SCUOLA PRIMO GRADO\",\"NO\"", // no lessons there
+        "\"G\",\"VIA ADDA 4\",\"A001\",\"UNO\",\"SPEC. PER CARCERARI\",\"SCUOLA PRIMARIA\",\"SI\"",
+        "\"H\",\"Non Disponibile\",\"A003\",\"TRE\",\"NORMALE\",\"SCUOLA PRIMARIA\",\"SI\"",
+        "\"I\",\"Non Disponibile\",\"A003\",\"TRE\",\"NORMALE\",\"SCUOLA PRIMARIA\",\"SI\"", // no address: not the same place
+        "\"L\",\"VIA X\",\"Z999\",\"ALTROVE\",\"NORMALE\",\"SCUOLA PRIMARIA\",\"SI\"");
+
+    private static (List<NationalCount> Counts, int Items, int Elsewhere) Count(NationalReader reader, string text) =>
+        NationalIndexer.Count(NationalReaders.Read(reader, new StringReader(text), Today), Places);
+
+    [Fact]
+    public void Counts_the_pharmacies_open_today_where_they_are()
+    {
+        var (counts, items, elsewhere) = Count(NationalReader.Pharmacies, Pharmacies);
+
+        Assert.Equal([new("001001", "dispensary", 1), new("001001", "pharmacy", 3), new("001002", "pharmacy", 2)], counts);
+        Assert.Equal((7, 1), (items, elsewhere));
+    }
+
+    [Fact]
+    public void Counts_the_places_with_lessons_level_by_level()
+    {
+        var (counts, items, elsewhere) = Count(NationalReader.Schools, Schools);
+
+        Assert.Equal([new("001001", "nursery", 1), new("001001", "primary", 1), new("001001", "upper_secondary", 1), new("001002", "primary", 2)], counts);
+        Assert.Equal((6, 1), (items, elsewhere));
+    }
+
+    [Fact]
+    public void The_private_schools_have_fewer_columns()
+    {
+        const string Text = "CODICESCUOLA,INDIRIZZOSCUOLA,CODICECOMUNESCUOLA,DESCRIZIONECOMUNE,DESCRIZIONETIPOLOGIAGRADOISTRUZIONESCUOLA\nA,VIA 1,A001,UNO,SCUOLA SEC. SECONDO GRADO NON STATALE\nB,VIA 1,A001,UNO,SCUOLA SEC. PRIMO GRADO NON STATALE";
+        Assert.Equal([new("001001", "lower_secondary", 1), new("001001", "upper_secondary", 1)], Count(NationalReader.Schools, Text).Counts);
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Schools, "<html>Benvenuti</html>"));
+    }
+
+    [Fact]
+    public async Task Reads_the_latest_edition_once()
+    {
+        var site = new Web(new() { ["/list"] = "<a href='/f_20261223.csv'></a><a href='/f_20261224.csv'></a><a href='/f_20260901.csv'></a>", ["/f_20261224.csv"] = Pharmacies });
+
+        var state = await ReadAsync(site, null);
+        Assert.Equal((null, "https://health.example/f_20261224.csv", Today, 7, 1), (state.Problem, state.Address, state.DataDate, state.ItemCount, state.ItemsElsewhere));
+
+        var again = await ReadAsync(site, state with { AttemptedAt = Now.AddDays(-8), ReadAt = Now.AddDays(-8), Failures = 1, Reason = "timeout", Problem = "it took too long" });
+        Assert.Equal((null, 0, Now, Now.AddDays(-8), 3), (again.Problem, again.Failures, again.AttemptedAt, again.ReadAt!.Value, again.Municipalities.Count));
+        Assert.Single(site.Requested, p => p == "/f_20261224.csv"); // the edition is the same: not downloaded again
+
+        var file = new NationalFile { Sources = [state] };
+        Assert.Empty(NationalIndexer.Due(Catalog, file, TimeSpan.FromDays(7), Now.AddDays(1)));
+        Assert.Single(NationalIndexer.Due(Catalog, file, TimeSpan.FromDays(7), Now.AddDays(9)));
+        Assert.Single(NationalIndexer.Due(Catalog, new NationalFile { Sources = [state with { Address = "https://elsewhere.example/f_20261224.csv" }] }, TimeSpan.FromDays(7), Now.AddDays(1)));
+        Assert.Empty(NationalIndexer.Merge(new NationalCatalog { Sources = [] }, file, []).Sources); // what left the catalog leaves the index
+    }
+
+    [Fact]
+    public async Task A_failure_or_half_a_file_keeps_what_was_known()
+    {
+        var known = await ReadAsync(new Web(new() { ["/list"] = "/f_20261223.csv", ["/f_20261223.csv"] = Pharmacies }), null);
+
+        var gone = await ReadAsync(new Web([]), known);
+        var half = await ReadAsync(new Web(new() { ["/list"] = "/f_20261224.csv", ["/f_20261224.csv"] = string.Join('\n', Pharmacies.Split('\n').Take(2)) }), gone);
+        var page = await ReadAsync(new Web(new() { ["/list"] = "<html>Benvenuti</html>" }), half);
+
+        Assert.Equal(("not_found", 1, 7), (gone.Reason, gone.Failures, gone.ItemCount));
+        Assert.Equal(("unreadable", 2, 7, "https://health.example/f_20261223.csv"), (half.Reason, half.Failures, half.ItemCount, half.Address));
+        Assert.Equal(("the publisher's page names no edition", 3, 3), (page.Problem, page.Failures, page.Municipalities.Count));
+    }
+
+    [Fact]
+    public void The_catalogs_say_where_they_are_wrong()
+    {
+        var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
+        var diagnostics = new Diagnostics();
+        var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
+        Assert.Equal(5, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
+        Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!["024027"]);
+        Assert.False(diagnostics.HasErrors);
+
+        const string Source = "version: '1'\nsources:\n  - id: a\n    dataset: Z99\n    reader: schools\n    title: A\n    address: https://a.example/a.csv\n    version_page: https://a.example/\n    version_pattern: '\\d+'\n    publisher: A\n    landing_page: https://a.example/\n";
+        Assert.Null(NationalCatalog.Parse(YamlMap.Parse(new StringReader(Source), "test", new Diagnostics())!, catalog));
+        Assert.Null(FormerCodes.Parse(YamlMap.Parse(new StringReader("municipalities:\n  - { code: '24027', name: Castegnero, into: '024129' }\n"), "test", new Diagnostics())!));
+    }
+
+    // ---- On the site ----
+
+    private static NationalSourceState List(string id, string dataset, bool read, params NationalCount[] counts) => new()
+    {
+        Id = id, Dataset = dataset, Title = $"List <{id}>", Address = $"https://ministry.example/{id}.csv", Publisher = "Ministry", License = "IODL-2.0", LandingPage = $"https://ministry.example/{id}",
+        AttemptedAt = Now, ReadAt = read ? Now : null, DataDate = read ? Today : null, Reason = read ? null : "timeout", Problem = read ? null : "it took too long", Municipalities = [.. counts],
+    };
+
+    private static SitePages.Inputs Inputs(string istat, params NationalSourceState[] lists)
+    {
+        DatasetScore Held(string id, string title) => new() { Id = id, Category = "C", Title = title, Priority = "medium", Frequency = "current", Holder = "other", Status = "to_verify" };
+        var m = new MunicipalityScore { IstatCode = istat, Name = "Uno", Province = "Torino", Region = "Piemonte", SizeClass = "small", Datasets = [Held("C10", "Pharmacies"), Held("C11", "Schools")] };
+        return new SitePages.Inputs(
+            new ScoresFile { MethodVersion = "0.2", CatalogVersion = "0.3", GeneratedAt = Now, ReferenceDate = Today, Municipalities = [m] },
+            Repository: null, new StateFile(), Survey: null, Discoveries: null, Platforms: null, RepositoryUrl: null, National: new NationalFile { Sources = [.. lists] });
+    }
+
+    private static string States(SitePages.Inputs input) => string.Concat(input.Scores.Municipalities.Select(m => string.Concat(input.Readings[m.IstatCode].States.Select(s => (char)s))));
+
+    private static string Page(SitePages.Inputs input) => SitePages.Municipality(input, input.Scores.Municipalities[0]);
+
+    [Fact]
+    public void A_municipality_shows_how_many_there_are_and_who_says_so()
+    {
+        var input = Inputs("001001", List("pharmacies", "C10", read: true, new("001001", "pharmacy", 2), new NationalCount("001001", "dispensary", 1)), List("schools", "C11", read: true, new NationalCount("001001", "primary", 1)));
+        var html = Page(input);
+
+        Assert.Equal("oo", States(input));
+        Assert.Contains("<b>2</b> pharmacies · <b>1</b> dispensary", html, StringComparison.Ordinal);
+        Assert.Contains("List &lt;schools&gt;: <b>1</b> primary", html, StringComparison.Ordinal);
+        Assert.Contains("Ministry, data of 2026-12-24", html, StringComparison.Ordinal);
+        Assert.Contains("<a href=\"https://ministry.example/pharmacies\" target=\"_blank\" rel=\"noopener noreferrer\">Pharmacies</a><span class=\"o\">✓ 3</span>", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("nursery schools run by this province", html, StringComparison.Ordinal);
+
+        var json = Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0]));
+        Assert.Contains("\"id\":\"C10\",\"status\":\"published\"", json, StringComparison.Ordinal);
+        Assert.Contains("\"counts\":{\"pharmacy\":2,\"dispensary\":1}", json, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public void Nothing_in_the_lists_is_an_answer_only_when_they_were_all_read()
+    {
+        var input = Inputs("001001", List("pharmacies", "C10", read: true), List("state", "C11", read: true), List("private", "C11", read: false));
+        Assert.Equal("0-", States(input));
+        Assert.Contains("The national list has none in this municipality", Page(input), StringComparison.Ordinal);
+        Assert.Contains("We could not read all the lists yet", Page(input), StringComparison.Ordinal);
+
+        var mappano = Inputs("001316", List("pharmacies", "C10", read: true)); // born from Caselle Torinese: the list may not know it
+        Assert.Equal("--", States(mappano));
+        Assert.Contains("the municipality this one was born from", Page(mappano), StringComparison.Ordinal);
+
+        Assert.DoesNotContain("id=\"national\"", Page(Inputs("001001")), StringComparison.Ordinal);
+    }
+
+    // ---- Helpers ----
+
+    private static readonly NationalSource Source = new(
+        "pharmacies", "C10", NationalReader.Pharmacies, "Pharmacies", "Farmacie", "https://health.example/f_{version}.csv", new Uri("https://health.example/list"), new("f_(\\d{8})\\.csv"), "Ministry", "IODL-2.0", "https://health.example/list");
+
+    private static readonly NationalCatalog Catalog = new() { Sources = [Source] };
+
+    private static async Task<NationalSourceState> ReadAsync(Web site, NationalSourceState? known)
+    {
+        using var client = new HttpClient(site, disposeHandler: false);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var file = new NationalFile { Sources = known is null ? [] : [known] };
+        return Assert.Single(await new NationalIndexer(web, () => Task.FromResult<NationalPlaces?>(Places), () => Now, TextWriter.Null).RunAsync([Source], file, () => false, CancellationToken.None));
+    }
+
+    private sealed class Web(Dictionary<string, string> files) : HttpMessageHandler
+    {
+        public List<string> Requested { get; } = [];
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            var path = request.RequestUri!.PathAndQuery;
+            Requested.Add(path);
+            return Task.FromResult(files.TryGetValue(path, out var text)
+                ? new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(text, Encoding.UTF8, path.EndsWith(".csv", StringComparison.Ordinal) ? "text/csv" : "text/html"), RequestMessage = request }
+                : new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request });
+        }
+    }
+}

@@ -141,8 +141,8 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Dato | Chi lo tiene | Un programma può leggerlo? (24 dicembre) |
 |---|---|---|
 | Orari degli autobus (B01) | Aziende, regioni | **Fatto**: 2.224 comuni |
-| Farmacie | Ministero della salute | **Sì**, CSV, licenza IODL 2.0, con il comune |
-| Scuole | Ministero dell'istruzione | **Sì**, CSV |
+| Farmacie (C10) | Ministero della salute | **Fatto**: 7.148 comuni |
+| Scuole (C11) | Ministero dell'istruzione | **Fatto**: 6.885 comuni |
 | Rifiuti urbani e differenziata (C04) | ISPRA | **Sì**, da provare |
 | Risultati elettorali (C08) | Ministero dell'interno | **Sì**, ha una pagina Open data, da provare |
 | Popolazione (C01) | ISTAT | Da provare |
