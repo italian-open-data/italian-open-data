@@ -101,9 +101,9 @@ every other layer is built on. Rebuilt at every update.
 - **Today:** bilingual site. The main page says at a glance how many municipalities we can read, and which data
   they have; the list of the municipalities has an icon for every dataset, the outcome of the reading and
   the reason, with search and filters. Then reasons, survey and discoveries.
-- **Left:** a page per region, light pages for discoveries (60 MB) and broken links (20 MB), and the downloads of
+- **Left:** a summary page per region, and the downloads of
   milestone 2. The local services (buses, waste, parking…) have an icon but nobody searches them automatically yet.
-- **Limit:** GitHub Pages sites up to 1 GB (660 MB on 23 December).
+- **Limit:** GitHub Pages sites up to 1 GB (611 MB on 24 December, with discoveries and broken links split by region).
 
 ## 4. The game
 

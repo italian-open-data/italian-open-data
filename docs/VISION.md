@@ -101,7 +101,7 @@ Our work is levels 1 and 2. Others build level 3, if level 2 is easy to use.
 - **Depending on GitHub**: copies on Codeberg and Software Heritage.
 - **Repository growth**: every run rewrites generated files. Consider a branch or repository for data only,
   or Releases.
-- **Pages too heavy** (`discoveries.html` is already 14 MB): split by region.
+- **Pages too heavy**: discoveries and broken links are split by region since 24 December 2026.
 - **Our own reading errors**: a correction channel (an issue, a form) is needed, for municipalities too.
 - **Neutrality**: a public, versioned method, the same for everyone.
 - **Sustainability**: more maintainers, clear documentation.

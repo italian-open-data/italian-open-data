@@ -102,7 +102,7 @@ Il nostro lavoro sono i livelli 1 e 2. Il livello 3 lo fanno gli altri, se il 2 
 - **Dipendenza da GitHub**: copie su Codeberg e Software Heritage.
 - **Crescita del repository**: ogni giro riscrive file generati. Valutare un ramo o un repository solo per
   i dati, o le Release.
-- **Pagine troppo pesanti** (`discoveries.html` è già 14 MB): dividere per regione.
+- **Pagine troppo pesanti**: scoperte e link rotti sono divisi per regione dal 24 dicembre 2026.
 - **Errori di lettura nostri**: serve un canale di correzione (una issue, un modulo) anche per il comune.
 - **Neutralità**: metodo pubblico e con versione, uguale per tutti.
 - **Sostenibilità**: più manutentori, documentazione chiara.

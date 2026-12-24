@@ -151,6 +151,7 @@ public static class SitePages
         }
 
         // Every dataset, with its editions and links
+        var discovery = input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode);
         b.Append($"<section class=\"card\"><h2>{L.T("Datasets", "Dati")}</h2><p class=\"note\">{L.T("Open a dataset to see its editions, the files and the result of the last check of each link.", "Apri un dato per vederne le edizioni, i file e l'esito dell'ultimo controllo di ogni link.")}</p>");
         foreach (var d in m.Datasets)
         {
@@ -205,11 +206,17 @@ public static class SitePages
                 b.Append("<p>").Append(string.Join(" · ", facts)).Append("</p>");
             }
 
-            if (record is null)
+            var finding = discovery?.Datasets.FirstOrDefault(x => x.Dataset == d.Id);
+            if (finding is not null)
+            {
+                DiscoveryDetail(b, finding, withFiles: record is null);
+            }
+
+            if (record is null && finding is null)
             {
                 b.Append($"<p class=\"empty\">{L.T("No record yet.", "Ancora nessuna scheda.")}</p>");
             }
-            else
+            else if (record is not null)
             {
                 Record(b, record, input.State);
             }
@@ -458,116 +465,13 @@ public static class SitePages
         return $"<span class=\"badge {css}\">{E(label)}</span>";
     }
 
-    // ---- Discoveries ----
+    // ---- What the program found, on the page of a municipality ----
 
-    public static string Discoveries(Inputs input, Catalog? catalog)
-    {
-        var b = new StringBuilder();
-        SiteLayout.Open(b, L.T("Discoveries — Italian Open Data", "Scoperte — Italian Open Data"), L.T("What the platform adapters found by themselves in each municipality's Amministrazione trasparente.", "Cosa hanno trovato da soli gli adattatori nell'Amministrazione trasparente di ogni comune."), "", "discoveries.html");
-        b.Append($"<h1>{L.T("Discoveries", "Scoperte")}</h1>");
-        if (input.Discoveries is not { } file || file.Municipalities.Count == 0)
-        {
-            b.Append($"<p class=\"empty\">{L.T("No discoveries yet: run", "Ancora nessuna scoperta: esegui")} <span class=\"mono\">iod discover</span>.</p>");
-            SiteLayout.Close(b);
-            return b.ToString();
-        }
-
-        var found = file.Municipalities.SelectMany(m => m.Datasets).Count(d => d.Outcome == "found");
-        var total = file.Municipalities.Where(m => m.Problem is null).Sum(m => m.Datasets.Count);
-        b.Append(L.T(
-            "<p class=\"sub\">What the platform adapters found, without any human help, in each municipality's <i>Amministrazione trasparente</i>. These are <b>proposals</b>: they become records marked “to review”, and a person checks them.</p>",
-            "<p class=\"sub\">Cosa hanno trovato gli adattatori, senza alcun aiuto umano, nell'<i>Amministrazione trasparente</i> di ogni comune. Sono <b>proposte</b>: diventano schede segnate “da rivedere”, e una persona le controlla.</p>"));
-        b.Append(CultureInfo.InvariantCulture, $"<p class=\"note\">{L.T("Updated", "Aggiornato il")} {file.UpdatedAt:yyyy-MM-dd HH:mm} UTC · {file.Municipalities.Count} {L.T("municipalities", "comuni")} · {L.T($"found an edition for <b>{found}</b> of {total} dataset searches", $"trovata un'edizione per <b>{found}</b> ricerche su {total}")}</p>");
-
-        var ids = file.Municipalities.SelectMany(m => m.Datasets).Select(d => d.Dataset).Distinct().Order(StringComparer.Ordinal).ToList();
-        b.Append($"<section class=\"card\"><h2>{L.T("Latest period found", "Ultimo periodo trovato")}</h2>");
-        b.Append(L.T(
-            "<p class=\"note\">Each cell shows the latest period found. ∅ the section is empty · ≠ it lists publications, none of this dataset · ? the page could not be read · – no section with that name · * one publication for the whole year where quarters are expected.</p>",
-            "<p class=\"note\">Ogni cella mostra l'ultimo periodo trovato. ∅ la sezione è vuota · ≠ elenca pubblicazioni, nessuna di questo dato · ? la pagina non si è potuta leggere · – nessuna sezione con quel nome · * una pubblicazione per l'intero anno dove si attendono i trimestri.</p>"));
-        b.Append($"<div class=\"table-wrap\"><table class=\"matrix\"><thead><tr><th>{L.T("Municipality", "Comune")}</th>");
-        foreach (var id in ids)
-        {
-            b.Append(CultureInfo.InvariantCulture, $"<th data-tip=\"{E(DatasetTitle(catalog, id))}\" tabindex=\"0\">{E(id)}</th>");
-        }
-
-        b.Append("</tr></thead><tbody>");
-        var indexed = input.Scores.Municipalities.Select(m => m.IstatCode).ToHashSet(StringComparer.Ordinal);
-        foreach (var m in file.Municipalities.OrderBy(m => m.Name, StringComparer.Ordinal))
-        {
-            var name = indexed.Contains(m.IstatCode) ? $"<a href=\"{MunicipalityFile(m.IstatCode)}\">{E(m.Name)}</a>" : E(m.Name);
-            b.Append(CultureInfo.InvariantCulture, $"<tr><td><a href=\"#m{E(m.IstatCode)}\" aria-label=\"{L.T("Details for", "Dettagli per")} {E(m.Name)}\">↓</a> {name}</td>");
-            foreach (var id in ids)
-            {
-                var d = m.Datasets.FirstOrDefault(x => x.Dataset == id);
-                b.Append(d is null ? "<td>–</td>" : MatrixCell(d, catalog, m.Name));
-            }
-
-            b.Append("</tr>");
-        }
-
-        b.Append("</tbody></table></div></section>");
-
-        b.Append($"<section class=\"card\"><h2>{L.T("Details", "Dettagli")}</h2>");
-        foreach (var m in file.Municipalities.OrderBy(m => m.Name, StringComparer.Ordinal))
-        {
-            b.Append(CultureInfo.InvariantCulture, $"<details id=\"m{E(m.IstatCode)}\"><summary><b>{E(m.Name)}</b> <small class=\"sub\">ISTAT {E(m.IstatCode)} · {E(m.Platform)}</small></summary><div class=\"body\">");
-            if (m.TransparencyUrl is not null)
-            {
-                b.Append(CultureInfo.InvariantCulture, $"<p><a href=\"{E(m.TransparencyUrl)}\">Amministrazione trasparente</a> · {L.T("read", "letta il")} {m.DiscoveredAt:yyyy-MM-dd}</p>");
-            }
-
-            if (m.Problem is not null)
-            {
-                b.Append("<p class=\"bad\">").Append(E(m.Problem)).Append("</p>");
-            }
-
-            foreach (var d in m.Datasets)
-            {
-                DiscoveryDetail(b, d, catalog);
-            }
-
-            b.Append("</div></details>");
-        }
-
-        b.Append("</section>");
-        SiteLayout.Close(b);
-        return b.ToString();
-    }
-
-    private static string MatrixCell(DatasetDiscovery d, Catalog? catalog, string municipality)
-    {
-        var title = DatasetTitle(catalog, d.Dataset);
-        if (d.Outcome == "found")
-        {
-            var latest = d.Editions.FirstOrDefault();
-            if (latest is null)
-            {
-                return $"<td data-tip=\"{E($"{municipality} · {title}: {L.T("found, but the titles do not say the period", "trovato, ma i titoli non dicono il periodo")}")}\" tabindex=\"0\">{L.T("(no period)", "(senza periodo)")}</td>";
-            }
-
-            var formats = latest.Withheld
-                ? d.WithheldFormats.Where(f => f != "?")
-                : latest.Items.SelectMany(i => i.Documents).Select(x => x.Format).OfType<string>().Distinct().Order(StringComparer.Ordinal);
-            var joined = string.Join("+", formats);
-            var period = latest.WholeYear ? $"{latest.Period}*" : latest.Period;
-            var tip = $"{municipality} · {title}: {L.T("latest", "ultimo")} {latest.Period}{(joined.Length > 0 ? $", {joined}" : "")}";
-            return $"<td data-tip=\"{E(tip)}\" tabindex=\"0\"><b>{E(period)}</b>{(joined.Length > 0 ? $"<br><small>{E(joined)}</small>" : "")}</td>";
-        }
-
-        var (symbol, meaning) = d.Outcome switch
-        {
-            "section_empty" => ("∅", L.T("the section exists but is empty", "la sezione esiste ma è vuota")),
-            "no_matching_items" => ("≠", L.T("the section lists publications, none of this dataset", "la sezione elenca pubblicazioni, nessuna di questo dato")),
-            "section_unreadable" => ("?", L.T("the section page could not be read", "la pagina della sezione non si è potuta leggere")),
-            _ => ("–", L.T("no section with that name", "nessuna sezione con quel nome")),
-        };
-        return $"<td class=\"sub\" data-tip=\"{E($"{municipality} · {title}: {meaning}")}\" tabindex=\"0\">{symbol}</td>";
-    }
-
-    private static void DiscoveryDetail(StringBuilder b, DatasetDiscovery d, Catalog? catalog)
+    /// <param name="withFiles">Whether to link the files: not when the record, just below, lists them.</param>
+    private static void DiscoveryDetail(StringBuilder b, DatasetDiscovery d, bool withFiles)
     {
         var section = d.SectionUrls.FirstOrDefault();
-        b.Append(CultureInfo.InvariantCulture, $"<p><b>{E(d.Dataset)}</b> {E(DatasetTitle(catalog, d.Dataset))}");
+        b.Append($"<p><b>{L.T("What the program found", "Che cosa ha trovato il programma")}</b>");
         if (section is not null)
         {
             b.Append(CultureInfo.InvariantCulture, $" · <a href=\"{E(section)}\">{L.T("section", "sezione")}</a>");
@@ -586,7 +490,7 @@ public static class SitePages
             }
 
             var docs = e.Items.SelectMany(i => i.Documents).ToList();
-            var files = string.Join(", ", docs.Take(3).Select(x => $"<a class=\"mono\" href=\"{E(x.Url)}\">{E(x.Format ?? "file")}</a>"));
+            var files = !withFiles ? "" : string.Join(", ", docs.Take(3).Select(x => $"<a class=\"mono\" href=\"{E(x.Url)}\">{E(x.Format ?? "file")}</a>"));
             var titles = string.Join(" · ", e.Items.Select(i => i.Title).Distinct().Take(3));
             lines.Add($"<b>{E(period)}</b>: {E(titles)} — {docs.Count} file{(files.Length > 0 ? $" ({files}{(docs.Count > 3 ? ", …" : "")})" : "")}{E(notLoaded)}");
         }
@@ -616,43 +520,6 @@ public static class SitePages
 
             b.Append("</ul>");
         }
-    }
-
-    // ---- Broken links ----
-
-    public static string Links(Inputs input)
-    {
-        var problems = input.Scores.Municipalities
-            .SelectMany(m => m.Datasets.SelectMany(d => d.LinkProblems.Select(p => (Municipality: m, Dataset: d, Problem: p))))
-            .OrderBy(x => x.Municipality.Name, StringComparer.Ordinal).ThenBy(x => x.Dataset.Id, StringComparer.Ordinal)
-            .ToList();
-        var b = new StringBuilder();
-        SiteLayout.Open(b, L.T("Broken links — Italian Open Data", "Link rotti — Italian Open Data"), L.T("Links to municipal open data that did not work at the last check.", "Link ai dati aperti dei comuni che non funzionavano all'ultimo controllo."), "", "links.html");
-        b.Append($"<h1>{L.T("Broken links", "Link rotti")}</h1>");
-        var total = input.Scores.Municipalities.Sum(m => m.LinksTotal);
-        b.Append(CultureInfo.InvariantCulture, $"<p class=\"sub\">{L.T($"{problems.Count} of {total} links did not work at the last check. A link that stops working is often a file moved by a new version of the website: the record needs the new address. Links forbidden by robots.txt are counted here too: a program cannot read them.", $"{problems.Count} link su {total} non funzionavano all'ultimo controllo. Un link che smette di funzionare è spesso un file spostato da una nuova versione del sito: la scheda ha bisogno del nuovo indirizzo. Qui contano anche i link vietati dal robots.txt: un programma non può leggerli.")}</p>");
-        if (problems.Count == 0)
-        {
-            b.Append($"<section class=\"card\"><p class=\"empty\">{L.T("Every link works.", "Tutti i link funzionano.")}</p></section>");
-            SiteLayout.Close(b);
-            return b.ToString();
-        }
-
-        b.Append("<section class=\"card\">");
-        SiteLayout.Filter(b, "#links tbody tr", L.T("Filter by municipality, dataset or problem", "Filtra per comune, dato o problema"));
-        b.Append($"<div class=\"table-wrap\"><table id=\"links\"><thead><tr><th>{L.T("Municipality", "Comune")}</th><th>{L.T("Dataset", "Dato")}</th><th>Link</th><th>{L.T("Problem", "Problema")}</th><th>{L.T("Since", "Dal")}</th></tr></thead><tbody>");
-        foreach (var (m, d, p) in problems)
-        {
-            var state = input.State.Urls.GetValueOrDefault(p.Url);
-            var what = state?.HttpStatus is { } status ? $"{status} · {OutcomeLabel(p.Outcome)}" : OutcomeLabel(p.Outcome);
-            b.Append(CultureInfo.InvariantCulture, $"<tr><td><a href=\"{MunicipalityFile(m.IstatCode)}\">{E(m.Name)}</a></td><td data-tip=\"{E(Title(d))}\" tabindex=\"0\">{E(d.Id)}</td>");
-            b.Append(CultureInfo.InvariantCulture, $"<td><a class=\"mono\" href=\"{E(p.Url)}\">{E(FileName(p.Url))}</a><br><small>{E(Host(p.Url))}</small></td>");
-            b.Append(CultureInfo.InvariantCulture, $"<td>{E(what)}{(p.Problem is null ? "" : $"<br><small>{E(p.Problem)}</small>")}</td><td class=\"nowrap\">{(p.FailingSince is { } since ? since.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) : "–")}</td></tr>");
-        }
-
-        b.Append("</tbody></table></div></section>");
-        SiteLayout.Close(b);
-        return b.ToString();
     }
 
     // ---- Helpers ----
@@ -691,7 +558,7 @@ public static class SitePages
     private static string PlatformName(PlatformCatalog? platforms, PlatformKind kind, string id) =>
         platforms?.Platforms.FirstOrDefault(p => p.Kind == kind && p.Id == id)?.Name ?? id;
 
-    private static string DatasetTitle(Catalog? catalog, string id) => catalog?.Dataset(id) is { } d ? (L.It ? d.TitleIt ?? d.Title : d.Title) : id;
+    internal static string DatasetTitle(Catalog? catalog, string id) => catalog?.Dataset(id) is { } d ? (L.It ? d.TitleIt ?? d.Title : d.Title) : id;
 
     private static void Kpi(StringBuilder b, string label, string value, string detail) =>
         b.Append(CultureInfo.InvariantCulture, $"<div class=\"kpi\"><div class=\"label\">{E(label)}</div><div class=\"value\">{E(value)}</div><div class=\"detail\">{E(detail)}</div></div>");
@@ -713,7 +580,7 @@ public static class SitePages
         _ => 2,
     };
 
-    private static string FileName(string url)
+    internal static string FileName(string url)
     {
         var path = url.Split('?', '#')[0].TrimEnd('/');
         var name = path[(path.LastIndexOf('/') + 1)..];
@@ -727,7 +594,7 @@ public static class SitePages
 
     private static string Short(string url) => url.Length <= 80 ? url : url[..77] + "…";
 
-    private static string Host(string url) => Uri.TryCreate(url, UriKind.Absolute, out var u) ? u.Host : "";
+    internal static string Host(string url) => Uri.TryCreate(url, UriKind.Absolute, out var u) ? u.Host : "";
 
     private static string Size(long bytes) => bytes switch
     {

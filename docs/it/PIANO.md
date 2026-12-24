@@ -218,9 +218,11 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
   classe dimensionale, dove si perdono i punti, i formati e i buoni esempi (regole in
   [METODOLOGIA.md](METODOLOGIA.md#classifiche));
 - **il censimento delle piattaforme**, con un filtro;
-- **le scoperte**: l'ultimo periodo trovato per ogni dataset e i dettagli;
+- **le scoperte**, una pagina per regione: l'ultimo periodo trovato per ogni dataset; i dettagli sono nella pagina del
+  comune;
   i titoli delle pubblicazioni che nominano persone non sono mai mostrati, solo il loro numero;
-- **i link non funzionanti**: ogni link fallito all'ultimo controllo, con la data da cui fallisce.
+- **i link non funzionanti**, una pagina per regione: ogni link fallito all'ultimo controllo, con la data da cui
+  fallisce; i file vietati dal robots.txt sono solo contati, ed elencati nella pagina del comune.
 
 Ogni pagina esiste in inglese (`site/`) e in italiano (`site/it/`), con un link per cambiare lingua; i
 dati da scaricare sono in comune. I comuni chiusi agli accessi automatici sono segnalati in ogni pagina,

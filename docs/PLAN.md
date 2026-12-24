@@ -208,9 +208,10 @@ Alongside it, pages that make everything we hold readable without opening JSON o
   class, where the points are lost, formats and the good examples (rules in
   [METHODOLOGY.md](METHODOLOGY.md#rankings));
 - **the platform survey**, with a filter;
-- **the discoveries**: the latest period found for every dataset, and the
-  details; titles of publications that name people are never shown, only their number;
-- **broken links**: every link that failed at the last check, with since when.
+- **the discoveries**, one page per region: the latest period found for every dataset; the details are on the page of
+  the municipality; titles of publications that name people are never shown, only their number;
+- **broken links**, one page per region: every link that failed at the last check, with since when; the files that
+  robots.txt forbids are only counted, and listed on the page of the municipality.
 
 Every page exists in English (`site/`) and Italian (`site/it/`), with a link to switch language; the
 downloads are shared by both. Municipalities closed to automated clients are marked on every page,

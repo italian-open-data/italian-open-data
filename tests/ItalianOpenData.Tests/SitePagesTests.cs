@@ -59,15 +59,20 @@ public class SitePagesTests
     }
 
     [Fact]
-    public void Broken_links_page_lists_every_problem_with_its_municipality()
+    public void Broken_links_are_listed_by_region_and_the_forbidden_ones_only_counted()
     {
-        var problem = new LinkProblem("https://example.org/docs/bilancio%20%E02025.pdf", "broken_link", null, new DateTimeOffset(2026, 12, 1, 0, 0, 0, TimeSpan.Zero));
-        var m = Municipality("071006", "Biccari", Dataset("A01", "Budget", problem));
-        var html = SitePages.Links(Inputs(municipalities: m));
-        Assert.Contains("1 of 2 links", html, StringComparison.Ordinal);
-        Assert.Contains("href=\"municipalities/071006.html\"", html, StringComparison.Ordinal);
+        var broken = new LinkProblem("https://example.org/docs/bilancio%20%E02025.pdf", "broken_link", null, new DateTimeOffset(2026, 12, 1, 0, 0, 0, TimeSpan.Zero));
+        var forbidden = new LinkProblem("https://example.org/docs/secret.pdf", "blocked_by_robots", null, null);
+        var input = Inputs(municipalities: Municipality("071006", "Biccari", Dataset("A01", "Budget", broken, forbidden)));
+
+        Assert.Contains("href=\"links/puglia.html\"", RegionPages.Links(input), StringComparison.Ordinal);
+        var html = RegionPages.Links(input, "Puglia");
+        Assert.Contains("href=\"../municipalities/071006.html\"", html, StringComparison.Ordinal);
         Assert.Contains("bilancio à2025.pdf", System.Net.WebUtility.HtmlDecode(html), StringComparison.Ordinal); // Latin-1 escapes shown as letters
         Assert.Contains("2026-12-01", html, StringComparison.Ordinal);
+        Assert.Contains("1 of 2", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("secret.pdf", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("Biccari", RegionPages.Links(input, "Molise"), StringComparison.Ordinal);
     }
 
     [Fact]
@@ -88,7 +93,7 @@ public class SitePagesTests
     }
 
     [Fact]
-    public void Discoveries_page_never_shows_titles_of_withheld_editions()
+    public void Discoveries_never_show_titles_of_withheld_editions()
     {
         var discoveries = new DiscoveryFile
         {
@@ -113,16 +118,20 @@ public class SitePagesTests
                 },
             ],
         };
-        var html = SitePages.Discoveries(Inputs(null, discoveries), catalog: null);
+        var m = Municipality("071006", "Biccari", Dataset("A05", "Grants"), Dataset("A07", "Absences"));
+        var input = Inputs(null, discoveries, m);
+        var html = SitePages.Municipality(input, m);
         Assert.Contains("7 publications", html, StringComparison.Ordinal);
         Assert.Contains("titles withheld", html, StringComparison.Ordinal);
-        Assert.Contains(">∅<", html, StringComparison.Ordinal);
+        var region = RegionPages.Discoveries(input, "Puglia");
+        Assert.Contains(">∅<", region, StringComparison.Ordinal);
+        Assert.Contains("href=\"../municipalities/071006.html\"", region, StringComparison.Ordinal);
     }
 
     [Fact]
     public void Pages_without_survey_or_discoveries_say_how_to_produce_them()
     {
         Assert.Contains("iod survey", SitePages.Survey(Inputs()), StringComparison.Ordinal);
-        Assert.Contains("iod discover", SitePages.Discoveries(Inputs(), null), StringComparison.Ordinal);
+        Assert.Contains("iod discover", RegionPages.Discoveries(Inputs()), StringComparison.Ordinal);
     }
 }
