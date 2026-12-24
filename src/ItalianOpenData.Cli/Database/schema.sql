@@ -281,17 +281,19 @@ CREATE TABLE national_source (
   failures        INTEGER NOT NULL DEFAULT 0,
   reader_version  INTEGER NOT NULL,
   read_at         TEXT,                         -- null: never read
-  data_date       TEXT,                         -- the day the publisher gives to the data
+  data_date       TEXT,                         -- the day the publisher gives to the data; 31 December for a whole year
   bytes           INTEGER,
   item_count      INTEGER NOT NULL,             -- everything counted, in Italy
-  items_elsewhere INTEGER NOT NULL              -- of these, the ones in no municipality of the index
+  items_elsewhere INTEGER NOT NULL,             -- of these, the ones in no municipality of the index
+  municipality_page TEXT                        -- the page of one municipality: {region} (2 digits) and {istat} (6) stand for its codes
 ) WITHOUT ROWID;
 
 -- No row, for a list that was read: the list has nothing in that municipality.
 CREATE TABLE national_count (
   istat_code      TEXT NOT NULL REFERENCES municipality,
   source_id       TEXT NOT NULL REFERENCES national_source ON DELETE CASCADE,
-  kind            TEXT NOT NULL,                -- pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary
+  kind            TEXT NOT NULL,                -- pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary;
+                                                -- waste: whose the figures are: own, group (several together), former (before a merger)
   item_count      INTEGER NOT NULL,
   PRIMARY KEY (istat_code, source_id, kind)
 ) WITHOUT ROWID;

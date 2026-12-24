@@ -109,7 +109,7 @@ plus the local services.
 | Assets and companies | Real estate (A08), rents (A16), companies (A17) | The other controlled bodies |
 | Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
 | Checks | Anti-corruption report (A18) | Transparency check, auditors' reports, Court of Auditors, access requests, catalogue of data |
-| Local services | Buses (B01), pharmacies (C10), schools (C11) | Waste and the others of category B; see the study for who holds them |
+| Local services | Buses (B01), pharmacies (C10), schools (C11), waste figures (C04) | The waste calendar and the others of category B; see the study for who holds them |
 
 Apart from these: the yearly report on traffic fines (mandatory, no fixed place) and public contracts (national database).
 
@@ -164,6 +164,9 @@ Each step is measured before the next one starts.
       [STORAGE.md](STORAGE.md#national-lists)): 20,783 pharmacies and dispensaries in 7,148 municipalities and 50,176 school
       places in 6,885. Every item found its municipality, thanks to a table of 161 old codes that the next sources can use
       too. It costs 27 MB, and only when a new edition is out: every week for the pharmacies, once a year for the schools.
+      **Waste done on 24 December 2026:** ISPRA has the 2025 figures of all 7,893 municipalities, and the cost of the service
+      for 6,876 of them; each page leads to ISPRA's own page of that municipality. 4 MB a year.
+      Next: elections, population, staff accounts.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, service charter, procedures, statute,
       organisation chart and the rest of the table.
    4. *Those that need rules first:* job competitions (never ranking lists), non-permanent staff, traffic fines, waste

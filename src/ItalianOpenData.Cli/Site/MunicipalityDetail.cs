@@ -73,7 +73,7 @@ public static class MunicipalityDetail
                 }
 
                 Text(w, "latest", d.LatestAvailablePeriod);
-                Text(w, "expected", d.ExpectedLatestPeriod);
+                Text(w, "expected", lists.Count > 0 ? null : d.ExpectedLatestPeriod); // it is the publisher's list that says what is the latest
                 Text(w, "best_format", d.BestFormat);
                 var finding = discovery?.Datasets.FirstOrDefault(x => x.Dataset == d.Id);
                 if (DirectLink.Of(input, reading, place, entry?.Datasets.GetValueOrDefault(d.Id), finding?.SectionUrls.FirstOrDefault()) is { } link)
@@ -97,7 +97,7 @@ public static class MunicipalityDetail
 
                 if (lists.Count > 0)
                 {
-                    National(w, lists);
+                    National(w, lists, m);
                 }
 
                 w.WriteEndObject();
@@ -111,15 +111,17 @@ public static class MunicipalityDetail
     }
 
     /// <summary>How many the national lists have here, by kind, and where the lists are.</summary>
-    private static void National(Utf8JsonWriter w, List<NationalLists.Source> lists)
+    private static void National(Utf8JsonWriter w, List<NationalLists.Source> lists, MunicipalityScore m)
     {
         w.WriteStartArray("national");
-        foreach (var (list, counts) in lists)
+        foreach (var source in lists)
         {
+            var (list, counts) = source;
             w.WriteStartObject();
             w.WriteString("title", L.It ? list.TitleIt ?? list.Title : list.Title);
             w.WriteString("publisher", list.Publisher);
             Text(w, "date", list.DataDate?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
+            Text(w, "municipality_page", NationalLists.OwnPage(source, m));
             w.WriteString("page", list.LandingPage);
             w.WriteString("url", list.Address);
             Text(w, "license", list.License);
@@ -422,7 +424,7 @@ public static class MunicipalityDetail
         if(d.notes)out.push(el('p','note',d.notes));return out};
         const body=d=>{const facts=[[W.latest,d.latest],[W.expected,d.expected],[W.format,d.best_format]].filter(f=>f[1]).flatMap((f,i)=>[(i?' · ':'')+f[0]+': ',i?f[1]:el('b','',f[1])]);
         const b=el('div','body',el('p','note',[T.others[d.id],word(T.frequency,d.frequency),word(T.priority,d.priority),W.held+': '+word(T.holder,d.holder)].filter(Boolean).join(' · ')));
-        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title+': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0)),' · ',link(n.page,n.publisher),n.date?small(' '+n.date):''));if(!d.search&&!d.editions&&!d.national)b.append(el('p','empty',W.no_record));return b};
+        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('own'in n.counts||'group'in n.counts||'former'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link(n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));if(!d.search&&!d.editions&&!d.national)b.append(el('p','empty',W.no_record));return b};
         // A dataset is drawn when it is opened: a municipality can have hundreds of files.
         const row=d=>{const e=el('details','',el('summary','',el('b','',d.id),' '+(T.titles[d.id]??'')+' ',badge(d.status),d.verified_by===T.program?el('span','badge st-machine',W.review):'',d.score===undefined?'':small(' '+W.score+' '+number(d.score,1))));
         e.id=d.id;e.addEventListener('toggle',()=>{if(e.open&&!e.querySelector('.body'))e.append(body(d))});return e};

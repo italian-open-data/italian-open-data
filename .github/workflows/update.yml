@@ -16,7 +16,7 @@
 #             finds less than an earlier one is held (both listed in one issue, "Records to review")
 #   transit   the official bus timetables of catalog/transit-feeds.yaml, every 7 days: what each covers, never a copy
 #   national  the national lists of catalog/national-sources.yaml, every 7 days: how many pharmacies and schools each
-#             municipality has, never a copy; an edition already read is not downloaded again
+#             municipality has and where its waste figures are, never a copy; an edition already read is not downloaded again
 #   check     the links due, in three parts: the database is published after each
 #   run       the last part of the links; then the scores and the site
 #

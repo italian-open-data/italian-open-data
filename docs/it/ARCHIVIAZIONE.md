@@ -149,7 +149,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `record`, `record_file` | Le schede: ciò che dice l'indice, correzioni comprese, e i file da controllare |
 | `link` | L'ultimo controllo di ogni link |
 | `transit_feed`, `transit_service` | Gli orari ufficiali degli autobus, e che cosa ognuno ha in ogni comune |
-| `national_source`, `national_count` | Gli elenchi nazionali, e quante farmacie e scuole ognuno ha in ogni comune |
+| `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quante farmacie e scuole, di chi sono i dati sui rifiuti |
 | `score`, `municipality_score` | I punteggi, ricalcolati a ogni aggiornamento |
 | `score_history`, `change` | La storia: solo ciò che è cambiato |
 
@@ -190,14 +190,18 @@ licenza CC BY 4.0. Si scaricano quando un orario è da leggere, e non si conserv
 ### Elenchi nazionali
 
 `iod national` apre gli elenchi di [`catalog/national-sources.yaml`](../../catalog/national-sources.yaml), ognuno tenuto da un
-ministero per tutto il paese, conta che cosa ha ogni comune e li butta. Una lettura copre tutti i comuni, anche chi ha il
+ministero o da un ente nazionale per tutto il paese, conta che cosa ha ogni comune e li butta. Una lettura copre tutti i comuni, anche chi ha il
 sito chiuso. Un'edizione già letta non si scarica di nuovo.
 
 - **Farmacie**: quelle aperte oggi. Il *dispensario* è un punto più piccolo che dipende da una farmacia.
 - **Scuole**: le sedi con lezioni, contate grado per grado; due scuole dello stesso grado allo stesso indirizzo valgono una.
   Restano fuori gli uffici e le scuole negli ospedali e nelle carceri. Le scuole dell'infanzia delle province di Trento e
   Bolzano non sono in nessun elenco del ministero.
-- **Nessuna riga**, per un elenco con un `read_at`, vuol dire che lì l'elenco non ne ha. Fanno eccezione due comuni nati da una
+- **Rifiuti**: ISPRA ha una riga per ogni comune, quindi non c'è niente da contare: `item_count` dice solo che i dati ci sono e
+  `kind` di chi sono. `own`, del comune; `group`, di più comuni insieme; `former`, ancora sotto i comuni che si sono fusi in
+  questo. I dati non si conservano: `national_source.municipality_page` è l'indirizzo della pagina di ISPRA su un comune, dove
+  `{region}` (due cifre) e `{istat}` (sei) stanno per i suoi codici. Per un `former` quella pagina non c'è.
+- **Nessuna riga**, per un elenco con un `read_at`, vuol dire che lì l'elenco non ne ha; per i costi dei rifiuti, che ISPRA non li ha. Fanno eccezione due comuni nati da una
   parte di un altro, Mappano e Misiliscemi: un elenco può contare ancora le loro con il comune che hanno lasciato.
 - **Codici vecchi**: i ministeri continuano a usare codici cambiati o di comuni che si sono fusi.
   [`catalog/former-codes.yaml`](../../catalog/former-codes.yaml) dice quale comune sono oggi. `items_elsewhere` conta ciò che

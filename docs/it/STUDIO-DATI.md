@@ -143,7 +143,7 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Orari degli autobus (B01) | Aziende, regioni | **Fatto**: 2.224 comuni |
 | Farmacie (C10) | Ministero della salute | **Fatto**: 7.148 comuni |
 | Scuole (C11) | Ministero dell'istruzione | **Fatto**: 6.885 comuni |
-| Rifiuti urbani e differenziata (C04) | ISPRA | **Sì**, da provare |
+| Rifiuti urbani e differenziata (C04) | ISPRA | **Fatto**: tutti i 7.893 comuni, e i costi in 6.876 |
 | Risultati elettorali (C08) | Ministero dell'interno | **Sì**, ha una pagina Open data, da provare |
 | Popolazione (C01) | ISTAT | Da provare |
 | Colonnine di ricarica | Piattaforma unica nazionale | Da provare |

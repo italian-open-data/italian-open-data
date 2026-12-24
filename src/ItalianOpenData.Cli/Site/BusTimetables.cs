@@ -34,9 +34,9 @@ public static class BusTimetables
 
     /// <summary>Where the services of category B come from, for the notes of the pages.</summary>
     public static string WhereServicesComeFrom(SitePages.Inputs input) => AreIndexed(input)
-        ? L.T("Buses come from the official timetables of operators, municipalities and regions. Waste, parking and the other local services were searched by hand, in a few municipalities only.",
-            "Gli autobus vengono dagli orari ufficiali di aziende, comuni e regioni. Rifiuti, parcheggi e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.")
-            + (NationalLists.AreIndexed(input) ? L.T(" Pharmacies and schools come from the national lists of the ministries.", " Farmacie e scuole vengono dagli elenchi nazionali dei ministeri.") : "")
+        ? L.T("Buses come from the official timetables of operators, municipalities and regions. The waste calendar, parking and the other local services were searched by hand, in a few municipalities only.",
+            "Gli autobus vengono dagli orari ufficiali di aziende, comuni e regioni. Il calendario dei rifiuti, i parcheggi e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.")
+            + (NationalLists.AreIndexed(input) ? L.T(" Waste figures, pharmacies and schools come from national lists.", " I dati sui rifiuti, le farmacie e le scuole vengono da elenchi nazionali.") : "")
         : L.T("Transport, waste and the other local services were searched by hand, in a few municipalities only.",
             "Trasporti, rifiuti e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.");
 

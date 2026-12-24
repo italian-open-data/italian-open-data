@@ -30,6 +30,9 @@ public sealed record NationalSourceState
 
     public required string LandingPage { get; init; }
 
+    /// <summary>The publisher's page of one municipality, with {region} and {istat} in place of its codes; null when there is none.</summary>
+    public string? MunicipalityPage { get; init; }
+
     public required DateTimeOffset AttemptedAt { get; init; }
 
     public string? Reason { get; init; }
@@ -43,7 +46,7 @@ public sealed record NationalSourceState
     /// <summary>When the file was last opened and read well: what follows is of that day. Null: never.</summary>
     public DateTimeOffset? ReadAt { get; init; }
 
-    /// <summary>The day the publisher gives to the data.</summary>
+    /// <summary>The day the publisher gives to the data; the last of the year, for the data of a year.</summary>
     public DateOnly? DataDate { get; init; }
 
     public long? Bytes { get; init; }
@@ -57,5 +60,8 @@ public sealed record NationalSourceState
 }
 
 /// <summary>How many items of one kind a list has in one municipality.</summary>
-/// <param name="Kind">pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary.</param>
+/// <param name="Kind">
+/// pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary. For what a list has once for each municipality, whose
+/// the figures are: own; group, several municipalities together; former, the municipalities that merged into this one.
+/// </param>
 public sealed record NationalCount(string IstatCode, string Kind, int Count);

@@ -85,6 +85,29 @@ public class NationalTests
     }
 
     [Fact]
+    public void Waste_says_whose_the_figures_are_and_not_the_figures()
+    {
+        const string Text = "\t\tProduzione anno 2025 (ISPRA)\r\nIstatComune;Regione;Comune;Dato riferito a;Totale RU (t)\r\n\t\t01001001;Piemonte;UNO;Comune;  1.362,637\r\n\t\t01001002;Piemonte;DUE;Vedi aggregazione: UNIONE;-\r\n\t\t01001003;Piemonte;TRE;Comune;5\r\n\r\nNote: (1) incluso il compostaggio";
+
+        var (counts, items, elsewhere) = Count(NationalReader.Waste, Text);
+
+        Assert.Equal([new("001001", "own", 1), new("001002", "former", 1), new("001002", "group", 1)], counts); // 001003 merged into 001002
+        Assert.Equal((3, 0), (items, elsewhere));
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Waste, "<html>Benvenuti</html>"));
+    }
+
+    [Fact]
+    public async Task An_edition_can_be_a_year()
+    {
+        var source = Source with { Id = "waste", Reader = NationalReader.Waste, Address = "https://health.example/get.php?&aa={version}&p=1", VersionPattern = new("aa=(\\d{4})\\b") };
+        var site = new Web(new() { ["/list"] = "<a href='get.php?&aa=2024'></a><a href='get.php?&aa=2025'></a>", ["/get.php?&aa=2025&p=1"] = "IstatComune;Dato riferito a\n01001001;Comune" });
+
+        var state = await ReadAsync(site, null, source);
+
+        Assert.Equal((null, "https://health.example/get.php?&aa=2025&p=1", new DateOnly(2025, 12, 31), 1), (state.Problem, state.Address, state.DataDate, state.ItemCount));
+    }
+
+    [Fact]
     public async Task Reads_the_latest_edition_once()
     {
         var site = new Web(new() { ["/list"] = "<a href='/f_20261223.csv'></a><a href='/f_20261224.csv'></a><a href='/f_20260901.csv'></a>", ["/f_20261224.csv"] = Pharmacies });
@@ -123,7 +146,7 @@ public class NationalTests
         var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
-        Assert.Equal(5, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
+        Assert.Equal(7, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!["024027"]);
         Assert.False(diagnostics.HasErrors);
 
@@ -171,6 +194,22 @@ public class NationalTests
         Assert.Contains("\"counts\":{\"pharmacy\":2,\"dispensary\":1}", json, StringComparison.Ordinal);
     }
 
+    [Theory]
+    [InlineData("own", true, "")]
+    [InlineData("group", true, "figures of several municipalities together")]
+    [InlineData("former", false, "figures still under the municipality or municipalities it was before")]
+    public void Waste_leads_to_the_official_page_of_the_municipality(string kind, bool ownPage, string says)
+    {
+        var input = Inputs("001001", List("waste", "C10", read: true, new NationalCount("001001", kind, 1)) with { DataDate = new DateOnly(2025, 12, 31), MunicipalityPage = "https://ministry.example/m?c={region}{istat}" });
+        var page = ownPage ? "https://ministry.example/m?c=01001001" : "https://ministry.example/waste";
+
+        var html = Page(input);
+        Assert.Contains($"<a href=\"{page}\" target=\"_blank\" rel=\"noopener noreferrer\">Pharmacies</a><span class=\"o\">✓ 2025</span>", html, StringComparison.Ordinal);
+        Assert.Contains("Ministry, data of 2025 ·", html, StringComparison.Ordinal);
+        Assert.Contains(says, html, StringComparison.Ordinal);
+        Assert.Equal(ownPage, Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0])).Contains("\"municipality_page\"", StringComparison.Ordinal));
+    }
+
     [Fact]
     public void Nothing_in_the_lists_is_an_answer_only_when_they_were_all_read()
     {
@@ -193,12 +232,12 @@ public class NationalTests
 
     private static readonly NationalCatalog Catalog = new() { Sources = [Source] };
 
-    private static async Task<NationalSourceState> ReadAsync(Web site, NationalSourceState? known)
+    private static async Task<NationalSourceState> ReadAsync(Web site, NationalSourceState? known, NationalSource? source = null)
     {
         using var client = new HttpClient(site, disposeHandler: false);
         var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
         var file = new NationalFile { Sources = known is null ? [] : [known] };
-        return Assert.Single(await new NationalIndexer(web, () => Task.FromResult<NationalPlaces?>(Places), () => Now, TextWriter.Null).RunAsync([Source], file, () => false, CancellationToken.None));
+        return Assert.Single(await new NationalIndexer(web, () => Task.FromResult<NationalPlaces?>(Places), () => Now, TextWriter.Null).RunAsync([source ?? Source], file, () => false, CancellationToken.None));
     }
 
     private sealed class Web(Dictionary<string, string> files) : HttpMessageHandler

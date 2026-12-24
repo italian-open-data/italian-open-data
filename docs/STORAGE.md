@@ -149,7 +149,7 @@ comment on every table that needs one. The program builds the database from that
 | `record`, `record_file` | The records: what the index says, corrections included, and the files to check |
 | `link` | The last check of each link |
 | `transit_feed`, `transit_service` | The official bus timetables, and what each has in each municipality |
-| `national_source`, `national_count` | The national lists, and how many pharmacies and schools each has in each municipality |
+| `national_source`, `national_count` | The national lists, and what each has in each municipality: how many pharmacies and schools, whose the waste figures are |
 | `score`, `municipality_score` | The scores, computed again at every update |
 | `score_history`, `change` | The history: only what changed |
 
@@ -188,15 +188,19 @@ under CC BY 4.0. They are downloaded when a timetable is due, and not kept.
 
 ### National lists
 
-`iod national` opens the lists of [`catalog/national-sources.yaml`](../catalog/national-sources.yaml), each kept by a ministry for
-the whole country, counts what each municipality has and throws them away. One reading covers every municipality, the ones
+`iod national` opens the lists of [`catalog/national-sources.yaml`](../catalog/national-sources.yaml), each kept by a ministry
+or a national body for the whole country, counts what each municipality has and throws them away. One reading covers every municipality, the ones
 whose site is closed included. An edition already read is not downloaded again.
 
 - **Pharmacies**: the ones open today. *Dispensary* is a smaller point that depends on a pharmacy.
 - **Schools**: the places with lessons, counted level by level; two schools of the same level at the same address count once.
   Offices, and schools inside hospitals and prisons, are left out. The nursery schools run by the provinces of Trento and
   Bolzano are in no list of the ministry.
-- **No row**, for a list with a `read_at`, means that the list has none there. Two municipalities born from a part of another,
+- **Waste**: ISPRA has one row for each municipality, so there is nothing to count: `item_count` only says that the figures are
+  there and `kind` whose they are. `own`; `group`, several municipalities together; `former`, still under the municipalities
+  that merged into this one. The figures are not kept: `national_source.municipality_page` is the address of ISPRA's page of one
+  municipality, where `{region}` (two digits) and `{istat}` (six) stand for its codes. It has no page for a `former` one.
+- **No row**, for a list with a `read_at`, means that the list has none there; for the costs of waste, that ISPRA does not have them. Two municipalities born from a part of another,
   Mappano and Misiliscemi, are the exception: a list can still count theirs with the one they left.
 - **Old codes**: the ministries go on using codes that changed or municipalities that merged.
   [`catalog/former-codes.yaml`](../catalog/former-codes.yaml) says which municipality they are today. `items_elsewhere` counts

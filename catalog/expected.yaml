@@ -442,8 +442,10 @@ datasets:
     typical_source: SIOPE - Banca d'Italia / MEF
     preferred_formats: [CSV]
 
+  # C04, C10 and C11 are read by `iod national`, from catalog/national-sources.yaml: one list for every municipality.
   - id: C04
     category: C
+    theme: services
     title: Municipal waste and separate collection
     title_it: Rifiuti urbani e raccolta differenziata
     frequency: annual
@@ -504,7 +506,6 @@ datasets:
     typical_source: ISPRA
     preferred_formats: [CSV, SHP]
 
-  # Read by `iod national`, from catalog/national-sources.yaml: one list for every municipality.
   - id: C10
     category: C
     theme: services

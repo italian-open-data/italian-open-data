@@ -8,11 +8,13 @@ public enum NationalReader
 {
     Pharmacies,
     Schools,
+    Waste,
+    WasteCosts,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
 public sealed record NationalSource(
-    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri VersionPage, Regex VersionPattern, string Publisher, string? License, string LandingPage)
+    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri VersionPage, Regex VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null)
 {
     /// <summary>What <see cref="Address"/> holds in place of the name of the edition.</summary>
     public const string VersionMark = "{version}";
@@ -48,6 +50,7 @@ public sealed class NationalCatalog
             var publisher = item.String("publisher", required: true);
             var license = item.String("license");
             var landing = item.String("landing_page", required: true);
+            var ownPage = item.String("municipality_page");
             item.ReportUnknownKeys();
             if (id is null || dataset is null || reader is null || title is null || address is null || page is null || pattern is null || publisher is null || landing is null)
             {
@@ -70,7 +73,7 @@ public sealed class NationalCatalog
             }
 
             var web = true;
-            foreach (var (key, value) in new[] { ("address", address.Replace(NationalSource.VersionMark, "0", StringComparison.Ordinal)), ("version_page", page), ("landing_page", landing) })
+            foreach (var (key, value) in new[] { ("address", address.Replace(NationalSource.VersionMark, "0", StringComparison.Ordinal)), ("version_page", page), ("landing_page", landing), ("municipality_page", ownPage ?? landing) })
             {
                 if (!Uri.TryCreate(value, UriKind.Absolute, out var url) || url.Scheme is not ("http" or "https"))
                 {
@@ -81,7 +84,7 @@ public sealed class NationalCatalog
 
             if (web)
             {
-                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, new Uri(page), pattern, publisher, license, landing));
+                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, new Uri(page), pattern, publisher, license, landing, ownPage));
             }
         }
 

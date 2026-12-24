@@ -31,7 +31,7 @@ const string Usage = """
       transit [<feed>…]      Read the official bus timetables of catalog/transit-feeds.yaml (or only these): stops and
                              lines in each municipality; no timetable is kept
       national [<source>…]   Read the national lists of catalog/national-sources.yaml (or only these): how many pharmacies
-                             and schools each municipality has; no list is kept
+                             and schools each municipality has, where its waste figures are; no list is kept
       check                  Check every link
       score                  Compute the scores again
       site                   Build the statistics site into site/, and the figures of the README
@@ -679,7 +679,7 @@ async Task<int> RunNational(IndexData index)
     index.National = merged;
     return 0;
 
-    static (string, string, string, string?, string, string?, string) Description(NationalSourceState s) => (s.Id, s.Dataset, s.Title, s.TitleIt, s.Publisher, s.License, s.LandingPage);
+    static (string, string, string, string?, string, string?, string, string?) Description(NationalSourceState s) => (s.Id, s.Dataset, s.Title, s.TitleIt, s.Publisher, s.License, s.LandingPage, s.MunicipalityPage);
 }
 
 // For the large files of a few publishers: no limit on the whole download, only on the wait for an answer.

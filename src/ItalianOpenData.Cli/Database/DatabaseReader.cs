@@ -343,6 +343,14 @@ public static class DatabaseReader
         Rows(connection, "SELECT id, started_at, finished_at, source_commit FROM run ORDER BY id")
             .Select(r => new RunRow(r.Long(0), r.TimeOrNull(1)!.Value, r.TimeOrNull(2), r.TextOrNull(3))).ToList();
 
+    private static bool HasColumn(SqliteConnection connection, string table, string column)
+    {
+        using var command = new SqliteCommand("SELECT count(*) FROM pragma_table_info($table) WHERE name = $column", connection);
+        command.Parameters.AddWithValue("$table", table);
+        command.Parameters.AddWithValue("$column", column);
+        return (long)command.ExecuteScalar()! > 0;
+    }
+
     private static bool HasTable(SqliteConnection connection, string table)
     {
         using var command = new SqliteCommand("SELECT count(*) FROM sqlite_schema WHERE type = 'table' AND name = $name", connection);
@@ -368,9 +376,10 @@ public static class DatabaseReader
             .Select(r => (Source: r.Text(0), Count: new NationalCount(r.Text(1), r.Text(2), r.Int(3)))).ToLookup(c => c.Source, c => c.Count, StringComparer.Ordinal);
         return new NationalFile
         {
-            Sources = Rows(connection, """
+            Sources = Rows(connection, $"""
                 SELECT id, dataset_id, title, title_it, address, publisher, license, landing_page, attempted_at, reason, problem, failures,
-                       reader_version, read_at, data_date, bytes, item_count, items_elsewhere
+                       reader_version, read_at, data_date, bytes, item_count, items_elsewhere,
+                       {(HasColumn(connection, "national_source", "municipality_page") ? "municipality_page" : "NULL")}
                 FROM national_source ORDER BY id
                 """)
                 .Select(r => new NationalSourceState
@@ -393,6 +402,7 @@ public static class DatabaseReader
                     Bytes = r.LongOrNull(15),
                     ItemCount = r.Int(16),
                     ItemsElsewhere = r.Int(17),
+                    MunicipalityPage = r.TextOrNull(18),
                     Municipalities = counts[r.Text(0)].ToList(),
                 })
                 .ToList(),

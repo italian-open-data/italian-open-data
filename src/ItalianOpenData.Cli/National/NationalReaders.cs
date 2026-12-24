@@ -4,8 +4,9 @@ using ItalianOpenData.Transit;
 namespace ItalianOpenData.National;
 
 /// <summary>One thing of a list, and what the list says of where it is.</summary>
+/// <param name="FormerKind">The kind when the list has it under a code no longer in use; null: the same.</param>
 /// <param name="Key">What makes it one: two rows with the same key, kind and municipality count once.</param>
-public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position);
+public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position, string? FormerKind = null);
 
 /// <summary>
 /// Reads the national lists. Of every row only the place, the kind and a key to count with are looked at: never the name
@@ -19,7 +20,9 @@ public static class NationalReaders
     public static IEnumerable<NationalItem> Read(NationalReader reader, TextReader text, DateOnly today) => reader switch
     {
         NationalReader.Pharmacies => Pharmacies(text, today),
-        _ => Schools(text),
+        NationalReader.Schools => Schools(text),
+        NationalReader.Waste => PerMunicipality(text, "Dato riferito a"),
+        _ => PerMunicipality(text, "Numero di comuni"),
     };
 
     /// <summary>
@@ -70,6 +73,35 @@ public static class NationalReaders
 
             var where = Loading.Slugs.Of(rows[address].ToString(), int.MaxValue);
             yield return new NationalItem(level, where.Length == 0 || where == "non-disponibile" ? rows[id].ToString() : where, null, rows[code].ToString(), rows[place].ToString(), null);
+        }
+    }
+
+    /// <summary>
+    /// The files of ISPRA, a row for each municipality after a few lines of title. We note that the figures are there, and whose
+    /// they are, and never the figures: they are on ISPRA's page of the municipality.
+    /// </summary>
+    /// <param name="whose">The column that says "Vedi aggregazione" when the figures are of several municipalities together.</param>
+    private static IEnumerable<NationalItem> PerMunicipality(TextReader text, string whose)
+    {
+        var rows = new CsvRows(text, ';');
+        while (rows.Column("IstatComune") < 0)
+        {
+            if (!rows.Read())
+            {
+                throw new InvalidDataException("the file has no column 'IstatComune'");
+            }
+        }
+
+        var (code, group) = (Need(rows, "IstatComune"), Need(rows, whose));
+        while (rows.Read())
+        {
+            if (rows[code] is not { Length: 8 } own || own.ContainsAnyExceptInRange('0', '9')) // the notes at the end
+            {
+                continue;
+            }
+
+            var istat = own[2..].ToString(); // the first two digits are the region
+            yield return new NationalItem(rows[group].StartsWith("Vedi", StringComparison.OrdinalIgnoreCase) ? "group" : "own", istat, istat, null, null, null, "former");
         }
     }
 

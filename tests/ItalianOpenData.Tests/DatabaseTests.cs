@@ -265,7 +265,7 @@ public sealed class DatabaseTests : IDisposable
         var source = new NationalSourceState
         {
             Id = "population", Dataset = "C01", Title = "Population", TitleIt = "Popolazione", Address = "https://list.example/p_20261224.csv", Publisher = "Ministry", License = "IODL-2.0", LandingPage = "https://list.example/",
-            AttemptedAt = Now, Reason = "timeout", Problem = "it took too long", Failures = 2, ReaderVersion = 1, ReadAt = Now.AddDays(-7), DataDate = new DateOnly(2026, 12, 17), Bytes = 11_000_000, ItemCount = 4, ItemsElsewhere = 1,
+            AttemptedAt = Now, Reason = "timeout", Problem = "it took too long", Failures = 2, ReaderVersion = 1, ReadAt = Now.AddDays(-7), DataDate = new DateOnly(2026, 12, 17), Bytes = 11_000_000, ItemCount = 4, ItemsElsewhere = 1, MunicipalityPage = "https://list.example/{istat}",
             Municipalities = [new NationalCount("071020", "nursery", 1), new NationalCount("071020", "primary", 2), new NationalCount("071999", "primary", 1)],
         };
 
@@ -275,6 +275,9 @@ public sealed class DatabaseTests : IDisposable
         Assert.Equal(["071020|population|nursery|1", "071020|population|primary|2"], Query("SELECT * FROM national_count"));
         using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
         {
+            using var column = new SqliteCommand("ALTER TABLE national_source DROP COLUMN municipality_page", connection);
+            column.ExecuteNonQuery();
+            Assert.Null(Assert.Single(DatabaseReader.National(connection).Sources).MunicipalityPage);
             using var drop = new SqliteCommand("DROP TABLE national_count; DROP TABLE national_source", connection);
             drop.ExecuteNonQuery();
         }

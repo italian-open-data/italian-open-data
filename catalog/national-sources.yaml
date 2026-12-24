@@ -6,11 +6,13 @@
 #
 #   id:              fixed: the database refers to it
 #   dataset:         the dataset of catalog/expected.yaml it answers to
-#   reader:          how the file is read (National/NationalReaders.cs): pharmacies or schools
+#   reader:          how the file is read (National/NationalReaders.cs): pharmacies, schools, waste or waste_costs
 #   title, title_it: what the list holds, for the site
 #   address:         the file. {version} stands for the latest edition named in version_page
 #   version_page, version_pattern:  the publisher's page that lists the editions, and the regular expression whose
-#                    first group is the name of one. It ends with the day of the data, as in 20261224
+#                    first group is the name of one: a year, or something that ends with the day of the data, as in 20261224
+#   municipality_page:  the publisher's page of one municipality, when there is one. {istat} is its ISTAT code of six digits,
+#                    {region} the one of its region
 #   publisher, license, landing_page:  as the publisher states them
 #
 # To try one: `iod national <id>`.
@@ -73,3 +75,27 @@ sources:
     publisher: Ministero dell'Istruzione e del Merito
     license: IODL-2.0
     landing_page: https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf?area=Scuole&datasetId=DS0430SCUANAAUTPAR
+
+  # ISPRA, the national register of waste: the figures are on its page of each municipality, with the years since 2010.
+  - id: waste
+    dataset: C04
+    reader: waste
+    title: Waste produced and separate collection
+    title_it: Rifiuti prodotti e raccolta differenziata
+    address: https://www.catasto-rifiuti.isprambiente.it/get/getDettaglioComunale.csv.php?&aa={version}
+    version_page: https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadComune
+    version_pattern: 'getDettaglioComunale\.csv\.php\?&aa=(\d{4})\b'
+    municipality_page: https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune={region}{istat}&regid={region}{istat}
+    publisher: ISPRA - Catasto nazionale rifiuti
+    landing_page: https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadComune
+  - id: waste-costs
+    dataset: C04
+    reader: waste_costs
+    title: Cost of the waste service
+    title_it: Costi del servizio rifiuti
+    address: https://www.catasto-rifiuti.isprambiente.it/costi/getCostiComunaleproc.csv.php?costicomuneproc&aa={version}&regid=1&regid2=Italia&reg1=Italia&p=1
+    version_page: https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadcosticomune
+    version_pattern: 'getCostiComunaleproc\.csv\.php\?costicomuneproc&aa=(\d{4})\b'
+    municipality_page: https://www.catasto-rifiuti.isprambiente.it/index.php?pg=sintesicomune&comune={region}{istat}&regid={region}{istat}
+    publisher: ISPRA - Catasto nazionale rifiuti
+    landing_page: https://www.catasto-rifiuti.isprambiente.it/index.php?pg=downloadcosticomune

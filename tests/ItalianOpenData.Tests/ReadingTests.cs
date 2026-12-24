@@ -214,7 +214,7 @@ public class ReadingTests
         var themes = Themes.Of(catalog, datasets);
         Assert.DoesNotContain(themes, t => t.Id.Length == 0);
         Assert.Equal(catalog.Datasets.Count(d => d.Theme is not null), themes.Sum(t => t.Places.Count)); // each once
-        Assert.Equal(["C10", "C11"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
+        Assert.Equal(["C04", "C10", "C11"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
         Assert.Equal("services", Assert.Single(themes, t => t.Optional).Id);
         Assert.All(catalog.Themes, t => Assert.Contains($"i.i-{t.Id}{{", SiteLayout.Styles, StringComparison.Ordinal));
         Assert.Equal(themes.Select(t => t.Id), catalog.Themes.Select(t => t.Id).Where(id => catalog.Datasets.Any(d => d.Theme == id))); // the order of the catalog, without the empty ones
@@ -255,7 +255,7 @@ public class ReadingTests
         var html = SitePages.Municipality(Inputs(null, m), m);
         Assert.Contains("<li>Budget<span>", html, StringComparison.Ordinal);
         Assert.Contains("<li>Buses<span>", html, StringComparison.Ordinal);
-        Assert.Contains("<li>Waste<span>", html, StringComparison.Ordinal);
+        Assert.Contains("<li>Waste calendar<span>", html, StringComparison.Ordinal);
         Assert.DoesNotContain("Population", html, StringComparison.Ordinal); // nobody looks for it yet
         Assert.DoesNotContain("<svg", html, StringComparison.Ordinal); // the drawings are in the style sheet, once for all the pages
     }

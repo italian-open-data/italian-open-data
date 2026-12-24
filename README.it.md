@@ -56,7 +56,7 @@ OGNI ORA, solo ciò che è dovuto: prima il mai letto, poi ciò che è vecchio, 
   iod discover   ogni comune con un adattatore almeno ogni 30 giorni: la sua "Amministrazione trasparente"
   iod apply      le nuove edizioni nelle schede; una lettura che trova meno viene fermata per una persona
   iod transit    ogni orario ufficiale degli autobus almeno ogni 7 giorni: quali comuni copre
-  iod national   ogni elenco nazionale almeno ogni 7 giorni: quante farmacie e scuole ha ogni comune
+  iod national   ogni elenco nazionale almeno ogni 7 giorni: farmacie, scuole e rifiuti di ogni comune
         │
         ▼
 il database                           una scheda per dato, trovata dal programma; ciò che controllano le persone è in corrections/ e vince

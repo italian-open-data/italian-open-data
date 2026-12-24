@@ -110,7 +110,7 @@ obbligatori**, in sette temi, più i servizi locali.
 | Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17) | Gli altri enti controllati |
 | Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
 | Controlli | Relazione anticorruzione (A18) | Attestazione sulla trasparenza, revisori, Corte dei conti, registro degli accessi, catalogo dei dati |
-| Servizi locali | Autobus (B01), farmacie (C10), scuole (C11) | Rifiuti e gli altri della categoria B; chi li tiene è nello studio |
+| Servizi locali | Autobus (B01), farmacie (C10), scuole (C11), dati sui rifiuti (C04) | Il calendario dei rifiuti e gli altri della categoria B; chi li tiene è nello studio |
 
 A parte: la relazione annuale sui proventi delle multe (obbligatoria, senza un posto fisso) e gli appalti (banca dati nazionale).
 
@@ -166,7 +166,9 @@ Ogni passo si misura prima di iniziare il successivo.
       [ARCHIVIAZIONE.md](ARCHIVIAZIONE.md#elenchi-nazionali)): 20.783 farmacie e dispensari in 7.148 comuni e 50.176 sedi
       scolastiche in 6.885. Ogni voce ha trovato il suo comune, grazie a una tabella di 161 codici vecchi che servirà anche
       alle prossime fonti. Costa 27 MB, e solo quando esce un'edizione nuova: ogni settimana per le farmacie, una volta l'anno
-      per le scuole.
+      per le scuole. **Rifiuti fatti il 24 dicembre 2026:** ISPRA ha i dati 2025 di tutti i 7.893 comuni, e i costi del
+      servizio di 6.876; ogni pagina porta alla pagina di ISPRA su quel comune. 4 MB l'anno.
+      Poi: elezioni, popolazione, conto annuale.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, carta dei servizi,
       procedimenti, statuto, organigramma e il resto della tabella.
    4. *Quelli che chiedono prima delle regole:* bandi di concorso (mai le graduatorie), personale non a tempo indeterminato,

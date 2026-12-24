@@ -90,9 +90,10 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             return Failed(Reason.Unreadable, "the publisher's page names no edition");
         }
 
-        if (version.Length < 8 || !DateOnly.TryParseExact(version[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day))
+        var year = version.Length == 4 ? version + "1231" : version;
+        if (year.Length < 8 || !DateOnly.TryParseExact(year[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day))
         {
-            return Failed(Reason.Unreadable, $"the name of the edition, '{version}', does not end with a day");
+            return Failed(Reason.Unreadable, $"the name of the edition, '{version}', is not a year and does not end with a day");
         }
 
         var address = source.Address.Replace(NationalSource.VersionMark, Uri.EscapeDataString(version), StringComparison.Ordinal);
@@ -168,7 +169,8 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         foreach (var item in items)
         {
             var place = places.Find(item);
-            if (!seen.Add((place ?? item.IstatCode ?? item.CadastralCode, item.Kind, item.Key)))
+            var kind = place is not null && place != item.IstatCode ? item.FormerKind ?? item.Kind : item.Kind;
+            if (!seen.Add((place ?? item.IstatCode ?? item.CadastralCode, kind, item.Key)))
             {
                 continue;
             }
@@ -179,7 +181,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             }
             else
             {
-                counts[(place, item.Kind)] = counts.GetValueOrDefault((place, item.Kind)) + 1;
+                counts[(place, kind)] = counts.GetValueOrDefault((place, kind)) + 1;
             }
         }
 
@@ -195,6 +197,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         Publisher = source.Publisher,
         License = source.License,
         LandingPage = source.LandingPage,
+        MunicipalityPage = source.MunicipalityPage,
     };
 
     /// <summary>The part of an address that names its edition; null when it is not an address of this source.</summary>

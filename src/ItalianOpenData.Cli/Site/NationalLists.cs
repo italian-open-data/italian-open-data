@@ -2,6 +2,7 @@ using System.Globalization;
 using System.Net;
 using System.Text;
 using ItalianOpenData.National;
+using ItalianOpenData.Scoring;
 
 namespace ItalianOpenData.Site;
 
@@ -36,7 +37,12 @@ public static class NationalLists
         public IReadOnlyList<Source> Of(string istatCode) => _sources[istatCode].ToList();
     }
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary"];
+    // For what a list has once for each municipality: whose the figures are (NationalCount).
+    private const string Own = "own";
+    private const string Group = "group";
+    private const string Former = "former";
+
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Own, Group, Former];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -49,13 +55,38 @@ public static class NationalLists
 
     public static bool AreIndexed(SitePages.Inputs input) => input.National is { Sources.Count: > 0 };
 
-    /// <summary>The page of the list about this dataset that has most here.</summary>
-    public static DirectLink? Link(Reading reading, string dataset) =>
-        reading.National.FirstOrDefault(s => s.List.Dataset == dataset && DirectLink.IsWeb(s.List.LandingPage)) is { } source ? new DirectLink(source.List.LandingPage, null, null) : null;
+    /// <summary>The regions as the publishers number them, by the first part of their name.</summary>
+    private static readonly string[] Regions =
+    [
+        "Piemonte", "Valle d'Aosta", "Lombardia", "Trentino-Alto Adige", "Veneto", "Friuli-Venezia Giulia", "Liguria", "Emilia-Romagna", "Toscana", "Umbria",
+        "Marche", "Lazio", "Abruzzo", "Molise", "Campania", "Puglia", "Basilicata", "Calabria", "Sicilia", "Sardegna",
+    ];
 
-    /// <summary>How many there are, for a row; nothing when the dataset is not in a national list.</summary>
+    /// <summary>Where the list leads for this municipality: its own page there, when it has one; otherwise the page of the list that has most here.</summary>
+    public static DirectLink? Link(Reading reading, string dataset)
+    {
+        var source = reading.National.FirstOrDefault(s => s.List.Dataset == dataset && DirectLink.IsWeb(s.List.LandingPage));
+        return source is null ? null : new DirectLink(OwnPage(source, reading.Score) ?? source.List.LandingPage, IsPerMunicipality(source) ? Date(source) : null, null);
+    }
+
+    /// <summary>The publisher's page of this municipality; null when there is none, or when the publisher still knows it as the ones it was born from.</summary>
+    public static string? OwnPage(Source source, MunicipalityScore m)
+    {
+        var region = Array.FindIndex(Regions, r => m.Region.StartsWith(r, StringComparison.OrdinalIgnoreCase)) + 1;
+        return region == 0 || source.List.MunicipalityPage is not { } page || source.Counts.All(c => c.Kind == Former)
+            ? null
+            : page.Replace("{region}", region.ToString("00", CultureInfo.InvariantCulture), StringComparison.Ordinal).Replace("{istat}", m.IstatCode, StringComparison.Ordinal) is var url && DirectLink.IsWeb(url) ? url : null;
+    }
+
+    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former;
+
+    /// <summary>The day of the data, or the year when they are of a whole one.</summary>
+    private static string Date(Source source) => source.List.DataDate is { Month: 12, Day: 31 } last && IsPerMunicipality(source)
+        ? last.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate:yyyy-MM-dd}");
+
+    /// <summary>How many there are, for a row; nothing when the dataset is not in a national list, or when it is not something to count.</summary>
     public static string? Count(Reading reading, string dataset) =>
-        reading.National.Where(s => s.List.Dataset == dataset).Sum(s => s.Counts.Sum(c => c.Count)) is > 0 and var count ? Num(count) : null;
+        reading.National.Where(s => s.List.Dataset == dataset && !IsPerMunicipality(s)).Sum(s => s.Counts.Sum(c => c.Count)) is > 0 and var count ? Num(count) : null;
 
     /// <summary>The card of a municipality's page.</summary>
     public static void Card(StringBuilder b, SitePages.Inputs input, Reading reading)
@@ -66,7 +97,7 @@ public static class NationalLists
         }
 
         b.Append($"<section class=\"card\" id=\"national\"><h2>{L.T("From the national lists", "Dagli elenchi nazionali")}</h2>");
-        b.Append($"<p class=\"note\">{L.T("What the ministries publish about this municipality. We count it, and lead to the official list.", "Che cosa pubblicano i ministeri su questo comune. Noi lo contiamo, e portiamo all'elenco ufficiale.")}</p>");
+        b.Append($"<p class=\"note\">{L.T("What ministries and national bodies publish about this municipality. We lead to the official data.", "Che cosa pubblicano i ministeri e gli enti nazionali su questo comune. Noi portiamo ai dati ufficiali.")}</p>");
         foreach (var (place, d) in reading.Score.Datasets.Index())
         {
             var own = reading.National.Where(s => s.List.Dataset == d.Id).ToList();
@@ -87,13 +118,13 @@ public static class NationalLists
                 b.Append("<ul class=\"buses\">");
                 foreach (var source in own)
                 {
-                    Row(b, source);
+                    Row(b, source, reading.Score);
                 }
 
                 b.Append("</ul>");
             }
 
-            if (own.Exists(s => s.Counts.Any(c => c.Kind is not ("pharmacy" or "dispensary"))))
+            if (own.Exists(s => s.Counts.Any(c => c.Kind is "nursery" or "primary" or "lower_secondary" or "upper_secondary")))
             {
                 b.Append($"<p class=\"note\">{L.T("Places counted level by level: a building with two levels counts twice. Schools inside hospitals and prisons are left out.", "Sedi contate grado per grado: un edificio con due gradi vale due. Sono escluse le scuole negli ospedali e nelle carceri.")}");
                 b.Append(WithoutNurseries.Any(p => reading.Score.IstatCode.StartsWith(p, StringComparison.Ordinal))
@@ -104,13 +135,26 @@ public static class NationalLists
         b.Append("</section>");
     }
 
-    private static void Row(StringBuilder b, Source source)
+    private static void Row(StringBuilder b, Source source, MunicipalityScore m)
     {
         var list = source.List;
         b.Append("<li><p>");
-        b.Append(source.Counts[0].Kind is "pharmacy" or "dispensary" ? "" : $"{E(L.It ? list.TitleIt ?? list.Title : list.Title)}: ");
-        b.Append(string.Join(" · ", source.Counts.Select(c => $"<b>{Num(c.Count)}</b> {E(Kind(c.Kind, c.Count))}")));
-        b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {L.T("data of", "dati del")} {list.DataDate:yyyy-MM-dd} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
+        var title = E(L.It ? list.TitleIt ?? list.Title : list.Title);
+        if (IsPerMunicipality(source))
+        {
+            var own = OwnPage(source, m);
+            b.Append(own is null ? $"<b>{title}</b>" : $"<a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\"><b>{title}</b></a>");
+            b.Append(source.Counts.Any(c => c.Kind == Own) ? ""
+                : source.Counts.Any(c => c.Kind == Group) ? $" <small class=\"sub\">{L.T("figures of several municipalities together", "dati di più comuni insieme")}</small>"
+                : $" <small class=\"sub\">{L.T("figures still under the municipality or municipalities it was before", "dati ancora sotto il comune o i comuni di prima")}</small>");
+        }
+        else
+        {
+            b.Append(source.Counts[0].Kind is "pharmacy" or "dispensary" ? "" : $"{title}: ");
+            b.Append(string.Join(" · ", source.Counts.Select(c => $"<b>{Num(c.Count)}</b> {E(Kind(c.Kind, c.Count))}")));
+        }
+
+        b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {L.T("data of", "dati del")} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
         if (DirectLink.IsWeb(list.Address))
         {
             b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{L.T("The file for all of Italy (CSV)", "Il file di tutta Italia (CSV)")}</a>");
