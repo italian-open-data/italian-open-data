@@ -299,6 +299,17 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v5
 
+      # An update can last hours and builds the site with the code it started with: if the code or the catalog changed on
+      # main meanwhile, site.yml had already published a newer one, and this deployment has just replaced it.
+      - name: Rebuild the site if the code changed meanwhile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          files=$(gh api "repos/$GITHUB_REPOSITORY/compare/$GITHUB_SHA...$GITHUB_REF_NAME" --jq '.files[].filename')
+          if grep -qE '^(src|catalog|corrections)/' <<< "$files"; then
+            gh workflow run site.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
+          fi
+
   report-failure:
     needs: [update, deploy]
     if: failure()
