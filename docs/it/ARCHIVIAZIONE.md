@@ -49,9 +49,9 @@ senza limiti di spazio totale o di traffico, e le versioni vecchie si possono ca
 
 Due aggiornamenti non girano mai insieme: lo impedisce già il gruppo `concurrency` del workflow.
 
-**Un giro può durare più di 4 ore**, quindi pubblica anche dopo ogni passo lungo (censimento, scoperta, link). Un giro
-che si ferma perde solo il passo in cui era; uno che finisce cancella le sue versioni parziali. Una versione rifiutata da
-un controllo resta tra i file del giro per 7 giorni.
+**Un giro può durare più di 4 ore**, quindi pubblica anche dopo ogni passo lungo: censimento, scoperta e ognuna delle
+tre parti del controllo dei link. Un giro che si ferma perde solo il passo in cui era; uno che finisce cancella le sue
+versioni parziali. Una versione rifiutata da un controllo resta tra i file del giro per 7 giorni.
 
 ### Controlli prima di pubblicare
 

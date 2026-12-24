@@ -14,7 +14,8 @@
 #   discover  new editions in "Amministrazione trasparente", for municipalities on a platform with an adapter
 #   apply     the findings into records; records reviewed by a person are never rewritten, and a reading that
 #             finds less than an earlier one is held (both listed in one issue, "Records to review")
-#   run       the links due; then the scores and the site
+#   check     the links due, in three parts: the database is published after each
+#   run       the last part of the links; then the scores and the site
 #
 # Each step has a time budget: it starts nothing new once it is spent and saves what it did. A run that stops on
 # its budget leaves work for the next one, which GitHub keeps waiting (concurrency below) and starts as soon as
@@ -68,7 +69,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    # Budgets below: 45 + 120 + 120 minutes, plus build, apply, score and the site; one item read when a budget
+    # Budgets below: 45 + 120 + 3 x 40 minutes, plus build, apply, score and the site; one item read when a budget
     # runs out can still take a few minutes.
     timeout-minutes: 330
     defaults:
@@ -181,8 +182,32 @@ jobs:
           ALLOW_DROPS: ${{ inputs.allow_drops }}
         run: .github/scripts/publish-database.sh partial
 
-      - name: Check the links, compute the scores and build the site
-        run: ./out/iod run --max-age 7 --budget 120 $RUN | tee -a work.log
+      # The links take as long as the publications, so they are checked in three parts: each goes on from the links the
+      # one before did not reach. What the first two leave is not work for another run: only the last writes in work.log.
+      - name: Check the links (1 of 3)
+        run: ./out/iod check --max-age 7 --budget 40 $RUN
+
+      - name: Publish the links (1 of 3)
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALLOW_DROPS: ${{ inputs.allow_drops }}
+        run: .github/scripts/publish-database.sh partial
+
+      - name: Check the links (2 of 3)
+        run: ./out/iod check --max-age 7 --budget 40 $RUN
+
+      - name: Publish the links (2 of 3)
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALLOW_DROPS: ${{ inputs.allow_drops }}
+        run: .github/scripts/publish-database.sh partial
+
+      - name: Check the links (3 of 3), compute the scores and build the site
+        run: ./out/iod run --max-age 7 --budget 40 $RUN | tee -a work.log
 
       - name: Publish the database
         id: publish
