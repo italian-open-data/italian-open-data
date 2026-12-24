@@ -215,8 +215,9 @@ Alongside it, pages that make everything we hold readable without opening JSON o
 - **broken links**, one page per region: every link that failed at the last check, with since when; the files that
   robots.txt forbids are only counted, and listed on the page of the municipality.
 
-Every page exists in English (`site/`) and Italian (`site/it/`), with a link to switch language; the
-downloads are shared by both. Municipalities closed to automated clients are marked on every page,
+The pages are in Italian only since 24 December 2026: two languages doubled the space, and GitHub Pages stops at 1 GB.
+The English words stay in the program (`iod site --language en`) for a site of its own (milestone 5b of the
+[roadmap](ROADMAP.md)). Municipalities closed to automated clients are marked on every page,
 with the reason (robots.txt, anti-bot page, connections refused).
 
 No external scripts or fonts, light and dark theme, works on phones.

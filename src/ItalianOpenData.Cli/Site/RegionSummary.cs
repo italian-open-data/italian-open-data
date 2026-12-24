@@ -44,7 +44,7 @@ public static class RegionSummary
     {
         var readings = input.Scores.Municipalities.Where(m => m.Region == region).Select(m => input.Readings[m.IstatCode]).ToList();
         var b = new StringBuilder();
-        SiteLayout.Open(b, $"{region} — Italian Open Data", L.T($"The data of the municipalities of {region}: what there is, what is missing and why.", $"I dati dei comuni di questa regione ({region}): che cosa c'è, che cosa manca e perché."), "../", Index, File(region));
+        SiteLayout.Open(b, $"{region} — Italian Open Data", L.T($"The data of the municipalities of {region}: what there is, what is missing and why.", $"I dati dei comuni di questa regione ({region}): che cosa c'è, che cosa manca e perché."), "../", Index);
         b.Append($"<p class=\"crumbs\"><a href=\"../{Index}\">{L.T("Regions", "Regioni")}</a> › {E(region)}</p><h1>{E(region)}</h1>");
         b.Append($"<p class=\"note\"><a href=\"{MunicipalitiesPage.Link("../", ("region", region))}\">{L.T("All its municipalities", "Tutti i suoi comuni")}</a> · <a href=\"../{RegionPages.DiscoveriesFile(region)}\">{L.T("Discoveries", "Scoperte")}</a> · <a href=\"../{RegionPages.LinksFile(region)}\">{L.T("Broken links", "Link rotti")}</a></p>");
 

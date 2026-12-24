@@ -69,6 +69,16 @@ public class ReasonsPageTests
     }
 
     [Fact]
+    public void The_site_is_in_one_language_and_old_italian_addresses_still_lead_to_their_page()
+    {
+        Assert.Equal("it", L.Languages[0]);
+        Assert.DoesNotContain("hreflang", ReasonsPage.Page(Inputs()), StringComparison.Ordinal);
+        var missing = SiteGenerator.NotFoundPage("https://example.github.io/iod/");
+        Assert.Contains("replace('/it/','/')", missing, StringComparison.Ordinal);
+        Assert.Contains("href=\"https://example.github.io/iod/\"", missing, StringComparison.Ordinal);
+    }
+
+    [Fact]
     public void Page_is_bilingual_and_shows_the_next_try_of_temporary_failures()
     {
         L.Set("it");

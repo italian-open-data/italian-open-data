@@ -116,7 +116,7 @@ public static class MunicipalitiesPage
             w.WriteString("opens", L.T("opens", "apre"));
             w.WriteString("page", L.T("web page", "pagina web"));
             w.WriteString("section", L.T("opens its page on the site", "apre la sua pagina sul sito"));
-            w.WriteString("links", $"{L.Shared("../")}data/{DirectLink.FileName}");
+            w.WriteString("links", $"../data/{DirectLink.FileName}");
             w.WriteString("locale", L.Code);
             w.WriteEndObject();
 

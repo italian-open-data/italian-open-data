@@ -44,7 +44,7 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 
 La provincia di Foggia, tutti i 61 comuni; **Foggia** (grande), **Cerignola** (medio) e
 **Stornara** (piccolo) sono stati censiti prima a mano.
-→ [Sfoglia i comuni](https://italian-open-data.github.io/italian-open-data/it/municipalities/)
+→ [Sfoglia i comuni](https://italian-open-data.github.io/italian-open-data/municipalities/)
 
 ## Come funziona
 
@@ -65,7 +65,7 @@ il database                           una scheda per dato, trovata dal programma
   iod score · iod site
         │
         ▼
-GitHub Releases (il database) · GitHub Pages (inglese e italiano)
+GitHub Releases (il database) · GitHub Pages (in italiano)
 ```
 
 Una persona serve solo dove il programma si ferma: una piattaforma senza adattatore (scritto una
@@ -82,7 +82,7 @@ viene letto appena lo è.
 Un errore viene riprovato dopo un'attesa che dipende dal motivo: 1 ora per un server che non ha risposto
 (raddoppia a ogni nuovo errore), 6 ore per una pagina anti-bot o un accesso negato, 1 giorno per un indirizzo
 inesistente; il robots.txt viene riletto quando la voce invecchia. La pagina *Perché non si aggiorna*
-(`it/reasons.html`) elenca ogni comune o file che non si è potuto leggere, raggruppati per chi deve agire: il
+(`reasons.html`) elenca ogni comune o file che non si è potuto leggere, raggruppati per chi deve agire: il
 comune deve aprire ai programmi (da contattare), il comune deve correggere i link rotti, noi dobbiamo scrivere un
 adattatore, oppure nessuno (un errore temporaneo).
 

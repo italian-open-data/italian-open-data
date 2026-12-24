@@ -16,6 +16,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 | 3 | La pagina GitHub: ogni dato leggibile subito, a ogni aggiornamento | in parte fatto |
 | 4 | Il gioco: il comune come una città da gestire | idea |
 | 5 | Il portale: i dati mostrati nel modo consueto | idea |
+| 5b | Il sito in inglese, in un progetto a parte costruito dal database che pubblichiamo | pianificato, dopo i dati e le pagine |
 | 6 | Il punteggio: un metodo nuovo, quando ci saranno i dati | messo da parte |
 | — | Chiedere a fornitori e comuni di aprire quello che è chiuso | dopo 1 e 3 |
 | — | Trasversale: API REST e infrastruttura | da decidere |
@@ -116,7 +117,7 @@ A parte: la relazione annuale sui proventi delle multe (obbligatoria, senza un p
 
 | | Oggi | Con i 23 dati nuovi | Limite |
 |---|---|---|---|
-| Sito | 606 MB, per il 94% pagine dei comuni | circa 950 MB, e di più a ogni comune che si apre | 1 GB (GitHub Pages) |
+| Sito | 606 MB in due lingue, per il 94% pagine dei comuni; 314 MB in italiano | circa 950 MB in due lingue, 500 MB in italiano, e di più a ogni comune che si apre | 1 GB (GitHub Pages) |
 | File da controllare ogni settimana | 135.000, circa 135 GB in tutto | circa 220.000 | il nostro tempo e i server dei fornitori |
 | Lettura delle sezioni | 12 per comune | il fornitore più lento chiede circa 25 ore per un giro completo | 30 giorni per un giro: bastano |
 | Database | 340 MB (58 MB compresso) | circa 550 MB | 2 GB per ogni file di una release |
@@ -129,12 +130,12 @@ prova su 120 comuni.
 
 Ogni passo si misura prima di iniziare il successivo.
 
-1. **Pagine più leggere.** Il 71% di una pagina comune è il dettaglio di ogni dato (edizioni, file, esito di ogni link), scritto
-   due volte, una per lingua. La pagina tiene l'ultima edizione di ogni dato; il dettaglio va in un solo file compresso per
-   comune, uguale per le due lingue, caricato quando qualcuno lo apre. In una prova i documenti di tutti i comuni occupano
+1. **Pagine più leggere.** Il 71% di una pagina comune è il dettaglio di ogni dato (edizioni, file, esito di ogni link), anche
+   dei documenti di anni fa. La pagina tiene l'ultima edizione di ogni dato; il dettaglio va in un solo file compresso per
+   comune, caricato quando qualcuno lo apre. In una prova i documenti di tutti i comuni occupano
    così 14 MB (restano da aggiungere gli esiti dei link). È anche il JSON per comune che manca ancora al traguardo 2, e
    quello che serve al gioco.
-   *Fatto quando:* il sito sta sotto i 300 MB e mostra gli stessi dati; l'aggiornamento avvisa e si ferma oltre gli 800 MB.
+   *Fatto quando:* il sito sta sotto i 150 MB e mostra gli stessi dati; l'aggiornamento avvisa e si ferma oltre gli 800 MB.
 2. **Temi al posto delle icone.** L'elenco dei comuni mostra otto icone, una per tema, ognuna con quanti dei suoi dati ci sono
    ("3 su 4"); resta il filtro per singolo dato. La pagina del comune ha un riquadro per tema, con dentro i nomi dei dati.
    Un dato nuovo aggiunge una riga, mai un'icona.
@@ -176,12 +177,12 @@ Come tenere le raccolte perché sia facile prenderle ed esplorarle.
 La parte più importante e più informativa del progetto: la faccia leggibile della fonte di verità, su cui si
 costruiscono tutti gli altri livelli. Rifatta a ogni aggiornamento.
 
-- **Oggi:** sito bilingue. La pagina principale dice a colpo d'occhio quanti comuni riusciamo a leggere, e quali dati
+- **Oggi:** sito in italiano (il 2026-12-24 l'inglese è stato tolto: vedi traguardo 5b). La pagina principale dice a colpo d'occhio quanti comuni riusciamo a leggere, e quali dati
   hanno; l'elenco dei comuni ha un'icona per ogni dato, l'esito della lettura e il motivo, con
   ricerca e filtri; ogni regione ha un riassunto, provincia per provincia. Poi motivi, censimento e scoperte.
 - **Resta:** i download del traguardo 2. Gli autobus vengono dagli orari ufficiali; gli altri servizi locali (rifiuti, parcheggi…) hanno l'icona, ma
   nessuno li cerca ancora in automatico.
-- **Limite:** i siti GitHub Pages arrivano a 1 GB (606 MB il 24 dicembre); la via d'uscita è il primo passo del
+- **Limite:** i siti GitHub Pages arrivano a 1 GB (314 MB il 24 dicembre, 606 con le due lingue); il prossimo alleggerimento è il primo passo del
   traguardo 1c.
 
 ## 4. Il gioco
@@ -202,6 +203,19 @@ periodicamente e, per gli autobus, in tempo reale.
 
 La vista consueta dei dati, per chi non vuole un gioco: cercare un comune, vederne i dati e il punteggio. Per
 ultimo o in parallelo al traguardo 4. Costa meno del gioco e può condividerne file e componenti.
+
+## 5b. Il sito in inglese
+
+*Aggiunto il 2026-12-24.* Le due lingue raddoppiavano lo spazio del sito, e ora l'obiettivo è consolidare i dati e il modo di
+mostrarli. Il sito quindi è solo in italiano; l'inglese torna più avanti, fuori da questo repository.
+
+- **Come:** un secondo progetto su GitHub. Una sua Action scarica l'ultimo database dalle nostre
+  [release](https://github.com/italian-open-data/italian-open-data/releases/latest), costruisce le pagine e le pubblica sul
+  proprio GitHub Pages, con il suo limite di 1 GB. Non legge mai i siti dei comuni e non cambia i dati.
+- **Già pronto:** i testi in inglese restano nel programma: `iod site --language en` scrive lo stesso sito in inglese.
+- **Quando:** dopo i passi 1 e 2 del traguardo 1c, così le pagine non si rifanno due volte.
+- **Vale anche per altri:** è la prova che chiunque può costruire il proprio sito dal database, senza chiederci niente.
+- **Fatto quando:** il sito inglese si aggiorna da solo dopo ogni nuova versione del database.
 
 ## 6. Il punteggio
 

@@ -117,7 +117,7 @@ public class RankingsPageTests
             Assert.Contains("<h2>Comuni piccoli</h2>", italian, StringComparison.Ordinal);
             Assert.Contains(">50,0<", italian, StringComparison.Ordinal); // decimal comma for people
             Assert.Contains("width:50%", italian, StringComparison.Ordinal); // but never in CSS
-            Assert.Contains("href=\"../rankings.html\"", italian, StringComparison.Ordinal); // the way back to English
+            Assert.DoesNotContain("href=\"../", italian, StringComparison.Ordinal); // the Italian pages are at the root
         }
         finally
         {

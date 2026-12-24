@@ -58,6 +58,7 @@ const string Usage = """
       --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
                          (discover and apply with neither: every surveyed municipality)
       --database <file>  The database to work on (default: database/italian-open-data.sqlite in the repository)
+      --language <code>  site: the language of the pages, it (default) or en
       --out <file>       extract: the database to write
       --commit <id>      The commit of the program and of the corrections, to write in the database
       --run <number>     The update a command belongs to: its commands share one row of the table 'run', which
@@ -91,7 +92,7 @@ for (var i = 1; i < args.Length; i++)
     }
 }
 
-string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit", "run", "allow-drops", "database"];
+string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "budget", "out", "commit", "run", "allow-drops", "database", "language"];
 foreach (var key in options.Keys.Where(k => !known.Contains(k)))
 {
     return UsageError($"unknown option --{key}");
@@ -133,7 +134,9 @@ try
             });
 
         case "site":
-            return Site();
+            return options.TryGetValue("language", out var language) && !L.Languages.Contains(language)
+                ? UsageError($"--language must be one of: {string.Join(", ", L.Languages)}")
+                : Site();
 
         case "run":
             return await Update(Check, last: true, then: index => Site(index));
@@ -767,7 +770,7 @@ int Site(IndexData? index = null)
         RepositoryUrl(),
         Overview.ReadChecked(root),
         index.Transit);
-    var written = SiteGenerator.Write(root, aggregates, input);
+    var written = SiteGenerator.Write(root, aggregates, input, options.GetValueOrDefault("language", L.Languages[0]));
     Console.WriteLine($"site: {written.Count} files written to {RepoPaths.SiteDir}/");
 
     if (index.Excerpt)

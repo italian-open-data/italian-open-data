@@ -104,7 +104,7 @@ applica le regole qui sopra:
 - un comune entra quando il suo punteggio parla di ciò che pubblica, e non della nostra lettura o di una porta
   chiusa: **una risposta certa per ogni dato di categoria A** (`published` o `missing`), **ogni file controllato** e
   **almeno metà apribili**. Gli altri mantengono il loro punteggio, e
-  l'[elenco dei comuni](https://italian-open-data.github.io/italian-open-data/it/municipalities/) dice perché sono fuori;
+  l'[elenco dei comuni](https://italian-open-data.github.io/italian-open-data/municipalities/) dice perché sono fuori;
 - una classifica **per classe dimensionale**, e una classe va in classifica solo da 3 comuni
   confrontabili; a pari punteggio, pari posizione;
 - le **regioni** (pagina principale): la media dei loro comuni in classifica, solo se sono almeno 20, con accanto

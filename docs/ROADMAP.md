@@ -16,6 +16,7 @@ index stays independent* in [VISION.md](VISION.md)).
 | 3 | The GitHub page: every piece of data readable at once, after every update | partly done |
 | 4 | The game: the municipality as a city to run | idea |
 | 5 | The portal: the data shown the ordinary way | idea |
+| 5b | The site in English, in a project of its own built from the database we publish | planned, after the data and the pages |
 | 6 | Scoring: a new method, once the data are there | set aside |
 | — | Asking vendors and municipalities to open what is closed | after 1 and 3 |
 | — | Across all of them: REST API and hosting | to decide |
@@ -115,7 +116,7 @@ Apart from these: the yearly report on traffic fines (mandatory, no fixed place)
 
 | | Today | With the 23 new datasets | Limit |
 |---|---|---|---|
-| Site | 606 MB, 94% of it municipality pages | about 950 MB, and more with every municipality that opens | 1 GB (GitHub Pages) |
+| Site | 606 MB in two languages, 94% of it municipality pages; 314 MB in Italian | about 950 MB in two languages, 500 MB in Italian, and more with every municipality that opens | 1 GB (GitHub Pages) |
 | Files to check every week | 135,000, some 135 GB in all | about 220,000 | our time and the suppliers' servers |
 | Reading the sections | 12 per municipality | the slowest supplier needs about 25 hours for a full round | 30 days for a round: enough |
 | Database | 340 MB (58 MB compressed) | about 550 MB | 2 GB per file of a release |
@@ -128,12 +129,12 @@ trial on 120 municipalities.
 
 Each step is measured before the next one starts.
 
-1. **Lighter pages.** 71% of a municipality page is the detail of each dataset (editions, files, outcome of every link),
-   written twice, once per language. The page keeps the latest edition of each dataset; the detail goes into one compressed
-   file per municipality, the same for both languages, loaded when somebody opens it. In a trial, the documents of all the
-   municipalities take 14 MB that way (the outcomes of the links are still to be added). It is also the JSON file per
-   municipality that milestone 2 still lacks, and what the game needs.
-   *Done when:* the site is under 300 MB and shows the same data; the update stops with a warning over 800 MB.
+1. **Lighter pages.** 71% of a municipality page is the detail of each dataset (editions, files, outcome of every link), even
+   of documents of years ago. The page keeps the latest edition of each dataset; the detail goes into one compressed file
+   per municipality, loaded when somebody opens it. In a trial, the documents of all the municipalities take 14 MB that way
+   (the outcomes of the links are still to be added). It is also the JSON file per municipality that milestone 2 still
+   lacks, and what the game needs.
+   *Done when:* the site is under 150 MB and shows the same data; the update stops with a warning over 800 MB.
 2. **Themes instead of icons.** The list of municipalities shows eight icons, one per theme, each with how many of its data
    are there ("3 of 4"); the filter by single dataset stays. The municipality page has one box per theme, with the names of
    the data inside. A new dataset adds a line, never an icon.
@@ -175,12 +176,13 @@ How to keep the collections so they are easy to get and explore.
 The most important and most informative part of the project: the readable face of the source of truth, which
 every other layer is built on. Rebuilt at every update.
 
-- **Today:** bilingual site. The main page says at a glance how many municipalities we can read, and which data
+- **Today:** a site in Italian (English was taken off on 2026-12-24: see milestone 5b). The main page says at a glance how many municipalities we can read, and which data
   they have; the list of the municipalities has an icon for every dataset, the outcome of the reading and
   the reason, with search and filters; every region has a summary, province by province. Then reasons, survey and discoveries.
 - **Left:** the downloads of milestone 2. Buses come from the official timetables; the other local
   services (waste, parking…) have an icon but nobody searches them automatically yet.
-- **Limit:** GitHub Pages sites up to 1 GB (606 MB on 24 December); the way out is the first step of milestone 1c.
+- **Limit:** GitHub Pages sites up to 1 GB (314 MB on 24 December, 606 with both languages); the next
+  relief is the first step of milestone 1c.
 
 ## 4. The game
 
@@ -200,6 +202,19 @@ for buses, in real time.
 The ordinary view of the data, for citizens who do not want a game: search a municipality, see its datasets
 and its score. Last or in parallel with milestone 4. It is cheaper than the game and can share the same files
 and components.
+
+## 5b. The site in English
+
+*Added on 2026-12-24.* Two languages doubled the space of the site, and the goal now is to consolidate the data and the way
+they are shown. So the site is in Italian only; English comes back later, outside this repository.
+
+- **How:** a second project on GitHub. An Action of its own downloads the latest database from our
+  [releases](https://github.com/italian-open-data/italian-open-data/releases/latest), builds the pages and publishes them on
+  its own GitHub Pages, with a 1 GB limit of its own. It never reads the sites of the municipalities and never changes the data.
+- **Ready already:** the English words stay in the program: `iod site --language en` writes the same site in English.
+- **When:** after steps 1 and 2 of milestone 1c, so that the pages are not made twice.
+- **Good for others too:** it proves that anybody can build a site of their own from the database, without asking us.
+- **Done when:** the English site updates by itself after every new version of the database.
 
 ## 6. Scoring
 

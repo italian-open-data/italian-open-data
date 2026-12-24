@@ -72,7 +72,6 @@ public static class SiteLayout
         nav.site a{text-decoration:none}
         nav.site a[aria-current]{font-weight:600;color:var(--ink)}
         nav.site .brand{font-weight:600;color:var(--ink);margin-right:8px}
-        nav.site .lang{margin-left:auto;border:1px solid var(--border);border-radius:10px;padding:0 8px;font-size:14px}
         .st-unreadable{background:#fde2e1}
         @media (prefers-color-scheme:dark){.st-unreadable{background:#4a1717}}
         .badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:13px;line-height:1.5;border:1px solid var(--border);white-space:nowrap;background:var(--page)}
@@ -152,27 +151,20 @@ public static class SiteLayout
         section.card>p:last-child{margin-bottom:0}
         """;
 
-    /// <param name="prefix">The way back to the root of the language from this page: "" or "../".</param>
+    /// <param name="prefix">The way back to the root of the site from this page: "" or "../".</param>
     /// <param name="current">The navigation entry of this page, by file.</param>
-    /// <param name="self">This page, from the root of the language, for the link to the other language (default: <paramref name="current"/>).</param>
-    public static void Open(StringBuilder b, string title, string description, string prefix, string? current, string? self = null)
+    public static void Open(StringBuilder b, string title, string description, string prefix, string? current)
     {
-        self ??= current ?? "index.html";
-        var other = L.It ? $"../{prefix}{self}" : $"{prefix}it/{self}";
         b.Append($"<!DOCTYPE html>\n<html lang=\"{L.Code}\">\n<head>\n<meta charset=\"utf-8\">\n");
         b.Append("<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n");
         b.Append($"<title>{E(title)}</title>\n<meta name=\"description\" content=\"{E(description)}\">\n");
-        b.Append($"<link rel=\"alternate\" hreflang=\"{(L.It ? "en" : "it")}\" href=\"{E(other)}\">\n");
-        b.Append($"<link rel=\"stylesheet\" href=\"{L.Shared(prefix)}{StyleSheet}?v={StyleVersion}\">\n</head>\n<body>\n<div class=\"viz-root\">\n<main>\n");
+        b.Append($"<link rel=\"stylesheet\" href=\"{prefix}{StyleSheet}?v={StyleVersion}\">\n</head>\n<body>\n<div class=\"viz-root\">\n<main>\n");
         b.Append($"<nav class=\"site\" aria-label=\"{L.T("Site", "Sito")}\"><a class=\"brand\" href=\"{prefix}index.html\">Italian Open Data</a>");
         foreach (var (file, label) in Navigation)
         {
             b.Append($"<a href=\"{prefix}{file}\"{(file == current ? " aria-current=\"page\"" : "")}>{E(label)}</a>");
         }
 
-        b.Append(L.It
-            ? $"<a class=\"lang\" href=\"{E(other)}\" hreflang=\"en\" lang=\"en\">English</a>"
-            : $"<a class=\"lang\" href=\"{E(other)}\" hreflang=\"it\" lang=\"it\">Italiano</a>");
         b.Append("</nav>\n");
     }
 

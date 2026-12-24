@@ -65,7 +65,7 @@ the database                          one record per dataset, found by the progr
   iod score · iod site
         │
         ▼
-GitHub Releases (the database) · GitHub Pages (English and Italian)
+GitHub Releases (the database) · GitHub Pages (in Italian)
 ```
 
 A person is needed only where the program stops: a platform with no adapter yet (written once, it

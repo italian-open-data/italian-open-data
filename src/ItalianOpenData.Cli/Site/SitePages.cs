@@ -48,7 +48,7 @@ public static class SitePages
         var info = entry?.Info;
         var survey = input.Survey?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode);
         var b = new StringBuilder();
-        SiteLayout.Open(b, $"{m.Name} — Italian Open Data", L.T($"Open data published by the municipality of {m.Name}: what exists, where it is, in what state.", $"I dati aperti pubblicati dal comune di {m.Name}: cosa esiste, dove si trova, in che stato è."), "../", null, MunicipalityFile(m.IstatCode));
+        SiteLayout.Open(b, $"{m.Name} — Italian Open Data", L.T($"Open data published by the municipality of {m.Name}: what exists, where it is, in what state.", $"I dati aperti pubblicati dal comune di {m.Name}: cosa esiste, dove si trova, in che stato è."), "../", null);
         b.Append($"<p class=\"crumbs\"><a href=\"index.html\">{L.T("Municipalities", "Comuni")}</a> › <a href=\"../{RegionSummary.File(m.Region)}\">").Append(E(m.Region)).Append("</a> › ").Append(E(m.Province)).Append("</p>");
         b.Append("<h1>").Append(E(m.Name)).Append("</h1>");
         var population = info?.Population is { } p ? $" · {L.N(p.Value, "#,0")} {L.T("residents", "abitanti")} ({p.Year})" : "";

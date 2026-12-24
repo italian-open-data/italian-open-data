@@ -10,7 +10,7 @@ si aspetta, e dove. Non serve saper programmare: basta modificare piccoli file Y
 Ciò che le persone controllano va in un file per comune, `corrections/<codice ISTAT>.yaml`. Il programma non scrive mai
 questi file, e ciò che dicono vince su ciò che trova lui.
 
-1. Apri la pagina del comune sul [sito](https://italian-open-data.github.io/italian-open-data/it/municipalities/): dice
+1. Apri la pagina del comune sul [sito](https://italian-open-data.github.io/italian-open-data/municipalities/): dice
    che cosa è stato trovato, che cosa manca e che cosa nessuno ha ancora cercato.
 2. Scegli un dato e cercalo sul sito del comune (parti da "Amministrazione Trasparente"), sul portale regionale e su
    dati.gov.it.

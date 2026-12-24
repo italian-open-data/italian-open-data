@@ -5,8 +5,8 @@ using ItalianOpenData.Scoring;
 namespace ItalianOpenData.Site;
 
 /// <summary>
-/// The language of the page being written. The site is generated twice: in English at the root and in Italian
-/// under <c>it/</c>. Pages pick their words with <see cref="T"/>; numbers meant for people use <see cref="N"/>,
+/// The language of the page being written. A site is in one language: ours in Italian; the English words are for a
+/// site of its own (<c>iod site --language en</c>, docs/ROADMAP.md). Pages pick their words with <see cref="T"/>; numbers meant for people use <see cref="N"/>,
 /// never in attributes the browser parses (CSS widths, SVG coordinates, aria values), which stay invariant.
 /// </summary>
 public static partial class L
@@ -14,16 +14,14 @@ public static partial class L
     [ThreadStatic]
     private static bool _italian;
 
-    public static readonly string[] Languages = ["en", "it"];
+    /// <summary>The languages a site can be written in; the first is the one we publish.</summary>
+    public static readonly string[] Languages = ["it", "en"];
 
     private static readonly NumberFormatInfo ItalianNumbers = new() { NumberDecimalSeparator = ",", NumberGroupSeparator = "." };
 
     public static bool It => _italian;
 
     public static string Code => It ? "it" : "en";
-
-    /// <summary>The folder of a language under the site root: "" for English, "it/" for Italian.</summary>
-    public static string Folder(string code) => code == "it" ? "it/" : "";
 
     public static void Set(string code) => _italian = code == "it";
 
@@ -32,9 +30,6 @@ public static partial class L
     /// <summary>A number for people: "58.0" in English, "58,0" in Italian; thousands "7,152" and "7.152".</summary>
     public static string N(double value, string format) =>
         It ? value.ToString(format, ItalianNumbers) : value.ToString(format, CultureInfo.InvariantCulture);
-
-    /// <summary>The way from a page to the files both languages share (data/), given the page's own prefix.</summary>
-    public static string Shared(string prefix) => (It ? "../" : "") + prefix;
 
     public static string Size(string sizeClass) => sizeClass switch
     {

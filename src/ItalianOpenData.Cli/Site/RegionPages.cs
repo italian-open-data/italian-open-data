@@ -72,7 +72,7 @@ public static class RegionPages
     {
         var catalog = input.Repository?.Catalog;
         var b = new StringBuilder();
-        SiteLayout.Open(b, $"{L.T("Discoveries", "Scoperte")}: {region} — Italian Open Data", L.T($"What the platform adapters found in the municipalities of {region}.", $"Cosa hanno trovato gli adattatori nei comuni di questa regione: {region}."), "../", DiscoveriesIndex, DiscoveriesFile(region));
+        SiteLayout.Open(b, $"{L.T("Discoveries", "Scoperte")}: {region} — Italian Open Data", L.T($"What the platform adapters found in the municipalities of {region}.", $"Cosa hanno trovato gli adattatori nei comuni di questa regione: {region}."), "../", DiscoveriesIndex);
         Heading(b, DiscoveriesIndex, L.T("Discoveries", "Scoperte"), region);
         var municipalities = (input.Discoveries?.Municipalities ?? []).Where(d => RegionOf(input, d.IstatCode) == region).OrderBy(d => d.Name, StringComparer.OrdinalIgnoreCase).ToList();
         if (municipalities.Count == 0)
@@ -188,7 +188,7 @@ public static class RegionPages
         var broken = problems.SelectMany(p => p.Broken.Select(x => (p.Municipality, x.Dataset, x.Problem))).ToList();
         var forbidden = problems.Where(p => p.Forbidden > 0).ToList();
         var b = new StringBuilder();
-        SiteLayout.Open(b, $"{L.T("Broken links", "Link rotti")}: {region} — Italian Open Data", L.T($"Links to the data of the municipalities of {region} that did not work at the last check.", $"Link ai dati dei comuni di questa regione che non funzionavano all'ultimo controllo: {region}."), "../", LinksIndex, LinksFile(region));
+        SiteLayout.Open(b, $"{L.T("Broken links", "Link rotti")}: {region} — Italian Open Data", L.T($"Links to the data of the municipalities of {region} that did not work at the last check.", $"Link ai dati dei comuni di questa regione che non funzionavano all'ultimo controllo: {region}."), "../", LinksIndex);
         Heading(b, LinksIndex, L.T("Broken links", "Link rotti"), region);
 
         b.Append($"<section class=\"card\"><h2>{L.T("Broken", "Rotti")} · {Num(broken.Count)}</h2>");

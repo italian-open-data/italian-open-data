@@ -11,7 +11,7 @@ namespace ItalianOpenData.Site;
 /// </summary>
 public sealed record DirectLink(string Url, string? Period, string? Format)
 {
-    /// <summary>The addresses of all the icons, for the list of the municipalities: shared by the two languages.</summary>
+    /// <summary>The addresses of all the icons, for the list of the municipalities.</summary>
     public const string FileName = "links.json";
 
     /// <summary>The same, for the buses too: an official timetable still valid first, then what the municipality has, then one expired.</summary>

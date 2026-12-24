@@ -20,7 +20,7 @@ public static class ScoreDisplay
     public static string SuspendedPage()
     {
         var b = new StringBuilder();
-        SiteLayout.Open(b, L.T("Rankings set aside — Italian Open Data", "Classifiche messe da parte — Italian Open Data"), L.T("Why the scores and the rankings are not shown for now.", "Perché per ora i punteggi e le classifiche non si vedono."), "", null, "rankings.html");
+        SiteLayout.Open(b, L.T("Rankings set aside — Italian Open Data", "Classifiche messe da parte — Italian Open Data"), L.T("Why the scores and the rankings are not shown for now.", "Perché per ora i punteggi e le classifiche non si vedono."), "", null);
         b.Append($"<h1>{L.T("Rankings set aside", "Classifiche messe da parte")}</h1>");
         b.Append(L.T(
             "<section class=\"card\"><p>A score makes sense when there are the data it measures. Today there are not enough: many municipalities cannot be read yet, and every new kind of data would change all the scores. Meanwhile a low score could speak of our reading, and not of the municipality.</p><p>The scores will come back with a new method, when the data cover most of Italy.</p><p>The facts are all here: <a href=\"municipalities/index.html\">which data each municipality has, what is missing and why</a>.</p></section>",

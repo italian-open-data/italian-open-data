@@ -32,21 +32,18 @@ public static class SiteGenerator
         ("#ee7fac", "#e24d8b"), ("#008a17", "#0aac23"), ("#6a4ce2", "#9887ef"), ("#ec4647", "#eb6263"),
     ];
 
-    public static IReadOnlyList<string> Write(string root, Aggregates aggregates, SitePages.Inputs input)
+    public static IReadOnlyList<string> Write(string root, Aggregates aggregates, SitePages.Inputs input, string language)
     {
         var site = Path.Combine(root, RepoPaths.SiteDir);
         var data = Path.Combine(site, "data");
         Directory.CreateDirectory(data);
-        foreach (var code in L.Languages)
+        var municipalities = Path.Combine(site, "municipalities");
+        if (Directory.Exists(municipalities))
         {
-            var municipalities = Path.Combine(site, L.Folder(code), "municipalities");
-            if (Directory.Exists(municipalities))
-            {
-                Directory.Delete(municipalities, recursive: true); // pages of municipalities no longer in the archive go away
-            }
-
-            Directory.CreateDirectory(municipalities);
+            Directory.Delete(municipalities, recursive: true); // pages of municipalities no longer in the archive go away
         }
+
+        Directory.CreateDirectory(municipalities);
 
         var utf8 = new UTF8Encoding(false);
 
@@ -59,29 +56,23 @@ public static class SiteGenerator
             written.Add(RepoPaths.Relative(root, path));
         }
 
-        // Every page twice: English at the root, Italian under it/. The data files are shared.
-        foreach (var code in L.Languages)
+        L.Set(language);
+        Save("index.html", Page(aggregates, input));
+        Save("municipalities/index.html", MunicipalitiesPage.Page(input));
+        foreach (var m in input.Scores.Municipalities)
         {
-            L.Set(code);
-            var folder = L.Folder(code);
-            Save(folder + "index.html", Page(aggregates, input));
-            Save(folder + "municipalities/index.html", MunicipalitiesPage.Page(input));
-            foreach (var m in input.Scores.Municipalities)
-            {
-                Save(folder + SitePages.MunicipalityFile(m.IstatCode), SitePages.Municipality(input, m));
-            }
-
-            Save(folder + "rankings.html", ScoreDisplay.Shown ? RankingsPage.Page(input) : ScoreDisplay.SuspendedPage());
-            Save(folder + "survey.html", SitePages.Survey(input));
-            foreach (var (file, html) in RegionPages.All(input).Concat(RegionSummary.All(input)))
-            {
-                Save(folder + file, html);
-            }
-
-            Save(folder + "reasons.html", ReasonsPage.Page(input));
+            Save(SitePages.MunicipalityFile(m.IstatCode), SitePages.Municipality(input, m));
         }
 
-        L.Set("en");
+        Save("rankings.html", ScoreDisplay.Shown ? RankingsPage.Page(input) : ScoreDisplay.SuspendedPage());
+        Save("survey.html", SitePages.Survey(input));
+        foreach (var (file, html) in RegionPages.All(input).Concat(RegionSummary.All(input)))
+        {
+            Save(file, html);
+        }
+
+        Save("reasons.html", ReasonsPage.Page(input));
+        Save("404.html", NotFoundPage(ReadmeStats.SiteUrl()));
         Save(".nojekyll", "");
         Save(SiteLayout.StyleSheet, SiteLayout.Styles);
 
@@ -97,6 +88,28 @@ public static class SiteGenerator
         return written;
     }
 
+    /// <summary>
+    /// What GitHub Pages answers for an address that does not exist. Until 24 December 2026 the Italian pages were under
+    /// it/: who follows an old link lands on the same page, now at the root. The page answers at any depth, so it uses no
+    /// relative address.
+    /// </summary>
+    internal static string NotFoundPage(string? siteUrl) => $$"""
+        <!DOCTYPE html>
+        <html lang="{{L.Code}}">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{{L.T("Page not found", "Pagina non trovata")}} — Italian Open Data</title>
+        <script>if(location.pathname.includes('/it/'))location.replace(location.pathname.replace('/it/','/')+location.search+location.hash)</script>
+        </head>
+        <body style="font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem">
+        <h1>{{L.T("Page not found", "Pagina non trovata")}}</h1>
+        <p>{{L.T("This address does not exist, or no longer does. Start again from", "Questo indirizzo non esiste, o non esiste più. Riparti da")}} <a href="{{E(siteUrl ?? "/")}}">Italian Open Data</a>.</p>
+        </body>
+        </html>
+
+        """;
+
     /// <summary>A link to the latest version of the database, on GitHub Releases (docs/STORAGE.md).</summary>
     internal static string DatabaseLink(string? repositoryUrl) =>
         repositoryUrl is null ? $"<code>{DatabaseBuilder.FileName}</code>" : $"<a href=\"{E(repositoryUrl)}/releases/latest/download/{DatabaseBuilder.FileName}.gz\">{DatabaseBuilder.FileName}.gz</a>";
@@ -106,7 +119,7 @@ public static class SiteGenerator
         var repositoryUrl = input.RepositoryUrl;
         var catalog = input.Repository?.Catalog;
         var b = new StringBuilder();
-        var data = L.Shared("") + "data/";
+        const string data = "data/";
         SiteLayout.Open(b, L.T("Italian Open Data — the data of Italian municipalities", "Italian Open Data — i dati dei comuni italiani"), L.T("How many Italian municipalities publish their data, which data, and what is closed or missing.", "Quanti comuni italiani pubblicano i loro dati, quali dati, e cosa è chiuso o manca."), "", "index.html");
         b.Append("<h1>Italian Open Data</h1>");
         b.Append(L.T(

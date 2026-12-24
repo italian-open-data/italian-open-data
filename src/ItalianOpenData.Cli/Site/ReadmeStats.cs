@@ -31,7 +31,6 @@ public static class ReadmeStats
         string Survey,
         string SiteLink,
         string SiteLocal,
-        string Folder,
         string Closed,
         string ClosedDetail,
         string Everyone,
@@ -53,12 +52,11 @@ public static class ReadmeStats
         "Machine-readable files",
         "of working links (CSV, JSON, XML, GTFS…)",
         "**Platform survey** ({0} municipalities): platform recognised for {1}, robots.txt forbids automated access for {2}, website unreachable from the cloud for {3} → [details](survey/README.md)",
-        "📊 **[Open the statistics page]({0})**: charts, history and all the data as open data.",
+        "📊 **[Open the statistics page]({0})**: charts, history and all the data as open data (in Italian).",
         "📊 The statistics page is published on GitHub Pages by the update run (local build: `site/index.html`).",
-        "",
         "Closed to robots",
         "their website or Amministrazione trasparente cannot be read by a program",
-        "🏛️ **[Every municipality]({0})**, with its page: what it publishes, what is missing and how to fix it.",
+        "🏛️ **[Every municipality]({0})**, with its page: what it publishes, what is missing and how to fix it (in Italian).",
         " 🏆 **[Rankings]({0})**: category A only, same size, read in full only.");
 
     private static readonly Labels Italian = new(
@@ -78,8 +76,7 @@ public static class ReadmeStats
         "dei link funzionanti (CSV, JSON, XML, GTFS…)",
         "**Censimento delle piattaforme** ({0} comuni): piattaforma riconosciuta per {1}, il robots.txt vieta l'accesso automatico per {2}, sito irraggiungibile dal cloud per {3} → [dettagli](survey/README.md)",
         "📊 **[Apri la pagina delle statistiche]({0})**: grafici, storico e tutti i dati in formato aperto.",
-        "📊 La pagina delle statistiche è pubblicata su GitHub Pages dal giro di aggiornamento (copia locale: `site/it/index.html`).",
-        "it/",
+        "📊 La pagina delle statistiche è pubblicata su GitHub Pages dal giro di aggiornamento (copia locale: `site/index.html`).",
         "Chiusi ai robot",
         "il sito o l'Amministrazione trasparente non è leggibile da un programma",
         "🏛️ **[Tutti i comuni]({0})**, ognuno con la sua pagina: che cosa pubblica, che cosa manca e come rimediare.",
@@ -194,7 +191,7 @@ public static class ReadmeStats
             sb.Append('\n');
         }
 
-        var pages = siteUrl is null ? $"site/{l.Folder}" : $"{siteUrl.TrimEnd('/')}/{l.Folder}";
+        var pages = siteUrl is null ? "site/" : $"{siteUrl.TrimEnd('/')}/";
         sb.Append(siteUrl is null ? l.SiteLocal : string.Format(CultureInfo.InvariantCulture, l.SiteLink, pages)).Append("\n\n");
         sb.Append(string.Format(CultureInfo.InvariantCulture, l.Everyone, $"{pages}municipalities/"));
         if (ScoreDisplay.Shown)

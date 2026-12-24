@@ -42,7 +42,7 @@ che è facoltativa. Il PIAO compare due volte, come nell'originale.
 
 Database del 23 dicembre: 7.893 comuni nell'indice, 3.072 con la sezione "Amministrazione trasparente" aperta da un nostro
 lettore. Le percentuali sono su questi 3.072. Dato per dato e comune per comune, il risultato è già sul
-[sito](https://italian-open-data.github.io/italian-open-data/it/).
+[sito](https://italian-open-data.github.io/italian-open-data/).
 
 | Dato | | Obblighi | Comuni in cui lo troviamo |
 |---|---|---|---|

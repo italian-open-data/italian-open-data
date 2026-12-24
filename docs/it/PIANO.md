@@ -226,8 +226,9 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
 - **i link non funzionanti**, una pagina per regione: ogni link fallito all'ultimo controllo, con la data da cui
   fallisce; i file vietati dal robots.txt sono solo contati, ed elencati nella pagina del comune.
 
-Ogni pagina esiste in inglese (`site/`) e in italiano (`site/it/`), con un link per cambiare lingua; i
-dati da scaricare sono in comune. I comuni chiusi agli accessi automatici sono segnalati in ogni pagina,
+Le pagine sono solo in italiano dal 24 dicembre 2026: due lingue raddoppiavano lo spazio, e GitHub Pages si ferma a 1 GB.
+I testi in inglese restano nel programma (`iod site --language en`) per un sito a parte (traguardo 5b della
+[roadmap](ROADMAP.md)). I comuni chiusi agli accessi automatici sono segnalati in ogni pagina,
 con il motivo (robots.txt, pagina anti-bot, connessioni rifiutate).
 
 Nessuno script o font esterno, tema chiaro e scuro, funziona sui telefoni.
