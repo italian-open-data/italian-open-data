@@ -116,3 +116,73 @@ datasets:
     aliases: ["Ammontare complessivo dei debiti", "Indicatori di tempestività dei pagamenti", "Indicatore di tempestività dei pagamenti e ammontare complessivo dei debiti"]
     include: 'ammontare complessivo|\bstock\b|\bdebit|creditric'
     exclude: 'elenco (?:dei )?creditor|\bfattur|anticipazion|fuori bilancio|mutu[io]'
+
+  - dataset: A20
+    sections: ["Controlli e rilievi sull'amministrazione > Organi di revisione amministrativa e contabile"]
+    aliases: ["Organi di revisione amministrativa e contabile"]
+    exclude: 'variazion|\bdup s?\b|\bdups?\b|documento unico|riaccertament|salvaguardia|assestament|equilibri|prelevament|fondo di riserva|fabbisogn|debit\w+ fuori|contrattazion|contratt\w+ (?:collettiv|integrativ|decentrat)|risorse decentrate|\bfondo\b.*(?:decentrat|accessori)|partecipat|razionalizzazion|controllo di gestione|successivo di regolarit|\bmutu[io]\b|\btari\b|regolament|transazion|verific\w+ (?:di )?cassa|compens|\bpiao\b|\bincaric|rinegoziazion|convenzion|anticorruzion|controll\w+ intern|segretario|\brevisor[ei]\s+(?!unic|de[il]|cont|legal|bil|su|al\b|per\b|riacc|rendicont|previs|consunt|relazion|parer|verbal|variaz|econom|anno|prot|approv|propost|nota|allegat|firmat|signed|pdf)(?-i:\p{Lu}\p{L}+\s+\p{Lu}\p{L}+)'   # the last one: who the auditor is
+
+  - dataset: A21
+    sections: ["Controlli e rilievi sull'amministrazione > Corte dei conti"]
+    aliases: ["Corte dei conti"]
+    exclude: 'spese di rappresentanza|discarico|cont[oi] giudizial|agent[ei] contabil|economo|decret\w+ (?:di )?estinzion|non detiene|nessun documento'
+
+  - dataset: A22
+    sections: ["Controlli e rilievi sull'amministrazione > Organismi indipendenti di valutazione, nuclei di valutazione o altri organismi con funzioni analoghe"]
+    aliases: ["Organismi indipendenti di valutazione, nuclei di valutazione o altri organismi con funzioni analoghe", "Attestazione dell'OIV o di altra struttura analoga nell'assolvimento degli obblighi di pubblicazione"]
+    include: 'attestazion|griglia|rilevazion|obblighi di pubblicazione|monitoraggio|scheda di (?:sintesi|monitoraggio)|\boiv\b|o\.i\.v|assolviment|^\W*(?:atti degli )?organismi indipendenti|^\W*(?:anno|anni|esercizio|annualit\S*)?\W*20\d\d(?:\W+20\d\d)?\W*$'
+    exclude: 'performance|validazion|controll\w+ (?:success|intern)|successivo|\bpnrr\b|\bsmvp\b|premi\w*lit|funzionamento complessivo|compens|\bincaric'
+
+  - dataset: A23
+    sections: ["Altri contenuti > Accesso civico"]
+    aliases: ["Registro degli accessi"]
+    include: 'registr'
+    exclude: 'istituzion|trattament|regolament|protocollo|risch'
+
+  - dataset: A24
+    sections: ["Altri contenuti > Accessibilità e Catalogo dei dati, metadati e banche dati"]
+    aliases: ["Accessibilità e Catalogo dei dati, metadati e banche dati", "Accessibilità e Catalogo di dati, metadati e banche dati"]
+    include: 'accessibilit|catalog(?:o|hi)\b|banc\w+ dati|bas\w+ dati|metadat|open ?data|dataset|riutilizz|\.csv\b'
+    exclude: '\bpiao\b|piano integrato|regolament\w* .*access[oi] agli atti|avviso'
+
+  - dataset: A25
+    sections: ["Servizi erogati > Carta dei servizi e standard di qualità"]
+    aliases: ["Carta dei servizi e standard di qualità"]
+    include: '\bcart[ae]\b.{0,40}(?:serviz|qualit)|\bcarta (?:serviz|qualit)|standard|qualit\S* (?:de|contrattuale)'
+    exclude: 'impegno di spesa|liquidazion|affidament|\bdetermina|offert'
+
+  - dataset: A26
+    sections: ["Attività e procedimenti > Tipologie di procedimento"]
+    aliases: ["Tipologie di procedimento"]
+    include: 'procediment|\bmappatura'
+    exclude: 'regolament|\btutela\b|disciplinar|\bavvio\b|conclusion|(?:potere|intervento) sostitutivo|^\W*(?:modello|modulo)\b|nessun'
+
+  - dataset: A27
+    sections: ["Sovvenzioni, contributi, sussidi, vantaggi economici > Criteri e modalità"]
+    aliases: ["Criteri e modalità"]
+    include: 'regolament|criteri|disciplin|modalit'
+    exclude: 'liquidazion|impegn\w+ (?:di )?spesa|\bdetermina|verbale|elenco (?:dei )?beneficiar|ammess[ie]\b|assegnazion|\bcovid|proroga|^\W*(?:bando|avviso|modello|modulo)\b|\bdomanda\b|convenzion|\bcup\b'
+
+  - dataset: A28
+    sections: ["Disposizioni generali > Atti generali"]
+    aliases: ["Atti generali"]
+    include: '\bstatut|regolament'
+    exclude: '\bpiao\b|piano integrato|\bdup\b|variazion\w+ (?:di|al) bilancio|general data|regolamento (?:\(?u\.?e|europeo)|statuto dei lavoratori|codice di comportamento|codice disciplinare|\bd\.?p\.?r\b|^\W*(?:l\. ?r\.|(?:statuti e )?legg[ei] regional|decreto assessor)|statuto (?:della )?regione|\bd\.? ?lgs\b.*recante'
+
+  - dataset: A29
+    sections: ["Organizzazione > Articolazione degli uffici"]
+    aliases: ["Articolazione degli uffici", "Organigramma"]
+    include: 'organigramm|funzionigramm|articolazione|struttura organizzativa|organizzazione (?:degli|dell)|macro ?struttura|organizzativ|pianta organica'
+    exclude: '\bdeleg[ah]|\bpiao\b|piano integrato|responsabil\w+ (?:del|di) (?:procediment|serviz)|\bincaric|indirizzo politico|posizion\w+ organizzativ|\bdecret'
+
+  - dataset: A30
+    sections: ["Personale > Contrattazione integrativa"]
+    aliases: ["Contrattazione integrativa"]
+    include: 'contratt|accord|\bc\.?c\.?d?\.?i|\bfondo\b|risorse decentrate|tab(?:ella)?\.? ?1?5|relazion|intesa|cost[io]|^\W*(?:anno|anni|esercizio|annualit\S*)?\W*20\d\d(?:\W+20\d\d)?\W*$'
+    exclude: '\bprogression|\bliquidazion|\bincaric|lavoro agile|smart|rettifica|delegazione trattante|nazional'
+
+  - dataset: A31
+    sections: ["Performance > Relazione sulla performance"]
+    aliases: ["Relazione sulla performance"]
+    include: 'performance|relazion|^\W*(?:anno|anni|esercizio|annualit\S*)?\W*20\d\d(?:\W+20\d\d)?\W*$'
+    exclude: '^(?!.*relazion).*(?:\bpian[oi]\b|\bpeg\b|\bsistema\b|obiettivi)|\bsched[ae]\b|liquidazion|\bfondo\b|contratt|individual|\bverbale\b|titolari|incaricat|dirigent'

@@ -98,18 +98,18 @@ Da dove viene l'idea: *Scenario: il comune virtuale* in [VISIONE.md](VISIONE.md)
 *Aggiunto il 2026-12-24, dopo lo [studio](STUDIO-DATI.md). Il primo gruppo di dati è costruito.*
 
 **Che cosa manca.** I 95 obblighi di legge non diventano 95 dati: molti sono pezzi dello stesso dato, e 39 restano fuori o
-arrivano da una banca dati nazionale. Ne avevamo 12 e dal 2026-12-24 ne abbiamo 19; lo studio ne ha provati 23 oltre ai primi 12. Il traguardo è quindi di **35 dati
+arrivano da una banca dati nazionale. Ne avevamo 12 e dal 2026-12-24 ne abbiamo 31; lo studio ne ha provati 23 oltre ai primi 12. Il traguardo è quindi di **35 dati
 obbligatori**, in sette temi, più i servizi locali.
 
 | Tema | Abbiamo | Da aggiungere |
 |---|---|---|
 | Bilancio e pagamenti | Bilancio di previsione (A01), rendiconto (A02), pagamenti (A03), tempi di pagamento (A04), indicatori di bilancio (A13), costi dei servizi (A14), debiti verso i fornitori (A19) | – |
-| Contributi e servizi | Contributi (A05) | Criteri dei contributi, carta dei servizi, tipologie di procedimento |
-| Personale | Dotazione e costi (A06), assenze (A07), premi (A15); accanto, i dipendenti nel conto annuale dello Stato (C12) | Personale non a tempo indeterminato, contratti integrativi, bandi di concorso, performance |
-| Organizzazione | PIAO (A12) | Statuto e regolamenti, organigramma |
+| Contributi e servizi | Contributi (A05), carta dei servizi (A25), procedimenti (A26), criteri dei contributi (A27) | – |
+| Personale | Dotazione e costi (A06), assenze (A07), premi (A15), contratti integrativi (A30), performance (A31); accanto, i dipendenti nel conto annuale dello Stato (C12) | Personale non a tempo indeterminato, bandi di concorso |
+| Organizzazione | PIAO (A12), statuto e regolamenti (A28), organigramma (A29) | – |
 | Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17) | Gli altri enti controllati |
 | Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
-| Controlli | Relazione anticorruzione (A18) | Attestazione sulla trasparenza, revisori, Corte dei conti, registro degli accessi, catalogo dei dati |
+| Controlli | Relazione anticorruzione (A18), revisori (A20), Corte dei conti (A21), attestazione sulla trasparenza (A22), registro degli accessi (A23), accessibilità e catalogo dei dati (A24) | – |
 | Abitanti e voto | Popolazione (C01), elezioni (C08) | – |
 | Servizi locali | Autobus (B01), farmacie (C10), scuole (C11), dati sui rifiuti (C04) | Il calendario dei rifiuti e gli altri della categoria B; chi li tiene è nello studio |
 
@@ -180,10 +180,22 @@ Ogni passo si misura prima di iniziare il successivo.
       tempo indeterminato. Gli altri 196 lì non ne hanno: alcuni hanno il personale nell'unione di comuni, altri probabilmente non
       hanno inviato i dati. 14 MB l'anno. Si aggiunge al tema del personale e non fa numero: il
       comune deve pubblicare comunque i suoi. Con questo il gruppo è finito.
-   3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, carta dei servizi,
-      procedimenti, statuto, organigramma e il resto della tabella.
+   3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, registro degli accessi,
+      accessibilità e catalogo dei dati; carta dei servizi, procedimenti, criteri dei contributi; statuto e regolamenti, organigramma;
+      contratti integrativi, relazione sulla performance. *Costruito il 24 dicembre 2026 (A20–A31), si riempie durante il normale
+      giro di 30 giorni.* Provato su 90 comuni che lo studio non aveva usato, tutti letti: in media se ne trovano 8,7 su 12. Nella seconda metà:
+      statuto e regolamenti 86%, attestazione sulla trasparenza 86%, contratti integrativi 84%, revisori 82%, performance 77%, criteri dei
+      contributi 73%, Corte dei conti 71%, carta dei servizi e organigramma 66%, procedimenti 57%, registro degli accessi 55%, accessibilità 48%. Dei
+      1.281 link nuovi l'84% si apre, il 15% è vietato da robots.txt, 5 non funzionano. Circa 28 link nuovi per comune, 87.000 in tutto.
+      - Restano fuori i documenti che fanno nomi (chi è il revisore, le valutazioni di un dipendente, le deleghe, i singoli contributi
+        pagati) e i pareri su ogni variazione di bilancio.
+      - Le richieste che un comune può costare per aprire i suoi file erano 80, pensate per 12 dati: con più dati, su alcuni portali gli ultimi
+        restavano senza file. Ora sono 220, allo stesso ritmo; un test le tiene al passo con il catalogo.
+      - Due dati passano al gruppo dopo. Gli interventi di emergenza: molti sono ordinanze su singoli cittadini. Tempi e costi delle opere:
+        spesso solo un link alla banca dati nazionale, che è in manutenzione.
    4. *Quelli che chiedono prima delle regole:* bandi di concorso (mai le graduatorie), personale non a tempo indeterminato,
-      proventi delle multe, calendario dei rifiuti.
+      interventi di emergenza, tempi e costi delle opere, proventi delle multe, calendario dei rifiuti. E una regola per il sito: alcuni dati esistono solo se c'è il
+      caso (rilievi della Corte dei conti, società, affitti), quindi una sezione vuota non deve sembrare una mancanza.
 
 - **Fatto quando:** i 35 dati obbligatori sono letti in ogni comune che ci lascia entrare, il sito sta sotto i 500 MB e ogni
   giro finisce in tempo.

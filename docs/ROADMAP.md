@@ -97,18 +97,18 @@ Where the idea comes from: *Scenario: the virtual municipality* in [VISION.md](V
 *Added on 2026-12-24, after the [study](DATA-STUDY.md). The first group of data is built.*
 
 **What is missing.** The law's 95 obligations do not become 95 datasets: many are parts of the same one, and 39 stay out or
-come from a national database. We had 12, and since 2026-12-24 we have 19; the study tried 23 more than the first 12. So the goal is **35 mandatory datasets**, in seven themes,
+come from a national database. We had 12, and since 2026-12-24 we have 31; the study tried 23 more than the first 12. So the goal is **35 mandatory datasets**, in seven themes,
 plus the local services.
 
 | Theme | We have | To add |
 |---|---|---|
 | Budget and payments | Budget (A01), accounts (A02), payments (A03), payment times (A04), budget indicators (A13), cost of each service (A14), debts to suppliers (A19) | – |
-| Grants and services | Grants (A05) | Criteria for grants, service charter, types of procedure |
-| Staff | Headcount and cost (A06), absences (A07), bonuses (A15); beside them, the employees in the State's accounts (C12) | Non-permanent staff, local agreements, job competitions, performance |
-| Organisation | PIAO (A12) | Statute and by-laws, organisation chart |
+| Grants and services | Grants (A05), service charter (A25), procedures (A26), criteria for grants (A27) | – |
+| Staff | Headcount and cost (A06), absences (A07), bonuses (A15), local agreements (A30), performance (A31); beside them, the employees in the State's accounts (C12) | Non-permanent staff, job competitions |
+| Organisation | PIAO (A12), statute and by-laws (A28), organisation chart (A29) | – |
 | Assets and companies | Real estate (A08), rents (A16), companies (A17) | The other controlled bodies |
 | Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
-| Checks | Anti-corruption report (A18) | Transparency check, auditors' reports, Court of Auditors, access requests, catalogue of data |
+| Checks | Anti-corruption report (A18), auditors' reports (A20), Court of Auditors (A21), transparency check (A22), access requests (A23), accessibility and catalogue of data (A24) | – |
 | Residents and vote | Population (C01), elections (C08) | – |
 | Local services | Buses (B01), pharmacies (C10), schools (C11), waste figures (C04) | The waste calendar and the others of category B; see the study for who holds them |
 
@@ -177,10 +177,22 @@ Each step is measured before the next one starts.
       municipalities, 324,946 permanent employees. The other 196 have none there: some have their staff in a union of municipalities,
       others probably did not send the figures. 14 MB a year. It adds to the theme of the staff and does not
       count for it: the municipality must publish its own all the same. With this the group is finished.
-   3. *Audit documents and services:* auditors, Court of Auditors, transparency check, service charter, procedures, statute,
-      organisation chart and the rest of the table.
-   4. *Those that need rules first:* job competitions (never ranking lists), non-permanent staff, traffic fines, waste
-      calendar.
+   3. *Audit documents and services:* auditors, Court of Auditors, transparency check, access requests, accessibility and
+      catalogue of data; service charter, procedures, criteria for grants; statute and by-laws, organisation chart; staff
+      agreements, performance report. *Built on 24 December 2026 (A20–A31), being filled in during the normal 30-day round.*
+      Tried on 90 municipalities the study had not used, all of them read: on average 8.7 of the 12 were found. On the second half:
+      statute and by-laws 86%, transparency check 86%, staff agreements 84%, auditors 82%, performance 77%, criteria for grants 73%, Court of
+      Auditors 71%, service charter and organisation chart 66%, procedures 57%, access requests 55%, accessibility 48%. Of 1,281
+      new links 84% open, 15% are forbidden by robots.txt, 5 do not work. About 28 new links for each municipality, some 87,000 in all.
+      - Left out: papers that name people (who the auditor is, evaluations of one employee, delegations, single payments of
+        grants), and opinions on every change to the budget.
+      - The requests a municipality may cost for opening its files were 80, set for 12 datasets: with more, the last ones lost their files
+        on some portals. They are now 220, at the same pace; a test keeps them in step with the catalog.
+      - Two were moved to the next group. Emergency measures: many are orders about single citizens. Time and cost of public works:
+        often only a link to the national database, which is under maintenance.
+   4. *Those that need rules first:* job competitions (never ranking lists), non-permanent staff, emergency measures, time and
+      cost of public works, traffic fines, waste calendar. And one rule for the site: some data exist only if the case does (findings of
+      the Court of Auditors, companies, rents), so an empty section must not read as something missing.
 
 - **Done when:** the 35 mandatory datasets are read for every municipality that lets us in, the site is under 500 MB, and
   every round ends on time.

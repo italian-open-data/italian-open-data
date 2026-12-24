@@ -120,6 +120,6 @@ public class LoaderTests
         Assert.NotNull(catalog);
         Corrections.Check(root, catalog, diagnostics);
         Assert.DoesNotContain(diagnostics.Items, d => d.Severity == Severity.Error);
-        Assert.Equal(40, catalog.Datasets.Count);
+        Assert.Equal(52, catalog.Datasets.Count);
     }
 }

@@ -13,10 +13,13 @@ public sealed class DiscoveryOptions
     public int MaxPeriods { get; init; } = 3;
 
     /// <summary>Requests a municipality may cost for loading documents, on top of the section pages.</summary>
-    public int MaxDocumentRequests { get; init; } = 80;
+    public int MaxDocumentRequests { get; init; } = 220;
 
     /// <summary>Of those, how many one dataset may use, so a long list does not starve the next datasets.</summary>
     public int MaxDocumentRequestsPerDataset { get; init; } = 8;
+
+    /// <summary>The same for a dataset that has no periods (the statute, a service charter): a record lists at most three files of it.</summary>
+    public int MaxDocumentRequestsWithoutPeriods { get; init; } = 4;
 
     /// <summary>Publications without a period in the title whose files are opened to find the periods in their names.</summary>
     public int MaxUnperiodisedItems { get; init; } = 3;
@@ -322,7 +325,7 @@ public sealed partial class Discoverer
 
         // A publication whose title gives no period ("Dati sui pagamenti", updated over the years) often names the
         // period in its files ("pagamenti I trimestre 2026.pdf"): load the files of a few and sort them by period.
-        var datasetBudget = _options.MaxDocumentRequestsPerDataset;
+        var datasetBudget = kind == PeriodKind.Current ? Math.Min(_options.MaxDocumentRequestsWithoutPeriods, _options.MaxDocumentRequestsPerDataset) : _options.MaxDocumentRequestsPerDataset;
         var opened = 0;
         foreach (var (listing, item) in unperiodised)
         {

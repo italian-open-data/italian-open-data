@@ -294,7 +294,7 @@ public sealed class Reading
         DatasetState.Expired => L.T("found, but expired", "trovato, ma scaduto"),
         DatasetState.Closed => L.T("found, but its files do not open", "trovato, ma i file non si aprono"),
         DatasetState.Missing => L.T("looked for, not there", "cercato, non c'è"),
-        DatasetState.NoPeriod => L.T("found, but without a clear period", "trovato, ma senza un periodo chiaro"),
+        DatasetState.NoPeriod => L.T("found, but with no file or no clear period", "trovato, ma senza un file o un periodo chiaro"),
         DatasetState.NotRecognised => L.T("nothing recognised in its section", "nella sezione non c'è niente di riconosciuto"),
         DatasetState.SectionUnreadable => L.T("section not readable", "sezione non leggibile"),
         DatasetState.SectionNotFound => L.T("section not found", "sezione non trovata"),

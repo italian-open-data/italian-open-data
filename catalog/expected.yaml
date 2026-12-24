@@ -318,6 +318,154 @@ datasets:
     preferred_formats: [CSV, XLSX]
     notes: "Total of the trade debts at the end of the year, and number of the companies waiting to be paid."
 
+  - id: A20
+    category: A
+    theme: controls
+    title: Auditors' reports on the budget and the accounts
+    title_it: Relazioni dei revisori sul bilancio e sul rendiconto
+    legal_basis: "D.Lgs. 33/2013, art. 31"
+    frequency: annual
+    due_after_months: 17
+    priority: medium
+    holder: municipality
+    preferred_formats: [PDF]
+    notes: "The opinions on the budget forecast and on the annual financial statement; those on each change to the budget are left out."
+
+  - id: A21
+    category: A
+    theme: controls
+    title: Findings of the Court of Auditors
+    title_it: Rilievi della Corte dei conti
+    legal_basis: "D.Lgs. 33/2013, art. 31"
+    frequency: on_event
+    priority: low
+    holder: municipality
+    preferred_formats: [PDF]
+    notes: "Only if there are any: a municipality without findings has nothing to publish."
+
+  - id: A22
+    category: A
+    theme: controls
+    title: Transparency check by the evaluation body
+    title_it: Attestazione sugli obblighi di trasparenza (OIV o nucleo di valutazione)
+    legal_basis: "D.Lgs. 33/2013, art. 31"
+    frequency: annual
+    due_after_months: 20
+    priority: medium
+    holder: municipality
+    preferred_formats: [XLSX]
+    notes: "Which publication obligations are met, on a grid drawn up by ANAC, the same for every municipality. ANAC sets the dates every year."
+
+  - id: A23
+    category: A
+    theme: controls
+    title: Register of access requests
+    title_it: Registro degli accessi
+    legal_basis: "D.Lgs. 33/2013, art. 5; ANAC resolution 1309/2016"
+    frequency: annual
+    due_after_months: 14
+    priority: low
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+    notes: "The requests for documents and data received, with their outcome and without the names of who asked."
+
+  - id: A24
+    category: A
+    theme: controls
+    title: Accessibility objectives and catalogue of data
+    title_it: Obiettivi di accessibilità e catalogo dei dati
+    legal_basis: "D.Lgs. 33/2013, art. 53; D.L. 179/2012, art. 9, par. 7"
+    frequency: annual
+    due_after_months: 4
+    priority: low
+    holder: municipality
+    preferred_formats: [CSV]
+    notes: "The objectives are due by 31 March of each year."
+
+  - id: A25
+    category: A
+    theme: grants
+    title: Service charter
+    title_it: Carta dei servizi e standard di qualità
+    legal_basis: "D.Lgs. 33/2013, art. 32, par. 1"
+    frequency: on_event
+    priority: medium
+    holder: municipality
+    preferred_formats: [PDF]
+    notes: "What a service promises (nursery, waste, library, school meals), and how to complain."
+
+  - id: A26
+    category: A
+    theme: grants
+    title: Types of administrative procedure
+    title_it: Tipologie di procedimento
+    legal_basis: "D.Lgs. 33/2013, art. 35"
+    frequency: on_event
+    priority: medium
+    holder: municipality
+    preferred_formats: [CSV, XLSX]
+    notes: "What can be asked of each office, how long it takes and which documents are needed."
+
+  - id: A27
+    category: A
+    theme: grants
+    title: Criteria for grants
+    title_it: Criteri e modalità per i contributi
+    legal_basis: "D.Lgs. 33/2013, art. 26, par. 1"
+    frequency: on_event
+    priority: medium
+    holder: municipality
+    preferred_formats: [PDF]
+    notes: "The rules by which aid and grants are given, never who received them."
+
+  - id: A28
+    category: A
+    theme: organisation
+    title: Statute and by-laws
+    title_it: Statuto e regolamenti
+    legal_basis: "D.Lgs. 33/2013, art. 12"
+    frequency: on_event
+    priority: low
+    holder: municipality
+    preferred_formats: [PDF]
+
+  - id: A29
+    category: A
+    theme: organisation
+    title: Organisation chart
+    title_it: Organigramma e articolazione degli uffici
+    legal_basis: "D.Lgs. 33/2013, art. 13, par. 1, letters b and c"
+    frequency: on_event
+    priority: low
+    holder: municipality
+    preferred_formats: [PDF]
+
+  - id: A30
+    category: A
+    theme: staff
+    title: Local staff agreements and their cost
+    title_it: Contrattazione integrativa e suoi costi
+    legal_basis: "D.Lgs. 33/2013, art. 21, par. 2"
+    frequency: annual
+    due_after_months: 18
+    priority: medium
+    holder: municipality
+    preferred_formats: [PDF, XLSX]
+    notes: "Agreements, reports and totals, never what one person received."
+
+  - id: A31
+    category: A
+    theme: staff
+    title: Performance report
+    title_it: Relazione sulla performance
+    legal_basis: "D.Lgs. 33/2013, art. 10, par. 8, letter b"
+    frequency: annual
+    due_after_months: 19
+    priority: low
+    holder: municipality
+    preferred_formats: [PDF]
+    notes: "What was achieved in the year, due by 30 June of the next one; never the evaluation of one person."
+
   # ── B · Service data ──────────────────────────────────────────────────────────────────────────
   - id: B01
     category: B
