@@ -68,7 +68,7 @@ public static class Overview
         b.Append($"<p class=\"note\">{L.T("In how many municipalities at least one file of the dataset opens. Transport, waste and the other local services were searched by hand in a few municipalities only.", "In quanti comuni si apre almeno un file di quel dato. Trasporti, rifiuti e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.")}</p><ul class=\"have\">");
         foreach (var (d, count) in rows)
         {
-            b.Append($"<li data-tip=\"{E(SitePages.Title(d))}\"><span class=\"ic o\">{DatasetIcons.Use(d.Id)}</span><span><a href=\"{MunicipalitiesPage.LinkToDataset(d.Id)}\">{E(DatasetIcons.Short(d.Id, SitePages.Title(d)))}</a><small>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}</small></span></li>");
+            b.Append($"<li><a href=\"{MunicipalitiesPage.LinkToDataset(d.Id)}\" data-tip=\"{E(SitePages.Title(d))}\"><span class=\"ic o\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, SitePages.Title(d)))}<small>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}</small></span></a></li>");
         }
 
         b.Append("</ul></section>");

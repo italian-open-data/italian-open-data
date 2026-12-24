@@ -202,7 +202,7 @@ so nobody has to read records one by one:
 
 Alongside it, pages that make everything we hold readable without opening JSON or YAML:
 
-- **the list of the municipalities**: for each, an icon for every dataset it has, how the reading ended, why not
+- **the list of the municipalities**: for each, an icon for every dataset it has, which opens its latest file, how the reading ended, why not
   everything was read and who must act; search and filters by region, outcome, dataset, reason and size;
 - **one page per municipality**: every dataset with its editions, its files and the result of the
   last check of each link; records proposed by the adapters and not yet reviewed are marked *to review*;

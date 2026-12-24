@@ -213,7 +213,7 @@ interesse generale, senza dover leggere le schede una per una:
 
 Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o YAML:
 
-- **l'elenco dei comuni**: per ognuno, un'icona per ogni dato che ha, com'è finita la lettura, perché non si è letto
+- **l'elenco dei comuni**: per ognuno, un'icona per ogni dato che ha, che ne apre l'ultimo file, com'è finita la lettura, perché non si è letto
   tutto e chi deve agire; ricerca e filtri per regione, esito, dato, motivo e dimensione;
 - **una pagina per comune**: ogni dataset con le sue edizioni, i file e l'esito dell'ultimo controllo
   di ogni link; le schede proposte dagli adattatori e non ancora riviste sono segnate *to review*;

@@ -119,7 +119,8 @@ public static class SiteLayout
         .podiums li b{font-size:20px;font-variant-numeric:tabular-nums}
         .podiums small,.have small{display:block;color:var(--ink-2);font-size:13px}
         ul.have{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
-        ul.have li{display:flex;gap:10px;align-items:center;line-height:1.3}
+        ul.have li,ul.have a{display:flex;gap:10px;align-items:center;line-height:1.3}ul.have small{text-decoration:none}
+        a.ic,a.tag,ul.have a{text-decoration:none;cursor:pointer}a.ic:hover,a.tag:hover,ul.have a:hover .ic{outline:2px solid var(--accent);outline-offset:1px}ul.have a:hover>span:last-child{text-decoration:underline}
         .ic{display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:6px;border:1px solid transparent;vertical-align:middle}
         .have .ic{width:36px;height:36px}
         svg.i{width:66%;height:66%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -191,7 +192,8 @@ public static class SiteLayout
             document.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el){const r=el.getBoundingClientRect();show(el,r.left,r.bottom)}else tip.hidden=true});
             document.addEventListener('focusout',()=>{tip.hidden=true});
             for(const input of document.querySelectorAll('input[data-filter]')){const rows=[...document.querySelectorAll(input.dataset.filter)];
-            input.hidden=false;input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();for(const r of rows)r.hidden=q!==''&&!r.textContent.toLowerCase().includes(q)})}})();
+            input.hidden=false;input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();for(const r of rows)r.hidden=q!==''&&!r.textContent.toLowerCase().includes(q)})}
+            const target=location.hash&&document.getElementById(location.hash.slice(1));if(target?.tagName==='DETAILS')target.open=true})();
             </script>
             </body>
             </html>

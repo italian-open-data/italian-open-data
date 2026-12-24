@@ -26,7 +26,7 @@ public static class MunicipalitiesPage
         SiteLayout.Open(b, L.T("Municipalities — Italian Open Data", "Comuni — Italian Open Data"), L.T("Every Italian municipality: which data it has, what we could read and why not the rest.", "Tutti i comuni italiani: quali dati hanno, che cosa siamo riusciti a leggere e perché non il resto."), "../", "municipalities/index.html");
         DatasetIcons.Sprite(b, ids);
         b.Append($"<h1>{L.T("Municipalities", "Comuni")}</h1>");
-        b.Append($"<p class=\"sub\">{L.T("Which data each municipality has, what we could read, and why not the rest. Open one for the details and the files.", "Quali dati ha ogni comune, che cosa siamo riusciti a leggere e perché non il resto. Aprine uno per i dettagli e i file.")}</p>");
+        b.Append($"<p class=\"sub\">{L.T("Which data each municipality has, what we could read, and why not the rest. Click an icon to open the data, a name for the details.", "Quali dati ha ogni comune, che cosa siamo riusciti a leggere e perché non il resto. Un clic su un'icona apre il dato, sul nome i dettagli.")}</p>");
 
         b.Append("<section class=\"card\"><form class=\"filters\" id=\"filters\" hidden>");
         b.Append($"<label class=\"wide\">{L.T("Search", "Cerca")}<input type=\"search\" name=\"q\" placeholder=\"{L.T("Name, province or ISTAT code", "Nome, provincia o codice ISTAT")}\"></label>");
@@ -107,6 +107,10 @@ public static class MunicipalitiesPage
             w.WriteString("mandatory", L.T("mandatory datasets found", "dati obbligatori trovati"));
             w.WriteString("tried", L.T("last try", "ultimo tentativo"));
             w.WriteString("who", L.T("who must act", "chi deve agire"));
+            w.WriteString("opens", L.T("opens", "apre"));
+            w.WriteString("page", L.T("web page", "pagina web"));
+            w.WriteString("section", L.T("opens its page on the site", "apre la sua pagina sul sito"));
+            w.WriteString("links", $"{L.Shared("../")}data/{DirectLink.FileName}");
             w.WriteString("locale", L.Code);
             w.WriteEndObject();
 
@@ -191,12 +195,17 @@ public static class MunicipalitiesPage
         const icon=id=>{const s=document.createElementNS(SVG,'svg'),u=document.createElementNS(SVG,'use');s.setAttribute('class','i');s.setAttribute('aria-hidden','true');u.setAttribute('href','#i-'+id);s.append(u);return s};
         const look=s=>'owx'.includes(s)?s:s==='p'?'w':'n';
         const cell=(css,...children)=>{const td=el('td',css);td.append(...children);return td};
+        // An icon leads to the page of the municipality until the addresses arrive, then straight to the data.
+        let links=null;const waiting=new Set();
+        const point=(a,istat,id,tip)=>{const l=links[istat]?.[id];if(!l)return;a.href=l[0];a.target='_blank';a.rel='noopener noreferrer';
+        a.dataset.tip=tip+' · '+(l[1]?W.opens+': '+(l[2]==='HTML'?W.page:l[2]||'file')+(l[1]==='current'?'':', '+l[1]):W.section);a.setAttribute('aria-label',a.dataset.tip)};
+        const aim=(a,istat,id,tip)=>{a.href=istat+'.html#'+id;if(links)point(a,istat,id,tip);else waiting.add([a,istat,id,tip])};
         const line=r=>{const tr=el('tr'),a=el('a','',r.name);a.href=r.istat+'.html';
-        const strip=el('div','strip'),tags=el('div','tags'),have=[];strip.setAttribute('role','img');
-        D.datasets.forEach((d,i)=>{const s=r.states[i],tip=d[2]+': '+states[s]+(r.formats[i]?' ('+r.formats[i]+')':'');if(s==='o')have.push(d[1]);
-        if(d[3]==='A'){const c=el('span','ic '+look(s));c.dataset.tip=tip;c.append(icon(d[0]));strip.append(c)}
-        else if('owx'.includes(s)){const t=el('span','tag '+s);t.dataset.tip=tip;t.append(icon(d[0]),d[1]+(r.formats[i]?' · '+r.formats[i]:''));tags.append(t)}});
-        strip.setAttribute('aria-label',have.join(', ')||'–');
+        const strip=el('div','strip'),tags=el('div','tags');
+        D.datasets.forEach((d,i)=>{const s=r.states[i],tip=d[2]+': '+states[s];
+        const mark=css=>{const known='owx'.includes(s),e=el(known?'a':'span',css);e.dataset.tip=tip;if(known){e.setAttribute('aria-label',tip);aim(e,r.istat,d[0],tip)}return e};
+        if(d[3]==='A'){const c=mark('ic '+look(s));c.append(icon(d[0]));strip.append(c)}
+        else if('owx'.includes(s)){const t=mark('tag '+s);t.append(icon(d[0]),d[1]+(r.formats[i]?' · '+r.formats[i]:''));tags.append(t)}});
         const data=cell('data',strip);if(tags.children.length)data.append(tags);if(r.read)data.append(el('small','',r.found+' '+W.of+' '+r.expected+' '+W.mandatory));
         const badge=el('span','badge g-'+r.group[0],r.group[1]);if(r.at)badge.dataset.tip=W.tried+': '+r.at;
         const outcome=cell('outcome',badge);for(const w of r.why){const s=el('small','why',w[1]);s.dataset.tip=W.who+': '+w[2];outcome.append(s)}
@@ -212,7 +221,8 @@ public static class MunicipalitiesPage
         body.replaceChildren();shown=0;show();count.textContent=found.length?number.format(found.length)+' '+(found.length===1?W.one:W.many):W.none;
         const p=new URLSearchParams(Object.entries(f).filter(([,v])=>v));history.replaceState(null,'',p.size?'#'+p:location.pathname+location.search)};
         const read=()=>{const p=new URLSearchParams(location.hash.slice(1));for(const e of form.elements)if(e.name)e.value=p.get(e.name)??'';for(const e of form.elements)if(e.tagName==='SELECT'&&e.selectedIndex<0)e.value='';apply()};
-        form.hidden=false;form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',apply);more.addEventListener('click',show);addEventListener('hashchange',read);read()})();
+        form.hidden=false;form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',apply);more.addEventListener('click',show);addEventListener('hashchange',read);read();
+        fetch(W.links).then(x=>x.ok?x.json():{}).then(x=>{links=x;for(const w of waiting)point(...w);waiting.clear()}).catch(()=>{})})();
         """;
 
     private static string E(string text) => WebUtility.HtmlEncode(text);

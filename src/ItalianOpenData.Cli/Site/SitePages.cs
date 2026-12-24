@@ -152,7 +152,7 @@ public static class SitePages
         {
             var record = entry?.Datasets.GetValueOrDefault(d.Id) is { } r && !DatabaseBuilder.IsTemplate(r) ? r : null; // nobody has filled a template in
             var byMachine = record?.Curation?.VerifiedBy == DiscoveryApplier.MachineCurator;
-            b.Append(CultureInfo.InvariantCulture, $"<details><summary><b>{E(d.Id)}</b> {E(Title(d))}{StatusBadge(d.Status)}");
+            b.Append(CultureInfo.InvariantCulture, $"<details id=\"{E(d.Id)}\"><summary><b>{E(d.Id)}</b> {E(Title(d))}{StatusBadge(d.Status)}");
             if (byMachine)
             {
                 b.Append($"<span class=\"badge st-machine\">{L.T("to review", "da rivedere")}</span>");
@@ -226,6 +226,9 @@ public static class SitePages
         var shown = m.Datasets.Select((d, i) => (Dataset: d, State: reading.States[i]))
             .Where(x => x.Dataset.Category == "A" || x.State is DatasetState.Available or DatasetState.Unchecked or DatasetState.Closed)
             .ToList();
+        var records = input.Repository?.Municipalities.FirstOrDefault(x => x.Info.IstatCode == m.IstatCode)?.Datasets;
+        var sections = (input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode)?.Datasets ?? [])
+            .GroupBy(x => x.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().SectionUrls.FirstOrDefault(), StringComparer.Ordinal);
         DatasetIcons.Sprite(b, shown.Select(x => x.Dataset.Id));
         b.Append($"<section class=\"card\"><h2>{L.T("What there is", "Che cosa c'è")}</h2><p><span class=\"badge g-{Reading.Key(reading.Group)}\">{E(Reading.One(reading.Group))}</span> ");
         if (Reading.IsRead(reading.Group))
@@ -261,7 +264,15 @@ public static class SitePages
                 _ => "n",
             };
             var format = state == DatasetState.Available && d.BestFormat is { } f ? $" ({Reading.Format(f)})" : "";
-            b.Append($"<li><span class=\"ic {css}\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, Title(d)))}<small>{E(Reading.Label(state) + format)}</small></span></li>");
+            // The data when there are some; otherwise the section where we looked, so that anybody can check.
+            var link = css == "n" ? null : DirectLink.Of(records?.GetValueOrDefault(d.Id), input.State);
+            if (link is null && sections.GetValueOrDefault(d.Id) is { } section && DirectLink.IsWeb(section))
+            {
+                link = new DirectLink(section, null, null);
+            }
+
+            var (open, close) = link is null ? ("", "") : ($"<a href=\"{E(link.Url)}\" target=\"_blank\" rel=\"noopener noreferrer\" data-tip=\"{E($"{Title(d)} · {link.Says()}")}\">", "</a>");
+            b.Append($"<li>{open}<span class=\"ic {css}\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, Title(d)))}<small>{E(Reading.Label(state) + format)}</small></span>{close}</li>");
         }
 
         b.Append("</ul></section>");
