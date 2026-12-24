@@ -12,6 +12,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 | 1 | Raccogliere i dati, sempre | quasi fatto |
 | 1b | I dati pubblici oltre *Amministrazione trasparente*, a partire dagli orari degli autobus | iniziato: orari degli autobus indicizzati |
 | 1c | Gli altri dati obbligatori: prima un sito più leggero, poi un gruppo alla volta | iniziato: il sito è pronto |
+| 1d | Dati aggiornati nel minor tempo possibile: misurare e migliorare gli aggiornamenti | continuo, iniziato |
 | 2 | Salvare i dati in modo che sia facile prenderli ed esplorarli | deciso, da costruire |
 | 3 | La pagina GitHub: ogni dato leggibile subito, a ogni aggiornamento | in parte fatto |
 | 4 | Il gioco: il comune come una città da gestire | idea |
@@ -143,12 +144,13 @@ Ogni passo si misura prima di iniziare il successivo.
    dato. Gli indirizzi dei file, che l'elenco caricava tutti insieme (9,6 MB), ora arrivano un comune alla volta: il sito è
    passato da 119 a 108 MB.
    *Fatto quando:* aggiungere un dato al catalogo non cambia l'impaginazione di nessuna pagina.
-3. **Controllare ogni file quanto serve.** *Costruito il 2026-12-24, da confermare dopo la prima settimana intera.* Ogni file
-   si ricontrollava dopo 7 giorni. Su 1.002 file passati riletti dopo almeno cinque giorni ne era cambiato 1; sugli altri
-   2.072, 49. Quindi i file passati (44.000 su 135.000) ora si controllano ogni 30 giorni; l'ultima edizione di un dato resta
-   settimanale per quanto sia vecchia, e così un file passato che non si apre. Simulando le prossime sei settimane: da circa
-   110.000 richieste a settimana a un numero tra 72.000 e 95.000. L'aggiornamento più intenso finora ha controllato 33.600
-   link in due ore.
+3. **Controllare ogni file quanto serve.** *Costruito il 2026-12-24, da confermare dopo la prima settimana intera.* Ogni link
+   si ricontrollava dopo 7 giorni. La prima regola rendeva mensili i file degli anni passati; poi le misure hanno mostrato che
+   l'anno non è ciò che conta: su 2.815 file riletti dopo almeno cinque giorni ne era cambiato 1, su 55 pagine web 48. Quindi
+   un file che si apre e non è mai cambiato (105.000 link su 135.000) ora aspetta 30 giorni, una pagina web tanto quanto è
+   rimasta uguale, e ciò che non si apre 7 giorni. Simulando otto settimane: da circa 110.000 richieste a settimana a 25.000
+   in media, 64.000 nella settimana più piena, a fine gennaio. L'aggiornamento più intenso finora ha controllato 33.600 link
+   in due ore.
    *Fatto quando:* i controlli di una settimana stanno negli aggiornamenti di quella settimana, anche con i dati nuovi.
 4. **Poi i dati, un gruppo alla volta.** Si riempiono durante il normale giro di 30 giorni, senza corse apposta. Dopo ogni
    gruppo si guardano sito, tempi e database, e un campione dei documenti trovati; solo dopo si passa al successivo.
@@ -163,6 +165,49 @@ Ogni passo si misura prima di iniziare il successivo.
 
 - **Fatto quando:** i 35 dati obbligatori sono letti in ogni comune che ci lascia entrare, il sito sta sotto i 500 MB e ogni
   giro finisce in tempo.
+
+## 1d. Dati aggiornati nel minor tempo possibile
+
+**Obiettivo:** ciò che un comune pubblica arriva nell'indice il prima possibile, con aggiornamenti il più corti possibile. È
+una manutenzione che non finisce: cambiano i siti, i fornitori e i dati, e ogni dato nuovo aggiunge lavoro. Quindi non ha una
+data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una alla volta.
+
+### Che cosa guardiamo
+
+| Numero | Al 24 dicembre 2026 | Dove vogliamo arrivare (una proposta, da rivedere con i numeri) |
+|---|---|---|
+| Ritardo: dal giorno in cui una cosa è pubblicata a quello in cui è nell'indice | fino a 30 giorni, il tempo tra due letture di una sezione | 7 giorni per ciò che esce spesso |
+| Durata di un aggiornamento | da 47 a 271 minuti negli ultimi sette arrivati in fondo | meno di 30 minuti quando c'è poco da fare |
+| Richieste per ogni cambiamento trovato | nei primi ricontrolli, 3.074 link per 49 cambiamenti | sempre meno, a parità di ritardo |
+
+### Che cosa sappiamo
+
+- **I file restano uguali, le pagine web no** (traguardo 1c, passo 3). Il nuovo è quasi sempre un file nuovo, che si trova
+  rileggendo la sezione, non riaprendo i file vecchi. Quindi le richieste risparmiate sui file devono andare alle sezioni.
+- **Quando c'è poco da fare, il tempo se ne va nei siti che non rispondono.** Il 24 dicembre il censimento ha preso 28 dei 47
+  minuti di un aggiornamento: 174 dei suoi 315 comuni erano irraggiungibili, molti attesi fino a 25 secondi a ogni richiesta.
+- **Ci sono buchi.** Nell'aggiornamento prima, il censimento non ha chiuso quasi nessun comune per circa 35 minuti, poi ha
+  ripreso. Non si sa ancora perché.
+- **I nostri limiti non si toccano:** una richiesta ogni 2 secondi per sito, 3 insieme per fornitore, robots.txt. Più veloci
+  vuol dire chiedere meno cose e aspettare meno a vuoto, mai premere di più su un server.
+
+### Che cosa provare, in ordine
+
+1. **Scrivere il tempo di ogni passo.** Ogni aggiornamento salva nel database quanto era dovuto, letto, cambiato e fallito, e
+   quanto ci hanno messo ogni passo e ogni fornitore. Oggi sta solo nei log, che GitHub dopo un po' cancella.
+2. **Togliere le attese a vuoto.** Capire il buco di 35 minuti; provare meno spesso, e per ultimi, i siti che non rispondono
+   mai; non lasciare che un solo fornitore che chiede di rallentare tenga aperto l'aggiornamento.
+3. **Imparare quando esce ogni dato.** Dalle date delle edizioni nuove: ogni quanto cambia davvero una sezione, per dato e per
+   fornitore. Serve qualche settimana di storia. Poi leggere le sezioni quando si aspetta qualcosa (i tempi di pagamento dopo
+   ogni trimestre, i bilanci in primavera), e meno quelle ferme.
+4. **Chiedere solo «è cambiato?».** Per il 22% dei link il server dà quello che serve per chiederlo senza rimandare il file.
+   Per le sezioni: una pagina del fornitore con le ultime pubblicazioni, dove esiste, al posto di 12 sezioni.
+5. **Distinguere i cambiamenti veri dal rumore.** Una pagina web può essere diversa solo per una data o un codice. Su un
+   campione: quanti cambiamenti sono veri, e se l'impronta può ignorare il resto.
+
+**Come va avanti:** una volta al mese, e dopo ogni gruppo di dati nuovi, si guardano i tre numeri, si sceglie la cosa più lenta
+e si prova a migliorarla; qui si scrive che cosa si è provato e che cosa ha dato. Una modifica che invecchia i dati o allunga
+gli aggiornamenti si toglie.
 
 ## 2. Salvare i dati
 

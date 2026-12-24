@@ -12,6 +12,7 @@ index stays independent* in [VISION.md](VISION.md)).
 | 1 | Collect the data, always | almost done |
 | 1b | Public data beyond *Amministrazione trasparente*, bus timetables first | started: bus timetables indexed |
 | 1c | The other mandatory data: lighter site first, then one group at a time | started: the site is ready |
+| 1d | Fresh data in the shortest time: measure and improve the updates | continuous, started |
 | 2 | Store the data so it is easy to get and explore | decided, to build |
 | 3 | The GitHub page: every piece of data readable at once, after every update | partly done |
 | 4 | The game: the municipality as a city to run | idea |
@@ -142,11 +143,12 @@ Each step is measured before the next one starts.
    first dataset. The addresses of the files, which the list used to load all together (9.6 MB), now come one municipality
    at a time: the site went from 119 MB to 108 MB.
    *Done when:* adding a dataset to the catalog changes no page layout.
-3. **Check each file as often as it needs.** *Built on 2026-12-24, to be confirmed after the first full week.* Every file was
-   checked again after 7 days. Of 1,002 past files read again after five days or more, 1 had changed; of the 2,072 others, 49.
-   So past files (44,000 of 135,000) are now checked every 30 days; the latest edition of a dataset stays weekly however old
-   it is, and so does a past file that does not open. Simulated over the next six weeks: from about 110,000 requests a week
-   to between 72,000 and 95,000. The busiest update so far checked 33,600 links in two hours.
+3. **Check each file as often as it needs.** *Built on 2026-12-24, to be confirmed after the first full week.* Every link was
+   checked again after 7 days. The first rule made the files of past years monthly; the measures then showed that the year is
+   not what counts: of 2,815 files read again after five days or more, 1 had changed; of 55 web pages, 48. So a file that
+   opens and never changed (105,000 of 135,000 links) now waits 30 days, a web page as long as it has stayed the same, and
+   what does not open 7 days. Simulated over eight weeks: from about 110,000 requests a week to 25,000 on average, 64,000 in
+   the busiest week, late in January. The busiest update so far checked 33,600 links in two hours.
    *Done when:* a week of checks fits in the updates of that week, with the new data too.
 4. **Then the data, one group at a time.** They fill in during the normal 30-day round, with no special run. After each
    group we look at site, time and database, and at a sample of the documents found; only then the next one.
@@ -161,6 +163,50 @@ Each step is measured before the next one starts.
 
 - **Done when:** the 35 mandatory datasets are read for every municipality that lets us in, the site is under 500 MB, and
   every round ends on time.
+
+## 1d. Fresh data in the shortest time
+
+**Goal:** what a municipality publishes reaches the index as soon as possible, with updates as short as possible. It is
+maintenance that never ends: sites, suppliers and data change, and every new dataset adds work. So it has no end date, but
+figures to watch and a list of things to try, one at a time.
+
+### What we watch
+
+| Figure | On 24 December 2026 | Where we want it (a proposal, to review with the figures) |
+|---|---|---|
+| Delay: from the day something is published to the day it is in the index | up to 30 days, the time between two readings of a section | 7 days for what comes out often |
+| Length of an update | 47 to 271 minutes in the last seven that ended | under 30 minutes when there is little to do |
+| Requests for each change found | in the first repeat checks, 3,074 links for 49 changes | fewer every month, with the same delay |
+
+### What we know
+
+- **Files stay the same, web pages do not** (milestone 1c, step 3). What is new is almost always a new file, found by reading
+  the section again, not by opening the old files again. So the requests saved on the files should go to the sections.
+- **With little to do, the time goes into sites that do not answer.** On 24 December the survey took 28 minutes of an update
+  of 47: 174 of its 315 municipalities were unreachable, many of them waited for up to 25 seconds at each request.
+- **There are holes.** In the update before, the survey closed almost no municipality for about 35 minutes, then went on.
+  Why is not known yet.
+- **Our own limits are not to be touched:** one request every 2 seconds per site, 3 at once per supplier, robots.txt. Faster
+  means asking for fewer things and waiting less for nothing, never pressing harder on a server.
+
+### What to try, in order
+
+1. **Write down the time of every step.** Each update saves in the database how much was due, read, changed and failed, and
+   how long every step and supplier took. Today this is only in the logs, which GitHub deletes after a while.
+2. **Remove the waits for nothing.** Understand the 35-minute hole; try the sites that never answer less often, and at the
+   end; do not let one supplier that asks to slow down keep the update open.
+3. **Learn when each dataset comes out.** From the dates of the new editions: how often each section really changes, by
+   dataset and by supplier. It takes some weeks of history. Then read the sections when something is expected (the payment
+   times after each quarter, the budgets in spring), and the quiet ones less.
+4. **Ask only "has it changed?".** For 22% of the links the server gives what is needed to ask without sending the file
+   again. For the sections: a page of the supplier that lists the latest publications, where there is one, instead of 12
+   sections.
+5. **Tell real changes from noise.** A web page can differ only by a date or a code. On a sample: how many of the changes are
+   real, and whether the fingerprint can skip the rest.
+
+**How it goes on:** once a month, and after each new group of data, we look at the three figures, choose the slowest thing and
+try to fix it; what was tried, and what it gave, is written here. A change that makes the data older or the updates longer is
+taken back.
 
 ## 2. Store the data
 

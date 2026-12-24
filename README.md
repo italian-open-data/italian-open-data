@@ -11,7 +11,7 @@ track, in the open:
 
 - a **catalog** of the datasets every municipality is expected to publish;
 - for each municipality, a **record per dataset**: where it is, which editions exist, in which format;
-- an **automatic check** of every link, every week (every month for the files of past years): does it work, did the content change, what format
+- an **automatic check** of every link, every week (what stays the same, up to a month): does it work, did the content change, what format
   is the file really, is it a scanned PDF or a page served in place of the file;
 - for each municipality, **what is missing and why**, with the concrete actions that would fix it;
 - a **public statistics page** with aggregate figures, and all the raw data as open data.
@@ -61,7 +61,7 @@ EVERY 2 HOURS, only what is due: never read first, then what got old, then failu
 the database                          one record per dataset, found by the program; what people check is in corrections/ and wins
         │
         ▼
-  iod check      each link every 7 days, past files every 30: does it work, did it change, what format is it really
+  iod check      each link every 7 days, up to 30 if it stays the same: does it work, did it change, what format is it really
   iod score · iod site
         │
         ▼

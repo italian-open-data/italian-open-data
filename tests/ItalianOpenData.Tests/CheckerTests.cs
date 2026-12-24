@@ -93,43 +93,43 @@ public class CheckerTests
         Assert.Equal("ok", result.State.Urls["https://e.org/25.csv"].Outcome);
     }
 
-    [Fact]
-    public void Past_files_are_those_before_last_year_of_a_dataset_that_has_a_newer_edition()
+    [Theory]
+    [InlineData("PDF-TEXT", "ok", 20, null, 30)] // a file that never changed
+    [InlineData("PDF-TEXT", "not_modified", 1, null, 30)] // from its second check on, whatever its age
+    [InlineData(null, "too_large", 20, null, 30)]
+    [InlineData("XML", "ok", 20, 2, 7)] // a file that changes, like a feed
+    [InlineData("XML", "ok", 40, 12, 12)] // …and then stays the same for a while
+    [InlineData("HTML", "ok", 3, null, 7)] // a web page: we do not know yet
+    [InlineData("HTML", "ok", 20, null, 20)] // the same for 20 days: it can wait as many
+    [InlineData("HTML", "ok", 90, null, 30)]
+    [InlineData("PDF-TEXT", "broken_link", 20, null, 7)] // a repair is noticed soon
+    [InlineData("PDF-TEXT", "blocked_by_robots", 20, null, 7)]
+    public void What_stays_the_same_is_checked_less_often(string? format, string outcome, int seenDaysAgo, int? changedDaysAgo, int days)
     {
-        static CheckTarget File(string dataset, string period, string url) => new("071020", dataset, period, url, null);
-        CheckTarget[] targets =
-        [
-            File("A02", "2026", "26"), File("A02", "2025", "25"), File("A02", "2024", "24"), File("A02", "2023", "23"), File("A02", "2023", "23b"),
-            File("A08", "2022", "latest"), File("A08", "2021", "before"), // the latest edition stays with the recent ones, however old
-            File("A03", "2024-Q4", "latest quarter"), File("A03", "2024-Q3", "quarter before"),
-            File("A12", "current", "current"), File("A12", "other_source", "other"), File("A12", "2020", "older than current"),
-            File("A05", "2021", "26"), // the same file twice: its most recent use counts
-            File("A06", "2021", "only"), File("A06", "other_source", "other"),
-        ];
-        Assert.Equal(["23", "23b", "24", "before", "older than current", "quarter before"], Checker.PastFiles(targets, new DateOnly(2026, 12, 21)).Order(StringComparer.Ordinal));
-        Assert.Contains("25", Checker.PastFiles(targets, new DateOnly(2027, 1, 1))); // a year later 2025 is past too
+        var last = new UrlState
+        {
+            Url = "https://e.org/x", Outcome = outcome, DetectedFormat = format, HttpStatus = outcome == "broken_link" ? 404 : 200,
+            FirstSeenAt = Now.AddDays(-seenDaysAgo), LastChangedAt = Now.AddDays(-(changedDaysAgo ?? seenDaysAgo)), LastCheckedAt = Now,
+        };
+        Assert.Equal(TimeSpan.FromDays(days), Checker.Interval(last, TimeSpan.FromDays(7), TimeSpan.FromDays(30)));
+        Assert.Equal(TimeSpan.FromDays(7), Checker.Interval(last, TimeSpan.FromDays(7), null));
     }
 
-    [Theory]
-    [InlineData("ok", 10, false)]
-    [InlineData("ok", 40, true)] // the past files that opened wait a month
-    [InlineData("blocked_by_robots", 10, true)] // what does not open keeps the week
-    [InlineData("broken_link", 10, true)]
-    public async Task A_past_file_that_opens_is_checked_less_often(string outcome, int daysAgo, bool read)
+    [Fact]
+    public async Task A_run_leaves_the_files_that_never_changed_for_later()
     {
         var previous = new StateFile();
-        foreach (var year in new[] { "23", "26" })
+        foreach (var (name, format) in new[] { ("file", "CSV"), ("page", "HTML") })
         {
-            var url = $"https://e.org/{year}.csv";
-            previous.Urls[url] = new UrlState { Url = url, Outcome = outcome, HttpStatus = outcome == "broken_link" ? 404 : 200, Failures = outcome == "ok" ? 0 : 9, LastCheckedAt = Now.AddDays(-daysAgo) };
+            var url = $"https://e.org/{name}";
+            previous.Urls[url] = new UrlState { Url = url, Outcome = "ok", DetectedFormat = format, FirstSeenAt = Now.AddDays(-10), LastChangedAt = Now.AddDays(-10), LastCheckedAt = Now.AddDays(-10) };
         }
 
         var server = new FakeServer(r => r.RequestUri!.AbsolutePath == "/robots.txt" ? new HttpResponseMessage(HttpStatusCode.NotFound) : Text("a;b\n1;2\n"));
-        var options = new CheckOptions { DelayPerHost = TimeSpan.Zero, RetryDelays = [], MaxAge = TimeSpan.FromDays(7), MaxAgeOld = TimeSpan.FromDays(30) };
-        await Run(server, previous, options, ("2023", "https://e.org/23.csv", "CSV"), ("2026", "https://e.org/26.csv", "CSV"));
+        var options = new CheckOptions { DelayPerHost = TimeSpan.Zero, RetryDelays = [], MaxAge = TimeSpan.FromDays(7), MaxAgeStable = TimeSpan.FromDays(30) };
+        await Run(server, previous, options, ("2025", "https://e.org/file", "CSV"), ("2026", "https://e.org/page", "HTML"));
 
-        Assert.Contains(server.Requests, r => r.RequestUri!.AbsolutePath == "/26.csv");
-        Assert.Equal(read, server.Requests.Any(r => r.RequestUri!.AbsolutePath == "/23.csv"));
+        Assert.Equal(["/robots.txt", "/page"], server.Requests.Select(r => r.RequestUri!.AbsolutePath));
     }
 
     [Fact]

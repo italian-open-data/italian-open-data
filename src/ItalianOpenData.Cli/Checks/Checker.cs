@@ -2,7 +2,6 @@ using System.Net;
 using System.Net.Http.Headers;
 using System.Security.Cryptography;
 using ItalianOpenData.Loading;
-using ItalianOpenData.Model;
 using ItalianOpenData.Util;
 using ItalianOpenData.Web;
 using ItalianOpenData.Yaml;
@@ -32,8 +31,8 @@ public sealed class CheckOptions
     /// <summary>Rotation: links checked more recently than this wait for a later run (null: check them all).</summary>
     public TimeSpan? MaxAge { get; init; }
 
-    /// <summary>The same for the files of past editions that opened (<see cref="Checker.PastFiles"/>); null: like the others.</summary>
-    public TimeSpan? MaxAgeOld { get; init; }
+    /// <summary>The longest wait of a link that stays the same (<see cref="Checker.Interval"/>); null: like the others.</summary>
+    public TimeSpan? MaxAgeStable { get; init; }
 
     /// <summary>Time budget: no link is started after this moment; the rest wait for the next run.</summary>
     public DateTimeOffset? Deadline { get; init; }
@@ -117,8 +116,6 @@ public sealed class Checker
         _client.DefaultRequestHeaders.Accept.ParseAdd("*/*");
     }
 
-    private const string OtherSource = "other_source";
-
     public static IReadOnlyList<CheckTarget> CollectTargets(Repository repository, string? onlyIstatCode)
     {
         var targets = new List<CheckTarget>();
@@ -142,7 +139,7 @@ public sealed class Checker
 
                 foreach (var source in record.OtherSources)
                 {
-                    targets.Add(new CheckTarget(istat, record.Expected, OtherSource, source.Url, source.DeclaredFormat));
+                    targets.Add(new CheckTarget(istat, record.Expected, "other_source", source.Url, source.DeclaredFormat));
                 }
             }
         }
@@ -151,21 +148,26 @@ public sealed class Checker
     }
 
     /// <summary>
-    /// The files that hardly ever change: those of an edition over a year older than the current year, when their
-    /// dataset has a newer one. The latest edition of a dataset is never among them, however old: it is the one people
-    /// open. A file listed twice counts as its most recent use.
+    /// How long a link waits for its next check, from what its checks have seen so far. A file that opens and has never
+    /// changed waits the longest: once published it stays as it is. A web page, or a file that did change, waits as long
+    /// as it has stayed the same, never less than the normal interval. What does not open keeps the normal interval
+    /// (and the shorter waits of a failure), so that a repair is noticed soon.
     /// </summary>
-    public static HashSet<string> PastFiles(IReadOnlyList<CheckTarget> targets, DateOnly today)
+    internal static TimeSpan Interval(UrlState? last, TimeSpan maxAge, TimeSpan? stable)
     {
-        var periods = targets.Select(t => (Target: t, Period: Period.TryParse(t.Period, out var p) ? p : Period.Current)).ToList();
-        var latest = periods
-            .GroupBy(x => (x.Target.IstatCode, x.Target.ExpectedId))
-            .ToDictionary(g => g.Key, g => g.Where(x => x.Target.Period != OtherSource).Select(x => x.Period).DefaultIfEmpty(Period.Current).Max());
-        var live = periods
-            .Where(x => x.Period.Kind == PeriodKind.Current || x.Period.Year >= today.Year - 1 || x.Period.CompareTo(latest[(x.Target.IstatCode, x.Target.ExpectedId)]) == 0)
-            .Select(x => x.Target.Url)
-            .ToHashSet(StringComparer.Ordinal);
-        return targets.Select(t => t.Url).Where(url => !live.Contains(url)).ToHashSet(StringComparer.Ordinal);
+        if (last is null || stable is not { } longest || longest <= maxAge || last.Attempt().Reason != Reason.Ok)
+        {
+            return maxAge;
+        }
+
+        var changed = last.LastChangedAt is { } at && at > last.FirstSeenAt;
+        if (last.DetectedFormat != "HTML" && !changed)
+        {
+            return longest;
+        }
+
+        var same = last.LastCheckedAt - (changed ? last.LastChangedAt!.Value : last.FirstSeenAt);
+        return same < maxAge ? maxAge : same < longest ? same : longest;
     }
 
     public async Task<CheckResult> RunAsync(Repository repository, StateFile previous, CancellationToken cancellationToken)
@@ -177,11 +179,13 @@ public sealed class Checker
             .ToDictionary(g => g.Key, g => g.Select(t => t.DeclaredFormat).FirstOrDefault(f => f is not null), StringComparer.Ordinal);
 
         // Rotation: the links checked longest ago first, within each host too.
-        // A past file that did not open keeps the normal interval: whoever repairs it is noticed soon.
-        var past = _options.MaxAgeOld is null ? [] : PastFiles(targets, DateOnly.FromDateTime(startedAt.UtcDateTime));
-        Attempt? Last(string url) => previous.Urls.GetValueOrDefault(url)?.Attempt();
         var selected = _options.MaxAge is { } maxAge
-            ? Rotation.Select(declared.Keys, Last, url => url, url => past.Contains(url) && Last(url)?.Reason == Reason.Ok ? _options.MaxAgeOld!.Value : maxAge, startedAt)
+            ? Rotation.Select(
+                declared.Keys,
+                url => previous.Urls.GetValueOrDefault(url)?.Attempt(),
+                url => url,
+                url => Interval(previous.Urls.GetValueOrDefault(url), maxAge, _options.MaxAgeStable),
+                startedAt)
             : declared.Keys.Order(StringComparer.Ordinal).ToList();
         var byHost = selected
             .GroupBy(url => new Uri(url).GetLeftPart(UriPartial.Authority), StringComparer.OrdinalIgnoreCase)

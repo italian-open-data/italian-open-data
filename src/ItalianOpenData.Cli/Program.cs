@@ -52,8 +52,8 @@ const string Usage = """
       --max-age <days>   survey, discover, transit, check: rotation. Only what is due is read: never read, read over
                          <days> ago (±15%, fixed per item), or failed and due for a retry (after 1 h, 2 h,
                          4 h… for temporary failures, 6 h… for refusals, 1 day… for broken links)
-      --max-age-old <days>  check: the same for the files of past editions that opened (older than last year, when the
-                         dataset has a newer one): they hardly ever change
+      --max-age-stable <days>  check: the longest wait of what stays the same. A file that never changed waits this
+                         long; a web page, or a file that did change, as long as it has stayed the same
       --budget <minutes> survey, discover, transit, check: start nothing new after this many minutes; what is left
                          comes first in the next run
       --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
@@ -94,7 +94,7 @@ for (var i = 1; i < args.Length; i++)
     }
 }
 
-string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "max-age-old", "budget", "out", "commit", "run", "allow-drops", "database", "language"];
+string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "max-age-stable", "budget", "out", "commit", "run", "allow-drops", "database", "language"];
 foreach (var key in options.Keys.Where(k => !known.Contains(k)))
 {
     return UsageError($"unknown option --{key}");
@@ -286,7 +286,7 @@ async Task<int> Check(IndexData index)
         MaxBytes = (long)(Number("max-mb", 100) * 1024 * 1024),
         OnlyIstatCode = options.GetValueOrDefault("only"),
         MaxAge = options.ContainsKey("only") ? null : MaxAge(),
-        MaxAgeOld = options.ContainsKey("max-age-old") ? TimeSpan.FromDays(Number("max-age-old", 0)) : null,
+        MaxAgeStable = options.ContainsKey("max-age-stable") ? TimeSpan.FromDays(Number("max-age-stable", 0)) : null,
         Deadline = Deadline(),
         UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
     };
@@ -302,7 +302,7 @@ async Task<int> Check(IndexData index)
 
     var targets = Checker.CollectTargets(index.Repository, checkOptions.OnlyIstatCode);
     Console.WriteLine($"check: {targets.Select(t => t.Url).Distinct(StringComparer.Ordinal).Count()} links from {targets.Count} references"
-        + (checkOptions.MaxAge is { } age ? $"; rotation: only the links due (checked over {age.TotalDays:0} days ago{(checkOptions.MaxAgeOld is { } old ? $", {old.TotalDays:0} for the files of past editions" : "")}, or failed and due for a retry)" : "")
+        + (checkOptions.MaxAge is { } age ? $"; rotation: only the links due (checked over {age.TotalDays:0} days ago{(checkOptions.MaxAgeStable is { } stable ? $", up to {stable.TotalDays:0} for what stays the same" : "")}, or failed and due for a retry)" : "")
         + (checkOptions.Deadline is { } end ? $"; budget until {end:HH:mm} UTC" : ""));
 
     var checker = new Checker(handler, checkOptions, Clock, Console.Out, WebProviders());

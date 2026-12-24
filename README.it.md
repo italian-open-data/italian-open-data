@@ -11,7 +11,7 @@ quella traccia, in modo aperto:
 
 - un **catalogo** dei dati che ogni comune dovrebbe pubblicare;
 - per ogni comune, **una scheda per ogni dato**: dove si trova, quali edizioni esistono, in che formato;
-- un **controllo automatico** di ogni link, ogni settimana (ogni mese per i file degli anni passati): funziona? il contenuto è cambiato? che
+- un **controllo automatico** di ogni link, ogni settimana (fino a un mese per ciò che resta uguale): funziona? il contenuto è cambiato? che
   formato ha davvero il file? è un PDF scansionato, o una pagina web al posto del file?
 - per ogni comune, **che cosa manca e perché**, con le azioni concrete per rimediare;
 - una **pagina pubblica di statistiche** con i dati aggregati, e tutti i dati grezzi come open data.
@@ -61,7 +61,7 @@ OGNI 2 ORE, solo ciò che è dovuto: prima il mai letto, poi ciò che è vecchio
 il database                           una scheda per dato, trovata dal programma; ciò che controllano le persone è in corrections/ e vince
         │
         ▼
-  iod check      ogni link ogni 7 giorni, i file passati ogni 30: funziona? è cambiato? che formato ha davvero?
+  iod check      ogni link ogni 7 giorni, fino a 30 se resta uguale: funziona? è cambiato? che formato ha davvero?
   iod score · iod site
         │
         ▼

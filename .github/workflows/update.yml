@@ -191,7 +191,7 @@ jobs:
       # The links take as long as the publications, so they are checked in three parts: each goes on from the links the
       # one before did not reach. What the first two leave is not work for another run: only the last writes in work.log.
       - name: Check the links (1 of 3)
-        run: ./out/iod check --max-age 7 --max-age-old 30 --budget 40 $RUN
+        run: ./out/iod check --max-age 7 --max-age-stable 30 --budget 40 $RUN
 
       - name: Publish the links (1 of 3)
         if: github.ref == 'refs/heads/main'
@@ -202,7 +202,7 @@ jobs:
         run: .github/scripts/publish-database.sh partial
 
       - name: Check the links (2 of 3)
-        run: ./out/iod check --max-age 7 --max-age-old 30 --budget 40 $RUN
+        run: ./out/iod check --max-age 7 --max-age-stable 30 --budget 40 $RUN
 
       - name: Publish the links (2 of 3)
         if: github.ref == 'refs/heads/main'
@@ -213,7 +213,7 @@ jobs:
         run: .github/scripts/publish-database.sh partial
 
       - name: Check the links (3 of 3), compute the scores and build the site
-        run: ./out/iod run --max-age 7 --max-age-old 30 --budget 40 $RUN | tee -a work.log
+        run: ./out/iod run --max-age 7 --max-age-stable 30 --budget 40 $RUN | tee -a work.log
 
       - name: Publish the database
         id: publish
