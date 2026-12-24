@@ -190,9 +190,27 @@ Each step is measured before the next one starts.
         on some portals. They are now 220, at the same pace; a test keeps them in step with the catalog.
       - Two were moved to the next group. Emergency measures: many are orders about single citizens. Time and cost of public works:
         often only a link to the national database, which is under maintenance.
-   4. *Those that need rules first:* job competitions (never ranking lists), non-permanent staff, emergency measures, time and
-      cost of public works, traffic fines, waste calendar. And one rule for the site: some data exist only if the case does (findings of
-      the Court of Auditors, companies, rents), so an empty section must not read as something missing.
+   4. *Those that need rules first.* **Rules proposed on 24 December 2026, to be approved: nothing is built.** Tried on the titles collected in
+      119 municipalities during the study.
+      - **Job competitions.** We keep the link to the file of the call, only if its title says call, notice or selection. Never
+        ranking lists, results, admitted or other candidates, boards, minutes, dates of the tests: the law makes municipalities publish the
+        ranking lists too (art. 19 of legislative decree 33/2013), so they are in the same section. Never the page of a competition, which lists them all. A call
+        leaves the index after 12 months. The national portal inPA forbids programs (robots.txt). A trial comes first: so far we kept only counts.
+      - **Non-permanent staff.** Only tables and total costs. No contracts, hirings, appointments, extensions or lists of
+        people: since 2016 the list of names is no longer due (art. 17). This leaves 39 of the 61 municipalities that have something. "We have none" counts
+        as an answer.
+      - **Emergency measures.** No titles and no links to single acts: only how many there are and the link to the section, as for grants
+        (A05). Of 656 titles 404 are orders, which may be about people, and much of the rest dates from Covid.
+      - **Time and cost of public works.** From the national database (BDAP), when its maintenance ends: not from the municipalities' sections.
+      - **Traffic fines.** From the national source: the Ministry of the Interior publishes the reports of every body, zero ones too
+        ([circular 11/2026](https://dait.interno.gov.it/documenti/circ-dait-011-finloc-05-02-2026.pdf), in Italian). They are on
+        `finanzalocale.interno.gov.it`, whose robots.txt redirects to an ordinary page: it says neither yes nor no. We have not opened it. On the
+        municipalities' own sites the report is found in only 17 of 119.
+      - **Waste calendar.** Optional and with no fixed place: 1 municipality of 119 has it among its transparency pages. First a study on 100 municipalities, starting from the
+        municipality's site and from the operator it points to; one link for each municipality, with its year.
+      - **Empty section.** For data that exist only if the case does (Court of Auditors, companies, rents, competitions, temporary staff,
+        emergencies) the site says "empty section: there may be nothing to publish" and does not count it as missing.
+      - **For all of them:** if a title names a person the link is not kept, and in doubt it stays out.
 
 - **Done when:** the 35 mandatory datasets are read for every municipality that lets us in, the site is under 500 MB, and
   every round ends on time.

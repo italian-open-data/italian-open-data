@@ -193,9 +193,27 @@ Ogni passo si misura prima di iniziare il successivo.
         restavano senza file. Ora sono 220, allo stesso ritmo; un test le tiene al passo con il catalogo.
       - Due dati passano al gruppo dopo. Gli interventi di emergenza: molti sono ordinanze su singoli cittadini. Tempi e costi delle opere:
         spesso solo un link alla banca dati nazionale, che è in manutenzione.
-   4. *Quelli che chiedono prima delle regole:* bandi di concorso (mai le graduatorie), personale non a tempo indeterminato,
-      interventi di emergenza, tempi e costi delle opere, proventi delle multe, calendario dei rifiuti. E una regola per il sito: alcuni dati esistono solo se c'è il
-      caso (rilievi della Corte dei conti, società, affitti), quindi una sezione vuota non deve sembrare una mancanza.
+   4. *Quelli che chiedono prima delle regole.* **Regole proposte il 24 dicembre 2026, da approvare: niente è costruito.** Provate sui titoli
+      raccolti in 119 comuni durante lo studio.
+      - **Bandi di concorso.** Si tiene il link al file del bando, solo se il titolo dice bando, avviso o selezione. Mai
+        graduatorie, esiti, ammessi, candidati, commissioni, verbali, calendari delle prove: la legge obbliga il comune a pubblicare anche le graduatorie
+        (art. 19 del d.lgs. 33/2013), quindi stanno nella stessa sezione. Mai la pagina del concorso, che le elenca tutte insieme. Un bando
+        esce dall'indice dopo 12 mesi. Il portale nazionale inPA vieta i programmi (robots.txt). Prima serve una prova: finora abbiamo tenuto solo conteggi.
+      - **Personale non a tempo indeterminato.** Solo tabelle e costi complessivi. Fuori contratti, assunzioni, incarichi, proroghe ed elenchi
+        di persone: dal 2016 l'elenco nominativo non è più dovuto (art. 17). Così restano 39 comuni su 61 che hanno qualcosa. "Non ne abbiamo" vale
+        come risposta.
+      - **Interventi di emergenza.** Nessun titolo e nessun link ai singoli atti: solo quanti sono e il link alla sezione, come per i contributi
+        (A05). Su 656 titoli 404 sono ordinanze, che possono riguardare persone, e molto del resto è del periodo Covid.
+      - **Tempi e costi delle opere.** Dalla banca dati nazionale (BDAP), quando finisce la manutenzione: non dalle sezioni dei comuni.
+      - **Proventi delle multe.** Dalla fonte nazionale: il Ministero dell'interno pubblica le relazioni di tutti gli enti, anche quelle a zero
+        ([circolare 11/2026](https://dait.interno.gov.it/documenti/circ-dait-011-finloc-05-02-2026.pdf)). Le relazioni stanno su
+        `finanzalocale.interno.gov.it`, il cui robots.txt rimanda a una pagina normale: non dice né sì né no. Non l'abbiamo aperto. Nei siti
+        dei comuni la relazione si trova solo in 17 su 119.
+      - **Calendario dei rifiuti.** Facoltativo e senza un posto fisso: 1 comune su 119 lo ha in Amministrazione trasparente. Prima uno studio su 100 comuni, partendo dal sito del comune
+        e dal gestore a cui il comune rimanda; si tiene un solo link per comune, con l'anno.
+      - **Sezione vuota.** Per i dati che esistono solo se c'è il caso (Corte dei conti, società, affitti, concorsi, personale a termine,
+        emergenze) il sito scrive "sezione vuota: forse non c'è nulla da pubblicare" e non la conta fra le mancanze.
+      - **Per tutti:** se un titolo fa il nome di una persona il link non si tiene, e nel dubbio resta fuori.
 
 - **Fatto quando:** i 35 dati obbligatori sono letti in ogni comune che ci lascia entrare, il sito sta sotto i 500 MB e ogni
   giro finisce in tempo.
