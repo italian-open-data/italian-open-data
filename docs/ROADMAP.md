@@ -11,7 +11,7 @@ index stays independent* in [VISION.md](VISION.md)).
 |---|---|---|
 | 1 | Collect the data, always | almost done |
 | 1b | Public data beyond *Amministrazione trasparente*, bus timetables first | started: bus timetables indexed |
-| 1c | The other mandatory data: lighter site first, then one group at a time | planned |
+| 1c | The other mandatory data: lighter site first, then one group at a time | started: the site is ready |
 | 2 | Store the data so it is easy to get and explore | decided, to build |
 | 3 | The GitHub page: every piece of data readable at once, after every update | partly done |
 | 4 | The game: the municipality as a city to run | idea |
@@ -56,7 +56,7 @@ publishes it, its format, license and date. A file may be opened to learn what i
    day covered; never the feed ([STORAGE.md](STORAGE.md#bus-timetables)).
 3. Lines with all their stops in one municipality are told from the ones that pass through: 236 municipalities have some.
 4. **On the site since 2026-12-24**: the page of each municipality says who publishes the timetable, the stops, the
-   lines, until when it is valid and the official link; the bus icon in the list of the municipalities opens the file.
+   lines, until when it is valid and the official link; “Buses”, under the local services, opens the file.
 5. Then real time (GTFS-Realtime), where the operator publishes it.
 
 **Decided on 2026-12-23: official sources only, for now**: feeds published by the operator, the municipality or the
@@ -135,9 +135,12 @@ Each step is measured before the next one starts.
    each with the period of the latest file and the way to it. The site went from 314 MB to 119 MB, and shows the same data;
    the details of all the municipalities take 14 MB. It is also the JSON file per municipality that milestone 2 lacked, and
    what the game needs. A check warns over 600 MB and does not publish a site over 800 MB.
-2. **Themes instead of icons.** The list of municipalities shows eight icons, one per theme, each with how many of its data
-   are there ("3 of 4"); the filter by single dataset stays. The municipality page has one box per theme, with the names of
-   the data inside. A new dataset adds a line, never an icon.
+2. **Themes instead of icons.** *Done on 2026-12-24.* The list of municipalities shows one tile per theme, each with how many
+   of its data open ("3/4"), "–" when we do not know; a click shows the names of the data, with the way to each file. The
+   municipality page, the main page and the regions have one box per theme. The filter by single dataset stays. The theme is
+   a field of the catalog, so a new dataset adds a line, never an icon. Seven themes today: *Controls* appears with its
+   first dataset. The addresses of the files, which the list used to load all together (9.6 MB), now come one municipality
+   at a time: the site went from 119 MB to 108 MB.
    *Done when:* adding a dataset to the catalog changes no page layout.
 3. **Check each file as often as it needs.** Today every file is checked again after 7 days. Of 1,225 read again after
    six days or more, 16 had changed. Files of the last two years stay weekly, older ones (41%) become monthly. With the new
@@ -178,11 +181,11 @@ The most important and most informative part of the project: the readable face o
 every other layer is built on. Rebuilt at every update.
 
 - **Today:** a site in Italian (English was taken off on 2026-12-24: see milestone 5b). The main page says at a glance how many municipalities we can read, and which data
-  they have; the list of the municipalities has an icon for every dataset, the outcome of the reading and
+  they have; the list of the municipalities has a tile for every theme, with the data inside, the outcome of the reading and
   the reason, with search and filters; every region has a summary, province by province. Then reasons, survey and discoveries.
 - **Left:** the downloads of milestone 2. Buses come from the official timetables; the other local
-  services (waste, parking…) have an icon but nobody searches them automatically yet.
-- **Limit:** GitHub Pages sites up to 1 GB (119 MB on 24 December).
+  services (waste, parking…) have a place but nobody searches them automatically yet.
+- **Limit:** GitHub Pages sites up to 1 GB (108 MB on 24 December).
 
 ## 4. The game
 

@@ -88,7 +88,6 @@ public static class SiteGenerator
         Save(SiteLayout.ScriptFile, SiteLayout.Script);
         Save(MunicipalityDetail.ScriptFile, input.DetailScript);
 
-        Save($"data/{DirectLink.FileName}", DirectLink.All(input) + "\n");
         Save("data/aggregates.json", JsonSerializer.Serialize(aggregates, AppJsonContext.Default.Aggregates) + "\n");
         // Scores, links, discoveries and history are not copied here: with all of Italy they would take the site past
         // what GitHub Pages accepts (1 GB). The download list points to them in the repository.

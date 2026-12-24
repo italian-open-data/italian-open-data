@@ -40,6 +40,43 @@
         }
       }
     },
+    "themes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "name_it": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "about": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "about_it": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
     "datasets": {
       "type": "array",
       "items": {
@@ -60,6 +97,12 @@
           },
           "category": {
             "type": "string"
+          },
+          "theme": {
+            "type": [
+              "string",
+              "null"
+            ]
           },
           "title": {
             "type": "string"

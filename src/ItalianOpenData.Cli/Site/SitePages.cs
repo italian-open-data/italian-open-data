@@ -171,14 +171,13 @@ public static class SitePages
     private static void ReadingCard(StringBuilder b, Inputs input, MunicipalityScore m)
     {
         var reading = input.Readings[m.IstatCode];
-        var shown = m.Datasets.Select((d, i) => (Dataset: d, State: reading.States[i])).Where(x => DatasetIcons.HasSlot(x.Dataset)).ToList();
         var records = input.Repository?.Municipalities.FirstOrDefault(x => x.Info.IstatCode == m.IstatCode)?.Datasets;
         var sections = (input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode)?.Datasets ?? [])
             .GroupBy(x => x.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().SectionUrls.FirstOrDefault(), StringComparer.Ordinal);
         b.Append($"<section class=\"card\"><h2>{L.T("What there is", "Che cosa c'è")}</h2><p><span class=\"badge g-{Reading.Key(reading.Group)}\">{E(Reading.One(reading.Group))}</span> ");
         if (Reading.IsRead(reading.Group))
         {
-            b.Append(E(L.T($"{reading.Found} of {reading.Expected} mandatory datasets found", $"{reading.Found} dati obbligatori trovati su {reading.Expected}")));
+            b.Append(E(L.T($"{reading.Found} of {reading.Expected} mandatory datasets found", $"dati obbligatori trovati: {reading.Found} su {reading.Expected}")));
         }
 
         if (reading.At is { } at)
@@ -198,36 +197,27 @@ public static class SitePages
             b.Append("</ul>");
         }
 
-        bool? kind = null;
-        foreach (var (d, state) in shown.OrderByDescending(x => DatasetIcons.IsMandatory(x.Dataset)))
+        b.Append($"<p class=\"note\">{L.T("A name leads to the latest file, or to the page where we looked.", "Il nome porta all'ultimo file, o alla pagina in cui abbiamo cercato.")}</p><div class=\"boxes\">");
+        foreach (var theme in Themes.Of(input.Repository?.Catalog, m.Datasets))
         {
-            if (kind != DatasetIcons.IsMandatory(d))
+            var count = Themes.Count(theme, reading.States);
+            Themes.Heading(b, theme, count.Css, count.NothingKnown ? "–" : theme.Optional ? $"{count.Open} {(count.Open == 1 ? L.T("found", "trovato") : L.T("found", "trovati"))}" : $"{count.Open} {L.T("of", "su")} {count.Total}");
+            foreach (var place in theme.Places)
             {
-                b.Append(kind is null ? "" : "</ul>").Append(DatasetIcons.OpenList(DatasetIcons.IsMandatory(d)));
-                kind = DatasetIcons.IsMandatory(d);
+                var (d, state) = (m.Datasets[place], reading.States[place]);
+                var link = DirectLink.Of(input, reading, place, records?.GetValueOrDefault(d.Id), sections.GetValueOrDefault(d.Id));
+                var name = E(DatasetNames.Short(d));
+                b.Append(link is null ? $"<li>{name}" : $"<li><a href=\"{E(link.Url)}\" target=\"_blank\" rel=\"noopener noreferrer\">{name}</a>");
+                var says = Themes.IsFound(state) ? link?.Says() ?? "" : "";
+                b.Append(state == DatasetState.Available
+                    ? $"<span class=\"o\">✓ {E(says.Length == 0 ? Reading.Label(state) : says)}</span></li>"
+                    : $"<span{(state == DatasetState.Closed ? " class=\"x\"" : "")}>{E(Reading.Label(state) + (says.Length == 0 ? "" : $" · {says}"))}</span></li>");
             }
 
-            var css = state switch
-            {
-                DatasetState.Available => "o",
-                DatasetState.Unchecked or DatasetState.NoPeriod or DatasetState.Expired => "w",
-                DatasetState.Closed => "x",
-                _ => "n",
-            };
-            var format = state == DatasetState.Available && DirectLink.Known(reading.BestFormat(d)) is { } f ? $" ({Reading.Format(f)})" : "";
-            // The data when there are some; otherwise the section where we looked, so that anybody can check.
-            var link = css == "n" ? null : DirectLink.Of(records?.GetValueOrDefault(d.Id), input.State, d.Id == BusTimetables.Dataset ? reading.Buses : [], input.Scores.ReferenceDate);
-            if (link is null && sections.GetValueOrDefault(d.Id) is { } section && DirectLink.IsWeb(section))
-            {
-                link = new DirectLink(section, null, null);
-            }
-
-            var period = css != "n" && link?.Period is { } p && p != "current" ? $" · {p}" : "";
-            var (open, close) = link is null ? ("", "") : ($"<a href=\"{E(link.Url)}\" target=\"_blank\" rel=\"noopener noreferrer\" data-tip=\"{E($"{Title(d)} · {link.Says()}")}\">", "</a>");
-            b.Append($"<li>{open}<span class=\"ic {css}\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, Title(d)))}<small>{E(Reading.Label(state) + period + format)}</small></span>{close}</li>");
+            b.Append("</ul></div>");
         }
 
-        b.Append(kind is null ? "" : "</ul>").Append("</section>");
+        b.Append("</div></section>");
     }
 
     // ---- Platform survey ----

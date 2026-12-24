@@ -1,0 +1,44 @@
+using ItalianOpenData.Scoring;
+
+namespace ItalianOpenData.Site;
+
+/// <summary>The short names of the datasets, for the lists and the filters, and which of them have a place on the site.</summary>
+public static class DatasetNames
+{
+    private static readonly Dictionary<string, (string En, string It)> Known = new(StringComparer.Ordinal)
+    {
+        ["A01"] = ("Budget", "Bilancio di previsione"),
+        ["A02"] = ("Accounts", "Rendiconto"),
+        ["A03"] = ("Payments", "Pagamenti"),
+        ["A04"] = ("Payment times", "Tempi di pagamento"),
+        ["A05"] = ("Grants", "Contributi"),
+        ["A06"] = ("Staff", "Personale"),
+        ["A07"] = ("Absences", "Assenze"),
+        ["A08"] = ("Real estate", "Immobili"),
+        ["A09"] = ("Public works", "Opere pubbliche"),
+        ["A10"] = ("Town planning", "Urbanistica"),
+        ["A11"] = ("Environment", "Ambiente"),
+        ["A12"] = ("PIAO", "PIAO"),
+        ["B01"] = ("Buses", "Autobus"),
+        ["B02"] = ("Live buses", "Autobus in tempo reale"),
+        ["B03"] = ("Waste", "Rifiuti"),
+        ["B04"] = ("Facilities", "Strutture"),
+        ["B05"] = ("Parking", "Parcheggi e ZTL"),
+        ["B06"] = ("Defibrillators", "Defibrillatori"),
+        ["B07"] = ("Events", "Eventi"),
+        ["B08"] = ("Wi-Fi", "Wi-Fi"),
+        ["B09"] = ("Markets", "Mercati"),
+    };
+
+    /// <summary>
+    /// Whether the dataset has its place, there or not, in every municipality: what the municipality is expected to
+    /// publish. What other bodies hold (category C) gets one when somebody starts to look for it.
+    /// </summary>
+    public static bool HasPlace(DatasetScore d) => d.Holder == "municipality";
+
+    /// <summary>Whether the law asks every municipality for it (category A); the others are services, published by choice.</summary>
+    public static bool IsMandatory(DatasetScore d) => d.Category == "A";
+
+    /// <summary>The short name of a dataset; the title of the catalog for one without.</summary>
+    public static string Short(DatasetScore d) => Known.TryGetValue(d.Id, out var k) ? L.T(k.En, k.It) : SitePages.Title(d);
+}

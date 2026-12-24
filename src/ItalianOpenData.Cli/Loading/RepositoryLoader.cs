@@ -48,11 +48,26 @@ public static partial class RepositoryLoader
             categories.Add(category);
         }
 
+        var themes = new List<CatalogTheme>();
+        foreach (var item in map.MapList("themes"))
+        {
+            var theme = new CatalogTheme(item.String("id", required: true) ?? "", item.String("name", required: true) ?? "", item.String("name_it"), item.String("about"), item.String("about_it"));
+            item.ReportUnknownKeys();
+            if (themes.Any(t => t.Id == theme.Id))
+            {
+                item.Error($"duplicate theme id '{theme.Id}'");
+                continue;
+            }
+
+            themes.Add(theme);
+        }
+
         var datasets = new List<ExpectedDataset>();
         foreach (var item in map.MapList("datasets", required: true))
         {
             var id = item.String("id", required: true);
             var categoryId = item.String("category", required: true);
+            var theme = item.String("theme");
             var title = item.String("title", required: true);
             var frequency = item.Enum<Frequency>("frequency", required: true);
             var priority = item.Enum<Priority>("priority", required: true);
@@ -64,6 +79,7 @@ public static partial class RepositoryLoader
             {
                 Id = id ?? "",
                 Category = categoryId ?? "",
+                Theme = theme,
                 Title = title ?? "",
                 TitleIt = item.String("title_it"),
                 LegalBasis = item.String("legal_basis"),
@@ -98,6 +114,15 @@ public static partial class RepositoryLoader
                 item.Warning(item.MarkOf("id"), $"dataset id '{id}' does not start with its category '{categoryId}'");
             }
 
+            if (theme is not null && themes.All(t => t.Id != theme))
+            {
+                item.Error(item.MarkOf("theme"), $"unknown theme '{theme}'");
+            }
+            else if (theme is null && themes.Count > 0 && holder == Holder.Municipality)
+            {
+                item.Error($"dataset '{id}' needs a 'theme': without it the site has no place for it");
+            }
+
             if (due is < 0)
             {
                 item.Error(item.MarkOf("due_after_months"), "'due_after_months' cannot be negative");
@@ -123,7 +148,7 @@ public static partial class RepositoryLoader
         }
 
         map.ReportUnknownKeys();
-        return version is null ? null : new Catalog { Version = version, Categories = categories, Datasets = datasets };
+        return version is null ? null : new Catalog { Version = version, Categories = categories, Themes = themes, Datasets = datasets };
     }
 
     internal static Population? ParsePopulation(YamlMap map)

@@ -74,28 +74,29 @@ public static class Overview
         b.Append("</div>");
     }
 
-    /// <summary>In how many municipalities each dataset can be opened: the legend of the icons too.</summary>
+    /// <summary>In how many municipalities each dataset can be opened, theme by theme.</summary>
     internal static void Datasets(StringBuilder b, SitePages.Inputs input, List<Reading> readings, string prefix, string? region)
     {
         var datasets = readings[0].Score.Datasets;
-        var rows = datasets.Select((d, i) => (Dataset: d, Count: readings.Count(r => r.States[i] == DatasetState.Available), Missing: readings.Count(r => r.States[i] == DatasetState.Missing)))
-            .Where(r => DatasetIcons.HasSlot(r.Dataset))
-            .ToList();
         b.Append($"<section class=\"card\"><h2>{L.T("Which data can be opened", "Quali dati si possono aprire")}</h2>");
         b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. ", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. ")}{BusTimetables.WhereServicesComeFrom(input)}</p>");
-        bool? kind = null;
-        foreach (var (d, count, missing) in rows.OrderByDescending(r => DatasetIcons.IsMandatory(r.Dataset)))
+        b.Append("<div class=\"boxes\">");
+        foreach (var theme in Themes.Of(input.Repository?.Catalog, datasets))
         {
-            if (kind != DatasetIcons.IsMandatory(d))
+            Themes.Heading(b, theme, "full", null);
+            foreach (var place in theme.Places)
             {
-                b.Append(kind is null ? "" : "</ul>").Append(DatasetIcons.OpenList(DatasetIcons.IsMandatory(d)));
-                kind = DatasetIcons.IsMandatory(d);
+                var d = datasets[place];
+                var count = readings.Count(r => r.States[place] == DatasetState.Available);
+                var missing = region is null ? 0 : readings.Count(r => r.States[place] == DatasetState.Missing);
+                b.Append($"<li><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("has", d.Id)))}\" data-tip=\"{E(SitePages.Title(d))}\">{E(DatasetNames.Short(d))}</a>");
+                b.Append($"<span>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}</span></li>");
             }
 
-            b.Append($"<li><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("has", d.Id)))}\" data-tip=\"{E(SitePages.Title(d))}\"><span class=\"ic {(count > 0 ? "o" : "n")}\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, SitePages.Title(d)))}<small>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(region is null || missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}</small></span></a></li>");
+            b.Append("</ul></div>");
         }
 
-        b.Append(kind is null ? "" : "</ul>").Append("</section>");
+        b.Append("</div></section>");
     }
 
     private static void Podiums(StringBuilder b, SitePages.Inputs input, List<Reading> readings)

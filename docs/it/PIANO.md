@@ -200,7 +200,7 @@ interesse generale, senza dover leggere le schede una per una:
 
 - quanti comuni riusciamo a leggere, in sei gruppi che insieme li contano tutti: letti per intero, letti in parte,
   quasi nulla, ci bloccano, non rispondono, non ancora letti;
-- in quanti comuni si apre ogni dato, con la sua icona;
+- in quanti comuni si apre ogni dato, tema per tema;
 - quanto sono riutilizzabili i dati: i link funzionanti per formato realmente trovato;
 - lo stato dei link: esito dell'ultimo controllo;
 - i dati che mancano più spesso;
@@ -210,7 +210,7 @@ interesse generale, senza dover leggere le schede una per una:
 
 Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o YAML:
 
-- **l'elenco dei comuni**: per ognuno, le stesse caselle per tutti, un'icona per dato, che ne apre l'ultimo file o resta vuota, com'è finita la lettura, perché non si è letto
+- **l'elenco dei comuni**: per ognuno, le stesse caselle per tutti, una per tema (il campo `theme` di ogni dato nel catalogo), con quanti dei suoi dati si aprono; un clic li mostra, ognuno con il link all'ultimo file; com'è finita la lettura, perché non si è letto
   tutto e chi deve agire; ricerca e filtri per regione, esito, dato, motivo e dimensione;
 - **una pagina riassuntiva per regione**: i sei gruppi, provincia per provincia, i dati che si aprono e quelli che
   mancano, e perché non si legge il resto;

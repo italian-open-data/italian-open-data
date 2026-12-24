@@ -58,10 +58,12 @@ public class BusTimetablesTests
     }
 
     [Fact]
-    public void The_icon_leads_to_the_official_file()
+    public void The_dataset_leads_to_the_official_file()
     {
-        var links = DirectLink.All(Inputs(Feed("old", "2025-12-31", 90, 5, 0), Feed("new", "2027-06-30", 40, 3, 1)));
-        Assert.Contains("\"B01\":[\"https://example.org/new.zip\",\"current\",\"GTFS\"]", links, StringComparison.Ordinal);
+        var input = Inputs(Feed("old", "2025-12-31", 90, 5, 0), Feed("new", "2027-06-30", 40, 3, 1));
+        var json = System.Text.Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0]));
+        Assert.Contains("\"link\":{\"url\":\"https://example.org/new.zip\",\"period\":\"current\",\"format\":\"GTFS\"}", json, StringComparison.Ordinal);
+        Assert.Contains("<a href=\"https://example.org/new.zip\"", SitePages.Municipality(input, input.Scores.Municipalities[0]), StringComparison.Ordinal);
     }
 
     [Fact]

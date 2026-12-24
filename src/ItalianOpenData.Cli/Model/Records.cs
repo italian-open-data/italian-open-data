@@ -9,6 +9,9 @@ public sealed class Catalog
 
     public required IReadOnlyList<ExpectedDataset> Datasets { get; init; }
 
+    /// <summary>How the site groups the datasets, in the order it shows them.</summary>
+    public IReadOnlyList<CatalogTheme> Themes { get; init; } = [];
+
     public CatalogCategory? Category(string id) => Categories.FirstOrDefault(c => c.Id == id);
 
     public ExpectedDataset? Dataset(string id) => Datasets.FirstOrDefault(d => d.Id == id);
@@ -26,11 +29,16 @@ public sealed class CatalogCategory
     public bool CountsForPublicationIndex { get; init; }
 }
 
+public sealed record CatalogTheme(string Id, string Name, string? NameIt, string? About, string? AboutIt);
+
 public sealed class ExpectedDataset
 {
     public required string Id { get; init; }
 
     public required string Category { get; init; }
+
+    /// <summary>The id of its <see cref="CatalogTheme"/>; null for what other bodies hold.</summary>
+    public string? Theme { get; init; }
 
     public required string Title { get; init; }
 

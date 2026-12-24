@@ -190,7 +190,7 @@ so nobody has to read records one by one:
 
 - how many municipalities we can read, in six groups that add up to all of them: read in full, read in part, almost
   nothing there, they block us, no answer, not read yet;
-- in how many municipalities each dataset opens, with its icon;
+- in how many municipalities each dataset opens, theme by theme;
 - how reusable the data is: working links by the format actually found;
 - link health: results of the last check;
 - the datasets most often missing;
@@ -200,7 +200,7 @@ so nobody has to read records one by one:
 
 Alongside it, pages that make everything we hold readable without opening JSON or YAML:
 
-- **the list of the municipalities**: for each, the same places for all, one icon per dataset, which opens its latest file or stays empty, how the reading ended, why not
+- **the list of the municipalities**: for each, the same tiles for all, one per theme (the `theme` of each dataset in the catalog), with how many of its datasets open; a click shows them, each with the way to its latest file; how the reading ended, why not
   everything was read and who must act; search and filters by region, outcome, dataset, reason and size;
 - **one summary page per region**: the six groups, province by province, the datasets that open and the ones missing, and
   why not the rest;

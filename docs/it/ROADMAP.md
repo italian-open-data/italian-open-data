@@ -11,7 +11,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 |---|---|---|
 | 1 | Raccogliere i dati, sempre | quasi fatto |
 | 1b | I dati pubblici oltre *Amministrazione trasparente*, a partire dagli orari degli autobus | iniziato: orari degli autobus indicizzati |
-| 1c | Gli altri dati obbligatori: prima un sito più leggero, poi un gruppo alla volta | pianificato |
+| 1c | Gli altri dati obbligatori: prima un sito più leggero, poi un gruppo alla volta | iniziato: il sito è pronto |
 | 2 | Salvare i dati in modo che sia facile prenderli ed esplorarli | deciso, da costruire |
 | 3 | La pagina GitHub: ogni dato leggibile subito, a ogni aggiornamento | in parte fatto |
 | 4 | Il gioco: il comune come una città da gestire | idea |
@@ -56,7 +56,7 @@ pubblica, il formato, la licenza e la data. Un file si può aprire per capire ch
    e l'ultimo giorno coperto; mai il feed ([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md#orari-degli-autobus)).
 3. Le linee con tutte le fermate in un solo comune sono distinte da quelle di passaggio: ne hanno 236 comuni.
 4. **Sul sito dal 2026-12-24**: nella pagina di ogni comune chi pubblica l'orario, le fermate, le linee, fino a quando vale
-   e il link ufficiale; l'icona dell'autobus nell'elenco dei comuni apre il file.
+   e il link ufficiale; «Autobus», tra i servizi locali, apre il file.
 5. Poi il tempo reale (GTFS-Realtime), dove l'azienda lo pubblica.
 
 **Deciso il 2026-12-23: per ora solo fonti ufficiali**, cioè feed pubblicati dall'azienda, dal comune o dalla
@@ -136,9 +136,12 @@ Ogni passo si misura prima di iniziare il successivo.
    periodo dell'ultimo file e il link per aprirlo. Il sito è passato da 314 a 119 MB e mostra gli stessi dati; i dettagli di
    tutti i comuni occupano 14 MB. È anche il JSON per comune che mancava al traguardo 2, e quello che serve al gioco. Un
    controllo avvisa oltre i 600 MB e non pubblica un sito oltre gli 800 MB.
-2. **Temi al posto delle icone.** L'elenco dei comuni mostra otto icone, una per tema, ognuna con quanti dei suoi dati ci sono
-   ("3 su 4"); resta il filtro per singolo dato. La pagina del comune ha un riquadro per tema, con dentro i nomi dei dati.
-   Un dato nuovo aggiunge una riga, mai un'icona.
+2. **Temi al posto delle icone.** *Fatto il 2026-12-24.* L'elenco dei comuni mostra una casella per tema, ognuna con quanti dei
+   suoi dati si aprono ("3/4"), "–" quando non lo sappiamo; un clic mostra i nomi dei dati, con il link a ogni file. La pagina
+   del comune, quella principale e le regioni hanno un riquadro per tema. Resta il filtro per singolo dato. Il tema è un campo
+   del catalogo: un dato nuovo aggiunge una riga, mai un'icona. Oggi i temi sono sette: *Controlli* compare con il suo primo
+   dato. Gli indirizzi dei file, che l'elenco caricava tutti insieme (9,6 MB), ora arrivano un comune alla volta: il sito è
+   passato da 119 a 108 MB.
    *Fatto quando:* aggiungere un dato al catalogo non cambia l'impaginazione di nessuna pagina.
 3. **Controllare ogni file quanto serve.** Oggi ogni file si ricontrolla dopo 7 giorni. Su 1.225 riletti dopo almeno sei
    giorni, 16 erano cambiati. I file degli ultimi due anni restano settimanali, i più vecchi (41%) diventano mensili. Con i
@@ -179,11 +182,11 @@ La parte più importante e più informativa del progetto: la faccia leggibile de
 costruiscono tutti gli altri livelli. Rifatta a ogni aggiornamento.
 
 - **Oggi:** sito in italiano (il 2026-12-24 l'inglese è stato tolto: vedi traguardo 5b). La pagina principale dice a colpo d'occhio quanti comuni riusciamo a leggere, e quali dati
-  hanno; l'elenco dei comuni ha un'icona per ogni dato, l'esito della lettura e il motivo, con
+  hanno; l'elenco dei comuni ha una casella per ogni tema, con dentro i dati, l'esito della lettura e il motivo, con
   ricerca e filtri; ogni regione ha un riassunto, provincia per provincia. Poi motivi, censimento e scoperte.
-- **Resta:** i download del traguardo 2. Gli autobus vengono dagli orari ufficiali; gli altri servizi locali (rifiuti, parcheggi…) hanno l'icona, ma
+- **Resta:** i download del traguardo 2. Gli autobus vengono dagli orari ufficiali; gli altri servizi locali (rifiuti, parcheggi…) hanno il loro posto, ma
   nessuno li cerca ancora in automatico.
-- **Limite:** i siti GitHub Pages arrivano a 1 GB (119 MB il 24 dicembre).
+- **Limite:** i siti GitHub Pages arrivano a 1 GB (108 MB il 24 dicembre).
 
 ## 4. Il gioco
 

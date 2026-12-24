@@ -233,7 +233,7 @@ public sealed class Reading
 
     /// <summary>A detected format in words a reader knows: "PDF" for PDF-TEXT, "web page" for HTML.</summary>
     public static string Format(string detected) =>
-        detected.StartsWith("PDF", StringComparison.Ordinal) ? "PDF" : detected == "HTML" ? L.T("web page", "pagina web") : detected;
+        detected.StartsWith("PDF", StringComparison.Ordinal) ? "PDF" : detected switch { "HTML" => L.T("web page", "pagina web"), "IMAGE" => L.T("image", "immagine"), _ => detected };
 
     public static string Key(ReadingGroup group) => Yaml.EnumText.ToSnake(group);
 

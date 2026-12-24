@@ -44,6 +44,7 @@ public static class MunicipalityDetail
     {
         var entry = input.Repository?.Municipalities.FirstOrDefault(x => x.Info.IstatCode == m.IstatCode);
         var discovery = input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode);
+        var reading = input.Readings[m.IstatCode];
         using var stream = new MemoryStream();
         using (var w = new Utf8JsonWriter(stream, Options))
         {
@@ -56,7 +57,7 @@ public static class MunicipalityDetail
             Text(w, "website", entry?.Info.Website);
             Text(w, "transparency_section", entry?.Info.TransparencySection);
             w.WriteStartArray("datasets");
-            foreach (var d in m.Datasets)
+            foreach (var (place, d) in m.Datasets.Index())
             {
                 var record = entry?.Datasets.GetValueOrDefault(d.Id) is { } r && !DatabaseBuilder.IsTemplate(r) ? r : null; // nobody has filled a template in
                 w.WriteStartObject();
@@ -73,7 +74,17 @@ public static class MunicipalityDetail
                 Text(w, "latest", d.LatestAvailablePeriod);
                 Text(w, "expected", d.ExpectedLatestPeriod);
                 Text(w, "best_format", d.BestFormat);
-                if (discovery?.Datasets.FirstOrDefault(x => x.Dataset == d.Id) is { } finding)
+                var finding = discovery?.Datasets.FirstOrDefault(x => x.Dataset == d.Id);
+                if (DirectLink.Of(input, reading, place, entry?.Datasets.GetValueOrDefault(d.Id), finding?.SectionUrls.FirstOrDefault()) is { } link)
+                {
+                    w.WriteStartObject("link");
+                    w.WriteString("url", link.Url);
+                    Text(w, "period", link.Period);
+                    Text(w, "format", link.Format);
+                    w.WriteEndObject();
+                }
+
+                if (finding is not null)
                 {
                     Search(w, finding, withFiles: record is null);
                 }
@@ -277,7 +288,7 @@ public static class MunicipalityDetail
     {
         var file = $"../{File(istatCode)}";
         b.Append($"<section class=\"card\"><h2>{L.T("Datasets", "Dati")}</h2><p class=\"note\">{L.T("Open a dataset to see its editions, the files and the result of the last check of each link.", "Apri un dato per vederne le edizioni, i file e l'esito dell'ultimo controllo di ogni link.")}</p>");
-        b.Append($"<div id=\"detail\" data-file=\"{file}\"><noscript><p class=\"empty\">{L.T("This list needs JavaScript. The icons above lead to the latest file of each dataset all the same.", "Questo elenco ha bisogno di JavaScript. Le icone qui sopra portano comunque all'ultimo file di ogni dato.")}</p></noscript></div>");
+        b.Append($"<div id=\"detail\" data-file=\"{file}\"><noscript><p class=\"empty\">{L.T("This list needs JavaScript. The names above lead to the latest file of each dataset all the same.", "Questo elenco ha bisogno di JavaScript. I nomi qui sopra portano comunque all'ultimo file di ogni dato.")}</p></noscript></div>");
         b.Append($"<p class=\"note\"><a href=\"{file}\" download>{L.T("All of this in one file", "Tutto questo in un file")}</a> (JSON, gzip)</p></section><script defer src=\"../{ScriptFile}?v={scriptVersion}\"></script>");
     }
 
@@ -384,10 +395,7 @@ public static class MunicipalityDetail
         const row=d=>{const e=el('details','',el('summary','',el('b','',d.id),' '+(T.titles[d.id]??'')+' ',badge(d.status),d.verified_by===T.program?el('span','badge st-machine',W.review):'',d.score===undefined?'':small(' '+W.score+' '+number(d.score,1))));
         e.id=d.id;e.addEventListener('toggle',()=>{if(e.open&&!e.querySelector('.body'))e.append(body(d))});return e};
         const open=()=>{const e=document.getElementById(location.hash.slice(1));if(e?.tagName==='DETAILS'){e.open=true;e.scrollIntoView()}};
-        // GitHub Pages sends the file as it is; a server that says "Content-Encoding: gzip" has it opened by the browser.
-        const load=async()=>{const r=await fetch(box.dataset.file);if(!r.ok)throw new Error(r.status);const a=await r.arrayBuffer(),h=new Uint8Array(a,0,2);
-        return h[0]===31&&h[1]===139?new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).json():JSON.parse(new TextDecoder().decode(a))};
         box.replaceChildren(el('p','empty',W.loading));
-        load().then(m=>{box.replaceChildren(...m.datasets.map(row));open();addEventListener('hashchange',open)}).catch(()=>box.replaceChildren(el('p','empty',W.failed)))})();
+        iod.load(box.dataset.file).then(m=>{box.replaceChildren(...m.datasets.map(row));open();addEventListener('hashchange',open)}).catch(()=>box.replaceChildren(el('p','empty',W.failed)))})();
         """;
 }

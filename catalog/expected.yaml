@@ -14,6 +14,8 @@
 #   holder             municipality | other — who is expected to publish it.
 #   applies_when       "always", or a service flag of municipality.yaml (e.g. urban_public_transport).
 #   preferred_formats  Formats that would earn full marks.
+#   theme              Where the site shows it; required when the holder is the municipality. It does not change the
+#                      scores: no need to bump the version for it.
 
 version: "0.1"
 
@@ -31,10 +33,54 @@ categories:
     name_it: Dati sul territorio pubblicati da altri enti
     counts_for_publication_index: false
 
+# How the site groups the datasets, in this order. A theme is shown once it has a dataset. Its drawing is in Site/Themes.cs.
+themes:
+  - id: budget
+    name: Budget and payments
+    name_it: Bilancio e pagamenti
+    about: "What comes in, what is spent, and whether the municipality pays on time"
+    about_it: "Quanto entra, quanto si spende e se il comune paga in tempo"
+  - id: grants
+    name: Grants and services
+    name_it: Contributi e servizi
+    about: "Who receives aid, and which services can be asked for"
+    about_it: "Chi riceve aiuti e quali servizi si possono chiedere"
+  - id: staff
+    name: Staff
+    name_it: Personale
+    about: "How many people work there, at what cost, and which jobs are open"
+    about_it: "Quante persone lavorano in comune, con quali costi e quali concorsi"
+  - id: organisation
+    name: Organisation
+    name_it: Organizzazione
+    about: "How the municipality is made, and by which rules"
+    about_it: "Come è fatto il comune e con quali regole"
+  - id: assets
+    name: Assets and companies
+    name_it: Patrimonio e società
+    about: "Buildings, rents and companies of the municipality"
+    about_it: "Immobili, affitti e società del comune"
+  - id: territory
+    name: Territory and works
+    name_it: Territorio e opere
+    about: "Building sites, town plans, environment"
+    about_it: "Cantieri, piani urbanistici, ambiente"
+  - id: controls
+    name: Controls
+    name_it: Controlli
+    about: "Who checks the municipality, and what they found"
+    about_it: "Chi controlla il comune e che cosa ha trovato"
+  - id: services
+    name: Local services
+    name_it: Servizi locali
+    about: "What is needed every day: buses, waste, parking"
+    about_it: "Quello che serve ogni giorno: autobus, rifiuti, parcheggi"
+
 datasets:
   # ── A · Mandatory transparency ────────────────────────────────────────────────────────────────
   - id: A01
     category: A
+    theme: budget
     title: Budget forecast
     title_it: Bilancio di previsione
     legal_basis: "D.Lgs. 33/2013, art. 29"
@@ -47,6 +93,7 @@ datasets:
 
   - id: A02
     category: A
+    theme: budget
     title: Annual financial statement
     title_it: Rendiconto di gestione (bilancio consuntivo)
     legal_basis: "D.Lgs. 33/2013, art. 29"
@@ -59,6 +106,7 @@ datasets:
 
   - id: A03
     category: A
+    theme: budget
     title: Payments data
     title_it: Dati sui pagamenti
     legal_basis: "D.Lgs. 33/2013, art. 4-bis"
@@ -70,6 +118,7 @@ datasets:
 
   - id: A04
     category: A
+    theme: budget
     title: Payment timeliness indicator
     title_it: Indicatore di tempestività dei pagamenti
     legal_basis: "D.Lgs. 33/2013, art. 33"
@@ -81,6 +130,7 @@ datasets:
 
   - id: A05
     category: A
+    theme: grants
     title: Grants, subsidies and economic benefits
     title_it: Sovvenzioni, contributi, sussidi e vantaggi economici
     legal_basis: "D.Lgs. 33/2013, artt. 26-27"
@@ -93,6 +143,7 @@ datasets:
 
   - id: A06
     category: A
+    theme: staff
     title: Staff headcount and cost
     title_it: Dotazione organica e costo del personale
     legal_basis: "D.Lgs. 33/2013, art. 16"
@@ -104,6 +155,7 @@ datasets:
 
   - id: A07
     category: A
+    theme: staff
     title: Staff absence rates
     title_it: Tassi di assenza del personale
     legal_basis: "D.Lgs. 33/2013, art. 16"
@@ -115,6 +167,7 @@ datasets:
 
   - id: A08
     category: A
+    theme: assets
     title: Real estate and asset management
     title_it: Beni immobili e gestione del patrimonio
     legal_basis: "D.Lgs. 33/2013, art. 30"
@@ -126,6 +179,7 @@ datasets:
 
   - id: A09
     category: A
+    theme: territory
     title: Public works programme
     title_it: Opere pubbliche (programma triennale)
     legal_basis: "D.Lgs. 33/2013, art. 38"
@@ -137,6 +191,7 @@ datasets:
 
   - id: A10
     category: A
+    theme: territory
     title: Town planning
     title_it: Pianificazione e governo del territorio
     legal_basis: "D.Lgs. 33/2013, art. 39"
@@ -147,6 +202,7 @@ datasets:
 
   - id: A11
     category: A
+    theme: territory
     title: Environmental information
     title_it: Informazioni ambientali
     legal_basis: "D.Lgs. 33/2013, art. 40"
@@ -157,6 +213,7 @@ datasets:
 
   - id: A12
     category: A
+    theme: organisation
     title: Integrated activity and organisation plan (PIAO)
     title_it: Piano integrato di attività e organizzazione (PIAO)
     legal_basis: "D.L. 80/2021, art. 6"
@@ -169,6 +226,7 @@ datasets:
   # ── B · Service data ──────────────────────────────────────────────────────────────────────────
   - id: B01
     category: B
+    theme: services
     title: Urban public transport timetables and stops
     title_it: Trasporto pubblico urbano - orari e fermate
     frequency: current
@@ -180,6 +238,7 @@ datasets:
 
   - id: B02
     category: B
+    theme: services
     title: Urban public transport real-time positions
     title_it: Trasporto pubblico urbano - posizioni in tempo reale
     frequency: continuous
@@ -190,6 +249,7 @@ datasets:
 
   - id: B03
     category: B
+    theme: services
     title: Waste collection calendar and zones
     title_it: Raccolta rifiuti - calendario e zone
     frequency: annual
@@ -200,6 +260,7 @@ datasets:
 
   - id: B04
     category: B
+    theme: services
     title: Municipal facilities (offices, sports facilities, libraries)
     title_it: Strutture comunali (uffici, impianti sportivi, biblioteche)
     frequency: current
@@ -209,6 +270,7 @@ datasets:
 
   - id: B05
     category: B
+    theme: services
     title: Parking, limited traffic zones and disabled parking spaces
     title_it: Parcheggi, ZTL e stalli per disabili
     frequency: current
@@ -218,6 +280,7 @@ datasets:
 
   - id: B06
     category: B
+    theme: services
     title: Public defibrillators (AED)
     title_it: Defibrillatori (DAE) pubblici
     frequency: current
@@ -227,6 +290,7 @@ datasets:
 
   - id: B07
     category: B
+    theme: services
     title: Events and culture
     title_it: Eventi e cultura
     frequency: current
@@ -236,6 +300,7 @@ datasets:
 
   - id: B08
     category: B
+    theme: services
     title: Public Wi-Fi hotspots
     title_it: Wi-Fi pubblico
     frequency: current
@@ -245,6 +310,7 @@ datasets:
 
   - id: B09
     category: B
+    theme: services
     title: Markets and fairs
     title_it: Mercati e fiere
     frequency: current

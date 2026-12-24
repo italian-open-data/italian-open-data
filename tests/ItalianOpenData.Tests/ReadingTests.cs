@@ -3,6 +3,9 @@ using System.Text;
 using System.Text.Json;
 using ItalianOpenData.Checks;
 using ItalianOpenData.Discovery;
+using ItalianOpenData.Yaml;
+using ItalianOpenData.Loading;
+using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Site;
 using ItalianOpenData.Survey;
@@ -13,14 +16,14 @@ public class ReadingTests
 {
     private const string Istat = "071001";
 
-    private static DatasetScore Dataset(string id, string status, int links = 0, int working = 0, string? problem = null, string? format = null) => new()
+    private static DatasetScore Dataset(string id, string status, int links = 0, int working = 0, string? problem = null, string? format = null, string holder = "municipality") => new()
     {
         Id = id,
         Category = id[..1],
         Title = id,
         Priority = "high",
         Frequency = "annual",
-        Holder = "municipality",
+        Holder = holder,
         Status = status,
         LinksTotal = links,
         LinksWorking = working,
@@ -198,20 +201,53 @@ public class ReadingTests
     }
 
     [Fact]
-    public void Every_municipality_shows_a_place_for_every_dataset_it_could_have()
+    public void Every_dataset_of_the_municipalities_has_a_theme_in_the_catalog()
     {
-        var national = new DatasetScore { Id = "C01", Category = "C", Title = "C01", Priority = "low", Frequency = "annual", Holder = "other", Status = "to_verify" };
+        var catalog = RepositoryLoader.LoadCatalog(RepoPaths.FindRoot(AppContext.BaseDirectory)!, new Diagnostics())!;
+        var datasets = catalog.Datasets.Select(d => Dataset(d.Id, "to_verify", holder: d.Holder == Holder.Municipality ? "municipality" : "other")).ToList();
+        var themes = Themes.Of(catalog, datasets);
+        Assert.DoesNotContain(themes, t => t.Id.Length == 0);
+        Assert.Equal(catalog.Datasets.Count(d => d.Holder == Holder.Municipality), themes.Sum(t => t.Places.Count)); // each once, and nothing that others hold
+        Assert.Equal("services", Assert.Single(themes, t => t.Optional).Id);
+        Assert.All(catalog.Themes, t => Assert.Contains($"i.i-{t.Id}{{", SiteLayout.Styles, StringComparison.Ordinal));
+        Assert.Equal(themes.Select(t => t.Id), catalog.Themes.Select(t => t.Id).Where(id => catalog.Datasets.Any(d => d.Theme == id))); // the order of the catalog, without the empty ones
+    }
+
+    [Fact]
+    public void A_new_dataset_adds_a_line_to_its_theme_and_no_tile()
+    {
+        ExpectedDataset In(string id, string theme) => new() { Id = id, Category = "A", Theme = theme, Title = id, Frequency = Frequency.Annual, Priority = Priority.High, Holder = Holder.Municipality };
+        var before = new Catalog { Version = "1", Categories = [], Themes = [new("budget", "Budget", null, null, null), new("controls", "Controls", null, null, null)], Datasets = [In("A01", "budget")] };
+        var after = new Catalog { Version = "2", Categories = [], Themes = before.Themes, Datasets = [In("A01", "budget"), In("A13", "budget")] };
+        Assert.Equal([0], Assert.Single(Themes.Of(before, [Dataset("A01", "missing")])).Places);
+        Assert.Equal([0, 1], Assert.Single(Themes.Of(after, [Dataset("A01", "missing"), Dataset("A13", "missing")])).Places);
+        Assert.Equal("", Assert.Single(Themes.Of(null, [Dataset("A99", "missing")])).Id); // no theme: shown all the same
+    }
+
+    [Theory]
+    [InlineData("oo", "full", 2, 2, false)]
+    [InlineData("on", "part", 1, 2, false)]
+    [InlineData("xw", "closed", 0, 2, false)]
+    [InlineData("n-", "none", 0, 2, false)]
+    [InlineData("cs", "none", 0, 2, true)] // a site that blocks us: nobody can say they are missing
+    [InlineData("o/", "full", 1, 1, false)] // what does not apply does not count
+    public void A_theme_counts_what_opens_and_says_when_nothing_is_known(string states, string css, int open, int total, bool nothingKnown)
+    {
+        var count = Themes.Count(new Theme("budget", "Budget", null, false, [0, 1]), states.Select(c => (DatasetState)c).ToList());
+        Assert.Equal((css, open, total, nothingKnown), (count.Css, count.Open, count.Total, count.NothingKnown));
+    }
+
+    [Fact]
+    public void Every_municipality_shows_a_line_for_every_dataset_it_could_have()
+    {
+        var national = new DatasetScore { Id = "C01", Category = "C", Title = "Population", Priority = "low", Frequency = "annual", Holder = "other", Status = "to_verify" };
         var m = Municipality(Istat, "Accadia", 50, Dataset("A01", "missing"), Dataset("B01", "to_verify"), Dataset("B03", "to_verify"), national);
         var html = SitePages.Municipality(Inputs(null, m), m);
-        Assert.Contains("class=\"i i-A01\"", html, StringComparison.Ordinal);
-        Assert.Contains("class=\"i i-B01\"", html, StringComparison.Ordinal);
-        Assert.Contains("class=\"i i-B03\"", html, StringComparison.Ordinal);
-        Assert.True(html.IndexOf("Mandatory by law", StringComparison.Ordinal) < html.IndexOf("i-A01\"", StringComparison.Ordinal));
-        Assert.True(html.IndexOf("i-A01\"", StringComparison.Ordinal) < html.IndexOf("Optional: local services", StringComparison.Ordinal));
-        Assert.True(html.IndexOf("Optional: local services", StringComparison.Ordinal) < html.IndexOf("i-B01\"", StringComparison.Ordinal));
-        Assert.DoesNotContain("class=\"i i-C01\"", html, StringComparison.Ordinal); // nobody looks for it yet
+        Assert.Contains("<li>Budget<span>", html, StringComparison.Ordinal);
+        Assert.Contains("<li>Buses<span>", html, StringComparison.Ordinal);
+        Assert.Contains("<li>Waste<span>", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("Population", html, StringComparison.Ordinal); // nobody looks for it yet
         Assert.DoesNotContain("<svg", html, StringComparison.Ordinal); // the drawings are in the style sheet, once for all the pages
-        Assert.All(new[] { "A01", "A12", "B01", "B09" }, id => Assert.Contains($"i.i-{id}{{", SiteLayout.Styles, StringComparison.Ordinal));
     }
 
     [Fact]
