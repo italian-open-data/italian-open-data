@@ -289,7 +289,15 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
    - un server che non ha risposto al censimento non viene atteso di nuovo dalla ricerca dei documenti e dai link;
    - `git pull` parte solo se nel frattempo è stato pubblicato altro.
 
-   Prima, un aggiornamento con quasi niente da fare durava 7 minuti. Quanto dura adesso si scrive qui dopo i primi giri.
+   Prima, un aggiornamento con quasi niente da fare durava 7 minuti. Più di 4 non erano letture: salvare, pubblicare,
+   costruire il sito. Nel primo aggiornamento con tutto questo, dalle 17:59 alle 22:17 UTC, quella parte ha preso 2 minuti e mezzo, di cui 39
+   secondi per un `git pull` che di solito non serve. Resta da misurare un aggiornamento con quasi niente da fare.
+
+   Quell'aggiornamento è durato 4 ore e 18 minuti, quasi tutti per Halley, i cui server avevano ripreso a rispondere: due ore nella ricerca
+   dei documenti, e 864 dei 1.233 link controllati, circa 7 al minuto. In ognuno dei tre passi dei link gli altri fornitori avevano quasi
+   finito prima della fine, e l'aggiornamento è andato avanti solo per Halley. Da provare: quando resta un solo fornitore lento, chiudere il
+   passo e lasciare i suoi link all'aggiornamento dopo, così il sito esce prima.
+
    Più memoria a SQLite, un'altra regolazione della memoria del programma e una compilazione per velocità non hanno cambiato un salvataggio (38 secondi): non tenute.
 
    Resta: l'orario della Toscana, 6 minuti e mezzo di download ogni settimana durante i quali non va avanti altro.

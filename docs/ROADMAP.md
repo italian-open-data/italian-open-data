@@ -286,7 +286,15 @@ figures to watch and a list of things to try, one at a time.
    - a server that did not answer the survey is not waited for again by the search for documents and by the links;
    - `git pull` runs only if something else was pushed meanwhile.
 
-   Before this, an update with almost nothing to do took 7 minutes. How long it takes now is to be written here after the first ones.
+   Before this, an update with almost nothing to do took 7 minutes. Of these, over 4 were not reading: saving,
+   publishing, the site. In the first update with all this, from 17:59 to 22:17 UTC, that part took 2 and a half minutes, 39 seconds of
+   which for a `git pull` that is usually not needed. An update with almost nothing to do is still to be measured.
+
+   That update took 4 hours and 18 minutes, nearly all of it for Halley, whose servers had started answering again: two hours in the search
+   for documents, and 864 of the 1,233 links checked, about 7 a minute. In each of the three steps of the links the other suppliers were
+   almost finished before the end, and the update went on for Halley alone. To try: when only one slow supplier is left, close the step
+   and leave its links to the next update, so that the site comes out earlier.
+
    More memory for SQLite, another setting of the memory of the program and a build for speed made no difference on a save (38 seconds): not kept.
 
    Left: Tuscany's timetable, 6 and a half minutes of download every week during which nothing else goes on.
