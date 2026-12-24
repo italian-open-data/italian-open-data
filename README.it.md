@@ -100,6 +100,7 @@ internazionale e permettere a chiunque di riusarlo o di contribuire. La document
 tradotta in italiano nella cartella [`docs/it/`](docs/it/):
 
 - [Roadmap](docs/it/ROADMAP.md): i traguardi, dalla raccolta dei dati al gioco e al portale
+- [Quanti dati pubblici può dare un comune?](docs/it/STUDIO-DATI.md): i dati obbligatori e facoltativi, e quali possiamo aggiungere
 - [Archiviazione](docs/it/ARCHIVIAZIONE.md): come sono conservati i dati, un solo database SQLite per tutti. L'ultima versione [si può scaricare](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Piano d'azione](docs/it/PIANO.md)
 - [Metodologia del punteggio](docs/it/METODOLOGIA.md)

@@ -1,0 +1,186 @@
+# Quanti dati pubblici può dare un comune?
+
+*Studio del 24 dicembre 2026, tappa 1b della [roadmap](ROADMAP.md). [English](../DATA-STUDY.md)*
+
+## In breve
+
+- **Obbligatori: 95, non 12.** Tanti sono gli obblighi distinti che contiamo nell'elenco ufficiale dell'ANAC per i piccoli
+  comuni, quelli sotto i 15.000 abitanti: 9 su 10. I nostri 12 dati (A01–A12) sono una scelta fatta all'inizio, e ne
+  coprono **20**.
+- **Altri 36 sono la prossima tappa.** Stanno nelle stesse pagine che i lettori aprono già: per aggiungerli bastano poche
+  righe di configurazione ciascuno, non un lettore nuovo.
+- **13 riguardano gli appalti**: il posto giusto è la banca dati nazionale dell'ANAC, una per tutti i comuni, che però da
+  qui oggi rifiuta i programmi.
+- **26 restano fuori**: 11 contengono nomi di persone, 15 sono testi o contatti che non sono dati da riusare.
+- **I facoltativi non hanno un numero.** La legge non ne fa un elenco: un comune può pubblicare tutto ciò che
+  possiede e che non è riservato. Qui sotto ci sono quelli utili a un cittadino, con chi li tiene davvero.
+
+| Gruppo | Obblighi | Che cosa ne facciamo |
+|---|---|---|
+| Già letti (A01–A12) | 20 | Nell'indice oggi |
+| Nelle stesse pagine, non ancora letti | 36 | Prossime iterazioni |
+| Appalti | 13 | Dalla banca dati nazionale, se si riesce a leggerla |
+| Con nomi di persone | 11 | Fuori |
+| Testi, contatti, casi rari | 15 | Fuori, per ora |
+| **Totale** | **95** | |
+
+## Da dove viene il numero 95
+
+L'ANAC ha allegato all'aggiornamento 2024 del Piano nazionale anticorruzione un
+[foglio Excel](https://www.anticorruzione.it/documents/91439/db5c2677-0603-61d2-d658-8b06ed3e0ff8) con "tutti gli obblighi
+di pubblicazione applicabili ai comuni con meno di 5000 e 15.000 abitanti". Abbiamo contato le voci della colonna
+"Denominazione del singolo obbligo", togliendo i titoli, una voce che riguarda solo le imprese pubbliche e "Dati ulteriori",
+che è facoltativa. Il PIAO compare due volte, come nell'originale.
+
+- È **un nostro conteggio**: chi contasse i singoli contenuti (curriculum, compenso, durata…) arriverebbe a circa 200.
+- Molti obblighi valgono **solo se il caso esiste**: un comune senza società partecipate non ha niente da pubblicare.
+- Per i comuni più grandi vale l'elenco generale del 2016
+  ([delibera 1310, allegato 1](https://www.anticorruzione.it/en/-/determinazione-n.-1310-del-28/12/2016-rif.-1)), più
+  lungo; le voci sui contratti sono state sostituite dalla delibera 264/2023.
+
+## Che cosa recuperiamo oggi
+
+Database del 23 dicembre: 7.893 comuni nell'indice, 3.072 con la sezione "Amministrazione trasparente" aperta da un nostro
+lettore. Le percentuali sono su questi 3.072. Dato per dato e comune per comune, il risultato è già sul
+[sito](https://italian-open-data.github.io/italian-open-data/it/).
+
+| Dato | | Obblighi | Comuni in cui lo troviamo |
+|---|---|---|---|
+| A01 | Bilancio di previsione | 62 | 2.564 (83%) |
+| A02 | Rendiconto di gestione | 63 | 2.505 (82%) |
+| A03 | Dati sui pagamenti | 74 | 2.573 (84%) |
+| A04 | Indicatore di tempestività dei pagamenti | 75 | 2.690 (88%) |
+| A05 | Sovvenzioni e contributi (solo conteggi) | 61 | 2.424 (79%) |
+| A06 | Dotazione organica e costo del personale | 16, 17 | 2.688 (88%) |
+| A07 | Tassi di assenza | 20 | 2.324 (76%) |
+| A08 | Beni immobili | 65 | 2.417 (79%) |
+| A09 | Opere pubbliche (programma triennale) | * | 2.365 (77%) |
+| A10 | Pianificazione del territorio | 79 | 2.368 (77%) |
+| A11 | Informazioni ambientali | 80–87 | 1.797 (58%) |
+| A12 | PIAO | 1, 89 | 2.214 (72%) |
+
+\* Il programma triennale non è una voce dell'elenco per i piccoli comuni; era in quello generale del 2016.
+
+755 comuni li hanno tutti e 12; 1.912 ne hanno almeno 10. **Il limite più grande non è quali dati cercare, ma quanti siti
+si lasciano leggere:** gli altri 4.821 comuni hanno il sito chiuso ai programmi, irraggiungibile, o non ancora letto.
+
+## Che cosa possiamo aggiungere: la prova
+
+Abbiamo aggiunto 24 sezioni alla configurazione, in una copia di prova, e letto 120 comuni estratti a caso tra quelli in cui
+oggi troviamo almeno 6 dati su 12 (escluse Halley e Volto, che da qui non interroghiamo). In 117 abbiamo trovato qualcosa: le percentuali sono su questi. Non è una stima per
+tutta l'Italia: vale per i comuni che già leggiamo, con un margine di circa 9 punti in più o in meno.
+
+| Dato | Obblighi | Trovato | con un file | con una tabella (Excel, CSV…) | Sezione vuota | Non trovata o non letta |
+|---|---|---|---|---|---|---|
+| Atti generali (statuto, regolamenti) | 1 | **97%** | 89% | 9% | 1% | 4% |
+| Piano degli indicatori di bilancio | 1 | **92%** | 90% | 7% | 8% | 2% |
+| Relazione annuale del responsabile anticorruzione | 1 | **89%** | 85% | 70% | 0% | 13% |
+| Società partecipate ed enti controllati | 5 | **88%** | 83% | 14% | 6% | 8% |
+| Criteri e modalità dei contributi | 1 | **86%** | 56% | 3% | 14% | 2% |
+| Atti dell'OIV (attestazione degli obblighi) | 1 | **85%** | 83% | 10% | 3% | 14% |
+| Contratti integrativi e loro costi | 2 | **85%** | 84% | 2% | 14% | 3% |
+| Catalogo di dati e banche dati, accessibilità | 3 | **83%** | 64% | 9% | 16% | 3% |
+| Relazioni dei revisori | 1 | **79%** | 77% | 1% | 14% | 9% |
+| Rilievi della Corte dei conti | 1 | **78%** | 67% | 0% | 20% | 4% |
+| Ammontare complessivo dei premi | 1 | **77%** | 70% | 15% | 23% | 2% |
+| Relazione sulla performance | 1 | **73%** | 67% | 0% | 25% | 4% |
+| Tipologie di procedimento | 1 | **72%** | 26% | 8% | 27% | 3% |
+| Organigramma | 1 | **71%** | 26% | 1% | 13% | 18% |
+| Canoni di locazione o affitto | 1 | **70%** | 56% | 11% | 26% | 5% |
+| Interventi straordinari e di emergenza | 1 | **61%** | 41% | 3% | 38% | 3% |
+| Costi contabilizzati dei servizi | 1 | **60%** | 53% | 6% | 39% | 3% |
+| Registro degli accessi | 1 | **58%** | 43% | 10% | 21% | 23% |
+| Carta dei servizi | 1 | **55%** | 29% | 0% | 40% | 7% |
+| Bandi di concorso | 1 | **52%** | – | – | 32% | 17% |
+| Personale non a tempo indeterminato | 2 | **52%** | 42% | 4% | 45% | 4% |
+| Tempi, costi e indicatori delle opere | 1 | **23%** | 7% | 0% | 69% | 9% |
+| Ammontare complessivo dei debiti | 1 | **16%** | 14% | 3% | 3% | 82% |
+
+- **21 su 23 si trovano in almeno metà dei comuni.** Insieme queste 23 voci coprono 31 dei 36 obblighi.
+- "Sezione vuota" non vuol dire per forza inadempienza: spesso il caso non esiste, o il dato è scritto nel testo della pagina.
+- "Dati ulteriori", facoltativa, ha qualcosa nel 79% dei comuni: lì finiscono cose diverse (proventi delle multe, auto di
+  servizio, PNRR), da distinguere con parole chiave.
+- "Trovato" vuol dire che nella sezione c'è almeno una pubblicazione, non che sia aggiornata, completa o proprio quella
+  giusta: non abbiamo aperto i file. Dei bandi di concorso, che possono contenere nomi, si sono tenuti solo i conteggi.
+- **Il dato migliore è la relazione anticorruzione:** il 70% dei comuni la pubblica come tabella, quasi sempre in Excel.
+- **I debiti verso i fornitori** hanno una sezione propria solo nel 16% dei comuni: per l'ANAC il loro posto è la
+  sezione dell'indicatore di tempestività (A04), dove oggi li scartiamo. Va cambiata quella regola, non aggiunta una sezione.
+- **Tempi e costi delle opere** (23%) è vuota in 7 comuni su 10: conviene provare prima la banca dati nazionale.
+- **Quanto costa:** 24 sezioni in 120 comuni hanno chiesto 58 minuti e portato circa 90 link nuovi per comune. Su tutti i
+  comuni che leggiamo sarebbero circa 280.000 link in più, oltre ai 450.000 di oggi. Il tempo dipende dai server condivisi
+  dei fornitori, che leggiamo un comune alla volta.
+
+### Un'altra strada: una fonte sola per tutti i comuni
+
+Per diversi obblighi l'[articolo 9-bis](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33~art9bis)
+e l'allegato B del d.lgs. 33/2013 dicono che i dati stanno in banche dati nazionali. Dove si aprono, coprono anche i
+comuni che ci bloccano.
+
+| Banca dati | Obblighi | Un programma può leggerla? (24 dicembre) |
+|---|---|---|
+| Conto annuale (SICO), Ragioneria dello Stato | Personale, costi, contratti integrativi | **Sì**, offre lo scaricamento in CSV |
+| BDAP / OpenBDAP, Ragioneria dello Stato | Bilanci, opere pubbliche | Pagina aperta; i dati sono da provare |
+| Patrimonio della PA, Ministero dell'economia | Società partecipate, immobili | No, risponde 403 da qui |
+| BDNCP, ANAC | Appalti | No, "Request Rejected" da qui |
+| PerlaPA, Funzione pubblica | Consulenti, incarichi | Contiene nomi: fuori |
+
+## Obbligatori, ma fuori da "Amministrazione trasparente"
+
+| Dato | Chi è obbligato | Nel catalogo |
+|---|---|---|
+| Calendario e orari della raccolta rifiuti, centri di raccolta, percentuale di differenziata, regole della TARI | Il gestore del servizio; il comune, quando gestisce in proprio il servizio o la tariffa ([ARERA, delibera 444/2019, art. 3](https://www.arera.it/allegati/docs/19/444-19titr.pdf)) | B03 |
+| Relazione annuale sui proventi delle multe | Ogni ente locale: sul proprio sito entro 30 giorni dall'invio ai ministeri ([Codice della strada, art. 142 c. 12-quater](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art142)) | Nuovo |
+| Strade e numeri civici (ANNCSU) | Il comune aggiorna l'archivio nazionale, non il proprio sito | Nuovo |
+
+Quindi B03 non è facoltativo, come il catalogo lascia pensare: è un obbligo, ma non sta nello stesso posto in ogni comune.
+
+## Facoltativi: quelli utili, e chi li tiene
+
+Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comuni, anche chi ha il sito chiuso.
+
+| Dato | Chi lo tiene | Un programma può leggerlo? (24 dicembre) |
+|---|---|---|
+| Orari degli autobus (B01) | Aziende, regioni | **Fatto**: 2.224 comuni |
+| Farmacie | Ministero della salute | **Sì**, CSV, licenza IODL 2.0, con il comune |
+| Scuole | Ministero dell'istruzione | **Sì**, CSV |
+| Rifiuti urbani e differenziata (C04) | ISPRA | **Sì**, da provare |
+| Risultati elettorali (C08) | Ministero dell'interno | **Sì**, ha una pagina Open data, da provare |
+| Popolazione (C01) | ISTAT | Da provare |
+| Colonnine di ricarica | Piattaforma unica nazionale | Da provare |
+| Frane e alluvioni | ISPRA (IdroGEO) | No: il robots.txt vieta i dati |
+| Luoghi della cultura | Ministero della cultura | No: il robots.txt vieta quasi tutto |
+| Progetti finanziati, PNRR (C06) | OpenCoesione, Italia Domani | No, rispondono 403 da qui |
+| Strade e numeri civici | Agenzia delle entrate (ANNCSU) | No, risponde 403 da qui |
+| Strutture comunali, parcheggi, ZTL, Wi-Fi, eventi, mercati (B04, B05, B07–B09) | Il singolo comune, ognuno a modo suo | Da studiare: è il gruppo più costoso |
+| Defibrillatori (B06) | Il 118 di ogni regione | Da cercare regione per regione |
+
+"403 da qui" vuol dire che il sito rifiuta questo ambiente: i server di GitHub potrebbero avere un'altra risposta. Non
+aggiriamo nessun rifiuto.
+
+## Ordine proposto
+
+1. **I dati con numeri, nelle pagine già aperte:** relazione anticorruzione, indicatori di bilancio, società partecipate,
+   premi, canoni di locazione, costi dei servizi, debiti verso i fornitori. Solo configurazione.
+2. **Documenti di controllo e servizi:** relazioni dei revisori, rilievi della Corte dei conti,
+   carta dei servizi, procedimenti, statuto e regolamenti. Anche qui
+   configurazione, ma sono i gruppi con più link.
+3. **Fonti nazionali aperte:** farmacie, scuole, rifiuti, elezioni, popolazione, conto annuale. Un lettore per fonte, poi
+   tutti i 7.893 comuni.
+4. **Bandi di concorso e proventi delle multe:** utili, ma chiedono regole per tenere fuori nomi e graduatorie.
+5. **Calendario dei rifiuti (B03):** il più utile ai cittadini e il più difficile, perché non c'è un posto unico.
+
+Ogni passo entra nell'aggiornamento che gira già. Il costo da tenere d'occhio è il tempo: più sezioni vuol dire più pagine
+per ogni comune, quindi i passi 1 e 2 vanno aggiunti a gruppi, misurando il giro.
+
+## I 95 obblighi
+
+Il numero è il nostro, nell'ordine dell'elenco ANAC.
+
+- **Già letti (20):** Piano integrato di attività e organizzazione (PIAO) (1); Conto annuale del personale (16); Costo del personale a tempo indeterminato (17); Tassi di assenza (20); Atti di concessione dei contributi (61); Bilancio preventivo (62); Bilancio consuntivo (63); Patrimonio immobiliare (65); Dati sui pagamenti (74); Indicatore di tempestività dei pagamenti (75); Pianificazione e governo del territorio (79); Informazioni ambientali (80); Stato dell'ambiente (81); Fattori inquinanti (82); Misure che incidono sull'ambiente (83); Misure a protezione dell'ambiente (84); Relazioni sulla legislazione ambientale (85); Stato della salute e della sicurezza umana (86); Relazione del Ministero sull'ambiente (87); PIAO, sezione anticorruzione (89).
+- **Prossime iterazioni (36):** Statuti e norme regionali (5); Organigramma (11); Personale non a tempo indeterminato (18); Costo del personale non a tempo indeterminato (19); Contratti integrativi (23); Costi dei contratti integrativi (24); Bandi di concorso (26); Sistema di valutazione della performance (27); Piano della performance / PEG (28); Relazione sulla performance (29); Ammontare complessivo dei premi (30); Distribuzione dei premi (aggregata) (31); Enti pubblici vigilati (32); Società partecipate (33); Provvedimenti sulle società partecipate (34); Enti di diritto privato controllati (35); Rappresentazione grafica dei rapporti con gli enti (36); Tipologie di procedimento (37); Criteri e modalità dei contributi (60); Piano degli indicatori di bilancio (64); Canoni di locazione o affitto (66); Atti dell'OIV (attestazione degli obblighi) (67); Relazioni dei revisori (68); Rilievi della Corte dei conti (69); Carta dei servizi (70); Costi contabilizzati dei servizi (72); Soddisfazione sui servizi in rete (73); Ammontare complessivo dei debiti (76); Pagamenti informatici (pagoPA) (77); Tempi, costi e indicatori delle opere (78); Interventi straordinari e di emergenza (88); Relazione annuale del responsabile anticorruzione (91); Registro degli accessi (96); Catalogo di dati e banche dati (97); Regolamenti sul riuso dei dati (98); Obiettivi di accessibilità (99).
+- **Appalti (13):** Automatizzazione delle procedure (42); Interesse a completare opere incompiute (43); Mancata redazione della programmazione (44); Sistema di qualificazione (45); Progetti di investimento pubblico (con CUP) (47); Dibattito pubblico (50); Documenti di gara (51); Pari opportunità, fase di affidamento (53); Affidamento dei servizi pubblici locali (54); Pari opportunità, fase esecutiva (56); Sponsorizzazioni (57); Somma urgenza e protezione civile (58); Finanza di progetto (59).
+- **Con nomi di persone (11):** Titolari di incarichi politici (9); Cessati dall'incarico politico (10); Consulenti e collaboratori (12); Segretario comunale e incarichi dirigenziali (13); Dirigenti cessati (14); Posizioni organizzative (15); Incarichi autorizzati ai dipendenti (21); Componenti dell'OIV o nucleo di valutazione (25); Commissioni giudicatrici (con CV) (52); Collegio consultivo tecnico (con CV) (55); Responsabile anticorruzione (nome) (90).
+- **Testi, contatti, casi rari (15):** Riferimenti normativi (2); Atti amministrativi generali (3); Documenti di programmazione strategica (4); Codice disciplinare e di condotta (6); Scadenzario degli obblighi amministrativi (7); Organi di indirizzo e loro competenze (8); Contrattazione collettiva (rinvio ai contratti nazionali) (22); Recapiti per le dichiarazioni sostitutive (38); Provvedimenti degli organi politici (accordi) (39); Provvedimenti dei dirigenti (accordi) (40); Class action (71); Provvedimenti dell'ANAC (92); Accertamento delle violazioni (93); Accesso civico semplice (contatti) (94); Accesso civico generalizzato (contatti) (95).
+
+Tra i 36, alcuni documenti possono contenere nomi (bandi di concorso, personale non a tempo indeterminato, rappresentanti
+nelle società): prima di aggiungerli si decide che cosa tenere, come per i contributi, dove restano solo i conteggi.

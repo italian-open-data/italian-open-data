@@ -75,6 +75,11 @@ changes, whom it helps, and whether it holds personal data (if so, it stays out)
 - *New candidates, to verify:* public competitions, schools, pharmacies and health services, air quality, landslide
   and flood risk, places of culture, charging points for electric vehicles.
 
+**The study was done on 2026-12-24:** [How much public data can a municipality give?](DATA-STUDY.md) In short: 95 mandatory
+obligations for small municipalities, of which our 12 datasets cover 20; another 36 are in the sections our readers already
+open, and a trial on 120 municipalities found most of them; the best optional ones come from open national sources.
+The study proposes an order; the choice is still to be made.
+
 **One cycle for everything.** A new kind of data joins the update that already runs, with the same rules on what is due.
 Only the starting point changes: a regional or national source is opened once and its data are assigned to all the
 municipalities it covers, instead of once per municipality. These data do not enter the score for now (milestone 6).

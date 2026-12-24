@@ -75,6 +75,11 @@ e se contiene dati personali (in quel caso resta fuori).
 - *Candidati nuovi, da verificare:* concorsi pubblici, scuole, farmacie e servizi sanitari, qualità dell'aria,
   rischio di frane e alluvioni, luoghi della cultura, punti di ricarica per veicoli elettrici.
 
+**Studio fatto il 2026-12-24:** [Quanti dati pubblici può dare un comune?](STUDIO-DATI.md) In breve: 95 obblighi per i
+piccoli comuni, di cui i nostri 12 dati ne coprono 20; altri 36 stanno nelle sezioni che i lettori aprono già, e una prova
+su 120 comuni ne ha trovato la maggior parte; i facoltativi migliori vengono da fonti nazionali aperte. Lo studio propone
+un ordine; la scelta è ancora da fare.
+
 **Un solo ciclo per tutto.** Un nuovo tipo di dato entra nell'aggiornamento che gira già, con le stesse regole su che
 cosa è scaduto. Cambia solo il punto di partenza: una fonte regionale o nazionale si apre una volta e i suoi dati si
 assegnano a tutti i comuni che copre, invece di una volta per comune. Per ora questi dati non entrano nel punteggio

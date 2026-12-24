@@ -1,0 +1,186 @@
+# How much public data can a municipality give?
+
+*Study of 24 December 2026, milestone 1b of the [roadmap](ROADMAP.md). [Italiano](it/STUDIO-DATI.md)*
+
+## In short
+
+- **Mandatory: 95, not 12.** That is how many separate obligations we count in the official list that ANAC, the
+  anti-corruption authority, wrote for small municipalities, those under 15,000 inhabitants: 9 out of 10. Our 12 datasets
+  (A01–A12) are a choice made at the start, and cover **20** of them.
+- **Another 36 are the next step.** They are in the same sections our readers already open: each one takes a few lines of
+  configuration, not a new reader.
+- **13 are about public contracts**: the right place is ANAC's national database, one for every municipality, which however
+  refuses programs from here today.
+- **26 stay out**: 11 hold names of people, 15 are texts or contacts, not data to reuse.
+- **The optional ones have no number.** No law lists them: a municipality may publish anything it holds that is not
+  confidential. Below are the ones useful to a citizen, with who really holds them.
+
+| Group | Obligations | What we do with them |
+|---|---|---|
+| Already read (A01–A12) | 20 | In the index today |
+| In the same sections, not read yet | 36 | Next iterations |
+| Public contracts | 13 | From the national database, if it can be read |
+| With names of people | 11 | Out |
+| Texts, contacts, rare cases | 15 | Out, for now |
+| **Total** | **95** | |
+
+## Where the number 95 comes from
+
+ANAC attached to the 2024 update of the National Anti-corruption Plan an
+[Excel sheet](https://www.anticorruzione.it/documents/91439/db5c2677-0603-61d2-d658-8b06ed3e0ff8) with "all the publication
+obligations that apply to municipalities under 5,000 and 15,000 inhabitants". We counted the entries of the column "name of
+the single obligation", leaving out the headings, one entry that only concerns public companies, and "Further data", which is
+optional. The PIAO appears twice, as in the original.
+
+- It is **our own count**: counting every single content (curriculum, pay, duration…) would give about 200.
+- Many obligations hold **only if the case exists**: a municipality with no companies has nothing to publish.
+- Larger municipalities follow the general list of 2016
+  ([resolution 1310, annex 1](https://www.anticorruzione.it/en/-/determinazione-n.-1310-del-28/12/2016-rif.-1)), which is
+  longer; its entries on contracts were replaced by resolution 264/2023.
+
+## What we collect today
+
+Database of 23 December: 7,893 municipalities in the index, 3,072 whose "Amministrazione trasparente" section one of our
+readers opened. The percentages are of these 3,072. The result, dataset by dataset and municipality by municipality, is
+already on the [site](https://italian-open-data.github.io/italian-open-data/).
+
+| Dataset | | Obligations | Municipalities where we find it |
+|---|---|---|---|
+| A01 | Budget forecast | 62 | 2,564 (83%) |
+| A02 | Annual financial statement | 63 | 2,505 (82%) |
+| A03 | Payments data | 74 | 2,573 (84%) |
+| A04 | Payment timeliness indicator | 75 | 2,690 (88%) |
+| A05 | Grants and subsidies (counts only) | 61 | 2,424 (79%) |
+| A06 | Staff headcount and cost | 16, 17 | 2,688 (88%) |
+| A07 | Absence rates | 20 | 2,324 (76%) |
+| A08 | Real estate | 65 | 2,417 (79%) |
+| A09 | Public works programme | * | 2,365 (77%) |
+| A10 | Town planning | 79 | 2,368 (77%) |
+| A11 | Environmental information | 80–87 | 1,797 (58%) |
+| A12 | PIAO | 1, 89 | 2,214 (72%) |
+
+\* The three-year programme is not an entry of the list for small municipalities; it was in the general one of 2016.
+
+755 municipalities have all 12; 1,912 have at least 10. **The main limit is not which data to look for, but how many sites
+let themselves be read:** the site of the other 4,821 municipalities is closed to programs, unreachable, or not read yet.
+
+## What we can add: the trial
+
+We added 24 sections to the configuration, in a trial copy, and read 120 municipalities drawn at random among those where we
+find at least 6 of the 12 datasets today (leaving out Halley and Volto, which we do not query from here). We found something in 117: the percentages are of these. It is not an estimate
+for all of Italy: it holds for the municipalities we already read, give or take about 9 points.
+
+| Dataset | Obligations | Found | with a file | with a table (Excel, CSV…) | Section empty | Not found or not read |
+|---|---|---|---|---|---|---|
+| General acts (statute, by-laws) | 1 | **97%** | 89% | 9% | 1% | 4% |
+| Budget indicators plan | 1 | **92%** | 90% | 7% | 8% | 2% |
+| Yearly report of the anti-corruption officer | 1 | **89%** | 85% | 70% | 0% | 13% |
+| Companies and controlled bodies | 5 | **88%** | 83% | 14% | 6% | 8% |
+| Criteria for grants | 1 | **86%** | 56% | 3% | 14% | 2% |
+| Acts of the evaluation body (transparency check) | 1 | **85%** | 83% | 10% | 3% | 14% |
+| Local staff agreements and their cost | 2 | **85%** | 84% | 2% | 14% | 3% |
+| Catalogue of data and databases, accessibility | 3 | **83%** | 64% | 9% | 16% | 3% |
+| Auditors' reports | 1 | **79%** | 77% | 1% | 14% | 9% |
+| Findings of the Court of Auditors | 1 | **78%** | 67% | 0% | 20% | 4% |
+| Total amount of staff bonuses | 1 | **77%** | 70% | 15% | 23% | 2% |
+| Performance report | 1 | **73%** | 67% | 0% | 25% | 4% |
+| Types of administrative procedure | 1 | **72%** | 26% | 8% | 27% | 3% |
+| Organisation chart | 1 | **71%** | 26% | 1% | 13% | 18% |
+| Rents paid and received | 1 | **70%** | 56% | 11% | 26% | 5% |
+| Extraordinary and emergency measures | 1 | **61%** | 41% | 3% | 38% | 3% |
+| Cost of each service | 1 | **60%** | 53% | 6% | 39% | 3% |
+| Register of access requests | 1 | **58%** | 43% | 10% | 21% | 23% |
+| Service charter | 1 | **55%** | 29% | 0% | 40% | 7% |
+| Job competitions | 1 | **52%** | – | – | 32% | 17% |
+| Non-permanent staff | 2 | **52%** | 42% | 4% | 45% | 4% |
+| Time, cost and indicators of public works | 1 | **23%** | 7% | 0% | 69% | 9% |
+| Total debts to suppliers | 1 | **16%** | 14% | 3% | 3% | 82% |
+
+- **21 out of 23 are found in at least half of the municipalities.** Together the 23 cover 31 of the 36
+  obligations.
+- "Section empty" does not have to mean a breach: often the case does not exist, or the data are written in the page's text.
+- "Further data", optional, holds something in 79% of the municipalities: different things end up there (speeding fines,
+  company cars, recovery plan), to be told apart by keywords.
+- "Found" means the section has at least one publication, not that it is up to date, complete or the right one: we did not
+  open the files. For job competitions, which may hold names, only counts were kept.
+- **The best one is the anti-corruption report:** 70% of the municipalities publish it as a table, nearly always in Excel.
+- **Debts to suppliers** have a section of their own in only 16% of the municipalities: for ANAC they belong to the section
+  of the timeliness indicator (A04), where we discard them today. That rule is to be changed, not a section added.
+- **Time and cost of public works** (23%) is empty in 7 municipalities out of 10: the national database is worth trying first.
+- **What it costs:** 24 sections in 120 municipalities took 58 minutes and brought about 90 new links each. For all the
+  municipalities we read, that would be some 280,000 more links, besides today's 450,000. The time depends on the suppliers'
+  shared servers, which we read one municipality at a time.
+
+### Another way: one source for every municipality
+
+For several obligations, [article 9-bis](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33~art9bis)
+and annex B of Legislative Decree 33/2013 say the data are in national databases. Where these open, they also cover the
+municipalities that block us.
+
+| Database | Obligations | Can a program read it? (24 December) |
+|---|---|---|
+| Conto annuale (SICO), State General Accounting Office | Staff, costs, local agreements | **Yes**, it offers CSV downloads |
+| BDAP / OpenBDAP, State General Accounting Office | Budgets, public works | The page opens; the data are to be tried |
+| Patrimonio della PA, Ministry of Economy | Companies, real estate | No, 403 from here |
+| BDNCP, ANAC | Public contracts | No, "Request Rejected" from here |
+| PerlaPA, Department for Public Administration | Consultants, assignments | Holds names: out |
+
+## Mandatory, but outside "Amministrazione trasparente"
+
+| Dataset | Who must publish it | In the catalog |
+|---|---|---|
+| Waste collection calendar and hours, collection centres, separate collection rate, rules of the waste tax | Whoever runs the service; the municipality, when it runs the service or the tariff itself ([ARERA, resolution 444/2019, art. 3](https://www.arera.it/allegati/docs/19/444-19titr.pdf)) | B03 |
+| Yearly report on the revenue from traffic fines | Every local authority: on its own site within 30 days of sending it to the ministries ([Highway Code, art. 142 par. 12-quater](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art142)) | New |
+| Streets and house numbers (ANNCSU) | The municipality updates the national archive, not its own site | New |
+
+So B03 is not optional, as the catalog suggests: it is an obligation, but it is not in the same place everywhere.
+
+## Optional: the useful ones, and who holds them
+
+The national source is nearly always the better one: it is opened once and covers every municipality, closed sites included.
+
+| Dataset | Who holds it | Can a program read it? (24 December) |
+|---|---|---|
+| Bus timetables (B01) | Operators, regions | **Done**: 2,224 municipalities |
+| Pharmacies | Ministry of Health | **Yes**, CSV, IODL 2.0 license, with the municipality |
+| Schools | Ministry of Education | **Yes**, CSV |
+| Municipal waste and separate collection (C04) | ISPRA | **Yes**, to be tried |
+| Election results (C08) | Ministry of the Interior | **Yes**, it has an open data page, to be tried |
+| Population (C01) | ISTAT | To be tried |
+| Charging points | National single platform (PUN) | To be tried |
+| Landslides and floods | ISPRA (IdroGEO) | No: robots.txt forbids the data |
+| Places of culture | Ministry of Culture | No: robots.txt forbids nearly everything |
+| Funded projects, recovery plan (C06) | OpenCoesione, Italia Domani | No, 403 from here |
+| Streets and house numbers | Revenue Agency (ANNCSU) | No, 403 from here |
+| Municipal facilities, parking, traffic zones, Wi-Fi, events, markets (B04, B05, B07–B09) | Each municipality, in its own way | To be studied: the most expensive group |
+| Defibrillators (B06) | The emergency service of each region | To look for region by region |
+
+"403 from here" means the site refuses this environment: GitHub's servers may get another answer. We never work around a
+refusal.
+
+## Proposed order
+
+1. **Data with figures, in the sections already open:** anti-corruption report, budget indicators, companies, bonuses, rents,
+   cost of services, debts to suppliers. Configuration only.
+2. **Audit documents and services:** auditors' reports, findings of the Court of Auditors, service charter, procedures,
+   statute and by-laws. Configuration again, but these are the groups with the most links.
+3. **Open national sources:** pharmacies, schools, waste, elections, population, staff accounts. One reader per source, then
+   all 7,893 municipalities.
+4. **Job competitions and traffic fines:** useful, but they need rules to keep names and ranking lists out.
+5. **Waste calendar (B03):** the most useful to citizens and the hardest, because it has no single place.
+
+Each step joins the update that already runs. The cost to watch is time: more sections mean more pages per municipality, so
+steps 1 and 2 are to be added in groups, measuring the round.
+
+## The 95 obligations
+
+The number is ours, in the order of ANAC's list.
+
+- **Already read (20):** Integrated activity and organisation plan (PIAO) (1); Annual staff accounts (16); Cost of permanent staff (17); Absence rates (20); Grants awarded (61); Budget forecast (62); Annual financial statement (63); Real estate (65); Payments data (74); Payment timeliness indicator (75); Town planning (79); Environmental information (80); State of the environment (81); Pollutants (82); Measures affecting the environment (83); Measures protecting the environment (84); Reports on environmental law (85); Human health and safety (86); The Ministry's environment report (87); PIAO, anti-corruption section (89).
+- **Next iterations (36):** Statutes and regional laws (5); Organisation chart (11); Non-permanent staff (18); Cost of non-permanent staff (19); Local staff agreements (23); Cost of the local staff agreements (24); Job competitions (26); Performance evaluation system (27); Performance plan (28); Performance report (29); Total amount of staff bonuses (30); Distribution of bonuses (aggregated) (31); Supervised public bodies (32); Companies the municipality has a share in (33); Decisions on those companies (34); Controlled private bodies (35); Diagram of the relations with those bodies (36); Types of administrative procedure (37); Criteria for grants (60); Budget indicators plan (64); Rents paid and received (66); Acts of the evaluation body (transparency check) (67); Auditors' reports (68); Findings of the Court of Auditors (69); Service charter (70); Cost of each service (72); User satisfaction with online services (73); Total debts to suppliers (76); Electronic payments (pagoPA) (77); Time, cost and indicators of public works (78); Extraordinary and emergency measures (88); Yearly report of the anti-corruption officer (91); Register of access requests (96); Catalogue of data and databases (97); Rules on data reuse (98); Accessibility objectives (99).
+- **Public contracts (13):** Automation of procurement (42); Calls to complete unfinished works (43); Notice that no programme was written (44); Qualification system (45); Public investment projects (with their CUP code) (47); Public debate on large works (50); Tender documents (51); Equal opportunities, award phase (53); Award of local public services (54); Equal opportunities, execution phase (56); Sponsorship contracts (57); Extreme urgency and civil protection (58); Project financing (59).
+- **With names of people (11):** Holders of political office (9); Former holders of political office (10); Consultants (12); Municipal secretary and managers (13); Former managers (14); Middle managers (15); Outside assignments of employees (21); Members of the evaluation body (25); Award committees (with CVs) (52); Technical advisory board (with CVs) (55); Anti-corruption officer (name) (90).
+- **Texts, contacts, rare cases (15):** References to the laws that govern the body (2); General administrative acts (3); Strategic planning documents (4); Disciplinary code and code of conduct (6); Calendar of new administrative duties (7); Governing bodies and their powers (8); National collective agreements (a reference) (22); Contacts for self-declarations (38); Decisions of political bodies (agreements) (39); Decisions of managers (agreements) (40); Class actions (71); ANAC decisions on the body (92); Violations found (93); Civic access (contacts) (94); Freedom of information (contacts) (95).
+
+Among the 36, some documents may hold names (job competitions, non-permanent staff, representatives in companies): before
+adding them we decide what to keep, as for grants, where only counts remain.

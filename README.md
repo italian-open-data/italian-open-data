@@ -91,6 +91,7 @@ municipalities (province and region from the ISTAT list); from then on the updat
 were never read, run after run until they are all read.
 
 - [Roadmap](docs/ROADMAP.md): the milestones, from collecting the data to the game and the portal
+- [How much public data can a municipality give?](docs/DATA-STUDY.md): the mandatory and optional data, and which we can add
 - [Storage](docs/STORAGE.md): how the data are kept, one SQLite database for everyone. The latest version is [here to download](https://github.com/italian-open-data/italian-open-data/releases/latest)
 - [Action plan](docs/PLAN.md)
 - [Scoring methodology](docs/METHODOLOGY.md)
