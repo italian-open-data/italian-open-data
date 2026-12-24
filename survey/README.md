@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-24 17:59 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-24 22:17 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,23 +10,23 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5107 | 65 % |
+| Known transparency platform | 5108 | 65 % |
 | Unknown platform: to study | 68 | 1 % |
 | No 'Amministrazione trasparente' link found | 23 | 0 % |
 | robots.txt forbids automated access | 1576 | 20 % |
-| Website unreachable | 1120 | 14 % |
+| Website unreachable | 1119 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 2158 | available |
-| *not recognised* | 1536 | – |
+| *not recognised* | 1535 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 786 | available |
 | Siscom (`siscom`) | 734 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 357 | available |
-| The municipality's own site (sections of the law, no known vendor) (`section-index`) | 276 | available |
+| The municipality's own site (sections of the law, no known vendor) (`section-index`) | 277 | available |
 | OpenCity Italia (OpenContent) (`opencity`) | 206 | available |
 | Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 185 | available |
 | WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 163 | available |
