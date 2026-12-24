@@ -58,7 +58,7 @@ public static class DatasetIcons
     /// </summary>
     public static string Css()
     {
-        var b = new StringBuilder("i.i{display:block;width:66%;height:66%;background:currentColor;print-color-adjust:exact;-webkit-print-color-adjust:exact;");
+        var b = new StringBuilder("i.i{display:block;width:66%;height:66%;margin:0;background:currentColor;print-color-adjust:exact;-webkit-print-color-adjust:exact;");
         Mask(b, Fallback).Append("}\n@media (forced-colors:active){i.i{forced-color-adjust:none;background:CanvasText}}\n");
         foreach (var (id, icon) in Known)
         {
