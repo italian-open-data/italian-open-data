@@ -16,7 +16,7 @@
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
           "dataset": { "type": "string", "pattern": "^[A-Z][0-9]{2}$", "description": "The dataset of catalog/expected.yaml it answers to." },
-          "reader": { "enum": ["pharmacies", "schools", "waste", "waste_costs", "votes", "residents", "population_changes"] },
+          "reader": { "enum": ["pharmacies", "schools", "waste", "waste_costs", "votes", "residents", "population_changes", "employees"] },
           "title": { "type": "string" },
           "title_it": { "type": "string" },
           "address": { "type": "string", "pattern": "^https://.*\\{version\\}", "description": "The file. {version} stands for the latest edition named in version_page." },

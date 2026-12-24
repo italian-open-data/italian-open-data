@@ -7,7 +7,7 @@
 #   id:              fixed: the database refers to it
 #   dataset:         the dataset of catalog/expected.yaml it answers to
 #   reader:          how the file is read (National/NationalReaders.cs): pharmacies, schools, waste, waste_costs, votes,
-#                    residents or population_changes
+#                    residents, population_changes or employees
 #   title, title_it: what the list holds, for the site
 #   address:         the file. {version} stands for the latest edition named in version_page
 #   version_page, version_pattern:  the publisher's page that lists the editions, and the regular expression whose
@@ -182,3 +182,15 @@ sources:
     version_pattern: 'P2_(\d{4})_it_Comuni\.zip'
     publisher: ISTAT
     landing_page: https://demo.istat.it/app/?i=P02&l=it
+
+  # The annual accounts of the public staff: every body under a code of its own, so the municipalities are found by name and region.
+  - id: staff-accounts
+    dataset: C12
+    reader: employees
+    title: Annual accounts of the public staff
+    title_it: Conto annuale del personale
+    address: https://contoannuale.rgs.mef.gov.it/ext/CSV/{version}Tutto.zip
+    version_page: https://contoannuale.rgs.mef.gov.it/web/sicosito/download
+    version_pattern: 'var val = (\d{4})'
+    publisher: Ragioneria Generale dello Stato
+    landing_page: https://contoannuale.rgs.mef.gov.it/web/sicosito/download

@@ -204,6 +204,9 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
 - **Popolazione**: del file ISTAT sugli abitanti, per età, sesso e stato civile, si tiene solo il totale di ogni comune
   (`residents`): è la cifra del sito, e `municipality.population`, spesso una stima, resta per i comuni che non ci sono.
   Di nati, morti e trasferimenti, solo che ci sono (`own`, `former`).
+- **Personale**: del conto annuale si tiene solo quanti dipendenti a tempo indeterminato ha ogni comune a fine anno
+  (`employees`). Gli enti hanno un codice del conto annuale, quindi dicono qual è il comune il nome e la regione. Un comune senza riga può avere
+  il personale nell'unione di comuni, o non aver inviato i dati: non si dice che non ne ha.
 - **Voti**: il Ministero dell'interno ha un file ZIP per ogni giorno di voto, con i risultati di chi ha votato quel giorno. Gli
   altri elenchi hanno un'ultima edizione che sostituisce quella prima; qui ogni giorno dal 2019 si legge una volta, e `edition` è
   l'ultimo in cui c'è il comune. Il suo file è `national_source.address` con quel giorno (`20240609`) al posto di quello in

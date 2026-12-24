@@ -215,7 +215,7 @@ public static class SitePages
             {
                 var (d, state) = (m.Datasets[place], reading.States[place]);
                 var link = DirectLink.Of(input, reading, place, records?.GetValueOrDefault(d.Id), sections.GetValueOrDefault(d.Id));
-                var name = E(DatasetNames.Short(d));
+                var name = E(DatasetNames.Short(d) + (theme.Counted.Contains(place) ? "" : L.T(" (national list)", " (elenco nazionale)")));
                 b.Append(link is null ? $"<li>{name}" : $"<li><a href=\"{E(link.Url)}\" target=\"_blank\" rel=\"noopener noreferrer\">{name}</a>");
                 var says = Themes.IsFound(state) ? NationalLists.Count(reading, d.Id) ?? link?.Says() ?? "" : "";
                 b.Append(state == DatasetState.Available

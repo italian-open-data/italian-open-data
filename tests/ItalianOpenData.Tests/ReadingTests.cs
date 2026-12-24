@@ -214,7 +214,7 @@ public class ReadingTests
         var themes = Themes.Of(catalog, datasets);
         Assert.DoesNotContain(themes, t => t.Id.Length == 0);
         Assert.Equal(catalog.Datasets.Count(d => d.Theme is not null), themes.Sum(t => t.Places.Count)); // each once
-        Assert.Equal(["C01", "C04", "C08", "C10", "C11"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
+        Assert.Equal(["C01", "C04", "C08", "C10", "C11", "C12"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
         Assert.Equal(["residents", "services"], themes.Where(t => t.Optional).Select(t => t.Id));
         Assert.All(catalog.Themes, t => Assert.Contains($"i.i-{t.Id}{{", SiteLayout.Styles, StringComparison.Ordinal));
         Assert.Equal(themes.Select(t => t.Id), catalog.Themes.Select(t => t.Id).Where(id => catalog.Datasets.Any(d => d.Theme == id))); // the order of the catalog, without the empty ones
@@ -229,6 +229,18 @@ public class ReadingTests
         Assert.Equal([0], Assert.Single(Themes.Of(before, [Dataset("A01", "missing")])).Places);
         Assert.Equal([0, 1], Assert.Single(Themes.Of(after, [Dataset("A01", "missing"), Dataset("A13", "missing")])).Places);
         Assert.Equal("", Assert.Single(Themes.Of(null, [Dataset("A99", "missing")])).Id); // no theme: shown all the same
+    }
+
+    [Fact]
+    public void What_a_national_list_adds_to_what_the_law_asks_is_shown_and_not_counted()
+    {
+        ExpectedDataset In(string id, string category, Holder holder) => new() { Id = id, Category = category, Theme = "staff", Title = id, Frequency = Frequency.Annual, Priority = Priority.High, Holder = holder };
+        var catalog = new Catalog { Version = "1", Categories = [], Themes = [new("staff", "Staff", null, null, null)], Datasets = [In("A06", "A", Holder.Municipality), In("C12", "C", Holder.Other)] };
+        var theme = Assert.Single(Themes.Of(catalog, [Dataset("A06", "missing"), Dataset("C12", "to_verify", holder: "other")]));
+        Assert.Equal([0, 1], theme.Places);
+        Assert.False(theme.Optional);
+        var count = Themes.Count(theme, [DatasetState.Missing, DatasetState.Available]);
+        Assert.Equal((0, 1, "none"), (count.Open, count.Total, count.Css)); // the municipality is still behind
     }
 
     [Theory]

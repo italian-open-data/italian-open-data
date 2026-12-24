@@ -105,7 +105,7 @@ obbligatori**, in sette temi, più i servizi locali.
 |---|---|---|
 | Bilancio e pagamenti | Bilancio di previsione (A01), rendiconto (A02), pagamenti (A03), tempi di pagamento (A04), indicatori di bilancio (A13), costi dei servizi (A14), debiti verso i fornitori (A19) | – |
 | Contributi e servizi | Contributi (A05) | Criteri dei contributi, carta dei servizi, tipologie di procedimento |
-| Personale | Dotazione e costi (A06), assenze (A07), premi (A15) | Personale non a tempo indeterminato, contratti integrativi, bandi di concorso, performance |
+| Personale | Dotazione e costi (A06), assenze (A07), premi (A15); accanto, i dipendenti nel conto annuale dello Stato (C12) | Personale non a tempo indeterminato, contratti integrativi, bandi di concorso, performance |
 | Organizzazione | PIAO (A12) | Statuto e regolamenti, organigramma |
 | Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17) | Gli altri enti controllati |
 | Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
@@ -176,7 +176,10 @@ Ogni passo si misura prima di iniziare il successivo.
       di una stima che era esatta per 923 e sbagliata di oltre il 5% per 18; e il file su nati, morti e trasferimenti. 9 MB l'anno.
       Il confronto ha trovato anche un errore di IndicePA, che dà a Caines e Rifiano (Bolzano) lo stesso codice ISTAT: Rifiano
       mancava dall'indice. Ora i comuni sono 7.894, e il censimento avvisa quando un codice è dato due volte.
-      Poi: conto annuale.
+      **Conto annuale fatto il 24 dicembre 2026:** la Ragioneria dello Stato ha i dati 2024 di 7.698 comuni, 324.946 dipendenti a
+      tempo indeterminato. Gli altri 196 lì non ne hanno: alcuni hanno il personale nell'unione di comuni, altri probabilmente non
+      hanno inviato i dati. 14 MB l'anno. Si aggiunge al tema del personale e non fa numero: il
+      comune deve pubblicare comunque i suoi. Con questo il gruppo è finito.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, carta dei servizi,
       procedimenti, statuto, organigramma e il resto della tabella.
    4. *Quelli che chiedono prima delle regole:* bandi di concorso (mai le graduatorie), personale non a tempo indeterminato,
@@ -231,6 +234,9 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
    Primo aggiornamento con tutto questo, il 24 dicembre alle 16:00 UTC: 16 minuti. Il censimento ha chiuso 136 comuni in 3
    minuti, lasciandone stare 81; in quello prima 315 ne avevano presi 28. La ricerca dei documenti ha preso 5 minuti per 134
    comuni, ma quelli di Halley non erano dovuti: il suo guadagno è ancora da vedere. Gli elenchi nazionali 1 minuto.
+
+   Da provare: ogni passo che salva apre, scrive e rilegge tutto il database (355 MB). Il 24 dicembre, sulla nostra macchina, erano circa 40 secondi
+   anche senza niente da leggere.
 
    Resta: l'orario della Toscana, 6 minuti e mezzo di download ogni settimana durante i quali non va avanti altro.
 3. **Imparare quando esce ogni dato.** Dalle date delle edizioni nuove: ogni quanto cambia davvero una sezione, per dato e per

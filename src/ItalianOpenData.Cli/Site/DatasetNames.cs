@@ -40,6 +40,7 @@ public static class DatasetNames
         ["C08"] = ("Elections", "Elezioni"),
         ["C10"] = ("Pharmacies", "Farmacie"),
         ["C11"] = ("Schools", "Scuole"),
+        ["C12"] = ("Employees", "Dipendenti"),
     };
 
     /// <summary>

@@ -104,7 +104,7 @@ plus the local services.
 |---|---|---|
 | Budget and payments | Budget (A01), accounts (A02), payments (A03), payment times (A04), budget indicators (A13), cost of each service (A14), debts to suppliers (A19) | – |
 | Grants and services | Grants (A05) | Criteria for grants, service charter, types of procedure |
-| Staff | Headcount and cost (A06), absences (A07), bonuses (A15) | Non-permanent staff, local agreements, job competitions, performance |
+| Staff | Headcount and cost (A06), absences (A07), bonuses (A15); beside them, the employees in the State's accounts (C12) | Non-permanent staff, local agreements, job competitions, performance |
 | Organisation | PIAO (A12) | Statute and by-laws, organisation chart |
 | Assets and companies | Real estate (A08), rents (A16), companies (A17) | The other controlled bodies |
 | Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
@@ -173,7 +173,10 @@ Each step is measured before the next one starts.
       an estimate that was exact for 923 of them and over 5% off for 18; and the file on births, deaths and moves. 9 MB a year.
       The comparison also found a mistake in IndicePA, which gives Caines and Rifiano (Bolzano) the same ISTAT code: Rifiano was
       missing from the index. Now there are 7,894 municipalities, and the survey says when a code is given twice.
-      Next: staff accounts.
+      **Staff accounts done on 24 December 2026:** the State General Accounting Office has the 2024 figures of 7,698
+      municipalities, 324,946 permanent employees. The other 196 have none there: some have their staff in a union of municipalities,
+      others probably did not send the figures. 14 MB a year. It adds to the theme of the staff and does not
+      count for it: the municipality must publish its own all the same. With this the group is finished.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, service charter, procedures, statute,
       organisation chart and the rest of the table.
    4. *Those that need rules first:* job competitions (never ranking lists), non-permanent staff, traffic fines, waste
@@ -228,6 +231,9 @@ figures to watch and a list of things to try, one at a time.
    First update with all this, on 24 December at 16:00 UTC: 16 minutes. The survey closed 136 municipalities in 3 minutes, and
    left 81 of them in peace; in the update before, 315 had taken 28. The search for documents took 5 minutes for 134
    municipalities, but Halley's were not due: its gain is still to be seen. The national lists took 1 minute.
+
+   To try: every step that saves opens, writes and reads back the whole database (355 MB). On 24 December, on our machine, that was about 40
+   seconds even with nothing to read.
 
    Left: Tuscany's timetable, 6 and a half minutes of download every week during which nothing else goes on.
 3. **Learn when each dataset comes out.** From the dates of the new editions: how often each section really changes, by

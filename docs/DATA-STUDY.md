@@ -119,7 +119,7 @@ municipalities that block us.
 
 | Database | Obligations | Can a program read it? (24 December) |
 |---|---|---|
-| Conto annuale (SICO), State General Accounting Office | Staff, costs, local agreements | **Yes**, it offers CSV downloads |
+| Conto annuale (SICO), State General Accounting Office | Staff, costs, local agreements | **Done** (C12): the 2024 employees of 7,698 municipalities. One ZIP file of CSV tables a year; costs, absences and local agreements are in the same file |
 | BDAP / OpenBDAP, State General Accounting Office | Budgets, public works | The page opens; the data are to be tried |
 | Patrimonio della PA, Ministry of Economy | Companies, real estate | No, 403 from here |
 | BDNCP, ANAC | Public contracts | No, "Request Rejected" from here |
@@ -147,6 +147,7 @@ The national source is nearly always the better one: it is opened once and cover
 | Municipal waste and separate collection (C04) | ISPRA | **Done**: all 7,893 municipalities, and the costs in 6,876 |
 | Election results (C08) | Ministry of the Interior | **Done**: the national votes of every municipality, the last municipal election of 6,932 |
 | Population (C01) | ISTAT | **Done**: residents, births, deaths and moves of all 7,894 municipalities |
+| Employees of the municipality (C12) | State General Accounting Office | **Done**: 7,698 municipalities |
 | Charging points | National single platform (PUN) | To be tried |
 | Landslides and floods | ISPRA (IdroGEO) | No: robots.txt forbids the data |
 | Places of culture | Ministry of Culture | No: robots.txt forbids nearly everything |

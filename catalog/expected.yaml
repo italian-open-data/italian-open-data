@@ -17,7 +17,7 @@
 #   theme              Where the site shows it; required when the holder is the municipality. It does not change the
 #                      scores: no need to bump the version for it.
 
-version: "0.3"
+version: "0.4"
 
 categories:
   - id: A
@@ -534,3 +534,15 @@ datasets:
     holder: other
     typical_source: Ministero dell'Istruzione e del Merito
     preferred_formats: [CSV, JSON]
+
+  - id: C12
+    category: C
+    theme: staff
+    title: Employees in the annual accounts of the public staff
+    title_it: Dipendenti nel conto annuale del personale
+    frequency: annual
+    due_after_months: 24
+    priority: medium
+    holder: other
+    typical_source: Ragioneria Generale dello Stato
+    preferred_formats: [CSV]

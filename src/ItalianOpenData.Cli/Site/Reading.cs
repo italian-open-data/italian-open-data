@@ -300,7 +300,7 @@ public sealed class Reading
         DatasetState.SectionNotFound => L.T("section not found", "sezione non trovata"),
         DatasetState.Unreadable => L.T("not readable: the site is closed", "non leggibile: il sito è chiuso"),
         DatasetState.NotApplicable => L.T("does not apply", "non applicabile"),
-        DatasetState.NoneListed => L.T("none in the national list", "nessuna nell'elenco nazionale"),
+        DatasetState.NoneListed => L.T("none in the national list", "nulla nell'elenco nazionale"),
         _ => L.T("not searched yet", "non ancora cercato"),
     };
 

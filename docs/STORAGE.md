@@ -203,6 +203,9 @@ whose site is closed included. An edition already read is not downloaded again.
 - **Population**: of ISTAT's file on the residents, by age, sex and marital status, only the total of each municipality is
   kept (`residents`): it is the figure of the site, and `municipality.population`, often an estimate, stays for the municipalities it
   does not have. Of births, deaths and moves, only that they are there (`own`, `former`).
+- **Staff**: of the annual accounts of the public staff, only how many permanent employees each municipality has at the end of
+  the year (`employees`). The bodies have a code of the accounts, so the name and the region say which municipality each is. A municipality
+  without a row can have its staff in a union of municipalities, or not have sent the figures: it is not said to have none.
 - **Votes**: the Ministry of the Interior has a ZIP file for each day of a vote, with the results of who voted then. The other
   lists have a latest edition that replaces the one before; here every day since 2019 is read once, and `edition` is the last
   one each municipality is in. Its file is `national_source.address` with that day (`20240609`) in place of the one in

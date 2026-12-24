@@ -205,7 +205,7 @@ Alongside it, pages that make everything we hold readable without opening JSON o
   everything was read and who must act; search and filters by region, outcome, dataset, reason and size;
 - **one summary page per region**: the six groups, province by province, the datasets that open and the ones missing, and
   why not the rest;
-- **one page per municipality**: its official bus timetables, its residents, pharmacies, schools, waste figures and votes from the national lists, and every dataset with its editions, its files and the result of the
+- **one page per municipality**: its official bus timetables, its residents, pharmacies, schools, employees, waste figures and votes from the national lists, and every dataset with its editions, its files and the result of the
   last check of each link; records proposed by the adapters and not yet reviewed are marked *to review*;
 - **rankings** (hidden since 2026-12-24, see milestone 6 of the [roadmap](ROADMAP.md)): the category A score of the municipalities read in full, one ranking per size
   class, where the points are lost, formats and the good examples (rules in
@@ -250,7 +250,7 @@ C# on **.NET 10 (LTS)**, published with **Native AOT** as a single `linux-x64` b
 | `iod discover` | reads the transparency sections of municipalities with an adapter and keeps what it finds as proposals |
 | `iod apply` | turns the proposals into records (`verified_by: iod-discover`); never touches what people wrote in `corrections/` |
 | `iod transit` | opens the official bus timetables of `catalog/transit-feeds.yaml` and counts stops and lines in each municipality; keeps no timetable |
-| `iod national` | opens the national lists of `catalog/national-sources.yaml` and counts what each municipality has, today residents, pharmacies, schools, waste figures and votes; keeps no list |
+| `iod national` | opens the national lists of `catalog/national-sources.yaml` and counts what each municipality has, today residents, pharmacies, schools, employees, waste figures and votes; keeps no list |
 | `iod extract` · `iod compare` | copies a few municipalities to a small database, to try something; compares two databases |
 
 AOT-safe libraries only: YamlDotNet's node model (no reflection), `System.Text.Json` source

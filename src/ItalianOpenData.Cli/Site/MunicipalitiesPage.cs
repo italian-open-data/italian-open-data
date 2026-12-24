@@ -122,7 +122,7 @@ public static class MunicipalitiesPage
             Rows(w, "sizes", sizes, s => [s, L.Size(s)]);
             Rows(w, "reasons", reasons, r => [r.Key, r.Label, Reading.Who(r.Remedy)]);
             Rows(w, "datasets", datasets, d => [d.Id, DatasetNames.Short(d)]);
-            Rows(w, "themes", themes, t => [t.Id.Length == 0 ? "none" : t.Id, t.Name, t.About ?? "", t.Optional ? "1" : "", string.Join(',', t.Places)]);
+            Rows(w, "themes", themes, t => [t.Id.Length == 0 ? "none" : t.Id, t.Name, t.About ?? "", t.Optional ? "1" : "", string.Join(',', t.Places), string.Join(',', t.Counted)]);
             Rows(w, "states", Enum.GetValues<DatasetState>(), s => [((char)s).ToString(), Reading.Label(s)]);
             w.WriteBoolean("scores", ScoreDisplay.Shown);
             w.WriteStartObject("words");
@@ -130,6 +130,7 @@ public static class MunicipalitiesPage
             w.WriteString("one", L.T("municipality", "comune"));
             w.WriteString("many", L.T("municipalities", "comuni"));
             w.WriteString("none", L.T("No municipality matches these filters.", "Nessun comune corrisponde a questi filtri."));
+            w.WriteString("national", L.T("national list", "elenco nazionale"));
             w.WriteString("mandatory", L.T("mandatory datasets found", "dati obbligatori trovati"));
             w.WriteString("tried", L.T("last try", "ultimo tentativo"));
             w.WriteString("who", L.T("who must act", "chi deve agire"));
@@ -208,9 +209,9 @@ public static class MunicipalitiesPage
         for(const r of rows)r.text=plain(r.name+' '+r.place[1]+' '+r.istat);
         const el=(tag,css,text)=>{const e=document.createElement(tag);if(css)e.className=css;if(text!==undefined)e.textContent=text;return e};
         const cell=(css,...children)=>{const td=el('td',css);td.append(...children);return td};
-        const themes=D.themes.map(t=>({id:t[0],name:t[1],about:t[2],optional:t[3]==='1',places:t[4].split(',').map(Number)}));
+        const themes=D.themes.map(t=>({id:t[0],name:t[1],about:t[2],optional:t[3]==='1',places:t[4].split(',').map(Number),counted:t[5].split(',').map(Number)}));
         // The same count as Themes.Count: "n" is looked for and not found, "/" does not apply, "0" has none in the national list, "-" was not looked for yet.
-        const tally=(r,t)=>{const s=t.places.map(p=>r.states[p]).filter(c=>!'/-0'.includes(c)),open=s.filter(c=>c==='o').length,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length;
+        const tally=(r,t)=>{const s=t.counted.map(p=>r.states[p]).filter(c=>!'/-0'.includes(c)),open=s.filter(c=>c==='o').length,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length;
         return{open,total:s.length,unknown:s.length-found-missing,nothing:!found&&!missing,css:s.length&&open===s.length?'full':open?'part':found?'closed':'none'}};
         const tile=(r,t)=>{const c=tally(r,t),b=el('button','th tile '+c.css+(t.optional?' opt':'')),i=el('i','i i-'+t.id);b.type='button';i.setAttribute('aria-hidden','true');
         b.append(i,el('b','',c.nothing?'–':t.optional?c.open:c.open+'/'+c.total));
@@ -219,8 +220,8 @@ public static class MunicipalitiesPage
         // The names are there at once, their addresses when the file of the municipality arrives.
         const files=new Map(),file=istat=>{if(!files.has(istat))files.set(istat,iod.load('../data/municipalities/'+istat+'.json.gz').then(m=>new Map(m.datasets.map(d=>[d.id,d.link]))));return files.get(istat)};
         const says=(s,l)=>{const what=l&&'owxpe'.includes(s)?[l.period==='current'?'':l.period,l.format==='HTML'?W.page:l.format==='IMAGE'?W.image:l.format].filter(Boolean).join(' · '):'';return s==='o'?'✓ '+(what||states.o):states[s]+(what?' · '+what:'')};
-        const panel=(r,t)=>{const tr=el('tr','panel'),box=el('div'),list=el('ul','rows');for(const p of t.places){const s=r.states[p],li=el('li'),text=el('span','ox'.includes(s)?s:'',says(s));li.append(el('span','name',D.datasets[p][1]),text);list.append(li);
-        file(r.istat).then(m=>{const l=m.get(D.datasets[p][0]);if(!l||!/^https?:/i.test(l.url))return;const a=el('a','',D.datasets[p][1]);a.href=l.url;a.target='_blank';a.rel='noopener noreferrer';li.firstChild.replaceWith(a);text.textContent=says(s,l)}).catch(()=>{})}
+        const panel=(r,t)=>{const tr=el('tr','panel'),box=el('div'),list=el('ul','rows');for(const p of t.places){const s=r.states[p],li=el('li'),text=el('span','ox'.includes(s)?s:'',says(s));li.append(el('span','name',D.datasets[p][1]+(t.counted.includes(p)?'':' ('+W.national+')')),text);list.append(li);
+        file(r.istat).then(m=>{const l=m.get(D.datasets[p][0]);if(!l||!/^https?:/i.test(l.url))return;const a=el('a','',li.firstChild.textContent);a.href=l.url;a.target='_blank';a.rel='noopener noreferrer';li.firstChild.replaceWith(a);text.textContent=says(s,l)}).catch(()=>{})}
         box.append(el('b','',t.name),el('small','',t.about),list);const td=el('td');td.colSpan=D.scores?5:4;td.append(box);tr.append(td);return tr};
         const line=r=>{const tr=el('tr'),a=el('a','',r.name);a.href=r.istat+'.html';const tiles=el('div','tiles');let open=null;
         for(const t of themes){const b=tile(r,t);b.addEventListener('click',()=>{const was=open;if(open){open.b.setAttribute('aria-expanded','false');open.p.remove();open=null}

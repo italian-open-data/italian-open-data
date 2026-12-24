@@ -118,7 +118,7 @@ comuni che ci bloccano.
 
 | Banca dati | Obblighi | Un programma può leggerla? (24 dicembre) |
 |---|---|---|
-| Conto annuale (SICO), Ragioneria dello Stato | Personale, costi, contratti integrativi | **Sì**, offre lo scaricamento in CSV |
+| Conto annuale (SICO), Ragioneria dello Stato | Personale, costi, contratti integrativi | **Fatto** (C12): i dipendenti 2024 di 7.698 comuni. Un file ZIP di tabelle CSV l'anno; costi, assenze e contratti integrativi sono nello stesso file |
 | BDAP / OpenBDAP, Ragioneria dello Stato | Bilanci, opere pubbliche | Pagina aperta; i dati sono da provare |
 | Patrimonio della PA, Ministero dell'economia | Società partecipate, immobili | No, risponde 403 da qui |
 | BDNCP, ANAC | Appalti | No, "Request Rejected" da qui |
@@ -146,6 +146,7 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Rifiuti urbani e differenziata (C04) | ISPRA | **Fatto**: tutti i 7.893 comuni, e i costi in 6.876 |
 | Risultati elettorali (C08) | Ministero dell'interno | **Fatto**: i voti nazionali di tutti i comuni, le ultime comunali di 6.932 |
 | Popolazione (C01) | ISTAT | **Fatto**: abitanti, nati, morti e trasferimenti di tutti i 7.894 comuni |
+| Dipendenti del comune (C12) | Ragioneria dello Stato | **Fatto**: 7.698 comuni |
 | Colonnine di ricarica | Piattaforma unica nazionale | Da provare |
 | Frane e alluvioni | ISPRA (IdroGEO) | No: il robots.txt vieta i dati |
 | Luoghi della cultura | Ministero della cultura | No: il robots.txt vieta quasi tutto |

@@ -63,7 +63,7 @@ public static class MunicipalityDetail
                 w.WriteStartObject();
                 w.WriteString("id", d.Id);
                 var lists = reading.National.Where(s => s.List.Dataset == d.Id).ToList();
-                w.WriteString("status", lists.Count > 0 ? "published" : reading.States[place] == DatasetState.NoneListed ? "not_applicable" : d.Status);
+                w.WriteString("status", lists.Count > 0 ? "published" : reading.States[place] == DatasetState.NoneListed && d.Id != NationalLists.StaffAccounts ? "not_applicable" : d.Status);
                 w.WriteString("frequency", d.Frequency);
                 w.WriteString("priority", d.Priority);
                 w.WriteString("holder", d.Holder);

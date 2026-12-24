@@ -27,6 +27,11 @@ public static class NationalReaders
             return VoteFiles.Municipalities(file).Select(m => new NationalItem("vote", m.Name, null, null, m.Name, null, null, m.Region));
         }
 
+        if (reader == NationalReader.Employees)
+        {
+            return StaffAccounts.Employees(file);
+        }
+
         if (reader is NationalReader.Residents or NationalReader.PopulationChanges)
         {
             return Population(file, reader);
@@ -190,6 +195,6 @@ public static class NationalReaders
             : null;
     }
 
-    private static int Need(CsvRows header, string column) =>
+    internal static int Need(CsvRows header, string column) =>
         header.Column(column) is >= 0 and var i ? i : throw new InvalidDataException($"the file has no column '{column}'");
 }

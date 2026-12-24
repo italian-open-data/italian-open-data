@@ -14,6 +14,7 @@ public enum NationalReader
     Votes,
     Residents,
     PopulationChanges,
+    Employees,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>

@@ -218,8 +218,10 @@ names:
   - { name: "Reggio di Calabria", into: "080063" }
   - { name: "Reggio nell'Emilia", into: "035033" }
   - { name: "Roccella Ionica", into: "080067" }
+  - { name: "Roma Capitale", into: "058091" }
   - { name: "Ronago", into: "013256" } # Uggiate con Ronago
   - { name: "Salorno sulla strada del vino", into: "021076" }
+  - { name: "San Dorligo della Valle", into: "032004" }
   - { name: "San Giovanni di Fassa", into: "022250" }
   - { name: "San Teodoro", region: "Sicilia", into: "083090" }
   - { name: "Sant'Andrea Apostolo dello Ionio", into: "079118" }
@@ -229,6 +231,7 @@ names:
   - { name: "Terzo d'Aquileia", into: "030120" }
   - { name: "Tonengo", into: "005122" } # Moransengo-Tonengo
   - { name: "Tripi - Abakainon", into: "083100" }
+  - { name: "Trodena nel Parco Naturale", into: "021102" }
   - { name: "Vallecrosia", into: "008063" }
   - { name: "Valverde", region: "Sicilia", into: "087052" }
   - { name: "Vendrogno", into: "097008" } # Bellano

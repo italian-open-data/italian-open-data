@@ -43,9 +43,13 @@ public static class NationalLists
     private const string Former = "former";
 
     private const string Residents = "residents";
+    private const string Employees = "employees";
 
     /// <summary>The municipality voted: the results of each day are in a file, with those of all who voted then.</summary>
     private const string Vote = "vote";
+
+    /// <summary>The dataset of the annual accounts of the staff: a body that is not there can have sent nothing.</summary>
+    internal const string StaffAccounts = "C12";
 
     /// <summary>The list with the days of the municipal elections.</summary>
     private const string MunicipalVotes = "votes-municipal";
@@ -53,7 +57,7 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Own, Group, Former, Vote];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, Own, Group, Former, Vote];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -107,7 +111,7 @@ public static class NationalLists
 
     /// <summary>The day of the data, or the year when they are of a whole one.</summary>
     private static string Date(Source source) => source.Counts[0].Edition is { } vote ? vote.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)
-        : source.List.DataDate is { Month: 12, Day: 31 } last && IsPerMunicipality(source)
+        : source.List.DataDate is { Month: 12, Day: 31 } last && (IsPerMunicipality(source) || source.Counts[0].Kind == Employees)
         ? last.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate:yyyy-MM-dd}");
 
     /// <summary>How many there are, for a row; nothing when the dataset is not in a national list, or when it is not something to count.</summary>
@@ -135,7 +139,9 @@ public static class NationalLists
             b.Append($"<h3>{E(DatasetNames.Short(d))}</h3>");
             if (own.Count == 0)
             {
-                b.Append($"<p class=\"empty\">{(reading.States[place] == DatasetState.NoneListed ? L.T("The national list has none in this municipality.", "L'elenco nazionale non ne ha in questo comune.")
+                b.Append($"<p class=\"empty\">{(reading.States[place] == DatasetState.NoneListed ? d.Id == StaffAccounts
+                    ? L.T("The accounts have no permanent employees of this municipality: they can be with a union of municipalities, or the figures were not sent.", "Il conto annuale non riporta dipendenti a tempo indeterminato di questo comune: possono essere nell'unione di comuni, o i dati non sono stati inviati.")
+                    : L.T("The national list has none in this municipality.", "L'elenco nazionale non ne ha in questo comune.")
                     : BornFromAnother.Contains(reading.Score.IstatCode) ? L.T("The national list has none under this name: it may still count them in the municipality this one was born from.", "L'elenco nazionale non ne ha sotto questo nome: può contarle ancora nel comune da cui questo è nato.")
                     : L.T("We could not read all the lists yet.", "Non abbiamo ancora potuto leggere tutti gli elenchi."))}</p>");
             }
@@ -232,6 +238,8 @@ public static class NationalLists
         ("dispensary", _) => L.T("dispensaries", "dispensari"),
         (Residents, true) => L.T("resident", "abitante"),
         (Residents, _) => L.T("residents", "abitanti"),
+        (Employees, true) => L.T("permanent employee", "dipendente a tempo indeterminato"),
+        (Employees, _) => L.T("permanent employees", "dipendenti a tempo indeterminato"),
         ("nursery", _) => L.T("nursery", "dell'infanzia"),
         ("primary", true) => L.T("primary", "primaria"),
         ("primary", _) => L.T("primary", "primarie"),

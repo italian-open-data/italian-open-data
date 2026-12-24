@@ -249,7 +249,7 @@ public class NationalTests
         var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
-        Assert.Equal(14, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
+        Assert.Equal(15, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
@@ -271,7 +271,7 @@ public class NationalTests
     private static SitePages.Inputs Inputs(string istat, string region, params NationalSourceState[] lists)
     {
         DatasetScore Held(string id, string title) => new() { Id = id, Category = "C", Title = title, Priority = "medium", Frequency = "current", Holder = "other", Status = "to_verify" };
-        var m = new MunicipalityScore { IstatCode = istat, Name = "Uno", Province = "Torino", Region = region, SizeClass = "small", Datasets = [Held("C10", "Pharmacies"), Held("C11", "Schools")] };
+        var m = new MunicipalityScore { IstatCode = istat, Name = "Uno", Province = "Torino", Region = region, SizeClass = "small", Datasets = [Held("C10", "Pharmacies"), Held("C11", "Schools"), .. lists.Any(l => l.Dataset == "C12") ? [Held("C12", "Employees")] : Array.Empty<DatasetScore>()] };
         return new SitePages.Inputs(
             new ScoresFile { MethodVersion = "0.2", CatalogVersion = "0.3", GeneratedAt = Now, ReferenceDate = Today, Municipalities = [m] },
             Repository: null, new StateFile(), Survey: null, Discoveries: null, Platforms: null, RepositoryUrl: null, National: new NationalFile { Sources = [.. lists] });
@@ -280,6 +280,45 @@ public class NationalTests
     private static string States(SitePages.Inputs input) => string.Concat(input.Scores.Municipalities.Select(m => string.Concat(input.Readings[m.IstatCode].States.Select(s => (char)s))));
 
     private static string Page(SitePages.Inputs input) => SitePages.Municipality(input, input.Scores.Municipalities[0]);
+
+    private const string Bodies = "\uFEFFANNO;CODI_TIPO_ISTITUZIONE;DESC_TIPO_ISTITUZIONE;CODI_ISTITUZIONE;DESC_ISTITUZIONE;CODI_FISCALE\n2024;C;COMUNI;1;COMUNE DI UNO;1\n2024;C;COMUNI;2;COMUNE DI DUE - GEMEINDE ZWEI;2\n"
+        + "2024;C;COMUNI;3;COMUNE DI TRE;3\n2024;C;COMUNI;4;COMUNE DI UGUALE;4\n2024;C;COMUNI;5;COMUNE DI LIVO;5\n2024;CV;CONSERVATORIO;6;\"CONSERVATORIO \"\"X\"\" - UNO\";6\n2024;C;COMUNI;7;COMUNE DI ALTROVE;7";
+
+    private const string BodyRegions = "ANNO;CODI_CATASTALE;DESC_CODICE_CATASTALE;CODI_PROVINCIA;DESC_PROVINCIA;CODI_REGIONE;DESC_REGIONE\n2024;A001;UNO;TO;TORINO;R1;PIEMONTE\n2024;A003;TRE;TO;TORINO;R1;PIEMONTE\n2024;B001;UGUALE;CO;COMO;R2;LOMBARDIA";
+
+    private static byte[] Accounts(string staff) => Zip(("2024/OCCUPAZIONE_2024.CSV", "not opened"u8.ToArray()), ("2024/TipoIstituzione_Istituzione_2024.CSV", Encoding.UTF8.GetBytes(Bodies)),
+        ("2024/RegioneProvinciaCatasto_2024.CSV", Encoding.UTF8.GetBytes(BodyRegions)), ("2024/DISTRIBUZIONE_GEOGRAFICA_COMPARTO_2024.CSV", Encoding.UTF8.GetBytes("REGIONE;ISTITUZIONE;CONTRATTO;CATEGORIA;QUALIFICA;UOMINI;DONNE\n" + staff)));
+
+    [Fact]
+    public void The_employees_of_a_municipality_are_found_by_its_name_and_region()
+    {
+        var (counts, items, elsewhere) = Count(NationalReader.Employees, Accounts("R1;C1;RALN;IR;0IR000;2;3\nR1;C1;RALN;EQ;0FZEQF;1;0\nR1;C2;RALN;IR;0IR000;4;0\nR1;C3;RALN;IR;0IR000;0;1\nR2;C4;RALN;IR;0IR000;7;\nR2;C5;RALN;IR;0IR000;1;1\nR1;CV6;AFAM;X;X;90;90\nR1;C7;RALN;IR;0IR000;1;0"));
+        Assert.Equal([new("001001", "employees", 6), new("001002", "employees", 5), new("017001", "employees", 9)], counts); // 001003 merged into 001002, and in 017001 Uguale and Livo of Lombardy
+        Assert.Equal((6, 1), (items, elsewhere));
+        Assert.Empty(Count(NationalReader.Employees, Accounts("R1;C1;RALN;IR;0IR000;0;0")).Counts);
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Employees, Accounts("R1;C1;RALN;IR;0IR000;many;0")));
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Employees, Zip(("a.csv", "nothing"u8.ToArray()))));
+    }
+
+    [Theory]
+    [InlineData("COMUNE DI UNO", "UNO")]
+    [InlineData("COMUNE  DI  UNO ", "UNO")]
+    [InlineData("COMUNE DI DIANO MARINA", "DIANO MARINA")]
+    [InlineData("COMUNE DIANO MARINA", "DIANO MARINA")]
+    [InlineData("COMUNE DI CHIENES - GEMEINDE KIENS", "CHIENES")]
+    [InlineData("ROMA CAPITALE", "ROMA CAPITALE")]
+    public void The_name_of_a_municipality_is_taken_from_the_one_of_the_body(string body, string name) => Assert.Equal(name, StaffAccounts.Name(body));
+
+    [Fact]
+    public void A_municipality_shows_its_employees_and_the_year_they_are_of()
+    {
+        var there = List("staff-accounts", "C12", read: true, new NationalCount("001001", "employees", 1500)) with { DataDate = new DateOnly(2025, 12, 31) };
+        Assert.Contains("<b>1,500</b> permanent employees</p><p>Ministry, data of 2025 ·", Page(Inputs("001001", there)), StringComparison.Ordinal);
+
+        var absent = Inputs("001001", List("staff-accounts", "C12", read: true)); // it can have not sent them: we do not say it has none
+        Assert.Contains("or the figures were not sent", Page(absent), StringComparison.Ordinal);
+        Assert.Contains("\"id\":\"C12\",\"status\":\"to_verify\"", Encoding.UTF8.GetString(MunicipalityDetail.Json(absent, absent.Scores.Municipalities[0])), StringComparison.Ordinal);
+    }
 
     [Fact]
     public void A_municipality_shows_how_many_there_are_and_who_says_so()

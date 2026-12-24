@@ -7,7 +7,11 @@ namespace ItalianOpenData.Site;
 
 /// <summary>A theme with the datasets it holds, as places in the list of the datasets of a municipality.</summary>
 /// <param name="Optional">None of its datasets is mandatory: published by choice, so nobody is behind for not having them.</param>
-public sealed record Theme(string Id, string Name, string? About, bool Optional, IReadOnlyList<int> Places);
+/// <param name="Own">In a theme with something mandatory, the places of what the municipality itself publishes: only those count, and what a national list adds is shown beside them. Null: all.</param>
+public sealed record Theme(string Id, string Name, string? About, bool Optional, IReadOnlyList<int> Places, IReadOnlyList<int>? Own = null)
+{
+    public IReadOnlyList<int> Counted => Own ?? Places;
+}
 
 /// <summary>How much of a theme a municipality has.</summary>
 /// <param name="Open">Datasets with a file that opens.</param>
@@ -52,14 +56,15 @@ public static class Themes
         return known.Select(t => (t.Id, Name: L.It ? t.NameIt ?? t.Name : t.Name, About: L.It ? t.AboutIt ?? t.About : t.About))
             .Append(("", L.T("Datasets", "Dati"), null))
             .Where(t => places.Contains(t.Id))
-            .Select(t => new Theme(t.Id, t.Name, t.About, !places[t.Id].Any(x => DatasetNames.IsMandatory(x.Dataset)), places[t.Id].Select(x => x.Place).ToList()))
+            .Select(t => new Theme(t.Id, t.Name, t.About, !places[t.Id].Any(x => DatasetNames.IsMandatory(x.Dataset)), places[t.Id].Select(x => x.Place).ToList(),
+                places[t.Id].Any(x => DatasetNames.IsMandatory(x.Dataset)) ? places[t.Id].Where(x => x.Dataset.Holder == "municipality").Select(x => x.Place).ToList() : null))
             .ToList();
     }
 
     /// <summary>What does not apply, was not looked for yet (new in the catalog) or is none according to a national list is left out: it would look like something the municipality does not publish.</summary>
     public static ThemeCount Count(Theme theme, IReadOnlyList<DatasetState> states)
     {
-        var own = theme.Places.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed)).ToList();
+        var own = theme.Counted.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed)).ToList();
         var found = own.Count(IsFound);
         var missing = own.Count(s => s == DatasetState.Missing);
         return new ThemeCount(own.Count(s => s == DatasetState.Available), own.Count, own.Count - found - missing, found > 0, missing > 0);
