@@ -88,8 +88,8 @@ public static class SitePages
             var seen = access.SurveyedAt is { } at ? at.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) : "?";
             b.Append($"<section class=\"card\"><p><span class=\"badge st-unreadable\">{E(L.T("closed to robots", "chiuso ai robot"))}</span> ");
             b.Append(E(L.T(
-                $"On {seen}, {L.AccessScope(access.Scope)} of this municipality could not be read by a program: {L.AccessReason(access.Reason)}. Data that a program cannot read cannot be reused, so every dataset nobody could research here scores 0 (method v0.2).",
-                $"Il {seen} {L.AccessScope(access.Scope)} di questo comune non era leggibile da un programma: {L.AccessReason(access.Reason)}. Un dato che un programma non può leggere non si può riusare, quindi ogni dato che qui nessuno ha potuto censire vale 0 (metodo v0.2).")));
+                $"On {seen}, {L.AccessScope(access.Scope)} of this municipality could not be read by a program: {L.AccessReason(access.Reason)}. Data that a program cannot read cannot be reused, and nobody could look for the datasets here.",
+                $"Il {seen} {L.AccessScope(access.Scope)} di questo comune non era leggibile da un programma: {L.AccessReason(access.Reason)}. Un dato che un programma non può leggere non si può riusare, e qui nessuno ha potuto cercare i dati.")));
             if (access.Problem is not null)
             {
                 b.Append($" <small class=\"sub\">{E(access.Problem)}</small>");
@@ -109,8 +109,12 @@ public static class SitePages
         ReadingCard(b, input, m);
 
         b.Append("<div class=\"kpis\">");
-        Kpi(b, L.T("Publication index", "Indice di pubblicazione"), Index(m.PublicationIndex), L.T("0–100, datasets the municipality is responsible for", "0–100, dati di cui il comune è responsabile"));
-        Kpi(b, L.T("Coverage index", "Indice di copertura"), Pct(m.CoverageIndex), L.T("researched datasets findable somewhere", "dati censiti reperibili da qualche parte"));
+        if (ScoreDisplay.Shown)
+        {
+            Kpi(b, L.T("Publication index", "Indice di pubblicazione"), Index(m.PublicationIndex), L.T("0–100, datasets the municipality is responsible for", "0–100, dati di cui il comune è responsabile"));
+            Kpi(b, L.T("Coverage index", "Indice di copertura"), Pct(m.CoverageIndex), L.T("researched datasets findable somewhere", "dati censiti reperibili da qualche parte"));
+        }
+
         Kpi(b, L.T("Census", "Censimento"), Pct(m.CensusProgress), L.T($"{m.DatasetsTotal - m.ToVerify} of {m.DatasetsTotal} datasets researched", $"{m.DatasetsTotal - m.ToVerify} dati su {m.DatasetsTotal} censiti"));
         Kpi(b, L.T("Working links", "Link funzionanti"), $"{m.LinksWorking} / {m.LinksTotal}", L.T("at the last check", "all'ultimo controllo"));
         b.Append("</div>");
@@ -134,7 +138,7 @@ public static class SitePages
             b.Append($"<section class=\"card\"><h2>{L.T("What is missing and how to fix it", "Cosa manca e come rimediare")}</h2>");
             foreach (var d in todo)
             {
-                b.Append(CultureInfo.InvariantCulture, $"<p><b>{E(d.Id)} · {E(Title(d))}</b> <small class=\"sub\">{L.T($"score {Index(d.Score)}, {L.Priority(d.Priority)} priority", $"punteggio {Index(d.Score)}, priorità {L.Priority(d.Priority)}")}</small></p><ul>");
+                b.Append(CultureInfo.InvariantCulture, $"<p><b>{E(d.Id)} · {E(Title(d))}</b> <small class=\"sub\">{(ScoreDisplay.Shown ? $"{L.T("score", "punteggio")} {Index(d.Score)}, " : "")}{L.T($"{L.Priority(d.Priority)} priority", $"priorità {L.Priority(d.Priority)}")}</small></p><ul>");
                 foreach (var action in d.Actions)
                 {
                     b.Append("<li>").Append(E(L.Action(action, d))).Append("</li>");
@@ -158,7 +162,7 @@ public static class SitePages
                 b.Append($"<span class=\"badge st-machine\">{L.T("to review", "da rivedere")}</span>");
             }
 
-            if (d.Score is not null)
+            if (ScoreDisplay.Shown && d.Score is not null)
             {
                 b.Append(CultureInfo.InvariantCulture, $" <small class=\"sub\">{L.T("score", "punteggio")} {Index(d.Score)}</small>");
             }
@@ -415,8 +419,8 @@ public static class SitePages
 
         b.Append("</tbody></table></div>");
         b.Append(L.T(
-            "<p class=\"note\">Sites whose robots.txt forbids automated access are reported, never read: we do not try to get around it. \"Unreachable\" sites may only refuse connections from cloud servers. Either way, a program cannot read them, and their data score 0.</p></section>",
-            "<p class=\"note\">I siti il cui robots.txt vieta l'accesso automatico vengono segnalati, mai letti: non proviamo ad aggirarlo. I siti \"irraggiungibili\" potrebbero rifiutare solo le connessioni dai server cloud. In ogni caso un programma non può leggerli, e i loro dati valgono 0.</p></section>"));
+            "<p class=\"note\">Sites whose robots.txt forbids automated access are reported, never read: we do not try to get around it. \"Unreachable\" sites may only refuse connections from cloud servers. Either way, a program cannot read them, and nobody can reuse their data automatically.</p></section>",
+            "<p class=\"note\">I siti il cui robots.txt vieta l'accesso automatico vengono segnalati, mai letti: non proviamo ad aggirarlo. I siti \"irraggiungibili\" potrebbero rifiutare solo le connessioni dai server cloud. In ogni caso un programma non può leggerli, e nessuno può riusare i loro dati in automatico.</p></section>"));
         SiteLayout.Close(b);
         return b.ToString();
     }

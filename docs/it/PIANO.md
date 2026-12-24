@@ -201,12 +201,9 @@ interesse generale, senza dover leggere le schede una per una:
 - quanti comuni riusciamo a leggere, in sei gruppi che insieme li contano tutti: letti per intero, letti in parte,
   quasi nulla, ci bloccano, non rispondono, non ancora letti;
 - in quanti comuni si apre ogni dato, con la sua icona;
-- i tre comuni e le tre regioni con il punteggio più alto e più basso (regole in
-  [METODOLOGIA.md](METODOLOGIA.md#classifiche));
 - quanto sono riutilizzabili i dati: i link funzionanti per formato realmente trovato;
 - lo stato dei link: esito dell'ultimo controllo;
 - i dati che mancano più spesso;
-- l'andamento dell'Indice di Pubblicazione nel tempo;
 - i dati scaricabili: `aggregates.json` e `survey.json`; punteggi, storia, link e scoperte sono collegati nel
   repository, dove sono divisi per provincia o per giorno (nessun file dell'indice può superare i 100 MB di
   GitHub, né il sito l'1 GB di GitHub Pages) (CC BY 4.0).
@@ -217,7 +214,7 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
   tutto e chi deve agire; ricerca e filtri per regione, esito, dato, motivo e dimensione;
 - **una pagina per comune**: ogni dataset con le sue edizioni, i file e l'esito dell'ultimo controllo
   di ogni link; le schede proposte dagli adattatori e non ancora riviste sono segnate *to review*;
-- **le classifiche**: il punteggio di categoria A dei comuni letti per intero, una classifica per
+- **le classifiche** (nascoste dal 2026-12-24, vedi traguardo 6 della [roadmap](ROADMAP.md)): il punteggio di categoria A dei comuni letti per intero, una classifica per
   classe dimensionale, dove si perdono i punti, i formati e i buoni esempi (regole in
   [METODOLOGIA.md](METODOLOGIA.md#classifiche));
 - **il censimento delle piattaforme**, con un filtro;

@@ -6,7 +6,7 @@ namespace ItalianOpenData.Site;
 
 /// <summary>
 /// The top of the main page, to understand at a glance: how many municipalities we could read, which data they have,
-/// and the highest and lowest municipalities and regions.
+/// and, when <see cref="ScoreDisplay"/> allows it, the highest and lowest municipalities and regions.
 /// </summary>
 public static class Overview
 {
@@ -28,7 +28,10 @@ public static class Overview
 
         Groups(b, readings);
         Datasets(b, readings);
-        Podiums(b, input, readings);
+        if (ScoreDisplay.Shown)
+        {
+            Podiums(b, input, readings);
+        }
     }
 
     private static void Groups(StringBuilder b, List<Reading> readings)

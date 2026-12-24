@@ -36,17 +36,25 @@ public static class MunicipalitiesPage
         var reasons = readings.SelectMany(r => r.Reasons).DistinctBy(r => (r.Key, r.Remedy)).OrderBy(r => r.Label, StringComparer.Ordinal).ToList();
         Select(b, "why", L.T("Reason", "Motivo"), reasons.DistinctBy(r => r.Key).Select(r => (r.Key, r.Label)));
         Select(b, "size", L.T("Size", "Dimensione"), new[] { "small", "medium", "large" }.Select(s => (s, L.Size(s))));
-        b.Append($"<label>{L.T("Order", "Ordine")}<select name=\"sort\"><option value=\"\">{L.T("by name", "per nome")}</option><option value=\"found\">{L.T("most data first", "prima chi ha più dati")}</option><option value=\"score\">{L.T("highest score first", "prima il punteggio più alto")}</option></select></label>");
+        b.Append($"<label>{L.T("Order", "Ordine")}<select name=\"sort\"><option value=\"\">{L.T("by name", "per nome")}</option><option value=\"found\">{L.T("most data first", "prima chi ha più dati")}</option>{(ScoreDisplay.Shown ? $"<option value=\"score\">{L.T("highest score first", "prima il punteggio più alto")}</option>" : "")}</select></label>");
         b.Append("</form>");
 
         Legend(b);
         b.Append("<p class=\"count\" id=\"count\" aria-live=\"polite\"></p>");
-        b.Append($"<table class=\"list\" id=\"list\"><thead><tr><th>{L.T("Municipality", "Comune")}</th><th>{L.T("Data available", "Dati disponibili")}</th><th>{L.T("Outcome and reason", "Esito e motivo")}</th><th class=\"num\">{L.T("Files that open", "File che si aprono")}</th><th class=\"num\">{L.T("Score", "Punteggio")}</th></tr></thead><tbody></tbody></table>");
+        b.Append($"<table class=\"list\" id=\"list\"><thead><tr><th>{L.T("Municipality", "Comune")}</th><th>{L.T("Data available", "Dati disponibili")}</th><th>{L.T("Outcome and reason", "Esito e motivo")}</th><th class=\"num\">{L.T("Files that open", "File che si aprono")}</th>{(ScoreDisplay.Shown ? $"<th class=\"num\">{L.T("Score", "Punteggio")}</th>" : "")}</tr></thead><tbody></tbody></table>");
         b.Append($"<p><button type=\"button\" id=\"more\" hidden>{L.T("Show more", "Mostra altri")}</button></p>");
         b.Append($"<noscript><p class=\"empty\">{L.T("This list needs JavaScript. The same data are in the database", "Questo elenco ha bisogno di JavaScript. Gli stessi dati sono nel database")}: {SiteGenerator.DatabaseLink(input.RepositoryUrl)}.</p></noscript>");
+        b.Append("<p class=\"note\">");
+        if (ScoreDisplay.Shown)
+        {
+            b.Append(L.T(
+                "<b>Score</b>: 0–100, over the 12 mandatory datasets, shown only for the municipalities in the <a href=\"../rankings.html\">rankings</a>. ",
+                "<b>Punteggio</b>: da 0 a 100, sui 12 dati obbligatori, solo per i comuni in <a href=\"../rankings.html\">classifica</a>. "));
+        }
+
         b.Append(L.T(
-            "<p class=\"note\"><b>Score</b>: 0–100, over the 12 mandatory datasets, shown only for the municipalities in the <a href=\"../rankings.html\">rankings</a>. Transport, waste, parking and the other local services are not searched automatically yet: their icon appears where a person found them.</p></section>",
-            "<p class=\"note\"><b>Punteggio</b>: da 0 a 100, sui 12 dati obbligatori, solo per i comuni in <a href=\"../rankings.html\">classifica</a>. Trasporti, rifiuti, parcheggi e gli altri servizi locali non sono ancora cercati in automatico: la loro icona compare dove li ha trovati una persona.</p></section>"));
+            "Transport, waste, parking and the other local services are not searched automatically yet: their icon appears where a person found them.</p></section>",
+            "Trasporti, rifiuti, parcheggi e gli altri servizi locali non sono ancora cercati in automatico: la loro icona compare dove li ha trovati una persona.</p></section>"));
 
         b.Append("<script type=\"application/json\" id=\"data\">").Append(Data(readings, datasets, reasons)).Append("</script>");
         b.Append("<script>\n").Append(Script).Append("\n</script>");
@@ -99,6 +107,7 @@ public static class MunicipalitiesPage
             Rows(w, "reasons", reasons, r => [r.Key, r.Label, Reading.Who(r.Remedy)]);
             Rows(w, "datasets", datasets, d => [d.Id, DatasetIcons.Short(d.Id, SitePages.Title(d)), SitePages.Title(d), d.Category]);
             Rows(w, "states", Enum.GetValues<DatasetState>(), s => [((char)s).ToString(), Reading.Label(s)]);
+            w.WriteBoolean("scores", ScoreDisplay.Shown);
             w.WriteStartObject("words");
             w.WriteString("of", L.T("of", "su"));
             w.WriteString("one", L.T("municipality", "comune"));
@@ -136,7 +145,7 @@ public static class MunicipalitiesPage
 
                 w.WriteEndArray();
                 w.WriteStringValue(r.At?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) ?? "");
-                if (r.InRankings)
+                if (ScoreDisplay.Shown && r.InRankings)
                 {
                     w.WriteNumberValue(r.CategoryScore!.Value);
                 }
@@ -211,7 +220,7 @@ public static class MunicipalitiesPage
         const outcome=cell('outcome',badge);for(const w of r.why){const s=el('small','why',w[1]);s.dataset.tip=W.who+': '+w[2];outcome.append(s)}
         const files=cell('num files',!r.links||!r.working&&r.why.some(w=>w[0]==='unchecked')?'–':number.format(r.working)+' / '+number.format(r.links));
         const points=cell('num points',r.score===null?'–':score.format(r.score));
-        tr.append(cell('name',a,el('small','',r.place[1]+' · '+r.size[1])),data,outcome,files,points);return tr};
+        tr.append(cell('name',a,el('small','',r.place[1]+' · '+r.size[1])),data,outcome,files);if(D.scores)tr.append(points);return tr};
         let found=[],shown=0;
         const show=()=>{body.append(...found.slice(shown,shown+STEP).map(line));shown=Math.min(shown+STEP,found.length);more.hidden=shown>=found.length};
         const sorts={found:(a,b)=>b.found-a.found||b.working-a.working,score:(a,b)=>(b.score??-1)-(a.score??-1)};

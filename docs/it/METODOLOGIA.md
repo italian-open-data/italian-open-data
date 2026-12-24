@@ -4,6 +4,10 @@
 > Il codice che la applica è [`Scorer.cs`](../../src/ItalianOpenData.Cli/Scoring/Scorer.cs).
 > Ogni modifica al metodo ne cambia la versione, e ogni punteggio pubblicato indica la versione usata.
 
+> **Messo da parte dal 2026-12-24.** Non ci sono ancora abbastanza dati per un punteggio che abbia senso: il sito non
+> mostra punteggi né classifiche finché non ci sarà un metodo nuovo (traguardo 6 della [roadmap](ROADMAP.md)). Il
+> programma calcola ancora i punteggi descritti qui, che restano nel database.
+
 ## Principi
 
 1. **Misurare ciò che vive il cittadino**: il dato si trova, si apre, si riusa, è aggiornato?

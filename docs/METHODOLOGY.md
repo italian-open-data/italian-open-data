@@ -4,6 +4,10 @@
 > The code that implements this document is [`Scorer.cs`](../src/ItalianOpenData.Cli/Scoring/Scorer.cs).
 > Any change to the method bumps its version; every published score states the version used.
 
+> **Set aside since 2026-12-24.** There are not enough data yet for a score that makes sense: the site shows no scores and
+> no rankings until there is a new method (milestone 6 of the [roadmap](ROADMAP.md)). The program still computes the
+> scores described here, and they are in the database.
+
 ## Principles
 
 1. **Measure what citizens experience**: can the data be found, opened, reused, and is it up to date?

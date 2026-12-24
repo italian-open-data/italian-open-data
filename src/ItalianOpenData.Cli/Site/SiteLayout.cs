@@ -11,7 +11,7 @@ public static class SiteLayout
     [
         ("index.html", L.T("Overview", "Panoramica")),
         ("municipalities/index.html", L.T("Municipalities", "Comuni")),
-        ("rankings.html", L.T("Rankings", "Classifiche")),
+        .. ScoreDisplay.Shown ? [("rankings.html", L.T("Rankings", "Classifiche"))] : Array.Empty<(string, string)>(),
         ("survey.html", L.T("Platform survey", "Piattaforme")),
         ("discoveries.html", L.T("Discoveries", "Scoperte")),
         ("links.html", L.T("Broken links", "Link rotti")),

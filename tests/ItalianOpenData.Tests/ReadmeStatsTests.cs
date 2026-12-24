@@ -70,6 +70,7 @@ public class ReadmeStatsTests
         var block = ReadmeStats.Block(Sample(), null, null, "it");
         Assert.Contains("**33,3 %**", block, StringComparison.Ordinal);
         Assert.Contains("site/it/index.html", block, StringComparison.Ordinal);
-        Assert.Contains("(site/it/rankings.html)", block, StringComparison.Ordinal);
+        Assert.Contains("(site/it/municipalities/)", block, StringComparison.Ordinal);
+        Assert.DoesNotContain("rankings", block, StringComparison.Ordinal); // set aside, with the scores
     }
 }

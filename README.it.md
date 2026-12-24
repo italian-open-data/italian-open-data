@@ -13,7 +13,7 @@ quella traccia, in modo aperto:
 - per ogni comune, **una scheda per ogni dato**: dove si trova, quali edizioni esistono, in che formato;
 - un **controllo automatico** di ogni link, almeno una volta a settimana: funziona? il contenuto è cambiato? che
   formato ha davvero il file? è un PDF scansionato, o una pagina web al posto del file?
-- un **punteggio trasparente** per ogni comune, con le azioni concrete per migliorarlo;
+- per ogni comune, **che cosa manca e perché**, con le azioni concrete per rimediare;
 - una **pagina pubblica di statistiche** con i dati aggregati, e tutti i dati grezzi come open data.
 
 **Indicizziamo, non copiamo**: i dati restano alla loro fonte ufficiale. Conserviamo le

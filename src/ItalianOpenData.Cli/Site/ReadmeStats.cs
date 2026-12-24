@@ -34,7 +34,8 @@ public static class ReadmeStats
         string Folder,
         string Closed,
         string ClosedDetail,
-        string Everyone);
+        string Everyone,
+        string Rankings);
 
     private static readonly Labels English = new(
         '.',
@@ -56,8 +57,9 @@ public static class ReadmeStats
         "📊 The statistics page is published on GitHub Pages by the update run (local build: `site/index.html`).",
         "",
         "Closed to robots",
-        "their website or Amministrazione trasparente cannot be read by a program: their data score 0",
-        "🏛️ **[Every municipality]({0})**, with its page: what it publishes, what is missing and how to fix it. 🏆 **[Rankings]({1})**: category A only, same size, full research only.");
+        "their website or Amministrazione trasparente cannot be read by a program",
+        "🏛️ **[Every municipality]({0})**, with its page: what it publishes, what is missing and how to fix it.",
+        " 🏆 **[Rankings]({0})**: category A only, same size, read in full only.");
 
     private static readonly Labels Italian = new(
         ',',
@@ -79,8 +81,9 @@ public static class ReadmeStats
         "📊 La pagina delle statistiche è pubblicata su GitHub Pages dal giro di aggiornamento (copia locale: `site/it/index.html`).",
         "it/",
         "Chiusi ai robot",
-        "il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0",
-        "🏛️ **[Tutti i comuni]({0})**, ognuno con la sua pagina: che cosa pubblica, che cosa manca e come rimediare. 🏆 **[Classifiche]({1})**: solo categoria A, stessa dimensione, solo comuni censiti per intero.");
+        "il sito o l'Amministrazione trasparente non è leggibile da un programma",
+        "🏛️ **[Tutti i comuni]({0})**, ognuno con la sua pagina: che cosa pubblica, che cosa manca e come rimediare.",
+        " 🏆 **[Classifiche]({0})**: solo categoria A, stessa dimensione, solo comuni letti per intero.");
 
     /// <summary>Rewrites the block in each README that has the markers; returns the files changed.</summary>
     public static IReadOnlyList<string> Update(string root, Aggregates aggregates, SurveyFile? survey, string? siteUrl)
@@ -169,7 +172,7 @@ public static class ReadmeStats
         var sb = new StringBuilder();
         sb.Append("## ").Append(l.Heading).Append('\n');
         sb.Append('\n');
-        sb.Append(CultureInfo.InvariantCulture, $"*{l.Updated} {a.ReferenceDate:yyyy-MM-dd} · {l.Method} v{a.MethodVersion}*\n");
+        sb.Append(CultureInfo.InvariantCulture, $"*{l.Updated} {a.ReferenceDate:yyyy-MM-dd}{(ScoreDisplay.Shown ? $" · {l.Method} v{a.MethodVersion}" : "")}*\n");
         sb.Append('\n');
         sb.Append("| | |\n|---|---:|\n");
         sb.Append(CultureInfo.InvariantCulture, $"| {l.Municipalities} | **{a.Municipalities}** |\n");
@@ -193,7 +196,13 @@ public static class ReadmeStats
 
         var pages = siteUrl is null ? $"site/{l.Folder}" : $"{siteUrl.TrimEnd('/')}/{l.Folder}";
         sb.Append(siteUrl is null ? l.SiteLocal : string.Format(CultureInfo.InvariantCulture, l.SiteLink, pages)).Append("\n\n");
-        sb.Append(string.Format(CultureInfo.InvariantCulture, l.Everyone, $"{pages}municipalities/", $"{pages}rankings.html")).Append('\n');
+        sb.Append(string.Format(CultureInfo.InvariantCulture, l.Everyone, $"{pages}municipalities/"));
+        if (ScoreDisplay.Shown)
+        {
+            sb.Append(string.Format(CultureInfo.InvariantCulture, l.Rankings, $"{pages}rankings.html"));
+        }
+
+        sb.Append('\n');
         return sb.ToString();
     }
 }

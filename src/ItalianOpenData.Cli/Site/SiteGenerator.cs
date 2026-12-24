@@ -71,7 +71,7 @@ public static class SiteGenerator
                 Save(folder + SitePages.MunicipalityFile(m.IstatCode), SitePages.Municipality(input, m));
             }
 
-            Save(folder + "rankings.html", RankingsPage.Page(input));
+            Save(folder + "rankings.html", ScoreDisplay.Shown ? RankingsPage.Page(input) : ScoreDisplay.SuspendedPage());
             Save(folder + "survey.html", SitePages.Survey(input));
             Save(folder + "discoveries.html", SitePages.Discoveries(input, input.Repository?.Catalog));
             Save(folder + "links.html", SitePages.Links(input));
@@ -179,7 +179,7 @@ public static class SiteGenerator
         b.Append("</section>");
 
         // Trend
-        if (a.PublicationIndexHistory.Count > 0)
+        if (ScoreDisplay.Shown && a.PublicationIndexHistory.Count > 0)
         {
             b.Append($"<section class=\"card\"><h2>{L.T("Publication index over time", "Indice di pubblicazione nel tempo")}</h2>");
             TrendChart(b, a);
@@ -189,14 +189,14 @@ public static class SiteGenerator
         // Data and footer
         b.Append($"<section class=\"card\"><h2>{L.T("Download the data", "Scarica i dati")}</h2><p>{L.T("Everything on this page is open data (CC BY 4.0):", "Tutto ciò che è in questa pagina è un dato aperto (CC BY 4.0):")}</p><ul>");
         b.Append($"<li><a href=\"{data}aggregates.json\">aggregates.json</a> — {L.T("the statistics on this page", "le statistiche di questa pagina")}</li>");
-        b.Append($"<li>{DatabaseLink(repositoryUrl)} — {L.T("the whole index, for any SQLite program: records, scores and their history, the last check of every link, what was found in every section", "tutto l'indice, per qualsiasi programma per SQLite: schede, punteggi e la loro storia, l'ultimo controllo di ogni link, cosa è stato trovato in ogni sezione")}</li>");
+        b.Append($"<li>{DatabaseLink(repositoryUrl)} — {L.T("the whole index, for any SQLite program: records, the last check of every link, what was found in every section", "tutto l'indice, per qualsiasi programma per SQLite: schede, l'ultimo controllo di ogni link, cosa è stato trovato in ogni sezione")}</li>");
         b.Append($"<li><a href=\"{data}survey.json\">survey.json</a> — {L.T("the platform of every municipality", "la piattaforma di ogni comune")} (<a href=\"survey.html\">{L.T("as a page", "come pagina")}</a>)</li>");
         if (repositoryUrl is not null)
         {
             b.Append($"<li><a href=\"{E(repositoryUrl)}\">{L.T("The repository", "Il repository")}</a> — {L.T("the catalog, the corrections of people and the source code", "il catalogo, le correzioni delle persone e il codice sorgente")}</li>");
         }
 
-        b.Append($"</ul><p class=\"note\">{L.T("Scoring method", "Metodo di punteggio")} v{E(a.MethodVersion)} · {L.T("catalog", "catalogo")} v{E(a.CatalogVersion)} · {L.T("reference date", "data di riferimento")} {a.ReferenceDate:yyyy-MM-dd} · {L.T("links checked", "link controllati")} {checkedAt}</p></section>");
+        b.Append($"</ul><p class=\"note\">{(ScoreDisplay.Shown ? $"{L.T("Scoring method", "Metodo di punteggio")} v{E(a.MethodVersion)} · " : "")}{L.T("catalog", "catalogo")} v{E(a.CatalogVersion)} · {L.T("reference date", "data di riferimento")} {a.ReferenceDate:yyyy-MM-dd} · {L.T("links checked", "link controllati")} {checkedAt}</p></section>");
         SiteLayout.Close(b);
         return b.ToString();
     }

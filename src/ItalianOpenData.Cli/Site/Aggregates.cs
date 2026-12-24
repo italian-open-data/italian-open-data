@@ -104,10 +104,10 @@ public sealed class Aggregates
             .Take(10));
 
         aggregates.MunicipalityScores.AddRange(scores.Municipalities.Select(m => new MunicipalitySummary(
-            m.IstatCode, m.Name, m.Province, m.SizeClass, m.PublicationIndex, m.CoverageIndex, m.CensusProgress, m.LinksWorking, m.LinksTotal, m.Access)));
+            m.IstatCode, m.Name, m.Province, m.SizeClass, ScoreDisplay.Shown ? m.PublicationIndex : null, ScoreDisplay.Shown ? m.CoverageIndex : null, m.CensusProgress, m.LinksWorking, m.LinksTotal, m.Access)));
 
         // The trend chart is drawn only for a few municipalities: past that, the history is not read at all.
-        if (scores.Municipalities.Count <= MaxTrendMunicipalities && history is not null)
+        if (ScoreDisplay.Shown && scores.Municipalities.Count <= MaxTrendMunicipalities && history is not null)
         {
             aggregates.PublicationIndexHistory.AddRange(history());
         }

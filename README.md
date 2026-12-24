@@ -13,7 +13,7 @@ track, in the open:
 - for each municipality, a **record per dataset**: where it is, which editions exist, in which format;
 - an **automatic check** of every link, at least once a week: does it work, did the content change, what format
   is the file really, is it a scanned PDF or a page served in place of the file;
-- a **transparent score** per municipality, with the concrete actions that would raise it;
+- for each municipality, **what is missing and why**, with the concrete actions that would fix it;
 - a **public statistics page** with aggregate figures, and all the raw data as open data.
 
 We **index, we don't copy**: data stays at its official source. We store descriptions, check results

@@ -130,7 +130,16 @@ public class ReadingTests
         string Home(params string[] confirmed)
         {
             var b = new StringBuilder();
-            Overview.Write(b, Inputs(confirmed.ToHashSet(StringComparer.Ordinal), towns));
+            ScoreDisplay.Set(true);
+            try
+            {
+                Overview.Write(b, Inputs(confirmed.ToHashSet(StringComparer.Ordinal), towns));
+            }
+            finally
+            {
+                ScoreDisplay.Set(false);
+            }
+
             return b.ToString();
         }
 
@@ -143,6 +152,33 @@ public class ReadingTests
         Assert.DoesNotContain("Being verified", all, StringComparison.Ordinal);
         Assert.True(all.IndexOf("Town1", StringComparison.Ordinal) < all.IndexOf("Town2", StringComparison.Ordinal)); // the lowest first
     }
+
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public void Scores_are_on_the_pages_only_when_they_are_turned_on(bool shown)
+    {
+        var towns = Enumerable.Range(1, 6).Select(i => Municipality($"07100{i}", $"Town{i}", 70 + i + 0.7, Dataset("A01", "published", 1, 1))).ToArray();
+        towns[5].PublicationIndex = 76.7;
+        towns[5].Datasets[0].Score = 76.7;
+        var input = Inputs(null, towns);
+        ScoreDisplay.Set(shown);
+        try
+        {
+            var aggregates = Aggregates.Compute(input.Scores, input.State);
+            string[] pages = [SiteGenerator.Page(aggregates, input), MunicipalitiesPage.Page(input), SitePages.Municipality(input, towns[5]), JsonSerializer.Serialize(aggregates.MunicipalityScores.Select(m => m.PublicationIndex))];
+            Assert.All(pages, page => Assert.Equal(shown, page.Contains("76.7", StringComparison.Ordinal)));
+            Assert.All(pages[..3], page => Assert.Equal(shown, page.Contains("rankings.html", StringComparison.Ordinal)));
+        }
+        finally
+        {
+            ScoreDisplay.Set(false);
+        }
+    }
+
+    [Fact]
+    public void The_address_of_the_rankings_explains_why_they_are_set_aside() =>
+        Assert.Contains("municipalities/index.html", ScoreDisplay.SuspendedPage(), StringComparison.Ordinal);
 
     [Fact]
     public void A_region_needs_enough_municipalities()
