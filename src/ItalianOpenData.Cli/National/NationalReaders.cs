@@ -1,4 +1,5 @@
 using System.Globalization;
+using System.Text;
 using ItalianOpenData.Transit;
 
 namespace ItalianOpenData.National;
@@ -6,18 +7,28 @@ namespace ItalianOpenData.National;
 /// <summary>One thing of a list, and what the list says of where it is.</summary>
 /// <param name="FormerKind">The kind when the list has it under a code no longer in use; null: the same.</param>
 /// <param name="Key">What makes it one: two rows with the same key, kind and municipality count once.</param>
-public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position, string? FormerKind = null);
+public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position, string? FormerKind = null, string? Region = null);
 
 /// <summary>
 /// Reads the national lists. Of every row only the place, the kind and a key to count with are looked at: never the name
-/// of the owner, an address to write to, a tax number.
+/// of the owner or of a candidate, an address to write to, a tax number.
 /// </summary>
 public static class NationalReaders
 {
     /// <summary>To be raised when a reader learns something: every list is then read again at once.</summary>
     public const int Version = 1;
 
-    public static IEnumerable<NationalItem> Read(NationalReader reader, TextReader text, DateOnly today) => reader switch
+    public static IEnumerable<NationalItem> Read(NationalReader reader, byte[] file, DateOnly today)
+    {
+        if (reader == NationalReader.Votes)
+        {
+            return VoteFiles.Municipalities(file).Select(m => new NationalItem("vote", m.Name, null, null, m.Name, null, null, m.Region));
+        }
+
+        return Read(reader, new StreamReader(new MemoryStream(file, writable: false), Encoding.UTF8), today);
+    }
+
+    private static IEnumerable<NationalItem> Read(NationalReader reader, TextReader text, DateOnly today) => reader switch
     {
         NationalReader.Pharmacies => Pharmacies(text, today),
         NationalReader.Schools => Schools(text),

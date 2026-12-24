@@ -149,7 +149,7 @@ comment on every table that needs one. The program builds the database from that
 | `record`, `record_file` | The records: what the index says, corrections included, and the files to check |
 | `link` | The last check of each link |
 | `transit_feed`, `transit_service` | The official bus timetables, and what each has in each municipality |
-| `national_source`, `national_count` | The national lists, and what each has in each municipality: how many pharmacies and schools, whose the waste figures are |
+| `national_source`, `national_count` | The national lists, and what each has in each municipality: how many pharmacies and schools, whose the waste figures are, when it last voted |
 | `score`, `municipality_score` | The scores, computed again at every update |
 | `score_history`, `change` | The history: only what changed |
 
@@ -200,12 +200,20 @@ whose site is closed included. An edition already read is not downloaded again.
   there and `kind` whose they are. `own`; `group`, several municipalities together; `former`, still under the municipalities
   that merged into this one. The figures are not kept: `national_source.municipality_page` is the address of ISPRA's page of one
   municipality, where `{region}` (two digits) and `{istat}` (six) stand for its codes. It has no page for a `former` one.
+- **Votes**: the Ministry of the Interior has a ZIP file for each day of a vote, with the results of who voted then. The other
+  lists have a latest edition that replaces the one before; here every day since 2019 is read once, and `edition` is the last
+  one each municipality is in. Its file is `national_source.address` with that day (`20240609`) in place of the one in
+  `data_date`. The files have no ISTAT codes: the name and the region say which municipality it is, with the other names
+  of `former-codes.yaml`. The archive does not have the municipal elections of the regions that run them (Aosta Valley,
+  Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily), and lacks some regional ones (Marche, Molise): the latest there is not
+  always the last that was held.
 - **No row**, for a list with a `read_at`, means that the list has none there; for the costs of waste, that ISPRA does not have them. Two municipalities born from a part of another,
   Mappano and Misiliscemi, are the exception: a list can still count theirs with the one they left.
 - **Old codes**: the ministries go on using codes that changed or municipalities that merged.
   [`catalog/former-codes.yaml`](../catalog/former-codes.yaml) says which municipality they are today. `items_elsewhere` counts
   what found no place.
-- **People**: the files also have names and tax numbers. The program never looks at those columns.
+- **People**: the files also have names and tax numbers. The program never looks at those columns. The files of the votes have the names and the birth dates of the candidates:
+  the same.
 - After a failure, or a file with less than half of what the edition before had, the last good reading stays.
 - They have no score, and `change` does not follow them.
 

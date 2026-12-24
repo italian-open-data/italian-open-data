@@ -11,24 +11,27 @@ namespace ItalianOpenData.National;
 public sealed class NationalPlaces
 {
     private readonly HashSet<string> _known;
-    private readonly Dictionary<string, string> _names;
+    private readonly ILookup<string, (string IstatCode, string? Region)> _names;
+    private readonly ILookup<string, (string IstatCode, string? Region)> _otherNames;
     private readonly IReadOnlyDictionary<string, string> _former;
     private readonly MunicipalityMap _map;
 
-    /// <param name="municipalities">The code and the name of every municipality of the index.</param>
-    /// <param name="former">The codes no longer in use, each with the one of today.</param>
-    public NationalPlaces(IEnumerable<(string IstatCode, string Name)> municipalities, IReadOnlyDictionary<string, string> former, MunicipalityMap map)
+    /// <param name="municipalities">The code, the name and the region of every municipality of the index.</param>
+    /// <param name="former">What the lists can still call them.</param>
+    public NationalPlaces(IEnumerable<(string IstatCode, string Name, string Region)> municipalities, FormerCodes former, MunicipalityMap map)
     {
         var all = municipalities.ToList();
-        (_former, _map) = (former, map);
+        (_former, _map) = (former.Codes, map);
         _known = all.Select(m => m.IstatCode).ToHashSet(StringComparer.Ordinal);
-        _names = all.GroupBy(m => Slugs.Of(m.Name, int.MaxValue), StringComparer.Ordinal).Where(g => g.Count() == 1).ToDictionary(g => g.Key, g => g.Single().IstatCode, StringComparer.Ordinal);
+        _names = all.ToLookup(m => Slug(m.Name), m => (m.IstatCode, RegionKey(m.Region)), StringComparer.Ordinal);
+        var regions = all.ToDictionary(m => m.IstatCode, m => m.Region, StringComparer.Ordinal);
+        _otherNames = former.Names.Where(n => _known.Contains(n.Into)).ToLookup(n => Slug(n.Name), n => (n.Into, RegionKey(n.Region ?? regions[n.Into])), StringComparer.Ordinal);
     }
 
     public string? Find(NationalItem item) =>
         Known(item.IstatCode)
         ?? Known(item.CadastralCode is { } cadastral ? _map.OfCadastralCode(cadastral) : null)
-        ?? (item.Place is { } name ? _names.GetValueOrDefault(Slugs.Of(name, int.MaxValue)) : null)
+        ?? (item.Place is { } name ? OfName(name, RegionKey(item.Region)) : null)
         ?? Known(item.Position is { } p ? _map.Find(p.Latitude, p.Longitude) : null);
 
     private string? Known(string? code) =>
@@ -36,4 +39,20 @@ public sealed class NationalPlaces
         : _known.Contains(code) ? code
         : _former.GetValueOrDefault(code) is { } today && _known.Contains(today) ? today
         : null;
+
+    /// <summary>The municipality with this name, when there is only one; in this region, if it is given.</summary>
+    private string? OfName(string name, string? region)
+    {
+        // Where two languages are official a list can have both names ("BOLZANO/BOZEN"), and the index only the Italian one.
+        return Only(_names[Slug(name)]) ?? Only(_otherNames[Slug(name)])
+            ?? (name.IndexOf('/', StringComparison.Ordinal) is > 0 and var slash ? OfName(name[..slash], region) : null);
+
+        string? Only(IEnumerable<(string IstatCode, string? Region)> found) =>
+            found.Where(m => region is null || m.Region is null || m.Region == region).Select(m => m.IstatCode).Distinct(StringComparer.Ordinal).ToList() is [var one] ? one : null;
+    }
+
+    private static string Slug(string name) => Slugs.Of(name, int.MaxValue);
+
+    /// <summary>The first letters: enough to tell the regions apart, whatever follows ("LOMBARDIA 2", "Trentino-Alto Adige/Südtirol").</summary>
+    private static string? RegionKey(string? region) => region is not null && Slug(region) is { Length: > 0 } slug ? slug[..Math.Min(5, slug.Length)] : null;
 }

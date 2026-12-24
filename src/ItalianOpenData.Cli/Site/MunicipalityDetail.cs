@@ -120,10 +120,10 @@ public static class MunicipalityDetail
             w.WriteStartObject();
             w.WriteString("title", L.It ? list.TitleIt ?? list.Title : list.Title);
             w.WriteString("publisher", list.Publisher);
-            Text(w, "date", list.DataDate?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
+            Text(w, "date", (counts[0].Edition ?? list.DataDate)?.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
             Text(w, "municipality_page", NationalLists.OwnPage(source, m));
             w.WriteString("page", list.LandingPage);
-            w.WriteString("url", list.Address);
+            w.WriteString("url", NationalLists.FileOf(source));
             Text(w, "license", list.License);
             w.WriteStartObject("counts");
             foreach (var count in counts)
@@ -424,7 +424,7 @@ public static class MunicipalityDetail
         if(d.notes)out.push(el('p','note',d.notes));return out};
         const body=d=>{const facts=[[W.latest,d.latest],[W.expected,d.expected],[W.format,d.best_format]].filter(f=>f[1]).flatMap((f,i)=>[(i?' · ':'')+f[0]+': ',i?f[1]:el('b','',f[1])]);
         const b=el('div','body',el('p','note',[T.others[d.id],word(T.frequency,d.frequency),word(T.priority,d.priority),W.held+': '+word(T.holder,d.holder)].filter(Boolean).join(' · ')));
-        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('own'in n.counts||'group'in n.counts||'former'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link(n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));if(!d.search&&!d.editions&&!d.national)b.append(el('p','empty',W.no_record));return b};
+        if(facts.length)b.append(el('p','',...facts));if(d.search)b.append(...search(d.search));if(d.editions)b.append(...record(d));for(const n of d.national??[])b.append(el('p','',n.title,...('vote'in n.counts||'own'in n.counts||'group'in n.counts||'former'in n.counts?(n.date=n.date?.replace(/-12-31$/,''),[]):[': ',el('b','',number(Object.values(n.counts).reduce((x,y)=>x+y,0),0))]),' · ',link('vote'in n.counts?n.url:n.municipality_page??n.page,n.publisher),n.date?small(' '+n.date):''));if(!d.search&&!d.editions&&!d.national)b.append(el('p','empty',W.no_record));return b};
         // A dataset is drawn when it is opened: a municipality can have hundreds of files.
         const row=d=>{const e=el('details','',el('summary','',el('b','',d.id),' '+(T.titles[d.id]??'')+' ',badge(d.status),d.verified_by===T.program?el('span','badge st-machine',W.review):'',d.score===undefined?'':small(' '+W.score+' '+number(d.score,1))));
         e.id=d.id;e.addEventListener('toggle',()=>{if(e.open&&!e.querySelector('.body'))e.append(body(d))});return e};

@@ -110,6 +110,7 @@ obbligatori**, in sette temi, più i servizi locali.
 | Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17) | Gli altri enti controllati |
 | Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
 | Controlli | Relazione anticorruzione (A18) | Attestazione sulla trasparenza, revisori, Corte dei conti, registro degli accessi, catalogo dei dati |
+| Abitanti e voto | Elezioni (C08) | Popolazione (C01) |
 | Servizi locali | Autobus (B01), farmacie (C10), scuole (C11), dati sui rifiuti (C04) | Il calendario dei rifiuti e gli altri della categoria B; chi li tiene è nello studio |
 
 A parte: la relazione annuale sui proventi delle multe (obbligatoria, senza un posto fisso) e gli appalti (banca dati nazionale).
@@ -168,7 +169,10 @@ Ogni passo si misura prima di iniziare il successivo.
       alle prossime fonti. Costa 27 MB, e solo quando esce un'edizione nuova: ogni settimana per le farmacie, una volta l'anno
       per le scuole. **Rifiuti fatti il 24 dicembre 2026:** ISPRA ha i dati 2025 di tutti i 7.893 comuni, e i costi del
       servizio di 6.876; ogni pagina porta alla pagina di ISPRA su quel comune. 4 MB l'anno.
-      Poi: elezioni, popolazione, conto annuale.
+      **Elezioni fatte il 24 dicembre 2026:** ultime europee, politiche e referendum per tutti i 7.893 comuni, ultime comunali
+      per 6.932 (gli altri 961 sono nelle quattro regioni che le organizzano da sé), ultime regionali per
+      6.194. Ognuna porta al file del ministero di quel giorno. La prima lettura pesa circa 160 MB, poi un file per ogni voto.
+      Poi: popolazione, conto annuale.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, carta dei servizi,
       procedimenti, statuto, organigramma e il resto della tabella.
    4. *Quelli che chiedono prima delle regole:* bandi di concorso (mai le graduatorie), personale non a tempo indeterminato,
@@ -188,7 +192,7 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
 | Numero | Al 24 dicembre 2026 | Dove vogliamo arrivare (una proposta, da rivedere con i numeri) |
 |---|---|---|
 | Ritardo: dal giorno in cui una cosa è pubblicata a quello in cui è nell'indice | fino a 30 giorni, il tempo tra due letture di una sezione | 7 giorni per ciò che esce spesso |
-| Durata di un aggiornamento | da 47 a 271 minuti negli ultimi sette arrivati in fondo | meno di 30 minuti quando c'è poco da fare |
+| Durata di un aggiornamento | da 47 a 271 minuti negli ultimi sette arrivati in fondo; 16 nel primo con le attese più corte, con poco da fare | meno di 30 minuti quando c'è poco da fare |
 | Richieste per ogni cambiamento trovato | nei primi ricontrolli, 3.074 link per 49 cambiamenti | sempre meno, a parità di ritardo |
 
 ### Che cosa sappiamo
@@ -211,7 +215,7 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
 
 1. **Scrivere il tempo di ogni passo.** *Fatto il 24 dicembre 2026:* la tabella `run_step` ([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md)) dice, per
    ogni passo, quanto è durato e quanto era dovuto, letto, fallito e lasciato stare. Resta: lo stesso per fornitore.
-2. **Togliere le attese a vuoto.** *Prima parte fatta il 24 dicembre 2026, da confermare con gli aggiornamenti:*
+2. **Togliere le attese a vuoto.** *Prima parte fatta il 24 dicembre 2026, confermata per il censimento:*
    - a un server che lascia 10 richieste di fila senza risposta non si chiede più niente fino all'aggiornamento dopo. Si riprova ogni volta, su
      altri suoi siti: quando torna, si leggono subito tutti i suoi comuni. Sui log degli ultimi aggiornamenti la ricerca dei
      documenti sarebbe passata da 70–80 minuti a circa 10–15, il censimento a circa la metà;
@@ -219,6 +223,10 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
    - a un sito che non ha appena risposto non si chiede un'altra sua pagina;
    - l'aggiornamento è programmato ogni ora invece che ogni due, perché GitHub salta molte partenze. Se le ore vuote restano, serve
      una partenza che non dipenda dagli orari di GitHub.
+
+   Primo aggiornamento con tutto questo, il 24 dicembre alle 16:00 UTC: 16 minuti. Il censimento ha chiuso 136 comuni in 3
+   minuti, lasciandone stare 81; in quello prima 315 ne avevano presi 28. La ricerca dei documenti ha preso 5 minuti per 134
+   comuni, ma quelli di Halley non erano dovuti: il suo guadagno è ancora da vedere. Gli elenchi nazionali 1 minuto.
 
    Resta: l'orario della Toscana, 6 minuti e mezzo di download ogni settimana durante i quali non va avanti altro.
 3. **Imparare quando esce ogni dato.** Dalle date delle edizioni nuove: ogni quanto cambia davvero una sezione, per dato e per

@@ -31,7 +31,8 @@ const string Usage = """
       transit [<feed>…]      Read the official bus timetables of catalog/transit-feeds.yaml (or only these): stops and
                              lines in each municipality; no timetable is kept
       national [<source>…]   Read the national lists of catalog/national-sources.yaml (or only these): how many pharmacies
-                             and schools each municipality has, where its waste figures are; no list is kept
+                             and schools each municipality has, where its waste figures are, when it
+                             last voted; no list is kept
       check                  Check every link
       score                  Compute the scores again
       site                   Build the statistics site into site/, and the figures of the README
@@ -668,7 +669,7 @@ async Task<int> RunNational(IndexData index)
         var places = new Lazy<Task<NationalPlaces?>>(async () =>
         {
             var boundaries = await web.DownloadAsync(new Uri(MunicipalityMap.Address), TransitIndexer.MaxBytes, CancellationToken.None);
-            return boundaries.Ok ? new NationalPlaces(index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name)), former, MunicipalityMap.Parse(boundaries.Content)) : null;
+            return boundaries.Ok ? new NationalPlaces(index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name, m.Info.Region.Name)), former, MunicipalityMap.Parse(boundaries.Content)) : null;
         });
         read = await new NationalIndexer(web, () => places.Value, Clock, Console.Out).RunAsync(due, index.National, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow), CancellationToken.None);
         ReportStep("national", "national lists", new StepCount(due.Count, read.Count, read.Count(s => Reasons.IsTemporary(Reasons.Parse(s.Reason))), 0));

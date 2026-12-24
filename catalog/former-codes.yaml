@@ -169,3 +169,67 @@ municipalities:
   - { code: "105018", name: "Tortolì", into: "116017" } # Tortoli
   - { code: "111064", name: "San Nicolò Gerrei", into: "118043" } # San Nicolo' Gerrei
   - { code: "111075", name: "Senorbì", into: "118050" } # Senorbi'
+
+# Names that are not the one of the index, for the lists that have no code: another spelling, a municipality that changed its
+# name, or one that merged. Those of the table above are good too.
+#
+#   region   only where two municipalities have the same name
+names:
+  - { name: "Albaredo Arnaboldi", into: "018026" } # Campospinoso Albaredo
+  - { name: "Avelengo", into: "021005" }
+  - { name: "Bari Sardo", into: "116002" }
+  - { name: "Bregano", into: "012144" } # Bardello con Malgesso e Bregano
+  - { name: "Calliano", region: "Piemonte", into: "005014" }
+  - { name: "Campospinoso", into: "018026" } # Campospinoso Albaredo
+  - { name: "Capaccio Paestum", into: "065025" }
+  - { name: "Cascinette d'Ivrea", into: "001061" }
+  - { name: "Casorzo", into: "005020" } # Casorzo Monferrato
+  - { name: "Cassano all'Ionio", into: "078029" }
+  - { name: "Castellania", into: "006045" } # Castellania Coppi
+  - { name: "Castellinaldo d'Alba", into: "004051" }
+  - { name: "Castelnuovo", region: "Trentino-Alto Adige", into: "022049" }
+  - { name: "Castro", region: "Lombardia", into: "016065" }
+  - { name: "Cellio con Breia", into: "002171" }
+  - { name: "Ceresole Alba", into: "004062" }
+  - { name: "Chiusano di San Domenico", into: "064028" }
+  - { name: "Doberdò del Lago", into: "031003" }
+  - { name: "Duino Aurisina", into: "032001" }
+  - { name: "Front", into: "001109" }
+  - { name: "Gargazzone", into: "021035" }
+  - { name: "Gioiosa Ionica", into: "080039" }
+  - { name: "Grana Monferrato", into: "005056" }
+  - { name: "Ionadi", into: "102017" }
+  - { name: "Isola del Gran Sasso d'Italia", into: "067026" }
+  - { name: "Livo", region: "Lombardia", into: "013130" }
+  - { name: "Livo", region: "Trentino-Alto Adige", into: "022106" }
+  - { name: "Martello", into: "021049" }
+  - { name: "Mojo Alcantara", into: "083053" }
+  - { name: "Monguelfo-Tesido", into: "021052" }
+  - { name: "Monrupino", into: "032002" }
+  - { name: "Montagna", region: "Trentino-Alto Adige", into: "021053" }
+  - { name: "Montebello Jonico", into: "080053" }
+  - { name: "Montemagno Monferrato", into: "005077" }
+  - { name: "Moransengo", into: "005122" } # Moransengo-Tonengo
+  - { name: "Murisengo Monferrato", into: "006113" }
+  - { name: "Ospedaletto", region: "Trentino-Alto Adige", into: "022130" }
+  - { name: "Pojana Maggiore", into: "024079" }
+  - { name: "Popoli", into: "068033" } # Popoli Terme
+  - { name: "Portovenere", into: "011022" }
+  - { name: "Provaglio Val Sabbia", into: "017157" }
+  - { name: "Reggio di Calabria", into: "080063" }
+  - { name: "Reggio nell'Emilia", into: "035033" }
+  - { name: "Roccella Ionica", into: "080067" }
+  - { name: "Ronago", into: "013256" } # Uggiate con Ronago
+  - { name: "Salorno sulla strada del vino", into: "021076" }
+  - { name: "San Giovanni di Fassa", into: "022250" }
+  - { name: "San Teodoro", region: "Sicilia", into: "083090" }
+  - { name: "Sant'Andrea Apostolo dello Ionio", into: "079118" }
+  - { name: "Santa Domenica Talao", into: "078130" }
+  - { name: "Savogna d'Isonzo", into: "031022" }
+  - { name: "Sesto", region: "Trentino-Alto Adige", into: "021092" }
+  - { name: "Terzo d'Aquileia", into: "030120" }
+  - { name: "Tonengo", into: "005122" } # Moransengo-Tonengo
+  - { name: "Tripi - Abakainon", into: "083100" }
+  - { name: "Vallecrosia", into: "008063" }
+  - { name: "Valverde", region: "Sicilia", into: "087052" }
+  - { name: "Vendrogno", into: "097008" } # Bellano

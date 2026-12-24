@@ -10,11 +10,16 @@ public enum NationalReader
     Schools,
     Waste,
     WasteCosts,
+    Votes,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
+/// <param name="Since">
+/// For a list whose editions do not replace each other, as the days of a vote: every one since this day is read, once, and each
+/// municipality keeps the last it is in. Null: only the latest is read.
+/// </param>
 public sealed record NationalSource(
-    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri VersionPage, Regex VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null)
+    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri VersionPage, Regex VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null)
 {
     /// <summary>What <see cref="Address"/> holds in place of the name of the edition.</summary>
     public const string VersionMark = "{version}";
@@ -51,6 +56,7 @@ public sealed class NationalCatalog
             var license = item.String("license");
             var landing = item.String("landing_page", required: true);
             var ownPage = item.String("municipality_page");
+            var since = item.Date("since");
             item.ReportUnknownKeys();
             if (id is null || dataset is null || reader is null || title is null || address is null || page is null || pattern is null || publisher is null || landing is null)
             {
@@ -84,7 +90,7 @@ public sealed class NationalCatalog
 
             if (web)
             {
-                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, new Uri(page), pattern, publisher, license, landing, ownPage));
+                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, new Uri(page), pattern, publisher, license, landing, ownPage, since));
             }
         }
 

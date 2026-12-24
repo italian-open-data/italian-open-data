@@ -145,7 +145,7 @@ The national source is nearly always the better one: it is opened once and cover
 | Pharmacies (C10) | Ministry of Health | **Done**: 7,148 municipalities |
 | Schools (C11) | Ministry of Education | **Done**: 6,885 municipalities |
 | Municipal waste and separate collection (C04) | ISPRA | **Done**: all 7,893 municipalities, and the costs in 6,876 |
-| Election results (C08) | Ministry of the Interior | **Yes**, it has an open data page, to be tried |
+| Election results (C08) | Ministry of the Interior | **Done**: the national votes of all 7,893 municipalities, the last municipal election of 6,932 |
 | Population (C01) | ISTAT | To be tried |
 | Charging points | National single platform (PUN) | To be tried |
 | Landslides and floods | ISPRA (IdroGEO) | No: robots.txt forbids the data |

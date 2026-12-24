@@ -1,3 +1,5 @@
+using System.Globalization;
+
 namespace ItalianOpenData.National;
 
 /// <summary>What the index knows of the national lists: never a list, only where it is and how much it has in each municipality.</summary>
@@ -56,12 +58,18 @@ public sealed record NationalSourceState
     /// <summary>Of the items, those we could not give to a municipality of the index.</summary>
     public int ItemsElsewhere { get; init; }
 
+    /// <summary>The address of an edition before the last: the days of a vote have a file each.</summary>
+    public string AddressOf(DateOnly edition) => DataDate is { } last
+        ? Address.Replace(last.ToString("yyyyMMdd", CultureInfo.InvariantCulture), edition.ToString("yyyyMMdd", CultureInfo.InvariantCulture), StringComparison.Ordinal) : Address;
+
     public List<NationalCount> Municipalities { get; init; } = [];
 }
 
 /// <summary>How many items of one kind a list has in one municipality.</summary>
 /// <param name="Kind">
 /// pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary. For what a list has once for each municipality, whose
-/// the figures are: own; group, several municipalities together; former, the municipalities that merged into this one.
+/// the figures are: own; group, several municipalities together; former, the municipalities that merged into this one. vote: the
+/// municipality voted.
 /// </param>
-public sealed record NationalCount(string IstatCode, string Kind, int Count);
+/// <param name="Edition">For a vote, its day: the last one the municipality is in.</param>
+public sealed record NationalCount(string IstatCode, string Kind, int Count, DateOnly? Edition = null);

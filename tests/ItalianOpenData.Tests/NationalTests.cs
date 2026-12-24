@@ -1,3 +1,4 @@
+using System.IO.Compression;
 using System.Net;
 using System.Text;
 using ItalianOpenData.Checks;
@@ -26,7 +27,10 @@ public class NationalTests
         ]}
         """;
 
-    private static readonly NationalPlaces Places = new([("001001", "Uno"), ("001002", "Due")], new Dictionary<string, string> { ["001003"] = "001002" }, MunicipalityMap.Parse(Encoding.UTF8.GetBytes(Boundaries)));
+    private static readonly NationalPlaces Places = new(
+        [("001001", "Uno", "Piemonte"), ("001002", "Due", "Piemonte"), ("001004", "Uguale", "Piemonte"), ("017001", "Uguale", "Lombardia")],
+        new FormerCodes { Codes = new Dictionary<string, string> { ["001003"] = "001002" }, Names = [("Tre", null, "001002"), ("Livo", "Lombardia", "017001"), ("Livo", "Piemonte", "001001")] },
+        MunicipalityMap.Parse(Encoding.UTF8.GetBytes(Boundaries)));
 
     private const string PharmacyHeader = "cod_farmacia;indirizzo;cod_comune;comune;data_inizio_validita;data_fine_validita;descrizione_tipologia;latitudine;longitudine";
 
@@ -56,7 +60,26 @@ public class NationalTests
         "\"L\",\"VIA X\",\"Z999\",\"ALTROVE\",\"NORMALE\",\"SCUOLA PRIMARIA\",\"SI\"");
 
     private static (List<NationalCount> Counts, int Items, int Elsewhere) Count(NationalReader reader, string text) =>
-        NationalIndexer.Count(NationalReaders.Read(reader, new StringReader(text), Today), Places);
+        Count(reader, Encoding.UTF8.GetBytes(text));
+
+    private static (List<NationalCount> Counts, int Items, int Elsewhere) Count(NationalReader reader, byte[] file) =>
+        NationalIndexer.Count(NationalReaders.Read(reader, file, Today), Places);
+
+    /// <summary>A ZIP file, as the Ministry of the Interior makes them: every table under its name.</summary>
+    private static byte[] Zip(params (string Name, byte[] Content)[] files)
+    {
+        var stream = new MemoryStream();
+        using (var zip = new ZipArchive(stream, ZipArchiveMode.Create, leaveOpen: true))
+        {
+            foreach (var (name, content) in files)
+            {
+                using var entry = zip.CreateEntry(name).Open();
+                entry.Write(content);
+            }
+        }
+
+        return stream.ToArray();
+    }
 
     [Fact]
     public void Counts_the_pharmacies_open_today_where_they_are()
@@ -94,6 +117,55 @@ public class NationalTests
         Assert.Equal([new("001001", "own", 1), new("001002", "former", 1), new("001002", "group", 1)], counts); // 001003 merged into 001002
         Assert.Equal((3, 0), (items, elsewhere));
         Assert.Throws<InvalidDataException>(() => Count(NationalReader.Waste, "<html>Benvenuti</html>"));
+    }
+
+    [Fact]
+    public void A_vote_says_which_municipalities_voted_and_nothing_else()
+    {
+        const string Table = "\uFEFFREFERENDUM;;\r\nDATAELEZIONE;REG;COM;COGNOME\r\n22/03/2026;PIEMONTE;UNO/EINS;ROSSI\r\n22/03/2026;PIEMONTE;TRE;ROSSI\r\n22/03/2026;LOMBARDIA 2;UGUALE;ROSSI\r\n22/03/2026;LOMBARDIA 2;LIVO;ROSSI\r\n22/03/2026;LAZIO;UNO;ROSSI\r\n;;;";
+        var file = Zip(("a/Scrutini.csv", Encoding.UTF8.GetBytes(Table)), ("a/Preferenze_LivComune.csv", "not opened"u8.ToArray()), ("a/Estero.txt", "NAZIONE;VOTI\nFRANCIA;2"u8.ToArray()));
+
+        Assert.All(NationalReaders.Read(NationalReader.Votes, file, Today), i => Assert.DoesNotContain("ROSSI", i.ToString(), StringComparison.Ordinal));
+        var (counts, items, elsewhere) = Count(NationalReader.Votes, file);
+        Assert.Equal(["001001", "001002", "017001"], counts.Select(c => c.IstatCode).Distinct());
+        Assert.Equal((5, 1), (items, elsewhere)); // "Uno" is not in Lazio
+
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Votes, Zip(("a.csv", "NAZIONE;VOTI\nFRANCIA;2"u8.ToArray()))));
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Votes, "<html>Benvenuti</html>"));
+    }
+
+    [Fact]
+    public void A_vote_can_be_in_an_Excel_file()
+    {
+        const string Main = "xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"";
+        var excel = Zip(
+            ("xl/sharedStrings.xml", Encoding.UTF8.GetBytes($"<sst {Main}><si><t>REGIONE</t></si><si><t>COMUNE</t></si><si><r><t>U</t></r><r><t>NO</t></r></si></sst>")),
+            ("xl/worksheets/sheet1.xml", Encoding.UTF8.GetBytes($"<worksheet {Main}><sheetData><row r=\"1\"><c r=\"A1\" t=\"s\"><v>0</v></c><c r=\"C1\" t=\"s\"><v>1</v></c></row><row r=\"2\"><c r=\"A2\" t=\"inlineStr\"><is><t>PIEMONTE</t></is></c><c r=\"B2\"><v>7</v></c><c r=\"C2\" t=\"s\"><v>2</v></c></row><row r=\"3\"><c r=\"A3\" t=\"s\"><v>0</v></c></row></sheetData></worksheet>")),
+            ("xl/worksheets/sheet2.xml", Encoding.UTF8.GetBytes($"<worksheet {Main}><sheetData><row/><row><c t=\"str\"><v>COMUNE</v></c></row><row><c t=\"str\"><v>DUE</v></c></row></sheetData></worksheet>")));
+
+        Assert.Equal([new("001001", "vote", 1), new("001002", "vote", 1)], Count(NationalReader.Votes, Zip(("Scrutini.xlsx", excel))).Counts);
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Votes, Zip(("Scrutini.xlsx", Zip(("xl/worksheets/sheet1.xml", "<worksheet><row>"u8.ToArray()))))));
+    }
+
+    [Fact]
+    public async Task Each_municipality_keeps_its_last_vote()
+    {
+        static byte[] Vote(params string[] names) => Zip(("Scrutini.csv", Encoding.UTF8.GetBytes("REGIONE;COMUNE\n" + string.Join('\n', names.Select(n => "PIEMONTE;" + n)))));
+        var source = Source with { Id = "votes", Reader = NationalReader.Votes, Address = "https://health.example/{version}.zip", VersionPattern = new("(v-\\d{8})\\.zip"), Since = new DateOnly(2021, 1, 1) };
+        var site = new Web(new() { ["/list"] = "/v-20260524.zip /v-20200101.zip /v-20210601.zip /v-20260607.zip" }) { Files = { ["/v-20210601.zip"] = Vote("UNO", "DUE"), ["/v-20260524.zip"] = Vote("DUE") } };
+
+        var stopped = await ReadAsync(site, null, source); // the last one is not there
+        Assert.Equal(("not_found", 1, new DateOnly(2026, 5, 24)), (stopped.Reason, stopped.Failures, stopped.DataDate));
+        Assert.Equal([new("001001", "vote", 1, new DateOnly(2021, 6, 1)), new("001002", "vote", 1, new DateOnly(2026, 5, 24))], stopped.Municipalities);
+        Assert.Equal("https://health.example/v-20210601.zip", stopped.AddressOf(new DateOnly(2021, 6, 1)));
+
+        site.Files["/v-20260607.zip"] = Vote("UNO");
+        var whole = await ReadAsync(site, stopped, source);
+        Assert.Equal((null, 0, "https://health.example/v-20260607.zip", 2), (whole.Problem, whole.Failures, whole.Address, whole.ItemCount));
+        Assert.Equal([new DateOnly(2026, 6, 7), new DateOnly(2026, 5, 24)], whole.Municipalities.Select(m => m.Edition!.Value));
+
+        Assert.Equal(whole.ReadAt, (await ReadAsync(site, whole, source)).ReadAt);
+        Assert.Equal(["/v-20210601.zip", "/v-20260524.zip", "/v-20260607.zip", "/v-20260607.zip"], site.Requested.Where(p => p.EndsWith(".zip", StringComparison.Ordinal))); // never twice, and never the one of 2020
     }
 
     [Fact]
@@ -146,8 +218,8 @@ public class NationalTests
         var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
-        Assert.Equal(7, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
-        Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!["024027"]);
+        Assert.Equal(12, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
+        Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
         const string Source = "version: '1'\nsources:\n  - id: a\n    dataset: Z99\n    reader: schools\n    title: A\n    address: https://a.example/a.csv\n    version_page: https://a.example/\n    version_pattern: '\\d+'\n    publisher: A\n    landing_page: https://a.example/\n";
@@ -163,10 +235,12 @@ public class NationalTests
         AttemptedAt = Now, ReadAt = read ? Now : null, DataDate = read ? Today : null, Reason = read ? null : "timeout", Problem = read ? null : "it took too long", Municipalities = [.. counts],
     };
 
-    private static SitePages.Inputs Inputs(string istat, params NationalSourceState[] lists)
+    private static SitePages.Inputs Inputs(string istat, params NationalSourceState[] lists) => Inputs(istat, "Piemonte", lists);
+
+    private static SitePages.Inputs Inputs(string istat, string region, params NationalSourceState[] lists)
     {
         DatasetScore Held(string id, string title) => new() { Id = id, Category = "C", Title = title, Priority = "medium", Frequency = "current", Holder = "other", Status = "to_verify" };
-        var m = new MunicipalityScore { IstatCode = istat, Name = "Uno", Province = "Torino", Region = "Piemonte", SizeClass = "small", Datasets = [Held("C10", "Pharmacies"), Held("C11", "Schools")] };
+        var m = new MunicipalityScore { IstatCode = istat, Name = "Uno", Province = "Torino", Region = region, SizeClass = "small", Datasets = [Held("C10", "Pharmacies"), Held("C11", "Schools")] };
         return new SitePages.Inputs(
             new ScoresFile { MethodVersion = "0.2", CatalogVersion = "0.3", GeneratedAt = Now, ReferenceDate = Today, Municipalities = [m] },
             Repository: null, new StateFile(), Survey: null, Discoveries: null, Platforms: null, RepositoryUrl: null, National: new NationalFile { Sources = [.. lists] });
@@ -211,6 +285,23 @@ public class NationalTests
     }
 
     [Fact]
+    public void The_votes_lead_to_the_file_of_their_day()
+    {
+        var municipal = List("votes-municipal", "C10", read: true, new NationalCount("001001", "vote", 1, new DateOnly(2024, 6, 9))) with { Address = "https://ministry.example/m-20261224.zip" };
+        var referendum = List("votes-referendum", "C10", read: true, new NationalCount("001001", "vote", 1, Today));
+
+        var input = Inputs("001001", municipal, referendum);
+        var html = Page(input);
+        Assert.Contains("<a href=\"https://ministry.example/m-20240609.zip\" rel=\"noopener noreferrer\"><b>List &lt;votes-municipal&gt;</b></a> · 2024-06-09", html, StringComparison.Ordinal);
+        Assert.Contains("<span class=\"o\">✓ 2026</span>", html, StringComparison.Ordinal);
+        Assert.Contains("\"date\":\"2024-06-09\"", Encoding.UTF8.GetString(MunicipalityDetail.Json(input, input.Scores.Municipalities[0])), StringComparison.Ordinal);
+
+        const string Region = "run by the region or the province";
+        Assert.DoesNotContain(Region, html, StringComparison.Ordinal);
+        Assert.Contains(Region, Page(Inputs("007001", "Valle d'Aosta/Vallée d'Aoste", referendum with { Municipalities = [new("007001", "vote", 1, Today)] })), StringComparison.Ordinal);
+    }
+
+    [Fact]
     public void Nothing_in_the_lists_is_an_answer_only_when_they_were_all_read()
     {
         var input = Inputs("001001", List("pharmacies", "C10", read: true), List("state", "C11", read: true), List("private", "C11", read: false));
@@ -244,10 +335,17 @@ public class NationalTests
     {
         public List<string> Requested { get; } = [];
 
+        public Dictionary<string, byte[]> Files { get; init; } = [];
+
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
         {
             var path = request.RequestUri!.PathAndQuery;
             Requested.Add(path);
+            if (Files.TryGetValue(path, out var file))
+            {
+                return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK) { Content = new ByteArrayContent(file), RequestMessage = request });
+            }
+
             return Task.FromResult(files.TryGetValue(path, out var text)
                 ? new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(text, Encoding.UTF8, path.EndsWith(".csv", StringComparison.Ordinal) ? "text/csv" : "text/html"), RequestMessage = request }
                 : new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request });

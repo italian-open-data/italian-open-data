@@ -293,8 +293,11 @@ CREATE TABLE national_count (
   istat_code      TEXT NOT NULL REFERENCES municipality,
   source_id       TEXT NOT NULL REFERENCES national_source ON DELETE CASCADE,
   kind            TEXT NOT NULL,                -- pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary;
-                                                -- waste: whose the figures are: own, group (several together), former (before a merger)
+                                                -- waste: whose the figures are: own, group (several together), former (before a merger);
+                                                -- vote: the municipality voted
   item_count      INTEGER NOT NULL,
+  edition         TEXT,                         -- vote: the last day the municipality is in; its file has this day in place
+                                                -- of data_date in national_source.address
   PRIMARY KEY (istat_code, source_id, kind)
 ) WITHOUT ROWID;
 CREATE INDEX national_count_source ON national_count (source_id);

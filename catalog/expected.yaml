@@ -70,6 +70,11 @@ themes:
     name_it: Controlli
     about: "Who checks the municipality, and what they found"
     about_it: "Chi controlla il comune e che cosa ha trovato"
+  - id: residents
+    name: Residents and vote
+    name_it: Abitanti e voto
+    about: "When people voted, and with which results"
+    about_it: "Quando si è votato, e con quali risultati"
   - id: services
     name: Local services
     name_it: Servizi locali
@@ -442,7 +447,7 @@ datasets:
     typical_source: SIOPE - Banca d'Italia / MEF
     preferred_formats: [CSV]
 
-  # C04, C10 and C11 are read by `iod national`, from catalog/national-sources.yaml: one list for every municipality.
+  # C04, C08, C10 and C11 are read by `iod national`, from catalog/national-sources.yaml: one list for every municipality.
   - id: C04
     category: C
     theme: services
@@ -487,6 +492,7 @@ datasets:
 
   - id: C08
     category: C
+    theme: residents
     title: Election results
     title_it: Risultati elettorali
     frequency: on_event

@@ -109,6 +109,7 @@ plus the local services.
 | Assets and companies | Real estate (A08), rents (A16), companies (A17) | The other controlled bodies |
 | Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
 | Checks | Anti-corruption report (A18) | Transparency check, auditors' reports, Court of Auditors, access requests, catalogue of data |
+| Residents and vote | Elections (C08) | Population (C01) |
 | Local services | Buses (B01), pharmacies (C10), schools (C11), waste figures (C04) | The waste calendar and the others of category B; see the study for who holds them |
 
 Apart from these: the yearly report on traffic fines (mandatory, no fixed place) and public contracts (national database).
@@ -166,7 +167,9 @@ Each step is measured before the next one starts.
       too. It costs 27 MB, and only when a new edition is out: every week for the pharmacies, once a year for the schools.
       **Waste done on 24 December 2026:** ISPRA has the 2025 figures of all 7,893 municipalities, and the cost of the service
       for 6,876 of them; each page leads to ISPRA's own page of that municipality. 4 MB a year.
-      Next: elections, population, staff accounts.
+      **Elections done on 24 December 2026:** last European, general and referendum votes for all 7,893 municipalities, last
+      municipal election for 6,932 (the other 961 are in the four regions that run them), last regional one for 6,194. Each leads to the ministry's file of that day. The first reading takes about 160 MB, then one file for each vote.
+      Next: population, staff accounts.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, service charter, procedures, statute,
       organisation chart and the rest of the table.
    4. *Those that need rules first:* job competitions (never ranking lists), non-permanent staff, traffic fines, waste
@@ -186,7 +189,7 @@ figures to watch and a list of things to try, one at a time.
 | Figure | On 24 December 2026 | Where we want it (a proposal, to review with the figures) |
 |---|---|---|
 | Delay: from the day something is published to the day it is in the index | up to 30 days, the time between two readings of a section | 7 days for what comes out often |
-| Length of an update | 47 to 271 minutes in the last seven that ended | under 30 minutes when there is little to do |
+| Length of an update | 47 to 271 minutes in the last seven that ended; 16 in the first with the shorter waits, with little to do | under 30 minutes when there is little to do |
 | Requests for each change found | in the first repeat checks, 3,074 links for 49 changes | fewer every month, with the same delay |
 
 ### What we know
@@ -209,7 +212,7 @@ figures to watch and a list of things to try, one at a time.
 
 1. **Write down the time of every step.** *Done on 24 December 2026:* the table `run_step` ([STORAGE.md](STORAGE.md)) has, for each
    step, its length and how much was due, read, failed and left alone. Left: the same by supplier.
-2. **Remove the waits for nothing.** *First part done on 24 December 2026, to be confirmed by the updates:*
+2. **Remove the waits for nothing.** *First part done on 24 December 2026, confirmed for the survey:*
    - a server that leaves 10 requests in a row without an answer is not asked again until the next update. It is tried again every time, on
      other sites of its own: when it comes back, all its municipalities are read at once. On the logs of the last updates the
      search for documents would have gone from 70–80 minutes to about 10–15, the survey to about half;
@@ -217,6 +220,10 @@ figures to watch and a list of things to try, one at a time.
    - a site that has just failed to answer is not asked for another of its pages;
    - the update is scheduled every hour instead of every two, because GitHub skips many starts. If the empty hours stay, look for a
      start that does not depend on GitHub's schedule.
+
+   First update with all this, on 24 December at 16:00 UTC: 16 minutes. The survey closed 136 municipalities in 3 minutes, and
+   left 81 of them in peace; in the update before, 315 had taken 28. The search for documents took 5 minutes for 134
+   municipalities, but Halley's were not due: its gain is still to be seen. The national lists took 1 minute.
 
    Left: Tuscany's timetable, 6 and a half minutes of download every week during which nothing else goes on.
 3. **Learn when each dataset comes out.** From the dates of the new editions: how often each section really changes, by

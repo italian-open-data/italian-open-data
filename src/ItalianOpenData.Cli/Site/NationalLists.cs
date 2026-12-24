@@ -42,7 +42,16 @@ public static class NationalLists
     private const string Group = "group";
     private const string Former = "former";
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Own, Group, Former];
+    /// <summary>The municipality voted: the results of each day are in a file, with those of all who voted then.</summary>
+    private const string Vote = "vote";
+
+    /// <summary>The list with the days of the municipal elections.</summary>
+    private const string MunicipalVotes = "votes-municipal";
+
+    /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
+    private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
+
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Own, Group, Former, Vote];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -65,7 +74,12 @@ public static class NationalLists
     /// <summary>Where the list leads for this municipality: its own page there, when it has one; otherwise the page of the list that has most here.</summary>
     public static DirectLink? Link(Reading reading, string dataset)
     {
-        var source = reading.National.FirstOrDefault(s => s.List.Dataset == dataset && DirectLink.IsWeb(s.List.LandingPage));
+        var source = reading.National.Where(s => s.List.Dataset == dataset && DirectLink.IsWeb(s.List.LandingPage)).MaxBy(s => s.Counts[0].Edition ?? DateOnly.MinValue); // the first, but for the votes
+        if (source is { List: var votes } && IsVote(source))
+        {
+            return new DirectLink(votes.LandingPage, Date(source)[..4], null);
+        }
+
         return source is null ? null : new DirectLink(OwnPage(source, reading.Score) ?? source.List.LandingPage, IsPerMunicipality(source) ? Date(source) : null, null);
     }
 
@@ -78,15 +92,21 @@ public static class NationalLists
             : page.Replace("{region}", region.ToString("00", CultureInfo.InvariantCulture), StringComparison.Ordinal).Replace("{istat}", m.IstatCode, StringComparison.Ordinal) is var url && DirectLink.IsWeb(url) ? url : null;
     }
 
+    private static bool IsVote(Source source) => source.Counts[0].Kind == Vote;
+
+    /// <summary>The file of the list: for a vote, the one of the last day this municipality is in.</summary>
+    public static string FileOf(Source source) => source.Counts[0].Edition is { } day ? source.List.AddressOf(day) : source.List.Address;
+
     private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former;
 
     /// <summary>The day of the data, or the year when they are of a whole one.</summary>
-    private static string Date(Source source) => source.List.DataDate is { Month: 12, Day: 31 } last && IsPerMunicipality(source)
+    private static string Date(Source source) => source.Counts[0].Edition is { } vote ? vote.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture)
+        : source.List.DataDate is { Month: 12, Day: 31 } last && IsPerMunicipality(source)
         ? last.Year.ToString(CultureInfo.InvariantCulture) : string.Create(CultureInfo.InvariantCulture, $"{source.List.DataDate:yyyy-MM-dd}");
 
     /// <summary>How many there are, for a row; nothing when the dataset is not in a national list, or when it is not something to count.</summary>
     public static string? Count(Reading reading, string dataset) =>
-        reading.National.Where(s => s.List.Dataset == dataset && !IsPerMunicipality(s)).Sum(s => s.Counts.Sum(c => c.Count)) is > 0 and var count ? Num(count) : null;
+        reading.National.Where(s => s.List.Dataset == dataset && !IsPerMunicipality(s) && !IsVote(s)).Sum(s => s.Counts.Sum(c => c.Count)) is > 0 and var count ? Num(count) : null;
 
     /// <summary>The card of a municipality's page.</summary>
     public static void Card(StringBuilder b, SitePages.Inputs input, Reading reading)
@@ -112,6 +132,10 @@ public static class NationalLists
                 b.Append($"<p class=\"empty\">{(reading.States[place] == DatasetState.NoneListed ? L.T("The national list has none in this municipality.", "L'elenco nazionale non ne ha in questo comune.")
                     : BornFromAnother.Contains(reading.Score.IstatCode) ? L.T("The national list has none under this name: it may still count them in the municipality this one was born from.", "L'elenco nazionale non ne ha sotto questo nome: può contarle ancora nel comune da cui questo è nato.")
                     : L.T("We could not read all the lists yet.", "Non abbiamo ancora potuto leggere tutti gli elenchi."))}</p>");
+            }
+            else if (IsVote(own[0]))
+            {
+                Votes(b, own, reading.Score);
             }
             else
             {
@@ -161,13 +185,37 @@ public static class NationalLists
         }
 
         b.Append($" · <small class=\"sub\">{L.T("license", "licenza")}: {E(list.License ?? L.T("not stated", "non indicata"))}</small></p>");
+        Problem(b, list);
+        b.Append("</li>");
+    }
+
+    /// <summary>The last vote of each kind, each with the file of its results.</summary>
+    private static void Votes(StringBuilder b, List<Source> votes, MunicipalityScore m)
+    {
+        b.Append("<ul class=\"buses\"><li>");
+        foreach (var source in votes.OrderByDescending(s => s.Counts[0].Edition).ThenBy(s => s.List.Id, StringComparer.Ordinal))
+        {
+            var title = E(L.It ? source.List.TitleIt ?? source.List.Title : source.List.Title);
+            b.Append(DirectLink.IsWeb(FileOf(source)) ? $"<p><a href=\"{E(FileOf(source))}\" rel=\"noopener noreferrer\"><b>{title}</b></a> · {Date(source)}</p>" : $"<p><b>{title}</b> · {Date(source)}</p>");
+        }
+
+        var list = votes[0].List;
+        b.Append($"<p>{E(list.Publisher)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The archive of the elections", "L'archivio delle elezioni")}</a> · <small class=\"sub\">{L.T("license", "licenza")}: {E(list.License ?? L.T("not stated", "non indicata"))}</small></p>");
+        votes.ForEach(s => Problem(b, s.List));
+        b.Append("</li></ul><p class=\"note\">");
+        b.Append(L.T("The latest in the ministry's archive. Each file (ZIP) has the results of every municipality that voted that day.", "Le più recenti nell'archivio del ministero. Ogni file (ZIP) ha i risultati di tutti i comuni che hanno votato quel giorno."));
+        b.Append(!votes.Exists(s => s.List.Id == MunicipalVotes) && WithTheirOwnElections.Any(r => m.Region.StartsWith(r, StringComparison.OrdinalIgnoreCase))
+            ? L.T(" In this region the municipal elections are run by the region or the province, and the archive does not have them.", " In questa regione le elezioni comunali le organizza la Regione o la Provincia autonoma, e l'archivio non le ha.") : "");
+        b.Append("</p>");
+    }
+
+    private static void Problem(StringBuilder b, NationalSourceState list)
+    {
         if (list.Problem is not null)
         {
             var reason = list.Reason is null ? "" : $" ({ReasonsPage.ReasonLabel(Util.Reasons.Parse(list.Reason))})";
             b.Append($"<p class=\"note bad\">{E(L.T($"The last attempt to read it failed{reason}: these are the figures of the last good reading.", $"L'ultimo tentativo di leggerlo non è riuscito{reason}: questi sono i numeri dell'ultima lettura buona."))}</p>");
         }
-
-        b.Append("</li>");
     }
 
     private static string Kind(string kind, int count) => (kind, count == 1) switch

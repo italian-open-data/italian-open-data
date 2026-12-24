@@ -18,6 +18,20 @@
           "into": { "type": "string", "pattern": "^[0-9]{6}$" }
         }
       }
+    },
+    "names": {
+      "type": "array",
+      "description": "Names that are not the one of the index, for the lists that have no code.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "into"],
+        "properties": {
+          "name": { "type": "string" },
+          "region": { "type": "string", "description": "Only where two municipalities have the same name." },
+          "into": { "type": "string", "pattern": "^[0-9]{6}$" }
+        }
+      }
     }
   }
 }

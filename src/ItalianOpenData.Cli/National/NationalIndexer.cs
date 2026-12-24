@@ -1,6 +1,5 @@
 using System.Collections.Concurrent;
 using System.Globalization;
-using System.Text;
 using ItalianOpenData.Util;
 using ItalianOpenData.Web;
 using ItalianOpenData.Yaml;
@@ -78,28 +77,39 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
     /// <summary>Null when it could not even be tried, for a reason that is not the publisher's.</summary>
     private async Task<NationalSourceState?> ReadAsync(NationalSource source, NationalSourceState? before, CancellationToken cancellationToken)
     {
+        var failures = before?.Failures ?? 0;
         var page = await _pages.GetOrAdd(source.VersionPage, url => web.GetAsync(url, cancellationToken)); // the same for the four lists of schools
         if (!page.Ok)
         {
             return Failed(Reasons.OfRequest(page.Status, page.Problem), page.Problem);
         }
 
+        var editions = new List<(string Name, DateOnly Day)>();
+        foreach (var name in source.VersionPattern.Matches(page.Html ?? string.Empty).Select(m => m.Groups[1].Value).Distinct(StringComparer.Ordinal))
+        {
+            var year = name.Length == 4 ? name + "1231" : name;
+            if (year.Length < 8 || !DateOnly.TryParseExact(year[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day))
+            {
+                return Failed(Reason.Unreadable, $"the name of the edition, '{name}', is not a year and does not end with a day");
+            }
+
+            editions.Add((name, day));
+        }
+
         // The pages list the past editions too, in an order of their own. A name begins with the year, and ends with the day.
-        if (source.VersionPattern.Matches(page.Html ?? string.Empty).Select(m => m.Groups[1].Value).Max(StringComparer.Ordinal) is not { Length: > 0 } version)
+        editions = source.Since is { } since
+            ? editions.Where(e => e.Day >= since).OrderBy(e => e.Day).ToList()
+            : editions.OrderBy(e => e.Name, StringComparer.OrdinalIgnoreCase).TakeLast(1).ToList();
+        if (editions.Count == 0)
         {
             return Failed(Reason.Unreadable, "the publisher's page names no edition");
         }
 
-        var year = version.Length == 4 ? version + "1231" : version;
-        if (year.Length < 8 || !DateOnly.TryParseExact(year[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day))
+        var usable = before is { ReadAt: not null, DataDate: not null } && before.ReaderVersion == NationalReaders.Version && Edition(source, before.Address) is not null ? before : null;
+        var due = editions.Where(e => usable is null || (source.Since is null ? usable.Address != Address(e.Name) || usable.DataDate != e.Day : e.Day > usable.DataDate)).ToList();
+        if (due.Count == 0)
         {
-            return Failed(Reason.Unreadable, $"the name of the edition, '{version}', is not a year and does not end with a day");
-        }
-
-        var address = source.Address.Replace(NationalSource.VersionMark, Uri.EscapeDataString(version), StringComparison.Ordinal);
-        if (before is { ReadAt: not null } && before.Address == address && before.DataDate == day && before.ReaderVersion == NationalReaders.Version)
-        {
-            return Described(before with { AttemptedAt = clock(), Reason = null, Problem = null, Failures = 0 }, source);
+            return Described(before! with { AttemptedAt = clock(), Reason = null, Problem = null, Failures = 0 }, source);
         }
 
         if (await places() is not { } where)
@@ -107,46 +117,67 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             return null;
         }
 
-        var file = await web.DownloadAsync(new Uri(address), MaxBytes, cancellationToken);
-        if (!file.Ok)
+        foreach (var (name, day) in due)
         {
-            var reason = Reasons.OfRequest(file.Status, file.Problem);
-            return Failed(reason == Reason.Unreachable && file.Status == 200 ? Reason.Unreadable : reason, file.Problem); // too large
-        }
-
-        try
-        {
-            using var text = new StreamReader(new MemoryStream(file.Content!, writable: false), Encoding.UTF8);
-            var (counts, items, elsewhere) = Count(NationalReaders.Read(source.Reader, text, DateOnly.FromDateTime(clock().UtcDateTime)), where);
-            if (items == 0 || items - elsewhere < (before?.ItemCount - before?.ItemsElsewhere) / 2)
+            var file = await web.DownloadAsync(new Uri(Address(name)), MaxBytes, cancellationToken);
+            if (!file.Ok)
             {
-                return Failed(Reason.Unreadable, $"the file holds {items - elsewhere} items in our municipalities, less than half of the edition before: it may be cut short"); // kept until it is whole again
+                var reason = Reasons.OfRequest(file.Status, file.Problem);
+                return Failed(reason == Reason.Unreachable && file.Status == 200 ? Reason.Unreadable : reason, file.Problem); // too large
             }
 
-            return Described(
-                new NationalSourceState
+            try
+            {
+                var (counts, items, elsewhere) = Count(NationalReaders.Read(source.Reader, file.Content!, DateOnly.FromDateTime(clock().UtcDateTime)), where);
+                if (items == 0 || (source.Since is null && items - elsewhere < (before?.ItemCount - before?.ItemsElsewhere) / 2))
                 {
-                    Id = source.Id,
-                    Dataset = source.Dataset,
-                    Title = source.Title,
-                    Address = address,
-                    Publisher = source.Publisher,
-                    LandingPage = source.LandingPage,
-                    AttemptedAt = clock(),
-                    ReaderVersion = NationalReaders.Version,
-                    ReadAt = clock(),
-                    DataDate = day,
-                    Bytes = file.Content!.Length,
-                    ItemCount = items,
-                    ItemsElsewhere = elsewhere,
-                    Municipalities = counts,
-                },
-                source);
+                    return Failed(Reason.Unreadable, $"the file holds {items - elsewhere} items in our municipalities, less than half of the edition before: it may be cut short"); // kept until it is whole again
+                }
+
+                if (source.Reader == NationalReader.Votes)
+                {
+                    counts = counts.ConvertAll(c => c with { Count = 1, Edition = day }); // two names of the same municipality are one
+                }
+
+                if (source.Since is not null)
+                {
+                    var here = counts.Select(c => c.IstatCode).ToHashSet(StringComparer.Ordinal);
+                    counts = [.. counts, .. (usable?.Municipalities ?? []).Where(c => !here.Contains(c.IstatCode))];
+                    counts.Sort((a, b) => string.CompareOrdinal(a.IstatCode, b.IstatCode));
+                    elsewhere += usable?.ItemsElsewhere ?? 0;
+                    items = counts.Count + elsewhere;
+                }
+
+                // For a list with many editions, the ones already read stay even if the next fails: it goes on from there.
+                before = usable = Described(
+                    new NationalSourceState
+                    {
+                        Id = source.Id,
+                        Dataset = source.Dataset,
+                        Title = source.Title,
+                        Address = Address(name),
+                        Publisher = source.Publisher,
+                        LandingPage = source.LandingPage,
+                        AttemptedAt = clock(),
+                        ReaderVersion = NationalReaders.Version,
+                        ReadAt = clock(),
+                        DataDate = day,
+                        Bytes = file.Content!.Length,
+                        ItemCount = items,
+                        ItemsElsewhere = elsewhere,
+                        Municipalities = counts,
+                    },
+                    source);
+            }
+            catch (InvalidDataException ex)
+            {
+                return Failed(Reason.Unreadable, $"{(due.Count > 1 ? name + ": " : "")}{ex.Message}");
+            }
         }
-        catch (InvalidDataException ex)
-        {
-            return Failed(Reason.Unreadable, ex.Message);
-        }
+
+        return before;
+
+        string Address(string edition) => source.Address.Replace(NationalSource.VersionMark, Uri.EscapeDataString(edition), StringComparison.Ordinal);
 
         NationalSourceState Failed(Reason reason, string? problem) => Described(
             (before ?? new NationalSourceState { Id = source.Id, Dataset = source.Dataset, Title = source.Title, Address = source.Address, Publisher = source.Publisher, LandingPage = source.LandingPage, AttemptedAt = default }) with
@@ -155,7 +186,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                 ReaderVersion = NationalReaders.Version,
                 Reason = Reasons.ToText(reason),
                 Problem = problem ?? "unknown",
-                Failures = (before?.Failures ?? 0) + 1,
+                Failures = failures + 1,
             },
             source);
     }

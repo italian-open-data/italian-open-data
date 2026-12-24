@@ -372,8 +372,8 @@ public static class DatabaseReader
             return new NationalFile();
         }
 
-        var counts = Rows(connection, "SELECT source_id, istat_code, kind, item_count FROM national_count ORDER BY source_id, istat_code, kind")
-            .Select(r => (Source: r.Text(0), Count: new NationalCount(r.Text(1), r.Text(2), r.Int(3)))).ToLookup(c => c.Source, c => c.Count, StringComparer.Ordinal);
+        var counts = Rows(connection, $"SELECT source_id, istat_code, kind, item_count, {(HasColumn(connection, "national_count", "edition") ? "edition" : "NULL")} FROM national_count ORDER BY source_id, istat_code, kind")
+            .Select(r => (Source: r.Text(0), Count: new NationalCount(r.Text(1), r.Text(2), r.Int(3), r.DateOrNull(4)))).ToLookup(c => c.Source, c => c.Count, StringComparer.Ordinal);
         return new NationalFile
         {
             Sources = Rows(connection, $"""
