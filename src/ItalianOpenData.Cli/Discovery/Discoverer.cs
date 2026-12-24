@@ -306,12 +306,24 @@ public sealed partial class Discoverer
         // it counts once. Within a section repeated addresses stay: many grants may share the page that lists them.
         var elsewhere = new HashSet<string>(StringComparer.Ordinal);
         var unperiodised = new List<(SectionListing Listing, Publication Item)>();
+        var old = 0;
+        var today = DateOnly.FromDateTime(DateTime.UtcNow);
         foreach (var listing in listings)
         {
             var accepted = listing.Items.Where(i => target.Accepts(i.Text) && !(Keys(i) is { Count: > 0 } keys && keys.All(elsewhere.Contains))).ToList();
             elsewhere.UnionWith(accepted.SelectMany(Keys));
-            foreach (var item in accepted)
+            foreach (var item in target.RecentMonths is null ? accepted : accepted.OrderByDescending(i => i.PublishedOn ?? DateOnly.MinValue).ToList())
             {
+                switch (target.IsRecent(item, today))
+                {
+                    case false:
+                        old++;
+                        continue;
+                    case null:
+                        discovery.WithoutPeriodWithheld++; // no date at all: not opened, in doubt it stays out
+                        continue;
+                }
+
                 var period = TitleParser.Period(item.Text, kind, out var coarser);
                 if (period is null)
                 {
@@ -343,6 +355,7 @@ public sealed partial class Discoverer
                 await run.Adapter.LoadDocumentsAsync(_web, listing, [item], cancellationToken);
             }
 
+            Keep(target, item);
             var dated = item.Documents
                 .Select(d => (Document: d, Period: TitleParser.Period($"{d.Name} {Uri.UnescapeDataString(d.Url)}", kind, out var coarser), Coarser: coarser))
                 .Where(x => x.Period is not null)
@@ -364,7 +377,7 @@ public sealed partial class Discoverer
         if (byPeriod.Count == 0)
         {
             var withoutPeriod = discovery.WithoutPeriod.Count + discovery.WithoutPeriodWithheld;
-            discovery.Outcome = EnumText.ToSnake(withoutPeriod > 0 ? DiscoveryOutcome.Found : DiscoveryOutcome.NoMatchingItems);
+            discovery.Outcome = EnumText.ToSnake(withoutPeriod > 0 ? DiscoveryOutcome.Found : old > 0 ? DiscoveryOutcome.NothingRecent : DiscoveryOutcome.NoMatchingItems);
             return discovery;
         }
 
@@ -386,6 +399,7 @@ public sealed partial class Discoverer
                 notLoaded += needing.Skip(allowed).Count(i => i.Documents.Count == 0);
             }
 
+            items.ForEach(i => Keep(target, i.Item));
             var edition = new DiscoveredEdition
             {
                 Period = period.ToString(),
@@ -416,6 +430,13 @@ public sealed partial class Discoverer
         discovery.WithheldFormats = discovery.WithheldFormats.Distinct().Order(StringComparer.Ordinal).ToList();
         discovery.Outcome = EnumText.ToSnake(DiscoveryOutcome.Found);
         return discovery;
+    }
+
+    /// <summary>Leaves out the files of a publication that are about people, or that the dataset does not take.</summary>
+    private static void Keep(SectionTarget target, Publication item)
+    {
+        var files = item.Documents.Count;
+        item.Documents.RemoveAll(d => !target.AcceptsFile(item.Title, d, files));
     }
 
     /// <summary>What tells that two sections list the same publication: its files or, before they are loaded, title and date, or the end

@@ -80,8 +80,56 @@ public class CatalogSectionsTests
     [InlineData("A31", "Piano della performance 2024", false)]
     [InlineData("A31", "Schede valutazione performance 2023", false)]
     [InlineData("A31", "Valutazione della performance individuale del personale 2025", false)]
+    [InlineData("A32", "Concorso pubblico per esami per la copertura di n. 1 posto di Istruttore tecnico", true)]
+    [InlineData("A32", "AVVISO DI MOBILITA' VOLONTARIA ESTERNA PER LA COPERTURA DI UN POSTO DI ISTRUTTORE", true)]
+    [InlineData("A32", "Graduatoria finale · Concorso per istruttore tecnico", false)]
+    [InlineData("A32", "Elenco ammessi alla prova orale · Bando di concorso pubblico per esami", false)]
+    [InlineData("A32", "Diario delle prove · Bando di concorso pubblico per esami", false)]
+    [InlineData("A32", "Verbale n. 5 · Bando di concorso pubblico per titoli ed esami", false)]
+    [InlineData("A32", "Nomina della commissione · Concorso pubblico istruttore", false)]
+    [InlineData("A32", "Concorso di idee per intitolazione nuova scuola primaria", false)]
+    [InlineData("A32", "Interpello per il conferimento dell'incarico di Elevata Qualificazione", false)]
+    [InlineData("A32", "Concorso pubblico per funzionario dell'area dell'elevata qualificazione", true)]
+    [InlineData("A32", "Avviso per la progressione tra le aree riservato al personale interno", false)]
     public void Tells_the_publications_apart(string dataset, string title, bool expected) =>
         Assert.Equal(expected, Sections().Targets.Single(t => t.Dataset == dataset).Accepts(title));
+
+    /// <summary>A call shares its publication with the papers that name the candidates: the file must say itself that it is the call.</summary>
+    [Theory]
+    [InlineData("Bando istruttore tecnico.pdf", "https://x.it/f/1", 9, true)]
+    [InlineData("allegato", "https://x.it/f/bando_concorso_2026.pdf", 9, true)]
+    [InlineData("", "https://x.it/getfile?id=12", 1, true)]
+    [InlineData("", "https://x.it/getfile?id=12", 2, false)]
+    [InlineData("Scan5682", "https://x.it/f/2", 1, false)]
+    [InlineData("gradautoria_finale", "https://x.it/f/3", 1, false)]
+    [InlineData("Prove concorso", "https://x.it/f/7", 2, false)]
+    [InlineData("Graduatoria_concorso.pdf", "https://x.it/f/4", 1, false)]
+    [InlineData("AVVISO Elenco Ammessi prova orale", "https://x.it/f/5", 3, false)]
+    [InlineData("avviso.pdf", "https://x.it/f/graduatoria-finale.pdf", 3, false)]
+    [InlineData("bando-nomina-commissione.pdf", "https://x.it/f/6", 3, false)]
+    public void Of_a_competition_only_the_file_of_the_call_is_kept(string name, string url, int files, bool expected) =>
+        Assert.Equal(expected, Sections().Targets.Single(t => t.Dataset == "A32").AcceptsFile("Concorso pubblico per istruttore", new DiscoveredDocument(url, name, "PDF"), files));
+
+    [Theory]
+    [InlineData("A29", "Curriculum_responsabile.pdf", false)]
+    [InlineData("A29", "Organigramma 2026.pdf", true)]
+    [InlineData("A10", "dichiarazione_incompatibilita.pdf", false)]
+    public void No_dataset_keeps_a_file_about_a_person(string dataset, string name, bool expected) =>
+        Assert.Equal(expected, Sections().Targets.Single(t => t.Dataset == dataset).AcceptsFile("Documenti", new DiscoveredDocument("https://x.it/f/1", name, "PDF"), 1));
+
+    [Theory]
+    [InlineData("Bando di concorso", "2026-02-01", true)]
+    [InlineData("Bando di concorso", "2025-12-23", false)]
+    [InlineData("Bando di concorso 2026", null, true)]
+    [InlineData("Bando di concorso 2025", null, null)]
+    [InlineData("Bando di concorso 2021", null, false)]
+    [InlineData("Bando di concorso", null, null)]
+    public void A_call_is_kept_for_twelve_months(string title, string? published, bool? expected)
+    {
+        var target = Sections().Targets.Single(t => t.Dataset == "A32");
+        var item = new Publication { Title = title, PublishedOn = published is null ? null : DateOnly.Parse(published, System.Globalization.CultureInfo.InvariantCulture) };
+        Assert.Equal(expected, target.IsRecent(item, new DateOnly(2026, 12, 24)));
+    }
 
     [Fact]
     public void Every_mandatory_dataset_has_its_section()

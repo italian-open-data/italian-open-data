@@ -261,6 +261,11 @@ public static partial class DiscoveryApplier
                 notes.Add($"{found.WithoutPeriod.Count} more publications whose title gives no period, e.g. '{found.WithoutPeriod[0]}'.");
             }
         }
+        else if (outcome == "nothing_recent")
+        {
+            status = DatasetStatus.Missing;
+            notes.Add($"The section exists in 'Amministrazione trasparente' (platform {discovery.Platform}), and lists nothing from the last {target.RecentMonths} months.");
+        }
         else if (outcome == "section_empty")
         {
             status = DatasetStatus.Missing;

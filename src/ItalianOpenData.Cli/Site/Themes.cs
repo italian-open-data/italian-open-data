@@ -61,10 +61,10 @@ public static class Themes
             .ToList();
     }
 
-    /// <summary>What does not apply, was not looked for yet (new in the catalog) or is none according to a national list is left out: it would look like something the municipality does not publish.</summary>
+    /// <summary>What does not apply, was not looked for yet (new in the catalog) is none according to a national list, or may have nothing to publish is left out: it would look like something the municipality does not publish.</summary>
     public static ThemeCount Count(Theme theme, IReadOnlyList<DatasetState> states)
     {
-        var own = theme.Counted.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed)).ToList();
+        var own = theme.Counted.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed or DatasetState.MayBeNone or DatasetState.NothingRecent)).ToList();
         var found = own.Count(IsFound);
         var missing = own.Count(s => s == DatasetState.Missing);
         return new ThemeCount(own.Count(s => s == DatasetState.Available), own.Count, own.Count - found - missing, found > 0, missing > 0);

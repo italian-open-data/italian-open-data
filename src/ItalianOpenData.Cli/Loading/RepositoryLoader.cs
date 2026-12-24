@@ -88,6 +88,7 @@ public static partial class RepositoryLoader
                 Priority = priority ?? Priority.Low,
                 Holder = holder ?? Holder.Municipality,
                 AppliesWhen = appliesWhen,
+                OnlyIfAny = item.Bool("only_if_any") ?? false,
                 PreferredFormats = preferred,
                 TypicalSource = item.String("typical_source"),
                 Notes = item.String("notes"),

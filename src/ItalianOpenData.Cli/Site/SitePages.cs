@@ -363,6 +363,7 @@ public static class SitePages
     {
         "found" => L.T("found", "trovato"),
         "section_empty" => L.T("section empty", "sezione vuota"),
+        "nothing_recent" => L.T("nothing recent", "niente di recente"),
         "no_matching_items" => L.T("no matching publication", "nessuna pubblicazione corrispondente"),
         "section_unreadable" => L.T("section unreadable", "sezione illeggibile"),
         "section_not_found" => L.T("section not found", "sezione non trovata"),

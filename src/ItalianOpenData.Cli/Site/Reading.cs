@@ -66,6 +66,12 @@ public enum DatasetState
 
     /// <summary>The national list was read, and has none in this municipality.</summary>
     NoneListed = '0',
+
+    /// <summary>Its section is empty, and the data exist only if the case does: nobody can tell from outside whether something is missing.</summary>
+    MayBeNone = 'v',
+
+    /// <summary>Like <see cref="MayBeNone"/>: its section lists only what is too old to be kept.</summary>
+    NothingRecent = 'o',
 }
 
 /// <summary>Why something of a municipality could not be read, and who must act. The key is stable, for filters and links.</summary>
@@ -132,13 +138,14 @@ public sealed class Reading
         var discoveries = (input.Discoveries?.Municipalities ?? []).GroupBy(d => d.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
         var buses = BusTimetables.ByMunicipality(input.Transit, input.Scores.ReferenceDate);
         var national = new NationalLists.Answers(input.National);
+        var onlyIfAny = (input.Repository?.Catalog.Datasets ?? []).Where(d => d.OnlyIfAny).Select(d => d.Id).ToHashSet(StringComparer.Ordinal);
         return input.Scores.Municipalities.ToDictionary(
             m => m.IstatCode,
-            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses[m.IstatCode].ToList(), input.Scores.ReferenceDate, national),
+            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny),
             StringComparer.Ordinal);
     }
 
-    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null)
+    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default, NationalLists.Answers? national = null, IReadOnlySet<string>? onlyIfAny = null)
     {
         var findings = (discovery?.Datasets ?? []).GroupBy(d => d.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().Outcome, StringComparer.Ordinal);
         var hasValidBuses = buses?.Any(s => !s.IsExpired(today)) ?? false;
@@ -147,7 +154,8 @@ public sealed class Reading
             : national?.SaysNone(m.IstatCode, d.Id) == true ? DatasetState.NoneListed
             : d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
             ? hasValidBuses ? DatasetState.Available : DatasetState.Expired
-            : StateOf(d, findings.GetValueOrDefault(d.Id))).ToList();
+            : StateOf(d, findings.GetValueOrDefault(d.Id), onlyIfAny?.Contains(d.Id) ?? false)).ToList();
+        var mayBeNone = m.Datasets.Index().Where(x => states[x.Index] is DatasetState.MayBeNone or DatasetState.NothingRecent).Select(x => x.Item.Id).ToHashSet(StringComparer.Ordinal);
         var all = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
         var mandatory = findings.Count == 0 ? all : all.Where(d => d.Status != "to_verify" || d.RecordFile is not null || findings.ContainsKey(d.Id)).ToList();
         var found = mandatory.Count(d => d.Status == "published");
@@ -210,7 +218,7 @@ public sealed class Reading
             National = lists,
             _hasValidBuses = hasValidBuses,
             Found = found,
-            Expected = mandatory.Count,
+            Expected = mandatory.Count(d => !mayBeNone.Contains(d.Id)),
             Waiting = all.Count - mandatory.Count,
             InRankings = sure && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
         };
@@ -223,11 +231,16 @@ public sealed class Reading
         _ => ReadingGroup.NoAnswer,
     };
 
-    private static DatasetState StateOf(DatasetScore d, string? finding)
+    private static DatasetState StateOf(DatasetScore d, string? finding, bool onlyIfAny)
     {
         if (d.AvailableAnywhere)
         {
             return DatasetState.Available;
+        }
+
+        if (onlyIfAny && (d.Status is "missing" or "to_verify") && (finding is "section_empty" or "nothing_recent"))
+        {
+            return finding == "nothing_recent" ? DatasetState.NothingRecent : DatasetState.MayBeNone;
         }
 
         return d.Status switch
@@ -238,7 +251,7 @@ public sealed class Reading
             _ => finding switch
             {
                 "found" => DatasetState.NoPeriod,
-                "section_empty" => DatasetState.Missing,
+                "section_empty" or "nothing_recent" => DatasetState.Missing,
                 "no_matching_items" => DatasetState.NotRecognised,
                 "section_unreadable" => DatasetState.SectionUnreadable,
                 "section_not_found" => DatasetState.SectionNotFound,
@@ -300,6 +313,8 @@ public sealed class Reading
         DatasetState.SectionNotFound => L.T("section not found", "sezione non trovata"),
         DatasetState.Unreadable => L.T("not readable: the site is closed", "non leggibile: il sito è chiuso"),
         DatasetState.NotApplicable => L.T("does not apply", "non applicabile"),
+        DatasetState.MayBeNone => L.T("empty section: there may be nothing to publish", "sezione vuota: forse non c'è nulla da pubblicare"),
+        DatasetState.NothingRecent => L.T("nothing recent", "niente di recente"),
         DatasetState.NoneListed => L.T("none in the national list", "nulla nell'elenco nazionale"),
         _ => L.T("not searched yet", "non ancora cercato"),
     };

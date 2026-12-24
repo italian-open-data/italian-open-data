@@ -38,6 +38,7 @@ public static class DatasetNames
         ["A29"] = ("Organisation chart", "Organigramma"),
         ["A30"] = ("Staff agreements", "Accordi sul personale"),
         ["A31"] = ("Performance", "Performance"),
+        ["A32"] = ("Job competitions", "Concorsi"),
         ["B01"] = ("Buses", "Autobus"),
         ["B02"] = ("Live buses", "Autobus in tempo reale"),
         ["B03"] = ("Waste calendar", "Calendario rifiuti"),

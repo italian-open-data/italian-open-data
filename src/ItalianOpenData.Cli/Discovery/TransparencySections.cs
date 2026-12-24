@@ -20,6 +20,15 @@ public sealed class SectionTarget
 
     public Regex? Exclude { get; init; }
 
+    /// <summary>
+    /// What the name of a file must say to be kept. For sections where one publication gathers papers of every kind: a job
+    /// competition files its call together with the ranking list, and only the first may be linked.
+    /// </summary>
+    public Regex? Files { get; init; }
+
+    /// <summary>Only what was published in the last months: a call of years ago is of no use, and its papers are about people.</summary>
+    public int? RecentMonths { get; init; }
+
     /// <summary>Publications name people: keep counts, periods and formats only.</summary>
     public bool PersonalData { get; init; }
 
@@ -32,6 +41,57 @@ public sealed class SectionTarget
         var clean = text.Replace('_', ' ');
         return !PersonalPapers.Is(clean) && (Include is null || Include.IsMatch(clean)) && (Exclude is null || !Exclude.IsMatch(clean));
     }
+
+    /// <summary>
+    /// True if a file of an accepted publication may be kept. Where the section mixes calls and people, both its name and the end of
+    /// its address are read, and in doubt it stays out; a file without a name goes by the title, if the publication has no other.
+    /// </summary>
+    public bool AcceptsFile(string title, DiscoveredDocument document, int filesOfPublication)
+    {
+        var name = Words(document.Name);
+        if (PersonalPapers.Is(name))
+        {
+            return false;
+        }
+
+        if (Files is null)
+        {
+            return true;
+        }
+
+        var path = document.Url.Split('?', '#')[0];
+        var leaf = Words(Uri.UnescapeDataString(path[(path.LastIndexOf('/') + 1)..]));
+        if (PersonalPapers.Is(leaf) || (Exclude is not null && (Exclude.IsMatch(name) || Exclude.IsMatch(leaf))))
+        {
+            return false;
+        }
+
+        return Files.IsMatch(name) || Files.IsMatch(leaf) || (name.Length == 0 && filesOfPublication == 1 && Files.IsMatch(Words(title)));
+    }
+
+    /// <summary>Whether a publication is recent enough; null when nothing says when it is from.</summary>
+    public bool? IsRecent(Publication item, DateOnly today)
+    {
+        if (RecentMonths is not { } months)
+        {
+            return true;
+        }
+
+        if (item.PublishedOn is { } date)
+        {
+            return date >= today.AddMonths(-months);
+        }
+
+        return TitleParser.Period(item.Text, PeriodKind.Year, out _) is not { } year ? null
+            : year.Year >= today.Year ? true
+            : year.Year < today.Year - ((months + 11) / 12) ? false
+            : null; // last year: it may be from January or from December
+    }
+
+    /// <summary>A file name as words: "bando_istruttore-2026.pdf" is "bando istruttore 2026 pdf".</summary>
+    private static string Words(string? text) => text is null ? string.Empty : SeparatorRegex.Replace(text, " ").Trim();
+
+    private static readonly Regex SeparatorRegex = new(@"[_\-+.\s]+", RegexOptions.CultureInvariant);
 }
 
 /// <summary>A path in the Allegato 1 tree: the top section and, usually, a subsection (both normalised).</summary>
@@ -73,6 +133,8 @@ public sealed class TransparencySections
             var aliases = item.StringList("aliases");
             var include = Pattern(item, "include");
             var exclude = Pattern(item, "exclude");
+            var files = Pattern(item, "files");
+            var recent = item.Int("recent_months");
             var personal = item.Bool("personal_data") ?? false;
             item.ReportUnknownKeys();
             if (dataset is null)
@@ -102,6 +164,8 @@ public sealed class TransparencySections
                 Aliases = aliases.Select(SectionNames.Normalize).ToList(),
                 Include = include,
                 Exclude = exclude,
+                Files = files,
+                RecentMonths = recent,
                 PersonalData = personal,
             });
         }

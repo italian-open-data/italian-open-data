@@ -23,6 +23,7 @@ public static partial class PersonalPapers
             var removed = dataset.WithoutPeriod.RemoveAll(Is);
             foreach (var edition in dataset.Editions)
             {
+                edition.Items.ForEach(i => i.Documents.RemoveAll(d => d.Name is not null && Is(d.Name)));
                 var items = edition.Items.RemoveAll(i => Is(i.Title));
                 edition.ItemCount -= items;
                 removed += items;
@@ -41,7 +42,7 @@ public static partial class PersonalPapers
         }
     }
 
-    [GeneratedRegex(@"\bcurricul(?:um|a)\b|dichiarazion[ei]\s+sostitutiv|atto\s+(?:di|d[ei]\s+la)\s+notoriet|inconferibilit|incompatibilit|\bgraduatori[ae]\b", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"\bcurricul(?:um|a)\b|\bcv\b|dichiarazion[ei]\s+sostitutiv|atto\s+(?:di|d[ei]\s+la)\s+notoriet|inconferibilit|incompatibilit|\bgraduatori[ae]\b", RegexOptions.IgnoreCase)]
     private static partial Regex PaperRegex();
 
     /// <summary>

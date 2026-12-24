@@ -58,6 +58,9 @@ public sealed class ExpectedDataset
     /// <summary>"always", or the name of a service flag in municipality.yaml (e.g. urban_public_transport).</summary>
     public string AppliesWhen { get; init; } = "always";
 
+    /// <summary>The data exist only if the case does (a company, a competition): an empty section may mean there is nothing to publish.</summary>
+    public bool OnlyIfAny { get; init; }
+
     public IReadOnlyList<string> PreferredFormats { get; init; } = [];
 
     public string? TypicalSource { get; init; }

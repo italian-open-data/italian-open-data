@@ -277,6 +277,7 @@ datasets:
     due_after_months: 14
     priority: medium
     holder: municipality
+    only_if_any: true
     preferred_formats: [CSV, XLSX]
 
   - id: A17
@@ -289,6 +290,7 @@ datasets:
     due_after_months: 18
     priority: medium
     holder: municipality
+    only_if_any: true
     preferred_formats: [CSV, XLSX]
     notes: "Share held, cost for the municipality and results of the last three years of each company."
 
@@ -340,6 +342,7 @@ datasets:
     frequency: on_event
     priority: low
     holder: municipality
+    only_if_any: true
     preferred_formats: [PDF]
     notes: "Only if there are any: a municipality without findings has nothing to publish."
 
@@ -465,6 +468,19 @@ datasets:
     holder: municipality
     preferred_formats: [PDF]
     notes: "What was achieved in the year, due by 30 June of the next one; never the evaluation of one person."
+
+  - id: A32
+    category: A
+    theme: staff
+    title: Job competitions
+    title_it: Bandi di concorso
+    legal_basis: "D.Lgs. 33/2013, art. 19"
+    frequency: on_event
+    priority: medium
+    holder: municipality
+    only_if_any: true
+    preferred_formats: [PDF]
+    notes: "Only the calls of the last 12 months: never ranking lists, results, candidates or boards."
 
   # ── B · Service data ──────────────────────────────────────────────────────────────────────────
   - id: B01

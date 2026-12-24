@@ -56,14 +56,14 @@ public static class DiscoveryWriter
 
         sb.AppendLine("## By dataset");
         sb.AppendLine();
-        sb.AppendLine("| Dataset | Found | Section empty | No such publication | Section unreadable | No such section |");
+        sb.AppendLine("| Dataset | Found | Section empty, or nothing recent | No such publication | Section unreadable | No such section |");
         sb.AppendLine("|---|---:|---:|---:|---:|---:|");
         foreach (var id in ids)
         {
             var outcomes = searches.Where(d => d.Dataset == id).CountBy(d => d.Outcome).ToDictionary(o => o.Key, o => o.Value, StringComparer.Ordinal);
             var title = Escape(catalog.Dataset(id)?.TitleIt ?? catalog.Dataset(id)?.Title ?? string.Empty);
             int Of(DiscoveryOutcome outcome) => outcomes.GetValueOrDefault(EnumText.ToSnake(outcome));
-            sb.AppendLine(CultureInfo.InvariantCulture, $"| {id} {title} | {Of(DiscoveryOutcome.Found)} | {Of(DiscoveryOutcome.SectionEmpty)} | {Of(DiscoveryOutcome.NoMatchingItems)} | {Of(DiscoveryOutcome.SectionUnreadable)} | {Of(DiscoveryOutcome.SectionNotFound)} |");
+            sb.AppendLine(CultureInfo.InvariantCulture, $"| {id} {title} | {Of(DiscoveryOutcome.Found)} | {Of(DiscoveryOutcome.SectionEmpty) + Of(DiscoveryOutcome.NothingRecent)} | {Of(DiscoveryOutcome.NoMatchingItems)} | {Of(DiscoveryOutcome.SectionUnreadable)} | {Of(DiscoveryOutcome.SectionNotFound)} |");
         }
 
         sb.AppendLine();

@@ -186,3 +186,13 @@ datasets:
     aliases: ["Relazione sulla performance"]
     include: 'performance|relazion|^\W*(?:anno|anni|esercizio|annualit\S*)?\W*20\d\d(?:\W+20\d\d)?\W*$'
     exclude: '^(?!.*relazion).*(?:\bpian[oi]\b|\bpeg\b|\bsistema\b|obiettivi)|\bsched[ae]\b|liquidazion|\bfondo\b|contratt|individual|\bverbale\b|titolari|incaricat|dirigent'
+
+  # A competition files its call together with everything that follows, ranking lists included (the law wants them published
+  # too): the title and the file itself must both say it is a call, and in doubt the file stays out.
+  - dataset: A32
+    sections: ["Bandi di concorso"]
+    aliases: ["Concorsi", "Bandi di concorso e selezioni", "Concorsi e selezioni"]
+    include: '^(?=.*(?:concors|\bselezion|mobilit|\binterpell|reclutament|avviament|(?:bando|avviso).*(?:assunzion|copertura|posti?\b|incarico.*110)))(?=.*\b(?:bando|avviso|concorso|selezione|mobilit[aà]|interpello|procedura (?:selettiva|comparativa|concorsuale))\b)'
+    exclude: 'graduator|^\W*prov[ae]\b|\besit[oi]\b|ammess|ammission|esclus|candidat|\belench?[oi]|commission|verbal|convocazion|calendari|diari\w* (?:dell|prov|esam)|\btracc[ei]|\bbust[ae]\b|punteggi|valutazion|\bcriteri|vincitor|idone[oi]\b|\bnomin|risultat|scorriment|rinunci|(?:prov[ae]|esam[ei]|colloqui\w*)\W+(?:scritt|oral|pratic|preselettiv|idoneit|d.idoneit|attitudin|del|della|unica)|preselezion|preselettiv|(?:data|dat[ae] e sede|sede|svolgimento|istruzion\w*|avviso) (?:dell[ae]|di|per l[ae]) prov|comunicazion|progression|differenzial|\bdomand[ae]\b|\bmodell[oi]\b|\bmodulo\b|\bistanz[ae]\b|\bdetermin(?:a|azione)\b|\bdelibera|\bdecreto\b|approvazion|revoca|manifestazion\w* (?:di|d)\W*interess|affidament|aggiudicazion|contribut|borse? di|curricul|dichiarazion|rilevator|stabilizzazion|informativa|ricevut|manuale|europe|\bidee\b|progettazion|fotograf|letterar|poesi|incaric\w*\W+(?:\w+\W+){0,3}(?:elevata|posizion)|nominativ|\bintern[aoi]\b|\bautori[sz]+a|\bgrad\w*tori'
+    files: '\b(?:bando|avviso|concorso|selezione|mobilit[aà]|interpello|procedura (?:selettiva|comparativa|concorsuale))\b'
+    recent_months: 12

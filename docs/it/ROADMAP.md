@@ -98,14 +98,14 @@ Da dove viene l'idea: *Scenario: il comune virtuale* in [VISIONE.md](VISIONE.md)
 *Aggiunto il 2026-12-24, dopo lo [studio](STUDIO-DATI.md). Il primo gruppo di dati è costruito.*
 
 **Che cosa manca.** I 95 obblighi di legge non diventano 95 dati: molti sono pezzi dello stesso dato, e 39 restano fuori o
-arrivano da una banca dati nazionale. Ne avevamo 12 e dal 2026-12-24 ne abbiamo 31; lo studio ne ha provati 23 oltre ai primi 12. Il traguardo è quindi di **35 dati
+arrivano da una banca dati nazionale. Ne avevamo 12 e dal 2026-12-24 ne abbiamo 32; lo studio ne ha provati 23 oltre ai primi 12. Il traguardo è quindi di **35 dati
 obbligatori**, in sette temi, più i servizi locali.
 
 | Tema | Abbiamo | Da aggiungere |
 |---|---|---|
 | Bilancio e pagamenti | Bilancio di previsione (A01), rendiconto (A02), pagamenti (A03), tempi di pagamento (A04), indicatori di bilancio (A13), costi dei servizi (A14), debiti verso i fornitori (A19) | – |
 | Contributi e servizi | Contributi (A05), carta dei servizi (A25), procedimenti (A26), criteri dei contributi (A27) | – |
-| Personale | Dotazione e costi (A06), assenze (A07), premi (A15), contratti integrativi (A30), performance (A31); accanto, i dipendenti nel conto annuale dello Stato (C12) | Personale non a tempo indeterminato, bandi di concorso |
+| Personale | Dotazione e costi (A06), assenze (A07), premi (A15), contratti integrativi (A30), performance (A31), bandi di concorso (A32); accanto, i dipendenti nel conto annuale dello Stato (C12) | Personale non a tempo indeterminato |
 | Organizzazione | PIAO (A12), statuto e regolamenti (A28), organigramma (A29) | – |
 | Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17) | Gli altri enti controllati |
 | Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
@@ -193,12 +193,16 @@ Ogni passo si misura prima di iniziare il successivo.
         restavano senza file. Ora sono 220, allo stesso ritmo; un test le tiene al passo con il catalogo.
       - Due dati passano al gruppo dopo. Gli interventi di emergenza: molti sono ordinanze su singoli cittadini. Tempi e costi delle opere:
         spesso solo un link alla banca dati nazionale, che è in manutenzione.
-   4. *Quelli che chiedono prima delle regole.* **Regole proposte il 24 dicembre 2026, da approvare: niente è costruito.** Provate sui titoli
-      raccolti in 119 comuni durante lo studio.
+   4. *Quelli che chiedono prima delle regole.* **Regole approvate il 24 dicembre 2026.** Provate prima sui titoli
+      raccolti in 119 comuni durante lo studio; costruiti finora: concorsi e sezioni vuote.
       - **Bandi di concorso.** Si tiene il link al file del bando, solo se il titolo dice bando, avviso o selezione. Mai
         graduatorie, esiti, ammessi, candidati, commissioni, verbali, calendari delle prove: la legge obbliga il comune a pubblicare anche le graduatorie
         (art. 19 del d.lgs. 33/2013), quindi stanno nella stessa sezione. Mai la pagina del concorso, che le elenca tutte insieme. Un bando
-        esce dall'indice dopo 12 mesi. Il portale nazionale inPA vieta i programmi (robots.txt). Prima serve una prova: finora abbiamo tenuto solo conteggi.
+        esce dall'indice dopo 12 mesi. Il portale nazionale inPA vieta i programmi (robots.txt). 
+        *Costruito il 24 dicembre 2026 (A32).* Provato su 180 comuni. Nei primi 90, sotto titoli puliti, 231 file su 399 dovevano restare
+        fuori (graduatorie, candidati, commissioni): quindi è il file stesso a dover dire che è il bando, e nel dubbio si lascia. Negli altri 90, 21
+        hanno un bando recente con un file, 35 una sezione vuota o solo bandi vecchi, 14 bandi senza data, che contiamo e non colleghiamo; dei 49 file
+        nessuno è una graduatoria. Un comune si legge ogni 30 giorni: è un indice, non un avviso per chi cerca lavoro.
       - **Personale non a tempo indeterminato.** Solo tabelle e costi complessivi. Fuori contratti, assunzioni, incarichi, proroghe ed elenchi
         di persone: dal 2016 l'elenco nominativo non è più dovuto (art. 17). Così restano 39 comuni su 61 che hanno qualcosa. "Non ne abbiamo" vale
         come risposta.
@@ -207,13 +211,14 @@ Ogni passo si misura prima di iniziare il successivo.
       - **Tempi e costi delle opere.** Dalla banca dati nazionale (BDAP), quando finisce la manutenzione: non dalle sezioni dei comuni.
       - **Proventi delle multe.** Dalla fonte nazionale: il Ministero dell'interno pubblica le relazioni di tutti gli enti, anche quelle a zero
         ([circolare 11/2026](https://dait.interno.gov.it/documenti/circ-dait-011-finloc-05-02-2026.pdf)). Le relazioni stanno su
-        `finanzalocale.interno.gov.it`, il cui robots.txt rimanda a una pagina normale: non dice né sì né no. Non l'abbiamo aperto. Nei siti
+        `finanzalocale.interno.gov.it`, il cui robots.txt rimanda a una pagina normale: non dice né sì né no. La lettura è stata approvata il 24 dicembre 2026. Nei siti
         dei comuni la relazione si trova solo in 17 su 119.
       - **Calendario dei rifiuti.** Facoltativo e senza un posto fisso: 1 comune su 119 lo ha in Amministrazione trasparente. Prima uno studio su 100 comuni, partendo dal sito del comune
         e dal gestore a cui il comune rimanda; si tiene un solo link per comune, con l'anno.
       - **Sezione vuota.** Per i dati che esistono solo se c'è il caso (Corte dei conti, società, affitti, concorsi, personale a termine,
-        emergenze) il sito scrive "sezione vuota: forse non c'è nulla da pubblicare" e non la conta fra le mancanze.
-      - **Per tutti:** se un titolo fa il nome di una persona il link non si tiene, e nel dubbio resta fuori.
+        emergenze) il sito scrive "sezione vuota: forse non c'è nulla da pubblicare" e non la conta fra le mancanze. *Costruito il 24 dicembre 2026* per
+        Corte dei conti, società, affitti e concorsi; i punteggi (tappa 6) dovranno seguire la stessa regola.
+      - **Per tutti:** se un titolo fa il nome di una persona il link non si tiene, e nel dubbio resta fuori. *Dal 24 dicembre 2026* vale anche per i nomi dei file.
 
 - **Fatto quando:** i 35 dati obbligatori sono letti in ogni comune che ci lascia entrare, il sito sta sotto i 500 MB e ogni
   giro finisce in tempo.

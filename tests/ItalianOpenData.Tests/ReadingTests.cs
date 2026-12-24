@@ -94,6 +94,27 @@ public class ReadingTests
         Assert.Equal("refused", reading.Reasons[0].Key);
     }
 
+    /// <summary>A municipality without companies has an empty section: it must not look as if it hid something.</summary>
+    [Theory]
+    [InlineData("missing", "section_empty", DatasetState.MayBeNone)]
+    [InlineData("missing", "nothing_recent", DatasetState.NothingRecent)]
+    [InlineData("missing", null, DatasetState.Missing)]
+    [InlineData("to_verify", "section_not_found", DatasetState.SectionNotFound)]
+    public void An_empty_section_is_not_a_gap_where_there_may_be_nothing(string status, string? outcome, DatasetState expected)
+    {
+        var town = Town(Dataset("A01", "published", 1, 1), Dataset("A17", status));
+        var discovery = outcome is null ? null : Discovery("ok", ("A01", "found"), ("A17", outcome));
+        var reading = Reading.Of(town, null, discovery, new StateFile(), onlyIfAny: new HashSet<string> { "A17" });
+        Assert.Equal(expected, reading.States[1]);
+        Assert.Equal(expected is DatasetState.MayBeNone or DatasetState.NothingRecent ? 1 : 2, reading.Expected);
+
+        // For any other dataset an empty section is still a gap.
+        if (outcome is "section_empty")
+        {
+            Assert.Equal(DatasetState.Missing, Read(town, null, discovery).States[1]);
+        }
+    }
+
     [Fact]
     public void A_municipality_read_is_full_partial_or_almost_nothing()
     {

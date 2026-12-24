@@ -413,7 +413,7 @@ public static class MunicipalityDetail
         if(e.withheld)lines.push([period,': '+e.publications+' '+W.publications+' ',small('('+W.withheld+')'),lost]);
         else{const links=(e.links??[]).flatMap((l,i)=>[i?', ':' (',link(l.url,l.declared_format??'file','mono')]);if(links.length)links.push(e.files>3?', …)':')');
         lines.push([period,': '+e.titles.join(' · ')+' — '+e.files+' file',...links,lost])}}
-        if(s.without_period_withheld)lines.push([s.without_period_withheld+' '+W.no_period_count+' ',small('('+W.withheld+')')]);
+        if(s.without_period_withheld)lines.push([s.without_period_withheld+' '+W.no_period_count]);
         if(s.without_period)lines.push([W.no_period+': '+s.without_period_titles.join(' · ')+(s.without_period>3?' …':'')]);
         if(s.note)lines.push([W.note+': '+s.note]);if(lines.length)out.push(list(lines));return out};
         const record=d=>{const out=[];if(d.page)out.push(el('p','',W.page+': ',link(d.page.url,short(d.page.url)),check(d.page,true)));

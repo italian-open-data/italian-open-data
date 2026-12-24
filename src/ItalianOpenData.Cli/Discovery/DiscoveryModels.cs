@@ -167,6 +167,9 @@ public enum DiscoveryOutcome
     /// <summary>The section exists but is empty.</summary>
     SectionEmpty,
 
+    /// <summary>The section lists publications of this dataset, all older than what is kept (job competitions).</summary>
+    NothingRecent,
+
     /// <summary>The section exists but its page is not a listing the adapter can read.</summary>
     SectionUnreadable,
 

@@ -138,6 +138,7 @@ public static class RegionPages
         var (symbol, meaning) = d.Outcome switch
         {
             "section_empty" => ("∅", L.T("the section exists but is empty", "la sezione esiste ma è vuota")),
+            "nothing_recent" => ("∅", L.T("the section lists only old publications", "la sezione elenca solo pubblicazioni vecchie")),
             "no_matching_items" => ("≠", L.T("the section lists publications, none of this dataset", "la sezione elenca pubblicazioni, nessuna di questo dato")),
             "section_unreadable" => ("?", L.T("the section page could not be read", "la pagina della sezione non si è potuta leggere")),
             _ => ("–", L.T("no section with that name", "nessuna sezione con quel nome")),

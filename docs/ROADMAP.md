@@ -97,14 +97,14 @@ Where the idea comes from: *Scenario: the virtual municipality* in [VISION.md](V
 *Added on 2026-12-24, after the [study](DATA-STUDY.md). The first group of data is built.*
 
 **What is missing.** The law's 95 obligations do not become 95 datasets: many are parts of the same one, and 39 stay out or
-come from a national database. We had 12, and since 2026-12-24 we have 31; the study tried 23 more than the first 12. So the goal is **35 mandatory datasets**, in seven themes,
+come from a national database. We had 12, and since 2026-12-24 we have 32; the study tried 23 more than the first 12. So the goal is **35 mandatory datasets**, in seven themes,
 plus the local services.
 
 | Theme | We have | To add |
 |---|---|---|
 | Budget and payments | Budget (A01), accounts (A02), payments (A03), payment times (A04), budget indicators (A13), cost of each service (A14), debts to suppliers (A19) | – |
 | Grants and services | Grants (A05), service charter (A25), procedures (A26), criteria for grants (A27) | – |
-| Staff | Headcount and cost (A06), absences (A07), bonuses (A15), local agreements (A30), performance (A31); beside them, the employees in the State's accounts (C12) | Non-permanent staff, job competitions |
+| Staff | Headcount and cost (A06), absences (A07), bonuses (A15), local agreements (A30), performance (A31), job competitions (A32); beside them, the employees in the State's accounts (C12) | Non-permanent staff |
 | Organisation | PIAO (A12), statute and by-laws (A28), organisation chart (A29) | – |
 | Assets and companies | Real estate (A08), rents (A16), companies (A17) | The other controlled bodies |
 | Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
@@ -190,12 +190,16 @@ Each step is measured before the next one starts.
         on some portals. They are now 220, at the same pace; a test keeps them in step with the catalog.
       - Two were moved to the next group. Emergency measures: many are orders about single citizens. Time and cost of public works:
         often only a link to the national database, which is under maintenance.
-   4. *Those that need rules first.* **Rules proposed on 24 December 2026, to be approved: nothing is built.** Tried on the titles collected in
-      119 municipalities during the study.
+   4. *Those that need rules first.* **Rules approved on 24 December 2026.** First tried on the titles collected in
+      119 municipalities during the study; built so far: job competitions and empty sections.
       - **Job competitions.** We keep the link to the file of the call, only if its title says call, notice or selection. Never
         ranking lists, results, admitted or other candidates, boards, minutes, dates of the tests: the law makes municipalities publish the
         ranking lists too (art. 19 of legislative decree 33/2013), so they are in the same section. Never the page of a competition, which lists them all. A call
-        leaves the index after 12 months. The national portal inPA forbids programs (robots.txt). A trial comes first: so far we kept only counts.
+        leaves the index after 12 months. The national portal inPA forbids programs (robots.txt). 
+        *Built on 24 December 2026 (A32).* Tried on 180 municipalities. In the first 90, under titles that were clean, 231 files of 399 had to stay
+        out (ranking lists, candidates, boards): so the file itself must say it is the call, and in doubt it is left. In the other 90, 21
+        have a recent call with a file, 35 an empty section or only old calls, 14 calls without a date, which we count and do not link; of 49 files
+        none is a ranking list. A municipality is read every 30 days: this is an index, not an alert for people looking for a job.
       - **Non-permanent staff.** Only tables and total costs. No contracts, hirings, appointments, extensions or lists of
         people: since 2016 the list of names is no longer due (art. 17). This leaves 39 of the 61 municipalities that have something. "We have none" counts
         as an answer.
@@ -204,13 +208,14 @@ Each step is measured before the next one starts.
       - **Time and cost of public works.** From the national database (BDAP), when its maintenance ends: not from the municipalities' sections.
       - **Traffic fines.** From the national source: the Ministry of the Interior publishes the reports of every body, zero ones too
         ([circular 11/2026](https://dait.interno.gov.it/documenti/circ-dait-011-finloc-05-02-2026.pdf), in Italian). They are on
-        `finanzalocale.interno.gov.it`, whose robots.txt redirects to an ordinary page: it says neither yes nor no. We have not opened it. On the
+        `finanzalocale.interno.gov.it`, whose robots.txt redirects to an ordinary page: it says neither yes nor no. Reading it was approved on 24 December 2026. On the
         municipalities' own sites the report is found in only 17 of 119.
       - **Waste calendar.** Optional and with no fixed place: 1 municipality of 119 has it among its transparency pages. First a study on 100 municipalities, starting from the
         municipality's site and from the operator it points to; one link for each municipality, with its year.
       - **Empty section.** For data that exist only if the case does (Court of Auditors, companies, rents, competitions, temporary staff,
-        emergencies) the site says "empty section: there may be nothing to publish" and does not count it as missing.
-      - **For all of them:** if a title names a person the link is not kept, and in doubt it stays out.
+        emergencies) the site says "empty section: there may be nothing to publish" and does not count it as missing. *Built on 24 December 2026* for
+        the Court of Auditors, companies, rents and competitions; the scores (milestone 6) will have to follow the same rule.
+      - **For all of them:** if a title names a person the link is not kept, and in doubt it stays out. *Since 24 December 2026* the same goes for the names of the files.
 
 - **Done when:** the 35 mandatory datasets are read for every municipality that lets us in, the site is under 500 MB, and
   every round ends on time.
