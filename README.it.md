@@ -22,18 +22,18 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 <!-- iod:stats:start -->
 ## Gli ultimi numeri
 
-*Aggiornati automaticamente dal giro di aggiornamento del 2026-12-23 · metodo di punteggio v0.2*
+*Aggiornati automaticamente dal giro di aggiornamento del 2026-12-24 · metodo di punteggio v0.2*
 
 | | |
 |---|---:|
 | Comuni indicizzati | **7893** |
-| Dataset censiti | **98045** su 236790 (41,4 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 31298 · 6016 · 2 · 60729 |
-| Link controllati | 128092, funzionanti **79,6 %** |
+| Dataset censiti | **98127** su 236790 (41,4 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 31365 · 6025 · 2 · 60735 |
+| Link controllati | 134990, funzionanti **80,2 %** |
 | File leggibili da una macchina | **2,3 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
-| Chiusi ai robot | **3395** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
+| Chiusi ai robot | **3388** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
 
-**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 6409, il robots.txt vieta l'accesso automatico per 1574, sito irraggiungibile dal cloud per 1043 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 6402, il robots.txt vieta l'accesso automatico per 1574, sito irraggiungibile dal cloud per 1053 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 

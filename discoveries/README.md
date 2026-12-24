@@ -2,45 +2,45 @@
 
 # Discoveries
 
-Updated 2026-12-23 19:44 UTC · 4819 municipalities · sections map v0.1
+Updated 2026-12-23 23:09 UTC · 4825 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in the *Amministrazione trasparente* of the municipalities. These are **proposals**: a person checks them before they become records. Municipality by municipality: the [database](../docs/STORAGE.md), and the page of each municipality on the site.
 
-Municipalities read: **3486** of 4819 tried. Found: **33314** of 41832 dataset searches.
+Municipalities read: **3495** of 4825 tried. Found: **33400** of 41940 dataset searches.
 
 ## By dataset
 
 | Dataset | Found | Section empty | No such publication | Section unreadable | No such section |
 |---|---:|---:|---:|---:|---:|
-| A01 Bilancio di previsione | 3019 | 120 | 215 | 28 | 104 |
-| A02 Rendiconto di gestione (bilancio consuntivo) | 2955 | 119 | 275 | 29 | 108 |
-| A03 Dati sui pagamenti | 2926 | 423 | 41 | 43 | 53 |
-| A04 Indicatore di tempestività dei pagamenti | 3074 | 224 | 58 | 34 | 96 |
-| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2738 | 553 | 4 | 99 | 92 |
-| A06 Dotazione organica e costo del personale | 3093 | 340 | 5 | 29 | 19 |
-| A07 Tassi di assenza del personale | 2670 | 734 | 1 | 49 | 32 |
-| A08 Beni immobili e gestione del patrimonio | 2773 | 633 | 4 | 43 | 33 |
-| A09 Opere pubbliche (programma triennale) | 2724 | 577 | 22 | 32 | 131 |
-| A10 Pianificazione e governo del territorio | 2730 | 643 | 5 | 80 | 28 |
-| A11 Informazioni ambientali | 2061 | 1312 | 1 | 88 | 24 |
-| A12 Piano integrato di attività e organizzazione (PIAO) | 2551 | 112 | 755 | 19 | 49 |
+| A01 Bilancio di previsione | 3027 | 121 | 215 | 28 | 104 |
+| A02 Rendiconto di gestione (bilancio consuntivo) | 2961 | 120 | 277 | 29 | 108 |
+| A03 Dati sui pagamenti | 2934 | 424 | 41 | 43 | 53 |
+| A04 Indicatore di tempestività dei pagamenti | 3082 | 225 | 58 | 34 | 96 |
+| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2746 | 554 | 4 | 99 | 92 |
+| A06 Dotazione organica e costo del personale | 3101 | 341 | 5 | 29 | 19 |
+| A07 Tassi di assenza del personale | 2677 | 736 | 1 | 49 | 32 |
+| A08 Beni immobili e gestione del patrimonio | 2780 | 635 | 4 | 43 | 33 |
+| A09 Opere pubbliche (programma triennale) | 2731 | 577 | 22 | 33 | 132 |
+| A10 Pianificazione e governo del territorio | 2737 | 644 | 5 | 81 | 28 |
+| A11 Informazioni ambientali | 2067 | 1314 | 1 | 89 | 24 |
+| A12 Piano integrato di attività e organizzazione (PIAO) | 2557 | 112 | 756 | 20 | 50 |
 
 ## By platform
 
 | Platform | Municipalities tried | Not read at the last try |
 |---|---:|---:|
-| `halley` | 1037 | 1003 |
-| `maggioli-jcitygov` | 784 | 29 |
-| `siscom` | 734 | 40 |
-| `comweb` | 363 | 1 |
-| `apkappa-hypersic` | 352 | 11 |
+| `halley` | 1038 | 1004 |
+| `maggioli-jcitygov` | 784 | 28 |
+| `siscom` | 734 | 39 |
+| `comweb` | 363 | 0 |
+| `apkappa-hypersic` | 356 | 11 |
 | `section-index` | 275 | 0 |
 | `soluzionipa-openweb` | 194 | 193 |
 | `opencity` | 189 | 1 |
 | `wordpress-agid` | 163 | 15 |
 | `mycity` | 121 | 0 |
 | `gvcc` | 110 | 0 |
-| `asmenet-av2` | 101 | 0 |
+| `asmenet-av2` | 102 | 0 |
 | `cic` | 71 | 0 |
 | `parsec326` | 39 | 1 |
 | `csc-ckube` | 37 | 0 |
@@ -54,7 +54,7 @@ Municipalities read: **3486** of 4819 tried. Found: **33314** of 41832 dataset s
 | `actagov` | 15 | 1 |
 | `plone-volto` | 15 | 0 |
 | `dg-egov` | 13 | 9 |
-| `wordpress-wpgov-trasparenza` | 13 | 1 |
+| `wordpress-wpgov-trasparenza` | 13 | 0 |
 | `maggioli-sipal` | 10 | 3 |
 | `contrasparenza` | 9 | 1 |
 | `onlinepa` | 7 | 3 |

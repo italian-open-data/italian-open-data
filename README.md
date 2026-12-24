@@ -22,18 +22,18 @@ and file fingerprints.
 <!-- iod:stats:start -->
 ## Latest figures
 
-*Updated automatically by the update run of 2026-12-23 · scoring method v0.2*
+*Updated automatically by the update run of 2026-12-24 · scoring method v0.2*
 
 | | |
 |---|---:|
 | Municipalities indexed | **7893** |
-| Datasets researched | **98045** of 236790 (41.4 %) |
-| Published · Missing · Not applicable · Closed to robots | 31298 · 6016 · 2 · 60729 |
-| Links checked | 128092, working **79.6 %** |
+| Datasets researched | **98127** of 236790 (41.4 %) |
+| Published · Missing · Not applicable · Closed to robots | 31365 · 6025 · 2 · 60735 |
+| Links checked | 134990, working **80.2 %** |
 | Machine-readable files | **2.3 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **3395** of 7893: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Closed to robots | **3388** of 7893: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
 
-**Platform survey** (7893 municipalities): platform recognised for 6409, robots.txt forbids automated access for 1574, website unreachable from the cloud for 1043 → [details](survey/README.md)
+**Platform survey** (7893 municipalities): platform recognised for 6402, robots.txt forbids automated access for 1574, website unreachable from the cloud for 1053 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 
