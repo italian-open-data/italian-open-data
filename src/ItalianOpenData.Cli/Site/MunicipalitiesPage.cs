@@ -63,7 +63,7 @@ public static class MunicipalitiesPage
 
     private static void Legend(StringBuilder b)
     {
-        b.Append("<div class=\"legend\">");
+        b.Append($"<div class=\"legend\"><span><span class=\"ic o\">{DatasetIcons.Use("A01")}</span> <b>{L.T("mandatory by law", "obbligatori per legge")}</b></span><span class=\"opt\"><span class=\"ic o\">{DatasetIcons.Use("B01")}</span> <b>{L.T("optional", "facoltativi")}</b></span></div><div class=\"legend\">");
         foreach (var (css, id, label) in new[]
         {
             ("o", "A01", L.T("available", "disponibile")),
@@ -75,7 +75,7 @@ public static class MunicipalitiesPage
             b.Append($"<span><span class=\"ic {css}\">{DatasetIcons.Use(id)}</span> {E(label)}</span>");
         }
 
-        b.Append($"</div><p class=\"note\">{L.T("Every municipality has the same places: the 12 mandatory datasets above, the local services below (buses, waste, parking…).", "Ogni comune ha le stesse caselle: sopra i 12 dati obbligatori, sotto i servizi locali (autobus, rifiuti, parcheggi…).")}</p>");
+        b.Append($"</div><p class=\"note\">{L.T("The colour tells the kind, the fill whether the data are there. Every municipality has the same places.", "Il colore dice il tipo, il riempimento se il dato c'è. Ogni comune ha le stesse caselle.")}</p>");
     }
 
     private static void Select(StringBuilder b, string name, string label, IEnumerable<(string Value, string Label)> options)
@@ -198,7 +198,7 @@ public static class MunicipalitiesPage
         a.dataset.tip=tip+' · '+(l[1]?W.opens+': '+(l[2]==='HTML'?W.page:l[2]||'file')+(l[1]==='current'?'':', '+l[1]):W.section);a.setAttribute('aria-label',a.dataset.tip)};
         const aim=(a,istat,id,tip)=>{a.href=istat+'.html#'+id;if(links)point(a,istat,id,tip);else waiting.add([a,istat,id,tip])};
         const line=r=>{const tr=el('tr'),a=el('a','',r.name);a.href=r.istat+'.html';
-        const mandatory=el('div','strip'),services=el('div','strip');
+        const mandatory=el('div','strip'),services=el('div','strip opt');
         D.datasets.forEach((d,i)=>{if(!d[3])return;const s=r.states[i],tip=d[2]+': '+states[s],there='owxe'.includes(s),c=el(there?'a':'span','ic '+look(s));
         c.dataset.tip=tip;if(there){c.setAttribute('aria-label',tip);aim(c,r.istat,d[0],tip)}c.append(icon(d[0]));(d[3]==='A'?mandatory:services).append(c)});
         const data=cell('data',mandatory,services);if(r.read)data.append(el('small','',r.found+' '+W.of+' '+r.expected+' '+W.mandatory));

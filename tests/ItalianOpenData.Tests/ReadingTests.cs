@@ -206,6 +206,9 @@ public class ReadingTests
         Assert.Contains("href=\"#i-A01\"", html, StringComparison.Ordinal);
         Assert.Contains("href=\"#i-B01\"", html, StringComparison.Ordinal);
         Assert.Contains("href=\"#i-B03\"", html, StringComparison.Ordinal);
+        Assert.True(html.IndexOf("Mandatory by law", StringComparison.Ordinal) < html.IndexOf("#i-A01\"/>", StringComparison.Ordinal));
+        Assert.True(html.IndexOf("#i-A01\"/>", StringComparison.Ordinal) < html.IndexOf("Optional: local services", StringComparison.Ordinal));
+        Assert.True(html.IndexOf("Optional: local services", StringComparison.Ordinal) < html.IndexOf("#i-B01\"/>", StringComparison.Ordinal));
         Assert.DoesNotContain("href=\"#i-C01\"", html, StringComparison.Ordinal); // nobody looks for it yet
     }
 

@@ -42,6 +42,13 @@ public static class DatasetIcons
     /// </summary>
     public static bool HasSlot(DatasetScore d) => d.Holder == "municipality";
 
+    /// <summary>Whether the law asks every municipality for it (category A); the others are services, published by choice.</summary>
+    public static bool IsMandatory(DatasetScore d) => d.Category == "A";
+
+    /// <summary>The heading and the opening of the list of icons of one kind; <c>&lt;/ul&gt;</c> closes it.</summary>
+    public static string OpenList(bool mandatory) =>
+        $"<h3 class=\"kind\">{(mandatory ? L.T("Mandatory by law", "Obbligatori per legge") : L.T("Optional: local services", "Facoltativi: i servizi locali"))}</h3><ul class=\"have{(mandatory ? "" : " opt")}\">";
+
     /// <summary>A name short enough for a tag; the title of the catalog for a dataset without one.</summary>
     public static string Short(string id, string title) => Known.TryGetValue(id, out var k) ? L.T(k.En, k.It) : title;
 

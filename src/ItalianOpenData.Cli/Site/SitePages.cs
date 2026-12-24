@@ -264,9 +264,15 @@ public static class SitePages
             b.Append("</ul>");
         }
 
-        b.Append("<ul class=\"have\">");
-        foreach (var (d, state) in shown)
+        bool? kind = null;
+        foreach (var (d, state) in shown.OrderByDescending(x => DatasetIcons.IsMandatory(x.Dataset)))
         {
+            if (kind != DatasetIcons.IsMandatory(d))
+            {
+                b.Append(kind is null ? "" : "</ul>").Append(DatasetIcons.OpenList(DatasetIcons.IsMandatory(d)));
+                kind = DatasetIcons.IsMandatory(d);
+            }
+
             var css = state switch
             {
                 DatasetState.Available => "o",
@@ -286,7 +292,7 @@ public static class SitePages
             b.Append($"<li>{open}<span class=\"ic {css}\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, Title(d)))}<small>{E(Reading.Label(state) + format)}</small></span>{close}</li>");
         }
 
-        b.Append("</ul></section>");
+        b.Append(kind is null ? "" : "</ul>").Append("</section>");
     }
 
     private static void Record(StringBuilder b, DatasetRecord record, StateFile state)

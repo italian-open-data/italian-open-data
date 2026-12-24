@@ -83,13 +83,20 @@ public static class Overview
             .ToList();
         DatasetIcons.Sprite(b, rows.Select(r => r.Dataset.Id));
         b.Append($"<section class=\"card\"><h2>{L.T("Which data can be opened", "Quali dati si possono aprire")}</h2>");
-        b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. ", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. ")}{BusTimetables.WhereServicesComeFrom(input)}</p><ul class=\"have\">");
-        foreach (var (d, count, missing) in rows)
+        b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. ", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. ")}{BusTimetables.WhereServicesComeFrom(input)}</p>");
+        bool? kind = null;
+        foreach (var (d, count, missing) in rows.OrderByDescending(r => DatasetIcons.IsMandatory(r.Dataset)))
         {
+            if (kind != DatasetIcons.IsMandatory(d))
+            {
+                b.Append(kind is null ? "" : "</ul>").Append(DatasetIcons.OpenList(DatasetIcons.IsMandatory(d)));
+                kind = DatasetIcons.IsMandatory(d);
+            }
+
             b.Append($"<li><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("has", d.Id)))}\" data-tip=\"{E(SitePages.Title(d))}\"><span class=\"ic {(count > 0 ? "o" : "n")}\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, SitePages.Title(d)))}<small>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(region is null || missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}</small></span></a></li>");
         }
 
-        b.Append("</ul></section>");
+        b.Append(kind is null ? "" : "</ul>").Append("</section>");
     }
 
     private static void Podiums(StringBuilder b, SitePages.Inputs input, List<Reading> readings)

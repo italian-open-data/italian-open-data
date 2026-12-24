@@ -121,13 +121,16 @@ public static class SiteLayout
         .podiums small,.have small{display:block;color:var(--ink-2);font-size:13px}
         ul.have{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
         ul.buses{list-style:none;margin:8px 0 0;padding:0}ul.buses li{padding:12px 0;border-top:1px solid var(--grid)}ul.buses p{margin:4px 0}
+        h3.kind{font-size:15px;margin:20px 0 0}h3.kind small{color:var(--ink-2);font-weight:400}
         ul.have li,ul.have a{display:flex;gap:10px;align-items:center;line-height:1.3}ul.have small{text-decoration:none}
         a.ic,ul.have a{text-decoration:none;cursor:pointer}a.ic:hover,ul.have a:hover .ic{outline:2px solid var(--accent);outline-offset:1px}ul.have a:hover>span:last-child{text-decoration:underline}
         .ic{display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:6px;border:1px solid transparent;vertical-align:middle}
         .have .ic{width:36px;height:36px}
         svg.i{width:66%;height:66%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-        .ic.o{background:#1b64be;color:#ffffff}.ic.w{border-color:var(--link);color:var(--link)}.ic.x{border:1px dashed #b45309;color:#b45309}.ic.n{color:var(--ink-2);opacity:.35}
-        @media (prefers-color-scheme:dark){.ic.o{background:#519ced;color:#0b0b0b}.ic.x{border-color:#e0a050;color:#e0a050}}
+        /* the colour of an icon tells its kind (mandatory, optional), its fill whether the data are there */
+        .ic{--kind:#1b64be;--on:#ffffff}.opt .ic{--kind:#a83279}
+        .ic.o{background:var(--kind);color:var(--on)}.ic.w{border-color:var(--kind);color:var(--kind)}.ic.x{border:1px dashed #b45309;color:#b45309}.ic.n{color:var(--kind);opacity:.4}
+        @media (prefers-color-scheme:dark){.ic{--kind:#519ced;--on:#0b0b0b}.opt .ic{--kind:#e0609f}.ic.x{border-color:#e0a050;color:#e0a050}}
         .strip{display:flex;gap:2px}.strip .ic{flex:0 1 24px;min-width:0}.strip+.strip{margin-top:4px}
         .g-full{background:#dceafc}.g-partial{background:#d5f4ec}.g-almost_nothing{background:#fdf0cc}.g-blocked{background:#fde2e1}.g-no_answer{background:#e8e2fb}
         @media (prefers-color-scheme:dark){.g-full{background:#0e3563}.g-partial{background:#0a3f35}.g-almost_nothing{background:#423208}.g-blocked{background:#4a1717}.g-no_answer{background:#2d2356}}
