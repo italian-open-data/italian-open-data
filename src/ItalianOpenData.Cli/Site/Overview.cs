@@ -26,52 +26,67 @@ public static class Overview
             return;
         }
 
-        Groups(b, readings);
-        Datasets(b, readings);
+        Groups(b, readings, "", null);
+        Datasets(b, readings, "", null);
         if (ScoreDisplay.Shown)
         {
             Podiums(b, input, readings);
         }
     }
 
-    private static void Groups(StringBuilder b, List<Reading> readings)
+    /// <summary>The six groups of Italy, or of a region.</summary>
+    /// <param name="prefix">The way back to the root of the language: "" or "../".</param>
+    internal static void Groups(StringBuilder b, List<Reading> readings, string prefix, string? region)
     {
         var groups = Enum.GetValues<ReadingGroup>().Select(g => (Group: g, Count: readings.Count(r => r.Group == g))).ToList();
-        b.Append($"<section class=\"card\"><p class=\"hero\"><b>{Num(readings.Count)}</b> {L.T("Italian municipalities: how many can we read?", "comuni italiani: quanti ne riusciamo a leggere?")}</p>");
-        b.Append("<div class=\"stack tall\" role=\"img\" aria-label=\"").Append(E(string.Join(", ", groups.Select(g => $"{Reading.Label(g.Group)} {Num(g.Count)}")))).Append("\">");
-        foreach (var (group, count) in groups.Where(g => g.Count > 0))
-        {
-            b.Append(CultureInfo.InvariantCulture, $"<span class=\"b-{Reading.Key(group)}\" style=\"flex-grow:{count}\" data-tip=\"{E($"{Reading.Label(group)}: {Num(count)} ({Share(count, readings.Count)})")}\"></span>");
-        }
-
-        b.Append("</div><table class=\"groups\"><tbody>");
+        b.Append($"<section class=\"card\"><p class=\"hero\"><b>{Num(readings.Count)}</b> {(region is null ? L.T("Italian municipalities: how many can we read?", "comuni italiani: quanti ne riusciamo a leggere?") : L.T("municipalities: how many can we read?", "comuni: quanti ne riusciamo a leggere?"))}</p>");
+        Stack(b, readings, "stack tall");
+        b.Append("<table class=\"groups\"><tbody>");
         foreach (var (group, count) in groups)
         {
-            b.Append($"<tr><td><i class=\"sw b-{Reading.Key(group)}\"></i></td><td><a href=\"{MunicipalitiesPage.Link(group)}\">{E(Reading.Label(group))}</a><small>{E(Reading.Explain(group))}</small></td>");
+            b.Append($"<tr><td><i class=\"sw b-{Reading.Key(group)}\"></i></td><td><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("group", Reading.Key(group))))}\">{E(Reading.Label(group))}</a><small>{E(Reading.Explain(group))}</small></td>");
             b.Append($"<td class=\"num\"><b>{Num(count)}</b></td><td class=\"num\">{Share(count, readings.Count)}</td></tr>");
         }
 
         b.Append("</tbody></table>");
-        var complete = readings.Count(r => r.Expected > 0 && r.Found == r.Expected);
+        var complete = readings.Count(r => r.IsComplete);
         b.Append(L.T(
             $"<p><b>{Num(complete)}</b> municipalities publish all the mandatory datasets.</p>",
             $"<p><b>{Num(complete)}</b> comuni pubblicano tutti i dati obbligatori.</p>"));
-        b.Append($"<p class=\"note\"><a href=\"municipalities/index.html\">{L.T("All the municipalities, with the data of each and the reasons", "Tutti i comuni, con i dati di ognuno e i motivi")}</a></p></section>");
+        if (region is null)
+        {
+            b.Append($"<p class=\"note\"><a href=\"municipalities/index.html\">{L.T("All the municipalities, with the data of each and the reasons", "Tutti i comuni, con i dati di ognuno e i motivi")}</a> · <a href=\"{RegionSummary.Index}\">{L.T("Region by region", "Regione per regione")}</a></p>");
+        }
+
+        b.Append("</section>");
+    }
+
+    /// <summary>The six groups as a bar.</summary>
+    internal static void Stack(StringBuilder b, List<Reading> readings, string css)
+    {
+        var groups = Enum.GetValues<ReadingGroup>().Select(g => (Group: g, Count: readings.Count(r => r.Group == g))).Where(g => g.Count > 0).ToList();
+        b.Append($"<div class=\"{css}\" role=\"img\" aria-label=\"").Append(E(string.Join(", ", groups.Select(g => $"{Reading.Label(g.Group)} {Num(g.Count)}")))).Append("\">");
+        foreach (var (group, count) in groups)
+        {
+            b.Append(CultureInfo.InvariantCulture, $"<span class=\"b-{Reading.Key(group)}\" style=\"flex-grow:{count}\" data-tip=\"{E($"{Reading.Label(group)}: {Num(count)} ({Share(count, readings.Count)})")}\"></span>");
+        }
+
+        b.Append("</div>");
     }
 
     /// <summary>In how many municipalities each dataset can be opened: the legend of the icons too.</summary>
-    private static void Datasets(StringBuilder b, List<Reading> readings)
+    internal static void Datasets(StringBuilder b, List<Reading> readings, string prefix, string? region)
     {
         var datasets = readings[0].Score.Datasets;
-        var rows = datasets.Select((d, i) => (Dataset: d, Count: readings.Count(r => r.States[i] == DatasetState.Available)))
+        var rows = datasets.Select((d, i) => (Dataset: d, Count: readings.Count(r => r.States[i] == DatasetState.Available), Missing: readings.Count(r => r.States[i] == DatasetState.Missing)))
             .Where(r => r.Dataset.Category == "A" || r.Count > 0)
             .ToList();
         DatasetIcons.Sprite(b, rows.Select(r => r.Dataset.Id));
         b.Append($"<section class=\"card\"><h2>{L.T("Which data can be opened", "Quali dati si possono aprire")}</h2>");
-        b.Append($"<p class=\"note\">{L.T("In how many municipalities at least one file of the dataset opens. Transport, waste and the other local services were searched by hand in a few municipalities only.", "In quanti comuni si apre almeno un file di quel dato. Trasporti, rifiuti e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.")}</p><ul class=\"have\">");
-        foreach (var (d, count) in rows)
+        b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. Transport, waste and the other local services were searched by hand in a few municipalities only.", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. Trasporti, rifiuti e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.")}</p><ul class=\"have\">");
+        foreach (var (d, count, missing) in rows)
         {
-            b.Append($"<li><a href=\"{MunicipalitiesPage.LinkToDataset(d.Id)}\" data-tip=\"{E(SitePages.Title(d))}\"><span class=\"ic o\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, SitePages.Title(d)))}<small>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}</small></span></a></li>");
+            b.Append($"<li><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("has", d.Id)))}\" data-tip=\"{E(SitePages.Title(d))}\"><span class=\"ic o\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, SitePages.Title(d)))}<small>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(region is null || missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}</small></span></a></li>");
         }
 
         b.Append("</ul></section>");
@@ -159,7 +174,7 @@ public static class Overview
 
     private static string Num(int value) => L.N(value, "#,0");
 
-    private static string Share(int count, int total) => L.N(100.0 * count / total, "0") + "%";
+    internal static string Share(int count, int total) => L.N(100.0 * count / total, "0") + "%";
 
     private static string E(string text) => WebUtility.HtmlEncode(text);
 }

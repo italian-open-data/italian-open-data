@@ -212,6 +212,8 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
 
 - **l'elenco dei comuni**: per ognuno, un'icona per ogni dato che ha, che ne apre l'ultimo file, com'è finita la lettura, perché non si è letto
   tutto e chi deve agire; ricerca e filtri per regione, esito, dato, motivo e dimensione;
+- **una pagina riassuntiva per regione**: i sei gruppi, provincia per provincia, i dati che si aprono e quelli che
+  mancano, e perché non si legge il resto;
 - **una pagina per comune**: ogni dataset con le sue edizioni, i file e l'esito dell'ultimo controllo
   di ogni link; le schede proposte dagli adattatori e non ancora riviste sono segnate *to review*;
 - **le classifiche** (nascoste dal 2026-12-24, vedi traguardo 6 della [roadmap](ROADMAP.md)): il punteggio di categoria A dei comuni letti per intero, una classifica per

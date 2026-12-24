@@ -10,6 +10,7 @@ public static class SiteLayout
     public static IEnumerable<(string File, string Label)> Navigation =>
     [
         ("index.html", L.T("Overview", "Panoramica")),
+        ("regions.html", L.T("Regions", "Regioni")),
         ("municipalities/index.html", L.T("Municipalities", "Comuni")),
         .. ScoreDisplay.Shown ? [("rankings.html", L.T("Rankings", "Classifiche"))] : Array.Empty<(string, string)>(),
         ("survey.html", L.T("Platform survey", "Piattaforme")),
@@ -106,7 +107,7 @@ public static class SiteLayout
         .legend i.sw{width:12px;height:12px;border-radius:3px}
         .f1{background:#0e3d7e}.f2{background:#1b64be}.f3{background:#338ced}.f4{background:#84b9f3}.f0{background:#c2c2c2}
         @media (prefers-color-scheme:dark){.f1{background:#84b9f3}.f2{background:#519ced}.f3{background:#2370cd}.f4{background:#1757ac}.f0{background:#474747}}
-        .stack.tall{height:32px}
+        .stack.tall{height:32px}.stack.thin{height:16px;margin:0}.stack.thin span{min-width:2px}table.places td.wide{width:45%;min-width:140px}
         .b-full{background:#257de0}.b-partial{background:#00b894}.b-almost_nothing{background:#f2a600}.b-blocked{background:#ec4647}.b-no_answer{background:#6a4ce2}.b-not_yet_read{background:#c2c2c2}
         @media (prefers-color-scheme:dark){.b-full{background:#338ced}.b-partial{background:#00a888}.b-almost_nothing{background:#d28e05}.b-blocked{background:#d93a3b}.b-no_answer{background:#9887ef}.b-not_yet_read{background:#5c5c5c}}
         .hero{font-size:20px;margin:0 0 4px}.hero b{font-size:40px;line-height:1.1;margin-right:4px}

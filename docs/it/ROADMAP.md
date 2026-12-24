@@ -102,9 +102,8 @@ costruiscono tutti gli altri livelli. Rifatta a ogni aggiornamento.
 
 - **Oggi:** sito bilingue. La pagina principale dice a colpo d'occhio quanti comuni riusciamo a leggere, e quali dati
   hanno; l'elenco dei comuni ha un'icona per ogni dato, l'esito della lettura e il motivo, con
-  ricerca e filtri. Poi motivi, censimento e scoperte.
-- **Resta:** una pagina riassuntiva per regione, e i download del
-  traguardo 2. I servizi locali (autobus, rifiuti, parcheggi…) hanno l'icona, ma nessuno li cerca ancora in automatico.
+  ricerca e filtri; ogni regione ha un riassunto, provincia per provincia. Poi motivi, censimento e scoperte.
+- **Resta:** i download del traguardo 2. I servizi locali (autobus, rifiuti, parcheggi…) hanno l'icona, ma nessuno li cerca ancora in automatico.
 - **Limite:** i siti GitHub Pages arrivano a 1 GB (611 MB il 24 dicembre, con scoperte e link rotti divisi per regione).
 
 ## 4. Il gioco

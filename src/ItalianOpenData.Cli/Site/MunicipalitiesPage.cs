@@ -12,10 +12,10 @@ namespace ItalianOpenData.Site;
 /// </summary>
 public static class MunicipalitiesPage
 {
-    /// <summary>The address of the list with only one group, from the root of the language.</summary>
-    public static string Link(ReadingGroup group) => $"municipalities/index.html#group={Reading.Key(group)}";
-
-    public static string LinkToDataset(string id) => $"municipalities/index.html#has={id}";
+    /// <summary>The address of the list with some filters on: names of the form's fields and their values, null for none.</summary>
+    /// <param name="prefix">The way back to the root of the language: "" or "../".</param>
+    public static string Link(string prefix, params (string Field, string? Value)[] filters) =>
+        $"{prefix}municipalities/index.html#{string.Join('&', filters.Where(f => f.Value is not null).Select(f => $"{f.Field}={Uri.EscapeDataString(f.Value!)}"))}";
 
     public static string Page(SitePages.Inputs input)
     {
@@ -31,6 +31,7 @@ public static class MunicipalitiesPage
         b.Append("<section class=\"card\"><form class=\"filters\" id=\"filters\" hidden>");
         b.Append($"<label class=\"wide\">{L.T("Search", "Cerca")}<input type=\"search\" name=\"q\" placeholder=\"{L.T("Name, province or ISTAT code", "Nome, provincia o codice ISTAT")}\"></label>");
         Select(b, "region", L.T("Region", "Regione"), readings.Select(r => r.Score.Region).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal).Select(r => (r, r)));
+        Select(b, "province", L.T("Province", "Provincia"), readings.Select(r => r.Score.Province).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal).Select(p => (p, p)));
         Select(b, "group", L.T("Outcome", "Esito"), Enum.GetValues<ReadingGroup>().Select(g => (Reading.Key(g), Reading.Label(g))));
         Select(b, "has", L.T("With the dataset", "Con il dato"), datasets.Where(d => d.Holder == "municipality").Select(d => (d.Id, DatasetIcons.Short(d.Id, SitePages.Title(d)))));
         var reasons = readings.SelectMany(r => r.Reasons).DistinctBy(r => (r.Key, r.Remedy)).OrderBy(r => r.Label, StringComparer.Ordinal).ToList();
@@ -225,7 +226,7 @@ public static class MunicipalitiesPage
         const show=()=>{body.append(...found.slice(shown,shown+STEP).map(line));shown=Math.min(shown+STEP,found.length);more.hidden=shown>=found.length};
         const sorts={found:(a,b)=>b.found-a.found||b.working-a.working,score:(a,b)=>(b.score??-1)-(a.score??-1)};
         const apply=()=>{const f=Object.fromEntries(new FormData(form)),q=plain(f.q.trim()),has=D.datasets.findIndex(d=>d[0]===f.has);
-        found=rows.filter(r=>(!q||r.text.includes(q))&&(!f.region||r.place[0]===f.region)&&(!f.group||r.group[0]===f.group)&&(!f.why||r.why.some(w=>w[0]===f.why))&&(!f.size||r.size[0]===f.size)&&(has<0||r.states[has]==='o'));
+        found=rows.filter(r=>(!q||r.text.includes(q))&&(!f.region||r.place[0]===f.region)&&(!f.province||r.place[1]===f.province)&&(!f.group||r.group[0]===f.group)&&(!f.why||r.why.some(w=>w[0]===f.why))&&(!f.size||r.size[0]===f.size)&&(has<0||r.states[has]==='o'));
         if(sorts[f.sort])found.sort(sorts[f.sort]);
         body.replaceChildren();shown=0;show();count.textContent=found.length?number.format(found.length)+' '+(found.length===1?W.one:W.many):W.none;
         const p=new URLSearchParams(Object.entries(f).filter(([,v])=>v));history.replaceState(null,'',p.size?'#'+p:location.pathname+location.search)};

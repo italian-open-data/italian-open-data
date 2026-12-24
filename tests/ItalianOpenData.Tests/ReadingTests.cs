@@ -181,6 +181,23 @@ public class ReadingTests
         Assert.Contains("municipalities/index.html", ScoreDisplay.SuspendedPage(), StringComparison.Ordinal);
 
     [Fact]
+    public void The_summary_of_a_region_counts_only_its_municipalities_and_leads_to_the_filtered_list()
+    {
+        var elsewhere = new MunicipalityScore { IstatCode = "001001", Name = "Agliè", Province = "Torino", Region = "Piemonte", SizeClass = "small", Datasets = [Dataset("A01", "published", 1, 1)] };
+        var input = Inputs(null, Municipality("071001", "Accadia", 50, Dataset("A01", "published", 1, 1)), Municipality("071002", "Alberona", 0, Dataset("A01", "missing")), elsewhere);
+
+        var index = RegionSummary.Page(input);
+        Assert.Contains("href=\"regions/puglia.html\"", index, StringComparison.Ordinal);
+        Assert.Contains("href=\"regions/piemonte.html\"", index, StringComparison.Ordinal);
+
+        var html = WebUtility.HtmlDecode(RegionSummary.Page(input, "Puglia"));
+        Assert.Contains("<b>2</b> municipalities", html, StringComparison.Ordinal);
+        Assert.Contains("href=\"../municipalities/index.html#region=Puglia&province=Foggia\"", html, StringComparison.Ordinal);
+        Assert.Contains("1 municipality, missing in 1", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("Torino", html, StringComparison.Ordinal);
+    }
+
+    [Fact]
     public void A_region_needs_enough_municipalities()
     {
         List<Reading> Towns(int count) => Enumerable.Range(0, count).Select(i => Read(Municipality($"{i:000000}", "T", i % 2 == 0 ? 40 : 60, Dataset("A01", "published", 1, 1)))).ToList();

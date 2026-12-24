@@ -73,7 +73,7 @@ public static class SiteGenerator
 
             Save(folder + "rankings.html", ScoreDisplay.Shown ? RankingsPage.Page(input) : ScoreDisplay.SuspendedPage());
             Save(folder + "survey.html", SitePages.Survey(input));
-            foreach (var (file, html) in RegionPages.All(input))
+            foreach (var (file, html) in RegionPages.All(input).Concat(RegionSummary.All(input)))
             {
                 Save(folder + file, html);
             }

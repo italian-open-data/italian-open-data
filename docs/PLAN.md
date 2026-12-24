@@ -202,6 +202,8 @@ Alongside it, pages that make everything we hold readable without opening JSON o
 
 - **the list of the municipalities**: for each, an icon for every dataset it has, which opens its latest file, how the reading ended, why not
   everything was read and who must act; search and filters by region, outcome, dataset, reason and size;
+- **one summary page per region**: the six groups, province by province, the datasets that open and the ones missing, and
+  why not the rest;
 - **one page per municipality**: every dataset with its editions, its files and the result of the
   last check of each link; records proposed by the adapters and not yet reviewed are marked *to review*;
 - **rankings** (hidden since 2026-12-24, see milestone 6 of the [roadmap](ROADMAP.md)): the category A score of the municipalities read in full, one ranking per size

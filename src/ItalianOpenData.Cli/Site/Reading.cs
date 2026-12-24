@@ -91,6 +91,9 @@ public sealed class Reading
 
     public required int Expected { get; init; }
 
+    /// <summary>Whether every dataset of category A was found.</summary>
+    public bool IsComplete => Expected > 0 && Found == Expected;
+
     /// <summary>
     /// Whether the municipality enters the rankings: a sure answer for every dataset of category A, every link checked
     /// and at least half of them open (docs/METHODOLOGY.md). Otherwise a low score would speak of our reading, or of a
@@ -149,7 +152,7 @@ public sealed class Reading
                 var attempts = failing.Select(p => state.Urls.GetValueOrDefault(p.Url)?.Attempt()).OfType<Attempt>().Where(a => a.Reason != Reason.Ok).ToList();
                 if (attempts.GroupBy(a => a.Reason).OrderByDescending(g => g.Count()).ThenBy(g => g.Key).FirstOrDefault() is { } main)
                 {
-                    reasons.Add(new ReadingReason("files_" + Util.Reasons.ToText(main.Key), L.T("files: ", "file: ") + ReasonsPage.ReasonLabel(main.Key), Util.Reasons.RemedyOf(main.Key, main.Max(a => a.Failures))));
+                    reasons.Add(new ReadingReason("files_" + Util.Reasons.ToText(main.Key), main.Key == Reason.Unreadable ? L.T("files cannot be read", "file illeggibili") : L.T("files: ", "file: ") + ReasonsPage.ReasonLabel(main.Key), Util.Reasons.RemedyOf(main.Key, main.Max(a => a.Failures))));
                 }
             }
 
