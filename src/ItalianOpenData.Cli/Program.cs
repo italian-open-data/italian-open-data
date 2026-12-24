@@ -586,7 +586,7 @@ async Task<int> RunTransit(IndexData index)
     var due = positional.Count > 0 ? catalog.Feeds.Where(f => positional.Contains(f.Id)).ToList()
         : MaxAge() is { } maxAge ? TransitIndexer.Due(catalog, index.Transit, maxAge, now)
         : catalog.Feeds.ToList();
-    Console.WriteLine($"transit: {due.Count} bus timetables{Rotated(due.Count, catalog.Feeds.Count)}");
+    Console.WriteLine($"transit: {due.Count} bus timetables{(positional.Count > 0 ? "" : Rotated(due.Count, catalog.Feeds.Count))}");
     IReadOnlyList<TransitFeedState> read = [];
     if (due.Count > 0)
     {
