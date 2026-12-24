@@ -27,13 +27,13 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 | | |
 |---|---:|
 | Comuni indicizzati | **7893** |
-| Dataset censiti | **98448** su 236790 (41,6 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 31424 · 6038 · 2 · 60984 |
-| Link controllati | 135223, funzionanti **80,3 %** |
+| Dataset censiti | **98583** su 236790 (41,6 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 31453 · 6039 · 2 · 61089 |
+| Link controllati | 135338, funzionanti **80,3 %** |
 | File leggibili da una macchina | **2,3 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
-| Chiusi ai robot | **3381** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma |
+| Chiusi ai robot | **3377** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma |
 
-**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 6367, il robots.txt vieta l'accesso automatico per 1575, sito irraggiungibile dal cloud per 1090 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 6370, il robots.txt vieta l'accesso automatico per 1576, sito irraggiungibile dal cloud per 1107 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 
