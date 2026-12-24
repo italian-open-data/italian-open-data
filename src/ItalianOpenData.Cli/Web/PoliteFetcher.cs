@@ -17,6 +17,9 @@ public sealed class FetcherOptions
     /// <summary>For the script of a site built by JavaScript, which holds its menus: up to 16 MB, about a tenth of it compressed.</summary>
     public int MaxScriptBytes { get; init; } = 24 * 1024 * 1024;
 
+    /// <summary>For a file downloaded whole: Tuscany's timetables, 0.5 MB a second, take more than 5 minutes.</summary>
+    public TimeSpan DownloadTimeout { get; init; } = TimeSpan.FromMinutes(15);
+
     public required string UserAgent { get; init; }
 }
 
@@ -40,6 +43,11 @@ public sealed record WebPage(bool Ok, Uri? FinalUrl, int? Status, string? Html, 
     public string? FileFormat { get; init; }
 
     public bool IsFile => FileFormat is not null;
+
+    /// <summary>The bytes of a file asked for with <see cref="PoliteFetcher.DownloadAsync"/>.</summary>
+    public byte[]? Content { get; init; }
+
+    public DateTimeOffset? LastModified { get; init; }
 }
 
 /// <summary>
@@ -100,12 +108,20 @@ public sealed class PoliteFetcher
     /// Downloads a page. A redirect from https to http (a municipality's site sending to a vendor's application) is
     /// followed here, since the HTTP client never follows it: the address is public, robots.txt is checked again.
     /// </summary>
-    public async Task<WebPage> GetAsync(Uri url, CancellationToken cancellationToken)
+    public Task<WebPage> GetAsync(Uri url, CancellationToken cancellationToken) => FollowAsync(url, null, false, cancellationToken);
+
+    /// <summary>
+    /// Downloads a file whole, in memory (<see cref="WebPage.Content"/>): same rules as a page. One larger than
+    /// <paramref name="maxBytes"/> is a failure, never cut.
+    /// </summary>
+    public Task<WebPage> DownloadAsync(Uri url, int maxBytes, CancellationToken cancellationToken) => FollowAsync(url, maxBytes, true, cancellationToken);
+
+    private async Task<WebPage> FollowAsync(Uri url, int? maxBytes, bool file, CancellationToken cancellationToken)
     {
-        var page = await SendAsync(url, () => new HttpRequestMessage(HttpMethod.Get, url), cancellationToken);
+        var page = await SendAsync(url, () => new HttpRequestMessage(HttpMethod.Get, url), cancellationToken, maxBytes, file);
         for (var hop = 0; hop < MaxManualRedirects && page.RedirectTo is { } next; hop++)
         {
-            page = await SendAsync(next, () => new HttpRequestMessage(HttpMethod.Get, next), cancellationToken);
+            page = await SendAsync(next, () => new HttpRequestMessage(HttpMethod.Get, next), cancellationToken, maxBytes, file);
         }
 
         return page;
@@ -125,7 +141,7 @@ public sealed class PoliteFetcher
         return SendAsync(url, () => new HttpRequestMessage(HttpMethod.Post, url) { Content = new FormUrlEncodedContent(body) }, cancellationToken);
     }
 
-    private async Task<WebPage> SendAsync(Uri url, Func<HttpRequestMessage> make, CancellationToken cancellationToken, int? maxBytes = null)
+    private async Task<WebPage> SendAsync(Uri url, Func<HttpRequestMessage> make, CancellationToken cancellationToken, int? maxBytes = null, bool file = false)
     {
         var robots = await RobotsAsync(url, cancellationToken);
         if (Closed(url, robots) is { } closed)
@@ -140,7 +156,7 @@ public sealed class PoliteFetcher
                 return new WebPage(false, url, 429, null, "HTTP 429 (the provider keeps asking to slow down: left for the next run)", robots.Server, robots);
             }
 
-            var (page, slowDown, retryAfter) = await SendOnceAsync(url, make, robots, maxBytes ?? _options.MaxPageBytes, cancellationToken);
+            var (page, slowDown, retryAfter) = await SendOnceAsync(url, make, robots, maxBytes ?? _options.MaxPageBytes, file, cancellationToken);
             if (!slowDown || !_providers.SlowDown(url, attempt, retryAfter))
             {
                 return page;
@@ -171,8 +187,9 @@ public sealed class PoliteFetcher
         : null;
 
     /// <summary>One request, in its turn; and whether the answer was to slow down.</summary>
-    private async Task<(WebPage Page, bool SlowDown, TimeSpan? RetryAfter)> SendOnceAsync(Uri url, Func<HttpRequestMessage> make, RobotsInfo robots, int maxBytes, CancellationToken cancellationToken)
+    private async Task<(WebPage Page, bool SlowDown, TimeSpan? RetryAfter)> SendOnceAsync(Uri url, Func<HttpRequestMessage> make, RobotsInfo robots, int maxBytes, bool file, CancellationToken cancellationToken)
     {
+        var wait = file ? _options.DownloadTimeout : _options.Timeout;
         var turn = await _providers.EnterAsync(url, cancellationToken);
         try
         {
@@ -182,7 +199,7 @@ public sealed class PoliteFetcher
             }
 
             using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
-            timeout.CancelAfter(_options.Timeout);
+            timeout.CancelAfter(wait);
             using var request = make();
             request.Headers.TryAddWithoutValidation("User-Agent", _options.UserAgent);
             if (request.Headers.Accept.Count == 0)
@@ -212,6 +229,15 @@ public sealed class PoliteFetcher
                 return (new WebPage(false, final, status, null, $"HTTP {status}", server, robots), slowDown, retryAfter);
             }
 
+            if (file)
+            {
+                return Final(await ReadFileAsync(response, maxBytes, timeout.Token) is { } bytes
+                    ? HtmlLinks.IsBotChallenge(StartOfPage(bytes))
+                        ? new WebPage(false, final, status, null, "anti-bot challenge page instead of content (retry later)", server, robots)
+                        : new WebPage(true, final, status, null, null, server, robots) { Content = bytes, LastModified = response.Content.Headers.LastModified }
+                    : new WebPage(false, final, status, null, $"the file is larger than {maxBytes / 1024 / 1024} MB", server, robots));
+            }
+
             if (HttpText.FileFormat(response.Content.Headers.ContentType?.MediaType) is { } format)
             {
                 return Final(new WebPage(true, final, status, string.Empty, null, server, robots) { FileFormat = format });
@@ -224,7 +250,7 @@ public sealed class PoliteFetcher
         }
         catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested)
         {
-            return Final(new WebPage(false, url, null, null, $"no answer within {_options.Timeout.TotalSeconds:0} s", null, robots));
+            return Final(new WebPage(false, url, null, null, $"no answer within {wait.TotalSeconds:0} s", null, robots));
         }
         catch (HttpRequestException ex)
         {
@@ -256,6 +282,38 @@ public sealed class PoliteFetcher
 
     private static string? ServerHeader(HttpResponseMessage response) =>
         response.Headers.TryGetValues("Server", out var values) ? string.Join(' ', values) : null;
+
+    /// <summary>The start of what was downloaded, when it is a web page in place of the file; otherwise nothing.</summary>
+    private static string StartOfPage(byte[] bytes)
+    {
+        var start = Encoding.UTF8.GetString(bytes, 0, Math.Min(bytes.Length, 256 * 1024));
+        return start.TrimStart('\uFEFF', ' ', '\r', '\n', '\t').StartsWith('<') ? start : string.Empty;
+    }
+
+    /// <summary>Null when it is larger than the limit.</summary>
+    private static async Task<byte[]?> ReadFileAsync(HttpResponseMessage response, int maxBytes, CancellationToken cancellationToken)
+    {
+        if (response.Content.Headers.ContentLength > maxBytes)
+        {
+            return null;
+        }
+
+        await using var stream = await response.Content.ReadAsStreamAsync(cancellationToken);
+        using var file = new MemoryStream((int)(response.Content.Headers.ContentLength ?? 0));
+        var buffer = new byte[1 << 16];
+        int read;
+        while ((read = await stream.ReadAsync(buffer, cancellationToken)) > 0)
+        {
+            if (file.Length + read > maxBytes)
+            {
+                return null;
+            }
+
+            file.Write(buffer, 0, read);
+        }
+
+        return file.Length == file.Capacity ? file.GetBuffer() : file.ToArray();
+    }
 
     private async Task<string> ReadTextAsync(HttpResponseMessage response, int maxBytes, CancellationToken cancellationToken)
     {

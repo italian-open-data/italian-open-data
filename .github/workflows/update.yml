@@ -14,6 +14,7 @@
 #   discover  new editions in "Amministrazione trasparente", for municipalities on a platform with an adapter
 #   apply     the findings into records; records reviewed by a person are never rewritten, and a reading that
 #             finds less than an earlier one is held (both listed in one issue, "Records to review")
+#   transit   the official bus timetables of catalog/transit-feeds.yaml, every 7 days: what each covers, never a copy
 #   check     the links due, in three parts: the database is published after each
 #   run       the last part of the links; then the scores and the site
 #
@@ -69,9 +70,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    # Budgets below: 45 + 120 + 3 x 40 minutes, plus build, apply, score and the site; one item read when a budget
-    # runs out can still take a few minutes.
-    timeout-minutes: 330
+    # Budgets below: 45 + 120 + 10 + 3 x 40 minutes, plus build, apply, score and the site; one item read when a budget
+    # runs out can still take a few minutes, a bus timetable up to 15. GitHub allows 360.
+    timeout-minutes: 350
     defaults:
       run:
         shell: bash # with pipefail: "iod … | tee" fails when iod fails
@@ -173,6 +174,11 @@ jobs:
         run: |
           ./out/iod apply $RUN | tee apply.log
           grep -E '^apply: (held|newer edition)' apply.log > to-review.txt || true
+
+      # Published with the findings, right after. It never stops the rest: what it could not read stays due.
+      - name: Read the bus timetables
+        continue-on-error: true
+        run: ./out/iod transit --max-age 7 --budget 10 $RUN | tee -a work.log
 
       - name: Publish the findings
         if: github.ref == 'refs/heads/main'

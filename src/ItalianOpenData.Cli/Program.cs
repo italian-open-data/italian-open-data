@@ -9,6 +9,7 @@ using ItalianOpenData.Site;
 using ItalianOpenData.Discovery;
 using ItalianOpenData.Discovery.Adapters;
 using ItalianOpenData.Survey;
+using ItalianOpenData.Transit;
 using ItalianOpenData.Util;
 using ItalianOpenData.Web;
 using ItalianOpenData.Yaml;
@@ -26,6 +27,8 @@ const string Usage = """
                              an adapter
       apply                  Turn the discoveries into records, 'verified_by: iod-discover'; what people wrote in
                              corrections/ is never touched
+      transit [<feed>…]      Read the official bus timetables of catalog/transit-feeds.yaml (or only these): stops and
+                             lines in each municipality; no timetable is kept
       check                  Check every link
       score                  Compute the scores again
       site                   Build the statistics site into site/, and the figures of the README
@@ -36,7 +39,7 @@ const string Usage = """
       expired                Of the release tags given on the standard input, one per line, print the versions
                              of the database that are no longer to be kept
 
-    survey, discover, apply, check, score, site and run read the database of the index; all but site save it too,
+    survey, discover, apply, transit, check, score, site and run read the database of the index; all but site save it too,
     whole and checked, when something changed.
 
     Options:
@@ -46,10 +49,10 @@ const string Usage = """
       --delay <seconds>  check: pause between two requests to the same host (default 2)
       --timeout <secs>   check: per-request timeout (default 30)
       --max-mb <n>       check: largest file to download, in MB (default 100)
-      --max-age <days>   survey, discover, check: rotation. Only what is due is read: never read, read over
+      --max-age <days>   survey, discover, transit, check: rotation. Only what is due is read: never read, read over
                          <days> ago (±15%, fixed per item), or failed and due for a retry (after 1 h, 2 h,
                          4 h… for temporary failures, 6 h… for refusals, 1 day… for broken links)
-      --budget <minutes> survey, discover, check: start nothing new after this many minutes; what is left
+      --budget <minutes> survey, discover, transit, check: start nothing new after this many minutes; what is left
                          comes first in the next run
       --province <code>  survey, discover, apply: the municipalities of this province (3-digit ISTAT code, e.g. 071)
       --istat <code>     survey, discover, apply: a single municipality (6-digit ISTAT code)
@@ -158,6 +161,9 @@ try
         case "discover":
             return await Update(RunDiscover);
 
+        case "transit":
+            return await Update(RunTransit);
+
         case "apply":
             return await Update(index => Task.FromResult(RunApply(index)));
 
@@ -193,10 +199,11 @@ bool Validate()
         TransparencySections.Load(root, catalog, diagnostics);
     }
 
+    var transit = File.Exists(Path.Combine(root, TransitCatalog.FileName)) ? TransitCatalog.Load(root, diagnostics) : null;
     Print(diagnostics);
     if (catalog is not null)
     {
-        Console.WriteLine($"validate: catalog v{catalog.Version} ({catalog.Datasets.Count} datasets), {corrections.Records} records corrected in {corrections.Municipalities} municipalities{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
+        Console.WriteLine($"validate: catalog v{catalog.Version} ({catalog.Datasets.Count} datasets), {corrections.Records} records corrected in {corrections.Municipalities} municipalities{(platforms is null ? "" : $", {platforms.Platforms.Count} platforms")}{(transit is null ? "" : $", {transit.Feeds.Count} bus timetables")}; {diagnostics.ErrorCount} errors, {diagnostics.WarningCount} warnings");
     }
 
     return catalog is not null && !diagnostics.HasErrors;
@@ -558,6 +565,63 @@ async Task<int> RunDiscover(IndexData index)
         DiscoveryWriter.WriteReport(root, index.Discoveries, index.Repository.Catalog);
     }
 
+    return 0;
+}
+
+async Task<int> RunTransit(IndexData index)
+{
+    var diagnostics = new Diagnostics();
+    var catalog = TransitCatalog.Load(root, diagnostics);
+    Print(diagnostics);
+    if (catalog is null)
+    {
+        return 1;
+    }
+
+    if (positional.Find(id => catalog.Feeds.All(f => f.Id != id)) is { } unknown)
+    {
+        return UsageError($"'{unknown}' is not a feed of {TransitCatalog.FileName}");
+    }
+
+    var due = positional.Count > 0 ? catalog.Feeds.Where(f => positional.Contains(f.Id)).ToList()
+        : MaxAge() is { } maxAge ? TransitIndexer.Due(catalog, index.Transit, maxAge, now)
+        : catalog.Feeds.ToList();
+    Console.WriteLine($"transit: {due.Count} bus timetables{(positional.Count > 0 ? "" : Rotated(due.Count, catalog.Feeds.Count))}");
+    IReadOnlyList<TransitFeedState> read = [];
+    if (due.Count > 0)
+    {
+        using var handler = new SocketsHttpHandler
+        {
+            AllowAutoRedirect = true,
+            MaxAutomaticRedirections = 8,
+            AutomaticDecompression = DecompressionMethods.All,
+            ConnectTimeout = TimeSpan.FromSeconds(15),
+        };
+        using var client = new HttpClient(handler) { Timeout = System.Threading.Timeout.InfiniteTimeSpan };
+        var web = new PoliteFetcher(client, new FetcherOptions
+        {
+            UserAgent = $"{CheckOptions.ProductToken}/0.1 (+{RepositoryUrl() ?? "local run"})",
+            DelayPerHost = TimeSpan.FromSeconds(Number("delay", 2)),
+            Timeout = TimeSpan.FromSeconds(Number("timeout", 25)),
+        }, WebProviders());
+
+        // Without the boundaries no stop has a municipality: the timetables stay due, and the rest of the update goes on.
+        var boundaries = await web.DownloadAsync(new Uri(MunicipalityMap.Address), TransitIndexer.MaxBytes, CancellationToken.None);
+        if (!boundaries.Ok)
+        {
+            Console.WriteLine($"transit: nothing read, the boundaries of the municipalities did not arrive: {boundaries.Problem}");
+            return 0;
+        }
+
+        var map = MunicipalityMap.Parse(boundaries.Content);
+        read = await new TransitIndexer(web, Clock, Console.Out).RunAsync(due, index.Transit, map, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow), CancellationToken.None);
+        ReportLeft("transit", "bus timetables", due.Count - read.Count, 0);
+    }
+
+    var merged = TransitIndexer.Merge(catalog, index.Transit, read);
+    index.Changed |= read.Count > 0 || !merged.Feeds.Select(f => (f.Id, f.Publisher, f.PublisherType, f.License, f.LandingPage))
+        .SequenceEqual(index.Transit.Feeds.Select(f => (f.Id, f.Publisher, f.PublisherType, f.License, f.LandingPage)));
+    index.Transit = merged;
     return 0;
 }
 

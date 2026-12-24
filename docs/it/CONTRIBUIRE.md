@@ -109,6 +109,12 @@ di script, un credito a piè di pagina. Aggiungi una voce a
 solito copre molti comuni insieme. Non aggiungere mai un marcatore che serva ad aggirare un rifiuto del
 robots.txt o una pagina anti-bot.
 
+## Aggiungere un orario degli autobus
+
+L'azienda, il comune o la regione pubblica i suoi orari in GTFS? Aggiungi l'indirizzo a
+[`catalog/transit-feeds.yaml`](../../catalog/transit-feeds.yaml) (il file spiega ogni campo), lancia `iod validate` e
+`iod transit <id>` per vedere quali comuni copre. Solo fonti ufficiali: mai un file rielaborato da altri.
+
 ## Usare lo strumento in locale
 
 Serve l'SDK di .NET 10 (per la compilazione AOT su Linux anche `clang` e `zlib1g-dev`). I dati sono in un database che

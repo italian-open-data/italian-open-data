@@ -40,7 +40,7 @@ senza limiti di spazio totale o di traffico, e le versioni vecchie si possono ca
 ## L'aggiornamento
 
 1. Scarica l'ultimo database; controlla il suo SHA-256 e la versione dello schema.
-2. Censimento, scoperta, schede, controllo dei link: solo ciò che è dovuto. Ogni comando legge tutto il database, con il
+2. Censimento, scoperta, schede, orari degli autobus, controllo dei link: solo ciò che è dovuto. Ogni comando legge tutto il database, con il
    catalogo e le correzioni da git; aggiunge ciò che ha imparato; ricalcola i punteggi; scrive i cambiamenti in
    `change`; e sostituisce il file con uno nuovo, riletto e controllato. Ci mette circa 30 secondi, e ogni versione
    salvata è completa.
@@ -148,6 +148,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `url` | Ogni indirizzo, scritto una volta sola |
 | `record`, `record_file` | Le schede: ciò che dice l'indice, correzioni comprese, e i file da controllare |
 | `link` | L'ultimo controllo di ogni link |
+| `transit_feed`, `transit_service` | Gli orari ufficiali degli autobus, e che cosa ognuno ha in ogni comune |
 | `score`, `municipality_score` | I punteggi, ricalcolati a ogni aggiornamento |
 | `score_history`, `change` | La storia: solo ciò che è cambiato |
 
@@ -163,6 +164,23 @@ Un dato senza riga in `record` è ancora da verificare: i modelli vuoti sparisco
 
 Una riga appartiene a un aggiornamento, in `run`; quelle di prima del passaggio non ne hanno. Un aggiornamento senza
 `finished_at` si è fermato a metà: ciò che aveva pubblicato resta.
+
+### Orari degli autobus
+
+`iod transit` apre i file GTFS elencati in [`catalog/transit-feeds.yaml`](../../catalog/transit-feeds.yaml), solo fonti
+ufficiali, conta che cosa coprono e li butta. Il database conserva l'indirizzo da cui recuperarli.
+
+- **Solo autobus**, compresi filobus e corriere: tram, metropolitane, treni e traghetti dello stesso file non si contano.
+- **Una fermata conta** se un autobus dell'orario ci si ferma. È del comune che la contiene nei suoi confini, o del più
+  vicino entro 300 metri (moli, confini disegnati un po' fuori posto).
+- **Una linea** è ciò che chiama così chi pubblica: qualcuno dà un numero a ogni variante del percorso, quindi le linee di
+  fonti diverse non si confrontano. È *locale* quando tutte le sue fermate sono in un solo comune.
+- **`valid_until`** è l'ultimo giorno con un autobus. Un orario scaduto resta, con la sua data.
+- Dopo un errore resta l'ultima lettura riuscita, con la sua data in `read_at`.
+- Non hanno punteggio, e `change` non li segue.
+
+Confini: ISTAT, edizione 2026, distribuiti da [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) con
+licenza CC BY 4.0. Si scaricano quando un orario è da leggere, e non si conservano.
 
 ### Versioni dello schema
 

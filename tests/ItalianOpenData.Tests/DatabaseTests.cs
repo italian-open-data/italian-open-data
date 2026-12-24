@@ -6,6 +6,7 @@ using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Site;
 using ItalianOpenData.Survey;
+using ItalianOpenData.Transit;
 using Microsoft.Data.Sqlite;
 
 namespace ItalianOpenData.Tests;
@@ -231,13 +232,39 @@ public sealed class DatabaseTests : IDisposable
         static DiscoveredItem[] Items(int count) => Enumerable.Range(1, count).Select(i => Item($"Bilancio {i}", $"https://example.it/{i}.pdf")).ToArray();
     }
 
+    [Fact]
+    public void Bus_timetables_are_read_back_and_a_database_without_them_still_opens()
+    {
+        var feed = new TransitFeedState
+        {
+            Id = "bus", Address = "https://bus.example/gtfs.zip", Publisher = "Bus", PublisherType = "operator", License = "CC-BY-4.0", LandingPage = "https://bus.example/",
+            AttemptedAt = Now, Reason = "not_found", Problem = "HTTP 404", Failures = 2, ReaderVersion = 1, ReadAt = Now.AddDays(-7), Bytes = 5_000_000_000, LastModified = Now.AddDays(-9),
+            ValidFrom = new DateOnly(2026, 9, 14), ValidUntil = new DateOnly(2027, 6, 10), StopCount = 12, RouteCount = 3, StopsElsewhere = 1,
+            Municipalities = [new TransitService("071020", 10, 3, 1), new TransitService("071999", 1, 1, 0)],
+        };
+
+        var result = Build(Sources([], transit: new TransitFile { Feeds = [feed] })); // it compares what it reads back
+
+        Assert.Contains("1 bus services in municipalities that are not in the index", result.LeftOut);
+        Assert.Equal(["071020|bus|10|3|1"], Query("SELECT * FROM transit_service"));
+        using (var connection = DatabaseBuilder.Open(DatabasePath, SqliteOpenMode.ReadWrite))
+        {
+            using var drop = new SqliteCommand("DROP TABLE transit_service; DROP TABLE transit_feed", connection);
+            drop.ExecuteNonQuery();
+        }
+
+        using var older = DatabaseReader.Open(DatabasePath);
+        Assert.Empty(DatabaseReader.Transit(older).Feeds);
+    }
+
     private DatabaseResult Build(DatabaseSources sources) => DatabaseBuilder.Build(sources, DatabasePath, Now);
 
     private static DatabaseSources Sources(
         DatasetRecord[] records,
         MunicipalityDiscovery[]? discoveries = null,
         StateFile? links = null,
-        ScoreHistory? history = null)
+        ScoreHistory? history = null,
+        TransitFile? transit = null)
     {
         var repository = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), records));
         return new DatabaseSources
@@ -246,6 +273,7 @@ public sealed class DatabaseTests : IDisposable
             Survey = new SurveyFile { Municipalities = [new SurveyEntry { IstatCode = "071020", Name = "Cerignola", Result = "known_platform", SurveyedAt = Now }] },
             Discoveries = new DiscoveryFile { Municipalities = [.. discoveries ?? []] },
             Links = links ?? new StateFile(),
+            Transit = transit ?? new TransitFile(),
             Scores = new ScoresFile { MethodVersion = "0.2", CatalogVersion = "test", GeneratedAt = Now, ReferenceDate = new DateOnly(2026, 12, 22), Municipalities = [] },
             History = history ?? new ScoreHistory(),
             SourceCommit = "abc123",

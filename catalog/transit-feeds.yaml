@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=../schema/transit-feeds.schema.json
+# The bus timetables (GTFS files) that `iod transit` reads: where each one is, and who publishes it.
+#
+# Official sources only: the operator, a municipality or a region, at an address of theirs or that they name. Never a
+# file reworked by others, even where it is the only one. No timetable is copied: each file is opened, counted
+# municipality by municipality, and thrown away (docs/STORAGE.md, "Bus timetables").
+#
+#   id:              fixed: the database refers to it
+#   address:         the GTFS file. {version} stands for what version_pattern finds in version_page, for a publisher
+#                    that changes the address at every edition
+#   version_page, version_pattern:  the publisher's page that names the current edition, and the regular expression
+#                    whose first group is that name
+#   publisher:       who publishes the file
+#   publisher_type:  operator, municipality or region
+#   license:         as the publisher states it (an SPDX name when there is one); left out when we found none stated
+#   landing_page:    the publisher's page about the data or its terms
+#
+# Only feeds with buses: railways, ferries, trams on their own and flights are left out. A feed that expired, or that
+# does not open, stays: the index says so. To try one: `iod transit <id>`.
+version: "0.1"
+feeds:
+  # --- Whole regions ---
+  - id: calabria-core
+    address: https://mobilita.regione.calabria.it/gtfs/otp_gtfs.zip
+    publisher: Regione Calabria (CORE, Centrale Operativa Regionale)
+    publisher_type: region
+    landing_page: https://dati.regione.calabria.it/catalogo/percorsi-linee-trasporto-pubblico/
+  - id: toscana-regione
+    address: https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs
+    publisher: Regione Toscana
+    publisher_type: region
+  - id: sardegna-autolinee-private
+    # The private operators under contract with the region; the public ones publish their own.
+    address: https://www.sardegnamobilita.it/opendata/R_SARDEGTRASP_00007_1_dati_privati.zip
+    publisher: Regione Sardegna (Sardegna Mobilità)
+    publisher_type: region
+    license: CC-BY-4.0
+    landing_page: https://www.sardegnamobilita.it/open-data
+
+  # --- Operators and municipalities, north to south ---
+  - id: gtt-torino
+    address: https://www.gtt.to.it/open_data/gtt_gtfs.zip
+    publisher: GTT, Gruppo Torinese Trasporti
+    publisher_type: operator
+    license: GTT's own licence
+    landing_page: https://www.gtt.to.it/gtt_gtfs_license.html
+  - id: atap-biella-vercelli
+    address: https://www.magellanoprogetti.it/atap/google_transit.zip
+    publisher: ATAP, Azienda Trasporti Automobilistici Pubblici
+    publisher_type: operator
+  - id: autolinee-varesine
+    address: https://www.ctpi.it/Google_Transit/google_transit.zip
+    publisher: Autolinee Varesine
+    publisher_type: operator
+  - id: trentino-trasporti-urbano
+    address: https://www.trentinotrasporti.it/opendata/google_transit_urbano_tte.zip
+    publisher: Trentino Trasporti
+    publisher_type: operator
+    landing_page: https://www.trentinotrasporti.it/it/opendata-it
+  - id: trentino-trasporti-extraurbano
+    address: https://www.trentinotrasporti.it/opendata/google_transit_extraurbano_tte.zip
+    publisher: Trentino Trasporti
+    publisher_type: operator
+    landing_page: https://www.trentinotrasporti.it/it/opendata-it
+  - id: mobilita-di-marca
+    address: https://mobilitadimarca.it/treviso/google_transit.zip
+    publisher: Mobilità di Marca
+    publisher_type: operator
+    license: CC-BY-4.0
+  - id: actv-venezia
+    address: https://actv.avmspa.it/sites/default/files/attachments/opendata/automobilistico/actv_aut.zip
+    publisher: ACTV
+    publisher_type: operator
+    landing_page: https://actv.avmspa.it/it/content/catalogo-dei-dati-metadati-e-banche-dati-actv
+  - id: amt-genova
+    address: https://www.amt.genova.it/amt/GTFS/GTFS_AMT_GENOVA.zip
+    publisher: AMT Genova
+    publisher_type: operator
+    landing_page: https://www.amt.genova.it/amt/societa_trasparente/altri-contenuti/open-data
+  - id: tper-bologna
+    address: https://solweb.tper.it/web/tools/open-data/open-data-download.aspx?source=solweb.tper.it&filename=gommagtfsbo&version={version}&format=zip
+    version_page: https://solweb.tper.it/web/tools/open-data/open-data.aspx
+    version_pattern: '<b>gommagtfsbo</b>[\s\S]{0,400}?<b>(\d{8})</b>'
+    publisher: TPER, Trasporto Passeggeri Emilia-Romagna
+    publisher_type: operator
+    license: CC-BY-3.0-IT
+    landing_page: https://solweb.tper.it/web/tools/open-data/open-data.aspx
+  - id: tper-ferrara
+    address: https://solweb.tper.it/web/tools/open-data/open-data-download.aspx?source=solweb.tper.it&filename=gommagtfsfe&version={version}&format=zip
+    version_page: https://solweb.tper.it/web/tools/open-data/open-data.aspx
+    version_pattern: '<b>gommagtfsfe</b>[\s\S]{0,400}?<b>(\d{8})</b>'
+    publisher: TPER, Trasporto Passeggeri Emilia-Romagna
+    publisher_type: operator
+    license: CC-BY-3.0-IT
+    landing_page: https://solweb.tper.it/web/tools/open-data/open-data.aspx
+  - id: roma-mobilita
+    address: https://romamobilita.it/sites/default/files/rome_static_gtfs.zip
+    publisher: Roma Servizi per la Mobilità
+    publisher_type: operator
+    landing_page: https://romamobilita.it/it/tecnologie/open-data/dataset
+  - id: eav-campania
+    address: https://www.wimob.it/cfile/download.php?file=google-transit.zip
+    publisher: EAV, Ente Autonomo Volturno
+    publisher_type: operator
+    license: CC-BY-4.0
+  - id: anm-napoli
+    address: https://www.anm.it/google/google-transit.zip
+    publisher: ANM, Azienda Napoletana Mobilità
+    publisher_type: operator
+  - id: stc-cerignola
+    address: https://raw.githubusercontent.com/Comune-di-Cerignola/trasporti-gtfs/main/Cerignola_static_gtfs.zip
+    publisher: Comune di Cerignola
+    publisher_type: municipality
+    license: CC-BY-4.0
+    landing_page: https://github.com/Comune-di-Cerignola/trasporti-gtfs
+  - id: stp-brindisi-extraurbano
+    address: https://www.stpbrindisi.it/attachments/article/963/Extraurbano.zip
+    publisher: STP Brindisi
+    publisher_type: operator
+    landing_page: https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio
+  - id: stp-brindisi-urbano
+    address: https://www.stpbrindisi.it/attachments/article/963/Urbano_Brindisi.zip
+    publisher: STP Brindisi
+    publisher_type: operator
+    landing_page: https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio
+  - id: stp-brindisi-francavilla
+    address: https://www.stpbrindisi.it/attachments/article/963/Urbano_Francavilla.zip
+    publisher: STP Brindisi
+    publisher_type: operator
+    landing_page: https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio
+  - id: stp-brindisi-ostuni
+    address: https://www.stpbrindisi.it/attachments/article/963/Urbano_Ostuni.zip
+    publisher: STP Brindisi
+    publisher_type: operator
+    landing_page: https://www.stpbrindisi.it/index.php/linee-e-orari/open-data-esercizio
+  - id: sgm-lecce
+    address: https://dati.comune.lecce.it/trasporti/gtfs/google_transit.zip
+    publisher: Comune di Lecce (SGM)
+    publisher_type: municipality
+    license: CC-BY-4.0
+  - id: amts-catania
+    address: https://www.amts.ct.it/GTFS/AMTCT.zip
+    publisher: AMTS Catania
+    publisher_type: operator
+  - id: atm-messina
+    address: https://www.atmmessinaspa.it/GTFS/GTFS_ATM_SPA.zip
+    publisher: ATM Messina
+    publisher_type: operator
+    license: CC-BY-4.0
+  - id: amat-palermo
+    address: https://opendata.comune.palermo.it/js/server/uploads/dataset/gtfs/amat_gtfs.zip
+    publisher: Comune di Palermo (AMAT)
+    publisher_type: municipality
+    license: CC-BY-4.0
+    landing_page: https://opendata.comune.palermo.it/opendata-dataset.php?dataset=1303
+  - id: marsala
+    address: https://marsala-api.cloud.municipiumapp.it/s3/3885/allegati/comunedi-marsala-it.zip
+    publisher: Comune di Marsala
+    publisher_type: municipality
+  - id: arst-sardegna
+    address: https://www.arstspa.info/arst-cagliari-it.zip
+    publisher: ARST, Trasporti Regionali della Sardegna
+    publisher_type: operator
+  - id: ctm-cagliari
+    address: https://www.ctmcagliari.it/open_data/GTFS.zip
+    publisher: CTM Cagliari
+    publisher_type: operator
+    license: CC-BY-3.0
+  - id: aspo-olbia
+    address: https://www.aspo.it/wp-content/uploads/open_data.zip
+    publisher: ASPO Olbia
+    publisher_type: operator
+    landing_page: https://www.sardegnamobilita.it/open-data
+  - id: atp-nuoro
+    address: https://www.atpnuoro.it/media/files/dati_atpnu.zip
+    publisher: ATP Nuoro
+    publisher_type: operator
+    license: CC-BY-4.0
+    landing_page: https://www.sardegnamobilita.it/open-data
+  - id: atp-sassari
+    address: https://atpsassari.it/media/files/atpss-gtfs.zip
+    publisher: ATP Sassari
+    publisher_type: operator
+    landing_page: https://www.sardegnamobilita.it/open-data
