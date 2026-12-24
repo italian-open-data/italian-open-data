@@ -83,7 +83,7 @@ public static class SiteGenerator
 
         L.Set("en");
         Save(".nojekyll", "");
-        Save(SiteLayout.StyleSheet, SiteLayout.Css + "\n");
+        Save(SiteLayout.StyleSheet, SiteLayout.Styles);
 
         Save($"data/{DirectLink.FileName}", DirectLink.All(input) + "\n");
         Save("data/aggregates.json", JsonSerializer.Serialize(aggregates, AppJsonContext.Default.Aggregates) + "\n");

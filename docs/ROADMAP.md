@@ -108,7 +108,7 @@ every other layer is built on. Rebuilt at every update.
   the reason, with search and filters; every region has a summary, province by province. Then reasons, survey and discoveries.
 - **Left:** the downloads of milestone 2. Buses come from the official timetables; the other local
   services (waste, parking…) have an icon but nobody searches them automatically yet.
-- **Limit:** GitHub Pages sites up to 1 GB (611 MB on 24 December, with discoveries and broken links split by region).
+- **Limit:** GitHub Pages sites up to 1 GB (610 MB on 24 December).
 
 ## 4. The game
 

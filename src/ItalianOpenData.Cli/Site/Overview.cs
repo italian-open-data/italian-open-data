@@ -81,7 +81,6 @@ public static class Overview
         var rows = datasets.Select((d, i) => (Dataset: d, Count: readings.Count(r => r.States[i] == DatasetState.Available), Missing: readings.Count(r => r.States[i] == DatasetState.Missing)))
             .Where(r => DatasetIcons.HasSlot(r.Dataset))
             .ToList();
-        DatasetIcons.Sprite(b, rows.Select(r => r.Dataset.Id));
         b.Append($"<section class=\"card\"><h2>{L.T("Which data can be opened", "Quali dati si possono aprire")}</h2>");
         b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. ", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. ")}{BusTimetables.WhereServicesComeFrom(input)}</p>");
         bool? kind = null;

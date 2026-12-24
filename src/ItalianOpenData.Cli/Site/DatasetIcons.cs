@@ -52,17 +52,29 @@ public static class DatasetIcons
     /// <summary>A name short enough for a tag; the title of the catalog for a dataset without one.</summary>
     public static string Short(string id, string title) => Known.TryGetValue(id, out var k) ? L.T(k.En, k.It) : title;
 
-    /// <summary>The drawings, once per page; <see cref="Use"/> refers to them.</summary>
-    public static void Sprite(StringBuilder b, IEnumerable<string> ids)
+    /// <summary>
+    /// The drawings, in the style sheet all the pages share: each is a mask over the colour of the text, so it needs no
+    /// file of its own and works from a local copy too. A dataset without a drawing gets the fallback.
+    /// </summary>
+    public static string Css()
     {
-        b.Append("<svg width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\">");
-        foreach (var id in ids)
+        var b = new StringBuilder("i.i{display:block;width:66%;height:66%;background:currentColor;print-color-adjust:exact;-webkit-print-color-adjust:exact;");
+        Mask(b, Fallback).Append("}\n@media (forced-colors:active){i.i{forced-color-adjust:none;background:CanvasText}}\n");
+        foreach (var (id, icon) in Known)
         {
-            b.Append($"<symbol id=\"i-{id}\" viewBox=\"0 0 24 24\">{(Known.TryGetValue(id, out var k) ? k.Svg : Fallback)}</symbol>");
+            Mask(b.Append("i.i-").Append(id).Append('{'), icon.Svg).Append("}\n");
         }
 
-        b.Append("</svg>");
+        return b.ToString();
     }
 
-    public static string Use(string id) => $"<svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-{id}\"/></svg>";
+    private static StringBuilder Mask(StringBuilder b, string svg)
+    {
+        var drawing = $"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">{svg}</svg>"
+            .Replace('"', '\'').Replace("#", "%23", StringComparison.Ordinal).Replace("<", "%3C", StringComparison.Ordinal).Replace(">", "%3E", StringComparison.Ordinal);
+        var mask = $"url(\"data:image/svg+xml,{drawing}\") center/contain no-repeat";
+        return b.Append($"-webkit-mask:{mask};mask:{mask}");
+    }
+
+    public static string Use(string id) => $"<i class=\"i i-{id}\" aria-hidden=\"true\"></i>";
 }

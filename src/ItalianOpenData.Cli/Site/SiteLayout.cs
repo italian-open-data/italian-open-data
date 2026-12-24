@@ -22,10 +22,13 @@ public static class SiteLayout
     /// <summary>The styles, shared by all the pages: repeated in each of the 15,800 they would weigh more than the data.</summary>
     public const string StyleSheet = "site.css";
 
-    /// <summary>Changes with the styles, so that a browser does not use the ones of an older version.</summary>
-    private static readonly string StyleVersion = Convert.ToHexStringLower(System.Security.Cryptography.SHA256.HashData(Encoding.UTF8.GetBytes(Css)))[..8];
+    /// <summary>What the file of the styles holds: the rules below and the drawings of the icons.</summary>
+    public static string Styles => Css + "\n" + DatasetIcons.Css();
 
-    public const string Css = """
+    /// <summary>Changes with the styles, so that a browser does not use the ones of an older version.</summary>
+    private static readonly string StyleVersion = Convert.ToHexStringLower(System.Security.Cryptography.SHA256.HashData(Encoding.UTF8.GetBytes(Styles)))[..8];
+
+    private const string Css = """
         :root{color-scheme:light;--surface:#ffffff;--page:#f9f9f9;--ink:#191919;--ink-2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);--accent:#257de0;--track:#cce3fd;--link:#1b64be}
         @media (prefers-color-scheme:dark){:root{color-scheme:dark;--surface:#191919;--page:#0b0b0b;--ink:#efefef;--ink-2:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--accent:#338ced;--track:#0e3d7e;--link:#6aabf1}}
         *{box-sizing:border-box}
@@ -126,7 +129,6 @@ public static class SiteLayout
         a.ic,ul.have a{text-decoration:none;cursor:pointer}a.ic:hover,ul.have a:hover .ic{outline:2px solid var(--accent);outline-offset:1px}ul.have a:hover>span:last-child{text-decoration:underline}
         .ic{display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:6px;border:1px solid transparent;vertical-align:middle}
         .have .ic{width:36px;height:36px}
-        svg.i{width:66%;height:66%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
         /* the colour of an icon tells its kind (mandatory, optional), its fill whether the data are there */
         .ic{--kind:#1b64be;--on:#ffffff}.opt .ic{--kind:#a83279}
         .ic.o{background:var(--kind);color:var(--on)}.ic.w{border-color:var(--kind);color:var(--kind)}.ic.x{border:1px dashed #b45309;color:#b45309}.ic.n{color:var(--kind);opacity:.4}

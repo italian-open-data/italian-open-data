@@ -109,7 +109,7 @@ costruiscono tutti gli altri livelli. Rifatta a ogni aggiornamento.
   ricerca e filtri; ogni regione ha un riassunto, provincia per provincia. Poi motivi, censimento e scoperte.
 - **Resta:** i download del traguardo 2. Gli autobus vengono dagli orari ufficiali; gli altri servizi locali (rifiuti, parcheggi…) hanno l'icona, ma
   nessuno li cerca ancora in automatico.
-- **Limite:** i siti GitHub Pages arrivano a 1 GB (611 MB il 24 dicembre, con scoperte e link rotti divisi per regione).
+- **Limite:** i siti GitHub Pages arrivano a 1 GB (610 MB il 24 dicembre).
 
 ## 4. Il gioco
 

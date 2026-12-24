@@ -203,13 +203,15 @@ public class ReadingTests
         var national = new DatasetScore { Id = "C01", Category = "C", Title = "C01", Priority = "low", Frequency = "annual", Holder = "other", Status = "to_verify" };
         var m = Municipality(Istat, "Accadia", 50, Dataset("A01", "missing"), Dataset("B01", "to_verify"), Dataset("B03", "to_verify"), national);
         var html = SitePages.Municipality(Inputs(null, m), m);
-        Assert.Contains("href=\"#i-A01\"", html, StringComparison.Ordinal);
-        Assert.Contains("href=\"#i-B01\"", html, StringComparison.Ordinal);
-        Assert.Contains("href=\"#i-B03\"", html, StringComparison.Ordinal);
-        Assert.True(html.IndexOf("Mandatory by law", StringComparison.Ordinal) < html.IndexOf("#i-A01\"/>", StringComparison.Ordinal));
-        Assert.True(html.IndexOf("#i-A01\"/>", StringComparison.Ordinal) < html.IndexOf("Optional: local services", StringComparison.Ordinal));
-        Assert.True(html.IndexOf("Optional: local services", StringComparison.Ordinal) < html.IndexOf("#i-B01\"/>", StringComparison.Ordinal));
-        Assert.DoesNotContain("href=\"#i-C01\"", html, StringComparison.Ordinal); // nobody looks for it yet
+        Assert.Contains("class=\"i i-A01\"", html, StringComparison.Ordinal);
+        Assert.Contains("class=\"i i-B01\"", html, StringComparison.Ordinal);
+        Assert.Contains("class=\"i i-B03\"", html, StringComparison.Ordinal);
+        Assert.True(html.IndexOf("Mandatory by law", StringComparison.Ordinal) < html.IndexOf("i-A01\"", StringComparison.Ordinal));
+        Assert.True(html.IndexOf("i-A01\"", StringComparison.Ordinal) < html.IndexOf("Optional: local services", StringComparison.Ordinal));
+        Assert.True(html.IndexOf("Optional: local services", StringComparison.Ordinal) < html.IndexOf("i-B01\"", StringComparison.Ordinal));
+        Assert.DoesNotContain("class=\"i i-C01\"", html, StringComparison.Ordinal); // nobody looks for it yet
+        Assert.DoesNotContain("<svg", html, StringComparison.Ordinal); // the drawings are in the style sheet, once for all the pages
+        Assert.All(new[] { "A01", "A12", "B01", "B09" }, id => Assert.Contains($"i.i-{id}{{", SiteLayout.Styles, StringComparison.Ordinal));
     }
 
     [Fact]

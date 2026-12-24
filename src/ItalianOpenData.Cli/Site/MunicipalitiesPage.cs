@@ -21,10 +21,8 @@ public static class MunicipalitiesPage
     {
         var readings = input.Scores.Municipalities.OrderBy(m => m.Name, StringComparer.OrdinalIgnoreCase).ThenBy(m => m.IstatCode, StringComparer.Ordinal).Select(m => input.Readings[m.IstatCode]).ToList();
         var datasets = readings.FirstOrDefault()?.Score.Datasets ?? [];
-        var ids = datasets.Select(d => d.Id).ToList();
         var b = new StringBuilder();
         SiteLayout.Open(b, L.T("Municipalities — Italian Open Data", "Comuni — Italian Open Data"), L.T("Every Italian municipality: which data it has, what we could read and why not the rest.", "Tutti i comuni italiani: quali dati hanno, che cosa siamo riusciti a leggere e perché non il resto."), "../", "municipalities/index.html");
-        DatasetIcons.Sprite(b, ids);
         b.Append($"<h1>{L.T("Municipalities", "Comuni")}</h1>");
         b.Append($"<p class=\"sub\">{L.T("Which data each municipality has, what we could read, and why not the rest. Click an icon to open the data, a name for the details.", "Quali dati ha ogni comune, che cosa siamo riusciti a leggere e perché non il resto. Un clic su un'icona apre il dato, sul nome i dettagli.")}</p>");
 
@@ -188,8 +186,7 @@ public static class MunicipalitiesPage
         const rows=D.rows.map(r=>({istat:r[0],name:r[1],place:D.places[r[2]],size:D.sizes[r[3]]||['',''],group:D.groups[r[4]],states:r[5],found:r[6],expected:r[7],working:r[8],links:r[9],why:r[10].map(i=>D.reasons[i]),at:r[11],score:r[12],read:D.groups[r[4]][2]==='1'}));
         for(const r of rows)r.text=plain(r.name+' '+r.place[1]+' '+r.istat);
         const el=(tag,css,text)=>{const e=document.createElement(tag);if(css)e.className=css;if(text!==undefined)e.textContent=text;return e};
-        const SVG='http://www.w3.org/2000/svg';
-        const icon=id=>{const s=document.createElementNS(SVG,'svg'),u=document.createElementNS(SVG,'use');s.setAttribute('class','i');s.setAttribute('aria-hidden','true');u.setAttribute('href','#i-'+id);s.append(u);return s};
+        const icon=id=>{const i=el('i','i i-'+id);i.setAttribute('aria-hidden','true');return i};
         const look=s=>'owx'.includes(s)?s:'pe'.includes(s)?'w':'n';
         const cell=(css,...children)=>{const td=el('td',css);td.append(...children);return td};
         // An icon leads to the page of the municipality until the addresses arrive, then straight to the data.
