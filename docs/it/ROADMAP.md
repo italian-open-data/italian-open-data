@@ -11,6 +11,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 |---|---|---|
 | 1 | Raccogliere i dati, sempre | quasi fatto |
 | 1b | I dati pubblici oltre *Amministrazione trasparente*, a partire dagli orari degli autobus | iniziato: orari degli autobus indicizzati |
+| 1c | Gli altri dati obbligatori: prima un sito più leggero, poi un gruppo alla volta | pianificato |
 | 2 | Salvare i dati in modo che sia facile prenderli ed esplorarli | deciso, da costruire |
 | 3 | La pagina GitHub: ogni dato leggibile subito, a ogni aggiornamento | in parte fatto |
 | 4 | Il gioco: il comune come una città da gestire | idea |
@@ -77,8 +78,8 @@ e se contiene dati personali (in quel caso resta fuori).
 
 **Studio fatto il 2026-12-24:** [Quanti dati pubblici può dare un comune?](STUDIO-DATI.md) In breve: 95 obblighi per i
 piccoli comuni, di cui i nostri 12 dati ne coprono 20; altri 36 stanno nelle sezioni che i lettori aprono già, e una prova
-su 120 comuni ne ha trovato la maggior parte; i facoltativi migliori vengono da fonti nazionali aperte. Lo studio propone
-un ordine; la scelta è ancora da fare.
+su 120 comuni ne ha trovato la maggior parte; i facoltativi migliori vengono da fonti nazionali aperte. Che cosa
+aggiungere, e in che ordine, è il traguardo 1c.
 
 **Un solo ciclo per tutto.** Un nuovo tipo di dato entra nell'aggiornamento che gira già, con le stesse regole su che
 cosa è scaduto. Cambia solo il punto di partenza: una fonte regionale o nazionale si apre una volta e i suoi dati si
@@ -89,6 +90,72 @@ assegnano a tutti i comuni che copre, invece di una volta per comune. Per ora qu
   con il suo motivo.
 
 Da dove viene l'idea: *Scenario: il comune virtuale* in [VISIONE.md](VISIONE.md).
+
+## 1c. Gli altri dati obbligatori: un piano prima di aggiungerli
+
+*Aggiunto il 2026-12-24, dopo lo [studio](STUDIO-DATI.md). È una proposta: non è ancora stato costruito niente.*
+
+**Che cosa manca.** I 95 obblighi di legge non diventano 95 dati: molti sono pezzi dello stesso dato, e 39 restano fuori o
+arrivano da una banca dati nazionale. Ne abbiamo 12; lo studio ne ha provati altri 23. Il traguardo è quindi di **35 dati
+obbligatori**, in sette temi, più i servizi locali.
+
+| Tema | Abbiamo | Da aggiungere |
+|---|---|---|
+| Bilancio e pagamenti | Bilancio di previsione (A01), rendiconto (A02), pagamenti (A03), tempi di pagamento (A04) | Indicatori di bilancio, debiti verso i fornitori, costi dei servizi |
+| Contributi e servizi | Contributi (A05) | Criteri dei contributi, carta dei servizi, tipologie di procedimento |
+| Personale | Dotazione e costi (A06), assenze (A07) | Personale non a tempo indeterminato, contratti integrativi, premi, bandi di concorso, performance |
+| Organizzazione | PIAO (A12) | Statuto e regolamenti, organigramma |
+| Patrimonio e società | Immobili (A08) | Canoni di locazione, società ed enti controllati |
+| Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
+| Controlli | – | Relazione anticorruzione, attestazione sulla trasparenza, revisori, Corte dei conti, registro degli accessi, catalogo dei dati |
+| Servizi locali | Autobus (B01) | Rifiuti, farmacie, scuole e gli altri della categoria B; chi li tiene è nello studio |
+
+A parte: la relazione annuale sui proventi delle multe (obbligatoria, senza un posto fisso) e gli appalti (banca dati nazionale).
+
+**Tre cose si romperebbero aggiungendoli e basta.** Misure del 24 dicembre:
+
+| | Oggi | Con i 23 dati nuovi | Limite |
+|---|---|---|---|
+| Sito | 606 MB, per il 94% pagine dei comuni | circa 950 MB, e di più a ogni comune che si apre | 1 GB (GitHub Pages) |
+| File da controllare ogni settimana | 135.000, circa 135 GB in tutto | circa 220.000 | il nostro tempo e i server dei fornitori |
+| Lettura delle sezioni | 12 per comune | il fornitore più lento chiede circa 25 ore per un giro completo | 30 giorni per un giro: bastano |
+| Database | 340 MB (58 MB compresso) | circa 550 MB | 2 GB per ogni file di una release |
+| Icone per ogni comune | 21 | 44 | quello che una persona riesce a leggere |
+
+Quindi prima il sito, poi i controlli; la lettura non è l'ostacolo. I numeri della seconda colonna sono stime ricavate dalla
+prova su 120 comuni.
+
+### Il piano
+
+Ogni passo si misura prima di iniziare il successivo.
+
+1. **Pagine più leggere.** Il 71% di una pagina comune è il dettaglio di ogni dato (edizioni, file, esito di ogni link), scritto
+   due volte, una per lingua. La pagina tiene l'ultima edizione di ogni dato; il dettaglio va in un solo file compresso per
+   comune, uguale per le due lingue, caricato quando qualcuno lo apre. In una prova i documenti di tutti i comuni occupano
+   così 14 MB (restano da aggiungere gli esiti dei link). È anche il JSON per comune che manca ancora al traguardo 2, e
+   quello che serve al gioco.
+   *Fatto quando:* il sito sta sotto i 300 MB e mostra gli stessi dati; l'aggiornamento avvisa e si ferma oltre gli 800 MB.
+2. **Temi al posto delle icone.** L'elenco dei comuni mostra otto icone, una per tema, ognuna con quanti dei suoi dati ci sono
+   ("3 su 4"); resta il filtro per singolo dato. La pagina del comune ha un riquadro per tema, con dentro i nomi dei dati.
+   Un dato nuovo aggiunge una riga, mai un'icona.
+   *Fatto quando:* aggiungere un dato al catalogo non cambia l'impaginazione di nessuna pagina.
+3. **Controllare ogni file quanto serve.** Oggi ogni file si ricontrolla dopo 7 giorni. Su 1.225 riletti dopo almeno sei
+   giorni, 16 erano cambiati. I file degli ultimi due anni restano settimanali, i più vecchi (41%) diventano mensili. Con i
+   dati nuovi il lavoro sarebbe circa quello di oggi.
+   *Fatto quando:* i controlli di una settimana stanno negli aggiornamenti di quella settimana, anche con i dati nuovi.
+4. **Poi i dati, un gruppo alla volta.** Si riempiono durante il normale giro di 30 giorni, senza corse apposta. Dopo ogni
+   gruppo si guardano sito, tempi e database, e un campione dei documenti trovati; solo dopo si passa al successivo.
+   1. *Dati con numeri:* relazione anticorruzione, indicatori di bilancio, società, premi, canoni, costi dei servizi, debiti
+      verso i fornitori.
+   2. *Fonti nazionali aperte:* farmacie e scuole, poi rifiuti, elezioni, popolazione, conto annuale. Una lettura copre tutti
+      i comuni, anche chi ha il sito chiuso.
+   3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, carta dei servizi,
+      procedimenti, statuto, organigramma e il resto della tabella.
+   4. *Quelli che chiedono prima delle regole:* bandi di concorso (mai le graduatorie), personale non a tempo indeterminato,
+      proventi delle multe, calendario dei rifiuti.
+
+- **Fatto quando:** i 35 dati obbligatori sono letti in ogni comune che ci lascia entrare, il sito sta sotto i 500 MB e ogni
+  giro finisce in tempo.
 
 ## 2. Salvare i dati
 
@@ -114,7 +181,8 @@ costruiscono tutti gli altri livelli. Rifatta a ogni aggiornamento.
   ricerca e filtri; ogni regione ha un riassunto, provincia per provincia. Poi motivi, censimento e scoperte.
 - **Resta:** i download del traguardo 2. Gli autobus vengono dagli orari ufficiali; gli altri servizi locali (rifiuti, parcheggi…) hanno l'icona, ma
   nessuno li cerca ancora in automatico.
-- **Limite:** i siti GitHub Pages arrivano a 1 GB (610 MB il 24 dicembre).
+- **Limite:** i siti GitHub Pages arrivano a 1 GB (606 MB il 24 dicembre); la via d'uscita è il primo passo del
+  traguardo 1c.
 
 ## 4. Il gioco
 

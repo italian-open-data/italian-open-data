@@ -160,6 +160,8 @@ refusal.
 
 ## Proposed order
 
+*The plan that came out of this, with what has to change first, is milestone 1c of the [roadmap](ROADMAP.md).*
+
 1. **Data with figures, in the sections already open:** anti-corruption report, budget indicators, companies, bonuses, rents,
    cost of services, debts to suppliers. Configuration only.
 2. **Audit documents and services:** auditors' reports, findings of the Court of Auditors, service charter, procedures,

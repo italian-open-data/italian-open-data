@@ -159,6 +159,8 @@ aggiriamo nessun rifiuto.
 
 ## Ordine proposto
 
+*Il piano che ne è uscito, con quello che deve cambiare prima, è il traguardo 1c della [roadmap](ROADMAP.md).*
+
 1. **I dati con numeri, nelle pagine già aperte:** relazione anticorruzione, indicatori di bilancio, società partecipate,
    premi, canoni di locazione, costi dei servizi, debiti verso i fornitori. Solo configurazione.
 2. **Documenti di controllo e servizi:** relazioni dei revisori, rilievi della Corte dei conti,

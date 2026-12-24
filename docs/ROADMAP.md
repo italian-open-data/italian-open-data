@@ -11,6 +11,7 @@ index stays independent* in [VISION.md](VISION.md)).
 |---|---|---|
 | 1 | Collect the data, always | almost done |
 | 1b | Public data beyond *Amministrazione trasparente*, bus timetables first | started: bus timetables indexed |
+| 1c | The other mandatory data: lighter site first, then one group at a time | planned |
 | 2 | Store the data so it is easy to get and explore | decided, to build |
 | 3 | The GitHub page: every piece of data readable at once, after every update | partly done |
 | 4 | The game: the municipality as a city to run | idea |
@@ -78,7 +79,7 @@ changes, whom it helps, and whether it holds personal data (if so, it stays out)
 **The study was done on 2026-12-24:** [How much public data can a municipality give?](DATA-STUDY.md) In short: 95 mandatory
 obligations for small municipalities, of which our 12 datasets cover 20; another 36 are in the sections our readers already
 open, and a trial on 120 municipalities found most of them; the best optional ones come from open national sources.
-The study proposes an order; the choice is still to be made.
+What to add, and in which order, is milestone 1c.
 
 **One cycle for everything.** A new kind of data joins the update that already runs, with the same rules on what is due.
 Only the starting point changes: a regional or national source is opened once and its data are assigned to all the
@@ -88,6 +89,72 @@ municipalities it covers, instead of once per municipality. These data do not en
   "not now" with its reason.
 
 Where the idea comes from: *Scenario: the virtual municipality* in [VISION.md](VISION.md).
+
+## 1c. The other mandatory data: a plan before adding them
+
+*Added on 2026-12-24, after the [study](DATA-STUDY.md). Proposed; nothing is built yet.*
+
+**What is missing.** The law's 95 obligations do not become 95 datasets: many are parts of the same one, and 39 stay out or
+come from a national database. We have 12; the study tried 23 more. So the goal is **35 mandatory datasets**, in seven themes,
+plus the local services.
+
+| Theme | We have | To add |
+|---|---|---|
+| Budget and payments | Budget (A01), accounts (A02), payments (A03), payment times (A04) | Budget indicators, debts to suppliers, cost of each service |
+| Grants and services | Grants (A05) | Criteria for grants, service charter, types of procedure |
+| Staff | Headcount and cost (A06), absences (A07) | Non-permanent staff, local agreements, bonuses, job competitions, performance |
+| Organisation | PIAO (A12) | Statute and by-laws, organisation chart |
+| Assets and companies | Real estate (A08) | Rents, companies and controlled bodies |
+| Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
+| Checks | – | Anti-corruption report, transparency check, auditors' reports, Court of Auditors, access requests, catalogue of data |
+| Local services | Buses (B01) | Waste, pharmacies, schools and the others of category B; see the study for who holds them |
+
+Apart from these: the yearly report on traffic fines (mandatory, no fixed place) and public contracts (national database).
+
+**Three things would break if we just added them.** Measured on 24 December:
+
+| | Today | With the 23 new datasets | Limit |
+|---|---|---|---|
+| Site | 606 MB, 94% of it municipality pages | about 950 MB, and more with every municipality that opens | 1 GB (GitHub Pages) |
+| Files to check every week | 135,000, some 135 GB in all | about 220,000 | our time and the suppliers' servers |
+| Reading the sections | 12 per municipality | the slowest supplier needs about 25 hours for a full round | 30 days for a round: enough |
+| Database | 340 MB (58 MB compressed) | about 550 MB | 2 GB per file of a release |
+| Icons for each municipality | 21 | 44 | what a person can take in |
+
+So the site comes first, then the checks; reading is not the obstacle. The figures of the second column are estimates from the
+trial on 120 municipalities.
+
+### The plan
+
+Each step is measured before the next one starts.
+
+1. **Lighter pages.** 71% of a municipality page is the detail of each dataset (editions, files, outcome of every link),
+   written twice, once per language. The page keeps the latest edition of each dataset; the detail goes into one compressed
+   file per municipality, the same for both languages, loaded when somebody opens it. In a trial, the documents of all the
+   municipalities take 14 MB that way (the outcomes of the links are still to be added). It is also the JSON file per
+   municipality that milestone 2 still lacks, and what the game needs.
+   *Done when:* the site is under 300 MB and shows the same data; the update stops with a warning over 800 MB.
+2. **Themes instead of icons.** The list of municipalities shows eight icons, one per theme, each with how many of its data
+   are there ("3 of 4"); the filter by single dataset stays. The municipality page has one box per theme, with the names of
+   the data inside. A new dataset adds a line, never an icon.
+   *Done when:* adding a dataset to the catalog changes no page layout.
+3. **Check each file as often as it needs.** Today every file is checked again after 7 days. Of 1,225 read again after
+   six days or more, 16 had changed. Files of the last two years stay weekly, older ones (41%) become monthly. With the new
+   data the work would be about the same as today.
+   *Done when:* a week of checks fits in the updates of that week, with the new data too.
+4. **Then the data, one group at a time.** They fill in during the normal 30-day round, with no special run. After each
+   group we look at site, time and database, and at a sample of the documents found; only then the next one.
+   1. *Data with figures:* anti-corruption report, budget indicators, companies, bonuses, rents, cost of services, debts to
+      suppliers.
+   2. *Open national sources:* pharmacies and schools, then waste, elections, population, staff accounts. One reading covers
+      every municipality, closed sites included.
+   3. *Audit documents and services:* auditors, Court of Auditors, transparency check, service charter, procedures, statute,
+      organisation chart and the rest of the table.
+   4. *Those that need rules first:* job competitions (never ranking lists), non-permanent staff, traffic fines, waste
+      calendar.
+
+- **Done when:** the 35 mandatory datasets are read for every municipality that lets us in, the site is under 500 MB, and
+  every round ends on time.
 
 ## 2. Store the data
 
@@ -113,7 +180,7 @@ every other layer is built on. Rebuilt at every update.
   the reason, with search and filters; every region has a summary, province by province. Then reasons, survey and discoveries.
 - **Left:** the downloads of milestone 2. Buses come from the official timetables; the other local
   services (waste, parking…) have an icon but nobody searches them automatically yet.
-- **Limit:** GitHub Pages sites up to 1 GB (610 MB on 24 December).
+- **Limit:** GitHub Pages sites up to 1 GB (606 MB on 24 December); the way out is the first step of milestone 1c.
 
 ## 4. The game
 
