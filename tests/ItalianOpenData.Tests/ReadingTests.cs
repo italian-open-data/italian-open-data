@@ -198,6 +198,18 @@ public class ReadingTests
     }
 
     [Fact]
+    public void Every_municipality_shows_a_place_for_every_dataset_it_could_have()
+    {
+        var national = new DatasetScore { Id = "C01", Category = "C", Title = "C01", Priority = "low", Frequency = "annual", Holder = "other", Status = "to_verify" };
+        var m = Municipality(Istat, "Accadia", 50, Dataset("A01", "missing"), Dataset("B01", "to_verify"), Dataset("B03", "to_verify"), national);
+        var html = SitePages.Municipality(Inputs(null, m), m);
+        Assert.Contains("href=\"#i-A01\"", html, StringComparison.Ordinal);
+        Assert.Contains("href=\"#i-B01\"", html, StringComparison.Ordinal);
+        Assert.Contains("href=\"#i-B03\"", html, StringComparison.Ordinal);
+        Assert.DoesNotContain("href=\"#i-C01\"", html, StringComparison.Ordinal); // nobody looks for it yet
+    }
+
+    [Fact]
     public void A_region_needs_enough_municipalities()
     {
         List<Reading> Towns(int count) => Enumerable.Range(0, count).Select(i => Read(Municipality($"{i:000000}", "T", i % 2 == 0 ? 40 : 60, Dataset("A01", "published", 1, 1)))).ToList();
@@ -218,7 +230,6 @@ public class ReadingTests
         var row = Assert.Single(data.RootElement.GetProperty("rows").EnumerateArray());
         Assert.Equal("</script><b>x", row[1].GetString());
         Assert.Equal("oo", row[5].GetString());
-        Assert.Equal("GTFS", row[13].GetProperty("1").GetString()); // the tag of the buses says it
         Assert.Contains("Buses", WebUtility.HtmlDecode(html), StringComparison.Ordinal);
     }
 }

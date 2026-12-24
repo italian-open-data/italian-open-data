@@ -33,7 +33,7 @@ public static class MunicipalitiesPage
         Select(b, "region", L.T("Region", "Regione"), readings.Select(r => r.Score.Region).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal).Select(r => (r, r)));
         Select(b, "province", L.T("Province", "Provincia"), readings.Select(r => r.Score.Province).Distinct(StringComparer.Ordinal).Order(StringComparer.Ordinal).Select(p => (p, p)));
         Select(b, "group", L.T("Outcome", "Esito"), Enum.GetValues<ReadingGroup>().Select(g => (Reading.Key(g), Reading.Label(g))));
-        Select(b, "has", L.T("With the dataset", "Con il dato"), datasets.Where(d => d.Holder == "municipality").Select(d => (d.Id, DatasetIcons.Short(d.Id, SitePages.Title(d)))));
+        Select(b, "has", L.T("With the dataset", "Con il dato"), datasets.Where(DatasetIcons.HasSlot).Select(d => (d.Id, DatasetIcons.Short(d.Id, SitePages.Title(d)))));
         var reasons = readings.SelectMany(r => r.Reasons).DistinctBy(r => (r.Key, r.Remedy)).OrderBy(r => r.Label, StringComparer.Ordinal).ToList();
         Select(b, "why", L.T("Reason", "Motivo"), reasons.DistinctBy(r => r.Key).Select(r => (r.Key, r.Label)));
         Select(b, "size", L.T("Size", "Dimensione"), new[] { "small", "medium", "large" }.Select(s => (s, L.Size(s))));
@@ -75,7 +75,7 @@ public static class MunicipalitiesPage
             b.Append($"<span><span class=\"ic {css}\">{DatasetIcons.Use(id)}</span> {E(label)}</span>");
         }
 
-        b.Append("</div>");
+        b.Append($"</div><p class=\"note\">{L.T("Every municipality has the same places: the 12 mandatory datasets above, the local services below (buses, waste, parking…).", "Ogni comune ha le stesse caselle: sopra i 12 dati obbligatori, sotto i servizi locali (autobus, rifiuti, parcheggi…).")}</p>");
     }
 
     private static void Select(StringBuilder b, string name, string label, IEnumerable<(string Value, string Label)> options)
@@ -104,7 +104,7 @@ public static class MunicipalitiesPage
             Rows(w, "groups", Enum.GetValues<ReadingGroup>(), g => [Reading.Key(g), Reading.One(g), Reading.IsRead(g) ? "1" : ""]);
             Rows(w, "sizes", sizes, s => [s, L.Size(s)]);
             Rows(w, "reasons", reasons, r => [r.Key, r.Label, Reading.Who(r.Remedy)]);
-            Rows(w, "datasets", datasets, d => [d.Id, DatasetIcons.Short(d.Id, SitePages.Title(d)), SitePages.Title(d), d.Category]);
+            Rows(w, "datasets", datasets, d => [d.Id, DatasetIcons.Short(d.Id, SitePages.Title(d)), SitePages.Title(d), DatasetIcons.HasSlot(d) ? d.Category : ""]);
             Rows(w, "states", Enum.GetValues<DatasetState>(), s => [((char)s).ToString(), Reading.Label(s)]);
             w.WriteBoolean("scores", ScoreDisplay.Shown);
             w.WriteStartObject("words");
@@ -153,22 +153,6 @@ public static class MunicipalitiesPage
                     w.WriteNullValue();
                 }
 
-                // The best format of the local services, by position of the dataset: what makes a tag say "GTFS".
-                w.WriteStartObject();
-                for (var i = 0; i < r.Score.Datasets.Count; i++)
-                {
-                    var d = r.Score.Datasets[i];
-                    if (d.Category != "A" && r.States[i] == DatasetState.Available && DirectLink.Known(r.BestFormat(d)) is { } format)
-                    {
-                        w.WriteString(i.ToString(CultureInfo.InvariantCulture), Reading.Format(format));
-                    }
-                    else if (r.States[i] == DatasetState.Expired)
-                    {
-                        w.WriteString(i.ToString(CultureInfo.InvariantCulture), L.T("expired", "scaduto"));
-                    }
-                }
-
-                w.WriteEndObject();
                 w.WriteEndArray();
             }
 
@@ -201,7 +185,7 @@ public static class MunicipalitiesPage
         const form=document.getElementById('filters'),body=document.querySelector('#list tbody'),more=document.getElementById('more'),count=document.getElementById('count');
         const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
         const states=Object.fromEntries(D.states),number=new Intl.NumberFormat(W.locale,{useGrouping:'always'}),score=new Intl.NumberFormat(W.locale,{minimumFractionDigits:1,maximumFractionDigits:1});
-        const rows=D.rows.map(r=>({istat:r[0],name:r[1],place:D.places[r[2]],size:D.sizes[r[3]]||['',''],group:D.groups[r[4]],states:r[5],found:r[6],expected:r[7],working:r[8],links:r[9],why:r[10].map(i=>D.reasons[i]),at:r[11],score:r[12],formats:r[13],read:D.groups[r[4]][2]==='1'}));
+        const rows=D.rows.map(r=>({istat:r[0],name:r[1],place:D.places[r[2]],size:D.sizes[r[3]]||['',''],group:D.groups[r[4]],states:r[5],found:r[6],expected:r[7],working:r[8],links:r[9],why:r[10].map(i=>D.reasons[i]),at:r[11],score:r[12],read:D.groups[r[4]][2]==='1'}));
         for(const r of rows)r.text=plain(r.name+' '+r.place[1]+' '+r.istat);
         const el=(tag,css,text)=>{const e=document.createElement(tag);if(css)e.className=css;if(text!==undefined)e.textContent=text;return e};
         const SVG='http://www.w3.org/2000/svg';
@@ -214,12 +198,10 @@ public static class MunicipalitiesPage
         a.dataset.tip=tip+' · '+(l[1]?W.opens+': '+(l[2]==='HTML'?W.page:l[2]||'file')+(l[1]==='current'?'':', '+l[1]):W.section);a.setAttribute('aria-label',a.dataset.tip)};
         const aim=(a,istat,id,tip)=>{a.href=istat+'.html#'+id;if(links)point(a,istat,id,tip);else waiting.add([a,istat,id,tip])};
         const line=r=>{const tr=el('tr'),a=el('a','',r.name);a.href=r.istat+'.html';
-        const strip=el('div','strip'),tags=el('div','tags');
-        D.datasets.forEach((d,i)=>{const s=r.states[i],tip=d[2]+': '+states[s];
-        const mark=css=>{const known='owxe'.includes(s),e=el(known?'a':'span',css);e.dataset.tip=tip;if(known){e.setAttribute('aria-label',tip);aim(e,r.istat,d[0],tip)}return e};
-        if(d[3]==='A'){const c=mark('ic '+look(s));c.append(icon(d[0]));strip.append(c)}
-        else if('owxe'.includes(s)){const t=mark('tag '+look(s));t.append(icon(d[0]),d[1]+(r.formats[i]?' · '+r.formats[i]:''));tags.append(t)}});
-        const data=cell('data',strip);if(tags.children.length)data.append(tags);if(r.read)data.append(el('small','',r.found+' '+W.of+' '+r.expected+' '+W.mandatory));
+        const mandatory=el('div','strip'),services=el('div','strip');
+        D.datasets.forEach((d,i)=>{if(!d[3])return;const s=r.states[i],tip=d[2]+': '+states[s],there='owxe'.includes(s),c=el(there?'a':'span','ic '+look(s));
+        c.dataset.tip=tip;if(there){c.setAttribute('aria-label',tip);aim(c,r.istat,d[0],tip)}c.append(icon(d[0]));(d[3]==='A'?mandatory:services).append(c)});
+        const data=cell('data',mandatory,services);if(r.read)data.append(el('small','',r.found+' '+W.of+' '+r.expected+' '+W.mandatory));
         const badge=el('span','badge g-'+r.group[0],r.group[1]);if(r.at)badge.dataset.tip=W.tried+': '+r.at;
         const outcome=cell('outcome',badge);for(const w of r.why){const s=el('small','why',w[1]);s.dataset.tip=W.who+': '+w[2];outcome.append(s)}
         const files=cell('num files',!r.links||!r.working&&r.why.some(w=>w[0]==='unchecked')?'–':number.format(r.working)+' / '+number.format(r.links));

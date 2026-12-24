@@ -1,4 +1,5 @@
 using System.Text;
+using ItalianOpenData.Scoring;
 
 namespace ItalianOpenData.Site;
 
@@ -34,6 +35,12 @@ public static class DatasetIcons
         ["B08"] = ("Wi-Fi", "Wi-Fi", """<path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/>"""),
         ["B09"] = ("Markets", "Mercati", """<path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/>"""),
     };
+
+    /// <summary>
+    /// Whether the dataset has its place among the icons, there or not, in every municipality: what the municipality is
+    /// expected to publish. What other bodies hold (category C) gets one when somebody starts to look for it.
+    /// </summary>
+    public static bool HasSlot(DatasetScore d) => d.Holder == "municipality";
 
     /// <summary>A name short enough for a tag; the title of the catalog for a dataset without one.</summary>
     public static string Short(string id, string title) => Known.TryGetValue(id, out var k) ? L.T(k.En, k.It) : title;

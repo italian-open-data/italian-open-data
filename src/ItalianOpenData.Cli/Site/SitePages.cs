@@ -236,10 +236,7 @@ public static class SitePages
     private static void ReadingCard(StringBuilder b, Inputs input, MunicipalityScore m)
     {
         var reading = input.Readings[m.IstatCode];
-        // Only the services somebody found: the ones nobody looked for would be noise.
-        var shown = m.Datasets.Select((d, i) => (Dataset: d, State: reading.States[i]))
-            .Where(x => x.Dataset.Category == "A" || x.State is DatasetState.Available or DatasetState.Unchecked or DatasetState.Closed or DatasetState.Expired)
-            .ToList();
+        var shown = m.Datasets.Select((d, i) => (Dataset: d, State: reading.States[i])).Where(x => DatasetIcons.HasSlot(x.Dataset)).ToList();
         var records = input.Repository?.Municipalities.FirstOrDefault(x => x.Info.IstatCode == m.IstatCode)?.Datasets;
         var sections = (input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode)?.Datasets ?? [])
             .GroupBy(x => x.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().SectionUrls.FirstOrDefault(), StringComparer.Ordinal);

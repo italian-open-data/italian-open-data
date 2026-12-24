@@ -200,7 +200,7 @@ so nobody has to read records one by one:
 
 Alongside it, pages that make everything we hold readable without opening JSON or YAML:
 
-- **the list of the municipalities**: for each, an icon for every dataset it has, which opens its latest file, how the reading ended, why not
+- **the list of the municipalities**: for each, the same places for all, one icon per dataset, which opens its latest file or stays empty, how the reading ended, why not
   everything was read and who must act; search and filters by region, outcome, dataset, reason and size;
 - **one summary page per region**: the six groups, province by province, the datasets that open and the ones missing, and
   why not the rest;

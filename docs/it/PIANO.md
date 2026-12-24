@@ -210,7 +210,7 @@ interesse generale, senza dover leggere le schede una per una:
 
 Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o YAML:
 
-- **l'elenco dei comuni**: per ognuno, un'icona per ogni dato che ha, che ne apre l'ultimo file, com'è finita la lettura, perché non si è letto
+- **l'elenco dei comuni**: per ognuno, le stesse caselle per tutti, un'icona per dato, che ne apre l'ultimo file o resta vuota, com'è finita la lettura, perché non si è letto
   tutto e chi deve agire; ricerca e filtri per regione, esito, dato, motivo e dimensione;
 - **una pagina riassuntiva per regione**: i sei gruppi, provincia per provincia, i dati che si aprono e quelli che
   mancano, e perché non si legge il resto;
