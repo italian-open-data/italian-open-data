@@ -14,6 +14,15 @@ public sealed record DirectLink(string Url, string? Period, string? Format)
     /// <summary>The addresses of all the icons, for the list of the municipalities: shared by the two languages.</summary>
     public const string FileName = "links.json";
 
+    /// <summary>The same, for the buses too: an official timetable still valid first, then what the municipality has, then one expired.</summary>
+    public static DirectLink? Of(DatasetRecord? record, StateFile state, IReadOnlyList<BusTimetables.Source> buses, DateOnly today)
+    {
+        var official = buses.Where(s => IsWeb(s.Feed.Address)).ToList();
+        return Timetable(official.FirstOrDefault(s => !s.IsExpired(today))) ?? Of(record, state) ?? Timetable(official.FirstOrDefault());
+
+        static DirectLink? Timetable(BusTimetables.Source? source) => source is null ? null : new DirectLink(source.Feed.Address, "current", "GTFS");
+    }
+
     /// <summary>
     /// The latest file that opened at the last check, in the best format; otherwise the latest that a person may still
     /// open (not checked yet, or closed to programs only); otherwise the page of the dataset. Null when there is nothing.
@@ -66,15 +75,19 @@ public sealed record DirectLink(string Url, string? Period, string? Format)
         using (var w = new Utf8JsonWriter(stream))
         {
             w.WriteStartObject();
-            foreach (var m in input.Repository?.Municipalities ?? [])
+            var records = (input.Repository?.Municipalities ?? []).ToDictionary(m => m.Info.IstatCode, m => m.Datasets, StringComparer.Ordinal);
+            foreach (var m in input.Scores.Municipalities)
             {
-                var links = m.Datasets.OrderBy(d => d.Key, StringComparer.Ordinal).Select(d => (Id: d.Key, Link: Of(d.Value, input.State))).Where(x => x.Link is not null).ToList();
+                var own = records.GetValueOrDefault(m.IstatCode);
+                var links = m.Datasets
+                    .Select(d => (d.Id, Link: Of(own?.GetValueOrDefault(d.Id), input.State, d.Id == BusTimetables.Dataset ? input.Readings[m.IstatCode].Buses : [], input.Scores.ReferenceDate)))
+                    .Where(x => x.Link is not null).ToList();
                 if (links.Count == 0)
                 {
                     continue;
                 }
 
-                w.WriteStartObject(m.Info.IstatCode);
+                w.WriteStartObject(m.IstatCode);
                 foreach (var (id, link) in links)
                 {
                     w.WriteStartArray(id);
@@ -98,7 +111,7 @@ public sealed record DirectLink(string Url, string? Period, string? Format)
     }
 
     /// <summary>A format worth telling a reader: "PDF" for every kind of PDF, nothing when it was not recognised.</summary>
-    private static string? Known(string? format) =>
+    internal static string? Known(string? format) =>
         format is null or "BINARY" or "OLE2" or "TEXT" or "EMPTY" or "UNKNOWN" ? null : format.StartsWith("PDF", StringComparison.Ordinal) ? "PDF" : format;
 
     /// <summary>An address that a click may follow: never "javascript:" or the like.</summary>

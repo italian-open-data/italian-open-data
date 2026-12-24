@@ -8,6 +8,7 @@ using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Survey;
+using ItalianOpenData.Transit;
 using ItalianOpenData.Util;
 using ItalianOpenData.Yaml;
 
@@ -28,7 +29,8 @@ public static class SitePages
         DiscoveryFile? Discoveries,
         PlatformCatalog? Platforms,
         string? RepositoryUrl,
-        IReadOnlySet<string>? LowestChecked = null)
+        IReadOnlySet<string>? LowestChecked = null,
+        TransitFile? Transit = null)
     {
         private readonly Dictionary<string, IReadOnlyDictionary<string, Reading>> _readings = new(StringComparer.Ordinal);
 
@@ -107,6 +109,7 @@ public static class SitePages
         }
 
         ReadingCard(b, input, m);
+        BusTimetables.Card(b, input, input.Readings[m.IstatCode]);
 
         b.Append("<div class=\"kpis\">");
         if (ScoreDisplay.Shown)
@@ -235,7 +238,7 @@ public static class SitePages
         var reading = input.Readings[m.IstatCode];
         // Only the services somebody found: the ones nobody looked for would be noise.
         var shown = m.Datasets.Select((d, i) => (Dataset: d, State: reading.States[i]))
-            .Where(x => x.Dataset.Category == "A" || x.State is DatasetState.Available or DatasetState.Unchecked or DatasetState.Closed)
+            .Where(x => x.Dataset.Category == "A" || x.State is DatasetState.Available or DatasetState.Unchecked or DatasetState.Closed or DatasetState.Expired)
             .ToList();
         var records = input.Repository?.Municipalities.FirstOrDefault(x => x.Info.IstatCode == m.IstatCode)?.Datasets;
         var sections = (input.Discoveries?.Municipalities.FirstOrDefault(x => x.IstatCode == m.IstatCode)?.Datasets ?? [])
@@ -270,13 +273,13 @@ public static class SitePages
             var css = state switch
             {
                 DatasetState.Available => "o",
-                DatasetState.Unchecked or DatasetState.NoPeriod => "w",
+                DatasetState.Unchecked or DatasetState.NoPeriod or DatasetState.Expired => "w",
                 DatasetState.Closed => "x",
                 _ => "n",
             };
-            var format = state == DatasetState.Available && d.BestFormat is { } f ? $" ({Reading.Format(f)})" : "";
+            var format = state == DatasetState.Available && DirectLink.Known(reading.BestFormat(d)) is { } f ? $" ({Reading.Format(f)})" : "";
             // The data when there are some; otherwise the section where we looked, so that anybody can check.
-            var link = css == "n" ? null : DirectLink.Of(records?.GetValueOrDefault(d.Id), input.State);
+            var link = css == "n" ? null : DirectLink.Of(records?.GetValueOrDefault(d.Id), input.State, d.Id == BusTimetables.Dataset ? reading.Buses : [], input.Scores.ReferenceDate);
             if (link is null && sections.GetValueOrDefault(d.Id) is { } section && DirectLink.IsWeb(section))
             {
                 link = new DirectLink(section, null, null);

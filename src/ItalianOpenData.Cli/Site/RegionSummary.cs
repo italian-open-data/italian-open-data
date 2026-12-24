@@ -56,7 +56,7 @@ public static class RegionSummary
             .Select(g => (g.Key, MunicipalitiesPage.Link("../", ("region", region), ("province", g.Key)), g.ToList())));
         b.Append("</section>");
 
-        Overview.Datasets(b, readings, "../", region);
+        Overview.Datasets(b, input, readings, "../", region);
         Why(b, readings, region);
         SiteLayout.Close(b);
         return b.ToString();

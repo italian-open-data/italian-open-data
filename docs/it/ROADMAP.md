@@ -53,7 +53,8 @@ pubblica, il formato, la licenza e la data. Un file si può aprire per capire ch
    (28%, 42% della popolazione)**, Bologna e Ferrara comprese. Per ognuno: il link, chi lo pubblica, le fermate, le linee
    e l'ultimo giorno coperto; mai il feed ([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md#orari-degli-autobus)).
 3. Le linee con tutte le fermate in un solo comune sono distinte da quelle di passaggio: ne hanno 236 comuni.
-4. Da fare: mostrarlo nella pagina di ogni comune.
+4. **Sul sito dal 2026-12-24**: nella pagina di ogni comune chi pubblica l'orario, le fermate, le linee, fino a quando vale
+   e il link ufficiale; l'icona dell'autobus nell'elenco dei comuni apre il file.
 5. Poi il tempo reale (GTFS-Realtime), dove l'azienda lo pubblica.
 
 **Deciso il 2026-12-23: per ora solo fonti ufficiali**, cioè feed pubblicati dall'azienda, dal comune o dalla
@@ -106,7 +107,8 @@ costruiscono tutti gli altri livelli. Rifatta a ogni aggiornamento.
 - **Oggi:** sito bilingue. La pagina principale dice a colpo d'occhio quanti comuni riusciamo a leggere, e quali dati
   hanno; l'elenco dei comuni ha un'icona per ogni dato, l'esito della lettura e il motivo, con
   ricerca e filtri; ogni regione ha un riassunto, provincia per provincia. Poi motivi, censimento e scoperte.
-- **Resta:** i download del traguardo 2. I servizi locali (autobus, rifiuti, parcheggi…) hanno l'icona, ma nessuno li cerca ancora in automatico.
+- **Resta:** i download del traguardo 2. Gli autobus vengono dagli orari ufficiali; gli altri servizi locali (rifiuti, parcheggi…) hanno l'icona, ma
+  nessuno li cerca ancora in automatico.
 - **Limite:** i siti GitHub Pages arrivano a 1 GB (611 MB il 24 dicembre, con scoperte e link rotti divisi per regione).
 
 ## 4. Il gioco

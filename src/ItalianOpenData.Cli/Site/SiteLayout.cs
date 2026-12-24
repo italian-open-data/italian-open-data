@@ -120,6 +120,7 @@ public static class SiteLayout
         .podiums li b{font-size:20px;font-variant-numeric:tabular-nums}
         .podiums small,.have small{display:block;color:var(--ink-2);font-size:13px}
         ul.have{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+        ul.buses{list-style:none;margin:8px 0 0;padding:0}ul.buses li{padding:12px 0;border-top:1px solid var(--grid)}ul.buses p{margin:4px 0}
         ul.have li,ul.have a{display:flex;gap:10px;align-items:center;line-height:1.3}ul.have small{text-decoration:none}
         a.ic,a.tag,ul.have a{text-decoration:none;cursor:pointer}a.ic:hover,a.tag:hover,ul.have a:hover .ic{outline:2px solid var(--accent);outline-offset:1px}ul.have a:hover>span:last-child{text-decoration:underline}
         .ic{display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;border-radius:6px;border:1px solid transparent;vertical-align:middle}

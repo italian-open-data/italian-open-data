@@ -41,6 +41,9 @@ public enum DatasetState
     /// <summary>Found, but no file opens.</summary>
     Closed = 'x',
 
+    /// <summary>The official bus timetable is there, but its last day has passed.</summary>
+    Expired = 'e',
+
     /// <summary>Its section is empty, or a person looked for it in vain.</summary>
     Missing = 'n',
 
@@ -101,22 +104,34 @@ public sealed class Reading
     /// </summary>
     public required bool InRankings { get; init; }
 
+    /// <summary>The official bus timetables with stops here, the ones still valid first.</summary>
+    public IReadOnlyList<BusTimetables.Source> Buses { get; init; } = [];
+
+    /// <summary>The best format of a dataset: GTFS when an official timetable is valid, whatever the municipality publishes.</summary>
+    public string? BestFormat(DatasetScore d) => d.Id == BusTimetables.Dataset && _hasValidBuses ? "GTFS" : d.BestFormat;
+
+    private bool _hasValidBuses;
+
     public double? CategoryScore => Score.Categories.GetValueOrDefault(Category);
 
     public static IReadOnlyDictionary<string, Reading> All(SitePages.Inputs input)
     {
         var surveys = (input.Survey?.Municipalities ?? []).GroupBy(e => e.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
         var discoveries = (input.Discoveries?.Municipalities ?? []).GroupBy(d => d.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
+        var buses = BusTimetables.ByMunicipality(input.Transit, input.Scores.ReferenceDate);
         return input.Scores.Municipalities.ToDictionary(
             m => m.IstatCode,
-            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State),
+            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses[m.IstatCode].ToList(), input.Scores.ReferenceDate),
             StringComparer.Ordinal);
     }
 
-    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state)
+    public static Reading Of(MunicipalityScore m, SurveyEntry? survey, Discovery.MunicipalityDiscovery? discovery, Checks.StateFile state, IReadOnlyList<BusTimetables.Source>? buses = null, DateOnly today = default)
     {
         var findings = (discovery?.Datasets ?? []).GroupBy(d => d.Dataset, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First().Outcome, StringComparer.Ordinal);
-        var states = m.Datasets.Select(d => StateOf(d, findings.GetValueOrDefault(d.Id))).ToList();
+        var hasValidBuses = buses?.Any(s => !s.IsExpired(today)) ?? false;
+        var states = m.Datasets.Select(d => d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
+            ? hasValidBuses ? DatasetState.Available : DatasetState.Expired
+            : StateOf(d, findings.GetValueOrDefault(d.Id))).ToList();
         var mandatory = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
         var found = mandatory.Count(d => d.Status == "published");
         var sure = mandatory.Count > 0 && mandatory.All(d => d.Status is "published" or "missing");
@@ -174,6 +189,8 @@ public sealed class Reading
             States = states,
             Reasons = reasons,
             At = attempt?.At,
+            Buses = buses ?? [],
+            _hasValidBuses = hasValidBuses,
             Found = found,
             Expected = mandatory.Count,
             InRankings = sure && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
@@ -255,6 +272,7 @@ public sealed class Reading
     {
         DatasetState.Available => L.T("available", "disponibile"),
         DatasetState.Unchecked => L.T("found, files still to check", "trovato, file da controllare"),
+        DatasetState.Expired => L.T("found, but expired", "trovato, ma scaduto"),
         DatasetState.Closed => L.T("found, but its files do not open", "trovato, ma i file non si aprono"),
         DatasetState.Missing => L.T("missing: the section is empty", "manca: la sezione è vuota"),
         DatasetState.NoPeriod => L.T("found, but without a clear period", "trovato, ma senza un periodo chiaro"),

@@ -27,7 +27,7 @@ public static class Overview
         }
 
         Groups(b, readings, "", null);
-        Datasets(b, readings, "", null);
+        Datasets(b, input, readings, "", null);
         if (ScoreDisplay.Shown)
         {
             Podiums(b, input, readings);
@@ -75,7 +75,7 @@ public static class Overview
     }
 
     /// <summary>In how many municipalities each dataset can be opened: the legend of the icons too.</summary>
-    internal static void Datasets(StringBuilder b, List<Reading> readings, string prefix, string? region)
+    internal static void Datasets(StringBuilder b, SitePages.Inputs input, List<Reading> readings, string prefix, string? region)
     {
         var datasets = readings[0].Score.Datasets;
         var rows = datasets.Select((d, i) => (Dataset: d, Count: readings.Count(r => r.States[i] == DatasetState.Available), Missing: readings.Count(r => r.States[i] == DatasetState.Missing)))
@@ -83,7 +83,7 @@ public static class Overview
             .ToList();
         DatasetIcons.Sprite(b, rows.Select(r => r.Dataset.Id));
         b.Append($"<section class=\"card\"><h2>{L.T("Which data can be opened", "Quali dati si possono aprire")}</h2>");
-        b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. Transport, waste and the other local services were searched by hand in a few municipalities only.", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. Trasporti, rifiuti e gli altri servizi locali sono stati cercati a mano, solo in pochi comuni.")}</p><ul class=\"have\">");
+        b.Append($"<p class=\"note\">{L.T($"In how many municipalities at least one file of the dataset opens{(region is null ? "" : ", and in how many its section is empty")}. ", $"In quanti comuni si apre almeno un file di quel dato{(region is null ? "" : ", e in quanti la sua sezione è vuota")}. ")}{BusTimetables.WhereServicesComeFrom(input)}</p><ul class=\"have\">");
         foreach (var (d, count, missing) in rows)
         {
             b.Append($"<li><a href=\"{E(MunicipalitiesPage.Link(prefix, ("region", region), ("has", d.Id)))}\" data-tip=\"{E(SitePages.Title(d))}\"><span class=\"ic o\">{DatasetIcons.Use(d.Id)}</span><span>{E(DatasetIcons.Short(d.Id, SitePages.Title(d)))}<small>{Num(count)} {(count == 1 ? L.T("municipality", "comune") : L.T("municipalities", "comuni"))}{(region is null || missing == 0 ? "" : L.T($", missing in {Num(missing)}", $", manca in {Num(missing)}"))}</small></span></a></li>");

@@ -53,7 +53,8 @@ publishes it, its format, license and date. A file may be opened to learn what i
    population)**, Bologna and Ferrara included. For each one: the link, who publishes it, the stops, the lines and the last
    day covered; never the feed ([STORAGE.md](STORAGE.md#bus-timetables)).
 3. Lines with all their stops in one municipality are told from the ones that pass through: 236 municipalities have some.
-4. To do: show it on the page of each municipality.
+4. **On the site since 2026-12-24**: the page of each municipality says who publishes the timetable, the stops, the
+   lines, until when it is valid and the official link; the bus icon in the list of the municipalities opens the file.
 5. Then real time (GTFS-Realtime), where the operator publishes it.
 
 **Decided on 2026-12-23: official sources only, for now**: feeds published by the operator, the municipality or the
@@ -105,7 +106,8 @@ every other layer is built on. Rebuilt at every update.
 - **Today:** bilingual site. The main page says at a glance how many municipalities we can read, and which data
   they have; the list of the municipalities has an icon for every dataset, the outcome of the reading and
   the reason, with search and filters; every region has a summary, province by province. Then reasons, survey and discoveries.
-- **Left:** the downloads of milestone 2. The local services (buses, waste, parking…) have an icon but nobody searches them automatically yet.
+- **Left:** the downloads of milestone 2. Buses come from the official timetables; the other local
+  services (waste, parking…) have an icon but nobody searches them automatically yet.
 - **Limit:** GitHub Pages sites up to 1 GB (611 MB on 24 December, with discoveries and broken links split by region).
 
 ## 4. The game
