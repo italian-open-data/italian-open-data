@@ -71,7 +71,7 @@ public enum DatasetState
     MayBeNone = 'v',
 
     /// <summary>Like <see cref="MayBeNone"/>: its section lists only what is too old to be kept.</summary>
-    NothingRecent = 'o',
+    NothingRecent = 'z',
 }
 
 /// <summary>Why something of a municipality could not be read, and who must act. The key is stable, for filters and links.</summary>
