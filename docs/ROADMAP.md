@@ -232,8 +232,15 @@ figures to watch and a list of things to try, one at a time.
    left 81 of them in peace; in the update before, 315 had taken 28. The search for documents took 5 minutes for 134
    municipalities, but Halley's were not due: its gain is still to be seen. The national lists took 1 minute.
 
-   To try: every step that saves opens, writes and reads back the whole database (355 MB). On 24 December, on our machine, that was about 40
-   seconds even with nothing to read.
+   *Second part done on 24 December 2026:* in an update of 14 minutes, the database was written and read back 7 times, about 30 seconds each,
+   and published 5 times; the last `git pull` took 39 seconds to download the whole history. Now:
+   - all the steps are one command, which reads the database once and saves it once. Longer updates save and publish it every 20
+     minutes, once a step ends;
+   - a server that did not answer the survey is not waited for again by the search for documents and by the links;
+   - `git pull` runs only if something else was pushed meanwhile.
+
+   Before this, an update with almost nothing to do took 7 minutes. How long it takes now is to be written here after the first ones.
+   More memory for SQLite, another setting of the memory of the program and a build for speed made no difference on a save (38 seconds): not kept.
 
    Left: Tuscany's timetable, 6 and a half minutes of download every week during which nothing else goes on.
 3. **Learn when each dataset comes out.** From the dates of the new editions: how often each section really changes, by

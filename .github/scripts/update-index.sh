@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# Reads what is due, step after step, in one command: the database is read once and saved once, and with little to do that is
+# most of the time. Every 20 minutes, once a step ends, it is saved and published: an update that stops loses only what came after.
+# Run from the root of the repository, with out/iod built and the database downloaded, by one job at a time.
+#
+#   update-index.sh <steps to skip>   1 when the survey was already done
+#
+#   RUN                               what every command of this update has in common: --run <number> --commit <id>
+#   PUBLISH                           "true" to publish the partial versions; the last one is left to publish-database.sh
+#   GH_TOKEN, GITHUB_REPOSITORY, ALLOW_DROPS   for publish-database.sh; the program never sees the token
+#
+# Everything it prints goes to work.log too.
+set -euo pipefail
+
+skip=${1:-0}
+part=$(mktemp)
+trap 'rm -f "$part"' EXIT
+
+# The links take as long as the publications, so they are three steps: each goes on from the links the one before did not reach.
+steps=(
+  survey --max-age 30 --budget 45
+  then discover --max-age 30 --budget 120
+  then apply
+  then transit --max-age 7 --budget 10
+  then national --max-age 7 --budget 10
+  then check --max-age 7 --max-age-stable 30 --budget 40
+  then check --max-age 7 --max-age-stable 30 --budget 40
+  then run --max-age 7 --max-age-stable 30 --budget 40
+)
+
+publish() {
+  if [ "${PUBLISH:-false}" = true ]; then
+    # If a partial version cannot be published the work goes on: the last step publishes it all, or says why not.
+    .github/scripts/publish-database.sh partial || echo "::warning::could not publish the update in progress"
+  fi
+}
+
+while :; do
+  # shellcheck disable=SC2086 # RUN is several words
+  if ! env -u GH_TOKEN ./out/iod "${steps[@]}" ${RUN:-} --pause-after 20 --skip "$skip" 2>&1 | tee "$part"; then
+    cat "$part" >> work.log
+    publish # what the steps before the failure learned is in the database
+    exit 1
+  fi
+
+  cat "$part" >> work.log
+  skip=$(sed -n 's/^iod: paused with \([0-9]*\) steps done$/\1/p' "$part")
+  [ -n "$skip" ] || break
+  publish
+done

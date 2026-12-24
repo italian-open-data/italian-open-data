@@ -235,8 +235,15 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
    minuti, lasciandone stare 81; in quello prima 315 ne avevano presi 28. La ricerca dei documenti ha preso 5 minuti per 134
    comuni, ma quelli di Halley non erano dovuti: il suo guadagno è ancora da vedere. Gli elenchi nazionali 1 minuto.
 
-   Da provare: ogni passo che salva apre, scrive e rilegge tutto il database (355 MB). Il 24 dicembre, sulla nostra macchina, erano circa 40 secondi
-   anche senza niente da leggere.
+   *Seconda parte fatta il 24 dicembre 2026:* in un aggiornamento di 14 minuti il database veniva scritto e riletto 7 volte, circa 30 secondi
+   l'una, e pubblicato 5 volte; l'ultimo `git pull` scaricava tutta la storia in 39 secondi. Ora:
+   - tutti i passi sono un solo comando, che legge il database una volta e lo salva una volta. Gli aggiornamenti più lunghi lo salvano e lo
+     pubblicano ogni 20 minuti, quando finisce un passo;
+   - un server che non ha risposto al censimento non viene atteso di nuovo dalla ricerca dei documenti e dai link;
+   - `git pull` parte solo se nel frattempo è stato pubblicato altro.
+
+   Prima, un aggiornamento con quasi niente da fare durava 7 minuti. Quanto dura adesso si scrive qui dopo i primi giri.
+   Più memoria a SQLite, un'altra regolazione della memoria del programma e una compilazione per velocità non hanno cambiato un salvataggio (38 secondi): non tenute.
 
    Resta: l'orario della Toscana, 6 minuti e mezzo di download ogni settimana durante i quali non va avanti altro.
 3. **Imparare quando esce ogni dato.** Dalle date delle edizioni nuove: ogni quanto cambia davvero una sezione, per dato e per

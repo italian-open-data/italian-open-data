@@ -8,7 +8,8 @@
 #                       1 day for an address not found. robots.txt is read again only when the item gets old.
 #
 # It works on the database of the index, not on files of the repository (docs/STORAGE.md): it downloads the latest
-# version, and publishes a new one after each long step, so that a run that stops loses only the step it was in.
+# version, and publishes a new one at the end, and every 20 minutes when it takes longer: a run that stops loses only what came after.
+# All the steps are one command (.github/scripts/update-index.sh), which reads the database once and saves it once:
 #
 #   survey    the platform of each municipality, and whether a program may read the site
 #   discover  new editions in "Amministrazione trasparente", for municipalities on a platform with an adapter
@@ -17,7 +18,7 @@
 #   transit   the official bus timetables of catalog/transit-feeds.yaml, every 7 days: what each covers, never a copy
 #   national  the national lists of catalog/national-sources.yaml, every 7 days: how many pharmacies and schools each
 #             municipality has, how many residents and employees, where its waste figures are, when it last voted; never a copy, and an edition is downloaded once
-#   check     the links due, in three parts: the database is published after each
+#   check     the links due, in three parts, to publish the database in between
 #   run       the last part of the links; then the scores and the site
 #
 # Each step has a time budget: it starts nothing new once it is spent and saves what it did. A run that stops on
@@ -117,7 +118,7 @@ jobs:
       # Provinces to add are surveyed whole; their municipalities, never read, then come first in every other step.
       # They come from the "province" input or from survey/provinces-to-add.txt, which survives a run that GitHub
       # drops from its queue: a province leaves the file only once its survey is done.
-      - name: Survey the platforms
+      - name: Survey the provinces to add
         env:
           PROVINCE: ${{ inputs.province }}
         run: |
@@ -155,71 +156,26 @@ jobs:
               echo "survey: provinces left for the next run:$left"
               echo "iod: work left for the next run" >> work.log
             fi
-          else
-            ./out/iod survey --max-age 30 --budget 45 $RUN | tee -a work.log
+            echo "SKIP=1" >> "$GITHUB_ENV" # the survey is done
           fi
 
       # Only from main, here and below: a run started by hand on another branch tries the whole update and publishes nothing.
-      # If a partial version cannot be published, the work goes on: the last step publishes it all, or says why not.
-      - name: Publish the survey
-        if: github.ref == 'refs/heads/main'
+      - name: Publish the provinces added
+        if: env.SKIP == '1' && github.ref == 'refs/heads/main'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           ALLOW_DROPS: ${{ inputs.allow_drops }}
         run: .github/scripts/publish-database.sh partial
 
-      - name: Discover the publications
-        run: ./out/iod discover --max-age 30 --budget 120 $RUN | tee -a work.log
-
-      - name: Apply the findings
+      - name: Read what is due, compute the scores and build the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALLOW_DROPS: ${{ inputs.allow_drops }}
+          PUBLISH: ${{ github.ref == 'refs/heads/main' }}
         run: |
-          ./out/iod apply $RUN | tee apply.log
-          grep -E '^apply: (held|newer edition)' apply.log > to-review.txt || true
-
-      # Published with the findings, right after. It never stops the rest: what it could not read stays due.
-      - name: Read the bus timetables
-        continue-on-error: true
-        run: ./out/iod transit --max-age 7 --budget 10 $RUN | tee -a work.log
-
-      - name: Read the national lists
-        continue-on-error: true
-        run: ./out/iod national --max-age 7 --budget 10 $RUN | tee -a work.log
-
-      - name: Publish the findings
-        if: github.ref == 'refs/heads/main'
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ALLOW_DROPS: ${{ inputs.allow_drops }}
-        run: .github/scripts/publish-database.sh partial
-
-      # The links take as long as the publications, so they are checked in three parts: each goes on from the links the
-      # one before did not reach. What the first two leave is not work for another run: only the last writes in work.log.
-      - name: Check the links (1 of 3)
-        run: ./out/iod check --max-age 7 --max-age-stable 30 --budget 40 $RUN
-
-      - name: Publish the links (1 of 3)
-        if: github.ref == 'refs/heads/main'
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ALLOW_DROPS: ${{ inputs.allow_drops }}
-        run: .github/scripts/publish-database.sh partial
-
-      - name: Check the links (2 of 3)
-        run: ./out/iod check --max-age 7 --max-age-stable 30 --budget 40 $RUN
-
-      - name: Publish the links (2 of 3)
-        if: github.ref == 'refs/heads/main'
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ALLOW_DROPS: ${{ inputs.allow_drops }}
-        run: .github/scripts/publish-database.sh partial
-
-      - name: Check the links (3 of 3), compute the scores and build the site
-        run: ./out/iod run --max-age 7 --max-age-stable 30 --budget 40 $RUN | tee -a work.log
+          .github/scripts/update-index.sh "${SKIP:-0}"
+          grep -E '^apply: (held|newer edition)' work.log > to-review.txt || true
 
       - name: Publish the database
         id: publish
@@ -262,8 +218,8 @@ jobs:
             exit 0
           fi
           git commit -m "Update $(date -u '+%F %H:%M') UTC"
-          git pull --rebase
-          git push
+          # Only if something else was pushed meanwhile: it downloads the whole history of the repository, over half a minute.
+          git push || { git pull --rebase && git push; }
 
       # One issue, kept up to date, rather than one a run: the same held record is found again at every run
       # until a person looks at it. The issue is edited only when the list changes.

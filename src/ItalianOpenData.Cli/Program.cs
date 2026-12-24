@@ -46,6 +46,9 @@ const string Usage = """
     survey, discover, apply, transit, national, check, score, site and run read the database of the index; all but site save it too,
     whole and checked, when something changed.
 
+    Several commands can share one reading of the database and one save: iod survey --budget 45 then discover then apply then run.
+    Each has its own options. The work that fails stops the others, after saving what they did; bus timetables and national lists do not.
+
     Options:
       --root <dir>       Repository root (default: found from the current folder)
       --today <date>     Reference date YYYY-MM-DD for timeliness (default: today, UTC)
@@ -69,6 +72,8 @@ const string Usage = """
       --commit <id>      The commit of the program and of the corrections, to write in the database
       --run <number>     The update a command belongs to: its commands share one row of the table 'run', which
                          'iod run' closes (default: every command is an update of its own)
+      --pause-after <minutes>  With several commands: after so long, once a step ends, save and stop
+      --skip <number>    With several commands: the first ones, already done before a pause
       --allow-drops yes  compare: only say what went missing
     """;
 
@@ -78,32 +83,14 @@ if (args.Length == 0 || args[0] is "-h" or "--help" or "help")
     return args.Length == 0 ? 2 : 0;
 }
 
-var command = args[0];
-var positional = new List<string>();
-var options = new Dictionary<string, string>(StringComparer.Ordinal);
-for (var i = 1; i < args.Length; i++)
+var (steps, problem) = CommandLine.Parse(args);
+if (problem is not null)
 {
-    if (args[i].StartsWith("--", StringComparison.Ordinal))
-    {
-        if (i + 1 >= args.Length)
-        {
-            return UsageError($"option {args[i]} needs a value");
-        }
-
-        options[args[i][2..]] = args[++i];
-    }
-    else
-    {
-        positional.Add(args[i]);
-    }
+    return UsageError(problem);
 }
 
-string[] known = ["root", "today", "only", "delay", "timeout", "max-mb", "province", "istat", "max-age", "max-age-stable", "budget", "out", "commit", "run", "allow-drops", "database", "language"];
-foreach (var key in options.Keys.Where(k => !known.Contains(k)))
-{
-    return UsageError($"unknown option --{key}");
-}
-
+// Of the command at work: with several on the line, each has its own.
+var (command, positional, options) = steps[0];
 var root = options.TryGetValue("root", out var rootOption) ? Path.GetFullPath(rootOption) : RepoPaths.FindRoot(Environment.CurrentDirectory);
 if (root is null || !File.Exists(Path.Combine(root, RepoPaths.CatalogFile)))
 {
@@ -114,7 +101,10 @@ if (root is null || !File.Exists(Path.Combine(root, RepoPaths.CatalogFile)))
 // Whole seconds: keeps timestamps in the committed files short and the diffs readable.
 var now = DateTimeOffset.FromUnixTimeSeconds(DateTimeOffset.UtcNow.ToUnixTimeSeconds());
 var today = DateOnly.FromDateTime(now.UtcDateTime);
+var started = now;
 StepCount? counted = null; // what the command had to read, for the table run_step
+var last = true; // whether no other step does the same work after this one
+Providers? providers = null;
 if (options.TryGetValue("today", out var todayOption))
 {
     if (!DateOnly.TryParseExact(todayOption, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out today))
@@ -130,23 +120,10 @@ try
         case "validate":
             return Validate() ? 0 : 1;
 
-        case "check":
-            return await Update(Check);
-
-        case "score":
-            return await Update(index =>
-            {
-                index.Changed = true;
-                return Task.FromResult(0);
-            });
-
         case "site":
             return options.TryGetValue("language", out var language) && !L.Languages.Contains(language)
                 ? UsageError($"--language must be one of: {string.Join(", ", L.Languages)}")
                 : Site();
-
-        case "run":
-            return await Update(Check, last: true, then: index => Site(index));
 
         case "extract":
             return Extract();
@@ -165,26 +142,11 @@ try
                 return 0;
             }
 
-        case "survey":
-            return await Update(RunSurvey);
-
-        case "discover":
-            return await Update(RunDiscover);
-
-        case "transit":
-            return await Update(RunTransit);
-
-        case "national":
-            return await Update(RunNational);
-
-        case "apply":
-            return await Update(index => Task.FromResult(RunApply(index)));
-
         default:
-            return UsageError($"unknown command '{command}'");
+            return Work(command) is null ? UsageError($"unknown command '{command}'") : await Update();
     }
 }
-catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or System.Text.Json.JsonException or ArgumentException or HttpRequestException or InvalidDataException or Microsoft.Data.Sqlite.SqliteException)
+catch (Exception ex) when (IsExpected(ex))
 {
     Console.Error.WriteLine($"error: {ex.Message}");
     return 3;
@@ -239,10 +201,29 @@ IndexData? Load()
     return index;
 }
 
-// A command on the database: read it, do the work, save it if something changed. The work that fails saves nothing.
-async Task<int> Update(Func<IndexData, Task<int>> work, bool last = false, Func<IndexData, int>? then = null)
+// What a command does on the database; null for one that does not work on it.
+Func<IndexData, Task<int>>? Work(string name) => name switch
 {
-    counted = null;
+    "survey" => RunSurvey,
+    "discover" => RunDiscover,
+    "apply" => index => Task.FromResult(RunApply(index)),
+    "transit" => RunTransit,
+    "national" => RunNational,
+    "check" or "run" => Check,
+    "score" => index =>
+    {
+        index.Changed = true;
+        return Task.FromResult(0);
+    },
+    _ => null,
+};
+
+static bool IsExpected(Exception ex) => ex is IOException or UnauthorizedAccessException or System.Text.Json.JsonException or ArgumentException or HttpRequestException or InvalidDataException or Microsoft.Data.Sqlite.SqliteException;
+
+// The commands on the database: read it, do the work of each, save it if something changed. The work that fails saves nothing,
+// but what the steps before it learned is saved.
+async Task<int> Update()
+{
     long? run = null;
     if (options.TryGetValue("run", out var number))
     {
@@ -254,30 +235,100 @@ async Task<int> Update(Func<IndexData, Task<int>> work, bool last = false, Func<
         run = id;
     }
 
+    var (skip, pauseAfter) = ((int)Number("skip", 0), options.ContainsKey("pause-after") ? TimeSpan.FromMinutes(Number("pause-after", 0)) : (TimeSpan?)null);
+    if (skip >= steps.Count)
+    {
+        return UsageError($"--skip {skip} leaves nothing to do");
+    }
+
     if (Load() is not { } index)
     {
         return 1;
     }
 
-    var result = await work(index);
-    if (result != 0)
+    var learned = new List<StepRow>();
+    for (var i = skip; i < steps.Count; i++)
     {
-        return result;
+        (command, positional, options) = steps[i];
+        counted = null;
+        last = !steps.Skip(i + 1).Any(s => s.Work == steps[i].Work);
+        if (i > skip)
+        {
+            now = Clock();
+            now = learned.Exists(s => s.StartedAt >= now) ? learned.Max(s => s.StartedAt).AddSeconds(1) : now; // two steps never begin together in run_step
+            today = options.ContainsKey("today") ? today : DateOnly.FromDateTime(now.UtcDateTime);
+
+            // As when each command read the database again.
+            var diagnostics = new Diagnostics();
+            var settled = index.Settle(root, diagnostics);
+            Print(diagnostics);
+            if (!settled)
+            {
+                return 1;
+            }
+        }
+
+        var changed = index.Changed;
+        index.Changed = false;
+        int result;
+        try
+        {
+            result = await Work(command)!(index);
+        }
+        catch (Exception ex) when (steps.Count > 1 && IsExpected(ex))
+        {
+            Console.Error.WriteLine($"error: {ex.Message}");
+            result = 3;
+        }
+
+        if (result != 0)
+        {
+            index.Changed = changed;
+            if (steps.Count > 1 && command is "transit" or "national")
+            {
+                // It stays due, and never stops the rest.
+                Console.WriteLine($"{(Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true" ? "::warning::" : "")}{command}: failed, the update goes on");
+                continue;
+            }
+
+            if (i > skip)
+            {
+                Save(ended: false);
+            }
+
+            return result;
+        }
+
+        if (index.Changed)
+        {
+            learned.Add(new StepRow(0, steps[i].Work, now, Clock(), counted?.Due, counted?.Done, counted?.Failed, counted?.LeftAlone));
+        }
+
+        index.Changed |= changed;
+        if (i < steps.Count - 1 && Clock() - started >= pauseAfter)
+        {
+            Save(ended: false);
+            Console.WriteLine($"iod: paused with {i + 1} steps done");
+            return 0;
+        }
     }
 
-    // What `run` measures here is its part of the links: the scores and the site come after.
-    var step = new StepRow(0, command == "run" ? "check" : command, now, Clock(), counted?.Due, counted?.Done, counted?.Failed, counted?.LeftAlone);
-    var path = DatabasePath();
-    if (index.Save(path, today, now, Clock(), options.GetValueOrDefault("commit"), run, last || run is null, step) is { } saved)
-    {
-        PrintSaved(path, saved);
-    }
-    else
-    {
-        Console.WriteLine($"{command}: nothing changed, the database stays as it was");
-    }
+    // `run` closes the update: the site comes after.
+    Save(ended: command == "run" || run is null);
+    return command == "run" ? Site(index) : 0;
 
-    return then?.Invoke(index) ?? 0;
+    void Save(bool ended)
+    {
+        var path = DatabasePath();
+        if (index.Save(path, today, started, Clock(), options.GetValueOrDefault("commit"), run, ended, learned) is { } saved)
+        {
+            PrintSaved(path, saved);
+        }
+        else
+        {
+            Console.WriteLine($"{command}: nothing changed, the database stays as it was");
+        }
+    }
 }
 
 void PrintSaved(string path, DatabaseResult result)
@@ -611,7 +662,7 @@ async Task<int> RunTransit(IndexData index)
         return 1;
     }
 
-    if (positional.Find(id => catalog.Feeds.All(f => f.Id != id)) is { } unknown)
+    if (positional.FirstOrDefault(id => catalog.Feeds.All(f => f.Id != id)) is { } unknown)
     {
         return UsageError($"'{unknown}' is not a feed of {TransitCatalog.FileName}");
     }
@@ -657,7 +708,7 @@ async Task<int> RunNational(IndexData index)
         return 1;
     }
 
-    if (positional.Find(id => catalog.Sources.All(s => s.Id != id)) is { } unknown)
+    if (positional.FirstOrDefault(id => catalog.Sources.All(s => s.Id != id)) is { } unknown)
     {
         return UsageError($"'{unknown}' is not a source of {NationalCatalog.FileName}");
     }
@@ -764,17 +815,26 @@ void ReportStep(string step, string what, StepCount count)
     if (count.Due - count.Done - count.LeftAlone is > 0 and var left)
     {
         Console.WriteLine($"{step}: time budget spent: the other {left} {what} due come first next time");
-        Console.WriteLine(WorkLeft());
+        if (last)
+        {
+            Console.WriteLine(WorkLeft());
+        }
     }
 }
 
-// Who answers behind each address: a few requests at once to the same vendor, many to different ones.
+// Who answers behind each address: a few requests at once to the same vendor, many to different ones. The steps share it: who
+// did not answer one is not waited for by the next.
 Providers WebProviders()
 {
+    if (providers is not null)
+    {
+        return providers;
+    }
+
     // Each question to the DNS keeps a thread busy until it is answered.
     ThreadPool.GetMinThreads(out var workers, out var ports);
     ThreadPool.SetMinThreads(Math.Max(workers, 64), ports);
-    return new Providers(new ProviderOptions { Resolve = Providers.ResolveAsync });
+    return providers = new Providers(new ProviderOptions { Resolve = Providers.ResolveAsync });
 }
 
 int Extract()
@@ -870,7 +930,7 @@ static string WorkLeft() => "iod: work left for the next run";
 // Rotation: --max-age <days> is the normal refresh interval; only what is due is read (null: everything is read).
 TimeSpan? MaxAge() => options.ContainsKey("max-age") ? TimeSpan.FromDays(Number("max-age", 0)) : null;
 
-// Time budget: --budget <minutes>, counted from the start of the command; nothing new is started after it.
+// Time budget: --budget <minutes>, counted from the start of the step; nothing new is started after it.
 DateTimeOffset? Deadline() => options.ContainsKey("budget") ? now.AddMinutes(Number("budget", 0)) : null;
 
 string Rotated(int selected, int candidates) =>

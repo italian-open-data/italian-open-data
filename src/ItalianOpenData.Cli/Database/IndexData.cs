@@ -113,8 +113,17 @@ public sealed class IndexData
             Changed = rest.Result.Inputs != inputs || rest.Result.Method != Scorer.MethodVersion,
         };
 
+        return index.Settle(root, diagnostics) ? index : null;
+    }
+
+    /// <summary>
+    /// What a step can rely on, whatever the one before it wrote: no papers about one person, and the corrections of people over what
+    /// the program found. False when the corrections have errors.
+    /// </summary>
+    public bool Settle(string root, Diagnostics diagnostics)
+    {
         // A paper about one person that an earlier filter let through leaves the index as soon as the filter knows it.
-        foreach (var municipality in index.Discoveries.Municipalities)
+        foreach (var municipality in Discoveries.Municipalities)
         {
             PersonalPapers.RemoveFrom(municipality);
         }
@@ -122,16 +131,16 @@ public sealed class IndexData
         // Without the folder nobody can tell a correction that was removed from one that is not here.
         if (Directory.Exists(Path.Combine(root, Corrections.Folder)))
         {
-            var found = known.Repository.Municipalities.Select(m => m.With(m.Datasets.Values.Where(r => DatabaseBuilder.Origin(r) == "program"))).ToList();
-            index.Repository = new Repository
+            var found = Repository.Municipalities.Select(m => m.With(m.Datasets.Values.Where(r => DatabaseBuilder.Origin(r) == "program"))).ToList();
+            Repository = new Repository
             {
                 Root = root,
-                Catalog = catalog,
-                Municipalities = Corrections.Apply(root, catalog, found, diagnostics, partial: index.Excerpt),
+                Catalog = Repository.Catalog,
+                Municipalities = Corrections.Apply(root, Repository.Catalog, found, diagnostics, partial: Excerpt),
             };
         }
 
-        return diagnostics.HasErrors ? null : index;
+        return !diagnostics.HasErrors;
     }
 
     /// <summary>
@@ -140,8 +149,8 @@ public sealed class IndexData
     /// </summary>
     /// <param name="run">The number of the update this save belongs to; without one, the save is an update of its own.</param>
     /// <param name="finished">Whether the update ends with this save.</param>
-    /// <param name="step">The step that ends with this save; its update is <paramref name="run"/>.</param>
-    public DatabaseResult? Save(string path, DateOnly today, DateTimeOffset startedAt, DateTimeOffset now, string? commit = null, long? run = null, bool finished = true, StepRow? step = null)
+    /// <param name="steps">The steps that end with this save; their update is <paramref name="run"/>.</param>
+    public DatabaseResult? Save(string path, DateOnly today, DateTimeOffset startedAt, DateTimeOffset now, string? commit = null, long? run = null, bool finished = true, IReadOnlyList<StepRow>? steps = null)
     {
         var open = run is null ? null : Runs.FirstOrDefault(r => r.Id == run);
         if (!Changed && today == ScoredOn.Date && !(finished && open is { FinishedAt: null }))
@@ -156,10 +165,7 @@ public sealed class IndexData
         Changes.AddRange(ChangeLog.Between(_saved, known, id, now));
         Runs.RemoveAll(r => r.Id == id);
         Runs.Add(new RunRow(id, open?.StartedAt ?? startedAt, finished || run is null ? now : null, commit));
-        if (step is not null)
-        {
-            Steps.Add(step with { RunId = id });
-        }
+        Steps.AddRange((steps ?? []).Select(s => s with { RunId = id }));
 
         var result = DatabaseBuilder.Build(
             new DatabaseSources

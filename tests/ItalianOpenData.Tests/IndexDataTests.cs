@@ -88,7 +88,7 @@ public sealed class IndexDataTests : IDisposable
         index.Repository = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), Program("A01", "2027", Budget)));
         index.Changed = true;
         var step = new StepRow(0, "survey", later, later.AddMinutes(9), Due: 5, Done: 3, Failed: 1, LeftAlone: 2);
-        index.Save(DatabasePath, Today, later, later, run: 77, finished: false, step: step);
+        index.Save(DatabasePath, Today, later, later, run: 77, finished: false, steps: [step]);
 
         var saved = Load();
         Assert.Equal(
