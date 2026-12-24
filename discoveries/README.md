@@ -2,35 +2,35 @@
 
 # Discoveries
 
-Updated 2026-12-24 16:03 UTC · 4831 municipalities · sections map v0.2
+Updated 2026-12-24 16:51 UTC · 4832 municipalities · sections map v0.2
 
 What the platform adapters found, without any human help, in the *Amministrazione trasparente* of the municipalities. These are **proposals**: a person checks them before they become records. Municipality by municipality: the [database](../docs/STORAGE.md), and the page of each municipality on the site.
 
-Municipalities read: **3513** of 4831 tried. Found: **33549** of 42163 dataset searches.
+Municipalities read: **3514** of 4832 tried. Found: **33563** of 42182 dataset searches.
 
 ## By dataset
 
 | Dataset | Found | Section empty | No such publication | Section unreadable | No such section |
 |---|---:|---:|---:|---:|---:|
-| A01 Bilancio di previsione | 3041 | 122 | 218 | 28 | 104 |
-| A02 Rendiconto di gestione (bilancio consuntivo) | 2974 | 121 | 281 | 29 | 108 |
-| A03 Dati sui pagamenti | 2945 | 430 | 41 | 43 | 54 |
-| A04 Indicatore di tempestività dei pagamenti | 3094 | 230 | 59 | 34 | 96 |
-| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2757 | 560 | 4 | 99 | 93 |
-| A06 Dotazione organica e costo del personale | 3116 | 344 | 5 | 29 | 19 |
-| A07 Tassi di assenza del personale | 2687 | 744 | 1 | 49 | 32 |
-| A08 Beni immobili e gestione del patrimonio | 2793 | 640 | 4 | 43 | 33 |
-| A09 Opere pubbliche (programma triennale) | 2745 | 581 | 22 | 33 | 132 |
-| A10 Pianificazione e governo del territorio | 2747 | 652 | 5 | 81 | 28 |
-| A11 Informazioni ambientali | 2075 | 1324 | 1 | 89 | 24 |
-| A12 Piano integrato di attività e organizzazione (PIAO) | 2570 | 114 | 759 | 20 | 50 |
-| A13 Piano degli indicatori e dei risultati attesi di bilancio | 1 | 0 | 0 | 0 | 0 |
-| A14 Costi contabilizzati dei servizi | 1 | 0 | 0 | 0 | 0 |
-| A15 Ammontare complessivo dei premi al personale | 1 | 0 | 0 | 0 | 0 |
-| A16 Canoni di locazione o affitto versati e percepiti | 1 | 0 | 0 | 0 | 0 |
-| A17 Società partecipate | 0 | 0 | 0 | 1 | 0 |
-| A18 Relazione annuale del responsabile della prevenzione della corruzione | 1 | 0 | 0 | 0 | 0 |
-| A19 Ammontare complessivo dei debiti verso i fornitori | 0 | 0 | 1 | 0 | 0 |
+| A01 Bilancio di previsione | 3042 | 122 | 218 | 28 | 104 |
+| A02 Rendiconto di gestione (bilancio consuntivo) | 2975 | 121 | 281 | 29 | 108 |
+| A03 Dati sui pagamenti | 2946 | 430 | 41 | 43 | 54 |
+| A04 Indicatore di tempestività dei pagamenti | 3094 | 230 | 59 | 34 | 97 |
+| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2757 | 560 | 4 | 100 | 93 |
+| A06 Dotazione organica e costo del personale | 3117 | 344 | 5 | 29 | 19 |
+| A07 Tassi di assenza del personale | 2688 | 744 | 1 | 49 | 32 |
+| A08 Beni immobili e gestione del patrimonio | 2794 | 640 | 4 | 43 | 33 |
+| A09 Opere pubbliche (programma triennale) | 2745 | 581 | 22 | 34 | 132 |
+| A10 Pianificazione e governo del territorio | 2748 | 652 | 5 | 81 | 28 |
+| A11 Informazioni ambientali | 2076 | 1324 | 1 | 89 | 24 |
+| A12 Piano integrato di attività e organizzazione (PIAO) | 2571 | 114 | 759 | 20 | 50 |
+| A13 Piano degli indicatori e dei risultati attesi di bilancio | 2 | 0 | 0 | 0 | 0 |
+| A14 Costi contabilizzati dei servizi | 2 | 0 | 0 | 0 | 0 |
+| A15 Ammontare complessivo dei premi al personale | 1 | 0 | 1 | 0 | 0 |
+| A16 Canoni di locazione o affitto versati e percepiti | 2 | 0 | 0 | 0 | 0 |
+| A17 Società partecipate | 1 | 0 | 0 | 1 | 0 |
+| A18 Relazione annuale del responsabile della prevenzione della corruzione | 2 | 0 | 0 | 0 | 0 |
+| A19 Ammontare complessivo dei debiti verso i fornitori | 0 | 0 | 1 | 0 | 1 |
 
 ## By platform
 
@@ -41,7 +41,7 @@ Municipalities read: **3513** of 4831 tried. Found: **33549** of 42163 dataset s
 | `siscom` | 734 | 31 |
 | `comweb` | 365 | 0 |
 | `apkappa-hypersic` | 357 | 11 |
-| `section-index` | 275 | 0 |
+| `section-index` | 276 | 0 |
 | `soluzionipa-openweb` | 194 | 193 |
 | `opencity` | 189 | 1 |
 | `wordpress-agid` | 163 | 15 |
