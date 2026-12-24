@@ -10,7 +10,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 | # | Traguardo | Stato |
 |---|---|---|
 | 1 | Raccogliere i dati, sempre | quasi fatto |
-| 1b | I dati pubblici oltre *Amministrazione trasparente*, a partire dagli orari degli autobus | misurato, da costruire |
+| 1b | I dati pubblici oltre *Amministrazione trasparente*, a partire dagli orari degli autobus | iniziato: orari degli autobus indicizzati |
 | 2 | Salvare i dati in modo che sia facile prenderli ed esplorarli | deciso, da costruire |
 | 3 | La pagina GitHub: ogni dato leggibile subito, a ogni aggiornamento | in parte fatto |
 | 4 | Il gioco: il comune come una città da gestire | idea |
@@ -48,18 +48,21 @@ pubblica, il formato, la licenza e la data. Un file si può aprire per capire ch
    dalle fonti ufficiali; 5.331 (68%, 78% della popolazione) aggiungendo due servizi che rielaborano dati altrui
    (BusOne, gratuito solo per usi non commerciali, e uno per la Sicilia). Quasi complete con le sole fonti ufficiali:
    Sardegna, Calabria, Toscana.
-2. Assegnare ogni feed ai comuni in cui cadono le sue fermate (confini ISTAT). Si conservano il link, l'azienda, il
-   numero di fermate e la data: mai il feed.
-3. Distinguere gli autobus urbani dalle linee che passano soltanto: a un piccolo comune interessano entrambi.
-4. Poi il tempo reale (GTFS-Realtime), dove l'azienda lo pubblica.
+2. **Costruito il 2026-12-24**: `iod transit`, parte dell'aggiornamento normale, ogni 7 giorni per ogni fonte. Alla prima
+   prova si sono letti 27 dei 31 feed di [`catalog/transit-feeds.yaml`](../../catalog/transit-feeds.yaml): **2.224 comuni
+   (28%, 42% della popolazione)**, Bologna e Ferrara comprese. Per ognuno: il link, chi lo pubblica, le fermate, le linee
+   e l'ultimo giorno coperto; mai il feed ([ARCHIVIAZIONE.md](ARCHIVIAZIONE.md#orari-degli-autobus)).
+3. Le linee con tutte le fermate in un solo comune sono distinte da quelle di passaggio: ne hanno 236 comuni.
+4. Da fare: mostrarlo nella pagina di ogni comune.
+5. Poi il tempo reale (GTFS-Realtime), dove l'azienda lo pubblica.
 
 **Deciso il 2026-12-23: per ora solo fonti ufficiali**, cioè feed pubblicati dall'azienda, dal comune o dalla
 regione. Un feed rielaborato da altri non si indicizza, nemmeno dove è l'unico.
 
 **Ancora da chiarire:** se un programma può leggere il catalogo pubblico del punto di accesso nazionale (cciss.it),
 dove stanno molti feed ufficiali: il suo robots.txt rimanda a una pagina di accesso, quindi non l'abbiamo aperto. E i
-feed ufficiali che non si sono aperti: l'indirizzo nei cataloghi non funziona più (Bologna), o il sito ci rifiuta
-(Milano).
+feed ufficiali chiusi ai programmi o rotti: Napoli (il file di ANM sta su un server il cui robots.txt lo vieta), Milano e
+Lecce (accesso negato), Nuoro e Sassari (l'indirizzo porta alla pagina iniziale di Google).
 
 **Poi: che cos'altro si può raccogliere.** Uno studio, non un elenco di promesse. Per ogni candidato: chi lo tiene,
 se è aperto e con quale licenza, se un programma può leggerlo, quanti comuni copre, ogni quanto cambia, a chi serve
