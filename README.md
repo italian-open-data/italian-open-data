@@ -26,14 +26,14 @@ and file fingerprints.
 
 | | |
 |---|---:|
-| Municipalities indexed | **7893** |
-| Datasets researched | **122322** of 307827 (39.7 %) |
-| Published · Missing · Not applicable · Closed to robots | 31483 · 6039 · 2 · 84798 |
-| Links checked | 135464, working **80.3 %** |
+| Municipalities indexed | **7894** |
+| Datasets researched | **122361** of 307866 (39.7 %) |
+| Published · Missing · Not applicable · Closed to robots | 31505 · 6047 · 2 · 84807 |
+| Links checked | 135544, working **80.3 %** |
 | Machine-readable files | **2.3 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **3375** of 7893: their website or Amministrazione trasparente cannot be read by a program |
+| Closed to robots | **3375** of 7894: their website or Amministrazione trasparente cannot be read by a program |
 
-**Platform survey** (7893 municipalities): platform recognised for 6358, robots.txt forbids automated access for 1576, website unreachable from the cloud for 1119 → [details](survey/README.md)
+**Platform survey** (7894 municipalities): platform recognised for 6358, robots.txt forbids automated access for 1576, website unreachable from the cloud for 1120 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data (in Italian).
 

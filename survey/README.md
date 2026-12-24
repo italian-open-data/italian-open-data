@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-24 16:49 UTC · 7893 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-24 17:11 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -14,14 +14,14 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Unknown platform: to study | 68 | 1 % |
 | No 'Amministrazione trasparente' link found | 23 | 0 % |
 | robots.txt forbids automated access | 1576 | 20 % |
-| Website unreachable | 1119 | 14 % |
+| Website unreachable | 1120 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 2158 | available |
-| *not recognised* | 1535 | – |
+| *not recognised* | 1536 | – |
 | Maggioli JCityGov (`maggioli-jcitygov`) | 786 | available |
 | Siscom (`siscom`) | 734 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
@@ -31,7 +31,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 185 | available |
 | WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 163 | available |
 | MyCity (`mycity`) | 121 | available |
-| Consorzio dei Comuni della Provincia di Bolzano (GVCC) (`gvcc`) | 110 | available |
+| Consorzio dei Comuni della Provincia di Bolzano (GVCC) (`gvcc`) | 111 | available |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 102 | available |
 | DG eGov PA (`dg-egov`) | 75 | available |
 | CIC (Piedmont) (`cic`) | 71 | available |
@@ -39,7 +39,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 | eTrasparenza (`etrasparenza`) | 49 | none |
 | Italsoft Nuvola PA (`italsoft-nuvolapa`) | 42 | none |
 | Parsec 3.26 (`parsec326`) | 42 | available |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 41 | none |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 40 | none |
 | Gazzetta Amministrativa (`gazzetta-amministrativa`) | 38 | none |
 | Consorzio Servizi Comuni (CKube) (`csc-ckube`) | 37 | available |
 | Comune Facile (`comune-facile`) | 35 | available |
@@ -69,7 +69,7 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3912 | – |
+| *not recognised* | 3913 | – |
 | Halley Informatica (hosted website) (`halley`) | 1085 | planned |
 | Municipium (Maggioli) (`municipium`) | 1041 | planned |
 | WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 776 | planned |
