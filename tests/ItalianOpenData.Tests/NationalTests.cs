@@ -120,6 +120,36 @@ public class NationalTests
     }
 
     [Fact]
+    public void The_residents_are_the_total_of_all_ages()
+    {
+        const string Table = "\uFEFFPopolazione residente al 1° gennaio 2026\r\nCodice comune;Comune;Età;Totale maschi;Totale\r\n001001;Uno;0;3;5\r\n001001;Uno;999;600;1200\r\n090002;Due;999;100;300\r\n001003;Tre;0;1;2\r\n001003;Tre;999;20;50\r\n090009;Altrove;999;1;2\r\n";
+        var (counts, items, elsewhere) = Count(NationalReader.Residents, Zip(("POSAS.csv", Encoding.UTF8.GetBytes(Table))));
+        Assert.Equal([new("001001", "residents", 1200), new("001002", "residents", 350)], counts); // with those of the municipality that merged into it
+        Assert.Equal((4, 1), (items, elsewhere));
+
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Residents, Zip(("POSAS.csv", "Codice comune;Comune;Età;Totale\n001001;Uno;999;n.d."u8.ToArray()))));
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Residents, Zip(("POSAS.csv", "Codice comune;Comune\n001001;Uno"u8.ToArray()))));
+        Assert.Throws<InvalidDataException>(() => Count(NationalReader.Residents, Zip(("readme.txt", "nothing"u8.ToArray()))));
+    }
+
+    [Fact]
+    public void Births_deaths_and_moves_are_only_said_to_be_there()
+    {
+        var (counts, _, _) = Count(NationalReader.PopulationChanges, Zip(("P2.csv", "Bilancio demografico\nCodice comune;Comune;Nati vivi - Totale\n001001;Uno;7\n090002;Due;8\n001003;Tre;9"u8.ToArray())));
+        Assert.Equal([new("001001", "own", 1), new("001002", "former", 1), new("001002", "own", 1)], counts); // the code of an old province is not another municipality
+    }
+
+    [Fact]
+    public void The_official_residents_come_before_the_ones_of_the_index()
+    {
+        var input = Inputs("001001", List("population", "C10", read: true, new NationalCount("001001", "residents", 56711)) with { DataDate = new DateOnly(2026, 1, 1), Address = "https://ministry.example/POSAS_2026.zip" });
+        var html = Page(input);
+        Assert.Contains("56,711 residents (2026)</p>", html, StringComparison.Ordinal);
+        Assert.Contains("<b>56,711</b> residents</p><p>Ministry, data of 2026-01-01 ·", html, StringComparison.Ordinal);
+        Assert.Contains("The file for all of Italy (ZIP)", html, StringComparison.Ordinal);
+    }
+
+    [Fact]
     public void A_vote_says_which_municipalities_voted_and_nothing_else()
     {
         const string Table = "\uFEFFREFERENDUM;;\r\nDATAELEZIONE;REG;COM;COGNOME\r\n22/03/2026;PIEMONTE;UNO/EINS;ROSSI\r\n22/03/2026;PIEMONTE;TRE;ROSSI\r\n22/03/2026;LOMBARDIA 2;UGUALE;ROSSI\r\n22/03/2026;LOMBARDIA 2;LIVO;ROSSI\r\n22/03/2026;LAZIO;UNO;ROSSI\r\n;;;";
@@ -177,6 +207,7 @@ public class NationalTests
         var state = await ReadAsync(site, null, source);
 
         Assert.Equal((null, "https://health.example/get.php?&aa=2025&p=1", new DateOnly(2025, 12, 31), 1), (state.Problem, state.Address, state.DataDate, state.ItemCount));
+        Assert.Equal(new DateOnly(2025, 1, 1), (await ReadAsync(site, null, source with { YearDay = "0101" })).DataDate);
     }
 
     [Fact]
@@ -218,7 +249,7 @@ public class NationalTests
         var root = RepoPaths.FindRoot(AppContext.BaseDirectory)!;
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
-        Assert.Equal(12, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
+        Assert.Equal(14, NationalCatalog.Load(root, catalog, diagnostics)!.Sources.Count);
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 

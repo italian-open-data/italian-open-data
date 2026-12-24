@@ -18,7 +18,16 @@ public static class IndicePa
 
     public const string Attribution = "IndicePA (AgID), dataset \"Enti\", CC BY 4.0";
 
-    public static async Task<IReadOnlyList<IpaMunicipality>> FetchMunicipalitiesAsync(HttpClient client, CancellationToken cancellationToken)
+    /// <summary>
+    /// Municipalities listed with the ISTAT code of another, by their IndicePA code, and the right one (ISTAT). Two with the
+    /// same code would be one, and the other would be lost: the survey says when it finds a new case.
+    /// </summary>
+    private static readonly Dictionary<string, string> RightCodes = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["c_b364"] = "021014", // Caines, listed with the code of Rifiano (December 2026)
+    };
+
+    public static async Task<IReadOnlyList<IpaMunicipality>> FetchMunicipalitiesAsync(HttpClient client, Action<string> warn, CancellationToken cancellationToken)
     {
         var url = $"{ApiUrl}?resource_id={EntiResourceId}"
             + "&filters=" + Uri.EscapeDataString("{\"Codice_Categoria\":\"L6\"}")
@@ -26,10 +35,10 @@ public static class IndicePa
             + "&limit=20000";
         await using var stream = await client.GetStreamAsync(url, cancellationToken);
         using var document = await JsonDocument.ParseAsync(stream, cancellationToken: cancellationToken);
-        return Parse(document);
+        return Parse(document, warn);
     }
 
-    internal static IReadOnlyList<IpaMunicipality> Parse(JsonDocument document)
+    internal static IReadOnlyList<IpaMunicipality> Parse(JsonDocument document, Action<string>? warn = null)
     {
         var root = document.RootElement;
         if (!root.TryGetProperty("success", out var success) || !success.GetBoolean())
@@ -52,12 +61,17 @@ public static class IndicePa
                 continue;
             }
 
+            istat = RightCodes.GetValueOrDefault(ipa, istat);
             var website = Text(record, "Sito_istituzionale");
             if (name.StartsWith("Comune di ", StringComparison.OrdinalIgnoreCase))
             {
                 if (named.Add(istat))
                 {
                     byCode[istat] = new IpaMunicipality(istat, name["Comune di ".Length..].Trim(), ipa, website);
+                }
+                else
+                {
+                    warn?.Invoke($"IndicePA gives the code {istat} to two municipalities, {byCode[istat].Name} ({byCode[istat].IpaCode}) and {name} ({ipa}): the second is left out");
                 }
             }
             else if (!named.Contains(istat))

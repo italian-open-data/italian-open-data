@@ -62,7 +62,9 @@ public static class SitePages
         SiteLayout.Open(b, $"{m.Name} — Italian Open Data", L.T($"Open data published by the municipality of {m.Name}: what exists, where it is, in what state.", $"I dati aperti pubblicati dal comune di {m.Name}: cosa esiste, dove si trova, in che stato è."), "../", null);
         b.Append($"<p class=\"crumbs\"><a href=\"index.html\">{L.T("Municipalities", "Comuni")}</a> › <a href=\"../{RegionSummary.File(m.Region)}\">").Append(E(m.Region)).Append("</a> › ").Append(E(m.Province)).Append("</p>");
         b.Append("<h1>").Append(E(m.Name)).Append("</h1>");
-        var population = info?.Population is { } p ? $" · {L.N(p.Value, "#,0")} {L.T("residents", "abitanti")} ({p.Year})" : "";
+        // The official count when we have it; the one of the index can be an estimate.
+        var people = NationalLists.ResidentsOf(input.Readings[m.IstatCode]) ?? (info?.Population is { } p ? (p.Value, p.Year) : null);
+        var population = people is { } count ? $" · {L.N(count.People, "#,0")} {L.T("residents", "abitanti")} ({count.Year})" : "";
         b.Append(CultureInfo.InvariantCulture, $"<p class=\"sub\">ISTAT {E(m.IstatCode)} · {L.T($"{L.Size(m.SizeClass)} municipality", $"comune {L.Size(m.SizeClass)}")}{E(population)}</p>");
 
         var links = new List<string>();

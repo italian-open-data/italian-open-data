@@ -73,8 +73,8 @@ themes:
   - id: residents
     name: Residents and vote
     name_it: Abitanti e voto
-    about: "When people voted, and with which results"
-    about_it: "Quando si è votato, e con quali risultati"
+    about: "How many people live there, how the population changes, and when they voted"
+    about_it: "Quante persone ci vivono, come cambia la popolazione e quando si è votato"
   - id: services
     name: Local services
     name_it: Servizi locali
@@ -416,6 +416,7 @@ datasets:
   # ── C · Data about the territory published by other bodies ───────────────────────────────────
   - id: C01
     category: C
+    theme: residents
     title: Resident population
     title_it: Popolazione residente
     frequency: annual

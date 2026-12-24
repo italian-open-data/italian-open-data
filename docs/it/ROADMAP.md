@@ -27,7 +27,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 Una GitHub Action che non si ferma mai: censisce ogni comune, scopre i dati, controlla i link e salva quello
 che è cambiato. Vanno bene dati con errori e mancanze, purché ogni mancanza dica perché.
 
-- **Fatto:** tutta Italia (7.893 comuni), workflow ogni ora che si rilancia da solo, un motivo per ogni dato
+- **Fatto:** tutta Italia (7.894 comuni), workflow ogni ora che si rilancia da solo, un motivo per ogni dato
   non aggiornato, file divisi sotto i limiti di GitHub.
 - **Resta:** adattatori per le piattaforme non ancora lette (ComuneWeb,
   Municipium, le ultime sconosciute) e i punti di qualità in PUNTI-APERTI.md (sezioni vuote).
@@ -110,7 +110,7 @@ obbligatori**, in sette temi, più i servizi locali.
 | Patrimonio e società | Immobili (A08), canoni di locazione (A16), società partecipate (A17) | Gli altri enti controllati |
 | Territorio e opere | Opere pubbliche (A09), urbanistica (A10), ambiente (A11) | Tempi e costi delle opere, interventi di emergenza |
 | Controlli | Relazione anticorruzione (A18) | Attestazione sulla trasparenza, revisori, Corte dei conti, registro degli accessi, catalogo dei dati |
-| Abitanti e voto | Elezioni (C08) | Popolazione (C01) |
+| Abitanti e voto | Popolazione (C01), elezioni (C08) | – |
 | Servizi locali | Autobus (B01), farmacie (C10), scuole (C11), dati sui rifiuti (C04) | Il calendario dei rifiuti e gli altri della categoria B; chi li tiene è nello studio |
 
 A parte: la relazione annuale sui proventi delle multe (obbligatoria, senza un posto fisso) e gli appalti (banca dati nazionale).
@@ -172,7 +172,11 @@ Ogni passo si misura prima di iniziare il successivo.
       **Elezioni fatte il 24 dicembre 2026:** ultime europee, politiche e referendum per tutti i 7.893 comuni, ultime comunali
       per 6.932 (gli altri 961 sono nelle quattro regioni che le organizzano da sé), ultime regionali per
       6.194. Ognuna porta al file del ministero di quel giorno. La prima lettura pesa circa 160 MB, poi un file per ogni voto.
-      Poi: popolazione, conto annuale.
+      **Popolazione fatta il 24 dicembre 2026:** gli abitanti ufficiali ISTAT di tutti i 7.894 comuni al 1° gennaio 2026, al posto
+      di una stima che era esatta per 923 e sbagliata di oltre il 5% per 18; e il file su nati, morti e trasferimenti. 9 MB l'anno.
+      Il confronto ha trovato anche un errore di IndicePA, che dà a Caines e Rifiano (Bolzano) lo stesso codice ISTAT: Rifiano
+      mancava dall'indice. Ora i comuni sono 7.894, e il censimento avvisa quando un codice è dato due volte.
+      Poi: conto annuale.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, carta dei servizi,
       procedimenti, statuto, organigramma e il resto della tabella.
    4. *Quelli che chiedono prima delle regole:* bandi di concorso (mai le graduatorie), personale non a tempo indeterminato,

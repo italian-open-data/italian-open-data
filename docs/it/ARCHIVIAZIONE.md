@@ -149,7 +149,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `record`, `record_file` | Le schede: ciò che dice l'indice, correzioni comprese, e i file da controllare |
 | `link` | L'ultimo controllo di ogni link |
 | `transit_feed`, `transit_service` | Gli orari ufficiali degli autobus, e che cosa ognuno ha in ogni comune |
-| `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quante farmacie e scuole, di chi sono i dati sui rifiuti, quando ha votato |
+| `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quanti abitanti, farmacie e scuole, di chi sono i dati sui rifiuti, quando ha votato |
 | `score`, `municipality_score` | I punteggi, ricalcolati a ogni aggiornamento |
 | `score_history`, `change` | La storia: solo ciò che è cambiato |
 
@@ -201,12 +201,15 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
   `kind` di chi sono. `own`, del comune; `group`, di più comuni insieme; `former`, ancora sotto i comuni che si sono fusi in
   questo. I dati non si conservano: `national_source.municipality_page` è l'indirizzo della pagina di ISPRA su un comune, dove
   `{region}` (due cifre) e `{istat}` (sei) stanno per i suoi codici. Per un `former` quella pagina non c'è.
+- **Popolazione**: del file ISTAT sugli abitanti, per età, sesso e stato civile, si tiene solo il totale di ogni comune
+  (`residents`): è la cifra del sito, e `municipality.population`, spesso una stima, resta per i comuni che non ci sono.
+  Di nati, morti e trasferimenti, solo che ci sono (`own`, `former`).
 - **Voti**: il Ministero dell'interno ha un file ZIP per ogni giorno di voto, con i risultati di chi ha votato quel giorno. Gli
   altri elenchi hanno un'ultima edizione che sostituisce quella prima; qui ogni giorno dal 2019 si legge una volta, e `edition` è
   l'ultimo in cui c'è il comune. Il suo file è `national_source.address` con quel giorno (`20240609`) al posto di quello in
   `data_date`. I file non hanno codici ISTAT: dicono qual è il comune il nome e la regione, con gli altri nomi di
   `former-codes.yaml`. L'archivio non ha le comunali delle regioni che le organizzano da sé (Valle d'Aosta, Trentino-Alto
-  Adige, Friuli-Venezia Giulia, Sicilia), e gli mancano alcune regionali (Marche, Molise): le più recenti lì non sono sempre le
+  Adige, Friuli-Venezia Giulia, Sicilia), e gli mancano alcune regionali (Marche, Molise, Sardegna): le più recenti lì non sono sempre le
   ultime che si sono tenute.
 - **Nessuna riga**, per un elenco con un `read_at`, vuol dire che lì l'elenco non ne ha; per i costi dei rifiuti, che ISPRA non li ha. Fanno eccezione due comuni nati da una
   parte di un altro, Mappano e Misiliscemi: un elenco può contare ancora le loro con il comune che hanno lasciato.

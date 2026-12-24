@@ -340,6 +340,21 @@ public class IndicePaTests
     }
 
     [Fact]
+    public void Two_municipalities_with_the_same_code_are_two()
+    {
+        using var json = JsonDocument.Parse("""
+            {"success": true, "result": {"records": [
+              {"Codice_IPA": "c_b364", "Denominazione_ente": "Comune di Caines", "Codice_comune_ISTAT": "021073", "Sito_istituzionale": null},
+              {"Codice_IPA": "c_h284", "Denominazione_ente": "Comune di Rifiano", "Codice_comune_ISTAT": "021073", "Sito_istituzionale": null},
+              {"Codice_IPA": "c_new", "Denominazione_ente": "Comune di Altro", "Codice_comune_ISTAT": "021073", "Sito_istituzionale": null}
+            ]}}
+            """);
+        var warnings = new List<string>();
+        Assert.Equal([("021014", "Caines"), ("021073", "Rifiano")], IndicePa.Parse(json, warnings.Add).Select(m => (m.IstatCode, m.Name)));
+        Assert.Contains("Comune di Altro (c_new)", Assert.Single(warnings), StringComparison.Ordinal); // a case nobody knows yet is not lost in silence
+    }
+
+    [Fact]
     public void Keeps_Rome_listed_as_Roma_Capitale()
     {
         using var json = JsonDocument.Parse("""

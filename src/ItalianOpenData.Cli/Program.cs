@@ -30,8 +30,8 @@ const string Usage = """
                              corrections/ is never touched
       transit [<feed>…]      Read the official bus timetables of catalog/transit-feeds.yaml (or only these): stops and
                              lines in each municipality; no timetable is kept
-      national [<source>…]   Read the national lists of catalog/national-sources.yaml (or only these): how many pharmacies
-                             and schools each municipality has, where its waste figures are, when it
+      national [<source>…]   Read the national lists of catalog/national-sources.yaml (or only these): how many residents,
+                             pharmacies and schools each municipality has, where its waste figures are, when it
                              last voted; no list is kept
       check                  Check every link
       score                  Compute the scores again
@@ -385,7 +385,12 @@ async Task<int> RunSurvey(IndexData index)
         return UsageError("survey needs --province <3-digit code> or --istat <6-digit code> while the index has no municipality");
     }
 
-    var all = await IndicePa.FetchMunicipalitiesAsync(client, CancellationToken.None);
+    var all = await IndicePa.FetchMunicipalitiesAsync(client, warning => Console.WriteLine($"survey: {warning}"), CancellationToken.None);
+    foreach (var replaced in ReplacedMunicipalities.Forget(index, all))
+    {
+        Console.WriteLine($"survey: {replaced}: read again from nothing");
+    }
+
     var candidates = all.Where(m => istat is not null ? m.IstatCode == istat : provinces.Any(p => m.IstatCode.StartsWith(p, StringComparison.Ordinal))).ToList();
     var previousSurvey = index.Survey.Municipalities.ToDictionary(e => e.IstatCode, StringComparer.Ordinal);
     var discovered = index.Discoveries.Municipalities;

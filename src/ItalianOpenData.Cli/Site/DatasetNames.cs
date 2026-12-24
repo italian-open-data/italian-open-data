@@ -35,6 +35,7 @@ public static class DatasetNames
         ["B07"] = ("Events", "Eventi"),
         ["B08"] = ("Wi-Fi", "Wi-Fi"),
         ["B09"] = ("Markets", "Mercati"),
+        ["C01"] = ("Population", "Popolazione"),
         ["C04"] = ("Waste and recycling", "Rifiuti e differenziata"),
         ["C08"] = ("Elections", "Elezioni"),
         ["C10"] = ("Pharmacies", "Farmacie"),

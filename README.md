@@ -56,7 +56,7 @@ EVERY HOUR, only what is due: never read first, then what got old, then failures
   iod discover   each one with an adapter at least every 30 days: its "Amministrazione trasparente"
   iod apply      new editions into the records; a reading that finds less is held for a person
   iod transit    each official bus timetable at least every 7 days: which municipalities it covers
-  iod national   each national list at least every 7 days: pharmacies, schools, waste and votes of each municipality
+  iod national   each national list at least every 7 days: residents, pharmacies, schools, waste and votes of each municipality
         │
         ▼
 the database                          one record per dataset, found by the program; what people check is in corrections/ and wins
@@ -113,7 +113,7 @@ A single binary written in C# (.NET 10, Native AOT):
 | `iod discover [--province <code>]` | for municipalities on a platform with an adapter, find the editions of each dataset in their *Amministrazione trasparente* ([results](discoveries/README.md)) |
 | `iod apply` | turn the discoveries into records marked `verified_by: iod-discover`, to be reviewed by a person; what people wrote in `corrections/` is never touched, and a reading that finds less than the record lists is held |
 | `iod transit [<feed>]` | read the official bus timetables of [`catalog/transit-feeds.yaml`](catalog/transit-feeds.yaml): stops and lines in each municipality; no timetable is kept |
-| `iod national [<source>]` | read the national lists of [`catalog/national-sources.yaml`](catalog/national-sources.yaml): how many pharmacies and schools each municipality has, where its waste figures are and when it last voted; no list is kept |
+| `iod national [<source>]` | read the national lists of [`catalog/national-sources.yaml`](catalog/national-sources.yaml): how many residents, pharmacies and schools each municipality has, where its waste figures are and when it last voted; no list is kept |
 | `iod survey [--province <code>]` | recognise the software platform of every municipality's website and *Amministrazione trasparente*, and whether a program may read them; with no option, every province already in the index ([results](survey/README.md)) |
 
 ## Licenses

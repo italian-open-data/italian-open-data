@@ -42,6 +42,8 @@ public static class NationalLists
     private const string Group = "group";
     private const string Former = "former";
 
+    private const string Residents = "residents";
+
     /// <summary>The municipality voted: the results of each day are in a file, with those of all who voted then.</summary>
     private const string Vote = "vote";
 
@@ -51,7 +53,7 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Own, Group, Former, Vote];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Own, Group, Former, Vote];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -91,6 +93,10 @@ public static class NationalLists
             ? null
             : page.Replace("{region}", region.ToString("00", CultureInfo.InvariantCulture), StringComparison.Ordinal).Replace("{istat}", m.IstatCode, StringComparison.Ordinal) is var url && DirectLink.IsWeb(url) ? url : null;
     }
+
+    /// <summary>The residents by the official count, and the year it is of; null when we did not read it.</summary>
+    public static (int People, int Year)? ResidentsOf(Reading reading) =>
+        reading.National.Where(s => s.List.DataDate is not null).SelectMany(s => s.Counts, (s, c) => (c.Kind, c.Count, s.List.DataDate!.Value.Year)).Where(c => c.Kind == Residents).Select(c => ((int, int)?)(c.Count, c.Year)).FirstOrDefault();
 
     private static bool IsVote(Source source) => source.Counts[0].Kind == Vote;
 
@@ -181,7 +187,7 @@ public static class NationalLists
         b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {L.T("data of", "dati del")} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
         if (DirectLink.IsWeb(list.Address))
         {
-            b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{L.T("The file for all of Italy (CSV)", "Il file di tutta Italia (CSV)")}</a>");
+            b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(list.Address.EndsWith(".zip", StringComparison.OrdinalIgnoreCase) ? L.T("The file for all of Italy (ZIP)", "Il file di tutta Italia (ZIP)") : L.T("The file for all of Italy (CSV)", "Il file di tutta Italia (CSV)"))}</a>");
         }
 
         b.Append($" · <small class=\"sub\">{L.T("license", "licenza")}: {E(list.License ?? L.T("not stated", "non indicata"))}</small></p>");
@@ -224,6 +230,8 @@ public static class NationalLists
         ("pharmacy", _) => L.T("pharmacies", "farmacie"),
         ("dispensary", true) => L.T("dispensary", "dispensario"),
         ("dispensary", _) => L.T("dispensaries", "dispensari"),
+        (Residents, true) => L.T("resident", "abitante"),
+        (Residents, _) => L.T("residents", "abitanti"),
         ("nursery", _) => L.T("nursery", "dell'infanzia"),
         ("primary", true) => L.T("primary", "primaria"),
         ("primary", _) => L.T("primary", "primarie"),

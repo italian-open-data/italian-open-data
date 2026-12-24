@@ -42,7 +42,6 @@ municipalities:
   - { code: "020049", name: "Revere", into: "020072" } # Borgo Mantovano
   - { code: "020067", name: "Villa Poma", into: "020072" } # Borgo Mantovano
   - { code: "020069", name: "Virgilio", into: "020071" } # Borgo Virgilio
-  - { code: "021014", name: "Caines", into: "021073" } # Caines
   - { code: "022024", name: "Breguzzo", into: "022246" } # Sella Giudicarie
   - { code: "022041", name: "Carano", into: "022254" } # Ville di Fiemme
   - { code: "022055", name: "Cembra", into: "022241" } # Cembra Lisignago

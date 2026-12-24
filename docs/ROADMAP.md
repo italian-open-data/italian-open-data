@@ -27,7 +27,7 @@ index stays independent* in [VISION.md](VISION.md)).
 A GitHub Action that never stops: it surveys every municipality, discovers the datasets, checks the links and
 commits what changed. Data with errors and gaps is fine, as long as every gap says why.
 
-- **Done:** all of Italy (7,893 municipalities), workflow every hour with self-dispatch, a reason for each item
+- **Done:** all of Italy (7,894 municipalities), workflow every hour with self-dispatch, a reason for each item
   not updated, files split under GitHub's limits.
 - **Left:** adapters for the platforms not read yet (ComuneWeb, Municipium,
   the last unknown ones) and the quality points in OPEN-POINTS.md (empty sections).
@@ -109,7 +109,7 @@ plus the local services.
 | Assets and companies | Real estate (A08), rents (A16), companies (A17) | The other controlled bodies |
 | Territory and works | Public works (A09), town planning (A10), environment (A11) | Time and cost of works, emergency measures |
 | Checks | Anti-corruption report (A18) | Transparency check, auditors' reports, Court of Auditors, access requests, catalogue of data |
-| Residents and vote | Elections (C08) | Population (C01) |
+| Residents and vote | Population (C01), elections (C08) | – |
 | Local services | Buses (B01), pharmacies (C10), schools (C11), waste figures (C04) | The waste calendar and the others of category B; see the study for who holds them |
 
 Apart from these: the yearly report on traffic fines (mandatory, no fixed place) and public contracts (national database).
@@ -169,7 +169,11 @@ Each step is measured before the next one starts.
       for 6,876 of them; each page leads to ISPRA's own page of that municipality. 4 MB a year.
       **Elections done on 24 December 2026:** last European, general and referendum votes for all 7,893 municipalities, last
       municipal election for 6,932 (the other 961 are in the four regions that run them), last regional one for 6,194. Each leads to the ministry's file of that day. The first reading takes about 160 MB, then one file for each vote.
-      Next: population, staff accounts.
+      **Population done on 24 December 2026:** ISTAT's official residents of all 7,894 municipalities on 1 January 2026, in place of
+      an estimate that was exact for 923 of them and over 5% off for 18; and the file on births, deaths and moves. 9 MB a year.
+      The comparison also found a mistake in IndicePA, which gives Caines and Rifiano (Bolzano) the same ISTAT code: Rifiano was
+      missing from the index. Now there are 7,894 municipalities, and the survey says when a code is given twice.
+      Next: staff accounts.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, service charter, procedures, statute,
       organisation chart and the rest of the table.
    4. *Those that need rules first:* job competitions (never ranking lists), non-permanent staff, traffic fines, waste

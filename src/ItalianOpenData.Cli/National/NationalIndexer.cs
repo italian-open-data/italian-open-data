@@ -87,7 +87,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         var editions = new List<(string Name, DateOnly Day)>();
         foreach (var name in source.VersionPattern.Matches(page.Html ?? string.Empty).Select(m => m.Groups[1].Value).Distinct(StringComparer.Ordinal))
         {
-            var year = name.Length == 4 ? name + "1231" : name;
+            var year = name.Length == 4 ? name + source.YearDay : name;
             if (year.Length < 8 || !DateOnly.TryParseExact(year[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day))
             {
                 return Failed(Reason.Unreadable, $"the name of the edition, '{name}', is not a year and does not end with a day");
@@ -200,7 +200,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         foreach (var item in items)
         {
             var place = places.Find(item);
-            var kind = place is not null && place != item.IstatCode ? item.FormerKind ?? item.Kind : item.Kind;
+            var kind = place is not null && place != item.IstatCode && !places.IsNamed(place, item.Place) ? item.FormerKind ?? item.Kind : item.Kind;
             if (!seen.Add((place ?? item.IstatCode ?? item.CadastralCode, kind, item.Key)))
             {
                 continue;
@@ -212,7 +212,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             }
             else
             {
-                counts[(place, kind)] = counts.GetValueOrDefault((place, kind)) + 1;
+                counts[(place, kind)] = counts.GetValueOrDefault((place, kind)) + item.Amount;
             }
         }
 

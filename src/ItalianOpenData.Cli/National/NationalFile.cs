@@ -67,7 +67,7 @@ public sealed record NationalSourceState
 
 /// <summary>How many items of one kind a list has in one municipality.</summary>
 /// <param name="Kind">
-/// pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary. For what a list has once for each municipality, whose
+/// pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary; residents. For what a list has once for each municipality, whose
 /// the figures are: own; group, several municipalities together; former, the municipalities that merged into this one. vote: the
 /// municipality voted.
 /// </param>

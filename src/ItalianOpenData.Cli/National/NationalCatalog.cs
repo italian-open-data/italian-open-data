@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Text.RegularExpressions;
 using ItalianOpenData.Model;
 using ItalianOpenData.Yaml;
@@ -11,6 +12,8 @@ public enum NationalReader
     Waste,
     WasteCosts,
     Votes,
+    Residents,
+    PopulationChanges,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
@@ -18,8 +21,9 @@ public enum NationalReader
 /// For a list whose editions do not replace each other, as the days of a vote: every one since this day is read, once, and each
 /// municipality keeps the last it is in. Null: only the latest is read.
 /// </param>
+/// <param name="YearDay">For an edition that is a year, the month and the day of the data: 1231, or 0101 for what is counted on 1 January.</param>
 public sealed record NationalSource(
-    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri VersionPage, Regex VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null)
+    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri VersionPage, Regex VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null, string YearDay = "1231")
 {
     /// <summary>What <see cref="Address"/> holds in place of the name of the edition.</summary>
     public const string VersionMark = "{version}";
@@ -57,6 +61,12 @@ public sealed class NationalCatalog
             var landing = item.String("landing_page", required: true);
             var ownPage = item.String("municipality_page");
             var since = item.Date("since");
+            var yearDay = item.String("year_day") ?? "12-31";
+            if (!DateOnly.TryParseExact("2025-" + yearDay, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out _))
+            {
+                item.Error(item.MarkOf("year_day"), $"'{yearDay}' is not a month and a day, as in 01-01");
+            }
+
             item.ReportUnknownKeys();
             if (id is null || dataset is null || reader is null || title is null || address is null || page is null || pattern is null || publisher is null || landing is null)
             {
@@ -90,7 +100,7 @@ public sealed class NationalCatalog
 
             if (web)
             {
-                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, new Uri(page), pattern, publisher, license, landing, ownPage, since));
+                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, new Uri(page), pattern, publisher, license, landing, ownPage, since, yearDay.Replace("-", "", StringComparison.Ordinal)));
             }
         }
 

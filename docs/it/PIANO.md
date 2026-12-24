@@ -215,7 +215,7 @@ Accanto, pagine che rendono leggibile tutto ciò che abbiamo senza aprire JSON o
   tutto e chi deve agire; ricerca e filtri per regione, esito, dato, motivo e dimensione;
 - **una pagina riassuntiva per regione**: i sei gruppi, provincia per provincia, i dati che si aprono e quelli che
   mancano, e perché non si legge il resto;
-- **una pagina per comune**: i suoi orari ufficiali degli autobus, le farmacie, le scuole, i dati sui rifiuti e i voti dagli elenchi nazionali, e ogni dataset con le sue edizioni, i file e l'esito dell'ultimo controllo
+- **una pagina per comune**: i suoi orari ufficiali degli autobus, gli abitanti, le farmacie, le scuole, i dati sui rifiuti e i voti dagli elenchi nazionali, e ogni dataset con le sue edizioni, i file e l'esito dell'ultimo controllo
   di ogni link; le schede proposte dagli adattatori e non ancora riviste sono segnate *to review*;
 - **le classifiche** (nascoste dal 2026-12-24, vedi traguardo 6 della [roadmap](ROADMAP.md)): il punteggio di categoria A dei comuni letti per intero, una classifica per
   classe dimensionale, dove si perdono i punti, i formati e i buoni esempi (regole in
@@ -262,7 +262,7 @@ C# su **.NET 10 (LTS)**, pubblicato con **Native AOT** come binario unico `linux
 | `iod discover` | legge le sezioni di trasparenza dei comuni con un adattatore e tiene ciò che trova come proposte |
 | `iod apply` | trasforma le proposte in schede (`verified_by: iod-discover`); non tocca mai ciò che le persone hanno scritto in `corrections/` |
 | `iod transit` | apre gli orari ufficiali degli autobus di `catalog/transit-feeds.yaml` e conta fermate e linee in ogni comune; non conserva nessun orario |
-| `iod national` | apre gli elenchi nazionali di `catalog/national-sources.yaml` e conta che cosa ha ogni comune, oggi farmacie, scuole, dati sui rifiuti e voti; non conserva nessun elenco |
+| `iod national` | apre gli elenchi nazionali di `catalog/national-sources.yaml` e conta che cosa ha ogni comune, oggi abitanti, farmacie, scuole, dati sui rifiuti e voti; non conserva nessun elenco |
 | `iod extract` · `iod compare` | copia pochi comuni in un database piccolo, per provare qualcosa; confronta due database |
 
 Solo librerie compatibili con AOT: il modello a nodi di YamlDotNet (niente reflection),

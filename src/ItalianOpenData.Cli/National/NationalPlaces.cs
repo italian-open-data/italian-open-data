@@ -34,6 +34,9 @@ public sealed class NationalPlaces
         ?? (item.Place is { } name ? OfName(name, RegionKey(item.Region)) : null)
         ?? Known(item.Position is { } p ? _map.Find(p.Latitude, p.Longitude) : null);
 
+    /// <summary>Whether this is the name of the municipality: with another code, it only changed its province.</summary>
+    public bool IsNamed(string istatCode, string? name) => name is not null && _names[Slug(name)].Any(m => m.IstatCode == istatCode);
+
     private string? Known(string? code) =>
         code is null ? null
         : _known.Contains(code) ? code

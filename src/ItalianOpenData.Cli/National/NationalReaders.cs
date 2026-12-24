@@ -1,4 +1,5 @@
 using System.Globalization;
+using System.IO.Compression;
 using System.Text;
 using ItalianOpenData.Transit;
 
@@ -6,8 +7,9 @@ namespace ItalianOpenData.National;
 
 /// <summary>One thing of a list, and what the list says of where it is.</summary>
 /// <param name="FormerKind">The kind when the list has it under a code no longer in use; null: the same.</param>
+/// <param name="Amount">How many it stands for: the residents of a municipality are one row.</param>
 /// <param name="Key">What makes it one: two rows with the same key, kind and municipality count once.</param>
-public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position, string? FormerKind = null, string? Region = null);
+public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position, string? FormerKind = null, string? Region = null, int Amount = 1);
 
 /// <summary>
 /// Reads the national lists. Of every row only the place, the kind and a key to count with are looked at: never the name
@@ -16,13 +18,18 @@ public sealed record NationalItem(string Kind, string Key, string? IstatCode, st
 public static class NationalReaders
 {
     /// <summary>To be raised when a reader learns something: every list is then read again at once.</summary>
-    public const int Version = 1;
+    public const int Version = 2;
 
     public static IEnumerable<NationalItem> Read(NationalReader reader, byte[] file, DateOnly today)
     {
         if (reader == NationalReader.Votes)
         {
             return VoteFiles.Municipalities(file).Select(m => new NationalItem("vote", m.Name, null, null, m.Name, null, null, m.Region));
+        }
+
+        if (reader is NationalReader.Residents or NationalReader.PopulationChanges)
+        {
+            return Population(file, reader);
         }
 
         return Read(reader, new StreamReader(new MemoryStream(file, writable: false), Encoding.UTF8), today);
@@ -113,6 +120,60 @@ public static class NationalReaders
 
             var istat = own[2..].ToString(); // the first two digits are the region
             yield return new NationalItem(rows[group].StartsWith("Vedi", StringComparison.OrdinalIgnoreCase) ? "group" : "own", istat, istat, null, null, null, "former");
+        }
+    }
+
+    /// <summary>No table we open is larger than this once unpacked: the residents age by age are 47 MB.</summary>
+    private const long MaxTable = 300 * 1024 * 1024;
+
+    /// <summary>The age that stands for all of them.</summary>
+    private const string EveryAge = "999";
+
+    /// <summary>
+    /// The files of ISTAT on the population: a table in a ZIP file, with a line of title. Of the residents, a row for each age, we
+    /// read the total; of who was born, died or moved, only that the municipality is there.
+    /// </summary>
+    private static IEnumerable<NationalItem> Population(byte[] file, NationalReader reader)
+    {
+        using var zip = new ZipArchive(new MemoryStream(file, writable: false));
+        var table = zip.Entries.FirstOrDefault(e => e.Name.EndsWith(".csv", StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidDataException("the ZIP file has no table");
+        if (table.Length > MaxTable)
+        {
+            throw new InvalidDataException($"'{table.Name}' is too large");
+        }
+
+        using var text = new StreamReader(table.Open(), Encoding.UTF8);
+        var rows = new CsvRows(text, ';');
+        while (rows.Column("Codice comune") < 0)
+        {
+            if (!rows.Read())
+            {
+                throw new InvalidDataException("the file has no column 'Codice comune'");
+            }
+        }
+
+        var residents = reader == NationalReader.Residents;
+        var (code, name, age, total) = (Need(rows, "Codice comune"), Need(rows, "Comune"), residents ? Need(rows, "Età") : -1, residents ? Need(rows, "Totale") : -1);
+        while (rows.Read())
+        {
+            if (rows[code] is not { Length: > 0 and <= 6 } own || own.ContainsAnyExceptInRange('0', '9') || (residents && !rows[age].SequenceEqual(EveryAge)))
+            {
+                continue;
+            }
+
+            var istat = own.ToString().PadLeft(6, '0');
+            if (!residents)
+            {
+                yield return new NationalItem("own", istat, istat, null, rows[name].ToString(), null, "former");
+            }
+            else if (int.TryParse(rows[total], NumberStyles.None, CultureInfo.InvariantCulture, out var people))
+            {
+                yield return new NationalItem("residents", istat, istat, null, rows[name].ToString(), null, Amount: people);
+            }
+            else
+            {
+                throw new InvalidDataException($"the residents of '{istat}' are not a number");
+            }
         }
     }
 

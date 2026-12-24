@@ -58,6 +58,25 @@ public sealed class IndexDataTests : IDisposable
     }
 
     [Fact]
+    public void A_code_that_passes_to_another_municipality_starts_from_nothing()
+    {
+        var index = Load();
+        index.Survey.Municipalities[0].IpaCode = "c_c514";
+        IpaMunicipality Listed(string name, string ipa) => new("071020", name, ipa, "www.comune.altro.it");
+        Assert.Empty(ReplacedMunicipalities.Forget(index, [Listed("Cerignola", "new")])); // the same one, with another IndicePA code
+        Assert.Empty(ReplacedMunicipalities.Forget(index, [Listed("Cerignola Nuova", "C_C514")])); // or with another name
+
+        Assert.Equal(["071020 Cerignola is now Altro"], ReplacedMunicipalities.Forget(index, [Listed("Altro", "c_x999")]));
+        var m = Assert.Single(index.Repository.Municipalities);
+        Assert.Equal(("Altro", "Foggia", "https://www.comune.altro.it/", 0), (m.Info.Name, m.Info.Province.Name, m.Info.Website, m.Datasets.Count));
+        Assert.True(index.Changed);
+        Assert.Empty(index.Survey.Municipalities);
+        Assert.Empty(index.Discoveries.Municipalities);
+        Assert.NotNull(index.Save(DatabasePath, Today, Now.AddHours(1), Now.AddHours(1)));
+        Assert.Equal("Altro", Assert.Single(Load().Repository.Municipalities).Info.Name);
+    }
+
+    [Fact]
     public void What_changed_is_written_down_and_only_that()
     {
         var index = Load();

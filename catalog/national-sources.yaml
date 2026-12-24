@@ -6,13 +6,15 @@
 #
 #   id:              fixed: the database refers to it
 #   dataset:         the dataset of catalog/expected.yaml it answers to
-#   reader:          how the file is read (National/NationalReaders.cs): pharmacies, schools, waste, waste_costs or votes
+#   reader:          how the file is read (National/NationalReaders.cs): pharmacies, schools, waste, waste_costs, votes,
+#                    residents or population_changes
 #   title, title_it: what the list holds, for the site
 #   address:         the file. {version} stands for the latest edition named in version_page
 #   version_page, version_pattern:  the publisher's page that lists the editions, and the regular expression whose
 #                    first group is the name of one: a year, or something that ends with the day of the data, as in 20261224
 #   since:           for a list whose editions do not replace each other, as the days of a vote: every one since this day is
 #                    read, once, and each municipality keeps the last it is in
+#   year_day:        for an edition that is a year, the month and the day of the data: 12-31 when left out
 #   municipality_page:  the publisher's page of one municipality, when there is one. {istat} is its ISTAT code of six digits,
 #                    {region} the one of its region
 #   publisher, license, landing_page:  as the publisher states them
@@ -157,3 +159,26 @@ sources:
     version_pattern: '"referendum/(referendum-\d{8})\.zip"'
     publisher: Ministero dell'Interno - Eligendo
     landing_page: https://elezionistorico.interno.gov.it/eligendo/opendata.php
+
+  # ISTAT, "Demografia in cifre": one ZIP file for all the municipalities, with the year in its name.
+  - id: population
+    dataset: C01
+    reader: residents
+    title: Residents by age, sex and marital status
+    title_it: Popolazione per età, sesso e stato civile
+    address: https://demo.istat.it/data/posas/POSAS_{version}_it_Comuni.zip
+    version_page: https://demo.istat.it/app/?i=POS&l=it
+    version_pattern: 'POSAS_(\d{4})_it_Comuni\.zip'
+    year_day: 01-01
+    publisher: ISTAT
+    landing_page: https://demo.istat.it/app/?i=POS&l=it
+  - id: population-changes
+    dataset: C01
+    reader: population_changes
+    title: Births, deaths and moves
+    title_it: Nati, morti e trasferimenti
+    address: https://demo.istat.it/data/p2/P2_{version}_it_Comuni.zip
+    version_page: https://demo.istat.it/app/?i=P02&l=it
+    version_pattern: 'P2_(\d{4})_it_Comuni\.zip'
+    publisher: ISTAT
+    landing_page: https://demo.istat.it/app/?i=P02&l=it

@@ -214,7 +214,7 @@ public class ReadingTests
         var themes = Themes.Of(catalog, datasets);
         Assert.DoesNotContain(themes, t => t.Id.Length == 0);
         Assert.Equal(catalog.Datasets.Count(d => d.Theme is not null), themes.Sum(t => t.Places.Count)); // each once
-        Assert.Equal(["C04", "C08", "C10", "C11"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
+        Assert.Equal(["C01", "C04", "C08", "C10", "C11"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
         Assert.Equal(["residents", "services"], themes.Where(t => t.Optional).Select(t => t.Id));
         Assert.All(catalog.Themes, t => Assert.Contains($"i.i-{t.Id}{{", SiteLayout.Styles, StringComparison.Ordinal));
         Assert.Equal(themes.Select(t => t.Id), catalog.Themes.Select(t => t.Id).Where(id => catalog.Datasets.Any(d => d.Theme == id))); // the order of the catalog, without the empty ones
@@ -250,13 +250,13 @@ public class ReadingTests
     [Fact]
     public void Every_municipality_shows_a_line_for_every_dataset_it_could_have()
     {
-        var national = new DatasetScore { Id = "C01", Category = "C", Title = "Population", Priority = "low", Frequency = "annual", Holder = "other", Status = "to_verify" };
+        var national = new DatasetScore { Id = "C02", Category = "C", Title = "Harmonised budgets", Priority = "low", Frequency = "annual", Holder = "other", Status = "to_verify" };
         var m = Municipality(Istat, "Accadia", 50, Dataset("A01", "missing"), Dataset("B01", "to_verify"), Dataset("B03", "to_verify"), national);
         var html = SitePages.Municipality(Inputs(null, m), m);
         Assert.Contains("<li>Budget<span>", html, StringComparison.Ordinal);
         Assert.Contains("<li>Buses<span>", html, StringComparison.Ordinal);
         Assert.Contains("<li>Waste calendar<span>", html, StringComparison.Ordinal);
-        Assert.DoesNotContain("Population", html, StringComparison.Ordinal); // nobody looks for it yet
+        Assert.DoesNotContain("Harmonised", html, StringComparison.Ordinal); // nobody looks for it yet
         Assert.DoesNotContain("<svg", html, StringComparison.Ordinal); // the drawings are in the style sheet, once for all the pages
     }
 
