@@ -2,35 +2,35 @@
 
 # Discoveries
 
-Updated 2026-12-24 01:22 UTC · 4825 municipalities · sections map v0.1
+Updated 2026-12-24 09:40 UTC · 4826 municipalities · sections map v0.1
 
 What the platform adapters found, without any human help, in the *Amministrazione trasparente* of the municipalities. These are **proposals**: a person checks them before they become records. Municipality by municipality: the [database](../docs/STORAGE.md), and the page of each municipality on the site.
 
-Municipalities read: **3508** of 4825 tried. Found: **33503** of 42096 dataset searches.
+Municipalities read: **3509** of 4826 tried. Found: **33503** of 42108 dataset searches.
 
 ## By dataset
 
 | Dataset | Found | Section empty | No such publication | Section unreadable | No such section |
 |---|---:|---:|---:|---:|---:|
-| A01 Bilancio di previsione | 3039 | 121 | 216 | 28 | 104 |
-| A02 Rendiconto di gestione (bilancio consuntivo) | 2972 | 120 | 279 | 29 | 108 |
-| A03 Dati sui pagamenti | 2941 | 429 | 41 | 43 | 54 |
-| A04 Indicatore di tempestività dei pagamenti | 3091 | 229 | 58 | 34 | 96 |
-| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2753 | 559 | 4 | 99 | 93 |
-| A06 Dotazione organica e costo del personale | 3112 | 343 | 5 | 29 | 19 |
-| A07 Tassi di assenza del personale | 2683 | 743 | 1 | 49 | 32 |
-| A08 Beni immobili e gestione del patrimonio | 2789 | 639 | 4 | 43 | 33 |
-| A09 Opere pubbliche (programma triennale) | 2741 | 580 | 22 | 33 | 132 |
-| A10 Pianificazione e governo del territorio | 2743 | 651 | 5 | 81 | 28 |
-| A11 Informazioni ambientali | 2072 | 1322 | 1 | 89 | 24 |
-| A12 Piano integrato di attività e organizzazione (PIAO) | 2567 | 113 | 758 | 20 | 50 |
+| A01 Bilancio di previsione | 3039 | 122 | 216 | 28 | 104 |
+| A02 Rendiconto di gestione (bilancio consuntivo) | 2972 | 121 | 279 | 29 | 108 |
+| A03 Dati sui pagamenti | 2941 | 430 | 41 | 43 | 54 |
+| A04 Indicatore di tempestività dei pagamenti | 3091 | 230 | 58 | 34 | 96 |
+| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2753 | 560 | 4 | 99 | 93 |
+| A06 Dotazione organica e costo del personale | 3112 | 344 | 5 | 29 | 19 |
+| A07 Tassi di assenza del personale | 2683 | 744 | 1 | 49 | 32 |
+| A08 Beni immobili e gestione del patrimonio | 2789 | 640 | 4 | 43 | 33 |
+| A09 Opere pubbliche (programma triennale) | 2741 | 581 | 22 | 33 | 132 |
+| A10 Pianificazione e governo del territorio | 2743 | 652 | 5 | 81 | 28 |
+| A11 Informazioni ambientali | 2072 | 1323 | 1 | 89 | 24 |
+| A12 Piano integrato di attività e organizzazione (PIAO) | 2567 | 114 | 758 | 20 | 50 |
 
 ## By platform
 
 | Platform | Municipalities tried | Not read at the last try |
 |---|---:|---:|
 | `halley` | 1038 | 999 |
-| `maggioli-jcitygov` | 784 | 28 |
+| `maggioli-jcitygov` | 785 | 28 |
 | `siscom` | 734 | 31 |
 | `comweb` | 363 | 0 |
 | `apkappa-hypersic` | 356 | 11 |

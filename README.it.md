@@ -22,22 +22,22 @@ descrizioni, l'esito dei controlli e l'impronta digitale (hash) dei file.
 <!-- iod:stats:start -->
 ## Gli ultimi numeri
 
-*Aggiornati automaticamente dal giro di aggiornamento del 2026-12-24 · metodo di punteggio v0.2*
+*Aggiornati automaticamente dal giro di aggiornamento del 2026-12-24*
 
 | | |
 |---|---:|
 | Comuni indicizzati | **7893** |
-| Dataset censiti | **98100** su 236790 (41,4 %) |
-| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 31424 · 6026 · 2 · 60648 |
+| Dataset censiti | **98448** su 236790 (41,6 %) |
+| Pubblicati · Mancanti · Non applicabili · Chiusi ai robot | 31424 · 6038 · 2 · 60984 |
 | Link controllati | 135223, funzionanti **80,3 %** |
 | File leggibili da una macchina | **2,3 %** dei link funzionanti (CSV, JSON, XML, GTFS…) |
-| Chiusi ai robot | **3383** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma: i loro dati valgono 0 |
+| Chiusi ai robot | **3381** su 7893: il sito o l'Amministrazione trasparente non è leggibile da un programma |
 
-**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 6405, il robots.txt vieta l'accesso automatico per 1574, sito irraggiungibile dal cloud per 1050 → [dettagli](survey/README.md)
+**Censimento delle piattaforme** (7893 comuni): piattaforma riconosciuta per 6367, il robots.txt vieta l'accesso automatico per 1575, sito irraggiungibile dal cloud per 1090 → [dettagli](survey/README.md)
 
 📊 **[Apri la pagina delle statistiche](https://italian-open-data.github.io/italian-open-data/it/)**: grafici, storico e tutti i dati in formato aperto.
 
-🏛️ **[Tutti i comuni](https://italian-open-data.github.io/italian-open-data/it/municipalities/)**, ognuno con la sua pagina: che cosa pubblica, che cosa manca e come rimediare. 🏆 **[Classifiche](https://italian-open-data.github.io/italian-open-data/it/rankings.html)**: solo categoria A, stessa dimensione, solo comuni censiti per intero.
+🏛️ **[Tutti i comuni](https://italian-open-data.github.io/italian-open-data/it/municipalities/)**, ognuno con la sua pagina: che cosa pubblica, che cosa manca e come rimediare.
 <!-- iod:stats:end -->
 
 ## La sperimentazione

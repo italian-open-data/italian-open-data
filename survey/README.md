@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-24 01:20 UTC · 7893 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-24 08:52 UTC · 7893 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,37 +10,37 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5154 | 65 % |
-| Unknown platform: to study | 93 | 1 % |
-| No 'Amministrazione trasparente' link found | 22 | 0 % |
-| robots.txt forbids automated access | 1574 | 20 % |
-| Website unreachable | 1050 | 13 % |
+| Known transparency platform | 5116 | 65 % |
+| Unknown platform: to study | 89 | 1 % |
+| No 'Amministrazione trasparente' link found | 23 | 0 % |
+| robots.txt forbids automated access | 1575 | 20 % |
+| Website unreachable | 1090 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| Halley Informatica (`halley`) | 2182 | available |
-| *not recognised* | 1488 | – |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 784 | available |
+| Halley Informatica (`halley`) | 2164 | available |
+| *not recognised* | 1526 | – |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 785 | available |
 | Siscom (`siscom`) | 734 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 363 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 356 | available |
 | The municipality's own site (sections of the law, no known vendor) (`section-index`) | 275 | available |
 | OpenCity Italia (OpenContent) (`opencity`) | 206 | available |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 194 | available |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 185 | available |
 | WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 163 | available |
 | MyCity (`mycity`) | 121 | available |
 | Consorzio dei Comuni della Provincia di Bolzano (GVCC) (`gvcc`) | 110 | available |
 | Asmenet (ASMEL consortium), AV2 Framework (`asmenet-av2`) | 102 | available |
 | DG eGov PA (`dg-egov`) | 75 | available |
 | CIC (Piedmont) (`cic`) | 71 | available |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 68 | none |
-| Tinn Vision TraspAmm (`tinnvision-traspamm`) | 68 | none |
-| eTrasparenza (`etrasparenza`) | 51 | none |
-| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 45 | none |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 65 | none |
+| Tinn Vision TraspAmm (`tinnvision-traspamm`) | 63 | none |
+| eTrasparenza (`etrasparenza`) | 49 | none |
 | Italsoft Nuvola PA (`italsoft-nuvolapa`) | 42 | none |
 | Parsec 3.26 (`parsec326`) | 42 | available |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 41 | none |
 | Consorzio Servizi Comuni (CKube) (`csc-ckube`) | 37 | available |
 | Comune Facile (`comune-facile`) | 35 | available |
 | MEM Informatica (`mem-informatica`) | 30 | available |
@@ -57,8 +57,8 @@ Which software each municipality uses for its website and its *Amministrazione t
 | WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 13 | available |
 | Maggioli (Sipal, older portal) (`maggioli-sipal`) | 10 | available |
 | ConTrasparenza (`contrasparenza`) | 8 | available |
+| APKAPPA, portal before Hypersic (`apkappa-trasparenza`) | 7 | none |
 | OnlinePA (`onlinepa`) | 6 | available |
-| APKAPPA, portal before Hypersic (`apkappa-trasparenza`) | 5 | none |
 | Intradata (`intradata`) | 4 | none |
 | Portale Trasparenza (portaletrasparenza.net) (`portaletrasparenza`) | 4 | none |
 | Akropolis (`akropolis`) | 3 | none |
@@ -69,15 +69,15 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
-| *not recognised* | 3880 | – |
+| *not recognised* | 3910 | – |
 | Halley Informatica (hosted website) (`halley`) | 1085 | planned |
 | Municipium (Maggioli) (`municipium`) | 1041 | planned |
-| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 789 | planned |
-| WordPress (other theme) (`wordpress`) | 437 | none |
+| WordPress with the AGID municipal theme (Design Comuni Italia) (`wordpress-agid`) | 777 | planned |
+| WordPress (other theme) (`wordpress`) | 421 | none |
 | OpenCity Italia (OpenContent) (`opencity`) | 365 | none |
-| Drupal (`drupal`) | 154 | none |
+| Drupal (`drupal`) | 153 | none |
 | Siscom (`siscom`) | 87 | planned |
-| Joomla (`joomla`) | 52 | none |
+| Joomla (`joomla`) | 51 | none |
 | Parsec 3.26 (WordPress, AGID theme) (`parsec326`) | 3 | planned |
 
 Municipality by municipality: the [database](../docs/STORAGE.md), and the page "Why not updated" of the site for those that could not be read.

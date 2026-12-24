@@ -22,22 +22,22 @@ and file fingerprints.
 <!-- iod:stats:start -->
 ## Latest figures
 
-*Updated automatically by the update run of 2026-12-24 · scoring method v0.2*
+*Updated automatically by the update run of 2026-12-24*
 
 | | |
 |---|---:|
 | Municipalities indexed | **7893** |
-| Datasets researched | **98100** of 236790 (41.4 %) |
-| Published · Missing · Not applicable · Closed to robots | 31424 · 6026 · 2 · 60648 |
+| Datasets researched | **98448** of 236790 (41.6 %) |
+| Published · Missing · Not applicable · Closed to robots | 31424 · 6038 · 2 · 60984 |
 | Links checked | 135223, working **80.3 %** |
 | Machine-readable files | **2.3 %** of working links (CSV, JSON, XML, GTFS…) |
-| Closed to robots | **3383** of 7893: their website or Amministrazione trasparente cannot be read by a program: their data score 0 |
+| Closed to robots | **3381** of 7893: their website or Amministrazione trasparente cannot be read by a program |
 
-**Platform survey** (7893 municipalities): platform recognised for 6405, robots.txt forbids automated access for 1574, website unreachable from the cloud for 1050 → [details](survey/README.md)
+**Platform survey** (7893 municipalities): platform recognised for 6367, robots.txt forbids automated access for 1575, website unreachable from the cloud for 1090 → [details](survey/README.md)
 
 📊 **[Open the statistics page](https://italian-open-data.github.io/italian-open-data/)**: charts, history and all the data as open data.
 
-🏛️ **[Every municipality](https://italian-open-data.github.io/italian-open-data/municipalities/)**, with its page: what it publishes, what is missing and how to fix it. 🏆 **[Rankings](https://italian-open-data.github.io/italian-open-data/rankings.html)**: category A only, same size, full research only.
+🏛️ **[Every municipality](https://italian-open-data.github.io/italian-open-data/municipalities/)**, with its page: what it publishes, what is missing and how to fix it.
 <!-- iod:stats:end -->
 
 ## Pilot
