@@ -15,6 +15,7 @@ Ogni livello si costruisce su quello sotto e si limita a leggerlo: l'indice rest
 | 3 | La pagina GitHub: ogni dato leggibile subito, a ogni aggiornamento | in parte fatto |
 | 4 | Il gioco: il comune come una città da gestire | idea |
 | 5 | Il portale: i dati mostrati nel modo consueto | idea |
+| 6 | Il punteggio: un metodo nuovo, quando ci saranno i dati | messo da parte |
 | — | Chiedere a fornitori e comuni di aprire quello che è chiuso | dopo 1 e 3 |
 | — | Trasversale: API REST e infrastruttura | da decidere |
 
@@ -70,8 +71,10 @@ e se contiene dati personali (in quel caso resta fuori).
 - *Candidati nuovi, da verificare:* concorsi pubblici, scuole, farmacie e servizi sanitari, qualità dell'aria,
   rischio di frane e alluvioni, luoghi della cultura, punti di ricarica per veicoli elettrici.
 
-**Da decidere:** se questi dati contano nel punteggio. Proposta: mostrati ma senza punteggio, quando non è il comune
-a tenerli; un feed non trovato non vuol dire che la colpa sia del comune, né che ci siano autobus.
+**Un solo ciclo per tutto.** Un nuovo tipo di dato entra nell'aggiornamento che gira già, con le stesse regole su che
+cosa è scaduto. Cambia solo il punto di partenza: una fonte regionale o nazionale si apre una volta e i suoi dati si
+assegnano a tutti i comuni che copre, invece di una volta per comune. Per ora questi dati non entrano nel punteggio
+(traguardo 6).
 
 - **Fatto quando:** di ogni comune si sa se un feed GTFS lo copre, e ogni candidato ha un sì, un no o un "non ora"
   con il suo motivo.
@@ -122,6 +125,25 @@ periodicamente e, per gli autobus, in tempo reale.
 
 La vista consueta dei dati, per chi non vuole un gioco: cercare un comune, vederne i dati e il punteggio. Per
 ultimo o in parallelo al traguardo 4. Costa meno del gioco e può condividerne file e componenti.
+
+## 6. Il punteggio
+
+*Messo da parte il 2026-12-24.* Un punteggio ha senso quando ci sono i dati che misura. Oggi ci sono i 12 dati di
+*Amministrazione trasparente*, nemmeno completi, e ogni nuovo tipo di dato cambierebbe i punteggi. Ci torniamo quando il
+traguardo 1b avrà portato i dati che servono. Fino ad allora il metodo attuale (v0.2) non cambia.
+
+Quello che sappiamo già, da cui ripartire:
+
+- **Più dati non devono mai abbassare un punteggio.** L'indice attuale è una media: un comune a 78 che pubblica un dato
+  in più che vale 40 scende. Una via d'uscita: una base da 0 a 100 per i dati obbligatori per legge, più punti extra
+  per gli altri.
+- **Un dato che manca non è sempre una colpa:** un piccolo paese può non avere autobus, e spesso non possiamo saperlo.
+- **Chi pubblica:** se il dato lo pubblica l'azienda o la Regione, i punti vanno al comune?
+- **I dati nazionali uguali per tutti** (la popolazione, per esempio) non dicono nulla sul comune.
+- **Chiuso non è uguale a mancante:** oggi valgono 0 tutti e due.
+- **Comuni di dimensione diversa:** confrontati insieme o separati.
+
+- **Fatto quando:** il metodo nuovo è scritto, concordato e applicato a dati che coprono gran parte d'Italia.
 
 ## Chiedere i dati che sono chiusi
 

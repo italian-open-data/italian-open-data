@@ -15,6 +15,7 @@ index stays independent* in [VISION.md](VISION.md)).
 | 3 | The GitHub page: every piece of data readable at once, after every update | partly done |
 | 4 | The game: the municipality as a city to run | idea |
 | 5 | The portal: the data shown the ordinary way | idea |
+| 6 | Scoring: a new method, once the data are there | set aside |
 | — | Asking vendors and municipalities to open what is closed | after 1 and 3 |
 | — | Across all of them: REST API and hosting | to decide |
 
@@ -69,8 +70,9 @@ changes, whom it helps, and whether it holds personal data (if so, it stays out)
 - *New candidates, to verify:* public competitions, schools, pharmacies and health services, air quality, landslide
   and flood risk, places of culture, charging points for electric vehicles.
 
-**To decide:** whether these data count in the score. Proposal: shown, but not scored, when the municipality is not
-the one who holds them; a feed not found does not mean the municipality is at fault, nor that it has buses.
+**One cycle for everything.** A new kind of data joins the update that already runs, with the same rules on what is due.
+Only the starting point changes: a regional or national source is opened once and its data are assigned to all the
+municipalities it covers, instead of once per municipality. These data do not enter the score for now (milestone 6).
 
 - **Done when:** every municipality says whether a GTFS feed covers it, and every candidate has a yes, a no or a
   "not now" with its reason.
@@ -121,6 +123,25 @@ for buses, in real time.
 The ordinary view of the data, for citizens who do not want a game: search a municipality, see its datasets
 and its score. Last or in parallel with milestone 4. It is cheaper than the game and can share the same files
 and components.
+
+## 6. Scoring
+
+*Set aside on 2026-12-24.* A score makes sense when the data it measures are there. Today there are the 12 datasets of
+*Amministrazione trasparente*, not even complete, and every new kind of data would change the scores. We come back to
+it when milestone 1b has brought the data we need. Until then the current method (v0.2) does not change.
+
+What we know already, to start from:
+
+- **More data must never lower a score.** The current index is an average: a municipality at 78 that publishes one
+  more dataset worth 40 goes down. One way out: a base of 0–100 for the data the law requires, plus extra points for
+  the others.
+- **A missing dataset is not always a fault:** a small town may have no buses, and we often cannot know.
+- **Who publishes:** if the operator or the region publishes the data, does the municipality get the points?
+- **National data equal for everyone** (population, for example) say nothing about the municipality.
+- **Closed is not the same as missing:** today both are worth 0.
+- **Municipalities of different size:** compared together or apart.
+
+- **Done when:** the new method is written, agreed and applied to data that cover most of Italy.
 
 ## Asking for the data that is closed
 
