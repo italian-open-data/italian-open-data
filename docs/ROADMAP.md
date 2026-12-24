@@ -10,7 +10,7 @@ index stays independent* in [VISION.md](VISION.md)).
 | # | Milestone | Status |
 |---|---|---|
 | 1 | Collect the data, always | almost done |
-| 1b | Public data beyond *Amministrazione trasparente*, bus timetables first | to study |
+| 1b | Public data beyond *Amministrazione trasparente*, bus timetables first | measured, to build |
 | 2 | Store the data so it is easy to get and explore | decided, to build |
 | 3 | The GitHub page: every piece of data readable at once, after every update | partly done |
 | 4 | The game: the municipality as a city to run | idea |
@@ -42,12 +42,22 @@ publishes it, its format, license and date. A file may be opened to learn what i
 
 **First: bus timetables (GTFS)**, B01 and B02.
 
-1. Measure, before writing code: how many Italian feeds the open catalogs list (Mobility Database, regional
-   portals, the national access point) and how many municipalities they cover.
+1. **Measured on 2026-12-23**, on the feeds of two open catalogs (Mobility Database, Transitous) that a program may
+   open. Municipalities with at least one bus stop of a feed still valid: **1,954 (25%, 38% of the population)** from
+   official sources; 5,331 (68%, 78% of the population) adding two services that rework the data of others (BusOne,
+   free for non-commercial use only, and one for Sicily). Almost complete with official sources alone: Sardinia,
+   Calabria, Tuscany.
 2. Assign each feed to the municipalities where its stops are (ISTAT boundaries). Keep the link, the operator, the
    number of stops and the date: never the feed.
 3. Tell urban buses from the lines that only pass through: a small town cares about both.
 4. Then real time (GTFS-Realtime), where the operator publishes it.
+
+**Decided on 2026-12-23: official sources only, for now**: feeds published by the operator, the municipality or the
+region. A feed reworked by others is not indexed, even where it is the only one.
+
+**Still to clarify:** whether a program may read the public catalog of the national access point (cciss.it), where
+many official feeds are: its robots.txt sends to a login page, so we have not opened it. And the official feeds that
+did not open: the catalogs' address no longer works (Bologna), or the site refuses us (Milan).
 
 **Then: what else can be collected.** A study, not a list of promises. For each candidate: who holds it, whether it
 is open and under which license, whether a program may read it, how many municipalities it covers, how often it
