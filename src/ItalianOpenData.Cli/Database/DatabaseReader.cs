@@ -6,6 +6,7 @@ using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Survey;
+using ItalianOpenData.Transit;
 using ItalianOpenData.Yaml;
 using Microsoft.Data.Sqlite;
 
@@ -340,6 +341,51 @@ public static class DatabaseReader
     public static List<RunRow> Runs(SqliteConnection connection) =>
         Rows(connection, "SELECT id, started_at, finished_at, source_commit FROM run ORDER BY id")
             .Select(r => new RunRow(r.Long(0), r.TimeOrNull(1)!.Value, r.TimeOrNull(2), r.TextOrNull(3))).ToList();
+
+    /// <summary>Empty for a database made before the bus timetables.</summary>
+    public static TransitFile Transit(SqliteConnection connection)
+    {
+        using var command = new SqliteCommand("SELECT count(*) FROM sqlite_schema WHERE type = 'table' AND name = 'transit_feed'", connection);
+        if ((long)command.ExecuteScalar()! == 0)
+        {
+            return new TransitFile();
+        }
+
+        var services = Rows(connection, "SELECT feed_id, istat_code, stop_count, route_count, local_route_count FROM transit_service ORDER BY feed_id, istat_code")
+            .Select(r => (Feed: r.Text(0), Service: new TransitService(r.Text(1), r.Int(2), r.Int(3), r.Int(4)))).ToLookup(s => s.Feed, s => s.Service, StringComparer.Ordinal);
+        return new TransitFile
+        {
+            Feeds = Rows(connection, """
+                SELECT id, address, publisher, publisher_type, license, landing_page, attempted_at, reason, problem, failures,
+                       reader_version, read_at, bytes, last_modified, valid_from, valid_until, stop_count, route_count, stops_elsewhere
+                FROM transit_feed ORDER BY id
+                """)
+                .Select(r => new TransitFeedState
+                {
+                    Id = r.Text(0),
+                    Address = r.Text(1),
+                    Publisher = r.Text(2),
+                    PublisherType = r.Text(3),
+                    License = r.TextOrNull(4),
+                    LandingPage = r.TextOrNull(5),
+                    AttemptedAt = r.TimeOrNull(6)!.Value,
+                    Reason = r.TextOrNull(7),
+                    Problem = r.TextOrNull(8),
+                    Failures = r.Int(9),
+                    ReaderVersion = r.Int(10),
+                    ReadAt = r.TimeOrNull(11),
+                    Bytes = r.LongOrNull(12),
+                    LastModified = r.TimeOrNull(13),
+                    ValidFrom = r.DateOrNull(14),
+                    ValidUntil = r.DateOrNull(15),
+                    StopCount = r.Int(16),
+                    RouteCount = r.Int(17),
+                    StopsElsewhere = r.Int(18),
+                    Municipalities = services[r.Text(0)].ToList(),
+                })
+                .ToList(),
+        };
+    }
 
     /// <summary>In the order they were written.</summary>
     public static List<ChangeRow> Changes(SqliteConnection connection) =>

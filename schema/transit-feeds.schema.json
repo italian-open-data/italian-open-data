@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Italian Open Data - bus timetables",
+  "description": "catalog/transit-feeds.yaml: the official GTFS files that `iod transit` reads.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "feeds"],
+  "properties": {
+    "version": { "type": "string" },
+    "feeds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "address", "publisher", "publisher_type"],
+        "dependentRequired": { "version_page": ["version_pattern"], "version_pattern": ["version_page"] },
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "address": { "type": "string", "pattern": "^https?://", "description": "The GTFS file. {version} stands for what version_pattern finds in version_page." },
+          "version_page": { "type": "string", "format": "uri", "description": "The publisher's page that names the current edition." },
+          "version_pattern": { "type": "string", "description": "Regular expression: its first group is the name of the edition." },
+          "publisher": { "type": "string" },
+          "publisher_type": { "enum": ["operator", "municipality", "region"] },
+          "license": { "type": "string", "description": "As the publisher states it; left out when none was found." },
+          "landing_page": { "type": "string", "format": "uri", "description": "The publisher's page about the data or its terms." }
+        }
+      }
+    }
+  }
+}

@@ -40,7 +40,7 @@ no limit on total size or traffic, and old versions can be deleted.
 ## The update
 
 1. Download the latest database; check its SHA-256 and the version of its schema.
-2. Survey, discover, apply, check the links: only what is due. Each command reads the whole database, with the catalog
+2. Survey, discover, apply, read the bus timetables, check the links: only what is due. Each command reads the whole database, with the catalog
    and the corrections from git; adds what it learned; computes the scores again; writes the changes in `change`; and
    replaces the file with a new one, read back and checked. It takes about 30 seconds, and any version saved is complete.
 3. Check the new version against the published one (below), then publish it.
@@ -148,6 +148,7 @@ comment on every table that needs one. The program builds the database from that
 | `url` | Every address, written once |
 | `record`, `record_file` | The records: what the index says, corrections included, and the files to check |
 | `link` | The last check of each link |
+| `transit_feed`, `transit_service` | The official bus timetables, and what each has in each municipality |
 | `score`, `municipality_score` | The scores, computed again at every update |
 | `score_history`, `change` | The history: only what changed |
 
@@ -162,6 +163,23 @@ Every check updates `link.last_checked_at`; `change` gets a row only when someth
 
 A row belongs to an update, in `run`; the ones from before the switch have none. An update with no `finished_at` stopped
 halfway: what it had published stays.
+
+### Bus timetables
+
+`iod transit` opens the GTFS files listed in [`catalog/transit-feeds.yaml`](../catalog/transit-feeds.yaml), official
+sources only, counts what they cover and throws them away. The database keeps the address to fetch them from.
+
+- **Only buses**: trolleybuses and coaches included; trams, metros, trains and ferries of the same file are not counted.
+- **A stop counts** if a bus of the timetable calls there. It belongs to the municipality whose boundaries hold it, or to
+  the nearest one within 300 metres (piers, boundaries drawn a little off).
+- **A line** is what the publisher calls one: some give a number to each variant of the route, so lines of different
+  feeds are not to be compared. It is *local* when all its stops are in one municipality.
+- **`valid_until`** is the last day with a bus. A timetable that expired stays, with its date.
+- After a failure the last good reading stays, with its date in `read_at`.
+- They have no score, and `change` does not follow them.
+
+Boundaries: ISTAT, 2026 edition, distributed by [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy)
+under CC BY 4.0. They are downloaded when a timetable is due, and not kept.
 
 ### Versions of the schema
 

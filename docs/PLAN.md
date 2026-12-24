@@ -238,6 +238,7 @@ C# on **.NET 10 (LTS)**, published with **Native AOT** as a single `linux-x64` b
 | `iod survey` | recognises the platforms of municipalities (`--province 071`, `--istat 071020`), and adds to the index the municipalities it lacks |
 | `iod discover` | reads the transparency sections of municipalities with an adapter and keeps what it finds as proposals |
 | `iod apply` | turns the proposals into records (`verified_by: iod-discover`); never touches what people wrote in `corrections/` |
+| `iod transit` | opens the official bus timetables of `catalog/transit-feeds.yaml` and counts stops and lines in each municipality; keeps no timetable |
 | `iod extract` · `iod compare` | copies a few municipalities to a small database, to try something; compares two databases |
 
 AOT-safe libraries only: YamlDotNet's node model (no reflection), `System.Text.Json` source
@@ -252,7 +253,7 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod check --max-age 7 --budget 40` twice, `iod run --max-age 7 --budget 40` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
+| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --budget 40` twice, `iod run --max-age 7 --budget 40` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate`, and a try on the published database |
 | `site.yml` | every push to `main` that changes code, catalog or corrections + manual start | `iod site` → publish the site, from the latest database (no request to municipal websites) |
 

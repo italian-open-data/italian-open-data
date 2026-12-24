@@ -107,6 +107,12 @@ run `iod survey --istat <code>` to check that it is now recognised, and `iod val
 usually covers many municipalities at once. Never add a marker that would help to get around a
 robots.txt refusal or an anti-bot page.
 
+## Add a bus timetable
+
+Does the operator, the municipality or the region publish its timetables in GTFS? Add the address to
+[`catalog/transit-feeds.yaml`](catalog/transit-feeds.yaml) (the file explains every field), run `iod validate` and
+`iod transit <id>` to see which municipalities it covers. Official sources only: never a file reworked by others.
+
 ## Run the tool locally
 
 Requires the .NET 10 SDK (for the AOT build on Linux also `clang` and `zlib1g-dev`).

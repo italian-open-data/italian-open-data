@@ -5,6 +5,7 @@ using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
 using ItalianOpenData.Scoring;
 using ItalianOpenData.Survey;
+using ItalianOpenData.Transit;
 using ItalianOpenData.Util;
 using ItalianOpenData.Yaml;
 using Microsoft.Data.Sqlite;
@@ -21,6 +22,8 @@ public sealed class DatabaseSources
     public required DiscoveryFile Discoveries { get; init; }
 
     public required StateFile Links { get; init; }
+
+    public TransitFile Transit { get; init; } = new();
 
     public required ScoresFile Scores { get; init; }
 
@@ -168,6 +171,7 @@ public static class DatabaseBuilder
             WriteDiscoveries(Table, sources.Discoveries, names, datasets, urls, leftOut);
             WriteRecords(Table, sources.Repository, urls);
             WriteLinks(Table, sources.Links, urls, leftOut);
+            WriteTransit(Table, sources.Transit, known, leftOut);
             WriteScores(Table, sources.Scores, known, leftOut);
             WriteRuns(Table("run", "id", "started_at", "finished_at", "source_commit"), sources.Runs);
             WriteScoreHistory(Table, sources.History, known);
@@ -396,6 +400,34 @@ public static class DatabaseBuilder
         }
 
         Note(leftOut, missing, "links that no record or discovery lists any more");
+    }
+
+    private static void WriteTransit(TableFactory table, TransitFile transit, HashSet<string> known, List<string> leftOut)
+    {
+        var feed = table(
+            "transit_feed", "id", "address", "publisher", "publisher_type", "license", "landing_page", "attempted_at", "reason", "problem", "failures",
+            "reader_version", "read_at", "bytes", "last_modified", "valid_from", "valid_until", "stop_count", "route_count", "stops_elsewhere");
+        var service = table("transit_service", "istat_code", "feed_id", "stop_count", "route_count", "local_route_count");
+        var missing = 0;
+        foreach (var f in transit.Feeds)
+        {
+            feed.Add(
+                f.Id, f.Address, f.Publisher, f.PublisherType, f.License, f.LandingPage, f.AttemptedAt, f.Reason, f.Problem, f.Failures,
+                f.ReaderVersion, f.ReadAt, f.Bytes, f.LastModified, f.ValidFrom, f.ValidUntil, f.StopCount, f.RouteCount, f.StopsElsewhere);
+            foreach (var s in f.Municipalities)
+            {
+                if (known.Contains(s.IstatCode))
+                {
+                    service.Add(s.IstatCode, f.Id, s.StopCount, s.RouteCount, s.LocalRouteCount);
+                }
+                else
+                {
+                    missing++;
+                }
+            }
+        }
+
+        Note(leftOut, missing, "bus services in municipalities that are not in the index");
     }
 
     private static void WriteRuns(Rows run, IReadOnlyList<RunRow> runs)

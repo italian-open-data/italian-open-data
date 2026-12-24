@@ -214,6 +214,42 @@ CREATE TABLE link (
   last_changed_at TEXT
 );
 
+-- ---- Bus timetables: where the official GTFS files are and what they cover, never the timetables themselves ----
+
+-- The feeds of catalog/transit-feeds.yaml. After a failure, what is below read_at is still of the last good reading.
+CREATE TABLE transit_feed (
+  id              TEXT PRIMARY KEY,
+  address         TEXT NOT NULL,                -- of the GTFS file; the current edition's, when it changes
+  publisher       TEXT NOT NULL,
+  publisher_type  TEXT NOT NULL,                -- operator, municipality, region
+  license         TEXT,                         -- null when we found none stated
+  landing_page    TEXT,
+  attempted_at    TEXT NOT NULL,
+  reason          TEXT,
+  problem         TEXT,
+  failures        INTEGER NOT NULL DEFAULT 0,
+  reader_version  INTEGER NOT NULL,
+  read_at         TEXT,                         -- null: never read
+  bytes           INTEGER,
+  last_modified   TEXT,                         -- as the server says
+  valid_from      TEXT,                         -- the first and the last day with a bus
+  valid_until     TEXT,
+  stop_count      INTEGER NOT NULL,             -- stops where a bus calls
+  route_count     INTEGER NOT NULL,             -- lines, as the publisher divides them
+  stops_elsewhere INTEGER NOT NULL              -- stops in no Italian municipality
+) WITHOUT ROWID;
+
+-- What a feed has in a municipality. The same stop can be in the feeds of two operators: do not add them up.
+CREATE TABLE transit_service (
+  istat_code        TEXT NOT NULL REFERENCES municipality,
+  feed_id           TEXT NOT NULL REFERENCES transit_feed ON DELETE CASCADE,
+  stop_count        INTEGER NOT NULL,
+  route_count       INTEGER NOT NULL,           -- lines with at least a stop here
+  local_route_count INTEGER NOT NULL,           -- of these, the ones with no stop in another municipality
+  PRIMARY KEY (istat_code, feed_id)
+) WITHOUT ROWID;
+CREATE INDEX transit_service_feed ON transit_service (feed_id);
+
 -- ---- Scores: computed again at every update ----
 
 CREATE TABLE score (

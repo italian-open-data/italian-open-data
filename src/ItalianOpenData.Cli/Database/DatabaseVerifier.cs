@@ -70,6 +70,15 @@ public static class DatabaseVerifier
             }),
             Part(async differences =>
             {
+                var database = await Read(DatabaseReader.Transit);
+                Compare(
+                    differences, "transit feed",
+                    sources.Transit.Feeds.Select(f => (f.Id, f with { Municipalities = f.Municipalities.Where(s => known.Contains(s.IstatCode)).ToList() })),
+                    database.Feeds.Select(f => (f.Id, f)),
+                    AppJsonContext.Default.TransitFeedState);
+            }),
+            Part(async differences =>
+            {
                 // The scores as they are written.
                 var database = await Read(c => DatabaseReader.Scores(c).ToList());
                 Compare(
