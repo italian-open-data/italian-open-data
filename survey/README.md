@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-24 11:25 UTC · 7893 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-24 16:00 UTC · 7893 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,19 +10,19 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5119 | 65 % |
+| Known transparency platform | 5112 | 65 % |
 | Unknown platform: to study | 68 | 1 % |
 | No 'Amministrazione trasparente' link found | 23 | 0 % |
 | robots.txt forbids automated access | 1576 | 20 % |
-| Website unreachable | 1107 | 14 % |
+| Website unreachable | 1114 | 14 % |
 
 ## Amministrazione trasparente: platforms
 
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 2159 | available |
-| *not recognised* | 1523 | – |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 785 | available |
+| *not recognised* | 1530 | – |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 786 | available |
 | Siscom (`siscom`) | 734 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 357 | available |
@@ -36,11 +36,11 @@ Which software each municipality uses for its website and its *Amministrazione t
 | DG eGov PA (`dg-egov`) | 75 | available |
 | CIC (Piedmont) (`cic`) | 71 | available |
 | Tinn Vision TraspAmm (`tinnvision-traspamm`) | 63 | none |
-| ComuneWeb (comuneweb.it) (`comuneweb`) | 53 | none |
 | eTrasparenza (`etrasparenza`) | 49 | none |
+| ComuneWeb (comuneweb.it) (`comuneweb`) | 46 | none |
 | Italsoft Nuvola PA (`italsoft-nuvolapa`) | 42 | none |
 | Parsec 3.26 (`parsec326`) | 42 | available |
-| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 39 | none |
+| Gazzetta Amministrativa (`gazzetta-amministrativa`) | 38 | none |
 | Consorzio Servizi Comuni (CKube) (`csc-ckube`) | 37 | available |
 | Comune Facile (`comune-facile`) | 35 | available |
 | MEM Informatica (`mem-informatica`) | 30 | available |
