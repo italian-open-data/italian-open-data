@@ -13,8 +13,12 @@ public static class Rotation
 {
     /// <summary>The items due at <paramref name="now"/>, in the order to read them: never read first, then the longest overdue.</summary>
     public static List<T> Select<T>(IEnumerable<T> items, Func<T, Attempt?> last, Func<T, string> key, TimeSpan maxAge, DateTimeOffset now) =>
+        Select(items, last, key, _ => maxAge, now);
+
+    /// <summary>The same, when the normal interval is not the same for every item.</summary>
+    public static List<T> Select<T>(IEnumerable<T> items, Func<T, Attempt?> last, Func<T, string> key, Func<T, TimeSpan> maxAge, DateTimeOffset now) =>
         items
-            .Select((item, index) => (Item: item, Index: index, Due: DueAt(last(item), key(item), maxAge)))
+            .Select((item, index) => (Item: item, Index: index, Due: DueAt(last(item), key(item), maxAge(item))))
             .Where(x => x.Due <= now)
             .OrderBy(x => x.Due)
             .ThenBy(x => x.Index)

@@ -276,7 +276,7 @@ paga solo quando cambia il codice: il workflow tiene il binario in cache.
 
 | Workflow | Quando | Cosa fa |
 |---|---|---|
-| `update.yml` | ogni 2 ore al minuto 17 + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --budget 40` due volte, `iod run --max-age 7 --budget 40` → pubblica il database dopo ogni passo lungo e il sito alla fine, solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
+| `update.yml` | ogni 2 ore al minuto 17 + avvio manuale (con "province": aggiunge province, censite per intero) | solo ciò che è dovuto (prima il mai letto; poi ciò che è vecchio; gli errori dopo un'attesa che dipende dal motivo): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-old 30 --budget 40` due volte, `iod run --max-age 7 --max-age-old 30 --budget 40` → pubblica il database dopo ogni passo lungo e il sito alla fine, solo se qualcosa è cambiato; un giro che si ferma al suo tempo avvia da sé il successivo (fino a 24 di fila); tiene aggiornata una sola issue, *Records to review*, con le schede fermate o con un'edizione più recente; una sola issue, *Update failed*, con un commento per ogni giro fallito |
 | `ci.yml` | a ogni push e pull request | test, compilazione AOT, `iod validate`, e una prova sul database pubblicato |
 | `site.yml` | a ogni push su `main` che cambia codice, catalogo o correzioni + avvio manuale | `iod site` → pubblica il sito, dall'ultimo database (nessuna richiesta ai siti dei comuni) |
 
@@ -288,11 +288,15 @@ chiede, e se insiste i suoi siti aspettano il prossimo giro programmato (non ne 
 calcolare l'hash.
 
 **Rotazione.** Nessun giro legge tutto l'indice. Ogni passo prende ciò che è stato aggiornato da più tempo (ciò
-che non è mai stato letto viene prima), lascia fuori ciò che è stato aggiornato entro il suo `--max-age` tranne una
-quota giornaliera (tutti gli elementi divisi per i giorni di `--max-age`, così che quelli letti nello stesso giorno
-si distanzino), e non comincia niente di nuovo quando il suo `--budget` è finito; ciò che resta viene per primo la
-notte dopo. Ogni comune viene censito e riletto almeno ogni 30 giorni, ogni link controllato almeno ogni 7, finché
-i budget bastano: se non bastano si allunga il ciclo, mai il giro. Il limite sono i fornitori condivisi, non il numero
+che non è mai stato letto viene prima), lascia fuori ciò che è stato aggiornato entro il suo `--max-age` (allungato
+o accorciato fino al 15%, sempre uguale per ogni elemento, così che quelli letti nello stesso giorno si distanzino), e
+non comincia niente di nuovo quando il suo `--budget` è finito; ciò che resta viene per primo nel giro dopo. Ogni
+comune viene censito e riletto circa ogni 30 giorni, ogni link controllato circa ogni 7, finché i budget bastano: se non
+bastano si allunga il ciclo, mai il giro. I **file passati** aspettano 30 giorni (`--max-age-old`): quelli di
+un'edizione precedente all'anno scorso, quando il loro dato ne ha una più nuova. Non cambiano quasi mai (1 su 1.002
+riletti dopo almeno cinque giorni, contro 49 su 2.072 degli altri). L'ultima edizione di un dato si controlla ogni
+settimana per quanto sia vecchia, e così un file passato che non si apre, per accorgersi presto se viene riparato. Il
+limite sono i fornitori condivisi, non il numero
 dei comuni, quindi c'è una coda per ognuno: si leggono 16 comuni insieme (12 siti per i link), e quando il primo della
 fila è di un fornitore che ha già i suoi 3, passa avanti il primo che può partire. Dividere il lavoro in giri paralleli
 per regione non aiuterebbe: colpirebbero gli stessi fornitori nello stesso momento, senza sapere l'uno dell'altro.

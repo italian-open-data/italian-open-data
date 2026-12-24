@@ -142,9 +142,11 @@ Each step is measured before the next one starts.
    first dataset. The addresses of the files, which the list used to load all together (9.6 MB), now come one municipality
    at a time: the site went from 119 MB to 108 MB.
    *Done when:* adding a dataset to the catalog changes no page layout.
-3. **Check each file as often as it needs.** Today every file is checked again after 7 days. Of 1,225 read again after
-   six days or more, 16 had changed. Files of the last two years stay weekly, older ones (41%) become monthly. With the new
-   data the work would be about the same as today.
+3. **Check each file as often as it needs.** *Built on 2026-12-24, to be confirmed after the first full week.* Every file was
+   checked again after 7 days. Of 1,002 past files read again after five days or more, 1 had changed; of the 2,072 others, 49.
+   So past files (44,000 of 135,000) are now checked every 30 days; the latest edition of a dataset stays weekly however old
+   it is, and so does a past file that does not open. Simulated over the next six weeks: from about 110,000 requests a week
+   to between 72,000 and 95,000. The busiest update so far checked 33,600 links in two hours.
    *Done when:* a week of checks fits in the updates of that week, with the new data too.
 4. **Then the data, one group at a time.** They fill in during the normal 30-day round, with no special run. After each
    group we look at site, time and database, and at a sample of the documents found; only then the next one.

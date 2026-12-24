@@ -263,7 +263,7 @@ changes: the workflow caches the binary.
 
 | Workflow | When | What |
 |---|---|---|
-| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --budget 40` twice, `iod run --max-age 7 --budget 40` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
+| `update.yml` | every 2 hours at minute 17 + manual start (with "province": add provinces, surveyed whole) | only what is due (never read first; then what got old; failures after a wait by reason): `iod survey --max-age 30 --budget 45`, `iod discover --max-age 30 --budget 120`, `iod apply`, `iod transit --max-age 7 --budget 10`, `iod check --max-age 7 --max-age-old 30 --budget 40` twice, `iod run --max-age 7 --max-age-old 30 --budget 40` → publish the database after each long step and the site at the end, only when something changed; a run that stops on its budget starts the next one itself (up to 24 in a row); keeps one issue, *Records to review*, with the records held or with a newer edition; keeps one issue, *Update failed*, with a comment per failed run |
 | `ci.yml` | every push and pull request | tests, AOT build, `iod validate`, and a try on the published database |
 | `site.yml` | every push to `main` that changes code, catalog or corrections + manual start | `iod site` → publish the site, from the latest database (no request to municipal websites) |
 
@@ -274,11 +274,14 @@ same provider** (same domain, or same server: hundreds of municipal sites can be
 sites wait for the next scheduled run (they do not start another one at once); conditional requests; files held in memory only to compute the hash.
 
 **Rotation.** No run reads the whole index. Each step takes what was refreshed longest ago (what was never read
-comes first), leaves out what was refreshed within its `--max-age` except a daily share (all items divided by the
-days of `--max-age`, so that items read on the same day drift apart), and starts nothing new once its `--budget`
-is spent; what is left comes first the next night. Every municipality is surveyed and rediscovered at least every
-30 days, every link checked at least every 7, as long as the budgets suffice: if they do not, the cycle gets
-longer, never the run. The limit is the shared providers, not the number of municipalities, so there is a queue for
+comes first), leaves out what was refreshed within its `--max-age` (stretched or shortened by up to 15%, always the same for each
+item, so that items read on the same day drift apart), and starts nothing new once its `--budget` is spent; what is
+left comes first in the next run. Every municipality is surveyed and rediscovered about every 30 days, every link
+checked about every 7, as long as the budgets suffice: if they do not, the cycle gets longer, never the run. **Past
+files** wait 30 days (`--max-age-old`): those of an edition before last year, when their dataset has a newer one.
+They hardly ever change (1 in 1,002 read again after five days or more, against 49 in 2,072 of the others). The latest
+edition of a dataset is checked every week however old it is, and so is a past file that does not open, so that a
+repair is noticed soon. The limit is the shared providers, not the number of municipalities, so there is a queue for
 each: 16 municipalities are read at once (12 hosts for the links), and when the first in line belongs to a provider
 that already has its 3, the next one that can start goes first. Splitting the work into parallel jobs by region would
 not help: they would hit the same providers at the same time, without knowing of each other.

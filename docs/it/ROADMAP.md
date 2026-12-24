@@ -143,9 +143,12 @@ Ogni passo si misura prima di iniziare il successivo.
    dato. Gli indirizzi dei file, che l'elenco caricava tutti insieme (9,6 MB), ora arrivano un comune alla volta: il sito è
    passato da 119 a 108 MB.
    *Fatto quando:* aggiungere un dato al catalogo non cambia l'impaginazione di nessuna pagina.
-3. **Controllare ogni file quanto serve.** Oggi ogni file si ricontrolla dopo 7 giorni. Su 1.225 riletti dopo almeno sei
-   giorni, 16 erano cambiati. I file degli ultimi due anni restano settimanali, i più vecchi (41%) diventano mensili. Con i
-   dati nuovi il lavoro sarebbe circa quello di oggi.
+3. **Controllare ogni file quanto serve.** *Costruito il 2026-12-24, da confermare dopo la prima settimana intera.* Ogni file
+   si ricontrollava dopo 7 giorni. Su 1.002 file passati riletti dopo almeno cinque giorni ne era cambiato 1; sugli altri
+   2.072, 49. Quindi i file passati (44.000 su 135.000) ora si controllano ogni 30 giorni; l'ultima edizione di un dato resta
+   settimanale per quanto sia vecchia, e così un file passato che non si apre. Simulando le prossime sei settimane: da circa
+   110.000 richieste a settimana a un numero tra 72.000 e 95.000. L'aggiornamento più intenso finora ha controllato 33.600
+   link in due ore.
    *Fatto quando:* i controlli di una settimana stanno negli aggiornamenti di quella settimana, anche con i dati nuovi.
 4. **Poi i dati, un gruppo alla volta.** Si riempiono durante il normale giro di 30 giorni, senza corse apposta. Dopo ogni
    gruppo si guardano sito, tempi e database, e un campione dei documenti trovati; solo dopo si passa al successivo.

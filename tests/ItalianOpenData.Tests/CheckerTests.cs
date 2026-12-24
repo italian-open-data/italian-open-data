@@ -94,6 +94,45 @@ public class CheckerTests
     }
 
     [Fact]
+    public void Past_files_are_those_before_last_year_of_a_dataset_that_has_a_newer_edition()
+    {
+        static CheckTarget File(string dataset, string period, string url) => new("071020", dataset, period, url, null);
+        CheckTarget[] targets =
+        [
+            File("A02", "2026", "26"), File("A02", "2025", "25"), File("A02", "2024", "24"), File("A02", "2023", "23"), File("A02", "2023", "23b"),
+            File("A08", "2022", "latest"), File("A08", "2021", "before"), // the latest edition stays with the recent ones, however old
+            File("A03", "2024-Q4", "latest quarter"), File("A03", "2024-Q3", "quarter before"),
+            File("A12", "current", "current"), File("A12", "other_source", "other"), File("A12", "2020", "older than current"),
+            File("A05", "2021", "26"), // the same file twice: its most recent use counts
+            File("A06", "2021", "only"), File("A06", "other_source", "other"),
+        ];
+        Assert.Equal(["23", "23b", "24", "before", "older than current", "quarter before"], Checker.PastFiles(targets, new DateOnly(2026, 12, 21)).Order(StringComparer.Ordinal));
+        Assert.Contains("25", Checker.PastFiles(targets, new DateOnly(2027, 1, 1))); // a year later 2025 is past too
+    }
+
+    [Theory]
+    [InlineData("ok", 10, false)]
+    [InlineData("ok", 40, true)] // the past files that opened wait a month
+    [InlineData("blocked_by_robots", 10, true)] // what does not open keeps the week
+    [InlineData("broken_link", 10, true)]
+    public async Task A_past_file_that_opens_is_checked_less_often(string outcome, int daysAgo, bool read)
+    {
+        var previous = new StateFile();
+        foreach (var year in new[] { "23", "26" })
+        {
+            var url = $"https://e.org/{year}.csv";
+            previous.Urls[url] = new UrlState { Url = url, Outcome = outcome, HttpStatus = outcome == "broken_link" ? 404 : 200, Failures = outcome == "ok" ? 0 : 9, LastCheckedAt = Now.AddDays(-daysAgo) };
+        }
+
+        var server = new FakeServer(r => r.RequestUri!.AbsolutePath == "/robots.txt" ? new HttpResponseMessage(HttpStatusCode.NotFound) : Text("a;b\n1;2\n"));
+        var options = new CheckOptions { DelayPerHost = TimeSpan.Zero, RetryDelays = [], MaxAge = TimeSpan.FromDays(7), MaxAgeOld = TimeSpan.FromDays(30) };
+        await Run(server, previous, options, ("2023", "https://e.org/23.csv", "CSV"), ("2026", "https://e.org/26.csv", "CSV"));
+
+        Assert.Contains(server.Requests, r => r.RequestUri!.AbsolutePath == "/26.csv");
+        Assert.Equal(read, server.Requests.Any(r => r.RequestUri!.AbsolutePath == "/23.csv"));
+    }
+
+    [Fact]
     public async Task Sends_conditional_requests_and_keeps_the_previous_fingerprint_on_304()
     {
         var previous = new StateFile();
