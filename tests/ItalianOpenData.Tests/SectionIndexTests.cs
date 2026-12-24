@@ -155,6 +155,7 @@ public class SectionIndexTests
     [Theory]
     [InlineData("<h1>Pianificazione</h1><a href=\"https://www.facebook.com/sharer/sharer.php?u=x\">Facebook</a>")]
     [InlineData("<h1>Pianificazione</h1><a href=\"https://www.normattiva.it/uri-res/N2Ls?urn=1\">Il decreto</a>")]
+    [InlineData("<h1>Pianificazione</h1><a href=\"https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=x\">Il regolamento</a>")]
     public async Task Share_buttons_and_laws_leave_a_section_empty(string content) => Assert.True((await Read(content)).Listing.Recognised);
 
     [Fact]

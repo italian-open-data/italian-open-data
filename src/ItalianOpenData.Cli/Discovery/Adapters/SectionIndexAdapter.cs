@@ -321,7 +321,7 @@ public sealed partial class SectionIndexAdapter : ITransparencyAdapter
     [GeneratedRegex(@"^\W*(?:\d{1,3}|stampa|condividi|login|accedi|area riservata|registrati|torna\b.*|indietro|avanti|(?:pagina )?(?:successiv|precedent)\w*|ultima|prima|pagina \d+|mappa.*|rss|e-?mail|invia.*|home|homepage|albo pretorio.*|privacy.*|cookie.*|accessibilit.*)\W*$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex ToolTextRegex();
 
-    [GeneratedRegex(@"(?:^|\.)(?:anticorruzione|normattiva|gazzettaufficiale|governo|funzionepubblica|parlamento|camera|senato|garanteprivacy|agid)(?:\.gov)?\.it$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    [GeneratedRegex(@"(?:^|\.)(?:anticorruzione|normattiva|gazzettaufficiale|governo|funzionepubblica|parlamento|camera|senato|garanteprivacy|agid)(?:\.gov)?\.it$|(?:^|\.)eur-lex\.europa\.eu$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
     private static partial Regex InstitutionRegex();
 
     [GeneratedRegex(@"^\W*(?:riferiment[oi]\b|normativa\b|linee guida (?:anac|agid)|(?:decreto legislativo|d\.? ?lgs\.?|legge|l\.|dpr|dpcm)\s*(?:n\.?\s*)?\d)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]

@@ -291,9 +291,11 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
 
    Prima, un aggiornamento con quasi niente da fare durava 7 minuti. Più di 4 non erano letture: salvare, pubblicare,
    costruire il sito. Nel primo aggiornamento con tutto questo, dalle 17:59 alle 22:17 UTC, quella parte ha preso 2 minuti e mezzo, di cui 39
-   secondi per un `git pull` che di solito non serve. Resta da misurare un aggiornamento con quasi niente da fare.
+   secondi per un `git pull` che di solito non serve. L'aggiornamento dopo, la stessa
+   sera, è durato 19 minuti: Halley aveva smesso di nuovo di rispondere e 819 comuni sono stati lasciati stare, ma un solo comune
+   lento ha tenuto ferma la ricerca dei documenti per 6 minuti. Resta da misurare un aggiornamento con quasi niente da fare.
 
-   Quell'aggiornamento è durato 4 ore e 18 minuti, quasi tutti per Halley, i cui server avevano ripreso a rispondere: due ore nella ricerca
+   Il primo dei due è durato 4 ore e 18 minuti, quasi tutti per Halley, i cui server avevano ripreso a rispondere: due ore nella ricerca
    dei documenti, e 864 dei 1.233 link controllati, circa 7 al minuto. In ognuno dei tre passi dei link gli altri fornitori avevano quasi
    finito prima della fine, e l'aggiornamento è andato avanti solo per Halley. Da provare: quando resta un solo fornitore lento, chiudere il
    passo e lasciare i suoi link all'aggiornamento dopo, così il sito esce prima.

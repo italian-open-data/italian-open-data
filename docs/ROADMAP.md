@@ -288,9 +288,11 @@ figures to watch and a list of things to try, one at a time.
 
    Before this, an update with almost nothing to do took 7 minutes. Of these, over 4 were not reading: saving,
    publishing, the site. In the first update with all this, from 17:59 to 22:17 UTC, that part took 2 and a half minutes, 39 seconds of
-   which for a `git pull` that is usually not needed. An update with almost nothing to do is still to be measured.
+   which for a `git pull` that is usually not needed. The next update, the
+   same evening, took 19 minutes: Halley had stopped answering again and 819 of its municipalities were left in peace, but a single slow
+   municipality held the search for documents for 6 minutes. An update with almost nothing to do is still to be measured.
 
-   That update took 4 hours and 18 minutes, nearly all of it for Halley, whose servers had started answering again: two hours in the search
+   The first of the two took 4 hours and 18 minutes, nearly all of it for Halley, whose servers had started answering again: two hours in the search
    for documents, and 864 of the 1,233 links checked, about 7 a minute. In each of the three steps of the links the other suppliers were
    almost finished before the end, and the update went on for Halley alone. To try: when only one slow supplier is left, close the step
    and leave its links to the next update, so that the site comes out earlier.
