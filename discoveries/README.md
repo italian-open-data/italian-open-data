@@ -2,62 +2,62 @@
 
 # Discoveries
 
-Updated 2026-12-24 22:20 UTC · 4834 municipalities · sections map v0.2
+Updated 2026-12-25 02:53 UTC · 4848 municipalities · sections map v0.2
 
 What the platform adapters found, without any human help, in the *Amministrazione trasparente* of the municipalities. These are **proposals**: a person checks them before they become records. Municipality by municipality: the [database](../docs/STORAGE.md), and the page of each municipality on the site.
 
-Municipalities read: **3553** of 4834 tried. Found: **33954** of 42962 dataset searches.
+Municipalities read: **3567** of 4848 tried. Found: **34263** of 43452 dataset searches.
 
 ## By dataset
 
 | Dataset | Found | Section empty, or nothing recent | No such publication | Section unreadable | No such section |
 |---|---:|---:|---:|---:|---:|
-| A01 Bilancio di previsione | 3062 | 133 | 222 | 27 | 109 |
-| A02 Rendiconto di gestione (bilancio consuntivo) | 2994 | 132 | 286 | 28 | 113 |
-| A03 Dati sui pagamenti | 2971 | 434 | 42 | 44 | 62 |
-| A04 Indicatore di tempestività dei pagamenti | 3121 | 238 | 60 | 34 | 100 |
-| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2782 | 572 | 4 | 101 | 94 |
-| A06 Dotazione organica e costo del personale | 3141 | 355 | 5 | 30 | 22 |
-| A07 Tassi di assenza del personale | 2712 | 757 | 1 | 48 | 35 |
-| A08 Beni immobili e gestione del patrimonio | 2814 | 656 | 4 | 44 | 35 |
-| A09 Opere pubbliche (programma triennale) | 2771 | 593 | 22 | 35 | 132 |
-| A10 Pianificazione e governo del territorio | 2770 | 664 | 5 | 83 | 31 |
-| A11 Informazioni ambientali | 2091 | 1343 | 1 | 90 | 28 |
-| A12 Piano integrato di attività e organizzazione (PIAO) | 2591 | 120 | 768 | 21 | 53 |
-| A13 Piano degli indicatori e dei risultati attesi di bilancio | 28 | 9 | 1 | 1 | 3 |
-| A14 Costi contabilizzati dei servizi | 11 | 23 | 4 | 1 | 3 |
-| A15 Ammontare complessivo dei premi al personale | 18 | 12 | 8 | 1 | 3 |
-| A16 Canoni di locazione o affitto versati e percepiti | 2 | 2 | 1 | 2 | 35 |
-| A17 Società partecipate | 27 | 10 | 0 | 2 | 3 |
-| A18 Relazione annuale del responsabile della prevenzione della corruzione | 19 | 4 | 3 | 1 | 15 |
-| A19 Ammontare complessivo dei debiti verso i fornitori | 21 | 8 | 8 | 0 | 5 |
-| A20 Relazioni dei revisori sul bilancio e sul rendiconto | 1 | 0 | 0 | 1 | 0 |
-| A21 Rilievi della Corte dei conti | 0 | 0 | 0 | 2 | 0 |
-| A22 Attestazione sugli obblighi di trasparenza (OIV o nucleo di valutazione) | 1 | 0 | 0 | 1 | 0 |
-| A23 Registro degli accessi | 1 | 0 | 0 | 1 | 0 |
-| A24 Obiettivi di accessibilità e catalogo dei dati | 1 | 0 | 0 | 1 | 0 |
-| A25 Carta dei servizi e standard di qualità | 0 | 0 | 0 | 2 | 0 |
-| A26 Tipologie di procedimento | 1 | 0 | 0 | 1 | 0 |
-| A27 Criteri e modalità per i contributi | 0 | 0 | 1 | 1 | 0 |
-| A28 Statuto e regolamenti | 0 | 0 | 1 | 0 | 1 |
-| A29 Organigramma e articolazione degli uffici | 1 | 0 | 0 | 1 | 0 |
-| A30 Contrattazione integrativa e suoi costi | 1 | 0 | 0 | 1 | 0 |
-| A31 Relazione sulla performance | 1 | 0 | 0 | 1 | 0 |
-| A32 Bandi di concorso | 0 | 1 | 0 | 1 | 0 |
-| A33 Personale non a tempo indeterminato e suo costo | 0 | 0 | 0 | 2 | 0 |
-| A34 Interventi straordinari e di emergenza | 0 | 0 | 0 | 2 | 0 |
-| A35 Altri enti controllati | 0 | 0 | 0 | 2 | 0 |
+| A01 Bilancio di previsione | 3071 | 133 | 223 | 27 | 113 |
+| A02 Rendiconto di gestione (bilancio consuntivo) | 3001 | 132 | 289 | 28 | 117 |
+| A03 Dati sui pagamenti | 2984 | 435 | 42 | 44 | 62 |
+| A04 Indicatore di tempestività dei pagamenti | 3134 | 238 | 60 | 34 | 101 |
+| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2793 | 575 | 4 | 101 | 94 |
+| A06 Dotazione organica e costo del personale | 3155 | 355 | 5 | 30 | 22 |
+| A07 Tassi di assenza del personale | 2723 | 760 | 1 | 48 | 35 |
+| A08 Beni immobili e gestione del patrimonio | 2820 | 663 | 4 | 44 | 36 |
+| A09 Opere pubbliche (programma triennale) | 2783 | 594 | 22 | 35 | 133 |
+| A10 Pianificazione e governo del territorio | 2783 | 664 | 5 | 83 | 32 |
+| A11 Informazioni ambientali | 2101 | 1346 | 1 | 90 | 29 |
+| A12 Piano integrato di attività e organizzazione (PIAO) | 2603 | 120 | 770 | 21 | 53 |
+| A13 Piano degli indicatori e dei risultati attesi di bilancio | 42 | 9 | 1 | 1 | 3 |
+| A14 Costi contabilizzati dei servizi | 19 | 28 | 5 | 1 | 3 |
+| A15 Ammontare complessivo dei premi al personale | 29 | 14 | 9 | 1 | 3 |
+| A16 Canoni di locazione o affitto versati e percepiti | 3 | 3 | 1 | 2 | 47 |
+| A17 Società partecipate | 40 | 11 | 0 | 2 | 3 |
+| A18 Relazione annuale del responsabile della prevenzione della corruzione | 30 | 4 | 4 | 1 | 17 |
+| A19 Ammontare complessivo dei debiti verso i fornitori | 29 | 8 | 13 | 0 | 6 |
+| A20 Relazioni dei revisori sul bilancio e sul rendiconto | 13 | 2 | 0 | 1 | 0 |
+| A21 Rilievi della Corte dei conti | 14 | 0 | 0 | 2 | 0 |
+| A22 Attestazione sugli obblighi di trasparenza (OIV o nucleo di valutazione) | 3 | 1 | 0 | 1 | 11 |
+| A23 Registro degli accessi | 7 | 5 | 1 | 1 | 2 |
+| A24 Obiettivi di accessibilità e catalogo dei dati | 9 | 2 | 3 | 1 | 1 |
+| A25 Carta dei servizi e standard di qualità | 7 | 5 | 2 | 2 | 0 |
+| A26 Tipologie di procedimento | 8 | 1 | 0 | 7 | 0 |
+| A27 Criteri e modalità per i contributi | 7 | 2 | 6 | 1 | 0 |
+| A28 Statuto e regolamenti | 3 | 1 | 3 | 0 | 9 |
+| A29 Organigramma e articolazione degli uffici | 4 | 0 | 2 | 10 | 0 |
+| A30 Contrattazione integrativa e suoi costi | 13 | 1 | 1 | 1 | 0 |
+| A31 Relazione sulla performance | 12 | 2 | 1 | 1 | 0 |
+| A32 Bandi di concorso | 0 | 3 | 1 | 1 | 11 |
+| A33 Personale non a tempo indeterminato e suo costo | 4 | 7 | 3 | 2 | 0 |
+| A34 Interventi straordinari e di emergenza | 9 | 4 | 0 | 2 | 1 |
+| A35 Altri enti controllati | 7 | 6 | 1 | 2 | 0 |
 
 ## By platform
 
 | Platform | Municipalities tried | Not read at the last try |
 |---|---:|---:|
-| `halley` | 1038 | 962 |
+| `halley` | 1049 | 962 |
 | `maggioli-jcitygov` | 786 | 28 |
 | `siscom` | 734 | 31 |
 | `comweb` | 365 | 0 |
 | `apkappa-hypersic` | 357 | 11 |
-| `section-index` | 277 | 0 |
+| `section-index` | 278 | 0 |
 | `soluzionipa-openweb` | 194 | 193 |
 | `opencity` | 189 | 1 |
 | `wordpress-agid` | 163 | 15 |
@@ -68,9 +68,9 @@ Municipalities read: **3553** of 4834 tried. Found: **33954** of 42962 dataset s
 | `parsec326` | 39 | 1 |
 | `csc-ckube` | 37 | 0 |
 | `comune-facile` | 35 | 0 |
+| `isweb` | 30 | 1 |
 | `mem-informatica` | 30 | 0 |
-| `isweb` | 29 | 1 |
-| `trasparenzapa` | 25 | 0 |
+| `trasparenzapa` | 26 | 0 |
 | `actagov` | 16 | 2 |
 | `myportal-veneto` | 16 | 3 |
 | `pa33` | 16 | 2 |
