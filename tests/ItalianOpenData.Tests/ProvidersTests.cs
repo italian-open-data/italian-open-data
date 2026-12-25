@@ -144,6 +144,36 @@ public class ProvidersTests
     }
 
     [Fact]
+    public async Task The_last_few_items_are_not_waited_for_either()
+    {
+        var tail = new SlowTail<string>(_ => false, TimeSpan.FromMilliseconds(100), () => DateTimeOffset.UtcNow) { LookEvery = TimeSpan.FromMilliseconds(20), Few = 2 };
+
+        var done = await LaneQueue.RunAsync(
+            ["long 1", "long 2", .. Enumerable.Range(0, 20).Select(i => $"short {i}")],
+            _ => Task.FromResult<IReadOnlyList<Lane>>([]),
+            maxParallel: 4,
+            async item =>
+            {
+                while (item.StartsWith("long", StringComparison.Ordinal) && !tail.IsOver) // many requests, one after the other
+                {
+                    await Task.Delay(5);
+                }
+
+                await Task.Delay(20);
+                return item;
+            },
+            tail: tail);
+
+        Assert.Equal(22, done.Count); // the long ones stopped by themselves, once they were alone
+
+        var more = new SlowTail<int>(_ => false, TimeSpan.Zero, () => DateTimeOffset.UtcNow) { Few = 2 };
+        more.Look([1, 2, 3]);
+        Assert.False(more.IsOver); // three are not a few
+        more.Look([1, 2]);
+        Assert.True(more.IsOver);
+    }
+
+    [Fact]
     public async Task Near_the_end_only_the_quick_items_start()
     {
         var tail = new SlowTail<string>(i => i.StartsWith("slow", StringComparison.Ordinal), TimeSpan.FromMinutes(5), () => DateTimeOffset.UtcNow, tooLate: () => true);

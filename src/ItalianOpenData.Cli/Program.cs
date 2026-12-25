@@ -939,7 +939,7 @@ void ReportStep(string step, string what, StepCount count)
 
     if (count.Due - count.Done - count.LeftAlone is > 0 and var left)
     {
-        Console.WriteLine($"{step}: {(Deadline() > DateTimeOffset.UtcNow ? "only slow providers were left" : "time budget spent")}: the other {left} {what} due come first next time");
+        Console.WriteLine($"{step}: {(Deadline() > DateTimeOffset.UtcNow ? "only slow providers or a few sites were left" : "time budget spent")}: the other {left} {what} due come first next time");
         if (last)
         {
             Console.WriteLine(WorkLeft());

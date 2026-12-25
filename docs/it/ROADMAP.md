@@ -319,6 +319,10 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
    12; un fornitore riceve sempre al massimo tre richieste insieme. Sulla coda vera la simulazione, che con 16 posti dà il ritmo misurato, dice tre
    volte tanti nella prima ora. La fine non si sposta: 722 comuni di Maggioli stanno su un solo server, e a tre per volta sono circa 19 ore di lettura.
 
+   *Misurato il 25 dicembre 2026, nel terzo giro:* 481 comuni letti bene nella prima ora, contro i 187 del giro prima: 2,6 volte tanti. Lo stesso giro ha mostrato
+   uno spreco: in un controllo dei link durato 36 minuti, gli ultimi 28 sono serviti per 8 siti. Ora un controllo finisce 5 minuti dopo che restano solo 8 siti, e
+   quello che manca passa per primo la volta dopo.
+
    Più memoria a SQLite, un'altra regolazione della memoria del programma e una compilazione per velocità non hanno cambiato un salvataggio (38 secondi): non tenute.
 
    Resta: l'orario della Toscana, 6 minuti e mezzo di download ogni settimana durante i quali non va avanti altro.

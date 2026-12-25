@@ -71,6 +71,7 @@ public static class LaneQueue
 /// The end of a step, when only slow providers are left. On the night of 25 December 2026 one provider that took 20 seconds
 /// for each answer made an update last almost 4 hours, with everything else done. Now, once nothing but slow providers is left,
 /// the step goes on for a little while and closes: their items are still due, and come first in the next update.
+/// Where <see cref="Few"/> is set the same goes for the last few items, whoever they are: once a handful of sites kept a check of links going for 28 minutes after all the others.
 /// </summary>
 /// <param name="isSlow">Whether an item belongs to a slow provider (<see cref="Providers.IsSlow"/>).</param>
 /// <param name="patience">How long to go on once only slow items are left.</param>
@@ -86,9 +87,12 @@ public sealed class SlowTail<T>(Func<T, bool> isSlow, TimeSpan patience, Func<Da
     /// <summary>How often to look, when no item ends in the meantime.</summary>
     public TimeSpan LookEvery { get; init; } = TimeSpan.FromSeconds(10);
 
+    /// <summary>So many items left, or fewer, are a tail even if their providers are not slow; 0: only the slow ones are.</summary>
+    public int Few { get; init; }
+
     internal void Look(IEnumerable<T> left)
     {
-        if (!left.All(isSlow))
+        if (left.Where(item => !isSlow(item)).Skip(Few).Any())
         {
             _aloneSince = null;
             return;

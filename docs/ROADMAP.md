@@ -317,6 +317,10 @@ figures to watch and a list of things to try, one at a time.
    12; a supplier still gets three requests at once at most. On the real queue the simulation, which gives the measured pace for 16 places, says three times as
    many in the first hour. The end does not move: 722 municipalities of Maggioli are on one server, and at three at once they take about 19 hours of reading.
 
+   *Measured on 25 December 2026, in the third update:* 481 municipalities read well in the first hour, against 187 in the update before: 2.6 times as many. The same update
+   showed a waste: of a check of links that lasted 36 minutes, the last 28 went on for 8 sites. Now a check ends 5 minutes after only 8 sites are left, and
+   what they still have comes first the next time.
+
    More memory for SQLite, another setting of the memory of the program and a build for speed made no difference on a save (38 seconds): not kept.
 
    Left: Tuscany's timetable, 6 and a half minutes of download every week during which nothing else goes on.

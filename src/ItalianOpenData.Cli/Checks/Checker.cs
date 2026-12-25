@@ -175,6 +175,9 @@ public sealed class Checker
         return same < maxAge ? maxAge : same < longest ? same : longest;
     }
 
+    /// <summary>With so many sites left the check is about to end: what they still have comes first the next time.</summary>
+    private const int FewHosts = 8;
+
     public async Task<CheckResult> RunAsync(Repository repository, StateFile previous, CancellationToken cancellationToken)
     {
         var startedAt = _clock();
@@ -197,7 +200,7 @@ public sealed class Checker
             .ToList();
 
         var tail = _options.SlowPatience is { } patience
-            ? new SlowTail<IGrouping<string, string>>(host => _providers.IsSlow(new Uri(host.Key)), patience, _clock)
+            ? new SlowTail<IGrouping<string, string>>(host => _providers.IsSlow(new Uri(host.Key)), patience, _clock) { Few = FewHosts }
             : null;
         var checkedHosts = await LaneQueue.RunAsync(
             byHost,
