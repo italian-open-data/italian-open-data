@@ -159,7 +159,8 @@ The national source is nearly always the better one: it is opened once and cover
 | Public contracts (C05) | ANAC; for the large ones, the [EU tender journal](https://docs.ted.europa.eu/api/latest/search.html) (TED) | ANAC no. **TED done**, with no key: 6,066 calls and results in a year, in 1,188 municipalities. Only contracts above the European thresholds |
 | Streets and house numbers | Revenue Agency (ANNCSU) | No, 403 from here |
 | Facilities (B04), events (B07) | Each municipality | **Built on 25 December** (`iod services`): the home page links them, see below |
-| Parking, traffic zones, Wi-Fi, markets (B05, B08, B09) | Each municipality, in its own way | No common place found yet |
+| Traffic zones (B05) and markets (B09) | Ministry of Transport; Lombardy Region | **Found on 25 December**: traffic zones in all Italy, markets in Lombardy, see below |
+| Parking (B05) and Wi-Fi (B08) | Each municipality, in its own way; for Wi-Fi also some regions | No national source that answers, see below |
 | Defibrillators (B06) | The emergency service of each region | **Tried on 25 December**: open in few places, see below |
 | Buses in real time (B02) | Transport operators | **Tried on 25 December**: Rome and Bari answer, see below |
 
@@ -209,6 +210,25 @@ only counts could be kept.
 have taken a month to pass everywhere. The home page is opened once more the first time, then only if a link is missing or broken. Trial in the
 provinces of Forlì-Cesena, Bari and Vercelli: of 94 municipalities read, places in 81 and events in 34 (in 44 the page is empty, in 7 a program cannot
 tell what is on it, 7 sites want a password).
+
+### Traffic zones, markets, Wi-Fi, parking: two good sources, a partial one, none
+
+Tried on 25 December 2026, official sources only and only where robots.txt allows it.
+
+| Data | Source | What there is | Worth it? |
+|---|---|---|---|
+| Limited traffic zones | [Ministry of Transport](https://www.mit.gov.it/normativa/autorizzazioni-per-le-zone-traffico-limitato-ztl-ai-comuni), a PDF with a line per municipality, new every January | 572 municipalities allowed to control the zone with cameras (27 January 2026); 558 recognised by the name as it is, the other 14 to be fixed | **Yes**: all Italy, 40 KB |
+| Markets | [Lombardy Region](https://www.dati.lombardia.it/d/68zx-njaw), open data (CC0), updated on 22 December 2026 | 1,425 markets in 1,000 municipalities of 1,501, with place, day and hours | **Yes**, saying that it is Lombardy only |
+| Markets | Emilia-Romagna | Only a report with the totals; the search for people is closed to programs | No |
+| Markets | [Veneto](https://www.regione.veneto.it/web/attivita-produttive/al-dettaglio-su-aree-pubbliche) | A calendar in PDF every year: robots.txt forbids the documents | No |
+| Wi-Fi | [Friuli-Venezia Giulia](https://www.dati.friuliveneziagiulia.it/d/53ur-f9mj), open data (IODL 2.0) | 749 hotspots in at least 156 municipalities; about 220 are marked as faulty | To be weighed: a small region |
+| Wi-Fi | Provinces of Trento and Bolzano | 254 hotspots, still at 2016; 22 hotspots | No |
+| Wi-Fi | [Piazza Wifi Italia](https://wifi.italia.it), Umbria | They should have open data, but close our connection | To be tried again |
+| Wi-Fi | [WiFi4EU](https://digital-strategy.ec.europa.eu/en/library/wifi4eu-networks-maps), European Commission | Maps in PDF of 2022, with dots | No |
+| Parking | Open data portals: Lombardy, Trento, Lecce | A list per municipality, about 50 in Lombardy, nearly all still at 2021 | No |
+
+To be in the list of the traffic zones means being allowed to use cameras: a municipality that is not there can have a zone watched by its police. A
+municipality outside Lombardy does not have "no market": we do not know. The site must say both. We would keep how many there are and the link, not the lists.
 
 ### Buses in real time: Rome, Bari and perhaps Turin
 
