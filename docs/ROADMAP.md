@@ -58,7 +58,7 @@ publishes it, its format, license and date. A file may be opened to learn what i
 3. Lines with all their stops in one municipality are told from the ones that pass through: 236 municipalities have some.
 4. **On the site since 2026-12-24**: the page of each municipality says who publishes the timetable, the stops, the
    lines, until when it is valid and the official link; “Buses”, under the local services, opens the file.
-5. Then real time (GTFS-Realtime), where the operator publishes it.
+5. Then real time (GTFS-Realtime), where the operator publishes it. *First look on 25 December 2026* ([study](DATA-STUDY.md)): Rome and Bari work.
 
 **Decided on 2026-12-23: official sources only, for now**: feeds published by the operator, the municipality or the
 region. A feed reworked by others is not indexed, even where it is the only one.

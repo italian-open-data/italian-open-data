@@ -153,10 +153,45 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Progetti finanziati, PNRR (C06) | OpenCoesione, Italia Domani | No, rispondono 403 da qui |
 | Strade e numeri civici | Agenzia delle entrate (ANNCSU) | No, risponde 403 da qui |
 | Strutture comunali, parcheggi, ZTL, Wi-Fi, eventi, mercati (B04, B05, B07–B09) | Il singolo comune, ognuno a modo suo | Da studiare: è il gruppo più costoso |
-| Defibrillatori (B06) | Il 118 di ogni regione | Da cercare regione per regione |
+| Defibrillatori (B06) | Il 118 di ogni regione | **Provato il 25 dicembre**: aperti in pochi posti, vedi sotto |
+| Autobus in tempo reale (B02) | Aziende di trasporto | **Provato il 25 dicembre**: Roma e Bari rispondono, vedi sotto |
 
 "403 da qui" vuol dire che il sito rifiuta questo ambiente: i server di GitHub potrebbero avere un'altra risposta. Non
 aggiriamo nessun rifiuto.
+
+### Defibrillatori: le regioni li hanno tutti, quasi nessuna li apre
+
+Chi ha un defibrillatore deve comunicarlo al 118 della zona
+([legge 116/2021, art. 6](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-08-04;116)), quindi ogni regione dovrebbe avere l'elenco.
+La legge non dice che va pubblicato. Che cosa trova un programma (25 dicembre 2026, primo sguardo):
+
+| Dove | Che cosa c'è | Un programma può leggerlo? |
+|---|---|---|
+| Provincia di Bolzano | [Dati aperti](https://data.civis.bz.it/dataset/collocazione-defibrillatori) della protezione civile: 381 | **Sì** |
+| Emilia-Romagna | [Registro regionale](https://opendata.comune.bologna.it/explore/dataset/progetto-dae/), CC BY 4.0, sul portale di Bologna | No: il robots.txt vieta l'API e i download. Solo la parte di [Ferrara](https://dati.comune.fe.it/dataset/dae) è aperta altrove: 280 |
+| Trento e 5 comuni pugliesi (Lecce, Martina Franca, Crispiano, Palagianello, Specchia) | Un elenco ciascuno | **Sì** |
+| Lombardia | [Una mappa per le persone](https://www.areu.lombardia.it/web/home/mappa-dae-lombardia); come dati solo Desio (2017) e Lissone (2018) | Non come dati |
+| Sardegna | [Una ricerca per le persone](https://registrodae.areus.sardegna.it/) | Non come dati |
+| Lazio | Il registro è dietro un accesso riservato | No |
+| Friuli-Venezia Giulia | Nulla nel portale dei dati aperti | No |
+| Calabria, Liguria, Basilicata, Piemonte, Umbria, Marche, Abruzzo, Sicilia | Portale in manutenzione, in errore o che non risponde da qui | Da riprovare |
+| Valle d'Aosta, Veneto, Toscana, Campania, Molise | Non ancora trovato | Da cercare |
+
+Un lettore oggi coprirebbe i 116 comuni di Bolzano e pochi altri. La strada è una lettera, non il codice: chiedere a Emilia-Romagna e
+Bologna di far entrare i programmi (i dati sono già aperti) e alle altre regioni di pubblicare l'elenco che la legge fa loro tenere.
+Terremmo solo quanti ce ne sono in ogni comune e il link: negli elenchi ci sono anche numeri di telefono.
+
+### Autobus in tempo reale: Roma, Bari e forse Torino
+
+| Azienda | Che cosa pubblica | Provato il 25 dicembre |
+|---|---|---|
+| [Roma Servizi per la Mobilità](https://romamobilita.it/sistemi-e-tecnologie/open-data/) | GTFS-RT: posizioni, ritardi, avvisi | **Funziona**: 570 mezzi, di 20 secondi prima |
+| [AMTAB Bari](https://www.amtab.it/it/openmobilitydata) | GTFS-RT in JSON: posizioni, ritardi | **Funziona**: posizioni dello stesso minuto |
+| [GTT Torino](https://aperto.comune.torino.it/dataset/feed-gtfs-real-time-trasporti-gtt) | GTFS-RT: posizioni, ritardi, avvisi; licenza propria, segnata non commerciale | Il server non risponde da qui |
+
+Le altre aziende dell'elenco degli orari sono ancora da guardare una per una. L'indice terrebbe l'indirizzo e se il feed è vivo,
+controllato a ogni aggiornamento, non le posizioni: cambiano ogni pochi secondi e per mostrarle serve un server
+(vedi la [roadmap](ROADMAP.md)). La pagina di Bari ha portato anche al suo orario ufficiale, che all'indice mancava: 4 comuni.
 
 ## Ordine proposto
 

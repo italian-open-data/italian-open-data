@@ -107,6 +107,11 @@ feeds:
     address: https://www.anm.it/google/google-transit.zip
     publisher: ANM, Azienda Napoletana Mobilità
     publisher_type: operator
+  - id: amtab-bari
+    address: https://www.amtabservizio.it/gtfs/google_transit.zip
+    publisher: AMTAB Bari
+    publisher_type: operator
+    landing_page: https://www.amtab.it/it/openmobilitydata
   - id: stc-cerignola
     address: https://raw.githubusercontent.com/Comune-di-Cerignola/trasporti-gtfs/main/Cerignola_static_gtfs.zip
     publisher: Comune di Cerignola

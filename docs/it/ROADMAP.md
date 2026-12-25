@@ -58,7 +58,7 @@ pubblica, il formato, la licenza e la data. Un file si può aprire per capire ch
 3. Le linee con tutte le fermate in un solo comune sono distinte da quelle di passaggio: ne hanno 236 comuni.
 4. **Sul sito dal 2026-12-24**: nella pagina di ogni comune chi pubblica l'orario, le fermate, le linee, fino a quando vale
    e il link ufficiale; «Autobus», tra i servizi locali, apre il file.
-5. Poi il tempo reale (GTFS-Realtime), dove l'azienda lo pubblica.
+5. Poi il tempo reale (GTFS-Realtime), dove l'azienda lo pubblica. *Primo sguardo il 25 dicembre 2026* ([studio](STUDIO-DATI.md)): Roma e Bari funzionano.
 
 **Deciso il 2026-12-23: per ora solo fonti ufficiali**, cioè feed pubblicati dall'azienda, dal comune o dalla
 regione. Un feed rielaborato da altri non si indicizza, nemmeno dove è l'unico.

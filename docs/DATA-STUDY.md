@@ -154,10 +154,45 @@ The national source is nearly always the better one: it is opened once and cover
 | Funded projects, recovery plan (C06) | OpenCoesione, Italia Domani | No, 403 from here |
 | Streets and house numbers | Revenue Agency (ANNCSU) | No, 403 from here |
 | Municipal facilities, parking, traffic zones, Wi-Fi, events, markets (B04, B05, B07–B09) | Each municipality, in its own way | To be studied: the most expensive group |
-| Defibrillators (B06) | The emergency service of each region | To look for region by region |
+| Defibrillators (B06) | The emergency service of each region | **Tried on 25 December**: open in few places, see below |
+| Buses in real time (B02) | Transport operators | **Tried on 25 December**: Rome and Bari answer, see below |
 
 "403 from here" means the site refuses this environment: GitHub's servers may get another answer. We never work around a
 refusal.
+
+### Defibrillators: the regions have them all, almost none opens them
+
+Whoever has a defibrillator must report it to the emergency service of its area
+([law 116/2021, art. 6](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-08-04;116)), so every region should have the list.
+The law does not say it must be published. What a program finds (25 December 2026, first look):
+
+| Where | What there is | Can a program read it? |
+|---|---|---|
+| Province of Bolzano | [Open data](https://data.civis.bz.it/dataset/collocazione-defibrillatori) of the civil protection: 381 | **Yes** |
+| Emilia-Romagna | [Regional register](https://opendata.comune.bologna.it/explore/dataset/progetto-dae/), CC BY 4.0, on the portal of Bologna | No: its robots.txt forbids the API and the downloads. Only the part of [Ferrara](https://dati.comune.fe.it/dataset/dae) is open elsewhere: 280 |
+| Trento, and 5 municipalities of Apulia (Lecce, Martina Franca, Crispiano, Palagianello, Specchia) | One list each | **Yes** |
+| Lombardy | [A map for people](https://www.areu.lombardia.it/web/home/mappa-dae-lombardia); as data only Desio (2017) and Lissone (2018) | Not as data |
+| Sardinia | [A search for people](https://registrodae.areus.sardegna.it/) | Not as data |
+| Lazio | The register is behind a login | No |
+| Friuli-Venezia Giulia | Nothing in the open data portal | No |
+| Calabria, Liguria, Basilicata, Piedmont, Umbria, Marche, Abruzzo, Sicily | Portal under maintenance, in error or not answering from here | To be tried again |
+| Aosta Valley, Veneto, Tuscany, Campania, Molise | Not found yet | To be looked for |
+
+A reader today would cover the 116 municipalities of Bolzano and a handful of others. The way forward is a letter, not code: ask Emilia-Romagna
+and Bologna to let programs in (the data are already open), and the other regions to publish the list the law makes them keep.
+We would keep only how many there are in each municipality and the link: the lists also hold phone numbers.
+
+### Buses in real time: Rome, Bari and perhaps Turin
+
+| Operator | What it publishes | Tried on 25 December |
+|---|---|---|
+| [Roma Servizi per la Mobilità](https://romamobilita.it/sistemi-e-tecnologie/open-data/) | GTFS-RT: positions, delays, alerts | **It works**: 570 vehicles, 20 seconds old |
+| [AMTAB Bari](https://www.amtab.it/it/openmobilitydata) | GTFS-RT as JSON: positions, delays | **It works**: positions of the same minute |
+| [GTT Turin](https://aperto.comune.torino.it/dataset/feed-gtfs-real-time-trasporti-gtt) | GTFS-RT: positions, delays, alerts; its own licence, marked non-commercial | The server does not answer from here |
+
+The other operators of the timetable list are still to be asked one by one. The index would keep the address and whether the feed is
+alive, looked at with each update, not the positions: those change every few seconds, and showing them needs a server
+(see the [roadmap](ROADMAP.md)). The page of Bari also led to its official timetable, which the index lacked: 4 municipalities.
 
 ## Proposed order
 
