@@ -307,6 +307,12 @@ figures to watch and a list of things to try, one at a time.
    The same day: a municipality read before a dataset was added is read again without waiting for its 30 days. The 23 datasets added on
    24 December had been looked for in fewer than 100 municipalities, and the others were due from 16 January.
 
+   *Fourth part done on 25 December 2026.* In the first update of the second reading of Italy, 199 municipalities were read in 69 minutes: each search now looks for 35
+   datasets instead of 12, so per dataset it goes about as fast as before. But 16 places in all were too few: the first five or six suppliers in line, three
+   municipalities each, held them all, and hundreds of municipalities of free suppliers waited. Now the places are 48, and 32 for the links instead of
+   12; a supplier still gets three requests at once at most. On the real queue the simulation, which gives the measured pace for 16 places, says three times as
+   many in the first hour. The end does not move: 722 municipalities of Maggioli are on one server, and at three at once they take about 19 hours of reading.
+
    More memory for SQLite, another setting of the memory of the program and a build for speed made no difference on a save (38 seconds): not kept.
 
    Left: Tuscany's timetable, 6 and a half minutes of download every week during which nothing else goes on.

@@ -309,6 +309,12 @@ data di fine, ma numeri da tenere d'occhio e una lista di cose da provare, una a
    Lo stesso giorno: un comune letto prima che un dato fosse aggiunto si rilegge senza aspettare i 30 giorni. I 23 dati aggiunti il 24
    dicembre erano stati cercati in meno di 100 comuni, e per gli altri il turno arrivava dal 16 gennaio.
 
+   *Quarta parte fatta il 25 dicembre 2026.* Nel primo aggiornamento della seconda lettura dell'Italia si sono letti 199 comuni in 69 minuti: ogni ricerca ora cerca 35
+   dati invece di 12, quindi per dato va più o meno come prima. Ma 16 posti in tutto erano pochi: i primi cinque o sei fornitori in coda, tre
+   comuni ciascuno, li tenevano tutti, e centinaia di comuni di fornitori liberi aspettavano. Ora i posti sono 48, e 32 per i link invece di
+   12; un fornitore riceve sempre al massimo tre richieste insieme. Sulla coda vera la simulazione, che con 16 posti dà il ritmo misurato, dice tre
+   volte tanti nella prima ora. La fine non si sposta: 722 comuni di Maggioli stanno su un solo server, e a tre per volta sono circa 19 ore di lettura.
+
    Più memoria a SQLite, un'altra regolazione della memoria del programma e una compilazione per velocità non hanno cambiato un salvataggio (38 secondi): non tenute.
 
    Resta: l'orario della Toscana, 6 minuti e mezzo di download ogni settimana durante i quali non va avanti altro.

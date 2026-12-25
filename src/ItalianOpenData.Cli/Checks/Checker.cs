@@ -15,8 +15,9 @@ public sealed class CheckOptions
 
     public TimeSpan DelayPerHost { get; init; } = TimeSpan.FromSeconds(2);
 
-    /// <summary>Hosts visited at once, all providers together: how many of one provider is decided by <see cref="Providers"/>.</summary>
-    public int MaxParallelHosts { get; init; } = 12;
+    /// <summary>Hosts visited at once, all providers together: how many of one provider is decided by <see cref="Providers"/>.
+    /// Enough that the first providers in line do not hold every place.</summary>
+    public int MaxParallelHosts { get; init; } = 32;
 
     public TimeSpan Timeout { get; init; } = TimeSpan.FromSeconds(30);
 

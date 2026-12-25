@@ -24,8 +24,9 @@ public sealed class DiscoveryOptions
     /// <summary>Publications without a period in the title whose files are opened to find the periods in their names.</summary>
     public int MaxUnperiodisedItems { get; init; } = 3;
 
-    /// <summary>Municipalities read at once, all providers together: how many of one provider is decided by <see cref="Web.Providers"/>.</summary>
-    public int MaxParallel { get; init; } = 16;
+    /// <summary>Municipalities read at once, all providers together: how many of one provider is decided by <see cref="Web.Providers"/>.
+    /// With 16 the first five or six providers in line held every place, and the others, free, waited behind them.</summary>
+    public int MaxParallel { get; init; } = 48;
 
     /// <summary>How long to go on once only slow providers are left (<see cref="SlowTail{T}"/>); null: until the end.</summary>
     public TimeSpan? SlowPatience { get; init; }
