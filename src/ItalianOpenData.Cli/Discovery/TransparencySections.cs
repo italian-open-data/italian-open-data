@@ -49,7 +49,7 @@ public sealed class SectionTarget
     public bool AcceptsFile(string title, DiscoveredDocument document, int filesOfPublication)
     {
         var name = Words(document.Name);
-        if (PersonalPapers.Is(name))
+        if (PersonalPapers.Is(name) || PersonalPapers.IsAddress(document.Url))
         {
             return false;
         }
@@ -61,7 +61,7 @@ public sealed class SectionTarget
 
         var path = document.Url.Split('?', '#')[0];
         var leaf = Words(Uri.UnescapeDataString(path[(path.LastIndexOf('/') + 1)..]));
-        if (PersonalPapers.Is(leaf) || (Exclude is not null && (Exclude.IsMatch(name) || Exclude.IsMatch(leaf))))
+        if (Exclude is not null && (Exclude.IsMatch(name) || Exclude.IsMatch(leaf)))
         {
             return false;
         }

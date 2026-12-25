@@ -128,6 +128,12 @@ public sealed class IndexData
             PersonalPapers.RemoveFrom(municipality);
         }
 
+        if (Repository.Municipalities.Select(PersonalPapers.RemoveFrom).ToList() is var clean && !clean.SequenceEqual(Repository.Municipalities))
+        {
+            Repository = new Repository { Root = Repository.Root, Catalog = Repository.Catalog, Municipalities = clean };
+            Changed = true;
+        }
+
         // Without the folder nobody can tell a correction that was removed from one that is not here.
         if (Directory.Exists(Path.Combine(root, Corrections.Folder)))
         {

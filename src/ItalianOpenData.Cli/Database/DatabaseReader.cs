@@ -64,7 +64,7 @@ public static class DatabaseReader
         }
 
         var records = new Dictionary<string, Dictionary<string, DatasetRecord>>(StringComparer.Ordinal);
-        foreach (var r in Rows(connection, "SELECT istat_code, dataset_id, origin, status, holder, landing_page, license, documented, verified_by, verified_on, notes FROM record"))
+        foreach (var r in Rows(connection, $"SELECT istat_code, dataset_id, origin, status, holder, landing_page, license, documented, verified_by, verified_on, notes, {(HasColumn(connection, "record", "held_since") ? "held_since" : "NULL")} FROM record"))
         {
             var (istat, id) = (r.Text(0), r.Text(1));
             if (catalog.Dataset(id) is null)
@@ -91,6 +91,7 @@ public static class DatabaseReader
                 Editions = Editions(listed.Where(f => f.Publisher is null)),
                 OtherSources = listed.Where(f => f.Publisher is not null).Select(f => new OtherSource(f.Publisher!, f.Url!, f.Format)).ToList(),
                 Curation = new Curation(verifiedBy, verifiedOn, r.TextOrNull(10)),
+                HeldSince = r.TimeOrNull(11),
                 File = r.Text(2) == "program" ? $"{istat}/{id}" : $"{Corrections.Folder}/{istat}.yaml {id}",
             };
         }

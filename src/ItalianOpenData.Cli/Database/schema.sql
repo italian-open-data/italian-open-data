@@ -186,6 +186,7 @@ CREATE TABLE record (
   verified_by  TEXT,                            -- a GitHub handle; null for the program, or if not signed
   verified_on  TEXT,
   notes        TEXT,
+  held_since   TEXT,                            -- the first reading that found less than the record lists: it stays until a second one says the same
   PRIMARY KEY (istat_code, dataset_id)
 ) WITHOUT ROWID;
 

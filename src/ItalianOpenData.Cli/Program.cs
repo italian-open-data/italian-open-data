@@ -664,17 +664,19 @@ async Task<int> RunDiscover(IndexData index)
             now)
         : candidates;
 
-    // Then those read before a dataset was added, the oldest reading first.
+    // Then those read before a dataset was added, or with a record that waits for a second reading, the oldest reading first.
     if (MaxAge() is not null && istat is null)
     {
         var due = selected.Select(e => e.IstatCode).ToHashSet(StringComparer.Ordinal);
+        var entries = index.Repository.Municipalities.ToDictionary(m => m.Info.IstatCode, StringComparer.Ordinal);
         var incomplete = candidates
-            .Where(e => !due.Contains(e.IstatCode) && previousDiscoveries.GetValueOrDefault(e.IstatCode) is { } previous && discoverer.MissesDatasets(previous))
+            .Where(e => !due.Contains(e.IstatCode) && previousDiscoveries.GetValueOrDefault(e.IstatCode) is { Problem: null } previous
+                && (discoverer.MissesDatasets(previous) || (entries.TryGetValue(e.IstatCode, out var entry) && DiscoveryApplier.AwaitsSecondReading(entry, previous, now))))
             .OrderBy(e => previousDiscoveries[e.IstatCode].DiscoveredAt)
             .ToList();
         if (incomplete.Count > 0)
         {
-            Console.WriteLine($"discover: {incomplete.Count} municipalities read before the last datasets were added: read again now");
+            Console.WriteLine($"discover: {incomplete.Count} municipalities read before the last datasets were added, or with a reading to confirm: read again now");
             selected = [.. selected, .. incomplete];
         }
     }
@@ -878,7 +880,7 @@ int RunApply(IndexData index)
     }
 
     index.Repository = result.Repository;
-    index.Changed |= result.Written > 0;
+    index.Changed |= result.Written + result.Doubts > 0;
     Console.WriteLine($"apply: {result.Written} records written from discoveries, {result.Kept} kept (verified by a person), {result.Held.Count} held (the new reading found less), {result.NewerThanReviewed.Count} reviewed records with a newer edition to add by hand");
     return 0;
 }

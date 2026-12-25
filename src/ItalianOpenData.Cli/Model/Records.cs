@@ -125,8 +125,30 @@ public sealed class DatasetRecord
 
     public Curation? Curation { get; init; }
 
+    /// <summary>
+    /// Records of the program: the reading that first found less than the record lists. The record stays until another reading
+    /// says the same (<see cref="Discovery.DiscoveryApplier"/>); null when nothing is in doubt.
+    /// </summary>
+    public DateTimeOffset? HeldSince { get; init; }
+
     /// <summary>Repository-relative path of the file, for messages and reports.</summary>
     public required string File { get; init; }
+
+    /// <summary>The same record with these editions and this doubt.</summary>
+    public DatasetRecord With(IReadOnlyList<Edition> editions, DateTimeOffset? heldSince) => new()
+    {
+        Expected = Expected,
+        Status = Status,
+        Holder = Holder,
+        LandingPage = LandingPage,
+        License = License,
+        Documented = Documented,
+        Editions = editions,
+        OtherSources = OtherSources,
+        Curation = Curation,
+        HeldSince = heldSince,
+        File = File,
+    };
 }
 
 public sealed class Edition

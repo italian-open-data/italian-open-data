@@ -145,7 +145,7 @@ dove serve. Il programma costruisce il database da quel file, quindi i due non p
 | `discovery`, `finding` | L'ultima scoperta di ogni comune, e com'è andata per ogni dato |
 | `edition`, `publication`, `document` | I periodi trovati, le pubblicazioni e i loro file |
 | `url` | Ogni indirizzo, scritto una volta sola |
-| `record`, `record_file` | Le schede: ciò che dice l'indice, correzioni comprese, e i file da controllare |
+| `record`, `record_file` | Le schede: ciò che dice l'indice, correzioni comprese, e i file da controllare. `held_since`: una lettura ha trovato meno di quanto la scheda elenca; la scheda resta finché una seconda lettura, almeno un giorno dopo, dice lo stesso |
 | `link` | L'ultimo controllo di ogni link |
 | `transit_feed`, `transit_service` | Gli orari ufficiali degli autobus, e che cosa ognuno ha in ogni comune |
 | `national_source`, `national_count` | Gli elenchi nazionali, e che cosa ha ognuno in ogni comune: quanti abitanti, farmacie e scuole, di chi sono i dati sui rifiuti, quando ha votato, l'ultima relazione sulle multe |

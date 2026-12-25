@@ -146,7 +146,7 @@ comment on every table that needs one. The program builds the database from that
 | `discovery`, `finding` | The last discovery of each municipality, and how it went for each dataset |
 | `edition`, `publication`, `document` | The periods found, the publications and their files |
 | `url` | Every address, written once |
-| `record`, `record_file` | The records: what the index says, corrections included, and the files to check |
+| `record`, `record_file` | The records: what the index says, corrections included, and the files to check. `held_since`: a reading found less than the record lists; it stays until a second reading, a day later or more, says the same |
 | `link` | The last check of each link |
 | `transit_feed`, `transit_service` | The official bus timetables, and what each has in each municipality |
 | `national_source`, `national_count` | The national lists, and what each has in each municipality: how many residents, pharmacies and schools, whose the waste figures are, when it last voted, the last report on traffic fines |

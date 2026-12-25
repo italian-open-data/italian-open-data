@@ -1,4 +1,5 @@
 using ItalianOpenData.Discovery;
+using ItalianOpenData.Model;
 
 namespace ItalianOpenData.Tests;
 
@@ -18,7 +19,46 @@ public class PersonalPapersTests
     [InlineData("Denominazione e nominativi degli uffici", false)]
     [InlineData("Dott. n. 5 del 2025", false)]
     [InlineData("Piano di Governo del Territorio", false)]
+    [InlineData("Permesso di costruire RSSMRA80A01H501U-01022024-1200.pdf", true)]
+    [InlineData("Convenzione urbanistica con i Sigg. Rossi e Bianchi", true)]
+    [InlineData("Variante richiedente: Rossi Mario", true)]
+    [InlineData("Piano di lottizzazione eredi Rossi", true)]
+    [InlineData("Permesso in deroga ditta Rossi Mario 2023", true)]
+    [InlineData("Accordo pubblico privato ditta Rossi S.r.l. 2023", false)]
+    [InlineData("Convenzione ditta ROSSI E FIGLI SPA", false)]
+    [InlineData("Elenco delle ditte da espropriare", false)]
+    [InlineData("Modulo per i richiedenti", false)]
     public void Recognises_papers_about_one_person(string title, bool expected) => Assert.Equal(expected, PersonalPapers.Is(title));
+
+    [Fact]
+    public void Records_of_the_program_lose_the_files_about_people()
+    {
+        const string Paper = "https://e.org/f/Curriculum%20vitae%20Rossi.pdf?x=1", File = "https://e.org/f/dotazione-2024.pdf";
+        static DatasetRecord Record(string id, string by, params (string, string, string)[] files) =>
+            new() { Expected = id, Status = DatasetStatus.Published, File = "", Editions = Fixtures.Published(id, null, false, files).Editions, Curation = new Curation(by, null, null) };
+        var entry = Fixtures.Entry(
+            Fixtures.Municipality(),
+            Record("A06", DiscoveryApplier.MachineCurator, ("2024", File, "PDF"), ("2023", Paper, "PDF")),
+            Record("A10", DiscoveryApplier.MachineCurator, ("2024", Paper, "PDF")),
+            Record("A11", "@someone", ("2024", Paper, "PDF")));
+
+        var left = PersonalPapers.RemoveFrom(entry);
+
+        Assert.Equal(["A06", "A11"], left.Datasets.Keys.Order());
+        Assert.Equal(File, Assert.Single(Assert.Single(left.Datasets["A06"].Editions).Distributions).Url);
+        Assert.Same(left, PersonalPapers.RemoveFrom(left));
+    }
+
+    [Fact]
+    public void A_file_is_known_by_its_address_too()
+    {
+        var item = new DiscoveredItem { Title = "Piano di recupero 2024", Documents = [new("https://e.org/f/RSSMRA80A01H501U-01022024.pdf", "Tavola 1", "PDF"), new("https://e.org/f/tavola-2.pdf", "Tavola 2", "PDF")] };
+        var dataset = new DatasetDiscovery { Dataset = "A10", Outcome = "found", Editions = [new() { Period = "current", ItemCount = 1, Items = [item] }] };
+
+        PersonalPapers.RemoveFrom(new MunicipalityDiscovery { IstatCode = "110099", Name = "Esempio", Platform = "x", Datasets = [dataset] });
+
+        Assert.Equal("Tavola 2", Assert.Single(Assert.Single(Assert.Single(dataset.Editions).Items).Documents).Name);
+    }
 
     [Fact]
     public void Papers_found_before_the_rule_are_dropped()

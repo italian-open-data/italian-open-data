@@ -222,7 +222,7 @@ jobs:
           git push || { git pull --rebase && git push; }
 
       # One issue, kept up to date, rather than one a run: the same held record is found again at every run
-      # until a person looks at it. The issue is edited only when the list changes.
+      # until a second reading, a day later, says the same. The issue is edited only when the list changes.
       - name: List the records a person should look at
         if: github.ref == 'refs/heads/main'
         env:
@@ -245,7 +245,7 @@ jobs:
           {
             echo "The update left these records as they were. Look at each and, if it is wrong, write what you found in \`corrections/<ISTAT code>.yaml\` (see [CONTRIBUTING.md]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/main/CONTRIBUTING.md)):"
             echo
-            echo "- **held**: the new reading found less than the record lists (a page that failed for a moment, or a section that moved);"
+            echo "- **held**: the new reading found less than the record lists (a page that failed for a moment, or a section that moved): if a second reading, a day later or more, says the same, the record follows it by itself;"
             echo "- **newer edition**: a record reviewed by a person, for which a newer period is now published."
             echo
             echo '```'

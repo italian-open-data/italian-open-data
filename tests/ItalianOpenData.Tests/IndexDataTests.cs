@@ -216,9 +216,50 @@ public sealed class IndexDataTests : IDisposable
         Assert.Equal(["071021 Cerignola: the municipality is not in the index"], result.Skipped);
 
         // The same findings again write nothing; a reading that finds less is held.
-        Assert.Equal(0, DiscoveryApplier.Apply(result.Repository, [discovery], Sections()).Written);
+        Assert.Equal((0, 0), DiscoveryApplier.Apply(result.Repository, [discovery], Sections()) is var again ? (again.Written, again.Doubts) : default);
         var held = DiscoveryApplier.Apply(result.Repository, [Discovery("2025")], Sections());
-        Assert.Equal((0, "071020 Cerignola, A01: the new reading goes up to 2025, the record lists up to 2026: kept until a person looks"), (held.Written, Assert.Single(held.Held)));
+        Assert.Equal((0, "071020 Cerignola, A01: the new reading goes up to 2025, the record lists up to 2026: kept until another reading says the same"), (held.Written, Assert.Single(held.Held)));
+    }
+
+    [Theory]
+    [InlineData("2025", 24, "found", null, "2025", false)] // the same on another day: it is so
+    [InlineData("2025", 1, "found", null, "2026", true)] // too soon: perhaps the same moment
+    [InlineData("2026", 24, "found", null, "2026", false)] // it is back: no doubt left
+    [InlineData("2025", 24, "section_unreadable", "the section page could not be downloaded: HTTP 503", "2026", true)] // says nothing
+    [InlineData("2025", 24, "found", "a page of the section could not be read: HTTP 503", "2026", true)] // nor does half a section
+    public void A_record_that_is_held_follows_a_second_reading_that_says_the_same(string period, int hoursLater, string outcome, string? note, string listed, bool inDoubt)
+    {
+        var start = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), Program("A01", "2026", "https://e.org/26.pdf")));
+        var first = DiscoveryApplier.Apply(start, [Discovery("2025")], Sections());
+        Assert.Equal((0, 1), (first.Written, first.Doubts));
+        Assert.Equal(Now, first.Repository.Municipalities[0].Datasets["A01"].HeldSince);
+
+        var reading = Discovery(period, Now.AddHours(hoursLater));
+        reading.Datasets[0].Outcome = outcome;
+        reading.Datasets[0].Note = note;
+        var record = DiscoveryApplier.Apply(first.Repository, [reading], Sections()).Repository.Municipalities[0].Datasets["A01"];
+
+        Assert.Equal((listed, inDoubt), (record.Editions[0].Period.ToString(), record.HeldSince is not null));
+    }
+
+    [Fact]
+    public void A_year_far_in_the_future_does_not_protect_a_record()
+    {
+        var start = Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), Program("A01", "2094", "https://e.org/x.pdf")));
+
+        var result = DiscoveryApplier.Apply(start, [Discovery("2025")], Sections());
+
+        Assert.Equal((1, "2025"), (result.Written, result.Repository.Municipalities[0].Datasets["A01"].Editions[0].Period.ToString()));
+    }
+
+    [Fact]
+    public void A_record_in_doubt_is_read_again_the_day_after()
+    {
+        var entry = DiscoveryApplier.Apply(Fixtures.Repository(Fixtures.Entry(Fixtures.Municipality(), Program("A01", "2026", "https://e.org/26.pdf"))), [Discovery("2025")], Sections()).Repository.Municipalities[0];
+
+        Assert.False(DiscoveryApplier.AwaitsSecondReading(entry, Discovery("2025"), Now.AddHours(2)));
+        Assert.True(DiscoveryApplier.AwaitsSecondReading(entry, Discovery("2025"), Now.AddHours(24)));
+        Assert.False(DiscoveryApplier.AwaitsSecondReading(entry, Discovery("2025", Now.AddHours(24)), Now.AddHours(25)));
     }
 
     [Fact]

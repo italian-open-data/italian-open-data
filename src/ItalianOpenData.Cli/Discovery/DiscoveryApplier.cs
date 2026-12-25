@@ -32,15 +32,17 @@ public static partial class DiscoveryApplier
     /// <param name="Written">How many records are new or different.</param>
     /// <param name="Kept">How many records of people were left alone.</param>
     /// <param name="Held">Machine records kept because the new reading found less than they list: a page that failed for
-    /// a moment must not undo what an earlier reading found. A person decides.</param>
+    /// a moment must not undo what an earlier reading found. A second reading that says the same decides, or a person.</param>
     /// <param name="NewerThanReviewed">Records reviewed by a person (never rewritten) for which a newer period was found.</param>
-    public sealed record Result(Repository Repository, int Written, int Kept, List<string> Skipped, List<string> Held, List<string> NewerThanReviewed);
+    /// <param name="Doubts">How many records became, or are no longer, in doubt (<see cref="DatasetRecord.HeldSince"/>).</param>
+    public sealed record Result(Repository Repository, int Written, int Kept, List<string> Skipped, List<string> Held, List<string> NewerThanReviewed, int Doubts);
 
     public static Result Apply(Repository repository, IEnumerable<MunicipalityDiscovery> discoveries, TransparencySections sections)
     {
         var municipalities = repository.Municipalities.ToList();
         var position = municipalities.Select((m, i) => (m.Info.IstatCode, i)).ToDictionary(m => m.IstatCode, m => m.i, StringComparer.Ordinal);
         var (written, kept) = (0, 0);
+        var doubts = 0;
         var (skipped, held, newerThanReviewed) = (new List<string>(), new List<string>(), new List<string>());
         foreach (var discovery in discoveries)
         {
@@ -58,7 +60,7 @@ public static partial class DiscoveryApplier
 
             var municipality = municipalities[index];
             var records = new Dictionary<string, DatasetRecord>(municipality.Datasets, StringComparer.Ordinal);
-            var before = written;
+            var before = written + doubts;
             foreach (var found in discovery.Datasets)
             {
                 var expected = repository.Catalog.Dataset(found.Dataset);
@@ -82,15 +84,27 @@ public static partial class DiscoveryApplier
                     continue;
                 }
 
-                if (current is not null && Shrinks(current, latestFound) is { } why)
+                if (current is not null && Shrinks(current, latestFound) is { } why && !IsConfirmed(current, discovery, found))
                 {
                     held.Add($"{name}: {why}");
+                    if (current.HeldSince is null && WasRead(found))
+                    {
+                        records[found.Dataset] = current.With(current.Editions, discovery.DiscoveredAt);
+                        doubts++;
+                    }
+
                     continue;
                 }
 
                 var record = Record(expected, target, municipality.Info, discovery, found);
                 if (current is not null && SameButForDates(current, record))
                 {
+                    if (current.HeldSince is not null)
+                    {
+                        records[found.Dataset] = current.With(current.Editions, null); // found again: no longer in doubt
+                        doubts++;
+                    }
+
                     continue; // the same proposal found again: keep the date it was first made
                 }
 
@@ -98,14 +112,14 @@ public static partial class DiscoveryApplier
                 written++;
             }
 
-            if (written > before)
+            if (written + doubts > before)
             {
                 municipalities[index] = municipality.With(records.Values);
             }
         }
 
         return new Result(
-            new Repository { Root = repository.Root, Catalog = repository.Catalog, Municipalities = municipalities }, written, kept, skipped, held, newerThanReviewed);
+            new Repository { Root = repository.Root, Catalog = repository.Catalog, Municipalities = municipalities }, written, kept, skipped, held, newerThanReviewed, doubts);
     }
 
     /// <summary>
@@ -202,12 +216,13 @@ public static partial class DiscoveryApplier
 
     /// <summary>The latest published period a record lists.</summary>
     internal static Period? LatestPeriod(DatasetRecord record) =>
-        record.Editions.Where(e => e.Status == DatasetStatus.Published).Select(e => (Period?)e.Period).Max();
+        record.Editions.Where(e => e.Status == DatasetStatus.Published && e.Period.Year <= TitleParser.MaxYear).Select(e => (Period?)e.Period).Max();
 
     /// <summary>
     /// Why a new reading must not replace a published record, or null if it may: it finds no period at all (the section
     /// failed, emptied or moved), or its latest period is older than the record's. Either can be a page that failed for a
-    /// moment, so the record stays until a person looks.
+    /// moment, so the record stays until a second reading says the same. A period in the future ("2094", the number of an act taken
+    /// for a year by an earlier rule) protects nothing.
     /// </summary>
     internal static string? Shrinks(DatasetRecord current, Period? latestFound)
     {
@@ -219,13 +234,35 @@ public static partial class DiscoveryApplier
 
         if (latestFound is null)
         {
-            return $"the new reading found no period, the record lists up to {listed}: kept until a person looks";
+            return $"the new reading found no period, the record lists up to {listed}: kept until another reading says the same";
         }
 
         return latestFound.Value.CompareTo(listed.Value) < 0
-            ? $"the new reading goes up to {latestFound}, the record lists up to {listed}: kept until a person looks"
+            ? $"the new reading goes up to {latestFound}, the record lists up to {listed}: kept until another reading says the same"
             : null;
     }
+
+    /// <summary>Two readings this far apart do not fail for the same moment.</summary>
+    public static readonly TimeSpan BetweenReadings = TimeSpan.FromHours(20);
+
+    /// <summary>A second reading, on another day, also found less: it is so, and the record follows it.</summary>
+    private static bool IsConfirmed(DatasetRecord current, MunicipalityDiscovery discovery, DatasetDiscovery found) =>
+        current.HeldSince is { } since && discovery.DiscoveredAt >= since + BetweenReadings && WasRead(found);
+
+    /// <summary>The section answered, whatever it lists. One that could not be read says nothing against the record, however many times.</summary>
+    private static bool WasRead(DatasetDiscovery found) =>
+        found.Outcome != EnumText.ToSnake(DiscoveryOutcome.SectionUnreadable) && (found.Note is null || !FailureRegex().IsMatch(found.Note));
+
+    /// <summary>What the notes of the adapters say when a page of the section, or all of it, failed.</summary>
+    [GeneratedRegex(@"could not be (?:downloaded|read)|did not answer|stopped answering|no answer|\bHTTP \d")]
+    private static partial Regex FailureRegex();
+
+    /// <summary>
+    /// True when a record is held and the municipality was not read again since: the second reading is worth more than the wait for
+    /// its turn.
+    /// </summary>
+    public static bool AwaitsSecondReading(MunicipalityEntry municipality, MunicipalityDiscovery last, DateTimeOffset now) =>
+        municipality.Datasets.Values.Any(r => r.HeldSince is { } since && now >= since + BetweenReadings && last.DiscoveredAt < since + BetweenReadings);
 
     /// <summary>Only empty records and records the machine itself proposed may be rewritten.</summary>
     internal static bool MayReplace(DatasetRecord record) =>

@@ -333,7 +333,7 @@ public static class DatabaseBuilder
 
     private static void WriteRecords(TableFactory table, Repository repository, UrlTable urls)
     {
-        var record = table("record", "istat_code", "dataset_id", "origin", "status", "holder", "landing_page", "license", "documented", "verified_by", "verified_on", "notes");
+        var record = table("record", "istat_code", "dataset_id", "origin", "status", "holder", "landing_page", "license", "documented", "verified_by", "verified_on", "notes", "held_since");
         var file = table("record_file", "istat_code", "dataset_id", "position", "period", "status", "url_id", "declared_format", "publisher");
         foreach (var m in repository.Municipalities)
         {
@@ -344,7 +344,7 @@ public static class DatabaseBuilder
                 var program = Origin(r) == "program";
                 record.Add(
                     m.Info.IstatCode, r.Expected, Origin(r), EnumText.ToSnake(r.Status), r.Holder, r.LandingPage, r.License, r.Documented,
-                    program ? null : r.Curation?.VerifiedBy, r.Curation?.VerifiedOn, r.Curation?.Notes);
+                    program ? null : r.Curation?.VerifiedBy, r.Curation?.VerifiedOn, r.Curation?.Notes, r.HeldSince);
                 var position = 0;
                 foreach (var e in r.Editions)
                 {
