@@ -64,7 +64,7 @@ public static class Themes
     /// <summary>What does not apply, was not looked for yet (new in the catalog) is none according to a national list, or may have nothing to publish is left out: it would look like something the municipality does not publish.</summary>
     public static ThemeCount Count(Theme theme, IReadOnlyList<DatasetState> states)
     {
-        var own = theme.Counted.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed or DatasetState.MayBeNone or DatasetState.NothingRecent)).ToList();
+        var own = theme.Counted.Select(p => states[p]).Where(s => s is not (DatasetState.NotApplicable or DatasetState.NotSearched or DatasetState.NoneListed or DatasetState.MayBeNone or DatasetState.NothingRecent or DatasetState.NotInTimetables)).ToList();
         var found = own.Count(IsFound);
         var missing = own.Count(s => s == DatasetState.Missing);
         return new ThemeCount(own.Count(s => s == DatasetState.Available), own.Count, own.Count - found - missing, found > 0, missing > 0);

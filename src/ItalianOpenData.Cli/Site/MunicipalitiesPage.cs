@@ -132,6 +132,7 @@ public static class MunicipalitiesPage
             w.WriteString("none", L.T("No municipality matches these filters.", "Nessun comune corrisponde a questi filtri."));
             w.WriteString("national", L.T("national list", "elenco nazionale"));
             w.WriteString("mandatory", L.T("mandatory datasets found", "dati obbligatori trovati"));
+            w.WriteString("opens", L.T("with a file that opens", "con un file che si apre"));
             w.WriteString("tried", L.T("last try", "ultimo tentativo"));
             w.WriteString("who", L.T("who must act", "chi deve agire"));
             w.WriteString("page", Reading.Format("HTML"));
@@ -210,9 +211,11 @@ public static class MunicipalitiesPage
         const el=(tag,css,text)=>{const e=document.createElement(tag);if(css)e.className=css;if(text!==undefined)e.textContent=text;return e};
         const cell=(css,...children)=>{const td=el('td',css);td.append(...children);return td};
         const themes=D.themes.map(t=>({id:t[0],name:t[1],about:t[2],optional:t[3]==='1',places:t[4].split(',').map(Number),counted:t[5].split(',').map(Number)}));
-        // The same count as Themes.Count: "n" is looked for and not found, "/" does not apply, "0" has none in the national list, "-" was not looked for yet.
-        const tally=(r,t)=>{const s=t.counted.map(p=>r.states[p]).filter(c=>!'/-0'.includes(c)),open=s.filter(c=>c==='o').length,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length;
+        // The same count as Themes.Count: "n" is looked for and not found, "/" does not apply, "0" has none in the national list, "-" was not looked for yet, "v" and "z" may have nothing to publish, "b" is in no timetable collected.
+        const tally=(r,t)=>{const s=t.counted.map(p=>r.states[p]).filter(c=>!'/-0vzb'.includes(c)),open=s.filter(c=>c==='o').length,found=s.filter(c=>'owxpe'.includes(c)).length,missing=s.filter(c=>c==='n').length;
         return{open,total:s.length,unknown:s.length-found-missing,nothing:!found&&!missing,css:s.length&&open===s.length?'full':open?'part':found?'closed':'none'}};
+        // The same count as Reading.Open.
+        const opens=r=>Math.min(r.found,D.datasets.filter((d,p)=>d[0][0]==='A'&&r.states[p]==='o').length);
         const tile=(r,t)=>{const c=tally(r,t),b=el('button','th tile '+c.css+(t.optional?' opt':'')),i=el('i','i i-'+t.id);b.type='button';i.setAttribute('aria-hidden','true');
         b.append(i,el('b','',c.nothing?'–':t.optional?c.open:c.open+'/'+c.total));
         b.dataset.tip=t.name+': '+(c.nothing?W.unknown:(t.optional?c.open+' '+W.found:c.open+' '+W.of+' '+c.total+' '+W.open)+(c.unknown?' · '+c.unknown+' '+W.unknown:''));
@@ -226,7 +229,7 @@ public static class MunicipalitiesPage
         const line=r=>{const tr=el('tr'),a=el('a','',r.name);a.href=r.istat+'.html';const tiles=el('div','tiles');let open=null;
         for(const t of themes){const b=tile(r,t);b.addEventListener('click',()=>{const was=open;if(open){open.b.setAttribute('aria-expanded','false');open.p.remove();open=null}
         if(was?.b!==b){open={b,p:panel(r,t)};b.setAttribute('aria-expanded','true');tr.after(open.p)}tr.classList.toggle('open',!!open)});tiles.append(b)}
-        const data=cell('data',tiles);if(r.read)data.append(el('small','',r.found+' '+W.of+' '+r.expected+' '+W.mandatory));
+        const data=cell('data',tiles);if(r.read)data.append(el('small','',r.found+' '+W.of+' '+r.expected+' '+W.mandatory+(r.found?', '+opens(r)+' '+W.opens:'')));
         const badge=el('span','badge g-'+r.group[0],r.group[1]);if(r.at)badge.dataset.tip=W.tried+': '+r.at;
         const outcome=cell('outcome',badge);for(const w of r.why){const s=el('small','why',w[1]);s.dataset.tip=W.who+': '+w[2];outcome.append(s)}
         const files=cell('num files',!r.links||!r.working&&r.why.some(w=>w[0]==='unchecked')?'–':number.format(r.working)+' / '+number.format(r.links));

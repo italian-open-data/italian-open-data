@@ -149,7 +149,9 @@ public class ReadingTests
     [Fact]
     public void The_state_of_a_dataset_tells_open_closed_and_unchecked_files_apart()
     {
-        var states = Read(Town(Dataset("A01", "published", 2, 1), Dataset("A02", "published", 2), Dataset("A03", "published", 2, 0, "not_checked"), Dataset("A04", "missing"), Dataset("A05", "to_verify"))).States;
+        var reading = Read(Town(Dataset("A01", "published", 2, 1), Dataset("A02", "published", 2), Dataset("A03", "published", 2, 0, "not_checked"), Dataset("A04", "missing"), Dataset("A05", "to_verify")));
+        var states = reading.States;
+        Assert.Equal((3, 1), (reading.Found, reading.Open));
         Assert.Equal([DatasetState.Available, DatasetState.Closed, DatasetState.Unchecked, DatasetState.Missing, DatasetState.NotSearched], states);
     }
 

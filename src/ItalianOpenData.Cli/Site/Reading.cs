@@ -72,6 +72,9 @@ public enum DatasetState
 
     /// <summary>Like <see cref="MayBeNone"/>: its section lists only what is too old to be kept.</summary>
     NothingRecent = 'z',
+
+    /// <summary>Not in any of the official bus timetables the index reads: there may be others.</summary>
+    NotInTimetables = 'b',
 }
 
 /// <summary>Why something of a municipality could not be read, and who must act. The key is stable, for filters and links.</summary>
@@ -102,6 +105,9 @@ public sealed class Reading
     public required int Found { get; init; }
 
     public required int Expected { get; init; }
+
+    /// <summary>Of those found, how many have a file that opens. The list of the municipalities counts the same way.</summary>
+    public int Open { get; private init; }
 
     /// <summary>
     /// Datasets of category A that entered the catalog after the last reading: they are looked for at the next one, and
@@ -136,12 +142,12 @@ public sealed class Reading
     {
         var surveys = (input.Survey?.Municipalities ?? []).GroupBy(e => e.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
         var discoveries = (input.Discoveries?.Municipalities ?? []).GroupBy(d => d.IstatCode, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.First(), StringComparer.Ordinal);
-        var buses = BusTimetables.ByMunicipality(input.Transit, input.Scores.ReferenceDate);
+        var buses = BusTimetables.AreIndexed(input) ? BusTimetables.ByMunicipality(input.Transit, input.Scores.ReferenceDate) : null;
         var national = new NationalLists.Answers(input.National);
         var onlyIfAny = (input.Repository?.Catalog.Datasets ?? []).Where(d => d.OnlyIfAny).Select(d => d.Id).ToHashSet(StringComparer.Ordinal);
         return input.Scores.Municipalities.ToDictionary(
             m => m.IstatCode,
-            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny),
+            m => Of(m, surveys.GetValueOrDefault(m.IstatCode), discoveries.GetValueOrDefault(m.IstatCode), input.State, buses?[m.IstatCode].ToList(), input.Scores.ReferenceDate, national, onlyIfAny),
             StringComparer.Ordinal);
     }
 
@@ -154,7 +160,8 @@ public sealed class Reading
             : national?.SaysNone(m.IstatCode, d.Id) == true ? DatasetState.NoneListed
             : d.Id == BusTimetables.Dataset && buses is { Count: > 0 } && !d.AvailableAnywhere
             ? hasValidBuses ? DatasetState.Available : DatasetState.Expired
-            : StateOf(d, findings.GetValueOrDefault(d.Id), onlyIfAny?.Contains(d.Id) ?? false)).ToList();
+            : StateOf(d, findings.GetValueOrDefault(d.Id), onlyIfAny?.Contains(d.Id) ?? false) is var state && state == DatasetState.NotSearched && d.Id == BusTimetables.Dataset && buses is not null ? DatasetState.NotInTimetables
+            : state).ToList();
         var mayBeNone = m.Datasets.Index().Where(x => states[x.Index] is DatasetState.MayBeNone or DatasetState.NothingRecent).Select(x => x.Item.Id).ToHashSet(StringComparer.Ordinal);
         var all = m.Datasets.Where(d => d.Category == Category && d.Status != "not_applicable").ToList();
         var mandatory = findings.Count == 0 ? all : all.Where(d => d.Status != "to_verify" || d.RecordFile is not null || findings.ContainsKey(d.Id)).ToList();
@@ -223,6 +230,7 @@ public sealed class Reading
             National = lists,
             _hasValidBuses = hasValidBuses,
             Found = found + listed.Count,
+            Open = Math.Min(m.Datasets.Index().Count(x => x.Item.Category == Category && states[x.Index] == DatasetState.Available), found + listed.Count),
             Expected = mandatory.Count(d => !mayBeNone.Contains(d.Id) && !nationalOnly.Contains(d.Id)) + listed.Count,
             Waiting = all.Count(d => !mandatory.Contains(d) && !nationalOnly.Contains(d.Id)),
             InRankings = sure && links > 0 && notChecked == 0 && working * 2 >= links && m.Categories.GetValueOrDefault(Category) is not null,
@@ -274,6 +282,9 @@ public sealed class Reading
 
     public static string Key(ReadingGroup group) => Yaml.EnumText.ToSnake(group);
 
+    /// <summary>What follows "10 of 13 mandatory datasets found": without it, the tiles, which count what opens, seem not to add up.</summary>
+    public static string OpenOf(int open) => L.T($", {open} with a file that opens", $", {open} con un file che si apre");
+
     public static string Label(ReadingGroup group) => group switch
     {
         ReadingGroup.Full => L.T("Read in full", "Letti per intero"),
@@ -320,6 +331,7 @@ public sealed class Reading
         DatasetState.NotApplicable => L.T("does not apply", "non applicabile"),
         DatasetState.MayBeNone => L.T("empty section: there may be nothing to publish", "sezione vuota: forse non c'è nulla da pubblicare"),
         DatasetState.NothingRecent => L.T("nothing recent", "niente di recente"),
+        DatasetState.NotInTimetables => L.T("not in the timetables collected so far", "non negli orari raccolti finora"),
         DatasetState.NoneListed => L.T("none in the national list", "nulla nell'elenco nazionale"),
         _ => L.T("not searched yet", "non ancora cercato"),
     };

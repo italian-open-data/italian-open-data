@@ -54,7 +54,8 @@ public class BusTimetablesTests
         Assert.Equal(DatasetState.Available, State(Feed("a", "2026-12-24", 1, 1, 1))); // its last day is still good
         Assert.Equal(DatasetState.Expired, State(Feed("a", "2026-12-23", 1, 1, 1)));
         Assert.Equal(DatasetState.Available, State(Feed("a", null, 1, 1, 1)));
-        Assert.Equal(DatasetState.NotSearched, State(Feed("a", "2027-01-01", 1, 1, 1, istat: "071002")));
+        Assert.Equal(DatasetState.NotInTimetables, State(Feed("a", "2027-01-01", 1, 1, 1, istat: "071002")));
+        Assert.Equal(DatasetState.NotSearched, State()); // no timetable was read yet
     }
 
     [Fact]
