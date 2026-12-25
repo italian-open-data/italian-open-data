@@ -3,7 +3,7 @@ using System.Text.Json;
 namespace ItalianOpenData.Survey;
 
 /// <summary>A municipality as listed in IndicePA (only public, non-personal fields are kept).</summary>
-public sealed record IpaMunicipality(string IstatCode, string Name, string IpaCode, string? Website);
+public sealed record IpaMunicipality(string IstatCode, string Name, string IpaCode, string? Website, string? TaxCode = null);
 
 /// <summary>
 /// Reads the official list of municipalities from the IndicePA open data (AgID, CC BY 4.0), through the
@@ -31,7 +31,7 @@ public static class IndicePa
     {
         var url = $"{ApiUrl}?resource_id={EntiResourceId}"
             + "&filters=" + Uri.EscapeDataString("{\"Codice_Categoria\":\"L6\"}")
-            + "&fields=" + Uri.EscapeDataString("Codice_IPA,Denominazione_ente,Codice_comune_ISTAT,Sito_istituzionale")
+            + "&fields=" + Uri.EscapeDataString("Codice_IPA,Denominazione_ente,Codice_comune_ISTAT,Sito_istituzionale,Codice_fiscale_ente")
             + "&limit=20000";
         await using var stream = await client.GetStreamAsync(url, cancellationToken);
         using var document = await JsonDocument.ParseAsync(stream, cancellationToken: cancellationToken);
@@ -62,12 +62,12 @@ public static class IndicePa
             }
 
             istat = RightCodes.GetValueOrDefault(ipa, istat);
-            var website = Text(record, "Sito_istituzionale");
+            var (website, taxCode) = (Text(record, "Sito_istituzionale"), Text(record, "Codice_fiscale_ente"));
             if (name.StartsWith("Comune di ", StringComparison.OrdinalIgnoreCase))
             {
                 if (named.Add(istat))
                 {
-                    byCode[istat] = new IpaMunicipality(istat, name["Comune di ".Length..].Trim(), ipa, website);
+                    byCode[istat] = new IpaMunicipality(istat, name["Comune di ".Length..].Trim(), ipa, website, taxCode);
                 }
                 else
                 {
@@ -79,7 +79,7 @@ public static class IndicePa
                 var municipality = name.Equals("Roma Capitale", StringComparison.OrdinalIgnoreCase) ? "Roma"
                     : name.StartsWith("Comune ", StringComparison.OrdinalIgnoreCase) ? name["Comune ".Length..].Trim()
                     : name.Trim();
-                byCode.TryAdd(istat, new IpaMunicipality(istat, municipality, ipa, website));
+                byCode.TryAdd(istat, new IpaMunicipality(istat, municipality, ipa, website, taxCode));
             }
         }
 

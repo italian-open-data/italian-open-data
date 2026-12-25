@@ -180,6 +180,7 @@ Each step is measured before the next one starts.
       **Digital projects done on 25 December 2026,** the first optional one after it: 59,020 projects of the recovery plan in 7,891 municipalities, from the file PA digitale 2026
       renews every day; read once a week, 20 MB.
       **Fuel stations done on 25 December 2026:** a new dataset (C13), 24,029 stations in 5,338 municipalities, from the Ministry of Enterprise; 4 MB a week.
+      **Contracts above the European thresholds done on 25 December 2026** (C05): 6,066 calls and results in a year, in 1,188 municipalities, from the EU tender journal (TED); 27 MB a week. The smaller contracts stay with ANAC, which does not let programs in.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, access requests, accessibility and
       catalogue of data; service charter, procedures, criteria for grants; statute and by-laws, organisation chart; staff
       agreements, performance report. *Built on 24 December 2026 (A20–A31), being filled in during the normal 30-day round.*

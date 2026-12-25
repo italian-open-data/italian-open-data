@@ -7,7 +7,7 @@
 #   id:              fixed: the database refers to it
 #   dataset:         the dataset of catalog/expected.yaml it answers to
 #   reader:          how the file is read (National/NationalReaders.cs): pharmacies, schools, waste, waste_costs, votes,
-#                    residents, population_changes, employees, projects or fuel_stations
+#                    residents, population_changes, employees, projects, fuel_stations or tenders
 #   title, title_it: what the list holds, for the site
 #   address:         the file. {version} stands for the latest edition named in version_page. Without {version} and the two below, the
 #                    publisher renews the file at the same address: it is opened every time it is due
@@ -17,7 +17,7 @@
 #                    read, once, and each municipality keeps the last it is in
 #   year_day:        for an edition that is a year, the month and the day of the data: 12-31 when left out
 #   municipality_page:  the publisher's page of one municipality, when there is one. {istat} is its ISTAT code of six digits,
-#                    {region} the one of its region
+#                    {region} the one of its region, {code} the tax code of the body, for the reader tenders
 #   publisher, license, landing_page:  as the publisher states them
 #
 # To try one: `iod national <id>`.
@@ -217,6 +217,19 @@ sources:
     publisher: Ministero delle Imprese e del Made in Italy
     license: IODL-2.0
     landing_page: https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
+
+  # The tender journal of the European Union (TED), by its open search: the notices of the last year. Only contracts above the European
+  # thresholds: ANAC, which has them all, does not let programs in.
+  - id: eu-tenders
+    dataset: C05
+    reader: tenders
+    title: Contracts above the European thresholds, last 12 months
+    title_it: Contratti sopra le soglie europee, ultimi 12 mesi
+    address: https://api.ted.europa.eu/v3/notices/search
+    municipality_page: https://ted.europa.eu/it/search/result?query=organisation-identifier-buyer%3D{code}&search-scope=ALL
+    publisher: Unione europea - TED (Tenders Electronic Daily)
+    license: riuso libero
+    landing_page: https://ted.europa.eu/it/
 
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.

@@ -11,7 +11,8 @@ namespace ItalianOpenData.National;
 /// throws it away. An edition already read is not downloaded again. What cannot be read keeps what was known, with the reason.
 /// </summary>
 /// <param name="places">How to give an item to a municipality; asked for only when a list is opened. Null: not to be had now.</param>
-public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?>> places, Func<DateTimeOffset> clock, TextWriter log)
+/// <param name="taxCodes">The municipality of each tax code, for a search that knows the bodies by it. Null: not to be had now.</param>
+public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?>> places, Func<DateTimeOffset> clock, TextWriter log, Func<Task<IReadOnlyDictionary<string, string>?>>? taxCodes = null)
 {
     /// <summary>The largest file today, the state schools, is 13 MB.</summary>
     private const int MaxBytes = 200 * 1024 * 1024;
@@ -62,7 +63,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             var before = known.Sources.Find(s => s.Id == source.Id);
             if (await ReadAsync(source, before, cancellationToken) is not { } state)
             {
-                log.WriteLine($"national: {source.Id}: not read, the boundaries of the municipalities did not arrive");
+                log.WriteLine($"national: {source.Id}: not read, {(source.Reader == NationalReader.Tenders ? "the tax codes" : "the boundaries")} of the municipalities did not arrive");
                 continue;
             }
 
@@ -79,6 +80,11 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
     private async Task<NationalSourceState?> ReadAsync(NationalSource source, NationalSourceState? before, CancellationToken cancellationToken)
     {
         var failures = before?.Failures ?? 0;
+        if (source.Reader == NationalReader.Tenders)
+        {
+            return await SearchAsync();
+        }
+
         if (source is not { VersionPage: { } versions, VersionPattern: { } pattern })
         {
             return await ReadFilesAsync([(string.Empty, null)], null);
@@ -157,25 +163,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                     }
 
                     // For a list with many editions, the ones already read stay even if the next fails: it goes on from there.
-                    before = usable = Described(
-                        new NationalSourceState
-                        {
-                            Id = source.Id,
-                            Dataset = source.Dataset,
-                            Title = source.Title,
-                            Address = Address(name),
-                            Publisher = source.Publisher,
-                            LandingPage = source.LandingPage,
-                            AttemptedAt = clock(),
-                            ReaderVersion = NationalReaders.Version,
-                            ReadAt = clock(),
-                            DataDate = day,
-                            Bytes = file.Content!.Length,
-                            ItemCount = items,
-                            ItemsElsewhere = elsewhere,
-                            Municipalities = counts,
-                        },
-                        source);
+                    before = usable = Read(Address(name), day, file.Content!.Length, items, elsewhere, counts);
                 }
                 catch (InvalidDataException ex)
                 {
@@ -186,7 +174,43 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             return before;
         }
 
+        // The notices of the last year, by a public search: there is no file.
+        async Task<NationalSourceState?> SearchAsync()
+        {
+            if (taxCodes is null || await taxCodes() is not { Count: > 0 } codes)
+            {
+                return null;
+            }
+
+            var today = DateOnly.FromDateTime(clock().UtcDateTime);
+            var answer = await new TenderNotices(web).CountAsync(new Uri(source.Address), codes, today.AddYears(-1), cancellationToken);
+            var items = answer.Counts.Sum(c => c.Count);
+            return answer.Problem is not null ? Failed(answer.Reason, answer.Problem)
+                : items == 0 || items < before?.ItemCount / 2 ? Failed(Reason.Unreadable, $"the search has {items} notices, less than half of the last time")
+                : Read(source.Address, today, answer.Bytes, items, 0, answer.Counts);
+        }
+
         string Address(string edition) => source.Address.Replace(NationalSource.VersionMark, Uri.EscapeDataString(edition), StringComparison.Ordinal);
+
+        NationalSourceState Read(string address, DateOnly day, long bytes, int items, int elsewhere, List<NationalCount> counts) => Described(
+            new NationalSourceState
+            {
+                Id = source.Id,
+                Dataset = source.Dataset,
+                Title = source.Title,
+                Address = address,
+                Publisher = source.Publisher,
+                LandingPage = source.LandingPage,
+                AttemptedAt = clock(),
+                ReaderVersion = NationalReaders.Version,
+                ReadAt = clock(),
+                DataDate = day,
+                Bytes = bytes,
+                ItemCount = items,
+                ItemsElsewhere = elsewhere,
+                Municipalities = counts,
+            },
+            source);
 
         NationalSourceState Failed(Reason reason, string? problem) => Described(
             (before ?? new NationalSourceState { Id = source.Id, Dataset = source.Dataset, Title = source.Title, Address = source.Address, Publisher = source.Publisher, LandingPage = source.LandingPage, AttemptedAt = default }) with

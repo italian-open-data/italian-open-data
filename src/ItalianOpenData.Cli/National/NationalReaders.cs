@@ -166,8 +166,8 @@ public static class NationalReaders
 
     private const string ProjectState = "stato_candidatura";
 
-    /// <summary>Whether the reader finds the day of the data in the file, for a list with no edition in its address.</summary>
-    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations;
+    /// <summary>Whether the reader finds the day of the data by itself, for a list with no edition in its address: in the file, or because it asks a search today.</summary>
+    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders;
 
     /// <summary>The day of a file that is renewed at the same address: the one it begins with, or the last one a project changed its state.</summary>
     internal static DateOnly LastDay(NationalReader reader, byte[] file, DateOnly today)

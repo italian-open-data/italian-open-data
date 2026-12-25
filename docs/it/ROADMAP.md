@@ -183,6 +183,7 @@ Ogni passo si misura prima di iniziare il successivo.
       **Progetti digitali fatti il 25 dicembre 2026,** il primo facoltativo dopo il gruppo: 59.020 progetti del PNRR in 7.891 comuni, dal file che PA digitale 2026
       aggiorna ogni giorno; si legge una volta a settimana, 20 MB.
       **Distributori di carburante fatti il 25 dicembre 2026:** un dato nuovo (C13), 24.029 distributori in 5.338 comuni, dal Ministero delle imprese; 4 MB a settimana.
+      **Contratti sopra le soglie europee fatti il 25 dicembre 2026** (C05): 6.066 bandi ed esiti in un anno, in 1.188 comuni, dalla gazzetta europea degli appalti (TED); 27 MB a settimana. I contratti più piccoli restano all'ANAC, che non lascia entrare i programmi.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, registro degli accessi,
       accessibilità e catalogo dei dati; carta dei servizi, procedimenti, criteri dei contributi; statuto e regolamenti, organigramma;
       contratti integrativi, relazione sulla performance. *Costruito il 24 dicembre 2026 (A20–A31), si riempie durante il normale

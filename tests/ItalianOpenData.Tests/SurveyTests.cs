@@ -336,7 +336,7 @@ public class IndicePaTests
             ]}}
             """);
         var municipality = Assert.Single(IndicePa.Parse(json));
-        Assert.Equal(new IpaMunicipality("071020", "Cerignola", "c_c514", "www.comune.cerignola.fg.it"), municipality);
+        Assert.Equal(new IpaMunicipality("071020", "Cerignola", "c_c514", "www.comune.cerignola.fg.it"), municipality with { TaxCode = null });
     }
 
     [Fact]

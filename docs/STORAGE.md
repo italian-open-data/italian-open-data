@@ -224,6 +224,7 @@ whose site is closed included. An edition already read is not downloaded again.
 - **Fuel stations**: the Ministry of Enterprise renews every day, at the same address, the list of the stations that must tell it their prices. How many there are on the
   roads (`fuel_station`) and on the motorways (`motorway_fuel_station`) is kept; the prices are in another file of the same page. There are no ISTAT codes: the name says which
   municipality it is, and the position when two have the same name or the name is an old one. `data_date` is the day in the first line of the file.
+- **Contracts above the European thresholds**: there is no file. The open search of the EU tender journal (TED) is asked for the calls and the results of the last year whose buyer is one of our municipalities, 600 at a time, by the tax code IndicePA gives. How many calls and how many results are kept, with the tax code for the link; no notice, amount or name. A notice of several buyers counts for each of them. None does not mean no contracts: the smaller ones are not there.
 - **No row**, for a list with a `read_at`, means that the list has none there; for the costs of waste, that ISPRA does not have them. Two municipalities born from a part of another,
   Mappano and Misiliscemi, are the exception: a list can still count theirs with the one they left.
 - **Old codes**: the ministries go on using codes that changed or municipalities that merged.

@@ -1,5 +1,6 @@
 using System.Globalization;
 using System.Net;
+using System.Text.Json;
 using ItalianOpenData;
 using ItalianOpenData.Checks;
 using ItalianOpenData.Database;
@@ -789,7 +790,22 @@ async Task<int> RunNational(IndexData index)
             var boundaries = await web.DownloadAsync(new Uri(MunicipalityMap.Address), TransitIndexer.MaxBytes, CancellationToken.None);
             return boundaries.Ok ? new NationalPlaces(index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name, m.Info.Region.Name)), former, MunicipalityMap.Parse(boundaries.Content)) : null;
         });
-        read = await new NationalIndexer(web, () => places.Value, Clock, Console.Out).RunAsync(due, index.National, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow), CancellationToken.None);
+        async Task<IReadOnlyDictionary<string, string>?> TaxCodes()
+        {
+            try
+            {
+                var known = index.Repository.Municipalities.Select(m => m.Info.IstatCode).ToHashSet(StringComparer.Ordinal);
+                return (await IndicePa.FetchMunicipalitiesAsync(client, _ => { }, CancellationToken.None)).Where(m => m.TaxCode is { Length: 11 } && known.Contains(m.IstatCode))
+                    .DistinctBy(m => m.TaxCode).ToDictionary(m => m.TaxCode!, m => m.IstatCode, StringComparer.Ordinal);
+            }
+            catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException or IOException or InvalidDataException or JsonException)
+            {
+                Console.WriteLine($"national: IndicePA did not answer: {ex.Message}");
+                return null;
+            }
+        }
+
+        read = await new NationalIndexer(web, () => places.Value, Clock, Console.Out, TaxCodes).RunAsync(due, index.National, Rotation.Stop(Deadline(), () => DateTimeOffset.UtcNow), CancellationToken.None);
         ReportStep("national", "national lists", new StepCount(due.Count, read.Count, read.Count(s => Reasons.IsTemporary(Reasons.Parse(s.Reason))), 0));
     }
 

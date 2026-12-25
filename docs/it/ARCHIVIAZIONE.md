@@ -224,6 +224,7 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
 - **Distributori di carburante**: il Ministero delle imprese aggiorna ogni giorno, allo stesso indirizzo, l'elenco dei distributori che devono comunicargli i prezzi. Si tiene quanti
   sono sulle strade (`fuel_station`) e in autostrada (`motorway_fuel_station`); i prezzi sono in un altro file della stessa pagina. Non ci sono codici ISTAT: dice qual è il
   comune il nome, e la posizione quando due comuni si chiamano allo stesso modo o il nome è vecchio. `data_date` è il giorno scritto nella prima riga del file.
+- **Contratti sopra le soglie europee**: non c'è un file. Alla ricerca aperta della gazzetta europea degli appalti (TED) si chiedono i bandi e gli esiti dell'ultimo anno in cui compra uno dei nostri comuni, 600 alla volta, con il codice fiscale che dà IndicePA. Si tiene quanti bandi e quanti esiti, con il codice fiscale per il collegamento; nessun avviso, importo o nome. Un avviso di più enti insieme conta per ciascuno. Nessun avviso non vuol dire nessun contratto: i più piccoli lì non ci sono.
 - **Nessuna riga**, per un elenco con un `read_at`, vuol dire che lì l'elenco non ne ha; per i costi dei rifiuti, che ISPRA non li ha. Fanno eccezione due comuni nati da una
   parte di un altro, Mappano e Misiliscemi: un elenco può contare ancora le loro con il comune che hanno lasciato.
 - **Codici vecchi**: i ministeri continuano a usare codici cambiati o di comuni che si sono fusi.

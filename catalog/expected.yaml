@@ -682,12 +682,13 @@ datasets:
 
   - id: C05
     category: C
+    theme: budget
     title: Public contracts
     title_it: Contratti pubblici
     frequency: continuous
     priority: high
     holder: other
-    typical_source: ANAC - BDNCP
+    typical_source: ANAC - BDNCP; the large ones, TED
     preferred_formats: [CSV, JSON]
 
   - id: C06

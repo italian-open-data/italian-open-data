@@ -17,10 +17,11 @@ public enum NationalReader
     Employees,
     Projects,
     FuelStations,
+    Tenders,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
-/// <param name="VersionPage">Null, with the pattern, for a file the publisher renews at the same address: it is opened every time it is due, and the day of the data is in it.</param>
+/// <param name="VersionPage">Null, with the pattern, for a file the publisher renews at the same address, and for a search: they are asked for every time they are due, and the day of the data is in the file.</param>
 /// <param name="Since">
 /// For a list whose editions do not replace each other, as the days of a vote: every one since this day is read, once, and each
 /// municipality keeps the last it is in. Null: only the latest is read.

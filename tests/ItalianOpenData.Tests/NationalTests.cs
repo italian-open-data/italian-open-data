@@ -1,6 +1,7 @@
 using System.IO.Compression;
 using System.Net;
 using System.Text;
+using System.Text.Json;
 using ItalianOpenData.Checks;
 using ItalianOpenData.Loading;
 using ItalianOpenData.Model;
@@ -253,6 +254,73 @@ public class NationalTests
         Assert.Contains("<b>1</b> fuel station · <b>1</b> on the motorway", Page(Inputs("001001", state with { Dataset = "C10" })), StringComparison.Ordinal);
     }
 
+    /// <summary>A search that knows these notices, each with its buyers and what it is, and answers one page at a time.</summary>
+    private sealed class Search(params (string[] Buyers, string Form)[] notices) : HttpMessageHandler
+    {
+        public List<string> Questions { get; } = [];
+
+        public int Missing { get; init; }
+
+        protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            if (request.Method != HttpMethod.Post)
+            {
+                return new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request }; // robots.txt
+            }
+
+            using var question = JsonDocument.Parse(await request.Content!.ReadAsStringAsync(cancellationToken));
+            var query = question.RootElement.GetProperty("query").GetString()!;
+            Questions.Add(query);
+            var (page, limit) = (question.RootElement.GetProperty("page").GetInt32(), question.RootElement.GetProperty("limit").GetInt32());
+            var found = notices.Where(n => n.Buyers.Any(b => query.Contains(b, StringComparison.Ordinal))).ToList();
+            var rows = found.SkipLast(Missing).Skip((page - 1) * limit).Take(limit)
+                .Select(n => $$"""{"form-type":"{{n.Form}}","links":{},"organisation-identifier-buyer":[{{string.Join(',', n.Buyers.Select(b => $"\"{b}\""))}}]}""");
+            return new HttpResponseMessage(HttpStatusCode.OK)
+            {
+                Content = new StringContent($$"""{"notices":[{{string.Join(',', rows)}}],"totalNoticeCount":{{found.Count}},"timedOut":false}""", Encoding.UTF8, "application/json"), RequestMessage = request,
+            };
+        }
+    }
+
+    private static readonly Dictionary<string, string> TaxCodes = new() { ["00000000001"] = "001001", ["00000000002"] = "001002", ["00000000004"] = "001004" };
+
+    private static async Task<NationalSourceState?> SearchAsync(Search search, NationalSourceState? known, bool codes = true)
+    {
+        using var client = new HttpClient(search, disposeHandler: false);
+        var web = new PoliteFetcher(client, new FetcherOptions { UserAgent = "test", DelayPerHost = TimeSpan.Zero });
+        var source = Source with { Id = "tenders", Reader = NationalReader.Tenders, Address = "https://journal.example/search", VersionPage = null, VersionPattern = null, MunicipalityPage = "https://journal.example/find?buyer={code}&all" };
+        var indexer = new NationalIndexer(web, () => Task.FromResult<NationalPlaces?>(null), () => Now, TextWriter.Null, () => Task.FromResult<IReadOnlyDictionary<string, string>?>(codes ? TaxCodes : null));
+        return (await indexer.RunAsync([source], new NationalFile { Sources = known is null ? [] : [known] }, () => false, CancellationToken.None)).SingleOrDefault();
+    }
+
+    [Fact]
+    public async Task The_tenders_of_a_year_are_counted_by_the_tax_code_of_the_buyer()
+    {
+        (string[], string)[] many = [.. Enumerable.Repeat((new[] { "00000000001" }, "competition"), TenderNotices.PageSize)];
+        (string[], string)[] others = [(["00000000001", "00000000002", "00000000002", "09999999999"], "result"), (["09999999999"], "result")]; // several buyers together, one twice
+        var search = new Search([.. many, .. others]);
+
+        var state = (await SearchAsync(search, null))!;
+
+        Assert.Equal((null, "https://journal.example/search", Today, 252, 0), (state.Problem, state.Address, state.DataDate, state.ItemCount, state.ItemsElsewhere));
+        Assert.Equal(
+            [new("001001", "tender_award", 1, Code: "00000000001"), new("001001", "tender_call", 250, Code: "00000000001"), new NationalCount("001002", "tender_award", 1, Code: "00000000002")], state.Municipalities);
+        Assert.Equal(2, search.Questions.Count); // two pages
+        Assert.Contains("publication-date>=20251224", search.Questions[0], StringComparison.Ordinal);
+
+        Assert.Null(await SearchAsync(new Search(), state, codes: false)); // without the codes it is not even a failure
+        Assert.Equal(("unreadable", 252), ((await SearchAsync(new Search([.. many, .. others]) { Missing = 1 }, state)) is var cut ? (cut!.Reason, cut.ItemCount) : default));
+        Assert.Equal(("unreadable", 252), ((await SearchAsync(new Search(others), state)) is var few ? (few!.Reason, few.ItemCount) : default));
+
+        var there = Page(Inputs("001001", state with { Dataset = "C10" }));
+        Assert.Contains("<b>250</b> calls for tenders · <b>1</b> result · <a href=\"https://journal.example/find?buyer=00000000001&amp;all\"", there, StringComparison.Ordinal);
+        Assert.DoesNotContain("https://journal.example/search", there, StringComparison.Ordinal); // it is not a file
+        var small = Inputs("001004", state with { Dataset = "C05" }); // it has contracts all the same, only smaller
+        Assert.Contains("No notice above the European thresholds", Page(small), StringComparison.Ordinal);
+        Assert.Contains("\"id\":\"C05\",\"status\":\"to_verify\"", Encoding.UTF8.GetString(MunicipalityDetail.Json(small, small.Scores.Municipalities[0])), StringComparison.Ordinal);
+        Assert.StartsWith("0", States(Inputs("001004", state with { Dataset = "C10" })), StringComparison.Ordinal); // all were asked about: it has none
+    }
+
     [Fact]
     public async Task Reads_the_latest_edition_once()
     {
@@ -293,7 +361,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((17, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((18, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
@@ -403,7 +471,7 @@ public class NationalTests
     private static SitePages.Inputs Inputs(string istat, string region, params NationalSourceState[] lists)
     {
         DatasetScore Held(string id, string title) => new() { Id = id, Category = "C", Title = title, Priority = "medium", Frequency = "current", Holder = "other", Status = "to_verify" };
-        var m = new MunicipalityScore { IstatCode = istat, Name = "Uno", Province = "Torino", Region = region, SizeClass = "small", Datasets = [Held("C10", "Pharmacies"), Held("C11", "Schools"), .. lists.Any(l => l.Dataset == "C12") ? [Held("C12", "Employees")] : Array.Empty<DatasetScore>()] };
+        var m = new MunicipalityScore { IstatCode = istat, Name = "Uno", Province = "Torino", Region = region, SizeClass = "small", Datasets = [Held("C10", "Pharmacies"), Held("C11", "Schools"), .. new[] { ("C05", "Contracts"), ("C12", "Employees") }.Where(d => lists.Any(l => l.Dataset == d.Item1)).Select(d => Held(d.Item1, d.Item2))] };
         return new SitePages.Inputs(
             new ScoresFile { MethodVersion = "0.2", CatalogVersion = "0.3", GeneratedAt = Now, ReferenceDate = Today, Municipalities = [m] },
             Repository: null, new StateFile(), Survey: null, Discoveries: null, Platforms: null, RepositoryUrl: null, National: new NationalFile { Sources = [.. lists] });

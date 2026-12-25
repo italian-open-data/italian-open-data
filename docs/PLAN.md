@@ -250,7 +250,7 @@ C# on **.NET 10 (LTS)**, published with **Native AOT** as a single `linux-x64` b
 | `iod discover` | reads the transparency sections of municipalities with an adapter and keeps what it finds as proposals |
 | `iod apply` | turns the proposals into records (`verified_by: iod-discover`); never touches what people wrote in `corrections/` |
 | `iod transit` | opens the official bus timetables of `catalog/transit-feeds.yaml` and counts stops and lines in each municipality; keeps no timetable |
-| `iod national` | opens the national lists of `catalog/national-sources.yaml` and counts what each municipality has, today residents, pharmacies, schools, employees, digital projects, fuel stations, waste figures and votes; keeps no list. With `--pages yes`, while the other steps of an update work, it also reads what a ministry has with a page for each municipality: the reports on traffic fines |
+| `iod national` | opens the national lists of `catalog/national-sources.yaml` and counts what each municipality has, today residents, pharmacies, schools, employees, digital projects, fuel stations, large contracts, waste figures and votes; keeps no list. With `--pages yes`, while the other steps of an update work, it also reads what a ministry has with a page for each municipality: the reports on traffic fines |
 | `iod services` | finds the pages of places and events on the municipalities' own sites and counts what they list |
 | `iod extract` · `iod compare` | copies a few municipalities to a small database, to try something; compares two databases |
 

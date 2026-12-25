@@ -153,6 +153,10 @@ public sealed class PoliteFetcher
         return SendAsync(url, () => new HttpRequestMessage(HttpMethod.Post, url) { Content = new FormUrlEncodedContent(body) }, cancellationToken);
     }
 
+    /// <summary>Asks a public search service a question, in the way its documentation says: same rules as a page, and the answer whole in <see cref="WebPage.Content"/>.</summary>
+    public Task<WebPage> PostJsonAsync(Uri url, string json, int maxBytes, CancellationToken cancellationToken) =>
+        SendAsync(url, () => new HttpRequestMessage(HttpMethod.Post, url) { Content = new StringContent(json, System.Text.Encoding.UTF8, "application/json"), Headers = { { "Accept", "application/json" } } }, cancellationToken, maxBytes, file: true);
+
     private async Task<WebPage> SendAsync(Uri url, Func<HttpRequestMessage> make, CancellationToken cancellationToken, int? maxBytes = null, bool file = false)
     {
         await _providers.LanesAsync(url); // whose server it is, to know whether it answers

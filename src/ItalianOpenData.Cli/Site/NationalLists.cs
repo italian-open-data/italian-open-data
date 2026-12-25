@@ -56,13 +56,19 @@ public static class NationalLists
     /// <summary>The dataset of the annual accounts of the staff: a body that is not there can have sent nothing.</summary>
     internal const string StaffAccounts = "C12";
 
+    /// <summary>The dataset of the contracts: only the large ones are in the tender journal.</summary>
+    private const string Contracts = "C05";
+
+    /// <summary>Whether a municipality that is not in the national list has the thing all the same: every one has employees and contracts.</summary>
+    internal static bool NoneIsNotAll(string dataset) => dataset is StaffAccounts or Contracts;
+
     /// <summary>The list with the days of the municipal elections.</summary>
     private const string MunicipalVotes = "votes-municipal";
 
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", Own, Group, Former, Vote, Report];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -108,8 +114,11 @@ public static class NationalLists
 
     private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report;
 
-    /// <summary>Read page by page: there is no file with all of them.</summary>
-    private static bool IsByPage(NationalSourceState list) => list.MunicipalityPage?.Contains(NationalPages.CodeMark, StringComparison.Ordinal) ?? false;
+    /// <summary>Read page by page: a municipality can be still to read.</summary>
+    private static bool IsByPage(NationalSourceState list) => HasNoFile(list) && list.Municipalities.Exists(c => c.Kind == Report);
+
+    /// <summary>There are only pages, or a search: the address is not a file for a person.</summary>
+    private static bool HasNoFile(NationalSourceState list) => list.MunicipalityPage?.Contains(NationalPages.CodeMark, StringComparison.Ordinal) ?? false;
 
     /// <summary>The day of the data, or the year when they are of a whole one.</summary>
     private static string Date(Source source) => source.Counts[0] is { Kind: Report, Edition: { } last } ? last.Year.ToString(CultureInfo.InvariantCulture)
@@ -144,6 +153,8 @@ public static class NationalLists
             {
                 b.Append($"<p class=\"empty\">{(reading.States[place] == DatasetState.NoneListed ? d.Id == StaffAccounts
                     ? L.T("The accounts have no permanent employees of this municipality: they can be with a union of municipalities, or the figures were not sent.", "Il conto annuale non riporta dipendenti a tempo indeterminato di questo comune: possono essere nell'unione di comuni, o i dati non sono stati inviati.")
+                    : d.Id == Contracts
+                    ? L.T("No notice above the European thresholds in the last year. Smaller contracts are with ANAC, whose data do not open to programs like ours.", "Nessun avviso sopra le soglie europee nell'ultimo anno. I contratti più piccoli li ha l'ANAC, i cui dati non si aprono a programmi come il nostro.")
                     : L.T("The national list has none in this municipality.", "L'elenco nazionale non ne ha in questo comune.")
                     : BornFromAnother.Contains(reading.Score.IstatCode) ? L.T("The national list has none under this name: it may still count them in the municipality this one was born from.", "L'elenco nazionale non ne ha sotto questo nome: può contarle ancora nel comune da cui questo è nato.")
                     : L.T("We could not read all the lists yet.", "Non abbiamo ancora potuto leggere tutti gli elenchi."))}</p>");
@@ -192,10 +203,11 @@ public static class NationalLists
         {
             b.Append(source.Counts[0].Kind is "pharmacy" or "dispensary" or "fuel_station" or "motorway_fuel_station" ? "" : $"{title}: ");
             b.Append(string.Join(" · ", source.Counts.Select(c => $"<b>{Num(c.Count)}</b> {E(Kind(c.Kind, c.Count))}")));
+            b.Append(OwnPage(source, m) is { } own ? $" · <a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("see them", "vedi quali")}</a>" : "");
         }
 
         b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {L.T("data of", "dati del")} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
-        if (DirectLink.IsWeb(list.Address) && !IsByPage(list))
+        if (DirectLink.IsWeb(list.Address) && !HasNoFile(list))
         {
             b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(list.Address.EndsWith(".zip", StringComparison.OrdinalIgnoreCase) ? L.T("The file for all of Italy (ZIP)", "Il file di tutta Italia (ZIP)") : L.T("The file for all of Italy (CSV)", "Il file di tutta Italia (CSV)"))}</a>");
         }
@@ -249,6 +261,10 @@ public static class NationalLists
         ("fuel_station", true) => L.T("fuel station", "distributore"),
         ("fuel_station", _) => L.T("fuel stations", "distributori"),
         ("motorway_fuel_station", _) => L.T("on the motorway", "in autostrada"),
+        (TenderNotices.Call, true) => L.T("call for tenders", "bando"),
+        (TenderNotices.Call, _) => L.T("calls for tenders", "bandi"),
+        (TenderNotices.Award, true) => L.T("result", "esito di gara"),
+        (TenderNotices.Award, _) => L.T("results", "esiti di gara"),
         ("nursery", _) => L.T("nursery", "dell'infanzia"),
         ("primary", true) => L.T("primary", "primaria"),
         ("primary", _) => L.T("primary", "primarie"),
