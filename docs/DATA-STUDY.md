@@ -148,12 +148,15 @@ The national source is nearly always the better one: it is opened once and cover
 | Election results (C08) | Ministry of the Interior | **Done**: the national votes of every municipality, the last municipal election of 6,932 |
 | Population (C01) | ISTAT | **Done**: residents, births, deaths and moves of all 7,894 municipalities |
 | Employees of the municipality (C12) | State General Accounting Office | **Done**: 7,698 municipalities |
-| Charging points | National single platform (PUN) | To be tried |
+| Charging points | National single platform (PUN) | No: a map and a list for people, nothing to download |
+| Land consumption (C09) | ISPRA | One [official table](https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/suolo/il-consumo-di-suolo/i-dati-sul-consumo-di-suolo) of every municipality, but the site that holds it (snpambiente.it) cuts our connection |
+| Budgets (C02), receipts and payments (C03) | State General Accounting Office (OpenBDAP) | Under maintenance: to be tried in January, with the time and cost of public works. siope.it answers 503 |
 | Landslides and floods | ISPRA (IdroGEO) | No: robots.txt forbids the data |
 | Places of culture | Ministry of Culture | No: robots.txt forbids nearly everything |
 | Funded projects, recovery plan (C06) | OpenCoesione, Italia Domani | No, 403 from here |
 | Streets and house numbers | Revenue Agency (ANNCSU) | No, 403 from here |
-| Municipal facilities, parking, traffic zones, Wi-Fi, events, markets (B04, B05, B07–B09) | Each municipality, in its own way | To be studied: the most expensive group |
+| Facilities (B04), events (B07) | Each municipality | **Tried on 25 December**: the home page we open already links them, see below |
+| Parking, traffic zones, Wi-Fi, markets (B05, B08, B09) | Each municipality, in its own way | No common place found yet |
 | Defibrillators (B06) | The emergency service of each region | **Tried on 25 December**: open in few places, see below |
 | Buses in real time (B02) | Transport operators | **Tried on 25 December**: Rome and Bari answer, see below |
 
@@ -181,6 +184,23 @@ The law does not say it must be published. What a program finds (25 December 202
 A reader today would cover the 116 municipalities of Bolzano and a handful of others. The way forward is a letter, not code: ask Emilia-Romagna
 and Bologna to let programs in (the data are already open), and the other regions to publish the list the law makes them keep.
 We would keep only how many there are in each municipality and the link: the lists also hold phone numbers.
+
+### Facilities and events: the home page already says where they are
+
+The sites redone with the funds of the recovery plan follow one model, with *Vivere il Comune*, *Luoghi* and *Eventi*. On 25 December we opened the home
+page of 60 municipalities taken at random among those that open (without Halley and a few others): 47 answered.
+
+| Link on the home page | Municipalities of 47 | What is behind it |
+|---|---|---|
+| Offices | 43 | not opened |
+| Events | 41 | 26 opened: something in about half; the others are empty, or filled by a script a program does not run |
+| Places | 38 | 25 opened: something in 24 |
+| Topics “Parking”, “Market”, “Traffic zones” | 2 to 5 | too few |
+
+About 5,800 home pages open, so *Places* should reach over 4,000 municipalities. **The survey opens that page anyway:** the link costs no request, and seeing
+whether the page is empty costs one or two a month. To keep: the address and how many places are listed, never the list. A link to an empty page does not
+count as found. For offices there is also one [daily file of IndicePA](https://indicepa.gov.it/ipa-dati/dataset/unita-organizzative) (CC BY 4.0) for all of Italy; it also names people, so
+only counts could be kept.
 
 ### Buses in real time: Rome, Bari and perhaps Turin
 
