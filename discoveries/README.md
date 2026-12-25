@@ -2,65 +2,65 @@
 
 # Discoveries
 
-Updated 2026-12-25 06:26 UTC · 4853 municipalities · sections map v0.2
+Updated 2026-12-25 09:19 UTC · 4861 municipalities · sections map v0.2
 
 What the platform adapters found, without any human help, in the *Amministrazione trasparente* of the municipalities. These are **proposals**: a person checks them before they become records. Municipality by municipality: the [database](../docs/STORAGE.md), and the page of each municipality on the site.
 
-Municipalities read: **3567** of 4853 tried. Found: **34263** of 43452 dataset searches.
+Municipalities read: **3567** of 4861 tried. Found: **36685** of 47569 dataset searches.
 
 ## By dataset
 
 | Dataset | Found | Section empty, or nothing recent | No such publication | Section unreadable | No such section |
 |---|---:|---:|---:|---:|---:|
-| A01 Bilancio di previsione | 3071 | 133 | 223 | 27 | 113 |
-| A02 Rendiconto di gestione (bilancio consuntivo) | 3001 | 132 | 289 | 28 | 117 |
+| A01 Bilancio di previsione | 3080 | 134 | 222 | 28 | 103 |
+| A02 Rendiconto di gestione (bilancio consuntivo) | 3011 | 132 | 288 | 29 | 107 |
 | A03 Dati sui pagamenti | 2984 | 435 | 42 | 44 | 62 |
-| A04 Indicatore di tempestività dei pagamenti | 3134 | 238 | 60 | 34 | 101 |
-| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2793 | 575 | 4 | 101 | 94 |
+| A04 Indicatore di tempestività dei pagamenti | 3135 | 238 | 60 | 33 | 101 |
+| A05 Sovvenzioni, contributi, sussidi e vantaggi economici | 2794 | 576 | 4 | 99 | 94 |
 | A06 Dotazione organica e costo del personale | 3155 | 355 | 5 | 30 | 22 |
 | A07 Tassi di assenza del personale | 2723 | 760 | 1 | 48 | 35 |
 | A08 Beni immobili e gestione del patrimonio | 2820 | 663 | 4 | 44 | 36 |
-| A09 Opere pubbliche (programma triennale) | 2783 | 594 | 22 | 35 | 133 |
-| A10 Pianificazione e governo del territorio | 2783 | 664 | 5 | 83 | 32 |
-| A11 Informazioni ambientali | 2101 | 1346 | 1 | 90 | 29 |
-| A12 Piano integrato di attività e organizzazione (PIAO) | 2603 | 120 | 770 | 21 | 53 |
-| A13 Piano degli indicatori e dei risultati attesi di bilancio | 42 | 9 | 1 | 1 | 3 |
-| A14 Costi contabilizzati dei servizi | 19 | 28 | 5 | 1 | 3 |
-| A15 Ammontare complessivo dei premi al personale | 29 | 14 | 9 | 1 | 3 |
-| A16 Canoni di locazione o affitto versati e percepiti | 3 | 3 | 1 | 2 | 47 |
-| A17 Società partecipate | 40 | 11 | 0 | 2 | 3 |
-| A18 Relazione annuale del responsabile della prevenzione della corruzione | 30 | 4 | 4 | 1 | 17 |
-| A19 Ammontare complessivo dei debiti verso i fornitori | 29 | 8 | 13 | 0 | 6 |
-| A20 Relazioni dei revisori sul bilancio e sul rendiconto | 13 | 2 | 0 | 1 | 0 |
-| A21 Rilievi della Corte dei conti | 14 | 0 | 0 | 2 | 0 |
-| A22 Attestazione sugli obblighi di trasparenza (OIV o nucleo di valutazione) | 3 | 1 | 0 | 1 | 11 |
-| A23 Registro degli accessi | 7 | 5 | 1 | 1 | 2 |
-| A24 Obiettivi di accessibilità e catalogo dei dati | 9 | 2 | 3 | 1 | 1 |
-| A25 Carta dei servizi e standard di qualità | 7 | 5 | 2 | 2 | 0 |
-| A26 Tipologie di procedimento | 8 | 1 | 0 | 7 | 0 |
-| A27 Criteri e modalità per i contributi | 7 | 2 | 6 | 1 | 0 |
-| A28 Statuto e regolamenti | 3 | 1 | 3 | 0 | 9 |
-| A29 Organigramma e articolazione degli uffici | 4 | 0 | 2 | 10 | 0 |
-| A30 Contrattazione integrativa e suoi costi | 13 | 1 | 1 | 1 | 0 |
-| A31 Relazione sulla performance | 12 | 2 | 1 | 1 | 0 |
-| A32 Bandi di concorso | 0 | 3 | 1 | 1 | 11 |
-| A33 Personale non a tempo indeterminato e suo costo | 4 | 7 | 3 | 2 | 0 |
-| A34 Interventi straordinari e di emergenza | 9 | 4 | 0 | 2 | 1 |
-| A35 Altri enti controllati | 7 | 6 | 1 | 2 | 0 |
+| A09 Opere pubbliche (programma triennale) | 2780 | 595 | 24 | 35 | 133 |
+| A10 Pianificazione e governo del territorio | 2784 | 663 | 6 | 82 | 32 |
+| A11 Informazioni ambientali | 2100 | 1347 | 1 | 90 | 29 |
+| A12 Piano integrato di attività e organizzazione (PIAO) | 2603 | 121 | 769 | 21 | 53 |
+| A13 Piano degli indicatori e dei risultati attesi di bilancio | 190 | 37 | 1 | 1 | 6 |
+| A14 Costi contabilizzati dei servizi | 97 | 101 | 20 | 1 | 16 |
+| A15 Ammontare complessivo dei premi al personale | 119 | 71 | 40 | 1 | 4 |
+| A16 Canoni di locazione o affitto versati e percepiti | 108 | 66 | 11 | 2 | 48 |
+| A17 Società partecipate | 160 | 50 | 0 | 11 | 14 |
+| A18 Relazione annuale del responsabile della prevenzione della corruzione | 161 | 9 | 15 | 1 | 49 |
+| A19 Ammontare complessivo dei debiti verso i fornitori | 135 | 30 | 63 | 0 | 7 |
+| A20 Relazioni dei revisori sul bilancio e sul rendiconto | 121 | 19 | 5 | 1 | 49 |
+| A21 Rilievi della Corte dei conti | 144 | 36 | 0 | 3 | 12 |
+| A22 Attestazione sugli obblighi di trasparenza (OIV o nucleo di valutazione) | 160 | 7 | 1 | 2 | 25 |
+| A23 Registro degli accessi | 79 | 69 | 32 | 1 | 14 |
+| A24 Obiettivi di accessibilità e catalogo dei dati | 116 | 24 | 30 | 1 | 24 |
+| A25 Carta dei servizi e standard di qualità | 96 | 52 | 11 | 2 | 34 |
+| A26 Tipologie di procedimento | 90 | 73 | 17 | 7 | 8 |
+| A27 Criteri e modalità per i contributi | 96 | 45 | 49 | 1 | 4 |
+| A28 Statuto e regolamenti | 135 | 14 | 32 | 0 | 14 |
+| A29 Organigramma e articolazione degli uffici | 108 | 38 | 19 | 29 | 1 |
+| A30 Contrattazione integrativa e suoi costi | 125 | 23 | 5 | 1 | 41 |
+| A31 Relazione sulla performance | 142 | 37 | 14 | 1 | 1 |
+| A32 Bandi di concorso | 59 | 75 | 22 | 26 | 13 |
+| A33 Personale non a tempo indeterminato e suo costo | 88 | 67 | 36 | 2 | 2 |
+| A34 Interventi straordinari e di emergenza | 116 | 70 | 3 | 3 | 3 |
+| A35 Altri enti controllati | 71 | 105 | 8 | 11 | 0 |
 
 ## By platform
 
 | Platform | Municipalities tried | Not read at the last try |
 |---|---:|---:|
-| `halley` | 1054 | 967 |
-| `maggioli-jcitygov` | 787 | 29 |
+| `halley` | 1060 | 973 |
+| `maggioli-jcitygov` | 789 | 30 |
 | `siscom` | 734 | 31 |
 | `comweb` | 365 | 0 |
 | `apkappa-hypersic` | 357 | 11 |
 | `section-index` | 278 | 0 |
 | `soluzionipa-openweb` | 194 | 193 |
 | `opencity` | 189 | 1 |
-| `wordpress-agid` | 163 | 15 |
+| `wordpress-agid` | 163 | 16 |
 | `mycity` | 121 | 0 |
 | `gvcc` | 111 | 0 |
 | `asmenet-av2` | 102 | 0 |
