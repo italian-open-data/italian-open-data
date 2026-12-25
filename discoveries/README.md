@@ -2,11 +2,11 @@
 
 # Discoveries
 
-Updated 2026-12-25 02:53 UTC · 4848 municipalities · sections map v0.2
+Updated 2026-12-25 06:26 UTC · 4853 municipalities · sections map v0.2
 
 What the platform adapters found, without any human help, in the *Amministrazione trasparente* of the municipalities. These are **proposals**: a person checks them before they become records. Municipality by municipality: the [database](../docs/STORAGE.md), and the page of each municipality on the site.
 
-Municipalities read: **3567** of 4848 tried. Found: **34263** of 43452 dataset searches.
+Municipalities read: **3567** of 4853 tried. Found: **34263** of 43452 dataset searches.
 
 ## By dataset
 
@@ -52,8 +52,8 @@ Municipalities read: **3567** of 4848 tried. Found: **34263** of 43452 dataset s
 
 | Platform | Municipalities tried | Not read at the last try |
 |---|---:|---:|
-| `halley` | 1049 | 962 |
-| `maggioli-jcitygov` | 786 | 28 |
+| `halley` | 1054 | 967 |
+| `maggioli-jcitygov` | 787 | 29 |
 | `siscom` | 734 | 31 |
 | `comweb` | 365 | 0 |
 | `apkappa-hypersic` | 357 | 11 |
@@ -74,8 +74,8 @@ Municipalities read: **3567** of 4848 tried. Found: **34263** of 43452 dataset s
 | `actagov` | 16 | 2 |
 | `myportal-veneto` | 16 | 3 |
 | `pa33` | 16 | 2 |
-| `traspare` | 16 | 15 |
 | `plone-volto` | 15 | 0 |
+| `traspare` | 15 | 14 |
 | `dg-egov` | 13 | 9 |
 | `wordpress-wpgov-trasparenza` | 13 | 0 |
 | `maggioli-sipal` | 10 | 3 |

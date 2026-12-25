@@ -2,7 +2,7 @@
 
 # Platform survey
 
-Updated 2026-12-25 02:34 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
+Updated 2026-12-25 06:18 UTC · 7894 municipalities · platforms catalog v0.13 · list of municipalities from IndicePA (AgID), dataset "Enti", CC BY 4.0
 
 Which software each municipality uses for its website and its *Amministrazione trasparente*. One adapter per platform lets `iod` read every municipality that uses it; municipalities on an unknown platform are the ones that need a person (or the AI) to study them first.
 
@@ -10,10 +10,10 @@ Which software each municipality uses for its website and its *Amministrazione t
 
 | Result | Municipalities | Share |
 |---|---:|---:|
-| Known transparency platform | 5143 | 65 % |
+| Known transparency platform | 5142 | 65 % |
 | Unknown platform: to study | 68 | 1 % |
 | No 'Amministrazione trasparente' link found | 23 | 0 % |
-| robots.txt forbids automated access | 1582 | 20 % |
+| robots.txt forbids automated access | 1583 | 20 % |
 | Website unreachable | 1078 | 14 % |
 
 ## Amministrazione trasparente: platforms
@@ -21,14 +21,14 @@ Which software each municipality uses for its website and its *Amministrazione t
 | Platform | Municipalities | Adapter |
 |---|---:|---|
 | Halley Informatica (`halley`) | 2160 | available |
-| *not recognised* | 1527 | – |
-| Maggioli JCityGov (`maggioli-jcitygov`) | 786 | available |
+| *not recognised* | 1528 | – |
+| Maggioli JCityGov (`maggioli-jcitygov`) | 787 | available |
 | Siscom (`siscom`) | 734 | available |
 | ComWeb (epublic.it, Siscom) (`comweb`) | 365 | available |
 | APKAPPA Hypersic (`apkappa-hypersic`) | 357 | available |
 | The municipality's own site (sections of the law, no known vendor) (`section-index`) | 278 | available |
 | OpenCity Italia (OpenContent) (`opencity`) | 206 | available |
-| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 189 | available |
+| Soluzioni PA (OpenWeb) (`soluzionipa-openweb`) | 188 | available |
 | WordPress with the AGID municipal theme (transparency as a tree of pages) (`wordpress-agid`) | 163 | available |
 | MyCity (`mycity`) | 121 | available |
 | Consorzio dei Comuni della Provincia di Bolzano (GVCC) (`gvcc`) | 111 | available |
@@ -53,8 +53,8 @@ Which software each municipality uses for its website and its *Amministrazione t
 | ActaGov / ActaCivic (ActaInfo) (`actagov`) | 16 | available |
 | MyPortal (Veneto Region) (`myportal-veneto`) | 16 | available |
 | PA33 / Enti33 (`pa33`) | 16 | available |
-| Traspare (`traspare`) | 16 | available |
 | Plone with Volto (io-Comune), section on the municipality's own site (`plone-volto`) | 15 | available |
+| Traspare (`traspare`) | 15 | available |
 | WordPress with the "Amministrazione Trasparente" plugin (WPGov) (`wordpress-wpgov-trasparenza`) | 13 | available |
 | Maggioli (Sipal, older portal) (`maggioli-sipal`) | 10 | available |
 | ConTrasparenza (`contrasparenza`) | 8 | available |
