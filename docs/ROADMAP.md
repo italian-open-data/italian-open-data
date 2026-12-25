@@ -221,7 +221,9 @@ Each step is measured before the next one starts.
         gets longer. A page with the last year expected is not asked for again until the July after. Of the first 140 read, 133 have the report on 2025, 5 only older
         ones, 2 none: a union can have reported for them, so it does not count as missing.
       - **Waste calendar.** Optional and with no fixed place: 1 municipality of 119 has it among its transparency pages. First a study on 100 municipalities, starting from the
-        municipality's site and from the operator it points to; one link for each municipality, with its year.
+        municipality's site and from the operator it points to; one link for each municipality, with its year. *Ready on 25 December 2026* ([sample and
+        program](../studies/waste-calendar/README.md)): it starts when the municipalities have been read again. No national list helps: ARERA's register of who runs the
+        service in each municipality is open only to the operators.
       - **Empty section.** For data that exist only if the case does (Court of Auditors, companies, rents, competitions, temporary staff,
         emergencies) the site says "empty section: there may be nothing to publish" and does not count it as missing. *Built on 24 December 2026*; the scores (milestone 6) will have to follow the same rule.
       - **For all of them:** if a title names a person the link is not kept, and in doubt it stays out. *Since 24 December 2026* the same goes for the names of the files.
