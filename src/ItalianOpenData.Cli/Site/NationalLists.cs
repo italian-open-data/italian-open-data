@@ -30,7 +30,7 @@ public static class NationalLists
                 .OrderBy(s => s.Source.List.Dataset, StringComparer.Ordinal).ThenByDescending(s => s.Source.Counts.Sum(c => c.Count)).ThenBy(s => s.Source.List.Id, StringComparer.Ordinal)
                 .ToLookup(s => s.Istat, s => s.Source, StringComparer.Ordinal);
             _none = lists.SelectMany(s => s.Municipalities.Where(c => c is { Code: not null, ReadAt: not null, Count: 0 }).Select(c => (c.IstatCode, s.Dataset))).ToHashSet();
-            _complete = lists.Where(s => !IsByPage(s)).GroupBy(s => s.Dataset, StringComparer.Ordinal).Where(g => g.All(s => s.ReadAt is not null)).Select(g => g.Key).ToHashSet(StringComparer.Ordinal);
+            _complete = lists.Where(s => !IsByPage(s)).GroupBy(s => s.Dataset, StringComparer.Ordinal).Where(g => g.Key != Traffic && g.All(s => s is { ReadAt: not null, Region: null })).Select(g => g.Key).ToHashSet(StringComparer.Ordinal);
         }
 
         /// <summary>Whether a municipality that is in no list about this dataset has none of it: when they were all read, or its own page says so.</summary>
@@ -59,6 +59,9 @@ public static class NationalLists
     /// <summary>The dataset of the contracts: only the large ones are in the tender journal.</summary>
     private const string Contracts = "C05";
 
+    /// <summary>Parking and traffic zones: a list has only the zones with cameras, so not being there leaves the question open.</summary>
+    private const string Traffic = "B05";
+
     /// <summary>Whether a municipality that is not in the national list has the thing all the same: every one has employees and contracts.</summary>
     internal static bool NoneIsNotAll(string dataset) => dataset is StaffAccounts or Contracts;
 
@@ -68,7 +71,7 @@ public static class NationalLists
     /// <summary>Aosta Valley, Trentino-Alto Adige, Friuli-Venezia Giulia, Sicily: the region runs the municipal elections, and the ministry's archive does not have them.</summary>
     private static readonly string[] WithTheirOwnElections = ["Valle d'Aosta", "Trentino-Alto Adige", "Friuli-Venezia Giulia", "Sicilia"];
 
-    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, Own, Group, Former, Vote, Report];
+    private static readonly string[] Kinds = ["pharmacy", "dispensary", "nursery", "primary", "lower_secondary", "upper_secondary", Residents, Employees, "project_paid", "project_running", "fuel_station", "motorway_fuel_station", TenderNotices.Call, TenderNotices.Award, "market", "market_undated", NationalReaders.TrafficCameras, Own, Group, Former, Vote, Report];
 
     /// <summary>The provinces of Trento and Bolzano: their nursery schools are in no list of the ministry.</summary>
     private static readonly string[] WithoutNurseries = ["021", "022"];
@@ -100,7 +103,7 @@ public static class NationalLists
         return region == 0 || source.List.MunicipalityPage is not { } page || source.Counts.All(c => c.Kind == Former)
             ? null
             : page.Replace("{region}", region.ToString("00", CultureInfo.InvariantCulture), StringComparison.Ordinal).Replace("{istat}", m.IstatCode, StringComparison.Ordinal)
-                .Replace(NationalPages.CodeMark, source.Counts[0].Code, StringComparison.Ordinal) is var url && DirectLink.IsWeb(url) ? url : null;
+                .Replace("{istat_number}", m.IstatCode.TrimStart('0'), StringComparison.Ordinal).Replace(NationalPages.CodeMark, source.Counts[0].Code, StringComparison.Ordinal) is var url && DirectLink.IsWeb(url) ? url : null;
     }
 
     /// <summary>The residents by the official count, and the year it is of; null when we did not read it.</summary>
@@ -112,7 +115,7 @@ public static class NationalLists
     /// <summary>The file of the list: for a vote, the one of the last day this municipality is in.</summary>
     public static string FileOf(Source source) => source.Counts[0].Edition is { } day ? source.List.AddressOf(day) : source.List.Address;
 
-    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report;
+    private static bool IsPerMunicipality(Source source) => source.Counts[0].Kind is Own or Group or Former or Report or NationalReaders.TrafficCameras;
 
     /// <summary>Read page by page: a municipality can be still to read.</summary>
     private static bool IsByPage(NationalSourceState list) => HasNoFile(list) && list.Municipalities.Exists(c => c.Kind == Report);
@@ -128,6 +131,7 @@ public static class NationalLists
 
     /// <summary>How many there are, for a row; nothing when the dataset is not in a national list, or when it is not something to count.</summary>
     public static string? Count(Reading reading, string dataset) =>
+        dataset == Traffic && reading.National.Any(s => s.List.Dataset == dataset) ? L.T("zone with cameras", "ZTL con telecamere") :
         reading.National.Where(s => s.List.Dataset == dataset && !IsPerMunicipality(s) && !IsVote(s)).Sum(s => s.Counts.Sum(c => c.Count)) is > 0 and var count ? Num(count) : null;
 
     /// <summary>The card of a municipality's page.</summary>
@@ -138,8 +142,8 @@ public static class NationalLists
             return;
         }
 
-        b.Append($"<section class=\"card\" id=\"national\"><h2>{L.T("From the national lists", "Dagli elenchi nazionali")}</h2>");
-        b.Append($"<p class=\"note\">{L.T("What ministries and national bodies publish about this municipality. We lead to the official data.", "Che cosa pubblicano i ministeri e gli enti nazionali su questo comune. Noi portiamo ai dati ufficiali.")}</p>");
+        b.Append($"<section class=\"card\" id=\"national\"><h2>{L.T("From the national and regional lists", "Dagli elenchi nazionali e regionali")}</h2>");
+        b.Append($"<p class=\"note\">{L.T("What ministries, national bodies and regions publish about this municipality. We lead to the official data.", "Che cosa pubblicano i ministeri, gli enti nazionali e le Regioni su questo comune. Noi portiamo ai dati ufficiali.")}</p>");
         foreach (var (place, d) in reading.Score.Datasets.Index())
         {
             var own = reading.National.Where(s => s.List.Dataset == d.Id).ToList();
@@ -151,7 +155,14 @@ public static class NationalLists
             b.Append($"<h3>{E(DatasetNames.Short(d))}</h3>");
             if (own.Count == 0)
             {
-                b.Append($"<p class=\"empty\">{(reading.States[place] == DatasetState.NoneListed ? d.Id == StaffAccounts
+                var regions = input.National!.Sources.Where(s => s.Dataset == d.Id).Select(s => s.Region).ToList();
+                b.Append($"<p class=\"empty\">{(d.Id == Traffic
+                    ? L.T("It is not among the municipalities allowed to watch a limited traffic zone with cameras. It can have one watched by its police.", "Non è fra i comuni autorizzati a controllare una ZTL con le telecamere. Può averne una controllata dai vigili.")
+                    : !regions.Contains(null) && !regions.Contains(reading.Score.Region)
+                    ? L.T("We have no list for this region yet.", "Per questa regione non abbiamo ancora un elenco.")
+                    : !regions.Contains(null)
+                    ? L.T("The list of the region has none in this municipality.", "L'elenco della Regione non ne ha in questo comune.")
+                    : reading.States[place] == DatasetState.NoneListed ? d.Id == StaffAccounts
                     ? L.T("The accounts have no permanent employees of this municipality: they can be with a union of municipalities, or the figures were not sent.", "Il conto annuale non riporta dipendenti a tempo indeterminato di questo comune: possono essere nell'unione di comuni, o i dati non sono stati inviati.")
                     : d.Id == Contracts
                     ? L.T("No notice above the European thresholds in the last year. Smaller contracts are with ANAC, whose data do not open to programs like ours.", "Nessun avviso sopra le soglie europee nell'ultimo anno. I contratti più piccoli li ha l'ANAC, i cui dati non si aprono a programmi come il nostro.")
@@ -194,7 +205,7 @@ public static class NationalLists
         {
             var own = OwnPage(source, m);
             b.Append(own is null ? $"<b>{title}</b>" : $"<a href=\"{E(own)}\" target=\"_blank\" rel=\"noopener noreferrer\"><b>{title}</b></a>");
-            b.Append(source.Counts.Any(c => c.Kind == Own) ? ""
+            b.Append(source.Counts.Any(c => c.Kind is Own or NationalReaders.TrafficCameras) ? ""
                 : source.Counts[0] is { Kind: Report } reports ? $" <small class=\"sub\">{(reports.Count == 1 ? L.T("one year", "un anno") : L.T($"{Num(reports.Count)} years", $"{Num(reports.Count)} anni"))}</small>"
                 : source.Counts.Any(c => c.Kind == Group) ? $" <small class=\"sub\">{L.T("figures of several municipalities together", "dati di più comuni insieme")}</small>"
                 : $" <small class=\"sub\">{L.T("figures still under the municipality or municipalities it was before", "dati ancora sotto il comune o i comuni di prima")}</small>");
@@ -209,7 +220,8 @@ public static class NationalLists
         b.Append(CultureInfo.InvariantCulture, $"</p><p>{E(list.Publisher)}, {L.T("data of", "dati del")} {Date(source)} · <a href=\"{E(list.LandingPage)}\" target=\"_blank\" rel=\"noopener noreferrer\">{L.T("The official list", "L'elenco ufficiale")}</a>");
         if (DirectLink.IsWeb(list.Address) && !HasNoFile(list))
         {
-            b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(list.Address.EndsWith(".zip", StringComparison.OrdinalIgnoreCase) ? L.T("The file for all of Italy (ZIP)", "Il file di tutta Italia (ZIP)") : L.T("The file for all of Italy (CSV)", "Il file di tutta Italia (CSV)"))}</a>");
+            var format = Path.GetExtension(new Uri(list.Address).AbsolutePath).ToUpperInvariant() is (".ZIP" or ".PDF") and var known ? known[1..] : "CSV";
+            b.Append($" · <a href=\"{E(list.Address)}\" rel=\"noopener noreferrer\">{(list.Region is null ? L.T("The file for all of Italy", "Il file di tutta Italia") : L.T("The file for all the region", "Il file di tutta la regione"))} ({format})</a>");
         }
 
         b.Append($" · <small class=\"sub\">{L.T("license", "licenza")}: {E(list.License ?? L.T("not stated", "non indicata"))}</small></p>");
@@ -265,6 +277,8 @@ public static class NationalLists
         (TenderNotices.Call, _) => L.T("calls for tenders", "bandi"),
         (TenderNotices.Award, true) => L.T("result", "esito di gara"),
         (TenderNotices.Award, _) => L.T("results", "esiti di gara"),
+        ("market", _) => L.T("with day and hours", "con giorno e orari"),
+        ("market_undated", _) => L.T("with no day given", "senza giorno indicato"),
         ("nursery", _) => L.T("nursery", "dell'infanzia"),
         ("primary", true) => L.T("primary", "primaria"),
         ("primary", _) => L.T("primary", "primarie"),

@@ -1,6 +1,7 @@
 using System.Globalization;
 using System.IO.Compression;
 using System.Text;
+using System.Text.RegularExpressions;
 using ItalianOpenData.Transit;
 
 namespace ItalianOpenData.National;
@@ -9,14 +10,15 @@ namespace ItalianOpenData.National;
 /// <param name="FormerKind">The kind when the list has it under a code no longer in use; null: the same.</param>
 /// <param name="Amount">How many it stands for: the residents of a municipality are one row.</param>
 /// <param name="CodeOfIpa">The publisher takes the code from IndicePA, which gives the one of Rifiano to Caines too: the name can say that it is another municipality of the province.</param>
+/// <param name="Province">Its two letters, where the list has no region.</param>
 /// <param name="Key">What makes it one: two rows with the same key, kind and municipality count once.</param>
-public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position, string? FormerKind = null, string? Region = null, int Amount = 1, bool CodeOfIpa = false);
+public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position, string? FormerKind = null, string? Region = null, int Amount = 1, bool CodeOfIpa = false, string? Province = null);
 
 /// <summary>
 /// Reads the national lists. Of every row only the place, the kind and a key to count with are looked at: never the name
 /// of the owner or of a candidate, an address to write to, a tax number.
 /// </summary>
-public static class NationalReaders
+public static partial class NationalReaders
 {
     /// <summary>To be raised when a reader learns something: every list is then read again at once.</summary>
     public const int Version = 2;
@@ -38,6 +40,11 @@ public static class NationalReaders
             return Population(file, reader);
         }
 
+        if (reader == NationalReader.TrafficZones)
+        {
+            return TrafficZones(PdfText.Lines(file));
+        }
+
         return Read(reader, new StreamReader(new MemoryStream(file, writable: false), Encoding.UTF8), today);
     }
 
@@ -48,6 +55,7 @@ public static class NationalReaders
         NationalReader.Waste => PerMunicipality(text, "Dato riferito a"),
         NationalReader.Projects => Projects(text),
         NationalReader.FuelStations => FuelStations(text),
+        NationalReader.Markets => Markets(text),
         _ => PerMunicipality(text, "Numero di comuni"),
     };
 
@@ -164,14 +172,52 @@ public static class NationalReaders
         static double? Degrees(string number) => double.TryParse(number, NumberStyles.Float, CultureInfo.InvariantCulture, out var d) && d != 0 ? d : null;
     }
 
+    /// <summary>
+    /// The municipalities the Ministry of Transport lets watch their limited traffic zone with cameras: a line each, its name and its
+    /// province, "ABANO TERME (PD)", after the title. One that is not there can have a zone all the same, watched by its police.
+    /// </summary>
+    private static List<NationalItem> TrafficZones(List<string> lines)
+    {
+        var items = lines.Select(l => InProvince().Match(l)).Where(m => m.Success)
+            .Select(m => new NationalItem(TrafficCameras, m.Value.ToUpperInvariant(), null, null, m.Groups["name"].Value, null, Province: m.Groups["province"].Value.ToUpperInvariant())).ToList();
+        return items.Count > lines.Count / 2 ? items : throw new InvalidDataException($"only {items.Count} lines of {lines.Count} are a municipality and its province: it is not the list we know");
+    }
+
+    [GeneratedRegex(@"^(?:COMUNE DI )?(?<name>.+?)\s*\((?<province>[A-Z]{2})\)$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex InProvince();
+
+    /// <summary>The municipality is in the list of the limited traffic zones with cameras.</summary>
+    internal const string TrafficCameras = "traffic_cameras";
+
+    /// <summary>
+    /// The markets on public ground of Lombardy: a row each, or one for each day of the week. Those whose municipality did not say when they
+    /// are held are counted apart.
+    /// </summary>
+    private static IEnumerable<NationalItem> Markets(TextReader text)
+    {
+        var rows = new CsvRows(text);
+        var (id, code, place, day) = rows.Read()
+            ? (Need(rows, "codice_id"), Need(rows, "istat"), Need(rows, "descom"), Need(rows, "giorno"))
+            : throw new InvalidDataException("the file is empty");
+        while (rows.Read())
+        {
+            yield return new NationalItem(rows[day].IsWhiteSpace() ? "market_undated" : "market", rows[id].ToString(), rows[code].ToString().PadLeft(6, '0'), null, rows[place].ToString(), null);
+        }
+    }
+
     private const string ProjectState = "stato_candidatura";
 
     /// <summary>Whether the reader finds the day of the data by itself, for a list with no edition in its address: in the file, or because it asks a search today.</summary>
-    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders;
+    internal static bool FindsDay(NationalReader reader) => reader is NationalReader.Projects or NationalReader.FuelStations or NationalReader.Tenders or NationalReader.Markets;
 
-    /// <summary>The day of a file that is renewed at the same address: the one it begins with, or the last one a project changed its state.</summary>
-    internal static DateOnly LastDay(NationalReader reader, byte[] file, DateOnly today)
+    /// <summary>The day of a file that is renewed at the same address: the one it begins with, the last one a project changed its state, or the one the site gives with it.</summary>
+    internal static DateOnly LastDay(NationalReader reader, byte[] file, DateOnly today, DateTimeOffset? lastModified = null)
     {
+        if (reader == NationalReader.Markets)
+        {
+            return lastModified is { } changed ? DateOnly.FromDateTime(changed.UtcDateTime) : throw new InvalidDataException("the site does not say of which day the file is");
+        }
+
         if (reader == NationalReader.FuelStations)
         {
             using var text = new StreamReader(new MemoryStream(file, writable: false), Encoding.UTF8);

@@ -176,22 +176,31 @@ municipalities:
 names:
   - { name: "Albaredo Arnaboldi", into: "018026" } # Campospinoso Albaredo
   - { name: "Avelengo", into: "021005" }
+  - { name: "Barberino Tavarnelle in Val di Pesa", into: "048054" } # Barberino Tavarnelle
   - { name: "Bari Sardo", into: "116002" }
+  - { name: "Biscegllie", into: "110003" } # Bisceglie
   - { name: "Bregano", into: "012144" } # Bardello con Malgesso e Bregano
   - { name: "Calliano", region: "Piemonte", into: "005014" }
   - { name: "Campospinoso", into: "018026" } # Campospinoso Albaredo
   - { name: "Capaccio Paestum", into: "065025" }
+  - { name: "Capriate San Gervaso", into: "016051" } # Capriate San Gervasio
   - { name: "Cascinette d'Ivrea", into: "001061" }
   - { name: "Casorzo", into: "005020" } # Casorzo Monferrato
   - { name: "Cassano all'Ionio", into: "078029" }
+  - { name: "Castel Fiorentino", into: "048010" }
+  - { name: "Castelfranco di Sopra", into: "051040" } # Castelfranco Piandiscò
+  - { name: "Castellamare del Golfo", into: "081005" } # Castellammare del Golfo
   - { name: "Castellania", into: "006045" } # Castellania Coppi
   - { name: "Castellinaldo d'Alba", into: "004051" }
   - { name: "Castelnuovo", region: "Trentino-Alto Adige", into: "022049" }
+  - { name: "Castiglione Fiorentino", into: "051012" } # Castiglion Fiorentino
   - { name: "Castro", region: "Lombardia", into: "016065" }
   - { name: "Cellio con Breia", into: "002171" }
   - { name: "Ceresole Alba", into: "004062" }
+  - { name: "Cernusco sul Naviglo", into: "015070" } # Cernusco sul Naviglio
   - { name: "Cerrina", into: "006059" } # Cerrina Monferrato
   - { name: "Chiusano di San Domenico", into: "064028" }
+  - { name: "Colle Val d'Elsa", into: "052012" } # Colle di Val d'Elsa
   - { name: "Cosio di Arroscia", into: "008023" } # Cosio D'Arroscia
   - { name: "Doberdò del Lago", into: "031003" }
   - { name: "Duino Aurisina", into: "032001" }
@@ -199,20 +208,25 @@ names:
   - { name: "Gargazzone", into: "021035" }
   - { name: "Gioiosa Ionica", into: "080039" }
   - { name: "Grana Monferrato", into: "005056" }
+  - { name: "Grassoney Saint Jean", into: "007033" } # Gressoney-Saint-Jean
+  - { name: "Iesi", into: "042021" }
   - { name: "Ionadi", into: "102017" }
   - { name: "Isola del Gran Sasso d'Italia", into: "067026" }
   - { name: "Livo", region: "Lombardia", into: "013130" }
   - { name: "Livo", region: "Trentino-Alto Adige", into: "022106" }
   - { name: "Martello", into: "021049" }
   - { name: "Mojo Alcantara", into: "083053" }
+  - { name: "Moltalcino", into: "052037" } # Montalcino
   - { name: "Monguelfo-Tesido", into: "021052" }
   - { name: "Monrupino", into: "032002" }
-  - { name: "Montagna sulla strada del vino Montan an der Weinstrasse", into: "021053" } # Montagna sulla strada del vino
   - { name: "Montagna", region: "Trentino-Alto Adige", into: "021053" }
+  - { name: "Montagna sulla strada del vino Montan an der Weinstrasse", into: "021053" } # Montagna sulla strada del vino
   - { name: "Montebello Jonico", into: "080053" }
   - { name: "Montemagno Monferrato", into: "005077" }
+  - { name: "Monterotodondo", into: "058065" } # Monterotondo
   - { name: "Moransengo", into: "005122" } # Moransengo-Tonengo
   - { name: "Murisengo Monferrato", into: "006113" }
+  - { name: "Ortisei Val Gardena", into: "021061" }
   - { name: "Ospedaletto", region: "Trentino-Alto Adige", into: "022130" }
   - { name: "Pojana Maggiore", into: "024079" }
   - { name: "Popoli", into: "068033" } # Popoli Terme
@@ -226,8 +240,10 @@ names:
   - { name: "Salorno sulla strada del vino", into: "021076" }
   - { name: "San Dorligo della Valle", into: "032004" }
   - { name: "San Giovanni di Fassa", into: "022250" }
+  - { name: "San Sepolcro", into: "051034" }
   - { name: "San Teodoro", region: "Sicilia", into: "083090" }
   - { name: "Sant'Andrea Apostolo dello Ionio", into: "079118" }
+  - { name: "Sant'Arcangelo di Romagna", into: "099018" }
   - { name: "Santa Domenica Talao", into: "078130" }
   - { name: "Savogna d'Isonzo", into: "031022" }
   - { name: "Sesto", region: "Trentino-Alto Adige", into: "021092" }

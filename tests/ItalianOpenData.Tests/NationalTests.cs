@@ -31,7 +31,8 @@ public class NationalTests
     private static readonly NationalPlaces Places = new(
         [("001001", "Uno", "Piemonte"), ("001002", "Due", "Piemonte"), ("001004", "Uguale", "Piemonte"), ("017001", "Uguale", "Lombardia")],
         new FormerCodes { Codes = new Dictionary<string, string> { ["001003"] = "001002" }, Names = [("Tre", null, "001002"), ("Livo", "Lombardia", "017001"), ("Livo", "Piemonte", "001001")] },
-        MunicipalityMap.Parse(Encoding.UTF8.GetBytes(Boundaries)));
+        MunicipalityMap.Parse(Encoding.UTF8.GetBytes(Boundaries)),
+        new Dictionary<string, string> { ["TO"] = "Piemonte", ["CO"] = "Lombardia" });
 
     private const string PharmacyHeader = "cod_farmacia;indirizzo;cod_comune;comune;data_inizio_validita;data_fine_validita;descrizione_tipologia;latitudine;longitudine";
 
@@ -254,6 +255,97 @@ public class NationalTests
         Assert.Contains("<b>1</b> fuel station · <b>1</b> on the motorway", Page(Inputs("001001", state with { Dataset = "C10" })), StringComparison.Ordinal);
     }
 
+    /// <summary>A PDF file with a page of two fonts, whose letters have numbers of their own; the objects that say so are in a packed stream.</summary>
+    private static byte[] Pdf(string content, string map)
+    {
+        var file = new MemoryStream();
+        Write("%PDF-1.7\n1 0 obj\n<</Type/Page/Parent 9 0 R/Resources<</ProcSet[/PDF /Text]/Font 3 0 R>>/Contents 2 0 R>>\nendobj\n");
+        Stream(2, "", content);
+        const string Fonts = "<</F1 4 0 R/F2 5 0 R>>\n";
+        const string First = "<</Type/Font/ToUnicode 6 0 R>>\n";
+        var index = $"3 0 4 {Fonts.Length} 5 {Fonts.Length + First.Length} ";
+        Stream(8, $"/Type/ObjStm/N 3/First {index.Length}", index + Fonts + First + "<</Type/Font>>");
+        Stream(6, "", map);
+        Write("9 0 obj\n<</Type/Pages/Kids[1 0 R]/Count 1>>\nendobj\n");
+        return file.ToArray();
+
+        void Write(string text) => file.Write(Encoding.Latin1.GetBytes(text));
+
+        void Stream(int id, string head, string text)
+        {
+            Write($"{id} 0 obj\n<<{head}/Filter/FlateDecode/Length 1>>\nstream\r\n");
+            using (var zip = new ZLibStream(file, CompressionLevel.Optimal, leaveOpen: true))
+            {
+                zip.Write(Encoding.Latin1.GetBytes(text));
+            }
+
+            Write("\nendstream\nendobj\n");
+        }
+    }
+
+    // 1 is U, 2 is N, 3 is O, 4 a space, 5 "(", 6 T, 13 ")": as \r, that one.
+    private const string Letters = "2 beginbfchar\n<01><0055>\n<04> <0020>\nendbfchar\n3 beginbfrange\n<02><03><004E>\n<05><05><0028>\n<06><06><0054>\nendbfrange\n1 beginbfrange\n<0d><0d><0029>\nendbfrange";
+
+    private const string Zones = "BT /F2 9 Tf 1 0 0 1 50 700 Tm (Elenco \\(aggiornato\\)) Tj /F1 9 Tf 1 0 0 1 50 680 Tm (\\001\\002)Tj <0304>Tj [(\\005\\006) -20 (\\003\\r)] TJ 12 TL "
+        + "/F2 9 Tf (TRE \\(CO\\))' 0 -12 Td (UGUALE \\(CO\\))Tj T* (COMUNE DI DUE \\(TO\\))Tj T* (ALTROVE \\(TO\\))Tj ET";
+
+    [Fact]
+    public async Task The_traffic_zones_are_the_lines_of_a_PDF_file()
+    {
+        Assert.Equal(["Elenco (aggiornato)", "UNO (TO)", "TRE (CO)", "UGUALE (CO)", "COMUNE DI DUE (TO)", "ALTROVE (TO)"], PdfText.Lines(Pdf(Zones, Letters)));
+
+        var source = Source with { Id = "zones", Dataset = "B05", Reader = NationalReader.TrafficZones, Address = "https://health.example/{version}.pdf", VersionPattern = new("/(\\d{4}-\\d{2}/zones_\\d{2}_\\d{2}_\\d{4})\\.pdf") };
+        var site = new Web(new() { ["/list"] = "<a href='/2026-01/zones_27_01_2026.pdf'></a><a href='/2025-02/zones_28_02_2025.pdf'></a>" }) { Files = new() { ["/2026-01/zones_27_01_2026.pdf"] = Pdf(Zones, Letters) } };
+        var state = await ReadAsync(site, null, source);
+
+        Assert.Equal((null, "https://health.example/2026-01/zones_27_01_2026.pdf", new DateOnly(2026, 1, 27), 5, 1), (state.Problem, state.Address, state.DataDate, state.ItemCount, state.ItemsElsewhere));
+        Assert.Equal([new("001001", "traffic_cameras", 1), new("001002", "traffic_cameras", 1), new("017001", "traffic_cameras", 1)], state.Municipalities); // Tre is now in Due, and in another province than the list says; of the two called Uguale, the one in the province of Como
+
+        await ReadAsync(site, state, source);
+        Assert.Single(site.Requested, p => p.EndsWith("2026.pdf", StringComparison.Ordinal));
+
+        var letter = new Web(new() { ["/list"] = "/2027-01/zones_27_01_2027.pdf" }) { Files = new() { ["/2027-01/zones_27_01_2027.pdf"] = Pdf("BT /F2 9 Tf (Dear) Tj T* (mayors) Tj ET", Letters) } };
+        Assert.Contains("it is not the list we know", (await ReadAsync(letter, state, source)).Problem, StringComparison.Ordinal);
+        Assert.Throws<InvalidDataException>(() => PdfText.Lines("<html>"u8.ToArray()));
+        Assert.Empty(PdfText.Lines("%PDF-1.4 1 0 obj <</Type/Page/Contents 2 0 R>> endobj 2 0 obj <<>> stream"u8.ToArray()));
+    }
+
+    [Fact]
+    public void Not_being_among_the_traffic_zones_is_not_an_answer()
+    {
+        var list = List("zones", "C10", read: true, new NationalCount("001001", "traffic_cameras", 1)) with { Address = "https://ministry.example/zones.pdf" };
+        static string OfTraffic(string html) => html[html.IndexOf("id=\"national\"", StringComparison.Ordinal)..];
+
+        var html = OfTraffic(Page(Inputs("001001", list)));
+        Assert.Contains("<b>List &lt;zones&gt;</b></p>", html, StringComparison.Ordinal);
+        Assert.Contains("The file for all of Italy (PDF)", html, StringComparison.Ordinal);
+
+        Assert.False(new NationalLists.Answers(new NationalFile { Sources = [list with { Dataset = "B05" }] }).SaysNone("001002", "B05"));
+        Assert.True(new NationalLists.Answers(new NationalFile { Sources = [list] }).SaysNone("001002", "C10"));
+    }
+
+    [Fact]
+    public async Task The_markets_of_a_region_say_nothing_of_the_others()
+    {
+        var source = Source with { Id = "markets", Reader = NationalReader.Markets, Address = "https://health.example/markets.csv?$limit=9", VersionPage = null, VersionPattern = null, Region = "Piemonte", MunicipalityPage = "https://health.example/markets.csv?istat={istat_number}" };
+        const string Markets = "\"codice_id\",\"istat\",\"descom\",\"giorno\"\n\"1\",\"1001\",\"UNO\",\"LUNEDÌ\"\n\"1\",\"1001\",\"UNO\",\"SABATO\"\n\"2\",\"1001\",\"UNO\",\"SABATO\"\n\"3\",\"1001\",\"UNO\",\n\"4\",\"1002\",\"DUE\",\"DOMENICA\"\n";
+        var site = new Web(new() { ["/markets.csv?$limit=9"] = Markets }) { LastModified = new(2026, 12, 22, 17, 0, 0, TimeSpan.Zero) };
+
+        var state = await ReadAsync(site, null, source);
+        Assert.Equal((null, new DateOnly(2026, 12, 22), 4, "Piemonte"), (state.Problem, state.DataDate, state.ItemCount, state.Region));
+        Assert.Equal([new("001001", "market", 2), new("001001", "market_undated", 1), new("001002", "market", 1)], state.Municipalities);
+        Assert.Contains("does not say of which day", (await ReadAsync(new Web(new() { ["/markets.csv?$limit=9"] = Markets }), null, source)).Problem, StringComparison.Ordinal);
+
+        var html = Page(Inputs("001001", state));
+        Assert.Contains("Pharmacies: <b>2</b> with day and hours · <b>1</b> with no day given · <a href=\"https://health.example/markets.csv?istat=1001\"", html, StringComparison.Ordinal);
+        Assert.Contains("The file for all the region (CSV)", html, StringComparison.Ordinal);
+
+        var absent = Inputs("001004", state);
+        Assert.Equal('-', States(absent)[0]);
+        Assert.Contains(absent.Scores.Municipalities[0].Region == "Piemonte" ? "The list of the region has none" : "We have no list for this region yet", Page(absent), StringComparison.Ordinal);
+        Assert.Contains("We have no list for this region yet", Page(Inputs("001004", state with { Region = "Lombardia" })), StringComparison.Ordinal);
+    }
+
     /// <summary>A search that knows these notices, each with its buyers and what it is, and answers one page at a time.</summary>
     private sealed class Search(params (string[] Buyers, string Form)[] notices) : HttpMessageHandler
     {
@@ -361,7 +453,7 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((18, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((20, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
@@ -607,6 +699,8 @@ public class NationalTests
 
         public Dictionary<string, byte[]> Files { get; init; } = [];
 
+        public DateTimeOffset? LastModified { get; init; }
+
         protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
         {
             var path = request.RequestUri!.PathAndQuery;
@@ -616,9 +710,14 @@ public class NationalTests
                 return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK) { Content = new ByteArrayContent(file), RequestMessage = request });
             }
 
-            return Task.FromResult(files.TryGetValue(path, out var text)
-                ? new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(text, Encoding.UTF8, path.EndsWith(".csv", StringComparison.Ordinal) ? "text/csv" : "text/html"), RequestMessage = request }
-                : new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request });
+            if (!files.TryGetValue(path, out var text))
+            {
+                return Task.FromResult(new HttpResponseMessage(HttpStatusCode.NotFound) { RequestMessage = request });
+            }
+
+            var answer = new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent(text, Encoding.UTF8, path.Contains(".csv", StringComparison.Ordinal) ? "text/csv" : "text/html"), RequestMessage = request };
+            answer.Content.Headers.LastModified = LastModified;
+            return Task.FromResult(answer);
         }
     }
 }

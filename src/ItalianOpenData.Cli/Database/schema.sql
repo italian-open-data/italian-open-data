@@ -286,16 +286,20 @@ CREATE TABLE national_source (
   bytes           INTEGER,
   item_count      INTEGER NOT NULL,             -- everything counted, in Italy
   items_elsewhere INTEGER NOT NULL,             -- of these, the ones in no municipality of the index
-  municipality_page TEXT                        -- the page of one municipality: {region} (2 digits), {istat} (6) and {code} stand for its codes
+  municipality_page TEXT,                       -- the page of one municipality: {region} (2 digits), {istat} (6), {istat_number}
+                                                -- (without the zeros in front) and {code} stand for its codes
+  region          TEXT                          -- the only region the list is about; null: all of Italy
 ) WITHOUT ROWID;
 
--- No row, for a list that was read: the list has nothing in that municipality.
+-- No row, for a list that was read: the list has nothing in that municipality. It is not an answer for the list of one region, nor for
+-- traffic_cameras: a municipality can have a zone without them.
 CREATE TABLE national_count (
   istat_code      TEXT NOT NULL REFERENCES municipality,
   source_id       TEXT NOT NULL REFERENCES national_source ON DELETE CASCADE,
   kind            TEXT NOT NULL,                -- pharmacy, dispensary; nursery, primary, lower_secondary, upper_secondary;
                                                 -- residents; employees; project_paid, project_running; fuel_station, motorway_fuel_station;
-                                                -- tender_call, tender_award (of the last year);
+                                                -- tender_call, tender_award (of the last year); market, market_undated;
+                                                -- traffic_cameras: allowed to watch its limited traffic zone with them;
                                                 -- waste: whose the figures are: own, group (several together), former (before a merger);
                                                 -- vote: the municipality voted; report: years with a report, on its own page
   item_count      INTEGER NOT NULL,

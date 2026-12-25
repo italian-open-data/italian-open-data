@@ -21,12 +21,15 @@ public sealed class NationalPlaces
     private readonly ILookup<string, (string IstatCode, string? Region)> _names;
     private readonly ILookup<string, (string IstatCode, string? Region)> _otherNames;
     private readonly IReadOnlyDictionary<string, string> _former;
+    private readonly IReadOnlyDictionary<string, string> _regionOfProvince;
     private readonly MunicipalityMap _map;
 
     /// <param name="municipalities">The code, the name and the region of every municipality of the index.</param>
     /// <param name="former">What the lists can still call them.</param>
-    public NationalPlaces(IEnumerable<(string IstatCode, string Name, string Region)> municipalities, FormerCodes former, MunicipalityMap map)
+    /// <param name="regionOfProvince">The region of each province by its two letters, for a list that has only those.</param>
+    public NationalPlaces(IEnumerable<(string IstatCode, string Name, string Region)> municipalities, FormerCodes former, MunicipalityMap map, IReadOnlyDictionary<string, string>? regionOfProvince = null)
     {
+        _regionOfProvince = regionOfProvince ?? new Dictionary<string, string>();
         var all = municipalities.ToList();
         (_former, _map) = (former.Codes, map);
         _known = all.Select(m => m.IstatCode).ToHashSet(StringComparer.Ordinal);
@@ -39,7 +42,8 @@ public sealed class NationalPlaces
         (item is { CodeOfIpa: true, IstatCode: { } code, Place: { } own } && _names[Slug(own)].ToList() is [var named] && named.IstatCode.AsSpan(0, 3).SequenceEqual(code.AsSpan(0, Math.Min(3, code.Length))) ? named.IstatCode : null)
         ?? Known(item.IstatCode)
         ?? Known(item.CadastralCode is { } cadastral ? _map.OfCadastralCode(cadastral) : null)
-        ?? (item.Place is { } name ? OfName(name, RegionKey(item.Region)) : null)
+        ?? (item.Place is { } name ? OfName(name, RegionKey(item.Region ?? (item.Province is { } province ? _regionOfProvince.GetValueOrDefault(province) : null))) : null)
+        ?? (item is { Place: { } only, Province: not null } ? OfName(only, null) : null) // typed by hand, "BIELLA (BL)": a name that no other has says enough
         ?? Known(item.Position is { } p ? _map.Find(p.Latitude, p.Longitude) : null);
 
     /// <summary>Whether this is the name of the municipality: with another code, it only changed its province.</summary>

@@ -788,7 +788,7 @@ async Task<int> RunNational(IndexData index)
         var places = new Lazy<Task<NationalPlaces?>>(async () =>
         {
             var boundaries = await web.DownloadAsync(new Uri(MunicipalityMap.Address), TransitIndexer.MaxBytes, CancellationToken.None);
-            return boundaries.Ok ? new NationalPlaces(index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name, m.Info.Region.Name)), former, MunicipalityMap.Parse(boundaries.Content)) : null;
+            return boundaries.Ok ? new NationalPlaces(index.Repository.Municipalities.Select(m => (m.Info.IstatCode, m.Info.Name, m.Info.Region.Name)), former, MunicipalityMap.Parse(boundaries.Content), index.Repository.Municipalities.Where(m => m.Info.Province.Code is not null).DistinctBy(m => m.Info.Province.Code).ToDictionary(m => m.Info.Province.Code!, m => m.Info.Region.Name, StringComparer.Ordinal)) : null;
         });
         async Task<IReadOnlyDictionary<string, string>?> TaxCodes()
         {

@@ -231,6 +231,31 @@ sources:
     license: riuso libero
     landing_page: https://ted.europa.eu/it/
 
+  # The Ministry of Transport: the municipalities it lets watch their limited traffic zone with cameras. A new PDF every January, with a line for each.
+  - id: traffic-zones
+    dataset: B05
+    reader: traffic_zones
+    title: Allowed to watch its limited traffic zone with cameras
+    title_it: Autorizzato a controllare la ZTL con le telecamere
+    address: https://www.mit.gov.it/nfsmitgov/files/media/normativa/{version}.pdf
+    version_page: https://www.mit.gov.it/normativa/autorizzazioni-per-le-zone-traffico-limitato-ztl-ai-comuni
+    version_pattern: '/normativa/(\d{4}-\d{2}/[\w-]*varchi[\w-]*_\d{2}_\d{2}_\d{4})\.pdf'
+    publisher: Ministero delle Infrastrutture e dei Trasporti
+    landing_page: https://www.mit.gov.it/normativa/autorizzazioni-per-le-zone-traffico-limitato-ztl-ai-comuni
+
+  # The markets on public ground, as the municipalities tell them to their region. Only Lombardy has a list that programs may read.
+  - id: markets-lombardy
+    dataset: B09
+    reader: markets
+    region: Lombardia
+    title: Markets on public ground
+    title_it: Mercati su aree pubbliche
+    address: https://www.dati.lombardia.it/resource/68zx-njaw.csv?$limit=20000
+    municipality_page: https://www.dati.lombardia.it/resource/68zx-njaw.csv?$select=ubicazione,indirizzi,periodicita_tipo%20as%20frequenza,giorno,dalle_ore_invernale%20as%20dalle_inverno,alle_ore_invernale%20as%20alle_inverno,dalle_ore_estivo%20as%20dalle_estate,alle_ore_estivo%20as%20alle_estate,mesi_svolgimento%20as%20mesi&istat={istat_number}
+    publisher: Regione Lombardia
+    license: CC0-1.0
+    landing_page: https://www.dati.lombardia.it/d/68zx-njaw
+
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.
 #

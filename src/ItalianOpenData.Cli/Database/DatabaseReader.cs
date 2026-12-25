@@ -404,7 +404,8 @@ public static class DatabaseReader
             Sources = Rows(connection, $"""
                 SELECT id, dataset_id, title, title_it, address, publisher, license, landing_page, attempted_at, reason, problem, failures,
                        reader_version, read_at, data_date, bytes, item_count, items_elsewhere,
-                       {(HasColumn(connection, "national_source", "municipality_page") ? "municipality_page" : "NULL")}
+                       {(HasColumn(connection, "national_source", "municipality_page") ? "municipality_page" : "NULL")},
+                       {(HasColumn(connection, "national_source", "region") ? "region" : "NULL")}
                 FROM national_source ORDER BY id
                 """)
                 .Select(r => new NationalSourceState
@@ -428,6 +429,7 @@ public static class DatabaseReader
                     ItemCount = r.Int(16),
                     ItemsElsewhere = r.Int(17),
                     MunicipalityPage = r.TextOrNull(18),
+                    Region = r.TextOrNull(19),
                     Municipalities = counts[r.Text(0)].ToList(),
                 })
                 .ToList(),

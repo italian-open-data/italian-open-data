@@ -99,8 +99,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         var editions = new List<(string Name, DateOnly Day)>();
         foreach (var name in pattern.Matches(page.Html ?? string.Empty).Select(m => m.Groups[1].Value).Distinct(StringComparer.Ordinal))
         {
-            var year = name.Length == 4 ? name + source.YearDay : name;
-            if (year.Length < 8 || !DateOnly.TryParseExact(year[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day))
+            if (DayOf(name.Length == 4 ? name + source.YearDay : name) is not { } day)
             {
                 return Failed(Reason.Unreadable, $"the name of the edition, '{name}', is not a year and does not end with a day");
             }
@@ -141,16 +140,16 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                 try
                 {
                     var today = DateOnly.FromDateTime(clock().UtcDateTime);
-                    var day = named ?? NationalReaders.LastDay(source.Reader, file.Content!, today);
+                    var day = named ?? NationalReaders.LastDay(source.Reader, file.Content!, today, file.LastModified);
                     var (counts, items, elsewhere) = Count(NationalReaders.Read(source.Reader, file.Content!, today), where);
                     if (items == 0 || (source.Since is null && items - elsewhere < (before?.ItemCount - before?.ItemsElsewhere) / 2))
                     {
                         return Failed(Reason.Unreadable, $"the file holds {items - elsewhere} items in our municipalities, less than half of the edition before: it may be cut short"); // kept until it is whole again
                     }
 
-                    if (source.Reader == NationalReader.Votes)
+                    if (source.Reader is NationalReader.Votes or NationalReader.TrafficZones)
                     {
-                        counts = counts.ConvertAll(c => c with { Count = 1, Edition = day }); // two names of the same municipality are one
+                        counts = counts.ConvertAll(c => c with { Count = 1, Edition = source.Reader == NationalReader.Votes ? day : null }); // two names of the same municipality are one
                     }
 
                     if (source.Since is not null)
@@ -190,7 +189,8 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
                 : Read(source.Address, today, answer.Bytes, items, 0, answer.Counts);
         }
 
-        string Address(string edition) => source.Address.Replace(NationalSource.VersionMark, Uri.EscapeDataString(edition), StringComparison.Ordinal);
+        // An edition can also be in a folder of its own, as "2026-01/list_27_01_2026".
+        string Address(string edition) => source.Address.Replace(NationalSource.VersionMark, string.Join('/', edition.Split('/').Select(Uri.EscapeDataString)), StringComparison.Ordinal);
 
         NationalSourceState Read(string address, DateOnly day, long bytes, int items, int elsewhere, List<NationalCount> counts) => Described(
             new NationalSourceState
@@ -223,6 +223,12 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
             },
             source);
     }
+
+    /// <summary>The day the name of an edition ends with: 20260127, or 27_01_2026.</summary>
+    internal static DateOnly? DayOf(string name) =>
+        name.Length >= 10 && DateOnly.TryParseExact(name[^10..], "dd_MM_yyyy", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day) ? day
+        : name.Length >= 8 && DateOnly.TryParseExact(name[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out day) ? day
+        : null;
 
     /// <summary>How many items of each kind a municipality has; how many there are in all, and how many are in none.</summary>
     internal static (List<NationalCount> Counts, int Items, int Elsewhere) Count(IEnumerable<NationalItem> items, NationalPlaces places)
@@ -262,6 +268,7 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         License = source.License,
         LandingPage = source.LandingPage,
         MunicipalityPage = source.MunicipalityPage,
+        Region = source.Region,
     };
 
     internal static NationalSourceState Described(NationalSourceState state, NationalPages pages) => state with

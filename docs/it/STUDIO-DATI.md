@@ -158,7 +158,7 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Contratti pubblici (C05) | ANAC; per i più grandi, la [gazzetta europea degli appalti](https://docs.ted.europa.eu/api/latest/search.html) (TED) | ANAC no. **TED fatto**, senza chiavi: 6.066 bandi ed esiti in un anno, in 1.188 comuni. Solo i contratti sopra le soglie europee |
 | Strade e numeri civici | Agenzia delle entrate (ANNCSU) | No, risponde 403 da qui |
 | Strutture (B04), eventi (B07) | Ogni comune | **Costruito il 25 dicembre** (`iod services`): li indica la pagina iniziale, vedi sotto |
-| ZTL (B05) e mercati (B09) | Ministero dei trasporti; Regione Lombardia | **Trovati il 25 dicembre**: ZTL in tutta Italia, mercati in Lombardia, vedi sotto |
+| ZTL (B05) e mercati (B09) | Ministero dei trasporti; Regione Lombardia | **Fatti il 25 dicembre**: 571 comuni con le telecamere in tutta Italia; 1.425 mercati in 1.000 comuni della Lombardia. Vedi sotto |
 | Parcheggi (B05) e Wi-Fi (B08) | Ogni comune, a modo suo; il Wi-Fi anche alcune regioni | Nessuna fonte nazionale che risponda, vedi sotto |
 | Defibrillatori (B06) | Il 118 di ogni regione | **Provato il 25 dicembre**: aperti in pochi posti, vedi sotto |
 | Autobus in tempo reale (B02) | Aziende di trasporto | **Provato il 25 dicembre**: Roma e Bari rispondono, vedi sotto |
@@ -216,8 +216,8 @@ Provato il 25 dicembre 2026, solo fonti ufficiali e solo dove il robots.txt lo p
 
 | Dato | Fonte | Che cosa c'è | Conviene? |
 |---|---|---|---|
-| ZTL | [Ministero dei trasporti](https://www.mit.gov.it/normativa/autorizzazioni-per-le-zone-traffico-limitato-ztl-ai-comuni), un PDF di una riga per comune, nuovo ogni anno a gennaio | 572 comuni autorizzati a controllare la ZTL con le telecamere (27 gennaio 2026); 558 riconosciuti dal nome così com'è, gli altri 14 da sistemare | **Sì**: tutta Italia, 40 KB |
-| Mercati | [Regione Lombardia](https://www.dati.lombardia.it/d/68zx-njaw), dati aperti (CC0), aggiornati il 22 dicembre 2026 | 1.425 mercati in 1.000 comuni su 1.501, con luogo, giorno e orari | **Sì**, dicendo che è solo la Lombardia |
+| ZTL | [Ministero dei trasporti](https://www.mit.gov.it/normativa/autorizzazioni-per-le-zone-traffico-limitato-ztl-ai-comuni), un PDF di una riga per comune, nuovo ogni anno a gennaio | 571 comuni autorizzati a controllare la ZTL con le telecamere (27 gennaio 2026; uno è scritto due volte). È compilato a mano: 16 nomi e qualche provincia sono sbagliati, e li correggiamo | **Fatto**: tutta Italia, 40 KB |
+| Mercati | [Regione Lombardia](https://www.dati.lombardia.it/d/68zx-njaw), dati aperti (CC0), aggiornati il 22 dicembre 2026 | 1.425 mercati in 1.000 comuni su 1.501: 971 con giorno e orari, 454 solo con il luogo | **Fatto**, dicendo che è solo la Lombardia |
 | Mercati | Emilia-Romagna | Solo un rapporto con i totali; la ricerca per le persone è vietata ai programmi | No |
 | Mercati | [Veneto](https://www.regione.veneto.it/web/attivita-produttive/al-dettaglio-su-aree-pubbliche) | Un calendario in PDF ogni anno: il robots.txt vieta i documenti | No |
 | Wi-Fi | [Friuli-Venezia Giulia](https://www.dati.friuliveneziagiulia.it/d/53ur-f9mj), dati aperti (IODL 2.0) | 749 punti in almeno 156 comuni; circa 220 risultano guasti | Da valutare: una regione piccola |
@@ -227,7 +227,7 @@ Provato il 25 dicembre 2026, solo fonti ufficiali e solo dove il robots.txt lo p
 | Parcheggi | Portali aperti: Lombardia, Trento, Lecce | Un elenco per comune, 50 circa in Lombardia, quasi tutti fermi al 2021 | No |
 
 Essere nell'elenco delle ZTL vuol dire poter usare le telecamere: un comune che non c'è può avere una ZTL controllata dai vigili. Un comune fuori dalla
-Lombardia non ha «nessun mercato»: non lo sappiamo. Il sito deve dire tutte e due le cose. Terremmo quanti ce ne sono e il link, non gli elenchi.
+Lombardia non ha «nessun mercato»: non lo sappiamo. Il sito dice tutte e due le cose. Si tiene quanti ce ne sono e il link, non gli elenchi.
 
 ### Autobus in tempo reale: Roma, Bari e forse Torino
 
