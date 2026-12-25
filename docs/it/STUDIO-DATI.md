@@ -147,12 +147,15 @@ Quasi sempre conviene la fonte nazionale: si apre una volta e copre tutti i comu
 | Risultati elettorali (C08) | Ministero dell'interno | **Fatto**: i voti nazionali di tutti i comuni, le ultime comunali di 6.932 |
 | Popolazione (C01) | ISTAT | **Fatto**: abitanti, nati, morti e trasferimenti di tutti i 7.894 comuni |
 | Dipendenti del comune (C12) | Ragioneria dello Stato | **Fatto**: 7.698 comuni |
-| Colonnine di ricarica | Piattaforma unica nazionale | Da provare |
+| Colonnine di ricarica | Piattaforma unica nazionale (PUN) | No: una mappa e una lista per le persone, niente da scaricare |
+| Consumo di suolo (C09) | ISPRA | Una [tabella ufficiale](https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/suolo/il-consumo-di-suolo/i-dati-sul-consumo-di-suolo) di tutti i comuni, ma il sito che la ospita (snpambiente.it) chiude la nostra connessione |
+| Bilanci (C02), incassi e pagamenti (C03) | Ragioneria generale dello Stato (OpenBDAP) | In manutenzione: da riprovare a gennaio, con tempi e costi delle opere. siope.it risponde 503 |
 | Frane e alluvioni | ISPRA (IdroGEO) | No: il robots.txt vieta i dati |
 | Luoghi della cultura | Ministero della cultura | No: il robots.txt vieta quasi tutto |
 | Progetti finanziati, PNRR (C06) | OpenCoesione, Italia Domani | No, rispondono 403 da qui |
 | Strade e numeri civici | Agenzia delle entrate (ANNCSU) | No, risponde 403 da qui |
-| Strutture comunali, parcheggi, ZTL, Wi-Fi, eventi, mercati (B04, B05, B07–B09) | Il singolo comune, ognuno a modo suo | Da studiare: è il gruppo più costoso |
+| Strutture (B04), eventi (B07) | Ogni comune | **Provato il 25 dicembre**: li indica già la pagina iniziale che apriamo, vedi sotto |
+| Parcheggi, ZTL, Wi-Fi, mercati (B05, B08, B09) | Ogni comune, a modo suo | Nessun posto comune trovato finora |
 | Defibrillatori (B06) | Il 118 di ogni regione | **Provato il 25 dicembre**: aperti in pochi posti, vedi sotto |
 | Autobus in tempo reale (B02) | Aziende di trasporto | **Provato il 25 dicembre**: Roma e Bari rispondono, vedi sotto |
 
@@ -180,6 +183,23 @@ La legge non dice che va pubblicato. Che cosa trova un programma (25 dicembre 20
 Un lettore oggi coprirebbe i 116 comuni di Bolzano e pochi altri. La strada è una lettera, non il codice: chiedere a Emilia-Romagna e
 Bologna di far entrare i programmi (i dati sono già aperti) e alle altre regioni di pubblicare l'elenco che la legge fa loro tenere.
 Terremmo solo quanti ce ne sono in ogni comune e il link: negli elenchi ci sono anche numeri di telefono.
+
+### Strutture ed eventi: la pagina iniziale dice già dove sono
+
+I siti rifatti con i fondi del PNRR seguono un solo modello, con *Vivere il Comune*, *Luoghi* ed *Eventi*. Il 25 dicembre abbiamo aperto la pagina
+iniziale di 60 comuni presi a caso tra quelli che si aprono (senza Halley e pochi altri): hanno risposto in 47.
+
+| Link nella pagina iniziale | Comuni su 47 | Che cosa c'è dietro |
+|---|---|---|
+| Uffici | 43 | non aperto |
+| Eventi | 41 | 26 aperti: qualcosa in circa metà; gli altri sono vuoti, o riempiti da uno script che un programma non esegue |
+| Luoghi | 38 | 25 aperti: qualcosa in 24 |
+| Argomenti «Parcheggi», «Mercato», «ZTL» | da 2 a 5 | troppo pochi |
+
+Le pagine iniziali che si aprono sono circa 5.800, quindi *Luoghi* dovrebbe arrivare a oltre 4.000 comuni. **Il censimento apre comunque quella pagina:** il link non costa
+richieste, e vedere se la pagina è vuota ne costa una o due al mese. Da tenere: l'indirizzo e quanti luoghi sono elencati, mai l'elenco. Un link a una pagina vuota
+non conta come trovato. Per gli uffici c'è anche un [file giornaliero di IndicePA](https://indicepa.gov.it/ipa-dati/dataset/unita-organizzative) (CC BY 4.0) per tutta Italia; contiene anche nomi di
+persone, quindi se ne potrebbero tenere solo i conteggi.
 
 ### Autobus in tempo reale: Roma, Bari e forse Torino
 
