@@ -15,16 +15,18 @@ public enum NationalReader
     Residents,
     PopulationChanges,
     Employees,
+    Projects,
 }
 
 /// <summary>A national list to read: one entry of <see cref="NationalCatalog.FileName"/>.</summary>
+/// <param name="VersionPage">Null, with the pattern, for a file the publisher renews at the same address: it is opened every time it is due, and the day of the data is in it.</param>
 /// <param name="Since">
 /// For a list whose editions do not replace each other, as the days of a vote: every one since this day is read, once, and each
 /// municipality keeps the last it is in. Null: only the latest is read.
 /// </param>
 /// <param name="YearDay">For an edition that is a year, the month and the day of the data: 1231, or 0101 for what is counted on 1 January.</param>
 public sealed record NationalSource(
-    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri VersionPage, Regex VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null, string YearDay = "1231")
+    string Id, string Dataset, NationalReader Reader, string Title, string? TitleIt, string Address, Uri? VersionPage, Regex? VersionPattern, string Publisher, string? License, string LandingPage, string? MunicipalityPage = null, DateOnly? Since = null, string YearDay = "1231")
 {
     /// <summary>What <see cref="Address"/> holds in place of the name of the edition.</summary>
     public const string VersionMark = "{version}";
@@ -58,8 +60,8 @@ public sealed class NationalCatalog
             var title = item.String("title", required: true);
             var titleIt = item.String("title_it");
             var address = item.String("address", required: true);
-            var page = item.String("version_page", required: true);
-            var pattern = Pattern(item, item.String("version_pattern", required: true));
+            var page = item.String("version_page");
+            var pattern = Pattern(item, item.String("version_pattern"));
             var publisher = item.String("publisher", required: true);
             var license = item.String("license");
             var landing = item.String("landing_page", required: true);
@@ -72,7 +74,7 @@ public sealed class NationalCatalog
             }
 
             item.ReportUnknownKeys();
-            if (id is null || dataset is null || reader is null || title is null || address is null || page is null || pattern is null || publisher is null || landing is null)
+            if (id is null || dataset is null || reader is null || title is null || address is null || publisher is null || landing is null)
             {
                 continue;
             }
@@ -87,13 +89,19 @@ public sealed class NationalCatalog
                 item.Error(item.MarkOf("dataset"), $"unknown dataset '{dataset}'");
             }
 
-            if (!address.Contains(NationalSource.VersionMark, StringComparison.Ordinal))
+            var marked = address.Contains(NationalSource.VersionMark, StringComparison.Ordinal);
+            if (marked != page is not null || marked != pattern is not null)
             {
-                item.Error(item.MarkOf("address"), $"the address needs {NationalSource.VersionMark}: the name of the edition");
+                item.Error(item.MarkOf("address"), $"{NationalSource.VersionMark} in the address, version_page and version_pattern go together");
+            }
+
+            if (!marked && reader != NationalReader.Projects)
+            {
+                item.Error(item.MarkOf("address"), $"the address needs {NationalSource.VersionMark}, the name of the edition: this reader finds no date in the file");
             }
 
             var web = true;
-            foreach (var (key, value) in new[] { ("address", address.Replace(NationalSource.VersionMark, "0", StringComparison.Ordinal)), ("version_page", page), ("landing_page", landing), ("municipality_page", ownPage ?? landing) })
+            foreach (var (key, value) in new[] { ("address", address.Replace(NationalSource.VersionMark, "0", StringComparison.Ordinal)), ("version_page", page ?? landing), ("landing_page", landing), ("municipality_page", ownPage ?? landing) })
             {
                 if (!Uri.TryCreate(value, UriKind.Absolute, out var url) || url.Scheme is not ("http" or "https"))
                 {
@@ -104,7 +112,7 @@ public sealed class NationalCatalog
 
             if (web)
             {
-                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, new Uri(page), pattern, publisher, license, landing, ownPage, since, yearDay.Replace("-", "", StringComparison.Ordinal)));
+                sources.Add(new NationalSource(id, dataset, reader.Value, title, titleIt, address, page is null ? null : new Uri(page), pattern, publisher, license, landing, ownPage, since, yearDay.Replace("-", "", StringComparison.Ordinal)));
             }
         }
 

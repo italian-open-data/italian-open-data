@@ -217,6 +217,10 @@ whose site is closed included. An edition already read is not downloaded again.
 - **Traffic fines**: the Ministry of the Interior has no file with every municipality, only a page for each, found with its own code. The
   codes are in one file; `national_count.code` is the one of the municipality, for `{code}` in `national_source.municipality_page`. Of a page
   only how many years have a report (`report`) and the last one (`edition`) are kept. `national_count.read_at` is when it was read: with none, the count says nothing yet.
+- **Digital projects**: the Department for Digital Transformation publishes on GitHub, every day at the same address, the projects of the recovery plan (PNRR) it
+  gave a grant to. Of each municipality only how many are finished and paid (`project_paid`) and how many are not paid yet (`project_running`) are kept; the ones it gave
+  up are left out. With no edition in the address the file is opened every time it is due, and `data_date` is the last day in it. Its codes come from IndicePA,
+  which gives Caines the one of Rifiano: so the name of the body has the last word inside a province.
 - **No row**, for a list with a `read_at`, means that the list has none there; for the costs of waste, that ISPRA does not have them. Two municipalities born from a part of another,
   Mappano and Misiliscemi, are the exception: a list can still count theirs with the one they left.
 - **Old codes**: the ministries go on using codes that changed or municipalities that merged.

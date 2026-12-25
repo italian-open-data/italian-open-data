@@ -237,7 +237,7 @@ public class ReadingTests
         var themes = Themes.Of(catalog, datasets);
         Assert.DoesNotContain(themes, t => t.Id.Length == 0);
         Assert.Equal(catalog.Datasets.Count(d => d.Theme is not null), themes.Sum(t => t.Places.Count)); // each once
-        Assert.Equal(["C01", "C04", "C08", "C10", "C11", "C12"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
+        Assert.Equal(["C01", "C04", "C06", "C08", "C10", "C11", "C12"], catalog.Datasets.Where(d => d.Holder != Holder.Municipality && d.Theme is not null).Select(d => d.Id)); // of what others hold, only what we look for
         Assert.Equal(["residents", "services"], themes.Where(t => t.Optional).Select(t => t.Id));
         Assert.All(catalog.Themes, t => Assert.Contains($"i.i-{t.Id}{{", SiteLayout.Styles, StringComparison.Ordinal));
         Assert.Equal(themes.Select(t => t.Id), catalog.Themes.Select(t => t.Id).Where(id => catalog.Datasets.Any(d => d.Theme == id))); // the order of the catalog, without the empty ones

@@ -79,14 +79,19 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
     private async Task<NationalSourceState?> ReadAsync(NationalSource source, NationalSourceState? before, CancellationToken cancellationToken)
     {
         var failures = before?.Failures ?? 0;
-        var page = await _pages.GetOrAdd(source.VersionPage, url => web.GetAsync(url, cancellationToken)); // the same for the four lists of schools
+        if (source is not { VersionPage: { } versions, VersionPattern: { } pattern })
+        {
+            return await ReadFilesAsync([(string.Empty, null)], null);
+        }
+
+        var page = await _pages.GetOrAdd(versions, url => web.GetAsync(url, cancellationToken)); // the same for the four lists of schools
         if (!page.Ok)
         {
             return Failed(Reasons.OfRequest(page.Status, page.Problem), page.Problem);
         }
 
         var editions = new List<(string Name, DateOnly Day)>();
-        foreach (var name in source.VersionPattern.Matches(page.Html ?? string.Empty).Select(m => m.Groups[1].Value).Distinct(StringComparer.Ordinal))
+        foreach (var name in pattern.Matches(page.Html ?? string.Empty).Select(m => m.Groups[1].Value).Distinct(StringComparer.Ordinal))
         {
             var year = name.Length == 4 ? name + source.YearDay : name;
             if (year.Length < 8 || !DateOnly.TryParseExact(year[^8..], "yyyyMMdd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day))
@@ -107,76 +112,79 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
         }
 
         var usable = before is { ReadAt: not null, DataDate: not null } && before.ReaderVersion == NationalReaders.Version && Edition(source, before.Address) is not null ? before : null;
-        var due = editions.Where(e => usable is null || (source.Since is null ? usable.Address != Address(e.Name) || usable.DataDate != e.Day : e.Day > usable.DataDate)).ToList();
-        if (due.Count == 0)
-        {
-            return Described(before! with { AttemptedAt = clock(), Reason = null, Problem = null, Failures = 0 }, source);
-        }
+        var due = editions.Where(e => usable is null || (source.Since is null ? usable.Address != Address(e.Name) || usable.DataDate != e.Day : e.Day > usable.DataDate)).Select(e => (e.Name, (DateOnly?)e.Day)).ToList();
+        return due.Count == 0 ? Described(before! with { AttemptedAt = clock(), Reason = null, Problem = null, Failures = 0 }, source) : await ReadFilesAsync(due, usable);
 
-        if (await places() is not { } where)
+        // Without a day, the last one the file names.
+        async Task<NationalSourceState?> ReadFilesAsync(List<(string Name, DateOnly? Day)> files, NationalSourceState? usable)
         {
-            return null;
-        }
-
-        foreach (var (name, day) in due)
-        {
-            var file = await web.DownloadAsync(new Uri(Address(name)), MaxBytes, cancellationToken);
-            if (!file.Ok)
+            if (await places() is not { } where)
             {
-                var reason = Reasons.OfRequest(file.Status, file.Problem);
-                return Failed(reason == Reason.Unreachable && file.Status == 200 ? Reason.Unreadable : reason, file.Problem); // too large
+                return null;
             }
 
-            try
+            foreach (var (name, named) in files)
             {
-                var (counts, items, elsewhere) = Count(NationalReaders.Read(source.Reader, file.Content!, DateOnly.FromDateTime(clock().UtcDateTime)), where);
-                if (items == 0 || (source.Since is null && items - elsewhere < (before?.ItemCount - before?.ItemsElsewhere) / 2))
+                var file = await web.DownloadAsync(new Uri(Address(name)), MaxBytes, cancellationToken);
+                if (!file.Ok)
                 {
-                    return Failed(Reason.Unreadable, $"the file holds {items - elsewhere} items in our municipalities, less than half of the edition before: it may be cut short"); // kept until it is whole again
+                    var reason = Reasons.OfRequest(file.Status, file.Problem);
+                    return Failed(reason == Reason.Unreachable && file.Status == 200 ? Reason.Unreadable : reason, file.Problem); // too large
                 }
 
-                if (source.Reader == NationalReader.Votes)
+                try
                 {
-                    counts = counts.ConvertAll(c => c with { Count = 1, Edition = day }); // two names of the same municipality are one
-                }
-
-                if (source.Since is not null)
-                {
-                    var here = counts.Select(c => c.IstatCode).ToHashSet(StringComparer.Ordinal);
-                    counts = [.. counts, .. (usable?.Municipalities ?? []).Where(c => !here.Contains(c.IstatCode))];
-                    counts.Sort((a, b) => string.CompareOrdinal(a.IstatCode, b.IstatCode));
-                    elsewhere += usable?.ItemsElsewhere ?? 0;
-                    items = counts.Count + elsewhere;
-                }
-
-                // For a list with many editions, the ones already read stay even if the next fails: it goes on from there.
-                before = usable = Described(
-                    new NationalSourceState
+                    var today = DateOnly.FromDateTime(clock().UtcDateTime);
+                    var day = named ?? NationalReaders.LastDay(file.Content!, today);
+                    var (counts, items, elsewhere) = Count(NationalReaders.Read(source.Reader, file.Content!, today), where);
+                    if (items == 0 || (source.Since is null && items - elsewhere < (before?.ItemCount - before?.ItemsElsewhere) / 2))
                     {
-                        Id = source.Id,
-                        Dataset = source.Dataset,
-                        Title = source.Title,
-                        Address = Address(name),
-                        Publisher = source.Publisher,
-                        LandingPage = source.LandingPage,
-                        AttemptedAt = clock(),
-                        ReaderVersion = NationalReaders.Version,
-                        ReadAt = clock(),
-                        DataDate = day,
-                        Bytes = file.Content!.Length,
-                        ItemCount = items,
-                        ItemsElsewhere = elsewhere,
-                        Municipalities = counts,
-                    },
-                    source);
-            }
-            catch (InvalidDataException ex)
-            {
-                return Failed(Reason.Unreadable, $"{(due.Count > 1 ? name + ": " : "")}{ex.Message}");
-            }
-        }
+                        return Failed(Reason.Unreadable, $"the file holds {items - elsewhere} items in our municipalities, less than half of the edition before: it may be cut short"); // kept until it is whole again
+                    }
 
-        return before;
+                    if (source.Reader == NationalReader.Votes)
+                    {
+                        counts = counts.ConvertAll(c => c with { Count = 1, Edition = day }); // two names of the same municipality are one
+                    }
+
+                    if (source.Since is not null)
+                    {
+                        var here = counts.Select(c => c.IstatCode).ToHashSet(StringComparer.Ordinal);
+                        counts = [.. counts, .. (usable?.Municipalities ?? []).Where(c => !here.Contains(c.IstatCode))];
+                        counts.Sort((a, b) => string.CompareOrdinal(a.IstatCode, b.IstatCode));
+                        elsewhere += usable?.ItemsElsewhere ?? 0;
+                        items = counts.Count + elsewhere;
+                    }
+
+                    // For a list with many editions, the ones already read stay even if the next fails: it goes on from there.
+                    before = usable = Described(
+                        new NationalSourceState
+                        {
+                            Id = source.Id,
+                            Dataset = source.Dataset,
+                            Title = source.Title,
+                            Address = Address(name),
+                            Publisher = source.Publisher,
+                            LandingPage = source.LandingPage,
+                            AttemptedAt = clock(),
+                            ReaderVersion = NationalReaders.Version,
+                            ReadAt = clock(),
+                            DataDate = day,
+                            Bytes = file.Content!.Length,
+                            ItemCount = items,
+                            ItemsElsewhere = elsewhere,
+                            Municipalities = counts,
+                        },
+                        source);
+                }
+                catch (InvalidDataException ex)
+                {
+                    return Failed(Reason.Unreadable, $"{(files.Count > 1 ? name + ": " : "")}{ex.Message}");
+                }
+            }
+
+            return before;
+        }
 
         string Address(string edition) => source.Address.Replace(NationalSource.VersionMark, Uri.EscapeDataString(edition), StringComparison.Ordinal);
 
@@ -248,7 +256,8 @@ public sealed class NationalIndexer(PoliteFetcher web, Func<Task<NationalPlaces?
     private static string? Edition(NationalSource source, string address)
     {
         var parts = source.Address.Split(NationalSource.VersionMark, 2);
-        return address.Length >= parts[0].Length + parts[1].Length && address.StartsWith(parts[0], StringComparison.Ordinal) && address.EndsWith(parts[1], StringComparison.Ordinal)
+        return parts.Length == 1 ? address == source.Address ? string.Empty : null
+            : address.Length >= parts[0].Length + parts[1].Length && address.StartsWith(parts[0], StringComparison.Ordinal) && address.EndsWith(parts[1], StringComparison.Ordinal)
             ? address[parts[0].Length..^parts[1].Length] : null;
     }
 }

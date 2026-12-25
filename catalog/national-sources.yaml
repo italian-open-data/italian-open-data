@@ -7,9 +7,10 @@
 #   id:              fixed: the database refers to it
 #   dataset:         the dataset of catalog/expected.yaml it answers to
 #   reader:          how the file is read (National/NationalReaders.cs): pharmacies, schools, waste, waste_costs, votes,
-#                    residents, population_changes or employees
+#                    residents, population_changes, employees or projects
 #   title, title_it: what the list holds, for the site
-#   address:         the file. {version} stands for the latest edition named in version_page
+#   address:         the file. {version} stands for the latest edition named in version_page. Without {version} and the two below, the
+#                    publisher renews the file at the same address: it is opened every time it is due
 #   version_page, version_pattern:  the publisher's page that lists the editions, and the regular expression whose
 #                    first group is the name of one: a year, or something that ends with the day of the data, as in 20261224
 #   since:           for a list whose editions do not replace each other, as the days of a vote: every one since this day is
@@ -194,6 +195,17 @@ sources:
     version_pattern: 'var val = (\d{4})'
     publisher: Ragioneria Generale dello Stato
     landing_page: https://contoannuale.rgs.mef.gov.it/web/sicosito/download
+
+  # The digital projects of the recovery plan (PNRR): the department renews the file every day, and publishes it on GitHub.
+  - id: digital-projects
+    dataset: C06
+    reader: projects
+    title: Digital projects of the recovery plan (PNRR)
+    title_it: Progetti digitali del PNRR
+    address: https://raw.githubusercontent.com/teamdigitale/padigitale2026-opendata/main/data/candidature_comuni_finanziate.csv
+    publisher: Dipartimento per la trasformazione digitale - PA digitale 2026
+    license: CC-BY-4.0
+    landing_page: https://padigitale2026.gov.it/open-data
 
 # What has no file for every municipality, only a page for each on the site of a national body. The pages are read one every two
 # seconds while an update does the rest (`--pages yes`), and one that has the last year expected is not asked for until the year after.

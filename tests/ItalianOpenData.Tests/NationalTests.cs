@@ -210,6 +210,31 @@ public class NationalTests
         Assert.Equal(new DateOnly(2025, 1, 1), (await ReadAsync(site, null, source with { YearDay = "0101" })).DataDate);
     }
 
+    private const string ProjectHeader = "ente,comune,cod_comune,regione,avviso,codice_cup,stato_candidatura,data_stato_candidatura\n";
+
+    [Fact]
+    public async Task A_file_renewed_at_the_same_address_is_opened_each_time_and_has_its_day_inside()
+    {
+        var source = Source with { Id = "projects", Reader = NationalReader.Projects, Address = "https://health.example/projects.csv", VersionPage = null, VersionPattern = null };
+        const string First = ProjectHeader
+            + "Comune di Uno,Uno,001001,Piemonte,Cloud,C1,E,2026-12-22\nComune di Uno,Uno,001001,Piemonte,\"App, IO\",C2,A,2024-01-01\nComune di Uno,Uno,001001,Piemonte,Site,C3,R,2027-01-01\n" // given up
+            + "Comune di Livo,Livo,N/D,Lombardia,Cloud,C4,E,2024-01-01\nComune di Uno,Uno,001001,Piemonte,Cloud,C5,E,2024-01-01\nComune di Due,Uno,001001,Piemonte,Cloud,C6,E,2024-01-01\n"; // Due with the code of Uno, as Caines with the one of Rifiano
+        var site = new Web(new() { ["/projects.csv"] = First });
+
+        var state = (await ReadAsync(site, null, source));
+        Assert.Equal((null, "https://health.example/projects.csv", new DateOnly(2026, 12, 22), 5, 0), (state.Problem, state.Address, state.DataDate, state.ItemCount, state.ItemsElsewhere));
+        Assert.Equal([new("001001", "project_paid", 2), new("001001", "project_running", 1), new("001002", "project_paid", 1), new("017001", "project_paid", 1)], state.Municipalities);
+
+        var catalog = new NationalCatalog { Sources = [source] };
+        Assert.Empty(NationalIndexer.Due(catalog, new NationalFile { Sources = [state] }, TimeSpan.FromDays(7), Now.AddDays(1)));
+        Assert.Single(NationalIndexer.Due(catalog, new NationalFile { Sources = [state] }, TimeSpan.FromDays(7), Now.AddDays(9)));
+        await ReadAsync(site, state, source);
+        Assert.Equal(2, site.Requested.Count(p => p == "/projects.csv"));
+
+        var changed = await ReadAsync(new Web(new() { ["/projects.csv"] = First.Replace(",E,", ",X,", StringComparison.Ordinal) }), state, source); // a state we do not know: better the old figures
+        Assert.Equal(("unreadable", 5), (changed.Reason, changed.ItemCount));
+    }
+
     [Fact]
     public async Task Reads_the_latest_edition_once()
     {
@@ -250,12 +275,17 @@ public class NationalTests
         var diagnostics = new Diagnostics();
         var catalog = RepositoryLoader.LoadCatalog(root, diagnostics)!;
         var national = NationalCatalog.Load(root, catalog, diagnostics)!;
-        Assert.Equal((15, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
+        Assert.Equal((16, "traffic-fines"), (national.Sources.Count, Assert.Single(national.Pages).Id));
         Assert.Equal("024129", FormerCodes.Load(root, diagnostics)!.Codes["024027"]);
         Assert.False(diagnostics.HasErrors);
 
         const string Source = "version: '1'\nsources:\n  - id: a\n    dataset: Z99\n    reader: schools\n    title: A\n    address: https://a.example/a.csv\n    version_page: https://a.example/\n    version_pattern: '\\d+'\n    publisher: A\n    landing_page: https://a.example/\n";
         Assert.Null(NationalCatalog.Parse(YamlMap.Parse(new StringReader(Source), "test", new Diagnostics())!, catalog));
+        var unmarked = Source.Replace("Z99", "C11", StringComparison.Ordinal);
+        Assert.Null(NationalCatalog.Parse(YamlMap.Parse(new StringReader(unmarked), "test", new Diagnostics())!, catalog)); // an edition with no place in the address
+        unmarked = unmarked.Replace("    version_page: https://a.example/\n    version_pattern: '\\d+'\n", "", StringComparison.Ordinal);
+        Assert.Null(NationalCatalog.Parse(YamlMap.Parse(new StringReader(unmarked), "test", new Diagnostics())!, catalog)); // no date at all
+        Assert.NotNull(NationalCatalog.Parse(YamlMap.Parse(new StringReader(unmarked.Replace("schools", "projects", StringComparison.Ordinal)), "test", new Diagnostics())!, catalog));
         Assert.Null(FormerCodes.Parse(YamlMap.Parse(new StringReader("municipalities:\n  - { code: '24027', name: Castegnero, into: '024129' }\n"), "test", new Diagnostics())!));
     }
 

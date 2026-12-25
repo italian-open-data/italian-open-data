@@ -217,6 +217,10 @@ sito chiuso. Un'edizione già letta non si scarica di nuovo.
 - **Multe stradali**: il Ministero dell'interno non ha un file con tutti i comuni, solo una pagina per ognuno, che si trova con un codice suo. I
   codici stanno in un file; `national_count.code` è quello del comune, per `{code}` in `national_source.municipality_page`. Di una pagina si
   tengono solo quanti anni hanno una relazione (`report`) e l'ultimo (`edition`). `national_count.read_at` dice quando è stata letta: se manca, il conto non dice ancora niente.
+- **Progetti digitali**: il Dipartimento per la trasformazione digitale pubblica su GitHub, ogni giorno allo stesso indirizzo, i progetti del PNRR che ha
+  finanziato. Di ogni comune si tiene solo quanti sono conclusi e pagati (`project_paid`) e quanti non ancora pagati (`project_running`); quelli a cui ha rinunciato restano
+  fuori. L'indirizzo non nomina un'edizione, quindi il file si apre ogni volta che è dovuto, e `data_date` è l'ultimo giorno che contiene. I codici vengono da IndicePA,
+  che dà a Caines quello di Rifiano: perciò dentro una provincia decide il nome dell'ente.
 - **Nessuna riga**, per un elenco con un `read_at`, vuol dire che lì l'elenco non ne ha; per i costi dei rifiuti, che ISPRA non li ha. Fanno eccezione due comuni nati da una
   parte di un altro, Mappano e Misiliscemi: un elenco può contare ancora le loro con il comune che hanno lasciato.
 - **Codici vecchi**: i ministeri continuano a usare codici cambiati o di comuni che si sono fusi.

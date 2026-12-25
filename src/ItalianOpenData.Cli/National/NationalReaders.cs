@@ -8,8 +8,9 @@ namespace ItalianOpenData.National;
 /// <summary>One thing of a list, and what the list says of where it is.</summary>
 /// <param name="FormerKind">The kind when the list has it under a code no longer in use; null: the same.</param>
 /// <param name="Amount">How many it stands for: the residents of a municipality are one row.</param>
+/// <param name="CodeOfIpa">The publisher takes the code from IndicePA, which gives the one of Rifiano to Caines too: the name can say that it is another municipality of the province.</param>
 /// <param name="Key">What makes it one: two rows with the same key, kind and municipality count once.</param>
-public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position, string? FormerKind = null, string? Region = null, int Amount = 1);
+public sealed record NationalItem(string Kind, string Key, string? IstatCode, string? CadastralCode, string? Place, (double Latitude, double Longitude)? Position, string? FormerKind = null, string? Region = null, int Amount = 1, bool CodeOfIpa = false);
 
 /// <summary>
 /// Reads the national lists. Of every row only the place, the kind and a key to count with are looked at: never the name
@@ -45,6 +46,7 @@ public static class NationalReaders
         NationalReader.Pharmacies => Pharmacies(text, today),
         NationalReader.Schools => Schools(text),
         NationalReader.Waste => PerMunicipality(text, "Dato riferito a"),
+        NationalReader.Projects => Projects(text),
         _ => PerMunicipality(text, "Numero di comuni"),
     };
 
@@ -97,6 +99,51 @@ public static class NationalReaders
             var where = Loading.Slugs.Of(rows[address].ToString(), int.MaxValue);
             yield return new NationalItem(level, where.Length == 0 || where == "non-disponibile" ? rows[id].ToString() : where, null, rows[code].ToString(), rows[place].ToString(), null);
         }
+    }
+
+    /// <summary>
+    /// The digital projects of the recovery plan that have a grant, one for each call a municipality answered: paid, when it is
+    /// finished and checked, or still running. The ones the municipality gave up are in the file and are not counted.
+    /// </summary>
+    private static IEnumerable<NationalItem> Projects(TextReader text)
+    {
+        var rows = new CsvRows(text);
+        var (code, place, region, project, call, state) = rows.Read()
+            ? (Need(rows, "cod_comune"), Need(rows, "ente"), Need(rows, "regione"), Need(rows, "codice_cup"), Need(rows, "avviso"), Need(rows, ProjectState))
+            : throw new InvalidDataException("the file is empty");
+        while (rows.Read())
+        {
+            var kind = rows[state] switch
+            {
+                "E" => "project_paid",
+                "A" => "project_running",
+                "R" => null,
+                var other => throw new InvalidDataException($"unknown state of a project: '{other}'"),
+            };
+            if (kind is not null)
+            {
+                yield return new NationalItem(kind, $"{rows[project]} {rows[call]}", rows[code].ToString(), null, StaffAccounts.Name(rows[place].ToString()), null, Region: rows[region].ToString(), CodeOfIpa: true); // "N/D" for a municipality that merged: its name says where
+            }
+        }
+    }
+
+    private const string ProjectState = "stato_candidatura";
+
+    /// <summary>The day of the last change in a file that is renewed at the same address: the state of a project has its day.</summary>
+    internal static DateOnly LastDay(byte[] file, DateOnly today)
+    {
+        var rows = new CsvRows(new StreamReader(new MemoryStream(file, writable: false), Encoding.UTF8));
+        var column = rows.Read() ? Need(rows, "data_" + ProjectState) : throw new InvalidDataException("the file is empty");
+        var last = DateOnly.MinValue;
+        while (rows.Read())
+        {
+            if (DateOnly.TryParseExact(rows[column], "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out var day) && day > last && day <= today)
+            {
+                last = day;
+            }
+        }
+
+        return last > DateOnly.MinValue ? last : throw new InvalidDataException("no project has a day");
     }
 
     /// <summary>

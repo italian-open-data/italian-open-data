@@ -177,6 +177,8 @@ Each step is measured before the next one starts.
       municipalities, 324,946 permanent employees. The other 196 have none there: some have their staff in a union of municipalities,
       others probably did not send the figures. 14 MB a year. It adds to the theme of the staff and does not
       count for it: the municipality must publish its own all the same. With this the group is finished.
+      **Digital projects done on 25 December 2026,** the first optional one after it: 59,020 projects of the recovery plan in 7,891 municipalities, from the file PA digitale 2026
+      renews every day; read once a week, 20 MB.
    3. *Audit documents and services:* auditors, Court of Auditors, transparency check, access requests, accessibility and
       catalogue of data; service charter, procedures, criteria for grants; statute and by-laws, organisation chart; staff
       agreements, performance report. *Built on 24 December 2026 (A20–A31), being filled in during the normal 30-day round.*

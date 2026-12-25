@@ -692,12 +692,13 @@ datasets:
 
   - id: C06
     category: C
+    theme: budget
     title: Funded projects (cohesion policy, PNRR)
     title_it: Progetti finanziati (coesione, PNRR)
     frequency: current
     priority: medium
     holder: other
-    typical_source: OpenCoesione, Italia Domani
+    typical_source: PA digitale 2026, OpenCoesione, Italia Domani
     preferred_formats: [CSV]
 
   - id: C07

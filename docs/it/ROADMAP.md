@@ -180,6 +180,8 @@ Ogni passo si misura prima di iniziare il successivo.
       tempo indeterminato. Gli altri 196 lì non ne hanno: alcuni hanno il personale nell'unione di comuni, altri probabilmente non
       hanno inviato i dati. 14 MB l'anno. Si aggiunge al tema del personale e non fa numero: il
       comune deve pubblicare comunque i suoi. Con questo il gruppo è finito.
+      **Progetti digitali fatti il 25 dicembre 2026,** il primo facoltativo dopo il gruppo: 59.020 progetti del PNRR in 7.891 comuni, dal file che PA digitale 2026
+      aggiorna ogni giorno; si legge una volta a settimana, 20 MB.
    3. *Documenti di controllo e servizi:* revisori, Corte dei conti, attestazione sulla trasparenza, registro degli accessi,
       accessibilità e catalogo dei dati; carta dei servizi, procedimenti, criteri dei contributi; statuto e regolamenti, organigramma;
       contratti integrativi, relazione sulla performance. *Costruito il 24 dicembre 2026 (A20–A31), si riempie durante il normale

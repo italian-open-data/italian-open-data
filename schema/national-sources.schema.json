@@ -12,14 +12,14 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "dataset", "reader", "title", "address", "version_page", "version_pattern", "publisher", "landing_page"],
+        "required": ["id", "dataset", "reader", "title", "address", "publisher", "landing_page"],
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
           "dataset": { "type": "string", "pattern": "^[A-Z][0-9]{2}$", "description": "The dataset of catalog/expected.yaml it answers to." },
-          "reader": { "enum": ["pharmacies", "schools", "waste", "waste_costs", "votes", "residents", "population_changes", "employees"] },
+          "reader": { "enum": ["pharmacies", "schools", "waste", "waste_costs", "votes", "residents", "population_changes", "employees", "projects"] },
           "title": { "type": "string" },
           "title_it": { "type": "string" },
-          "address": { "type": "string", "pattern": "^https://.*\\{version\\}", "description": "The file. {version} stands for the latest edition named in version_page." },
+          "address": { "type": "string", "pattern": "^https://", "description": "The file. {version} stands for the latest edition named in version_page; without it, a file renewed at the same address, with its days inside (projects)." },
           "version_page": { "type": "string", "format": "uri", "description": "The publisher's page that lists the editions." },
           "version_pattern": { "type": "string", "description": "Regular expression: its first group is the name of an edition: a year, or a name that ends with the day of the data (20261224)." },
           "municipality_page": { "type": "string", "pattern": "^https://.*\\{istat\\}", "description": "The publisher's page of one municipality: {istat} is its six-digit code, {region} the two digits of its region." },

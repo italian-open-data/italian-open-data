@@ -36,7 +36,8 @@ public sealed class NationalPlaces
     }
 
     public string? Find(NationalItem item) =>
-        Known(item.IstatCode)
+        (item is { CodeOfIpa: true, IstatCode: { } code, Place: { } own } && _names[Slug(own)].ToList() is [var named] && named.IstatCode.AsSpan(0, 3).SequenceEqual(code.AsSpan(0, Math.Min(3, code.Length))) ? named.IstatCode : null)
+        ?? Known(item.IstatCode)
         ?? Known(item.CadastralCode is { } cadastral ? _map.OfCadastralCode(cadastral) : null)
         ?? (item.Place is { } name ? OfName(name, RegionKey(item.Region)) : null)
         ?? Known(item.Position is { } p ? _map.Find(p.Latitude, p.Longitude) : null);

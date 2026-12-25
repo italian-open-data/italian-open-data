@@ -54,6 +54,7 @@ public static class DatasetNames
         ["B09"] = ("Markets", "Mercati"),
         ["C01"] = ("Population", "Popolazione"),
         ["C04"] = ("Waste and recycling", "Rifiuti e differenziata"),
+        ["C06"] = ("Digital projects (PNRR)", "Progetti digitali PNRR"),
         ["C08"] = ("Elections", "Elezioni"),
         ["C10"] = ("Pharmacies", "Farmacie"),
         ["C11"] = ("Schools", "Scuole"),
